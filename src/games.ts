@@ -1,7 +1,7 @@
 export type Game = {
   appId: number;
   name: string;
-  kind: "demo" | "free";
+  kind: "demo" | "free" | "paid";
   genre: string;
   description: string;
   featured?: boolean;
