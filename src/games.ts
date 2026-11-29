@@ -189,7 +189,7 @@ export const seedGames: Game[] = [
   { appId: 17500, name: "Zombie Panic! Source", kind: "free", genre: "Зомби-шутер · Кооператив", description: "Выживайте в зомби-апокалипсисе в команде.", coop: true },
   { appId: 212800, name: "Super Crate Box", kind: "free", genre: "Аркада", description: "Сражайтесь с бесконечными волнами врагов в аркадном экшене." },
   { appId: 218230, name: "PlanetSide 2", kind: "free", genre: "Массовый шутер · Кооператив", description: "Участвуйте в масштабных командных битвах на огромных картах.", coop: true },
-  { appId: 291480, name: "Warface", kind: "free", genre: "Командный шутер · Кооператив", description: "Сражайтесь в PvP и совместных PvE-миссиях.", coop: true },
+  { appId: 17570, name: "Pirates, Vikings & Knights II", kind: "free", genre: "Командный экшен · PvP", description: "Сражайтесь за честь и золото в командных средневековых битвах." },
   { appId: 386360, name: "SMITE", kind: "free", genre: "MOBA · Командный экшен", description: "Сражайтесь на арене за мифологических персонажей." },
   { appId: 363970, name: "Clicker Heroes", kind: "free", genre: "Idle · RPG", description: "Развивайте героев и побеждайте монстров." },
   { appId: 329110, name: "Gems of War", kind: "free", genre: "Головоломка · RPG", description: "Собирайте отряд и сражайтесь в головоломках." },
