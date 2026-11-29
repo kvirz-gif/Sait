@@ -78,4 +78,8 @@ export const seedGames: Game[] = [
   { appId: 2429640, name: "THRONE AND LIBERTY", kind: "free", genre: "MMORPG · Фэнтези", description: "Исследуйте масштабный мир и участвуйте в массовых сражениях." },
   { appId: 99900, name: "Spiral Knights", kind: "free", genre: "Приключение · Кооператив", description: "Исследуйте подземелья и сражайтесь вместе с друзьями." },
 
+  { appId: 225840, name: "Sven Co-op", kind: "free", genre: "Шутер · Кооператив", description: "Проходите кампанию Half-Life вместе с друзьями.", coop: true },
+  { appId: 223750, name: "DCS World", kind: "free", genre: "Авиасимулятор · Кооператив", description: "Управляйте военной авиацией и выполняйте задания вместе.", coop: true },
+  { appId: 212500, name: "The Lord of the Rings Online", kind: "free", genre: "MMORPG · Кооператив", description: "Исследуйте Средиземье и отправляйтесь в приключения с друзьями.", coop: true },
+  { appId: 206480, name: "Dungeons & Dragons Online", kind: "free", genre: "MMORPG · Кооператив", description: "Проходите подземелья и сражайтесь в группе.", coop: true },
 ];
