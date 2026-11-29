@@ -36,7 +36,7 @@ const reviewsCache = new Map<number, Promise<SteamReviewSummary | null>>();
 export function getSteamDetails(appId: number): Promise<SteamDetails | null> {
   const cached = detailsCache.get(appId);
   if (cached) return cached;
-  const request = fetch(`${STEAM_CORS_PROXY}https://store.steampowered.com/api/appdetails?appids=${appId}&cc=us&l=russian`, { credentials: "omit" })
+  const request = fetch(`${STEAM_CORS_PROXY}https://store.steampowered.com/api/appdetails?appids=${appId}&l=russian`, { credentials: "omit" })
     .then(async response => {
       if (!response.ok) throw new Error(`Steam вернул HTTP ${response.status}`);
       const json = await response.json() as Record<string, SteamAppDetails>;
@@ -96,6 +96,16 @@ export function steamStoreUrl(appId: number): string {
   return `https://store.steampowered.com/app/${appId}/?l=russian`;
 }
 
+export function steamImageCandidates(appId: number): string[] {
+  return [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/header.jpg",
+    "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/header.jpg",
+    "https://cdn.cloudflare.steamstatic.com/steam/apps/" + appId + "/header.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/library_600x900.jpg",
+    "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/capsule_616x353.jpg"
+  ];
+}
+
 export function steamImageUrl(appId: number): string {
-  return `https://cdn.akamai.steamstatic.com/steam/apps/${appId}/header.jpg`;
+  return steamImageCandidates(appId)[0];
 }
