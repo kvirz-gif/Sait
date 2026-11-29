@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { seedGames, type Game } from "./games";
+import { coopDemoGames } from "./coop-demos";
+
+const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames];
 import {
   getSteamDetails,
   getSteamReviews,
@@ -41,7 +44,7 @@ export default function App() {
     const AudioContextConstructor=window.AudioContext; if(!AudioContextConstructor) return;
     const context=new AudioContextConstructor(); audioRef.current=context;
     const master=context.createGain(), limiter=context.createDynamicsCompressor();
-    master.gain.value=0.62; limiter.threshold.value=-18; limiter.knee.value=18; limiter.ratio.value=4;
+    master.gain.value=0.36; limiter.threshold.value=-22; limiter.knee.value=22; limiter.ratio.value=3;
     master.connect(limiter); limiter.connect(context.destination);
     const chords=[[130.81,164.81,196],[110,130.81,164.81],[87.31,110,130.81],[98,123.47,146.83]];
     const bassNotes=[65.41,55,43.65,49], melody=[261.63,329.63,392,329.63,293.66,349.23,392,349.23];
@@ -55,18 +58,18 @@ export default function App() {
     const kick=()=>{
       const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain();
       osc.type="sine"; osc.frequency.setValueAtTime(105,now); osc.frequency.exponentialRampToValueAtTime(43,now+0.16);
-      gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(0.24,now+0.008); gain.gain.exponentialRampToValueAtTime(0.0001,now+0.25);
+      gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(0.11,now+0.012); gain.gain.exponentialRampToValueAtTime(0.0001,now+0.25);
       osc.connect(gain); gain.connect(master); osc.start(now); osc.stop(now+0.27);
     };
     const playStep=()=>{
       if(context.state==="closed") return;
       const beat=Math.floor(step/4)%4,bar=Math.floor(step/16)%chords.length;
-      if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,3.4,0.009-index*0.001,"sine",900));
-      if(step%4===0){if(beat===0||beat===2)kick();tone(bassNotes[bar],0.42,0.075,"triangle",180);}
-      if(step%8===4)tone(melody[(step/2)%melody.length],0.75,0.012,"sine",1400);
+      if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,4.2,0.006-index*0.0007,"sine",760));
+      if(step%4===0){if(beat===0||beat===2)kick();tone(bassNotes[bar],0.58,0.045,"triangle",145);}
+      if(step%8===4)tone(melody[(step/2)%melody.length],0.9,0.008,"sine",1100);
       step+=1;
     };
-    void context.resume(); playStep(); musicTimerRef.current=window.setInterval(playStep,250); setMusicOn(true);
+    void context.resume(); playStep(); musicTimerRef.current=window.setInterval(playStep,300); setMusicOn(true);
   }
 
   useEffect(() => {
