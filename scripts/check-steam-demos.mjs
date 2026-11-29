@@ -1,9 +1,9 @@
 import { readFile } from "node:fs/promises";
 
 const sources = await Promise.all(["../src/games.ts", "../src/coop-demos.ts", "../src/coop-games.ts"].map(path => readFile(new URL(path, import.meta.url), "utf8")));
-const candidates = sources.flatMap(source => source.split("\\n").flatMap(line => {
-  const match = line.match(/appId:\\s*(\\d+),\\s*name:\\s*"([^"]+)",\\s*kind:\\s*"(demo|free|paid)"/);
-  return match ? [{ appId: Number(match[1]), name: match[2], kind: match[3], coop: /coop:\\s*true/.test(line) }] : [];
+const candidates = sources.flatMap(source => source.split("\n").flatMap(line => {
+  const match = line.match(/appId:\s*(\d+),\s*name:\s*"([^"]+)",\s*kind:\s*"(demo|free|paid)"/);
+  return match ? [{ appId: Number(match[1]), name: match[2], kind: match[3], coop: /coop:\s*true/.test(line) }] : [];
 }));
 
 if (!candidates.length) {
