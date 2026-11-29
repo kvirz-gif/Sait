@@ -5,6 +5,7 @@ type SteamAppDetails = {
   data?: {
     type?: string;
     is_free?: boolean;
+    categories?: { id: number; description: string }[];
     name?: string;
     steam_appid?: number;
     short_description?: string;
@@ -68,6 +69,7 @@ export async function verifyDemo(game: Game): Promise<Game | null> {
   if (game.kind === "demo" && details.type !== "demo") return null;
   if (game.kind === "free" && (details.type !== "game" || details.is_free !== true)) return null;
   if (game.kind === "paid" && (details.type !== "game" || details.is_free === true)) return null;
+  if (game.coop && !details.categories?.some(category => [9, 36, 37].includes(category.id) || /co-op/i.test(category.description))) return null;
   return {
     ...game,
     name: details.name || game.name,
