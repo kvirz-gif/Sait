@@ -16,7 +16,7 @@
 - Приложение создаётся с нуля на React + TypeScript + Vite.
 - Внешние платные конструкторы и платные зависимости не используются.
 - Добавлена проверка типа Steam-приложения через Steam Store App Details API: карточка попадает в каталог только если API подтверждает `type=demo`.
-- Подтверждённые seed-кандидаты: Euro Truck Simulator 2 Demo (App ID 231120), American Truck Simulator Demo (App ID 414700); фактическое включение зависит от успешного ответа Steam API.
+- Подтверждённые SteamDB App ID: Euro Truck Simulator 2 Demo (231120) и American Truck Simulator Demo (441960). Обе записи проходят дополнительную runtime-проверку Steam Store API по полю type=demo.
 
 ## Что ещё НЕ готово
 - Каталог из 30 проверенных демоверсий.

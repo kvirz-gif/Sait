@@ -19,7 +19,7 @@ export const seedGames: Game[] = [
     featured: true
   },
   {
-    appId: 414700,
+    appId: 441960,
     name: "American Truck Simulator Demo",
     kind: "demo",
     genre: "Симулятор",
