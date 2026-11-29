@@ -10,7 +10,7 @@ import {
   type SteamReviewSummary,
 } from "./steam";
 
-type Filter = "all" | "demo" | "free";
+type Filter = "all" | "demo";
 
 export default function App() {
   const [games, setGames] = useState<Game[]>([]);
@@ -59,7 +59,7 @@ export default function App() {
 
   const visibleGames = useMemo(() => games.filter(game => {
     const matchesText = game.name.toLocaleLowerCase("ru").includes(search.toLocaleLowerCase("ru"));
-    const matchesFilter = filter === "all" || game.kind === filter;
+    const matchesFilter = filter === "all" || game.kind === "demo";
     return matchesText && matchesFilter;
   }), [games, search, filter]);
 
@@ -119,7 +119,7 @@ export default function App() {
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру…" /></label>
               <div className="filters" aria-label="Фильтр игр">
-                {(["all", "demo", "free"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? "Все игры" : value === "demo" ? "Демоверсии" : "Бесплатные"}</button>)}
+                {(["all", "demo"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? "Все игры" : "Демоверсии"}</button>)}
               </div>
             </div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
