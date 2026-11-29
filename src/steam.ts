@@ -67,6 +67,7 @@ export async function verifyDemo(game: Game): Promise<Game | null> {
   if (!details || details.release_date?.coming_soon) return null;
   if (game.kind === "demo" && details.type !== "demo") return null;
   if (game.kind === "free" && (details.type !== "game" || details.is_free !== true)) return null;
+  if (game.kind === "paid" && (details.type !== "game" || details.is_free === true)) return null;
   return {
     ...game,
     name: details.name || game.name,
