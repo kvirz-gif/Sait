@@ -76,13 +76,13 @@ export default function App() {
     let active = true;
     // Render the complete curated catalogue immediately; live Steam verification
     // refreshes it in the background and must never leave the page blank.
-    setGames(seedGames);
-    loadVerifiedSeeds(seedGames)
+    setGames(catalogSeeds);
+    loadVerifiedSeeds(catalogSeeds)
       .then(found => {
         if (active && found.length > 0) setGames(found);
       })
       .catch(() => {
-        if (active) setGames(seedGames);
+        if (active) setGames(catalogSeeds);
       })
       .finally(() => {
         if (active) setLoading(false);
