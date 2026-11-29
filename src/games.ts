@@ -159,4 +159,12 @@ export const seedGames: Game[] = [
   { appId: 823130, name: "Totally Accurate Battlegrounds", kind: "free", genre: "Королевская битва", description: "Необычная физическая королевская битва." },
   { appId: 526870, name: "Satisfactory", kind: "free", genre: "Симулятор · Кооператив", description: "Стройте автоматизированные фабрики вместе.", coop: true },
   { appId: 301520, name: "Robocraft", kind: "free", genre: "Экшен · Конструктор", description: "Создавайте боевые машины и сражайтесь." },
+
+  // Further released demo apps discovered in SteamDB listings.
+  { appId: 2467330, name: "We The People Demo", kind: "demo", genre: "Приключение · Инди", description: "Попробуйте демоверсию сюжетного приключения." },
+  { appId: 5567010, name: "Mining to Riches! Demo", kind: "demo", genre: "Симулятор · Стратегия", description: "Добывайте ресурсы и развивайте производство." },
+  { appId: 4867020, name: "Myriad Strategy Demo", kind: "demo", genre: "Стратегия", description: "Проверьте тактические решения в демоверсии." },
+  { appId: 5081050, name: "Project 9 Demo", kind: "demo", genre: "Спортивная · Roguelike", description: "Попробуйте необычное сочетание бильярда и roguelike." },
+  { appId: 5225880, name: "Found Demo", kind: "demo", genre: "Приключение · Хоррор", description: "Исследуйте странное место и ищите ответы." },
+  { appId: 5295680, name: "Exista! Demo", kind: "demo", genre: "Приключение", description: "Откройте демоверсию атмосферного приключения." },
 ];
