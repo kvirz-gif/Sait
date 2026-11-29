@@ -61,7 +61,7 @@ export function getSteamReviews(appId: number): Promise<SteamReviewSummary | nul
 
 export async function verifyDemo(game: Game): Promise<Game | null> {
   const details = await getSteamDetails(game.appId);
-  if (!details || details.type !== "demo") return null;
+  if (!details || details.type !== "demo" || details.release_date?.coming_soon) return null;
   return {
     ...game,
     name: details.name || game.name,
