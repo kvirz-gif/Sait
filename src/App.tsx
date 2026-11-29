@@ -2,7 +2,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { seedGames, type Game } from "./games";
 import { coopDemoGames } from "./coop-demos";
 
-const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames];
+import { coopGames } from "./coop-games";
+
+const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames, ...coopGames];
 import {
   getSteamDetails,
   getSteamReviews,
@@ -148,12 +150,12 @@ export default function App() {
           <div className="detail-card">
             <img className="detail-cover" src={details?.header_image || steamImageUrl(activeGame.appId)} alt="" />
             <div className="detail-copy">
-              <span className="eyebrow">{activeGame.kind === "demo" ? "STEAM DEMO" : "STEAM FREE TO PLAY"} · APP ID {activeGame.appId}</span>
+              <span className="eyebrow">{activeGame.kind === "demo" ? "STEAM DEMO" : activeGame.kind === "free" ? "STEAM FREE TO PLAY" : "STEAM GAME"} · APP ID {activeGame.appId}</span>
               <h1>{details?.name || activeGame.name}</h1>
               <p>{detailsLoading ? "Загружаем информацию из Steam…" : details?.short_description || activeGame.description}</p>
               {details?.developers?.length ? <p className="muted">Разработчик: {details.developers.join(", ")}</p> : null}
               <div className="detail-stats">
-                <div><small>ТИП</small><strong>{activeGame.kind === "demo" ? "Демо-версия" : "Бесплатная игра"}</strong></div>
+                <div><small>ТИП</small><strong>{activeGame.kind === "demo" ? "Демо-версия" : activeGame.kind === "free" ? "Бесплатная игра" : "Кооперативная игра"}</strong></div>
                 <div><small>ЖАНР</small><strong>{details?.genres?.[0]?.description || activeGame.genre}</strong></div>
                 <div><small>РЕЙТИНГ STEAM</small><strong>{reviews?.total_reviews ? `${Math.round(reviews.total_positive / reviews.total_reviews * 100)}% положительных` : "Пока нет данных"}</strong></div>
                 <div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
@@ -193,7 +195,7 @@ export default function App() {
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
                   <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
-                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "ДЕМО-ВЕРСИЯ" : "БЕСПЛАТНАЯ ИГРА"} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
+                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "ДЕМО-ВЕРСИЯ" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "КООПЕРАТИВ"} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
                 </button>)}
               </div>
             ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : "Steam временно не подтвердил игры. Обнови страницу позже."}</div>}
