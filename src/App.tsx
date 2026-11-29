@@ -1,6 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { seedGames, type Game } from "./games";
-import { getSteamDetails, getSteamReviews, loadVerifiedSeeds, steamImageUrl, steamStoreUrl, type SteamDetails, type SteamReviewSummary } from "./steam";
+import {
+  getSteamDetails,
+  getSteamReviews,
+  loadVerifiedSeeds,
+  steamImageUrl,
+  steamStoreUrl,
+  type SteamDetails,
+  type SteamReviewSummary,
+} from "./steam";
 
 type Filter = "all" | "demo" | "free";
 
@@ -11,23 +19,41 @@ export default function App() {
   const [filter, setFilter] = useState<Filter>("all");
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
-  const [detailsLoading, setDetailsLoading] = useState(false);\n  const [reviews, setReviews] = useState<SteamReviewSummary | null>(null);
+  const [detailsLoading, setDetailsLoading] = useState(false);
+  const [reviews, setReviews] = useState<SteamReviewSummary | null>(null);
 
   useEffect(() => {
     let active = true;
-    loadVerifiedSeeds(seedGames).then(found => {
-      if (active) { setGames(found); setLoading(false); }
-    });
+    loadVerifiedSeeds(seedGames)
+      .then(found => {
+        if (active) setGames(found);
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
     return () => { active = false; };
   }, []);
 
   useEffect(() => {
-    if (selected === null) { setDetails(null); setReviews(null); return; }
+    if (selected === null) {
+      setDetails(null);
+      setReviews(null);
+      setDetailsLoading(false);
+      return;
+    }
     let active = true;
     setDetailsLoading(true);
-    getSteamDetails(selected).then(data => {
-      if (active) { setDetails(data); setDetailsLoading(false); }
-    });
+    setDetails(null);
+    setReviews(null);
+    Promise.all([getSteamDetails(selected), getSteamReviews(selected)])
+      .then(([gameDetails, reviewSummary]) => {
+        if (!active) return;
+        setDetails(gameDetails);
+        setReviews(reviewSummary);
+      })
+      .finally(() => {
+        if (active) setDetailsLoading(false);
+      });
     return () => { active = false; };
   }, [selected]);
 
@@ -62,7 +88,8 @@ export default function App() {
               <div className="detail-stats">
                 <div><small>ТИП</small><strong>Демо-версия</strong></div>
                 <div><small>ЖАНР</small><strong>{details?.genres?.[0]?.description || activeGame.genre}</strong></div>
-                <div><small>РЕЙТИНГ STEAM</small><strong>{reviews?.total_reviews ? `${Math.round(reviews.total_positive / reviews.total_reviews * 100)}% положительных` : "Пока нет данных"}</strong></div><div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
+                <div><small>РЕЙТИНГ STEAM</small><strong>{reviews?.total_reviews ? `${Math.round(reviews.total_positive / reviews.total_reviews * 100)}% положительных` : "Пока нет данных"}</strong></div>
+                <div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
               </div>
               <a className="steam-button" href={steamStoreUrl(activeGame.appId)} target="_blank" rel="noreferrer">Открыть в Steam ↗</a>
             </div>
@@ -98,7 +125,7 @@ export default function App() {
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
-                  <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span className="game-number">0{index + 1}</span><span className="game-open">↗</span></div>
+                  <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
                   <div className="game-info"><div className="game-kind">ДЕМО-ВЕРСИЯ <span>БЕСПЛАТНО</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
                 </button>)}
               </div>
