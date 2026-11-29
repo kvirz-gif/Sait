@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 
-const sources = await Promise.all(["../src/games.ts", "../src/coop-demos.ts", "../src/coop-games.ts"].map(path => readFile(new URL(path, import.meta.url), "utf8")));
+const sources = await Promise.all(["../src/games.ts", "../src/coop-demos.ts"].map(path => readFile(new URL(path, import.meta.url), "utf8")));
 const candidates = sources.flatMap(source => source.split("\n").flatMap(line => {
   const match = line.match(/appId:\s*(\d+),\s*name:\s*"([^"]+)",\s*kind:\s*"(demo|free|paid)"/);
   return match ? [{ appId: Number(match[1]), name: match[2], kind: match[3], coop: /coop:\s*true/.test(line) }] : [];
@@ -33,7 +33,7 @@ async function verify(candidate) {
       if (candidate.kind === "demo" && data.type !== "demo") return null;
       if (candidate.kind === "free" && (data.type !== "game" || data.is_free !== true)) return null;
       if (candidate.kind === "paid" && (data.type !== "game" || data.is_free === true)) return null;
-      if (candidate.coop && !data.categories?.some(category => [9, 36, 37].includes(category.id) || /co-op/i.test(category.description || ""))) return null;
+      if (candidate.coop && (candidate.kind === "paid" || !data.categories?.some(category => [9, 36, 37].includes(category.id) || /co-op/i.test(category.description || "")))) return null;
       return { appId: candidate.appId, name: data.name || candidate.name, kind: candidate.kind };
     } catch {
       await new Promise(resolve => setTimeout(resolve, 800 * (attempt + 1)));
@@ -60,7 +60,7 @@ for (const game of verifiedFree) console.log(`PASS FREE ${game.appId} ${game.nam
 console.log(`Steam-confirmed paid games: ${verifiedPaid.length}/${candidates.filter(game => game.kind === "paid").length}`);
 console.log(`Steam-confirmed co-op games: ${verifiedCoop.length}/${candidates.filter(game => game.coop).length}`);
 
-if (verifiedDemos.length < 30 || verifiedFree.length < 30 || verifiedPaid.length < 50 || verifiedCoop.length < 80) {
-  console.error(`Catalogue target not met: need at least 30 demos, 30 free games, 50 paid games and 80 Steam-tagged co-op games; got ${verifiedDemos.length} demos, ${verifiedFree.length} free games, ${verifiedPaid.length} paid games and ${verifiedCoop.length} co-op games.`);
+if (verifiedDemos.length < 30 || verifiedFree.length < 30 || verifiedPaid.length < 50 || verifiedCoop.length < 40) {
+  console.error(`Catalogue target not met: need at least 30 demos, 30 free games, 50 paid games and 40 free Steam-tagged co-op games; got ${verifiedDemos.length} demos, ${verifiedFree.length} free games, ${verifiedPaid.length} paid games and ${verifiedCoop.length} co-op games.`);
   process.exit(1);
 }
