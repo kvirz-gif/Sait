@@ -1,0 +1,63 @@
+import type { Game } from "./games";
+
+type SteamAppDetails = {
+  success: boolean;
+  data?: {
+    type?: string;
+    name?: string;
+    steam_appid?: number;
+    short_description?: string;
+    header_image?: string;
+    developers?: string[];
+    publishers?: string[];
+    genres?: { description: string }[];
+    metacritic?: { score: number };
+    recommendations?: { total: number };
+    release_date?: { date: string; coming_soon: boolean };
+    platforms?: { windows: boolean; mac: boolean; linux: boolean };
+  };
+};
+
+export type SteamDetails = NonNullable<SteamAppDetails["data"]>;
+
+const detailsCache = new Map<number, Promise<SteamDetails | null>>();
+
+export function getSteamDetails(appId: number): Promise<SteamDetails | null> {
+  const cached = detailsCache.get(appId);
+  if (cached) return cached;
+  const request = fetch(`https://store.steampowered.com/api/appdetails?appids=${appId}&cc=us&l=russian`)
+    .then(async response => {
+      if (!response.ok) throw new Error(`Steam вернул HTTP ${response.status}`);
+      const json = await response.json() as Record<string, SteamAppDetails>;
+      const result = json[String(appId)];
+      if (!result?.success || !result.data) return null;
+      return result.data;
+    })
+    .catch(() => null);
+  detailsCache.set(appId, request);
+  return request;
+}
+
+export async function verifyDemo(game: Game): Promise<Game | null> {
+  const details = await getSteamDetails(game.appId);
+  if (!details || details.type !== "demo") return null;
+  return {
+    ...game,
+    name: details.name || game.name,
+    description: details.short_description || game.description,
+    genre: details.genres?.[0]?.description || game.genre
+  };
+}
+
+export async function loadVerifiedSeeds(games: Game[]): Promise<Game[]> {
+  const results = await Promise.all(games.map(verifyDemo));
+  return results.filter((game): game is Game => game !== null);
+}
+
+export function steamStoreUrl(appId: number): string {
+  return `https://store.steampowered.com/app/${appId}/?l=russian`;
+}
+
+export function steamImageUrl(appId: number): string {
+  return `https://cdn.akamai.steamstatic.com/steam/apps/${appId}/header.jpg`;
+}
