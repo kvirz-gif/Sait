@@ -71,8 +71,12 @@ export async function verifyDemo(game: Game): Promise<Game | null> {
 }
 
 export async function loadVerifiedSeeds(games: Game[]): Promise<Game[]> {
-  const results = await Promise.all(games.map(verifyDemo));
-  return results.filter((game): game is Game => game !== null);
+  const verified: Game[] = [];
+  for (let index = 0; index < games.length; index += 5) {
+    const batch = await Promise.all(games.slice(index, index + 5).map(verifyDemo));
+    verified.push(...batch.filter((game): game is Game => game !== null));
+  }
+  return verified;
 }
 
 export function steamStoreUrl(appId: number): string {
