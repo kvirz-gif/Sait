@@ -301,4 +301,7 @@ export const seedGames: Game[] = [
   { appId: 65800, name: "Dungeon Defenders", kind: "free", genre: "Tower Defense · Кооператив", description: "Защищайте кристалл от волн монстров.", coop: true },
   { appId: 323370, name: "TERA", kind: "free", genre: "MMORPG · Экшен", description: "Сражайтесь с огромными противниками.", coop: true },
   { appId: 550, name: "Left 4 Dead Demo Extra", kind: "free", genre: "Шутер · Кооператив", description: "Кооперативный зомби-экшен." },
-]; 
+  { appId: 1289310, name: "Helltaker", kind: "free", genre: "Головоломка · Приключение", description: "Решайте головоломки и собирайте команду демониц." },
+  { appId: 312990, name: "The Expendabros", kind: "free", genre: "Экшен · Платформер", description: "Пройдите взрывной пиксельный боевик." },
+  { appId: 698780, name: "Doki Doki Literature Club!", kind: "free", genre: "Визуальная новелла · Психологический хоррор", description: "Познакомьтесь с необычным клубом литературы." },
+];
