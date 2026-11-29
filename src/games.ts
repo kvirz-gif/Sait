@@ -177,4 +177,15 @@ export const seedGames: Game[] = [
   { appId: 5431140, name: "DATA Demo", kind: "demo", genre: "Экшен · Приключение", description: "Пройдите демоверсию приключенческого экшена." },
   { appId: 5011570, name: "Entered Demo", kind: "demo", genre: "Хоррор · Визуальная новелла", description: "Исследуйте тревожную историю в ретро-хоррор демоверсии." },
   { appId: 4480000, name: "Last Breath Demo", kind: "demo", genre: "Хоррор · Экшен", description: "Попробуйте демоверсию хоррора с экшен-элементами." },
+
+  // Additional released Steam demos sourced from SteamDB app records.
+  { appId: 5266280, name: "SND Demo", kind: "demo", genre: "Инди · Приключение", description: "Попробуйте демоверсию независимой игры." },
+  { appId: 5581970, name: "Single File Demo", kind: "demo", genre: "Экшен · Казуальная", description: "Пройдите короткую демоверсию с необычной механикой." },
+  { appId: 5348110, name: "Unlisted Demo", kind: "demo", genre: "Экшен · Приключение", description: "Попробуйте демоверсию приключенческого экшена." },
+  { appId: 5446720, name: "STATIC Demo", kind: "demo", genre: "Хоррор · Приключение", description: "Исследуйте тревожную атмосферу в демоверсии." },
+  { appId: 5518360, name: "Update_Pending Demo", kind: "demo", genre: "Экшен · Инди", description: "Попробуйте независимую демоверсию." },
+  { appId: 5336690, name: "Deathand Demo", kind: "demo", genre: "RPG · Стратегия", description: "Попробуйте демоверсию ролевой стратегии." },
+  { appId: 5516710, name: "CUBEE & the Lost Worlds Demo", kind: "demo", genre: "Головоломка · Стратегия", description: "Решайте головоломки и исследуйте потерянные миры." },
+  { appId: 5586810, name: "Impenetrable Demo", kind: "demo", genre: "Инди · Симулятор", description: "Проверьте свои навыки в демоверсии." },
+  { appId: 5576640, name: "Do I Feel? Demo", kind: "demo", genre: "Экшен · Приключение", description: "Пройдите первые главы космического приключения." },
 ];
