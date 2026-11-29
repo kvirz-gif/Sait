@@ -1,11 +1,11 @@
 import { readFile } from "node:fs/promises";
 
-const source = await readFile(new URL("../src/games.ts", import.meta.url), "utf8");
-const candidates = [...source.matchAll(/appId:\s*(\d+),\s*name:\s*"([^"]+)",\s*kind:\s*"(demo|free)"/g)]
-  .map(([, appId, name, kind]) => ({ appId: Number(appId), name, kind }));
+const sources = await Promise.all(["../src/games.ts", "../src/coop-demos.ts", "../src/coop-games.ts"].map(path => readFile(new URL(path, import.meta.url), "utf8")));
+const candidates = sources.flatMap(source => [...source.matchAll(/appId:\s*(\d+),\s*name:\s*"([^"]+)",\s*kind:\s*"(demo|free|paid)"/g)]
+  .map(([, appId, name, kind]) => ({ appId: Number(appId), name, kind })));
 
 if (!candidates.length) {
-  console.error("No Steam game candidates found in src/games.ts");
+  console.error("No Steam game candidates found in the catalogue");
   process.exit(1);
 }
 const duplicateIds = candidates.map(game => game.appId).filter((id, index, all) => all.indexOf(id) !== index);
