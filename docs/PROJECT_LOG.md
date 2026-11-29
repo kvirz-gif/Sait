@@ -82,3 +82,7 @@
 - GitHub Actions не может создать Pages site автоматически: GitHub отклоняет запрос создания с `Resource not accessible by integration`.
 - Workflow использует стандартную публикацию через `actions/configure-pages` и `actions/deploy-pages`; для продолжения владелец должен один раз включить Pages в Settings → Pages → Build and deployment → Source: GitHub Actions.
 - После включения следующий push автоматически запустит публикацию; публичный URL будет считаться готовым только после успешного deployment и проверки страницы.
+
+## 2026-11-30 — Повторный запуск публикации
+- Владелец сообщил, что выбрал GitHub Actions в настройках GitHub Pages.
+- Предыдущий deploy завершился до изменения настройки; добавлена запись, чтобы запустить новый deploy и проверить фактическую публикацию.
