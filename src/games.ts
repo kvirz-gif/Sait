@@ -188,4 +188,9 @@ export const seedGames: Game[] = [
   { appId: 5516710, name: "CUBEE & the Lost Worlds Demo", kind: "demo", genre: "Головоломка · Стратегия", description: "Решайте головоломки и исследуйте потерянные миры." },
   { appId: 5586810, name: "Impenetrable Demo", kind: "demo", genre: "Инди · Симулятор", description: "Проверьте свои навыки в демоверсии." },
   { appId: 5576640, name: "Do I Feel? Demo", kind: "demo", genre: "Экшен · Приключение", description: "Пройдите первые главы космического приключения." },
+
+  // More Steam demo entries with released Demo app IDs.
+  { appId: 5241740, name: "Sunborn Demo", kind: "demo", genre: "Симулятор · Приключение", description: "Исследуйте необычный мир в демоверсии приключения." },
+  { appId: 5027730, name: "What Was That?! Demo", kind: "demo", genre: "Инди · RPG", description: "Исследуйте загадочную историю в демоверсии." },
+  { appId: 5530710, name: "Desecrated Demo", kind: "demo", genre: "Экшен · Хоррор", description: "Сразитесь с опасностями в демоверсии хоррора." },
 ];
