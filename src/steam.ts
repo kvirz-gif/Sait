@@ -19,8 +19,15 @@ type SteamAppDetails = {
 };
 
 export type SteamDetails = NonNullable<SteamAppDetails["data"]>;
+export type SteamReviewSummary = {
+  total_positive: number;
+  total_negative: number;
+  total_reviews: number;
+  review_score_desc: string;
+};
 
 const detailsCache = new Map<number, Promise<SteamDetails | null>>();
+const reviewsCache = new Map<number, Promise<SteamReviewSummary | null>>();
 
 export function getSteamDetails(appId: number): Promise<SteamDetails | null> {
   const cached = detailsCache.get(appId);
@@ -35,6 +42,20 @@ export function getSteamDetails(appId: number): Promise<SteamDetails | null> {
     })
     .catch(() => null);
   detailsCache.set(appId, request);
+  return request;
+}
+
+export function getSteamReviews(appId: number): Promise<SteamReviewSummary | null> {
+  const cached = reviewsCache.get(appId);
+  if (cached) return cached;
+  const request = fetch(`https://store.steampowered.com/appreviews/${appId}?json=1&language=all&purchase_type=all`)
+    .then(async response => {
+      if (!response.ok) throw new Error(`Steam reviews HTTP ${response.status}`);
+      const json = await response.json() as { success?: number; query_summary?: SteamReviewSummary };
+      return json.success === 1 && json.query_summary ? json.query_summary : null;
+    })
+    .catch(() => null);
+  reviewsCache.set(appId, request);
   return request;
 }
 

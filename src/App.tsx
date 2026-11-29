@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { seedGames, type Game } from "./games";
-import { getSteamDetails, loadVerifiedSeeds, steamImageUrl, steamStoreUrl, type SteamDetails } from "./steam";
+import { getSteamDetails, getSteamReviews, loadVerifiedSeeds, steamImageUrl, steamStoreUrl, type SteamDetails, type SteamReviewSummary } from "./steam";
 
 type Filter = "all" | "demo" | "free";
 
@@ -11,7 +11,7 @@ export default function App() {
   const [filter, setFilter] = useState<Filter>("all");
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
-  const [detailsLoading, setDetailsLoading] = useState(false);
+  const [detailsLoading, setDetailsLoading] = useState(false);\n  const [reviews, setReviews] = useState<SteamReviewSummary | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -22,7 +22,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (selected === null) { setDetails(null); return; }
+    if (selected === null) { setDetails(null); setReviews(null); return; }
     let active = true;
     setDetailsLoading(true);
     getSteamDetails(selected).then(data => {
@@ -62,7 +62,7 @@ export default function App() {
               <div className="detail-stats">
                 <div><small>ТИП</small><strong>Демо-версия</strong></div>
                 <div><small>ЖАНР</small><strong>{details?.genres?.[0]?.description || activeGame.genre}</strong></div>
-                <div><small>ОТЗЫВЫ</small><strong>{details?.recommendations?.total?.toLocaleString("ru-RU") || "—"}</strong></div>
+                <div><small>РЕЙТИНГ STEAM</small><strong>{reviews?.total_reviews ? `${Math.round(reviews.total_positive / reviews.total_reviews * 100)}% положительных` : "Пока нет данных"}</strong></div><div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
               </div>
               <a className="steam-button" href={steamStoreUrl(activeGame.appId)} target="_blank" rel="noreferrer">Открыть в Steam ↗</a>
             </div>
