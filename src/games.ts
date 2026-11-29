@@ -168,4 +168,13 @@ export const seedGames: Game[] = [
   { appId: 5081050, name: "Project 9 Demo", kind: "demo", genre: "Спортивная · Roguelike", description: "Попробуйте необычное сочетание бильярда и roguelike." },
   { appId: 5225880, name: "Found Demo", kind: "demo", genre: "Приключение · Хоррор", description: "Исследуйте странное место и ищите ответы." },
   { appId: 5295680, name: "Exista! Demo", kind: "demo", genre: "Приключение", description: "Откройте демоверсию атмосферного приключения." },
+
+  // Additional released Steam demos confirmed in SteamDB app records.
+  { appId: 5087500, name: "Partial Demo", kind: "demo", genre: "Экшен · Приключение", description: "Сразитесь с противниками в демоверсии экшен-приключения." },
+  { appId: 5162220, name: "IN Demo", kind: "demo", genre: "Приключение · Инди", description: "Попробуйте демоверсию атмосферного приключения." },
+  { appId: 5076810, name: "Req/s Demo", kind: "demo", genre: "Симулятор · Стратегия", description: "Управляйте процессами и ресурсами в демоверсии." },
+  { appId: 5192040, name: "Hardground Demo", kind: "demo", genre: "Симулятор · Ферма", description: "Развивайте ферму, выращивайте урожай и исследуйте окрестности." },
+  { appId: 5431140, name: "DATA Demo", kind: "demo", genre: "Экшен · Приключение", description: "Пройдите демоверсию приключенческого экшена." },
+  { appId: 5011570, name: "Entered Demo", kind: "demo", genre: "Хоррор · Визуальная новелла", description: "Исследуйте тревожную историю в ретро-хоррор демоверсии." },
+  { appId: 4480000, name: "Last Breath Demo", kind: "demo", genre: "Хоррор · Экшен", description: "Попробуйте демоверсию хоррора с экшен-элементами." },
 ];
