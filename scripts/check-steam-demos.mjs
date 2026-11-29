@@ -1,11 +1,16 @@
 import { readFile } from "node:fs/promises";
 
 const source = await readFile(new URL("../src/games.ts", import.meta.url), "utf8");
-const candidates = [...source.matchAll(/appId:\s*(\d+),\s*name:\s*"([^"]+)"/g)]
-  .map(([, appId, name]) => ({ appId: Number(appId), name }));
+const candidates = [...source.matchAll(/appId:\s*(\d+),\s*name:\s*"([^"]+)",\s*kind:\s*"(demo|free)"/g)]
+  .map(([, appId, name, kind]) => ({ appId: Number(appId), name, kind }));
 
 if (!candidates.length) {
-  console.error("No Steam demo candidates found in src/games.ts");
+  console.error("No Steam game candidates found in src/games.ts");
+  process.exit(1);
+}
+const duplicateIds = candidates.map(game => game.appId).filter((id, index, all) => all.indexOf(id) !== index);
+if (duplicateIds.length) {
+  console.error(`Duplicate Steam App IDs: ${[...new Set(duplicateIds)].join(", ")}`);
   process.exit(1);
 }
 
@@ -22,8 +27,10 @@ async function verify(candidate) {
       const payload = await response.json();
       const entry = payload[String(candidate.appId)];
       const data = entry?.success ? entry.data : null;
-      if (!data || data.type !== "demo" || data.release_date?.coming_soon === true) return null;
-      return { appId: candidate.appId, name: data.name || candidate.name };
+      if (!data || data.release_date?.coming_soon === true) return null;
+      if (candidate.kind === "demo" && data.type !== "demo") return null;
+      if (candidate.kind === "free" && (data.type !== "game" || data.is_free !== true)) return null;
+      return { appId: candidate.appId, name: data.name || candidate.name, kind: candidate.kind };
     } catch {
       await new Promise(resolve => setTimeout(resolve, 800 * (attempt + 1)));
     }
@@ -38,9 +45,14 @@ for (let offset = 0; offset < candidates.length; offset += 5) {
   if (offset + 5 < candidates.length) await new Promise(resolve => setTimeout(resolve, 350));
 }
 
-console.log(`Steam-confirmed released demos: ${verified.length}/${candidates.length}`);
-for (const game of verified) console.log(`PASS ${game.appId} ${game.name}`);
-if (verified.length < 30) {
-  console.error(`Catalogue target not met: need 30, verified ${verified.length}.`);
+const verifiedDemos = verified.filter(game => game.kind === "demo");
+const verifiedFree = verified.filter(game => game.kind === "free");
+console.log(`Steam-confirmed released demos: ${verifiedDemos.length}/${candidates.filter(game => game.kind === "demo").length}`);
+for (const game of verifiedDemos) console.log(`PASS DEMO ${game.appId} ${game.name}`);
+console.log(`Steam-confirmed free-to-play games: ${verifiedFree.length}/${candidates.filter(game => game.kind === "free").length}`);
+for (const game of verifiedFree) console.log(`PASS FREE ${game.appId} ${game.name}`);
+
+if (verifiedDemos.length < 30 || verifiedFree.length < 30) {
+  console.error(`Catalogue target not met: need at least 30 demos and 30 free games; got ${verifiedDemos.length} demos and ${verifiedFree.length} free games.`);
   process.exit(1);
 }
