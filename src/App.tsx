@@ -10,7 +10,7 @@ import {
   type SteamReviewSummary,
 } from "./steam";
 
-type Filter = "all" | "free" | "demo";
+type Filter = "all" | "free" | "demo" | "coop";
 
 export default function App() {
   const [games, setGames] = useState<Game[]>([]);
@@ -37,37 +37,36 @@ export default function App() {
   }
 
   function toggleMusic() {
-    if (musicOn) {
-      stopMusic();
-      return;
-    }
-    const AudioContextConstructor = window.AudioContext;
-    if (!AudioContextConstructor) return;
-    const context = new AudioContextConstructor();
-    audioRef.current = context;
-    const notes = [261.63, 329.63, 392, 329.63, 293.66, 349.23, 440, 349.23];
-    let noteIndex = 0;
-    const playNote = () => {
-      if (context.state === "closed") return;
-      const oscillator = context.createOscillator();
-      const envelope = context.createGain();
-      const now = context.currentTime;
-      oscillator.type = "sine";
-      oscillator.frequency.value = notes[noteIndex % notes.length];
-      oscillator.detune.value = noteIndex % 2 === 0 ? -3 : 3;
-      envelope.gain.setValueAtTime(0.0001, now);
-      envelope.gain.exponentialRampToValueAtTime(0.012, now + 0.45);
-      envelope.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
-      oscillator.connect(envelope);
-      envelope.connect(context.destination);
-      oscillator.start(now);
-      oscillator.stop(now + 2.5);
-      noteIndex += 1;
+    if (musicOn) { stopMusic(); return; }
+    const AudioContextConstructor=window.AudioContext; if(!AudioContextConstructor) return;
+    const context=new AudioContextConstructor(); audioRef.current=context;
+    const master=context.createGain(), limiter=context.createDynamicsCompressor();
+    master.gain.value=0.62; limiter.threshold.value=-18; limiter.knee.value=18; limiter.ratio.value=4;
+    master.connect(limiter); limiter.connect(context.destination);
+    const chords=[[130.81,164.81,196],[110,130.81,164.81],[87.31,110,130.81],[98,123.47,146.83]];
+    const bassNotes=[65.41,55,43.65,49], melody=[261.63,329.63,392,329.63,293.66,349.23,392,349.23];
+    let step=0;
+    const tone=(frequency:number,duration:number,volume:number,type:OscillatorType,cutoff:number)=>{
+      const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain(),filter=context.createBiquadFilter();
+      osc.type=type; osc.frequency.setValueAtTime(frequency,now); filter.type="lowpass"; filter.frequency.value=cutoff;
+      gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(volume,now+0.025); gain.gain.exponentialRampToValueAtTime(0.0001,now+duration);
+      osc.connect(filter); filter.connect(gain); gain.connect(master); osc.start(now); osc.stop(now+duration+0.03);
     };
-    void context.resume();
-    playNote();
-    musicTimerRef.current = window.setInterval(playNote, 1900);
-    setMusicOn(true);
+    const kick=()=>{
+      const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain();
+      osc.type="sine"; osc.frequency.setValueAtTime(105,now); osc.frequency.exponentialRampToValueAtTime(43,now+0.16);
+      gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(0.24,now+0.008); gain.gain.exponentialRampToValueAtTime(0.0001,now+0.25);
+      osc.connect(gain); gain.connect(master); osc.start(now); osc.stop(now+0.27);
+    };
+    const playStep=()=>{
+      if(context.state==="closed") return;
+      const beat=Math.floor(step/4)%4,bar=Math.floor(step/16)%chords.length;
+      if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,3.4,0.009-index*0.001,"sine",900));
+      if(step%4===0){if(beat===0||beat===2)kick();tone(bassNotes[bar],0.42,0.075,"triangle",180);}
+      if(step%8===4)tone(melody[(step/2)%melody.length],0.75,0.012,"sine",1400);
+      step+=1;
+    };
+    void context.resume(); playStep(); musicTimerRef.current=window.setInterval(playStep,250); setMusicOn(true);
   }
 
   useEffect(() => {
@@ -119,7 +118,7 @@ export default function App() {
   const visibleGames = useMemo(() => games.filter(game => {
     const query = search.trim().toLocaleLowerCase("ru");
     const matchesText = !query || game.name.toLocaleLowerCase("ru").includes(query) || game.genre.toLocaleLowerCase("ru").includes(query);
-    const matchesFilter = filter === "all" || game.kind === filter;
+    const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true || /кооператив|co-op|multiplayer/i.test(game.genre) : game.kind === filter);
     return matchesText && matchesFilter;
   }), [games, search, filter]);
 
@@ -184,7 +183,7 @@ export default function App() {
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
               <div className="filters" aria-label="Фильтр игр">
-                {(["all", "free", "demo"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? "Все игры" : value === "free" ? "Бесплатные" : "Демоверсии"}</button>)}
+                {(["all", "free", "demo", "coop"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? "Все игры" : value === "free" ? "Бесплатные" : value === "demo" ? "Демоверсии" : "Кооператив"}</button>)}
               </div>
             </div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
