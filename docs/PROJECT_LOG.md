@@ -11,7 +11,7 @@
 
 ## 2026-11-30 — Решение: новая разработка напрямую через GitHub
 - Отказ от Lovable по прямому указанию пользователя.
-- Репозиторий: https://github.com/svyat3957-gif/Sait
+- Репозиторий: https://github.com/kvirz-gif/Sait
 - Ветка: main.
 - Приложение создаётся с нуля на React + TypeScript + Vite.
 - Внешние платные конструкторы и платные зависимости не используются.
@@ -65,5 +65,14 @@
 - GitHub Actions успешно выполнил typecheck и production build.
 - Отдельная проверка Steam Store App Details API подтвердила 34 доступные выпущенные демоверсии из 39 кандидатов (тип `demo`, без `coming_soon`).
 - Порог проекта — минимум 30 — достигнут с запасом в 4 игры.
-- Проверка выполнена в GitHub Actions на коммите `96be08536c15ade64494ae94a4cc18edd45a7da3`; журнал запуска: https://github.com/svyat3957-gif/Sait/actions/runs/46304790015
+- Проверка выполнена в GitHub Actions на коммите `96be08536c15ade64494ae94a4cc18edd45a7da3`; журнал запуска: https://github.com/kvirz-gif/Sait/actions/runs/46304790015
 - Публичный хостинг пока не настроен: репозиторий остаётся приватным.
+
+
+## 2026-11-30 — Подготовка GitHub Pages под аккаунт kvirz-gif
+- Подтверждён новый владелец репозитория: `kvirz-gif`; репозиторий `kvirz-gif/Sait` доступен и права администратора подтверждены.
+- Настроен Vite base path `/Sait/` для корректной работы на GitHub Pages.
+- Добавлен workflow `.github/workflows/deploy-pages.yml`: установка зависимостей, typecheck, production build, загрузка артефакта и публикация GitHub Pages.
+- Обновлены README и адреса проекта под `https://kvirz-gif.github.io/Sait/`.
+- Репозиторий на момент записи остаётся приватным. В доступных GitHub-действиях нет операции изменения видимости репозитория и настройки Pages; для бесплатной публикации владелец должен переключить репозиторий в Public и выбрать Settings → Pages → Source: GitHub Actions.
+- Публичный URL пока не подтверждён как опубликованный; считать публикацию завершённой можно только после успешного deployment workflow.
