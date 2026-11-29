@@ -17,7 +17,14 @@ npm run dev
 ```bash
 npm run typecheck
 npm run build
+npm run verify:steam
 ```
 
-## Статус
-В каталоге 34 подтверждённые выпущенные демоверсии Steam (проверка GitHub Actions от 30.11.2026). GitHub Actions проверяет тип приложения и дату выхода через Steam Store API, а также выполняет TypeScript-проверку и production build. Репозиторий пока приватный; публичный хостинг ещё не подключён.
+## Публикация
+Настроен GitHub Actions workflow для автоматической сборки и публикации в GitHub Pages.
+Адрес после включения Pages: https://kvirz-gif.github.io/Sait/
+
+Для бесплатной публикации репозиторий должен быть публичным (или нужен платный тариф GitHub для Pages из приватного репозитория). После изменения видимости проверьте Settings → Pages: Source должен быть GitHub Actions.
+
+## Статус каталога
+Последняя проверка Steam Store API подтвердила 34 выпущенные демоверсии из 39 кандидатов. GitHub Actions дополнительно выполняет TypeScript-проверку и production build.
