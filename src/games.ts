@@ -49,7 +49,7 @@ export const seedGames: Game[] = [
   { appId: 5324260, name: "unknown.exe Demo", kind: "demo", genre: "Инди · Симулятор", description: "Исследуйте необычную инди-демоверсию." },
   { appId: 5153260, name: "Pending Review Demo", kind: "demo", genre: "Инди · Симулятор", description: "Попробуйте демоверсию независимого проекта." },
   { appId: 5562900, name: "Uncatalogued Demo", kind: "demo", genre: "Приключение", description: "Исследуйте новую демоверсию приключения." },
-  { appId: 5240040, name: "A Game About Media & Warfare Demo", kind: "demo", genre: "Экшен · Приключение", description: "Попробуйте демоверсию игры о медиа и военных конфликтах." }
+  { appId: 5240040, name: "A Game About Media & Warfare Demo", kind: "demo", genre: "Экшен · Приключение", description: "Попробуйте демоверсию игры о медиа и военных конфликтах." },
 
   // 30 full free-to-play Steam games; runtime and CI both verify type=game and is_free=true.
   { appId: 730, name: "Counter-Strike 2", kind: "free", genre: "Тактический шутер", description: "Соревновательный командный шутер." },
