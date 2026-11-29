@@ -2,14 +2,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { seedGames, type Game } from "./games";
 import { coopDemoGames } from "./coop-demos";
 
-import { coopGames } from "./coop-games";
-
-const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames, ...coopGames];
+const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames];
 import {
   getSteamDetails,
   getSteamReviews,
   loadVerifiedSeeds,
   steamImageUrl,
+  steamImageCandidates,
   steamStoreUrl,
   type SteamDetails,
   type SteamReviewSummary,
@@ -123,7 +122,7 @@ export default function App() {
   const visibleGames = useMemo(() => games.filter(game => {
     const query = search.trim().toLocaleLowerCase("ru");
     const matchesText = !query || game.name.toLocaleLowerCase("ru").includes(query) || game.genre.toLocaleLowerCase("ru").includes(query);
-    const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true || /кооператив|co-op|multiplayer/i.test(game.genre) : game.kind === filter);
+    const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true && game.kind !== "paid" : game.kind === filter);
     return matchesText && matchesFilter;
   }), [games, search, filter]);
 
@@ -148,7 +147,7 @@ export default function App() {
         <section className="detail-view">
           <button className="back-button" onClick={() => setSelected(null)}>← Назад к каталогу</button>
           <div className="detail-card">
-            <img className="detail-cover" src={details?.header_image || steamImageUrl(activeGame.appId)} alt="" />
+            <img className="detail-cover" src={details?.header_image || steamImageUrl(activeGame.appId)} alt="" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(activeGame.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} />
             <div className="detail-copy">
               <span className="eyebrow">{activeGame.kind === "demo" ? "STEAM DEMO" : activeGame.kind === "free" ? "STEAM FREE TO PLAY" : "STEAM GAME"} · APP ID {activeGame.appId}</span>
               <h1>{details?.name || activeGame.name}</h1>
@@ -194,8 +193,8 @@ export default function App() {
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
-                  <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
-                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "ДЕМО-ВЕРСИЯ" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "КООПЕРАТИВ"} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
+                  <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(game.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
+                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "БЕСПЛАТНОЕ ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ПЛАТНАЯ ИГРА"} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
                 </button>)}
               </div>
             ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : "Steam временно не подтвердил игры. Обнови страницу позже."}</div>}
