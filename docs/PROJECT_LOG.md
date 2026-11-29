@@ -76,3 +76,9 @@
 - Обновлены README и адреса проекта под `https://kvirz-gif.github.io/Sait/`.
 - Репозиторий на момент записи остаётся приватным. В доступных GitHub-действиях нет операции изменения видимости репозитория и настройки Pages; для бесплатной публикации владелец должен переключить репозиторий в Public и выбрать Settings → Pages → Source: GitHub Actions.
 - Публичный URL пока не подтверждён как опубликованный; считать публикацию завершённой можно только после успешного deployment workflow.
+
+## 2026-11-30 — Проверка настройки GitHub Pages
+- Typecheck и production build проходят успешно.
+- GitHub Actions не может создать Pages site автоматически: GitHub отклоняет запрос создания с `Resource not accessible by integration`.
+- Workflow использует стандартную публикацию через `actions/configure-pages` и `actions/deploy-pages`; для продолжения владелец должен один раз включить Pages в Settings → Pages → Build and deployment → Source: GitHub Actions.
+- После включения следующий push автоматически запустит публикацию; публичный URL будет считаться готовым только после успешного deployment и проверки страницы.
