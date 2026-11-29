@@ -6,3 +6,5 @@
 
 .filters{flex-wrap:wrap}.filter{min-height:40px}.music-toggle[aria-pressed=true]{box-shadow:0 0 18px #c7f36b18}
 @media(max-width:520px){.filters{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filter{min-height:38px}}
+
+.game-image-wrap.image-failed{background:radial-gradient(ellipse at 50% 35%,#354454,#1a222d 70%);display:grid;place-items:center}.game-image-wrap.image-failed::after{content:"FREEPLAY RADAR";font:500 12px 'DM Mono',monospace;letter-spacing:2px;color:#c7f36b}.detail-card.image-failed{background:linear-gradient(135deg,#263442,#171e28);min-height:180px;position:relative}.detail-card.image-failed::before{content:"STEAM GAME";display:block;padding:36px 30px 0;color:#c7f36b;font:12px 'DM Mono',monospace;letter-spacing:2px}
