@@ -193,4 +193,9 @@ export const seedGames: Game[] = [
   { appId: 386360, name: "SMITE", kind: "free", genre: "MOBA · Командный экшен", description: "Сражайтесь на арене за мифологических персонажей." },
   { appId: 363970, name: "Clicker Heroes", kind: "free", genre: "Idle · RPG", description: "Развивайте героев и побеждайте монстров." },
   { appId: 329110, name: "Gems of War", kind: "free", genre: "Головоломка · RPG", description: "Собирайте отряд и сражайтесь в головоломках." },
+
+  // Additional released Steam demos.
+  { appId: 5363930, name: "Loadpath Demo", kind: "demo", genre: "Экшен · Инди", description: "Попробуйте демоверсию приключения с элементами симуляции." },
+  { appId: 5271120, name: "Tandem Together Demo", kind: "demo", genre: "Кооператив · Головоломка", description: "Доставляйте груз на тандеме в кооперативе для двух игроков.", coop: true },
+  { appId: 5459130, name: "The Factory Must Fall Demo", kind: "demo", genre: "Стратегия · Симулятор", description: "Постройте фабрику и испытайте её в автобаттлере." },
 ];
