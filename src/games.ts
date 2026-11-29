@@ -82,4 +82,13 @@ export const seedGames: Game[] = [
   { appId: 223750, name: "DCS World", kind: "free", genre: "Авиасимулятор · Кооператив", description: "Управляйте военной авиацией и выполняйте задания вместе.", coop: true },
   { appId: 212500, name: "The Lord of the Rings Online", kind: "free", genre: "MMORPG · Кооператив", description: "Исследуйте Средиземье и отправляйтесь в приключения с друзьями.", coop: true },
   { appId: 206480, name: "Dungeons & Dragons Online", kind: "free", genre: "MMORPG · Кооператив", description: "Проходите подземелья и сражайтесь в группе.", coop: true },
+
+  // Additional recently listed Steam demo apps; validated by Steam appdetails in CI.
+  { appId: 5214090, name: "Grr Grr Gnomes Demo", kind: "demo", genre: "Приключение · Кооператив", description: "Управляйте маленькими гномами и исследуйте океан вместе с друзьями.", coop: true },
+  { appId: 5471710, name: "Dirt Town Demo", kind: "demo", genre: "Физическая песочница", description: "Стройте дороги, перемещайте камни и экспериментируйте с физикой." },
+  { appId: 5541510, name: "No Asteroids Demo", kind: "demo", genre: "Инди · Симулятор", description: "Попробуйте демоверсию необычной космической игры." },
+  { appId: 5208630, name: "Fart Together Demo", kind: "demo", genre: "Кооператив · Комедия", description: "Играйте с друзьями в комедийной кооперативной демоверсии.", coop: true },
+  { appId: 5363350, name: "Mortuus Demo", kind: "demo", genre: "Хоррор · Приключение", description: "Исследуйте мрачный мир в демоверсии хоррора." },
+  { appId: 5166840, name: "Character House - Desktop Companion Demo", kind: "demo", genre: "Симулятор · Казуальная", description: "Попробуйте демоверсию настольного компаньона." },
+  { appId: 4264980, name: "Quack Hunters Demo", kind: "demo", genre: "Экшен · Кооператив", description: "Охотьтесь на уток в кооперативной демоверсии.", coop: true },
 ];
