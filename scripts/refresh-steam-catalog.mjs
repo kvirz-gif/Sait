@@ -146,9 +146,12 @@ const demos = result.filter(game => game.kind === "demo").length;
 const free = result.filter(game => game.kind === "free").length;
 const coop = result.filter(game => game.coop).length;
 console.log("FINAL CATALOGUE:", result.length, "total;", demos, "demos;", free, "free;", coop, "co-op");
-if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND) {
-  console.warn("Steam search did not return enough verifiable entries; keeping the last working snapshot.");
+if (result.length <= existing.length) {
+  console.warn("No new verified games found; keeping the last working snapshot.");
   process.exit(0);
+}
+if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND) {
+  console.warn("Partial verified catalogue saved; next deployment will continue filling the missing category.");
 }
 const output = "import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = " + JSON.stringify(result, null, 2) + ";\n";
 await writeFile(snapshotPath, output, "utf8");
