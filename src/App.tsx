@@ -144,7 +144,7 @@ export default function App() {
               <p>{detailsLoading ? "Загружаем информацию из Steam…" : details?.short_description || activeGame.description}</p>
               {details?.developers?.length ? <p className="muted">Разработчик: {details.developers.join(", ")}</p> : null}
               <div className="detail-stats">
-                <div><small>ТИП</small><strong>{activeGame.kind === "demo" ? "Демо-версия" : activeGame.kind === "free" ? "Бесплатная игра" : "Кооперативная игра"}</strong></div>
+                <div><small>ТИП</small><strong>{activeGame.coop ? `Кооп · ${activeGame.kind === "demo" ? "Демо" : "Бесплатная игра"}` : activeGame.kind === "demo" ? "Демо-версия" : activeGame.kind === "free" ? "Бесплатная игра" : "Игра"}</strong></div>
                 <div><small>ЖАНР</small><strong>{details?.genres?.[0]?.description || activeGame.genre}</strong></div>
                 <div><small>РЕЙТИНГ STEAM</small><strong>{reviews?.total_reviews ? `${Math.round(reviews.total_positive / reviews.total_reviews * 100)}% положительных` : "Пока нет данных"}</strong></div>
                 <div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
@@ -184,7 +184,7 @@ export default function App() {
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
                   <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(game.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
-                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "БЕСПЛАТНОЕ ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ИГРА"} {game.coop ? <em> · CO-OP</em> : null} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
+                  <div className="game-info"><div className="game-kind"><strong>{game.coop ? "КООП" : game.kind === "demo" ? "ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ИГРА"}</strong>{game.coop ? <em>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}</em> : null}<span>STEAM</span></div><h3>{game.name}</h3><p className="game-subgenres">{game.genre}</p></div>
                 </button>)}
               </div>
             ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : "Steam временно не подтвердил игры. Обнови страницу позже."}</div>}
