@@ -159,7 +159,7 @@ export default function App() {
             <div className="hero-content">
               <div className="eyebrow"><span className="pulse" /> НОВОГОДНИЙ ИГРОВОЙ ВАЙБ</div>
               <h1>Зима. Игры.<br /><span>Бесплатно.</span></h1>
-              <p>500 игр Steam в трёх подборках: демоверсии, бесплатные игры и кооператив. Включай зимний бит и выбирай, во что играть.</p>
+              <p>{games.length >= 500 ? "500 проверенных игр Steam: демоверсии, бесплатные игры и кооператив." : `${games.length} проверенных игр уже в каталоге. Подборки демоверсий, бесплатных игр и кооператива расширяются автоматически.`} Включай зимний бит и выбирай, во что играть.</p>
               <div className="hero-meta"><span>500 ИГР</span><b>✳</b><span>ДЕМО + FREE</span><b>✳</b><span>CO-OP</span><b>✳</b><span>ЗИМНИЙ БИТ</span></div>
             </div>
             <div className="hero-art" aria-hidden="true">
@@ -177,7 +177,7 @@ export default function App() {
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
               <div className="filters" aria-label="Фильтр игр">
-                {(["all", "free", "demo", "coop"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? "Все игры" : value === "free" ? "Бесплатные" : value === "demo" ? "Демоверсии" : "Кооператив"}</button>)}
+                {(["all", "free", "demo", "coop"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? `Все (${games.length})` : value === "free" ? `Бесплатные (${games.filter(game => game.kind === "free").length})` : value === "demo" ? `Демо (${games.filter(game => game.kind === "demo").length})` : `Кооп (${games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length})`}</button>)}
               </div>
             </div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
