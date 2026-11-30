@@ -304,4 +304,16 @@ export const seedGames: Game[] = [
   { appId: 1289310, name: "Helltaker", kind: "free", genre: "Головоломка · Приключение", description: "Решайте головоломки и собирайте команду демониц." },
   { appId: 312990, name: "The Expendabros", kind: "free", genre: "Экшен · Платформер", description: "Пройдите взрывной пиксельный боевик." },
   { appId: 698780, name: "Doki Doki Literature Club!", kind: "free", genre: "Визуальная новелла · Психологический хоррор", description: "Познакомьтесь с необычным клубом литературы." },
+
+  // Новые подтверждённые бесплатные релизы Steam — ноябрь 2026.
+  { appId: 3058500, name: "Cucumber", kind: "free", genre: "Симулятор · Казуальная", description: "Собирайте коллекцию огурцов, открывайте рецепты и украшения." },
+  { appId: 4789870, name: "Muv-Luv Girls Garden", kind: "free", genre: "RPG · Экшен", description: "Командуйте пилотами боевых мехов в бесплатной RPG." },
+  { appId: 5366290, name: "ARES: THE IRON VANGUARD", kind: "free", genre: "Экшен · MMORPG · Кооператив", description: "Сражайтесь с масштабными противниками в научно-фантастической RPG.", coop: true },
+  // Новые бесплатные демоверсии Steam; кооператив отмечен только там, где заявлен Steam.
+  { appId: 5569450, name: "Cozy Campfire Club Demo", kind: "demo", genre: "Казуальная · Кооператив", description: "Превращайтесь в милых зверьков и отдыхайте у костра с друзьями.", coop: true },
+  { appId: 5613620, name: "Blood Rails Demo", kind: "demo", genre: "Выживание · Зомби · Кооператив", description: "Бронируйте поезд, собирайте ресурсы и выживайте в пути командой.", coop: true },
+  { appId: 3891710, name: "Deadstick - Bush Pilot Simulator Demo", kind: "demo", genre: "Симулятор · Полёты", description: "Попробуйте бесплатную демоверсию симулятора полётов в дикой местности." },
+  { appId: 5606670, name: "OVERCHESS Demo", kind: "demo", genre: "Стратегия · Приключение", description: "Проверьте необычную шахматную стратегию в бесплатной демоверсии." },
+  { appId: 5472090, name: "SHRED A BILLION Demo", kind: "demo", genre: "Казуальная · Симулятор · Кооператив", description: "Собирайте деньги и прокачивайте инструменты в бесплатной демоверсии с кооперативом.", coop: true },
+
 ];
