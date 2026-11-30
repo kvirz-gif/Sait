@@ -150,6 +150,16 @@ export default function App() {
     startMusic();
   }
 
+  useEffect(() => { setUserReviews(readUserReviews()); }, []);
+
+  function saveReview(target: string, rating: number, name: string, textValue: string) {
+    const body = textValue.trim();
+    if (!body) return;
+    const next = [{ id: `${Date.now()}-${Math.random().toString(36).slice(2,8)}`, target, name: name.trim() || "Игрок", rating, text: body.slice(0, 1000), date: new Date().toISOString() }, ...userReviews].slice(0, 500);
+    setUserReviews(next);
+    try { window.localStorage.setItem(REVIEWS_KEY, JSON.stringify(next)); } catch { /* browser storage may be full */ }
+  }
+
   useEffect(() => {
     let active = true;
     const initialIds = new Set(verifiedGames.map(game => game.appId));
