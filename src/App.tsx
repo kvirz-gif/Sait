@@ -66,7 +66,7 @@ export default function App() {
     audioRef.current = context;
     const master = context.createGain();
     const limiter = context.createDynamicsCompressor();
-    master.gain.value = 0.36;
+    master.gain.value = 0.58;
     limiter.threshold.value = -22;
     limiter.knee.value = 22;
     limiter.ratio.value = 3;
