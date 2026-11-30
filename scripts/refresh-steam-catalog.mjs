@@ -58,6 +58,7 @@ function makeGame(id, data, kind) {
     kind,
     genre: data.genres?.[0]?.description || (kind === "demo" ? "Демоверсия" : "Бесплатная игра"),
     description: data.short_description || "Игра Steam.",
+    ...(data.header_image ? { headerImage: data.header_image } : {}),
     ...(isCoop(data) ? { coop: true } : { coop: false })
   };
 }
