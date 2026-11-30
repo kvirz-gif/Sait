@@ -32,3 +32,10 @@ body{background:radial-gradient(ellipse at 75% 8%,#263d32 0,transparent 38%),rad
 .hero{background:linear-gradient(110deg,#17292300,#7b34300d);border-color:#34443c}
 footer{border-color:#34443c}
 @media(prefers-reduced-motion:reduce){.snowfall,.snowfall:after{animation:none}}
+
+/* Category hierarchy: main category first, game type and genres in compact text */
+.game-kind{display:flex;align-items:center;gap:9px;letter-spacing:1px}
+.game-kind strong{font-size:10px;font-weight:800;color:#f2c96d}
+.game-kind em{font-style:normal;font-size:8px;color:#d8ded7;border:1px solid #526052;border-radius:3px;padding:3px 5px;letter-spacing:.8px}
+.game-kind span{margin-left:auto;font-size:8px}
+.game-info .game-subgenres{font-size:10px;line-height:1.5;color:#a5b2aa;margin-top:3px}
