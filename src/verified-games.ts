@@ -2660,5 +2660,1172 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A sci-fi management game where you build and optimize your computer's system from the ground up. Connect and configure interconnected nodes to efficiently download, process, and upload files. Manage your setup, solve system challenges, and become the ultimate system architect"
+  },
+  {
+    "appId": 4810610,
+    "name": "SpiritVale Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A class-based action MMO inspired by classic RPGs. Explore a fractured world of monsters and ruins, build your own playstyle, and fight alongside friends in real-time, cooperative combat."
+  },
+  {
+    "appId": 4421880,
+    "name": "Catechesis Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Begin the story of Catechesis: meet the main characters, explore the first dungeons, and face demons in an intense one-hour gameplay."
+  },
+  {
+    "appId": 4442640,
+    "name": "Rizz Dungeon: Skeleton Key to My Heart Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fighting is hard, right? Let your party do it for you! Romance Monster Girls and traverse the Dungeon! Hopefully they'll all get along... right?"
+  },
+  {
+    "appId": 4505330,
+    "name": "10hit Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "With the ability to hijack the minds of anyone who answers a phone call, &quot;0&quot; builds an army of remote controlled assassins to overthrow his twin brother, &quot;1&quot; as standing president."
+  },
+  {
+    "appId": 4893870,
+    "name": "The Serena Villa Files Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "'FMV Queen' Wang Han's First K-FMV! At your new job as a security guard in a women's only residence, feelings blossom between you and the charming residents, but strange events also haunt you from your first day. What mystery awaits you and the five ladies of Serena Villa?"
+  },
+  {
+    "appId": 5066740,
+    "name": "Ballistic.exe Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A smuggled segment of the despicably detailed shooting simulator wrapped in a declassified computer program. Three weapons, dozens of cartridges and attachments, and absolutely nothing supernatural."
+  },
+  {
+    "appId": 4920000,
+    "name": "Beastfolk Barber Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You're a barber in a city full of beastfolk. Chat with your customers, style their look, help them see something new in the mirror... and in themselves."
+  },
+  {
+    "appId": 4247830,
+    "name": "SPRAWL zero Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "SPRAWL zero is a fast-paced shooter inspired by the Golden Age of 2000s FPS. Survive a brutal cyberpunk city collapsing under military rule and cult fanaticism. Use your Gravity-Gloves, augments, and an arsenal of over 40 weapons to crush those who stand in your way."
+  },
+  {
+    "appId": 4320000,
+    "name": "Whisk Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Whisk is a two-player platformer about shared movement and communication. Coordinate jumps, climbs and throws with a partner to get every Dreamcat home.",
+    "coop": true
+  },
+  {
+    "appId": 4797010,
+    "name": "GrassChopper Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Swing your scythe, earn coins, and spend them on a variety of upgrades to cut deeper into the overgrowth. An incremental action game about pushing further than anyone has gone before"
+  },
+  {
+    "appId": 2179510,
+    "name": "Lost and Found Co. Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Lost and Found Co. is a hidden object adventure in a cozy and immersive world. Join a cast of quirky characters on their epic journey across countless magical locations. Find lost items, solve puzzles, and help a tiny dragon regain her power!"
+  },
+  {
+    "appId": 3227590,
+    "name": "乌合之众 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A narrative-driven game of suspense, crime, and dark humor. Amid exquisitely crafted art and a gripping story, the Wushan Great Buddha's demise unfolds."
+  },
+  {
+    "appId": 3240730,
+    "name": "MEAT-GRINDER Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Have a human MEATGRINDER with Obi the freelance hitman! Fulfill contracts all over the planet, open a beer, turn off your brain: it's time to kill and solve the financial problems of Obi and her peculiar family!"
+  },
+  {
+    "appId": 3271420,
+    "name": "Insider Trading Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Insider Trading is a roguelike deckbuilder where you bend the market to your will. Synergize perks, manipulate stock prices, and trade wisely or risk pricing yourself out."
+  },
+  {
+    "appId": 3101730,
+    "name": "Game Of Fate Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Immerse yourself in the first-person perspective, cross time and space, solve bizarre cases, save innocent victims, and catch a mysterious killer! You will solve murders, uphold justice, and also gain love. Are you ready? Play the &quot;Game of Fate&quot; that crosses time and space, life and death!"
+  },
+  {
+    "appId": 2981670,
+    "name": "The King is Watching Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The King is Watching is a roguelite kingdom builder.Rule by the power of your royal gaze! Decide between producing resources, training armies, or balancing both, while adapting to unique events every run"
+  },
+  {
+    "appId": 2711590,
+    "name": "Goodbye Seoul (Demo)",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Six months remain before an asteroid hits Earth. And a new leaf is about to turn. A narrative puzzle adventure unfolds in a bleak yet beautiful Seoul. Will you uncover the truth in time?"
+  },
+  {
+    "appId": 2741670,
+    "name": "MINDWAVE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "MAKE YOUR WAY TO THE TOP OF MINDSCAPE TOWER. DELVE INTO THE MINDS OF YOUR OPPONENTS IN THIS MICROGAME FRENZY. BE CONSUMED BY THE TRUTH THEY SPEAK TO YOU, IN THE CEREBRAL BATTLE OF SIGHT AND SOUND HIDDEN WITHIN EACH OF US."
+  },
+  {
+    "appId": 2875110,
+    "name": "Commander Quest Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Congratulations! You just found a 'one of a kind' roguelike that combines deck-building card game and auto battle strategy game! Consider unit counters, then create powerful synergy by breaking down the boundaries between the battlefield and cards, then lead your army to victory!"
+  },
+  {
+    "appId": 3472400,
+    "name": "PHASE ZERO Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A grotesque illness binds the town of Flint Peak. Several survivors try to escape with their lives as mysterious creatures roam the streets. Face horrific monsters, solve puzzles and uncover the truth in this classic survival horror. Can you escape the nightmare?"
+  },
+  {
+    "appId": 3166530,
+    "name": "Five Hearts Under One Roof Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Yuman’s, the player, once solitary home and routine are now invaded by five beautiful women! Each has her unique charm – the 'childhood friend of 20 years,' the 'first love and former idol,' the 'demanding boss,' the 'bold younger girl,' and the 'shy recluse.' Who will you choose?"
+  },
+  {
+    "appId": 3638700,
+    "name": "inKONBINI: Prologue Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Play inKONBINI: Prologue Demo! Step into Makoto’s shoes as she begins her work behind the counter at the Honki-Ponki konbini. Meet your first customer, ease into the quiet rhythm of the small-town store, and start to uncover the stories it holds."
+  },
+  {
+    "appId": 3653800,
+    "name": "Town to City Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build an idyllic 19th century Mediterranean town and help it flourish into a prosperous city. Freely place and customise each element to create the perfect home for your growing population in this cozy city builder from the creators of Station to Station."
+  },
+  {
+    "appId": 632810,
+    "name": "Soundpad Demo",
+    "kind": "demo",
+    "genre": "Audio Production",
+    "description": "Play sounds in voice chats in high digital quality. Add sounds or music to your microphone signal so others will hear it, too."
+  },
+  {
+    "appId": 3021340,
+    "name": "Little Big Adventure - Twinsen's Quest Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dive into the Little Big Adventure – Twinsen’s Quest remake with this first ever exclusive demo!"
+  },
+  {
+    "appId": 2941730,
+    "name": "Bloodthief Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Bloodthief is an ultra-fast melee dungeon-runner where you use momentum to parkour through hazardous dungeons and brutally slash through enemies. Speed-run through medieval dungeons and castles and learn what dark secrets lie beneath the surface."
+  },
+  {
+    "appId": 3112070,
+    "name": "Train Station Project Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Become a train station manager. Renovate and upgrade the station building. Expand available services, enhance your skills, and manage staff. Ensure visitor comfort to achieve success in Train Station Project Demo!"
+  },
+  {
+    "appId": 3609770,
+    "name": "Politics The Game Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Become a parliamentarian, create a powerful party, and lead it to victory in this humorous RPG. Manage your popularity and dignity, use unique powers, and navigate a storyline inspired by current events."
+  },
+  {
+    "appId": 3548820,
+    "name": "Hotel Galactic Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The Hotel Galactic Demo combines cozy management with a heartfelt story. Help Gustav and Maklo run the hotel amidst the lively chaos of nightly guest arrivals. Expand the building, craft furniture, and tend to your backyard farm while meeting travelers from all across the galaxy."
+  },
+  {
+    "appId": 3425900,
+    "name": "Love is All Around 2 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "烽火恋佳人，这一次，故事的格局不再局限于二人世界。乱世烽烟中，家国大义与赤诚纯爱如蛛网般缠绕，每一次选择都可能让历史的齿轮转向截然不同的轨道。我们埋下了数十条隐藏线索与叙事，真相或许残酷，但每一份“意难平”背后，都将是你亲手写下的、独一无二的史诗。"
+  },
+  {
+    "appId": 3490390,
+    "name": "Sandustry Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Explore and mine fully destructible worlds. Automate increasingly complex production chains. Delve deep to uncover an ancient civilization’s powerful secrets and learn to love the sand in this factory game where every pixel is a valuable resource."
+  },
+  {
+    "appId": 3500550,
+    "name": "Schrödinger’s Call Episode 1 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "THE CRITICALLY ACCLAIMED, IMMERSIVE VISUAL NOVEL of text, music, animation, and art. In a world between life and death after the moon falls, uncover the truth behind final calls from souls unable to accept their deaths—just 21 nanoseconds before humanity is lost."
+  },
+  {
+    "appId": 3676860,
+    "name": "After Inc: Revival Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Can you rebuild civilisation after a zombie apocalypse? From the creator of Plague Inc. comes a unique blend of strategic simulation, survival city builder and ‘mini 4X’. Build settlements, harvest resources and shape society as you lead Humanity out of the darkness."
+  },
+  {
+    "appId": 3682970,
+    "name": "HABROMANIA Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A dreamy Alice in Wonderland-inspired RPG that follows 19-year-old Alice as she tries to escape the surreal, cozy hellscape that is Wonderland—hopefully with her sanity intact."
+  },
+  {
+    "appId": 3876150,
+    "name": "The Secret of Weepstone Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "In a hand-drawn black and white dungeon crawler RPG inspired by classic D&amp;D of the 80’s - Roll Dice, Fight Monsters, Loot Dungeons, Embrace Death, and unravel The Secret of Weepstone."
+  },
+  {
+    "appId": 2893830,
+    "name": "The Precinct Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game."
+  },
+  {
+    "appId": 2940200,
+    "name": "Haste Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Run fast, soar through the air, and master your landings as you speed through procedural worlds to outrun the end of the universe!"
+  },
+  {
+    "appId": 3033620,
+    "name": "500 CALIBER CONTRACTZ Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A 3D-Platformer where you play as a contract killer and your eyes glaze over."
+  },
+  {
+    "appId": 3122250,
+    "name": "9 Kings Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings."
+  },
+  {
+    "appId": 2093150,
+    "name": "A Webbing Journey Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Adorable spider chaos! Swing around the house, weave crazy structures, play with physics-based objects, and pull off chores with nothing but your webs and your wits in this madcap sandbox adventure."
+  },
+  {
+    "appId": 2714490,
+    "name": "PROJECT MIX: VR Cyberpunk Bartending Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "PROJECT MIX is a VR anime narrative adventure. Can you find happiness after losing everything you once had?"
+  },
+  {
+    "appId": 4029380,
+    "name": "Pathogenic Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "You are a disease. Infect the human body as a lone pathogen in this cellular roguelike shooter. Collect organelles to evolve your parasite in a microscopic arms race against your host's immune system. Conquer a beautiful, procedurally generated world of tiny proportions.",
+    "coop": true
+  },
+  {
+    "appId": 3205720,
+    "name": "Schedule I: Free Sample",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Jump into the streets of Hyland Point and take the first steps from small-time dope pusher to kingpin. Manufacture and distribute a range of drugs to reach the peak of the underworld. Now available in 4-player co-op!",
+    "coop": true
+  },
+  {
+    "appId": 3218540,
+    "name": "White Knuckle Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "White Knuckle is a first-person roguelite speed-climbing game. Ascend through the guts of SUB-STRUCTURE 17 using precision movement mechanics. Sharp reflexes and resource management will bring you out from under ten thousand meters of concrete and decay."
+  },
+  {
+    "appId": 3221930,
+    "name": "Onikura Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A frantic and challenging boss rush with options to customize your play style as you progress. Defeat all enemies in your path with attacks, specials, parries, and unique abilities."
+  },
+  {
+    "appId": 3559900,
+    "name": "Voidling Bound Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Hatch, evolve, and upgrade powerful space creatures in this action-packed sci-fi 3rd person shooter that reinvents the monster taming genre!"
+  },
+  {
+    "appId": 3587740,
+    "name": "Woodo Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Woodo feels like a 3D coloring book you can touch, a relaxing tale told through handcrafted wooden dioramas. No pressure, just a cozy world that remembers what it felt like to be a child."
+  },
+  {
+    "appId": 3602770,
+    "name": "Shroom and Gloom Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The Shroom and Gloom demo drops you into a weird and moody double-deckbuilding roguelike. Build two distinct decks, battle through 26 handcrafted tunnels, and face off against spore-swarming enemies and biome bosses."
+  },
+  {
+    "appId": 3651790,
+    "name": "BALL x PIT Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Get a taste of BALL x PIT, a brick-breaking, ball-fusing, base-building survival roguelite. Batter hordes of enemies with ricocheting balls and gather the riches of the pit to expand your homestead, generate resources and recruit unique heroes in this hair-raising demo."
+  },
+  {
+    "appId": 4760210,
+    "name": "Another Door Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Another Door is a multiplayer, turn-based roguelike with monsters, despair, risk and betrayal. Hide your intentions, bluff to survive and bet on your luck. Will you back out, or venture through Another Door?",
+    "coop": true
+  },
+  {
+    "appId": 4895870,
+    "name": "Dumpster Gang Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+    "coop": true
+  },
+  {
+    "appId": 3674060,
+    "name": "Dispatch Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero."
+  },
+  {
+    "appId": 3763830,
+    "name": "Dead as Disco Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Martial arts meets music video in Dead as Disco, a neon-drenched Beat ‘Em Up where every punch, kick, and combo syncs to the music. Join Charlie Disco on a quest to confront the villainous Idols and reunite the band."
+  },
+  {
+    "appId": 3858070,
+    "name": "Buster JAM! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Buster Jam is a playable cartoon, focused on fast-paced mini-game action. Explore jam-packed worlds and survive an onslaught of wild animated boss-fights. Its lively style and soundtrack hold inspiration from the '90s and early 2000s, with a splash of its own modern flair."
+  },
+  {
+    "appId": 3900710,
+    "name": "Alabaster Dawn Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Break Nyx’s curse and guide humanity's rebirth in this top-down 2.5D Action RPG Demo Version from the creators of CrossCode. Battle enemies with stylish combos, wield multiple divine weapons, solve intriguing puzzles and explore a changing world."
+  },
+  {
+    "appId": 3996940,
+    "name": "Servant of the Lake Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Begin your new job as a servant at the mysterious Vanderboom estate. Solve puzzles, serve the family and uncover their dark alchemical secrets in Servant of the Lake, a new upcoming single-player point-and-click adventure in the Rusty Lake series."
+  },
+  {
+    "appId": 4006090,
+    "name": "Froggin' Around Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Froggin Around is a two player local co-op game where you play as two mischievous frogs on a magical quest! Use your stretchy, bouncy tongues to swing, grab objects, and help each other hop through puzzles and chaotic challenges in this light-hearted, physics-based co-op adventure!",
+    "coop": true
+  },
+  {
+    "appId": 3520250,
+    "name": "MR DONALD: DEMO",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "MR DONALD — the game of the decade. You’re the hero, the hope of gamers and the entire world. Defeat every enemy with your partner and make gamedev great again!"
+  },
+  {
+    "appId": 4576510,
+    "name": "Casualties: Unknown Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Casualties: Unknown is an unforgiving cave-exploration survival simulator. Your captors have tasked you with retrieving lost cargo on a foreign planet, explore its 5 layers and do your best to survive diverse hostile environments. You are just one of the thousands of test subjects sent to die."
+  },
+  {
+    "appId": 5606670,
+    "name": "OVERCHESS Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are a pawn in an endless but not always fair chess world. Enslave your enemies and turn them into slaves. Build your own army. On the path to glory you will face alcoholism, alligators and ludomania. Test your luck in OVERCHESS."
+  },
+  {
+    "appId": 4050060,
+    "name": "Shift At Midnight Multiplayer Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "An online co-op detective horror for up to 3 players. Work together across randomly generated shifts to investigate your customers, as some are only pretending to be human. Make one mistake, and you’ll be forced to board up, set traps, and hide.",
+    "coop": true
+  },
+  {
+    "appId": 4634350,
+    "name": "ALTEREDBLOOD+ Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fast-paced, Fluid Movement-FPS-Platformer🩸SPLATTER surfaces with your foe’s BLOOD. Move onto Zones of BLOOD to SOAK it up and keep fighting. Touch that BLOOD to ALTER {YOU} and your Weapons. [THE MEGASTRUCTURE] created you to stop them. Beckon our Extinction."
+  },
+  {
+    "appId": 4634920,
+    "name": "光与影之恋 Chiaroscuro Lovers Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A domineering CEO-like older sister who’s gentle only to her sister, a childhood friend who became her doctor, and a cheerful girl only she can see… Who was Chu Hebai before losing her memories, and how did she become entangled with them? A melancholic yuri AVG about regret and unspoken love."
+  },
+  {
+    "appId": 4694840,
+    "name": "Outpour Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Outpour is a puzzle game where you redirect flowing water across dreamy cathedral rooftops. Manipulate your surroundings to guide a dynamic water system, traverse high places, and restore harmony to sacred structures."
+  },
+  {
+    "appId": 4697990,
+    "name": "Outliers: Incrementum Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An incremental ARPG about rising from a nobody to the most powerful assassin alive. Slash through waves of monsters, collect loot and upgrade your abilities. Get stronger with every run until even bosses become easy targets."
+  },
+  {
+    "appId": 4698640,
+    "name": "Resurface Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Escape the ocean depths in this casual incremental mining game. Mine, upgrade, and explore as your strength grows to crazy proportions, but don’t run out of oxygen!"
+  },
+  {
+    "appId": 4727340,
+    "name": "Green Mist over Portland Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A detective noir puzzle deduction game. Explore a non-linear timeline during the cold war on a globe-trotting adventure following a trail of spies from a quiet English harbour town to a frozen Finnish fishing village and the corridors of an intelligence service rotten at its core."
+  },
+  {
+    "appId": 4730760,
+    "name": "Penguin, but why? Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "This demo is about the first step. About the moment when familiar life, identical days, and endless routine begin to feel unbearable. When staying where you are becomes harder than taking a step into the unknown. Leave the colony and begin a journey whose meaning you have yet to understand."
+  },
+  {
+    "appId": 4720330,
+    "name": "Psalm 2 DEMO",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Demo version of a first-person psychological horror game in which the elevator is the only safe place. On each floor a new reality. On each floor a new inhabitant. Find him to continue the descent down."
+  },
+  {
+    "appId": 4725710,
+    "name": "Poliklinika: Physician Simulator Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "A Papers, Please-style medical bureaucracy sim. You're a fresh graduate assigned to a small-town clinic. Diagnose patients, spot fake referrals, refuse pushy pensioners. Every decision shapes your reputation. Five days, twenty-five lessons in saying &quot;no&quot;."
+  },
+  {
+    "appId": 4683040,
+    "name": "Estancia Protocol Zero Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A first-person survival horror set in Neuquén, Argentine Patagonia. Venture into a remote estate in Cerro Ocaso to search for your missing partner. Face hordes of the undead, manage your resources, and solve classic puzzles to survive the nightmare."
+  },
+  {
+    "appId": 4683720,
+    "name": "BioEden Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "This is the demo version of BioEden. Step into a cozy management journey as a Keeper and bring life back to a world quietly waiting to be healed. Craft the perfect biome for dozens of wonderful animal species and use your ingenuity to restore your planet, one ecosystem at a time."
+  },
+  {
+    "appId": 4670260,
+    "name": "Grobnopolis | Last Days Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Grobnopolis is a slow, oppressive atmospheric horror experience where curiosity is both compass and curse. The sun is gone. The mines are bleeding. Walk the dying city of Huta-Grobno, tune into forbidden broadcasts and survive the last days of a world rotting under the clouds."
+  },
+  {
+    "appId": 4658500,
+    "name": "Meaningless Random Numbers Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Meaningless Random Numbers is an Incremental Horror Game about earning money through Random Number Generators but be cautious, God is Watching..."
+  },
+  {
+    "appId": 4659630,
+    "name": "Tony The Mole Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Play as Tony, a curious little mole with a serious digging habit, a taste for worms, and a dream of reaching the surface. Help townsfolk, repair gadgets, collect delightful hats, and explore hidden spaces as you uncover the story of Pebblegrove."
+  },
+  {
+    "appId": 4661410,
+    "name": "DreadHaven: The Last Colony Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Build by day. Survive by night. Each day, use a limited number of actions to expand your city, manage resources, reinforce defenses, and prepare for what’s coming. Each night, your towers unleash their power against ever-growing zombie hordes."
+  },
+  {
+    "appId": 4664400,
+    "name": "The Matter of Being Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Set in the world of Cultist Simulator, haunt mortals and escape divine punishment in this unique relationship and resource management game. Strike Faustian pacts, manipulate mortals, and forsake your immortal life. Developed by Common Logic via Weather Factory's Sixth History License."
+  },
+  {
+    "appId": 4666230,
+    "name": "XX Fulfillment Center Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You've been hired as a Part-Time Contract Packaging Worker at the fulfillment center.Can you find your own happiness amid the speeding conveyor belts and ever-growing list of rules?"
+  },
+  {
+    "appId": 4257770,
+    "name": "THE VIG Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You'll be &quot;Xie En&quot;, infiltrating the traitor's money empire. This urban hunt is a revenge saga where wit is your spear. Return as &quot;Wu Wei,&quot; using rules as your shield in a world of grey. Will you choose love or vengeance? This lethal game of cash, betrayal and redemption awaits your move."
+  },
+  {
+    "appId": 4253670,
+    "name": "STARDUST: Wish of Witch Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "STARDUST: Wish of Witch is a single-player SRPG beautifully crafted in pixel art. Follow the secret of the wish-granting star and join the adventure of the girl “Star” and the mage “Yu”."
+  },
+  {
+    "appId": 4265210,
+    "name": "Gate Guard Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Step into the boots of the castle guard. Inspect seals, expose smugglers and reveal witches. You decide who enters and who’s turned away. Will you uphold the law, or break it for your own gain?"
+  },
+  {
+    "appId": 4265610,
+    "name": "MATCHO Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play the MATCHO Demo and experience one complete story mission. Explore, solve puzzles, talk to characters, and jump into real-time Match-3 combat (mark targets, build chains, execute combos) in this narrative first-person action adventure."
+  },
+  {
+    "appId": 4267580,
+    "name": "Die Deep Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Die Deep is an action game focused purely on the confrontation with your enemies. No exploration, no puzzles, The only core is Combat. One reckless move or greedy strike, and it’s all over. Answer the silent call of the abyss. Descend into the depths to find your forgotten desires."
+  },
+  {
+    "appId": 4237150,
+    "name": "Our Brief Eternity Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "In the visual novel &quot;Eternity, Stars, and Everyday Life,&quot; you are Lin Xiaocou, an ordinary office worker whose life is turned upside down when two girls from another world unexpectedly move in. Amidst the light-hearted and joyful daily routines, can you discover a unique happiness for everyone?"
+  },
+  {
+    "appId": 4237760,
+    "name": "Mutter Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "In the midst of war, a far more personal horror takes root at home. Your mother is becoming a monster. Survive, uncover the truth, and navigate a heartbreaking bond in this unique stop-motion narrative horror adventure."
+  },
+  {
+    "appId": 4271300,
+    "name": "Nippets Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A handcrafted hidden-object game inspired by the joy of people watching. Pet cats, shake trees, peek through windows and discover a delightful world filled with secrets and stories."
+  },
+  {
+    "appId": 4271600,
+    "name": "Kalanoro Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Kalanoro is an action-adventure platformer where you build a band of lemur artists. Explore Lemuria, recruit lemur musicians, grow your band and use platforming and combat to fight the witch Raneny, one song at a time."
+  },
+  {
+    "appId": 4272400,
+    "name": "Celsius Strays Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "&quot;Banished. Hunted. Yet, we endure.&quot; Become the Chief of the Squealers and lead your people through a futuristic wasteland fraught with danger where every choice is about survival."
+  },
+  {
+    "appId": 4273410,
+    "name": "Explosiovania Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Rocket-jump using explosive fireballs, unlock abilities and master an ever-growing movement system. Explore the non-linear corners of the underworld, find secrets, defeat demons and reclaim the Eye of Evil."
+  },
+  {
+    "appId": 4273900,
+    "name": "Cards of Prophecy Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Cards of Prophecy combines Tower Defense, Deckbuilding, and Roguelike elements, with huge inspiration from Trading Card Games. Build an ever evolving deck to summon monsters and use powerful spells. Fuse, defend, open card packs, create new strategies. Repeat."
+  },
+  {
+    "appId": 4274660,
+    "name": "Survivors Guild Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A survivors-like bullet heaven with 1-4 player ONLINE CO-OP. Battle across the realm and take on hordes of monsters! Strategically choose your weapons and items to craft powerful builds, challenge bosses, and complete quests. Unlock new characters and unleash their unique weapons and abilities.",
+    "coop": true
+  },
+  {
+    "appId": 4276860,
+    "name": "Puppeteer: No Strings Attached Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "In a world controlled by strings, YOU are not attached. Fight your way through champions of ancient fairy tales in this action packed boss-rush game, escape the grip of The Puppeteer, and write your own ending.",
+    "coop": true
+  },
+  {
+    "appId": 4122440,
+    "name": "Handgun Football Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Handgun Football Demo shatters physics: FPS meets soccer brawl. Revolvers, shotguns blast the ball into rival goals. Solo vs AI, slide from chill to hell; LAN or global 2 teams,up to 12 players.More modes will be unlocked in the full version.",
+    "coop": true
+  },
+  {
+    "appId": 4123170,
+    "name": "MAW Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "What's it like to be queer in a totalitarian regime? Explore your identity as a wolf detective working for the state. Sniff for clues. Interrogate or date other characters. Make lasting choices. Will you fight your instincts or embrace who you really are and face the consequences?"
+  },
+  {
+    "appId": 4195920,
+    "name": "Estella Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A brand-new 3D rhythm game for mouse &amp; keyboard. Ride a golden comet through the cosmos and compose your own adventure with every song and every note.",
+    "coop": true
+  },
+  {
+    "appId": 4197180,
+    "name": "Call of the Elder Gods: The First Chapter",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Our story begins with a letter, a phone call, and a break-in at Everhart Manor. Play the first part of Lovecraftian puzzle adventure Call of the Elder Gods, featuring save data carryover to the full game."
+  },
+  {
+    "appId": 4181940,
+    "name": "Nimbit Frontier Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Raise adorable Nimbits, build warm little habitats, and explore the shifting Underwild for fragments and treasures. Experience a two-hour sample of the game in this demo, including one early Underwild biome, habitat building, and the first release cycle."
+  },
+  {
+    "appId": 4182460,
+    "name": "ROCKBEASTS Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A darkly funny narrative RPG where you manage a 90s grunge band from garage obscurity to stadium glory. Book gigs, wrangle egos and navigate a cutthroat music industry. Every choice shapes your band’s story and your own. Make it big without selling out."
+  },
+  {
+    "appId": 4183220,
+    "name": "hitogata Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "hitogata is a story driven adventure game about dolls, electricity, and ending the world with your friends."
+  },
+  {
+    "appId": 4183290,
+    "name": "Light Dude Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The level hides when you move in this skill-based action game. Scan the level, then step into the dark. Dodge deadly threats, outmaneuver enemies, and defeat brutal bosses to reclaim the stolen sun. No map. No safety. Just your skill. Demo Out Now!"
+  },
+  {
+    "appId": 4184150,
+    "name": "Really Illegal Golf Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Golf, but make it illegal. Defy your club membership ban &amp; wreak havoc at courses across the city with your friends. Hide from security, defend yourself with a customisable arsenal, and take your games to the most outrageous places. Who said a tower crane wasn't the perfect place for a hole-in-one?",
+    "coop": true
+  },
+  {
+    "appId": 4119380,
+    "name": "It Reaches Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "It Reaches is a first person horror game, captured through the lens of a police officer’s body cam. Trapped inside the facilities of an abandoned hospital, find a way to escape the horrors lurking underground. Uncover a dark mystery left behind and don't get caught! They will reach for you…"
+  },
+  {
+    "appId": 4095730,
+    "name": "Shifting To The Backrooms Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Experience Will's complicated story, find a way out of the nightmare of liminal spaces by solving challenging puzzles and avoiding dangerous entities — all this awaits you in &quot;Shifting To The Backrooms&quot;."
+  },
+  {
+    "appId": 4175410,
+    "name": "PSI: Pressure Climbing Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A movement-based climbing game where you ascend on a suicide mission to save an amphibian cargo cult."
+  },
+  {
+    "appId": 4300600,
+    "name": "Distant Shore: BRETAGNE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Distant Shore: BRETAGNE is a first-person parkour physics based game, where you wield your magnetic gauntlets to move, bend and break metal obstacles. Navigate through a ravaged world to complete the mission given by your employer."
+  },
+  {
+    "appId": 4300770,
+    "name": "Neuron Activation Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A digital fidget box of dopamine-fueled micro-challenges. Push buttons. Shoot targets. Chain actions for higher scores. Complete all tasks. Don’t ask questions."
+  },
+  {
+    "appId": 4281330,
+    "name": "My Eerie Lair Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A dark cozy ‘Romantasy’ furnishing game where a vampire kidnaps his beloved and tries to win her heart by turning his eerie castle into their dream home."
+  },
+  {
+    "appId": 4338170,
+    "name": "Feed the Scorchpot Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A dice roguelike about feeding a dragon for twenty years. Roll ingredients, build your island, and fuse absurd recipes into combos that break the score wide open. Miss a meal and you're next on the menu."
+  },
+  {
+    "appId": 4292850,
+    "name": "Be Missed and Remembered: The Letter from Mayoiga Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Set in 1972 (Showa 47), this story follows a high school student on his yearly summer visit to his grandparents’ rural home. Spending quiet, nostalgic days with his sister and the villagers, he begins to believe this peaceful summer might last… until an encounter in the mountains changes everything."
+  },
+  {
+    "appId": 4295280,
+    "name": "Oneirophobia Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Oneirophobia is a survival horror game with elements of psychological horror, thriller and drama. Experience the role of a person suffering from a fear of dreams. Run, hide, and be quiet. Help the main character overcome his fear by going through all the nightmares of our subconscious."
+  },
+  {
+    "appId": 4345530,
+    "name": "Crown Siege Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A short incremental tower defense game centered around growing and strengthening armies, to defend your kingdom and stop endless waves of enemies."
+  },
+  {
+    "appId": 4346840,
+    "name": "Wabisabi SushiDerby Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Adorable sushi race at full speed in a training × racing game! Become a sushi chef, craft unique toppings, and enter your trained sushi into races. Don't forget to cheer on your sushi during the race. Win the prestigious S1 Cup championship, and become a top-tier sushi chef!"
+  },
+  {
+    "appId": 4348210,
+    "name": "Break Shoot Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Break Shoot combines the precision of billiards with roguelike builds. Stack powerful ball abilities and accessories to explode your score and crush each round's target!"
+  },
+  {
+    "appId": 4341800,
+    "name": "心象天儀本線 ~Per aspera ad astra~ Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "&quot;Starweaver Express &quot; is a unique visual novel that blends poetic storytelling with dreamlike visuals. As the mysterious transfer student Tsubaki Ueshima, you'll step into a cloistered academy and follow the paths of girls searching for starlight, love, and meaning."
+  },
+  {
+    "appId": 4343530,
+    "name": "The Skin Stapler Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The Skin Stapler is a retro-styled PSX grindhouse horror adventure set in the rotting, crime-soaked sprawl of Carrion City. Players follow jaded detective Dick Slater and his eager rookie partner Robbie Knox as they hunt a mysterious serial killer known only as The Skin Stapler."
+  },
+  {
+    "appId": 4344070,
+    "name": "ShipShaper Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "ShipShaper is a creative game about the simple joy of designing ships. Nothing more. Nothing less. Export to Bulwark, 3D print, or use in your own games with a free commercial license."
+  },
+  {
+    "appId": 4344670,
+    "name": "Cat Isle Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Catch a train to Cat Isle! In this cozy pixel art management game, build restaurants, expand and decorate the town. Figure out your cats needs as they dine, shop, explore and turn the island into their purfect home."
+  },
+  {
+    "appId": 4297010,
+    "name": "Comatose Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Explore your decaying mind in this retro survival horror FPS. Manage scarce resources, solve puzzles, and push forward through the dread."
+  },
+  {
+    "appId": 4064480,
+    "name": "The Stalked 3 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off. Distant footsteps. Faint whispers. Someone else is here… Watching."
+  },
+  {
+    "appId": 4065500,
+    "name": "Fallosophy Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Use just two buttons to climb a colossal pinball table spanning the history of western philosophy. Fallosophy is a minimalist game that turns pinball into a quiet struggle against gravity. No score. No tilts. No savers. Falling down means climbing back up again. Why climb? What does it all mean?"
+  },
+  {
+    "appId": 4352780,
+    "name": "DarkBazaar Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "A case opening roguelite where you trade illegal weapons on the dark web to pay off a debt... or die."
+  },
+  {
+    "appId": 4353050,
+    "name": "Something to Drink? Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "I'm Tom and I just got a job as a bartender. Now I have to wipe down the same sticky counters where I used to leave my own marks. In this dive, even the rats look like they're hungover. Alright, the boozers won't pour their own drinks - time to get back to work."
+  },
+  {
+    "appId": 4356050,
+    "name": "In Full Bloom Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Feed and raise your little baby. Watch it grow and feed on every and anything. In Full Bloom is a Tamagotchi inspired Katamari-like about a creature with never-ending hunger for anything around it. There is only one way."
+  },
+  {
+    "appId": 4626900,
+    "name": "Pizza Knight: Out To Deliver Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Ride through explosive medieval streets on your pizza-powered scooter! Smash knights, dodge fire-breathing bats, and deliver piping-hot pizzas to wizards, goblins, and bizarre royalty! Loot crazy weapons, upgrade your scooter with absurd gadgets, and become an unstoppable delivery legend!"
+  },
+  {
+    "appId": 4349450,
+    "name": "Rewind 99: Demo Disc",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Take your first shift at Rewind 99 as the last video rental store standing. Run the shop, upgrade your store, unlock early side hustles, and begin building your rental empire while exploring the rich world of Reshoot Springs. Whatever it takes to survive - solo or in 4-player co-op.",
+    "coop": true
+  },
+  {
+    "appId": 4350800,
+    "name": "Gospodar's Tales Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A Romanian folk horror about a simple farmer, a wealthy neighbor, and a hunger for money that leads to an unforgivable sin."
+  },
+  {
+    "appId": 4622520,
+    "name": "Func Key Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Func Key is a spelling roguelike deck builder where your keyboard is the deck! Customize your keyboard to be the ultimate spelling machine, or leave words behind with rule breaking mods. Spell, build, and relax, all to the soothing thock of the keyboard."
+  },
+  {
+    "appId": 4622640,
+    "name": "Pet the Cat - Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The demo of Pet the Cat is now available! In this lighthearted yet intense bullet-hell shooter, unleash attacks by “petting the cat” to fend off waves of relentless enemies! Experience the core gameplay and get an early taste of raising your cat into a battlefield powerhouse!"
+  },
+  {
+    "appId": 4624850,
+    "name": "Super Shout Showdown Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Write your own incantations and cast spells through your microphone! Battle in duels, team fights, or chaotic free-for-all matches with 25+ unique spells to learn, combo, and master.",
+    "coop": true
+  },
+  {
+    "appId": 5402280,
+    "name": "Wipe Them Out! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Wipe them out is a hand-drawn incremental zombie-blasting game. Shoot zombies, collect scrap, and upgrade your weapons and defenses. Face increasingly powerful horde as you grow stronger with every upgrade. Protect your wall and enjoy the satisfaction of tearing through countless zombies."
+  },
+  {
+    "appId": 5346200,
+    "name": "Towers of Babble Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Word Game Tower Defense. Spell AXE to harvest wood. Spell FORT to make an armored tower. Every word you spell becomes a tower with unique stats and powers. Every word is also a unique level with procedural challenges. 121,683 levels. Together we must clear them all to reach paradise."
+  },
+  {
+    "appId": 5357850,
+    "name": "All 4 Naught Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "ALL 4 NAUGHT is a hack and slash roguelike where your party is your build. Recruit 4 heroes and swap between them mid-fight to combine their attacks and party-wide abilities. Delve into the dungeon, battle hordes of monsters, conquer brutal bosses, and build the perfect party!"
+  },
+  {
+    "appId": 5363200,
+    "name": "Pizzapoly Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "PIZZAPOLY Demo is a chaotic co-op restaurant game where you run your own pizzeria with friends. Prepare pizzas, serve tables, handle online orders, hop on your scooter for deliveries, and survive the rush together.",
+    "coop": true
+  },
+  {
+    "appId": 5368860,
+    "name": "Grilluminati Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Start a cult with friends and summon one of three rivalling gods. Sacrifice customers, perform dark rituals and work together to bring an ancient evil being into the world, all under the cover of a steakhouse.",
+    "coop": true
+  },
+  {
+    "appId": 5377740,
+    "name": "Slime Break Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Tower defense against a horde of thousands of slimes. Build walls, towers and traps along a funnel, pick level cards that bend each run, and watch the mass pile up, split and break through. Spend essence between runs to grow stronger."
+  },
+  {
+    "appId": 5381170,
+    "name": "False Oath Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "False Oath is a retro-style survival horror game set in a medieval era. A deadly plague spreads across the kingdom. Search for a cure before it’s too late."
+  },
+  {
+    "appId": 5222090,
+    "name": "Police Station Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "You’re in charge of a run-down police station. Will you manage to restore it to its former glory? Arm yourself with some coffee and donuts, because there's a lot of renovation and micro-management work to do!"
+  },
+  {
+    "appId": 5232750,
+    "name": "Mapping Creator Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Draw maps, make nations fight and create historical or fantasy timelapses with Mapping Creator: a tool to unleash creativity!"
+  },
+  {
+    "appId": 5233850,
+    "name": "Headshot Holdout Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "BLAST NAZI ZOMBIE HEADS (with friends)! Headshot Holdout is a retro, roguelite, FPS where squads of 1-4 start with only a rifle and build into zombie killing machines. There are no automatic weapons and no bullet sponge enemies. Strategy and accuracy are key.",
+    "coop": true
+  },
+  {
+    "appId": 5241190,
+    "name": "轮回小队 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "An &quot;Infinite Genre&quot; style game. Enter diverse worlds—featuring zombies, fantasy, martial arts, and more—either solo or with friends, then return to the &quot;Main God&quot; hub. Experiment with every imaginable ability.",
+    "coop": true
+  },
+  {
+    "appId": 5198290,
+    "name": "The Grand Book Archive: Tidy Up Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Restore the Grand Book Archive by sorting 2,990 books onto their rightful shelves. Use your observation and magical spells to organize the collection as quickly as possible. Explore a variety of book themes and discover endless possibilities within the archive."
+  },
+  {
+    "appId": 5208890,
+    "name": "Don't Pick Up Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Wanted: a reliable technician who follows the rules, handles sensitive information with discretion, and does not ask questions. Fix the phones. Don't look too closely."
+  },
+  {
+    "appId": 5213740,
+    "name": "Scream Operator: Haunted House Manager Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run a haunted dark ride from the control booth in this spooky horror management sim. Load guests, trigger scares, route carts, and keep the power alive as the queue surges. Earn cash and prestige to rebuild the mansion, automate the ride, and survive every shift."
+  },
+  {
+    "appId": 5308700,
+    "name": "Syncblade Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A rhythm game where you can play any song thanks to our advanced music analysis system, or create and share custom levels with players around the world. Play as Akemi, a unique samurai girl, and slash through waves of Zombeats to the beat of the music you love.",
+    "coop": true
+  },
+  {
+    "appId": 5309920,
+    "name": "Alien Archeologist Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Alien Archeologist is a chill incremental digging game. Use a variety of upgradeable tools to mine ore, blast through earth, and clean strange artifacts as you journey yet deeper toward the mystery hiding at the planet's core."
+  },
+  {
+    "appId": 5333300,
+    "name": "Tyto Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Take flight and glide through a breathtaking world in Tyto, a gliding-based metroidvania, where you play as a lost owlet searching for its family in a vast and perilous world."
+  },
+  {
+    "appId": 4542970,
+    "name": "Come to my party! Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Jimin dreams of finally having her first birthday party, but what begins as a childhood wish unravels into social pressure, fragile friendships, family expectations, and consequences that hit closer than you’d like. Join Jimin in this coming of age story where every choice carries weight."
+  },
+  {
+    "appId": 4990230,
+    "name": "Net Worthless Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A satirical life-and-money sim. One turn is one month: budget your hours, work the job, ride the market, outlive inflation and your own decisions. In the demo you play one character, the Student, start to finish: make their dream come true. Or at least don't die trying."
+  },
+  {
+    "appId": 5510870,
+    "name": "Ghost Haunting Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A classic 2D point-and-click adventure in glorious low resolution! Puzzle yourself through a world full of ghosts, monsters and pixelated mischief to rescue Gigi's grandmother from the realm of the dead. A heartwarming story about growing up, death, and how the two are connected…"
+  },
+  {
+    "appId": 5323160,
+    "name": "Clown Around Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "You are a clown! Clown Around is an immersive sim FPS where your job is to explore large open levels to identify and prank targets working to rid the world of fun. Choose your loadout from an arsenal of wacky clown tools and insane perks that wildly change your playstyle. How you play is up to you!"
+  },
+  {
+    "appId": 4919590,
+    "name": "Little Sheep Valley Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Tend to a flock of sheep and build your perfect Mediterranean farm in this cozy ranch-builder! Decorate, expand, and create the perfect home for your fluffy friends. Yes, you can cuddle them."
+  },
+  {
+    "appId": 4923940,
+    "name": "I Like Trains Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "I Like Trains is an incremental game about growing a single train line into a sprawling network full of trains, upgrades, and discovering strange anomalies along the way. Build, expand, and watch the map come to life while revealing the story within."
+  },
+  {
+    "appId": 4894860,
+    "name": "The Hollowing Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You’ve taken a maintenance job, flying between the inter-settlement comms towers in the megastructure. Land, fix, on to the next job. What could go wrong? The Hollowing is a narrative first-person horror flight sim from the creator of Lorn's Lure."
+  },
+  {
+    "appId": 4897890,
+    "name": "Freaking Gamers Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Freaking Gamers is a 2D beat 'em up featuring fully hand-drawn artwork and stages packed with references to the iconic jokes and episodes from the Colônia Contra Ataca channel. Join the Freaking Gamers as they battle to stop the evil plans of Vinet, &quot;the largest internet company in the world.&quot;"
+  },
+  {
+    "appId": 4685250,
+    "name": "Hack '95 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Time travel to 1995 in this card-based computer hacking voyage. Take down an evil tech startup and shadowy government agency to become a god to the freaks and geeks of cyberspace. All while being helped by an incontinent virtual pug."
+  },
+  {
+    "appId": 4689490,
+    "name": "All Our Broken Parts Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Experience a story-driven adventure game as a robot doctor. In a city of robots, illness is looming. Crack open ports and units to trace causes. Diagnose, repair and cross paths with robots and stories. Uncover secrets buried in the past and future, discover the truth that makes each robot unique."
+  },
+  {
+    "appId": 4691560,
+    "name": "Polly's Puzzle Box Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "As a small flea, explore a strange puzzle box full of secrets. Gather shapes and combine them to reveal hidden abilities. Polly is always watching… Can you escape?"
+  },
+  {
+    "appId": 4691750,
+    "name": "Bottled by Bears Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Join a family of bears and run the buzziest little honey farm! Collect and discover rare bees, bottle honey jars, expand your farm, and watch your flowery field bloom in this cozy idle management game."
+  },
+  {
+    "appId": 4692540,
+    "name": "Choo Choo Defenders Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build your track, assemble your train and deliver cargo and carnage in equal amounts in this on-the-rails take on tower defense! This demo lets you play the first world as much as you'd like!"
+  },
+  {
+    "appId": 4369630,
+    "name": "Winemaker Simulator Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Step into the Medieval Mediterranean and live the life of a winemaker. From growing your vineyard to harvesting, from crafting wine to trading, every decision shapes your future. Will you be the one who creates the most exquisite and valuable wine? 🍷"
+  },
+  {
+    "appId": 4371160,
+    "name": "Helix: Descent N Ascent - Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Journey into the forgotten world of Helix, where ancient powers awaken within you. Unlock and combine embodied abilities to unravel the mysteries of a lost civilization. Descend into a tale that will challenge your mind and soul, solving intricate puzzles as you ascend to the light of a new day."
+  },
+  {
+    "appId": 4371660,
+    "name": "Sucker for Love: Crush Landing Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Put the ‘love’ in 'Lovecraftian horror!' When a captivating comet named Hheily crashes into your apartment, you are drawn into an interplanetary conflict between light and dark. Feed Hheily's fire to save the world in this horror-comedy visual novel… and maybe even win a smooch!"
+  },
+  {
+    "appId": 4374740,
+    "name": "Angel Engine Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Cage an angel. Ransack Heaven. In a far-flung dystopian future, the Angel Engine Initiative carries on as the last hope for humanity. Seal yourself in your operating room, perform surgery on comatose test subjects, and pray you make it out alive."
+  },
+  {
+    "appId": 4377540,
+    "name": "Crimson Banner: War of Liberation Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Are you ready, comrades? In this turn-based hex wargame akin to Unity of Command, you will command the People's Liberation Army of China to strike a heavy blow against the revanchist reactionary forces during the War of Liberation and achieve the liberation of all China!"
   }
 ];
