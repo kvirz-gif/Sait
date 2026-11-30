@@ -2809,13 +2809,6 @@ export const verifiedGames: Game[] = [
     "description": "Become a train station manager. Renovate and upgrade the station building. Expand available services, enhance your skills, and manage staff. Ensure visitor comfort to achieve success in Train Station Project Demo!"
   },
   {
-    "appId": 3609770,
-    "name": "Politics The Game Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Become a parliamentarian, create a powerful party, and lead it to victory in this humorous RPG. Manage your popularity and dignity, use unique powers, and navigate a storyline inspired by current events."
-  },
-  {
     "appId": 3548820,
     "name": "Hotel Galactic Demo",
     "kind": "demo",
@@ -2913,13 +2906,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Woodo feels like a 3D coloring book you can touch, a relaxing tale told through handcrafted wooden dioramas. No pressure, just a cozy world that remembers what it felt like to be a child."
-  },
-  {
-    "appId": 3602770,
-    "name": "Shroom and Gloom Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The Shroom and Gloom demo drops you into a weird and moody double-deckbuilding roguelike. Build two distinct decks, battle through 26 handcrafted tunnels, and face off against spore-swarming enemies and biome bosses."
   },
   {
     "appId": 3651790,
@@ -5273,20 +5259,6 @@ export const verifiedGames: Game[] = [
     "description": "AM is a high-speed horror game that keeps you on the edge of your seat—and your foot on the gas—as you race to leave the nightmares of an abandoned world in your rearview."
   },
   {
-    "appId": 3622980,
-    "name": "Grim Trials Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Reap the whirlwind. In this demo for Grim Trials—a roguelite dungeon crawler—hone your scythe skills and refine your equipment with every run until nothing can stop your rise as a Grim Reaper!"
-  },
-  {
-    "appId": 3623320,
-    "name": "Blind Touch Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A &quot;Blind&quot; simulator that lets you experience a new perspective and immersive sensory journey. Step into a world of darkness using your guide cane."
-  },
-  {
     "appId": 3626070,
     "name": "EMPTY SHELL 2 Demo",
     "kind": "demo",
@@ -5372,27 +5344,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Strategy",
     "description": "《异能重组》是一款回合制类rogue游戏。你羡慕游戏里boss的能力吗？很好！在这个游戏里，你可以把敌人的能力，技能，甚至随从，完完整整抢过来！通过掠夺的手段构筑自己的能力，同时破坏敌人的能力，你能找到最佳的选择吗？随着进度玩家与敌人的实力将飞速成长，来体验完美combo带来的数值膨胀吧！"
-  },
-  {
-    "appId": 3599520,
-    "name": "Journey to the Void Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Fend off attacks from all directions in this roguelite strategy-deck builder. Battle foes in grid-based combat, collect unique cards to build powerful synergies, and make tough decisions during strange encounters as you restore the corrupted land."
-  },
-  {
-    "appId": 3606110,
-    "name": "Coffee Talk Tokyo Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Coffee Talk Tokyo is the newest entry in the beloved series, set in a late-night café in Tokyo. Brew drinks, meet humans and yōkai, and experience heartfelt stories in a cozy, story-rich world."
-  },
-  {
-    "appId": 3609300,
-    "name": "Steel Century Groove Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Steel Century Groove is a rhythm-RPG where you pilot mecha in dance battles! In the demo, try out the deep music combat system, build a team of colossal dancers, make friends, and challenge rivals as you take your first steps on the journey from small-town pilot to big-city champion."
   },
   {
     "appId": 3610160,
@@ -5995,5 +5946,245 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free fantasy RPG with heroes and 350+ magical creatures. Play on your own whenever you want, or join a live stream's caravan from Steam or via Twitch or Kick chat. Build your heroes, tame creatures and forge your gear.",
     "coop": true
+  },
+  {
+    "appId": 5516120,
+    "name": "Fungarium Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5554870,
+    "name": "Blast Front Azul Sol Force Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play stages 1 and 2 of Blast Front Azul Sol Force in this free side-scrolling shooter demo. Move, shoot and change speed to clear the stages and improve your score. Supports English and Japanese.",
+    "coop": false
+  },
+  {
+    "appId": 5651660,
+    "name": "Velocity Vendetta Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5205170,
+    "name": "LingoRogue Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The language flashcard roguelike. LingoRogue is a dopamine machine of a deck-builder. Find the cards you need to spin crazy combos off your words. Play with endless variety and learn new languages without effort.",
+    "coop": false
+  },
+  {
+    "appId": 5615650,
+    "name": "Our Art Show Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Pick up a small square canvas and hang your first painting on the orange task wall. The demo has a starstruck pink mouse to draw and a tiger seal to carve. Friends can join online to watch the big screen, hold up their art and put on a song.",
+    "coop": true
+  },
+  {
+    "appId": 5568870,
+    "name": "Desktop Fantasy Packs: Idle Auto Battler Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try the opening 20 waves of this desktop idle auto-battler. Open fantasy packs, recruit a party of up to four, and let them fight while you work. Sweep your mouse across the battlefield to leave a trail of fire.",
+    "coop": false
+  },
+  {
+    "appId": 5583050,
+    "name": "ナノスダソス Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The demo of NanosDasos, a resource-gathering, deck-building board game. Play the tutorial, 1-on-1 matches against an NPC, Okappa's story, and online matches with friends who share your passcode.",
+    "coop": true
+  },
+  {
+    "appId": 5586850,
+    "name": "Zero Castle Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5562730,
+    "name": "Pixel Inc. Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Every pixel on this planet has to go. You have balls. Protect the doomies, they have to reach The Core",
+    "coop": false
+  },
+  {
+    "appId": 5671900,
+    "name": "UNFIT Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "UNFIT is a brutal party game for 2–6 clones: you've been assembled, now you'll be inspected. Friends are rivals here — shove first before you get shoved. QC will test you with a press, a crane, gas, a bullet and more. The defect quota must be met. Slip up — DEFECT. Only one will be FIT.",
+    "coop": true
+  },
+  {
+    "appId": 5594240,
+    "name": "Synchronized Panic! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 5630200,
+    "name": "Defender of Rome Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5527360,
+    "name": "Ant Tribe Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Expand your chamber, strengthen your tribe, and put every ant to work, each with its own role — to deliver an endless feast to your Queen!",
+    "coop": false
+  },
+  {
+    "appId": 5576020,
+    "name": "Trash Panda Bonanza Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5612920,
+    "name": "SystemsCritical Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 5622420,
+    "name": "Hi no Michi Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5198310,
+    "name": "PAIX: Seal of the Seven Realms Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A dark fantasy action rogue-lite. Enter seven sealed realms, cut through endless enemy hordes, break the seals imprisoning ancient dragons, and uncover the truth behind the X-shaped wound on your chest. Every defeat brings you one step closer to the truth.",
+    "coop": false
+  },
+  {
+    "appId": 5604310,
+    "name": "The Dark Cafe Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Play the whole first case of The Dark Cafe. Five days and five nights in the last week of October: run the counter, serve the night guests who come through the portal, and find out who is taking the townsfolk before Halloween.",
+    "coop": false
+  },
+  {
+    "appId": 2892080,
+    "name": "The Fate of Onexora Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The Fate of Onexora is a turn-based, story rich RPG with a wide array of skills and equipment, allowing you to play in the style that suits you best. Discover a world full of secrets hidden behind ancestral conflicts.",
+    "coop": false
+  },
+  {
+    "appId": 5623170,
+    "name": "Wicknick Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 2331930,
+    "name": "VOIDRUSH",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An action roguelite, solo or co-op with up to 10 players. Face endless hordes, combine 52 weapons and 161 items into devastating evolutions, unions and synergies, and hold on until the end as the Void awakens beyond the map.",
+    "coop": true
+  },
+  {
+    "appId": 5518570,
+    "name": "TrapRush",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "TrapRush is an online party platformer for 2 to 12 players. Each round, everyone places one item on the same course: a bridge, a spring, or a saw hidden under it. Then you all race to the flag at once. Make it while your friends don't, and you score.",
+    "coop": true
+  },
+  {
+    "appId": 5467680,
+    "name": "Charmosaic",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Relax with Charmosaic, a cozy, free-to-play diamond painting game. Match colors, place thousands of tiny diamonds, and watch beautiful pictures come to life. Choose from three difficulty levels and enjoy new free paintings every month.",
+    "coop": false
+  },
+  {
+    "appId": 871460,
+    "name": "Beryl",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Team up with up to three friends in a free-to-play action RPG. Build your hero from 720 skills, find rare gear, socket gems into your gear, and fight through 840 kinds of monsters and 14 colossal bosses on ever-harder world difficulties.",
+    "coop": true
+  },
+  {
+    "appId": 4054580,
+    "name": "Sharkbaked",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Sharkbaked — you play as a friendly Shark. If your friends get hungry, your task is to cook for them. Find ingredients, mix them, and create. It's simple. But your friends will &quot;help&quot; you to cook the dishes as quickly as possible.",
+    "coop": false
+  },
+  {
+    "appId": 5015050,
+    "name": "Apocalypticlick",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An incremental apocalyptic survival builder with research, expeditions, events, raids, and resource balancing. Found a settlement, gather resources, and try to keep the roof on while the wasteland keeps knocking.",
+    "coop": false
+  },
+  {
+    "appId": 5514130,
+    "name": "Loop Minesweeper",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Tired of traditional Minesweeper? Try Loop Minesweeper! Familiar rules, but the board never ends. Had enough of flat boards? Rotate a sphere and sweep mines in 3D. Want something stranger? Try negatively curved space on a Poincaré disk. Super cool.",
+    "coop": false
+  },
+  {
+    "appId": 5407720,
+    "name": "Cozy Cat Match 2",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A free-to-start match-3 puzzle game with cozy cat-themed art and relaxing puzzles. Play the first 20 levels, create satisfying combos, and unlock the full experience through DLC.",
+    "coop": false
+  },
+  {
+    "appId": 4360100,
+    "name": "Pinion Tales",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Pinion Tales is a whimsical physics-based puzzle adventure where nature and machines coexist in a relaxing, immersive world brought to life through hand-crafted visuals. You need to guide the Keeper through tricky obstacles, solve playful mini-tasks, and befriend quirky companions along the way.",
+    "coop": false
+  },
+  {
+    "appId": 4946790,
+    "name": "The Final Gold",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The Final Gold is an idle survival management game set in a frozen world. Build humanity's last shelter, take in survivors, light and upgrade your Furnace and forge Gold Coins. Manage limited global resources to grow your base, and stay online to earn rewards in desktop idle mode.",
+    "coop": false
   }
 ];
