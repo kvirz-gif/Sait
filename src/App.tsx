@@ -140,6 +140,8 @@ export default function App() {
     return () => { active = false; };
   }, [selected]);
 
+  useEffect(() => { startMusic(); }, []);
+
   useEffect(() => () => {
     if (musicTimerRef.current !== null) window.clearInterval(musicTimerRef.current);
     if (audioRef.current && audioRef.current.state !== "closed") void audioRef.current.close();
@@ -180,10 +182,10 @@ export default function App() {
         </a>
         <div className="topbar-actions">
           <span className="top-note"><i /> НОВОГОДНИЙ КАТАЛОГ</span>
-          <button className="vip-button" type="button" onClick={() => { setSelected(null); setVipOpen(value => !value); }}>{vipOpen ? "✦ ЗАКРЫТЬ VIP" : "✦ VIP"}</button>
           <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить музыку" : "Включить музыку"} title={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"}>
             <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "ЗИМНИЙ БИТ ВКЛ" : "ЗИМНИЙ БИТ ВЫКЛ"}
           </button>
+          <button className="vip-button" type="button" onClick={() => { setSelected(null); setVipOpen(value => !value); }}>{vipOpen ? "✦ ЗАКРЫТЬ VIP" : "✦ VIP"}</button>
         </div>
       </header>
 
