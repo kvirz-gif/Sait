@@ -118,7 +118,7 @@ export default function App() {
     } catch { /* ignore invalid local custom catalogue */ }
     const loadLatestCatalogue = async () => {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
+        const response = await fetch(`/Sait/catalog.json?ts=${Date.now()}`, { cache: "no-store" });
         if (!response.ok) return;
         const latest = await response.json() as Game[];
         if (!active || !Array.isArray(latest)) return;
