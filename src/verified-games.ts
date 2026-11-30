@@ -5124,27 +5124,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore the small island of Stowaway's Step that sits just off the coast of Erenshor. The island serves as a prologue to the main game, and features 5-10 hours of content. Encounter battles, complete quests, find magic spells, and work to find a way off the island."
   },
   {
-    "appId": 3511700,
-    "name": "Flesh Made Fear Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Tank controls. Fixed cameras. Pure Terror. Set in a haunting world of twisted experiments and occult nightmares, this game brings back the survival horror mechanics you know and love while pushing the genre into terrifying new depths."
-  },
-  {
-    "appId": 3512680,
-    "name": "Astro Prospector Prologue",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Astro Prospector Prologue is an incremental bullet hell about mining cofferoids and fighting SpaceCorp. Collect resources, upgrade your ship and become unstoppable. Return AstroCoffee to humanity!"
-  },
-  {
-    "appId": 3506690,
-    "name": "Golden Swirl Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Golden Swirl is a dark fantasy, semi-real-time action deckbuilder. Master tactical movement to dodge fierce attacks while managing your hand. Fully voiced with custom heroes, fine-tune your deck, relics, and runes to repel the Swirl. Can you survive the madness?"
-  },
-  {
     "appId": 3462260,
     "name": "Aethermancer Demo",
     "kind": "demo",
@@ -5171,42 +5150,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Meet the local mechanic from the village of &quot;Bumfuck Nowhere&quot;. Run your own car repair shop, hustle and cut corners however you can, but be careful! You probably don't want to get on the bad side of the local businessman, Christopher Kingman..."
-  },
-  {
-    "appId": 3502900,
-    "name": "Sani Yang's Laboratory Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You wake up in the world of anthropomorphic creatures. After finding you've been the subject of a certain lab's experiments, you must find the ulterior goals hidden from sight. Is this lab secretly a threat to the human world? Or is there more to it that you simply cannot understand?"
-  },
-  {
-    "appId": 3508630,
-    "name": "ISLANDERS: New Shores Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Welcome to ISLANDERS: New Shores. Build your island retreat in a calm, minimalist world with exciting new features that keep the classic charm while inspiring fresh creativity."
-  },
-  {
-    "appId": 3509220,
-    "name": "Neon Inferno Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "NYC 2055: a city beyond salvation. Blast your way through this dense cyberpunk jungle in NEON INFERNO--an explosive fusion of 2D run-and-gun and gallery-shooter--and help the Family dominate the streets!",
-    "coop": true
-  },
-  {
-    "appId": 3510080,
-    "name": "Kentum Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Stranded in the year 10,000, Kent—an average Joe turned clone—must survive, explore, and rebuild civilization with the help of a snarky AI. Craft, farm, and automate in this 2D craftervania adventure as you uncover Earth’s secrets and kickstart humanity, one machine at a time."
-  },
-  {
-    "appId": 3514930,
-    "name": "Empyreal Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Empyreal is a complex, challenging, feature-rich action RPG. In a far-flung corner of the galaxy an Expedition arrives on a hitherto unexplored planet to find a colossal Monolith built by a lost civilisation. Venture inside the Monolith and face the automatons that yet remain."
   },
   {
     "appId": 2924780,
@@ -5806,6 +5749,102 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
+    "appId": 5551200,
+    "name": "Blast Project Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A 2D action platformer inspired by the old greats like MegaMan X and Contra. Battle your way through the robot horde, with classic platformer levels and high speed shoot-em-up style stages",
+    "coop": false
+  },
+  {
+    "appId": 5253350,
+    "name": "Lootale Slash",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Lootale Slash is a pixel-art action MMORPG. Explore a shared world, choose from six classes, conquer dungeons and world bosses, hunt rare gear, and create a playstyle that is truly your own.",
+    "coop": true
+  },
+  {
+    "appId": 5510590,
+    "name": "Miner Shop Simulator : Prologue",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Miner Shop Simulator is a hands-on mining and shop management sim. Dig for resources, refine raw ore into valuable goods, stock your shelves, serve customers, and grow a small mining shop into a thriving business.",
+    "coop": true
+  },
+  {
+    "appId": 5103030,
+    "name": "a sproutingale",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A hand-made dual-story delivered through handwriting and mixed media illustrations: Ek'mer guides the fae-kind on their journey through Hell while two doctoral students, Gus &amp; Gwen, become friends.",
+    "coop": false
+  },
+  {
+    "appId": 5590730,
+    "name": "HONKSHOT",
+    "kind": "free",
+    "genre": "Action",
+    "description": "HONKSHOT is a fast-paced arcade car-combat game where you drift, jump, and blast your way to ten eliminations in four-car Deathmatch! Play online with friends, practice solo against bots, or take on 20-car Weapon Race and Junkyard Royale.",
+    "coop": true
+  },
+  {
+    "appId": 5381720,
+    "name": "Artillery Deluxe",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A turn-based artillery duel with 40 weapons and destructible terrain. Draft your arsenal, adjust your aim, account for wind and outscore your opponent. Battle the AI, share one computer with a friend, or connect over LAN and direct online multiplayer.",
+    "coop": true
+  },
+  {
+    "appId": 5220670,
+    "name": "BE@RBRICK HEROES",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Run, jump, and race your way to the finish together! Create your own missions, collect a variety of BE@RBRICK(BEARBRICK), and explore a growing MMORPG world filled with adventure. Play, create, and connect your way. LET'S PLAY &amp; CONNECT!",
+    "coop": true
+  },
+  {
+    "appId": 4824200,
+    "name": "Desert Survival",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Survive 15 minutes in a desert that wants you dead. Fight swarms out of Arabian folklore, forge elemental builds and weapon evolutions, answer daily contracts, and grow stronger between runs with deep skill trees. Free to play - every run tells a different story.",
+    "coop": false
+  },
+  {
+    "appId": 5178800,
+    "name": "Dragonbound: Wings of Magic",
+    "kind": "free",
+    "genre": "Action",
+    "description": "· A revolutionary dragon-riding magic adventure! · Log in to claim the exclusive SSR pet &quot;&quot;Dudu River Sprite&quot;&quot;! · Wonders below. Dragons above.",
+    "coop": true
+  },
+  {
+    "appId": 4417600,
+    "name": "Yarn-Ball!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Yarn-Ball! is a multiplayer sandbox game where you explore various custom created worlds as a cat! :3",
+    "coop": true
+  },
+  {
+    "appId": 4444880,
+    "name": "Ascend",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Climb, struggle, and cooperate your way to the summit—solo or chained to your friends. Collect items that attach to your chain and make the climb even harder. Face dangerous obstacles, solve challenging puzzles, and try not to drag your friends down. Can you and your friends reach the top?",
+    "coop": true
+  },
+  {
+    "appId": 5682720,
+    "name": "Doji Run: Stock Market 3.0 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The first three weeks of Doji Run, free. A real-time roguelite deckbuilder on a live stock chart: play chips onto a 60-second candlestick tape, draw the lines the price bounces off, and break the Friday bosses. Post your best run to the demo leaderboard.",
+    "coop": false
+  },
+  {
     "appId": 3516400,
     "name": "Princess Maker: Children of Revelation Demo",
     "kind": "demo",
@@ -5814,11 +5853,147 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5551200,
-    "name": "Blast Project Demo",
+    "appId": 5386280,
+    "name": "The Adventurer's Guide to Another World Demo",
     "kind": "demo",
     "genre": "Action",
-    "description": "A 2D action platformer inspired by the old greats like MegaMan X and Contra. Battle your way through the robot horde, with classic platformer levels and high speed shoot-em-up style stages",
+    "description": "A delightful action adventure set in a mysterious another world! Defeat enemies in satisfying hack-and-slash combat, and explore dungeons filled with puzzles. Combine unique skills and gear to raise the ultimate adventurer and save the continent!",
     "coop": false
+  },
+  {
+    "appId": 5650780,
+    "name": "Frontier Command Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try Frontier Command free. Lead the Frontline army — all 20 units, from pistol soldiers to war mechs — against the scrap-built Wasteland Clans or the endless Swarm in fast five-lane pixel battles. Four difficulties, zero mercy.",
+    "coop": false
+  },
+  {
+    "appId": 5642290,
+    "name": "Hermetica Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "After a great war, only one reference box survived - and you have it. The vendor sends robots for inspection, but doesn't always tell the truth. In this demo you check the papers, seal them, and drive the robot yourself. Miss a fault - it shows up mid-fight. Full game: Hermetica store page.",
+    "coop": false
+  },
+  {
+    "appId": 5506270,
+    "name": "Blade of the Cultist Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A roguelike deckbuilder in a blighted land. Build a deck, forge gear into set bonuses, and feed a carnage meter that arms mid-fight. Three factions court you on the road - kneel to one and your deck is remade in its image.",
+    "coop": false
+  },
+  {
+    "appId": 5544620,
+    "name": "Tourist Infestation Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5583950,
+    "name": "Queued for Destruction Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try the first eight defenses of Queued for Destruction. Fight zombie hordes, build your talent tree, and procure, fuse and enhance weapons. Protect your mining carts, defeat the first boss, and keep your progress for the full game.",
+    "coop": false
+  },
+  {
+    "appId": 5052730,
+    "name": "Lich Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "A first-person, grid-based dungeon crawler powered by full D&amp;D 5th Edition rules. Lead a party of four through one level of a gothic dungeon in turn-based combat against the undead, in this demo for The Lich - A Dungeon of Despair, releasing December 2026.",
+    "coop": false
+  },
+  {
+    "appId": 5460070,
+    "name": "Lootbox Inc.: The TCG Card Battler Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The TCG autobattler. Lootbox Inc. is the ultimate number-go-up deckbuilder. Collect powerful loot, build crazy decks, discover unexpected synergies, and stack insane combos. Easy to learn, hard to master. Play at your own pace, solo or against other players!",
+    "coop": true
+  },
+  {
+    "appId": 5570020,
+    "name": "Saurora",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Survive as a dinosaur on a 4 km island. Start as a hatchling, find food and water, stay away from the wrong animals and grow up. Play alone in free roam, or join an online server with friends, strangers and things that want to eat you.",
+    "coop": true
+  },
+  {
+    "appId": 5406780,
+    "name": "Ludo Wala 3D & Action",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Play Ludo, Snakes &amp; Ladders and Stairs in 3D with 2 to 4 players. Share a screen for local play or meet friends online across PC, mobile and browser. Throw toys, send reactions and choose your table's look",
+    "coop": true
+  },
+  {
+    "appId": 3463440,
+    "name": "GridController",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An online power company tycoon. Start with an exercise bike wired to a car battery and a street full of dark houses, and grow it into a utility that lights whole regions with solar, wind, gas, hydro and nuclear, on a grid you wire yourself.",
+    "coop": true
+  },
+  {
+    "appId": 5125120,
+    "name": "Nooksville",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Make yourself at home in Nooksville, a free-to-play online social sandbox. Customize your character, build and decorate your own space, and hang out with friends. Explore the city, play sports, drive, fly, or take a ride together.",
+    "coop": true
+  },
+  {
+    "appId": 5437770,
+    "name": "牛来沉默",
+    "kind": "free",
+    "genre": "Action",
+    "description": "无套路、无强制消费 耐玩性佳：海量特色玩法持续更新，长久陪伴乐趣无穷！ 匠心巨制：团队潜心一年重磅打造，热血体验诚意奉上！ 人气保障：专注打造火爆大服，激情永不落幕！",
+    "coop": true
+  },
+  {
+    "appId": 5344130,
+    "name": "LEARN CHINESE WITH 1000 PRINCES",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Learn Chinese from scratch with 1000 princes! Choose from Chinese courses at different levels and themed courses taught by the prince teachers, ask them questions and receive their answers. Each prince teacher shares his own story while teaching you Chinese.",
+    "coop": false
+  },
+  {
+    "appId": 4232570,
+    "name": "온에어, 온기",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Take charge of a small radio station as its new producer. Plan broadcasts, manage your crew, negotiate ad contracts, and connect with listeners over 365 days. Every decision shapes your station's future—and how its story ends.",
+    "coop": false
+  },
+  {
+    "appId": 5420230,
+    "name": "DualBeats",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Notes flow in from both sides toward the center. Play solo with both hands, or team up with a friend on one screen. You never have to chase the notes themselves, so you can focus purely on the music. Build charts for your own songs with the built-in editor and share them easily as QR images.",
+    "coop": true
+  },
+  {
+    "appId": 5093040,
+    "name": "Trails of Starlight",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Trails of Starlight is a Japanese-style fantasy RPG with real-time combat. Explore a starlit continent with lost astral ruins and elemental Stellar Spirits. Travel with companions across kingdoms, snowfields and deserts, and uncover ancient truths beneath the starry sky.",
+    "coop": true
+  },
+  {
+    "appId": 5578650,
+    "name": "Lumanto",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A free fantasy RPG with heroes and 350+ magical creatures. Play on your own whenever you want, or join a live stream's caravan from Steam or via Twitch or Kick chat. Build your heroes, tame creatures and forge your gear.",
+    "coop": true
   }
 ];
