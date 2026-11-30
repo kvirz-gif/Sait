@@ -198,6 +198,7 @@ export default function App() {
                 {(["all", "free", "demo", "coop"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? `Все (${games.length})` : value === "free" ? `Бесплатные (${games.filter(game => game.kind === "free").length})` : value === "demo" ? `Демо (${games.filter(game => game.kind === "demo").length})` : `Кооп (${games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length})`}</button>)}
               </div>
             </div>
+            <div className="genre-toolbar"><span>ЖАНРЫ</span>{genreOptions.map(genre => <button key={genre} className={genreFilter === genre ? "genre-chip active" : "genre-chip"} onClick={() => setGenreFilter(genre)}>{genre}</button>)}</div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
