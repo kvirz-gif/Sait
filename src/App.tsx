@@ -42,7 +42,6 @@ const vipCandidates: Game[] = [
   { appId: 4895870, name: "Dumpster Gang Demo", kind: "demo", genre: "Экшен · Симулятор · Кооператив", description: "Играйте за енотов, выполняйте безумные задания в кооперативе.", coop: true, featured: true },
   { appId: 5667540, name: "Put Out The Sun Demo", kind: "demo", genre: "Симулятор · Кооператив · Стратегия", description: "Вместе тушите звезду в необычной кооперативной игре.", coop: true, featured: true },
   { appId: 4019420, name: "REANIMAL Demo", kind: "demo", genre: "Хоррор · Приключение · Кооператив", description: "Исследуйте мрачный мир и выживайте вдвоём.", coop: true, featured: true },
-  { appId: 224260, name: "No More Room in Hell", kind: "free", genre: "Экшен · Хоррор · Кооператив", description: "Бесплатный кооперативный зомби-шутер.", coop: true, featured: true },
   { appId: 3564740, name: "Where Winds Meet", kind: "free", genre: "Экшен · RPG · Открытый мир", description: "Исследуйте большой мир древнего Китая в бесплатном приключении.", featured: true },
 ];
 
@@ -208,13 +207,13 @@ export default function App() {
   }), [games, search, filter, genreFilter]);
 
   const genreOptions = useMemo(() => ["Все жанры", ...Array.from(new Set(games.flatMap(game => game.genre.split(" · ").map(value => value.trim())))).sort((a,b) => a.localeCompare(b, "ru"))], [games]);
-  const vipGames = useMemo(() => [...games.filter(game => vipCandidates.some(vip => vip.appId === game.appId)), ...customGames], [games, customGames]);
+  const vipGames = useMemo(() => [...games.filter(game => game.appId !== 224260 && vipCandidates.some(vip => vip.appId === game.appId)), ...customGames.filter(game => game.appId !== 224260)], [games, customGames]);
 
   function addCustomVipGame() {
     const appId = Number(newGameId.trim());
     const name = newGameName.trim();
     if (!name || !Number.isSafeInteger(appId) || appId <= 0 || games.some(game => game.appId === appId)) return;
-    const game: Game = { appId, name, kind: newGameKind, genre: newGameGenre.trim() || "Инди", description: "Добавлено пользователем в VIP-подборку.", coop: newGameCoop, featured: true };
+    const game: Game = { appId, name, kind: newGameKind, genre: newGameGenre.trim() || "Инди", description: "Добавлено пользователем в премиум-подборку.", coop: newGameCoop, featured: true };
     const next = [...customGames, game];
     setCustomGames(next);
     setGames(current => [...current, game]);
@@ -234,10 +233,10 @@ export default function App() {
         </a>
         <div className="topbar-actions">
           <span className="top-note"><i /> НОВОГОДНИЙ КАТАЛОГ</span>
-          <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить музыку" : "Включить музыку"} title={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"}>
-            <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "ЗИМНИЙ БИТ ВКЛ" : "ЗИМНИЙ БИТ ВЫКЛ"}
+          <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"} title={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"}>
+            <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "НОВОГОДНЯЯ МУЗЫКА: ВКЛ" : "НОВОГОДНЯЯ МУЗЫКА: ВЫКЛ"}
           </button>
-          <button className="vip-button" type="button" onClick={() => { setSelected(null); setVipOpen(value => !value); }}>{vipOpen ? "✦ ЗАКРЫТЬ VIP" : "✦ VIP"}</button>
+          <button className="vip-button" type="button" onClick={() => { setSelected(null); setVipOpen(value => !value); }}>{vipOpen ? "✦ ЗАКРЫТЬ ПРЕМИУМ ИГРЫ" : "✦ ПРЕМИУМ ИГРЫ"}</button>
         </div>
       </header>
 
@@ -282,7 +281,7 @@ export default function App() {
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
-            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В VIP</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="vip-cover" alt={game.name} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
+            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">ПРЕМИУМ ИГРЫ</div><h2>Премиум игры<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В ПРЕМИУМ</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="vip-cover" alt={game.name} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
             <nav className="category-tabs" aria-label="Категории игр">
               {(["demo", "coop", "free", "all"] as Filter[]).map(value => <button key={value} className={filter === value ? "category-tab active" : "category-tab"} onClick={() => { setFilter(value); setGenreFilter("Все жанры"); }}>{value === "demo" ? "ДЕМО" : value === "coop" ? "КООП" : value === "free" ? "БЕСПЛАТНЫЕ ИГРЫ" : "ВСЕ ИГРЫ"}<small>{value === "demo" ? games.filter(game => game.kind === "demo").length : value === "coop" ? games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length : value === "free" ? games.filter(game => game.kind === "free").length : games.length}</small></button>)}
             </nav>
