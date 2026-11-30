@@ -84,8 +84,6 @@ export async function loadVerifiedSeeds(games: Game[]): Promise<Game[]> {
     const batch = await Promise.all(games.slice(index, index + 5).map(verifyDemo));
     verified.push(...batch.filter((game): game is Game => game !== null));
   }
-  const verifiedDemos = verified.filter(game => game.kind === "demo").length;
-  const verifiedFree = verified.filter(game => game.kind === "free").length;
   // Fail closed: never show unverified candidates when Steam or the proxy is unavailable.
   // In particular, never fall back to the raw list, which can contain paid games.
   return verified;
