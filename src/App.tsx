@@ -109,13 +109,34 @@ export default function App() {
   }
 
   useEffect(() => {
-    // Use the latest CI-verified Steam snapshot immediately. The catalogue no longer
-    // depends on third-party CORS proxies at page startup.
-    const existingIds = new Set(verifiedGames.map(game => game.appId));
-    const vipOnly = vipCandidates.filter(game => !existingIds.has(game.appId));
-    setGames([...verifiedGames, ...vipOnly]);
-    try { const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[]; if (Array.isArray(saved)) { setCustomGames(saved); setGames(current => [...current, ...saved.filter(item => !current.some(game => game.appId === item.appId))]); } } catch { /* ignore invalid local custom catalogue */ }
-    setLoading(false);
+    let active = true;
+    const loadLatestCatalogue = async () => {
+      try {
+        const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) return;
+        const latest = await response.json() as Game[];
+        if (!active || !Array.isArray(latest)) return;
+        const valid = latest.filter(game => Number.isInteger(game.appId) && game.appId > 0 && (game.kind === "demo" || game.kind === "free"));
+        setGames(current => {
+          let saved: Game[] = [];
+          try {
+            const parsed = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]");
+            if (Array.isArray(parsed)) saved = parsed;
+          } catch { /* ignore invalid local custom catalogue */ }
+          const ids = new Set(valid.map(game => game.appId));
+          const extras = [...vipCandidates, ...saved].filter(game => !ids.has(game.appId));
+          return [...valid, ...extras.filter((game, index) => extras.findIndex(item => item.appId === game.appId) === index)];
+        });
+      } catch { /* keep the last verified catalogue when refresh is unavailable */ }
+      finally { if (active) setLoading(false); }
+    };
+    void loadLatestCatalogue();
+    const refreshTimer = window.setInterval(() => { void loadLatestCatalogue(); }, 30_000);
+    try {
+      const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[];
+      if (Array.isArray(saved)) setCustomGames(saved);
+    } catch { /* ignore invalid local custom catalogue */ }
+    return () => { active = false; window.clearInterval(refreshTimer); };
   }, []);
 
   useEffect(() => {
