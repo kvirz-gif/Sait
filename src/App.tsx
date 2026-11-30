@@ -123,7 +123,7 @@ export default function App() {
         const latest = await response.json() as Game[];
         if (!active || !Array.isArray(latest)) return;
         const valid = latest.filter(game => Number.isInteger(game.appId) && game.appId > 0 && (game.kind === "demo" || game.kind === "free"));
-        setGames(current => {
+        setGames(() => {
           let saved: Game[] = [];
           try {
             const parsed = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]");
