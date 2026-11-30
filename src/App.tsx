@@ -220,7 +220,20 @@ export default function App() {
     return () => { active = false; };
   }, [selected]);
 
-  useEffect(() => { startMusic(); }, []);
+  useEffect(() => {
+    const resumeOnFirstInteraction = (event: Event) => {
+      if (event.target instanceof Element && event.target.closest(".music-toggle")) return;
+      window.removeEventListener("pointerdown", resumeOnFirstInteraction);
+      window.removeEventListener("keydown", resumeOnFirstInteraction);
+      startMusic();
+    };
+    window.addEventListener("pointerdown", resumeOnFirstInteraction);
+    window.addEventListener("keydown", resumeOnFirstInteraction);
+    return () => {
+      window.removeEventListener("pointerdown", resumeOnFirstInteraction);
+      window.removeEventListener("keydown", resumeOnFirstInteraction);
+    };
+  }, []);
 
   useEffect(() => () => {
     if (musicTimerRef.current !== null) window.clearInterval(musicTimerRef.current);
