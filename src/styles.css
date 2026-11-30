@@ -154,3 +154,37 @@ footer{border-color:#34443c}
 100%{top:110vh;transform:translate3d(-18px,0,0) rotate(360deg);opacity:0}
 }
 @media(prefers-reduced-motion:reduce){.snowflake{animation-name:snowflake-fall-fixed!important;animation-duration:24s!important;animation-play-state:running!important;display:block!important}}
+
+
+/* Snowfall v2: glossy volumetric blue-white flakes with reliable vertical motion */
+.snowfall{
+ position:fixed!important;inset:0!important;width:100vw!important;
+ height:100vh!important;height:100dvh!important;overflow:hidden!important;
+ pointer-events:none!important;z-index:0!important;transform:none!important;
+ background:none!important;opacity:1!important
+}
+.snowflake{
+ position:absolute!important;top:-50px!important;display:block!important;
+ border-radius:50%!important;
+ background:radial-gradient(circle at 30% 24%,#fff 0 9%,#f7fdff 18%,#c9e5f1 43%,#78a5ba 72%,#e9f7ff 100%)!important;
+ box-shadow:inset -2px -3px 5px #31546a77,inset 2px 2px 4px #fff,0 0 7px #dff5ff99!important;
+ opacity:.82!important;animation-name:snow-sphere-fall-fixed!important;
+ animation-timing-function:linear!important;animation-iteration-count:infinite!important;
+ animation-fill-mode:both!important;will-change:top,transform!important
+}
+.snowflake svg{display:none!important}
+.snowflake:after{
+ content:""!important;position:absolute!important;left:22%!important;top:14%!important;
+ width:24%!important;height:19%!important;border-radius:50%!important;
+ background:#fff!important;filter:blur(1px)!important;opacity:.95!important
+}
+@keyframes snow-sphere-fall-fixed{
+ 0%{top:-50px;transform:translate3d(0,0,0) rotate(0deg);opacity:0}
+ 8%{opacity:.82}
+ 50%{top:50vh;transform:translate3d(24px,0,0) rotate(180deg);opacity:.82}
+ 100%{top:110vh;transform:translate3d(-18px,0,0) rotate(360deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+ .snowfall{display:block!important}
+ .snowflake{display:block!important;animation-name:snow-sphere-fall-fixed!important;animation-duration:24s!important;animation-play-state:running!important}
+}
