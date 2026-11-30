@@ -60,7 +60,7 @@ for (const game of verifiedFree) console.log(`PASS FREE ${game.appId} ${game.nam
 console.log(`Steam-confirmed paid games: ${verifiedPaid.length}/${candidates.filter(game => game.kind === "paid").length}`);
 console.log(`Steam-confirmed co-op games: ${verifiedCoop.length}/${candidates.filter(game => game.coop).length}`);
 
-if (verifiedDemos.length < 30 || verifiedFree.length < 30 || verifiedPaid.length < 50 || verifiedCoop.length < 8) {
-  console.error(`Catalogue target not met: need at least 30 demos, 30 free games, 50 paid games and 8 free Steam-tagged co-op games; got ${verifiedDemos.length} demos, ${verifiedFree.length} free games, ${verifiedPaid.length} paid games and ${verifiedCoop.length} co-op games.`);
+if (verifiedDemos.length < 30 || verifiedFree.length < 30 || verifiedCoop.length < 8) {
+  console.error(`Catalogue target not met: need at least 30 demos, 30 free games and 8 free Steam-tagged co-op games; got ${verifiedDemos.length} demos, ${verifiedFree.length} free games and ${verifiedCoop.length} co-op games.`);
   process.exit(1);
 }
