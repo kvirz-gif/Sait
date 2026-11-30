@@ -5,7 +5,7 @@ const snapshotPath = new URL("../src/verified-games.ts", import.meta.url);
 const jsonPath = new URL("../public/catalog.json", import.meta.url);
 const statePath = new URL("./bulk-catalog-state.json", import.meta.url);
 const source = await readFile(snapshotPath, "utf8");
-const match = source.match(/export const verifiedGames: Game\\[\\] = ([\\s\\S]*);\\s*$/);
+const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*$/);
 if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
@@ -37,7 +37,7 @@ function idsFrom(payload) {
   for (const item of payload?.items || []) { const id=Number(item.id||item.appid); if(Number.isInteger(id)&&id>0) ids.add(id); }
   const html=payload?.results_html||payload?.html||"";
   for(const m of html.matchAll(/data-ds-appid=["']([0-9,]+)["']/g)) for(const raw of m[1].split(",")){const id=Number(raw);if(Number.isInteger(id)&&id>0)ids.add(id);}
-  for(const m of html.matchAll(/data-ds-itemkey=["']App_(\\d+)["']/g)) ids.add(Number(m[1]));
+  for(const m of html.matchAll(/data-ds-itemkey=["']App_(\d+)["']/g)) ids.add(Number(m[1]));
   return [...ids];
 }
 async function details(id) {
@@ -95,9 +95,9 @@ for(const category of ["demo","free","coop"]) {
   if(count(category)>=TARGET) state.complete[category]=true;
 }
 const result=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
-const output="import type { Game } from \"./games\";\\n\\n// Automatically refreshed from Steam Store search and App Details.\\nexport const verifiedGames: Game[] = "+JSON.stringify(result,null,2)+";\\n";
+const output="import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = "+JSON.stringify(result,null,2)+";\n";
 await mkdir(new URL("../public/",import.meta.url),{recursive:true});
 await writeFile(snapshotPath,output,"utf8");
 await writeFile(jsonPath,JSON.stringify(result),"utf8");
-await writeFile(statePath,JSON.stringify(state,null,2)+"\\n","utf8");
+await writeFile(statePath,JSON.stringify(state,null,2)+"\n","utf8");
 console.log("BULK TOTAL",result.length,"demos",count("demo"),"free",count("free"),"coop",count("coop"),"targets",JSON.stringify(state.complete));
