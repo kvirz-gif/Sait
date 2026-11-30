@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: steam-catalogue-refresh
@@ -37,4 +38,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Steam catalogue"
             git push
+            gh workflow run deploy-pages.yml --ref main
           fi
