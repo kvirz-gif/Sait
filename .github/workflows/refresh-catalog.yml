@@ -1,6 +1,11 @@
 name: Refresh Steam Catalogue
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-catalog.yml"
+      - "scripts/refresh-steam-catalog.mjs"
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
