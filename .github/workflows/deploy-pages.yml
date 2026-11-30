@@ -30,6 +30,8 @@ jobs:
       - name: Refresh verified Steam catalogue
         run: npm run catalog:refresh
       - name: Save verified catalogue snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
