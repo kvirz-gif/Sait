@@ -75,15 +75,14 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
-    // Render the complete curated catalogue immediately; live Steam verification
-    // refreshes it in the background and must never leave the page blank.
-    setGames(catalogSeeds);
+    // Do not expose candidate entries before Steam confirms their actual type and price.
+    setGames([]);
     loadVerifiedSeeds(catalogSeeds)
       .then(found => {
         if (active && found.length > 0) setGames(found);
       })
       .catch(() => {
-        if (active) setGames(catalogSeeds);
+        if (active) setGames([]);
       })
       .finally(() => {
         if (active) setLoading(false);
