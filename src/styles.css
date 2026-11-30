@@ -79,8 +79,8 @@ footer{border-color:#34443c}
 .category-tab.active small{background:#78572c;color:#fff}
 .genre-toolbar{margin:0 0 18px;padding:12px 0;border-bottom:1px solid #34443c}
 .toolbar{margin:0 0 24px}
-.snowfall{overflow:hidden}
-.snowflake{position:fixed;top:-24px;z-index:0;display:block;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 30% 24%,#fff 0 9%,#f7fdff 18%,#c9e5f1 43%,#78a5ba 72%,#e9f7ff 100%);box-shadow:inset -2px -3px 5px #31546a77,inset 2px 2px 4px #fff,0 0 7px #dff5ff99;opacity:.88;animation:snow-sphere-fall linear infinite}
+.snowfall{position:fixed!important;inset:0!important;width:100vw;height:100vh;height:100dvh;overflow:visible!important;pointer-events:none;z-index:0}
+.snowflake{position:absolute!important;top:-40px;z-index:0;display:block;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 30% 24%,#fff 0 9%,#f7fdff 18%,#c9e5f1 43%,#78a5ba 72%,#e9f7ff 100%);box-shadow:inset -2px -3px 5px #31546a77,inset 2px 2px 4px #fff,0 0 7px #dff5ff99;opacity:.88;animation:snow-sphere-fall linear infinite}
 .snowflake:after{content:"";position:absolute;left:22%;top:14%;width:24%;height:19%;border-radius:50%;background:#fff;filter:blur(1px);opacity:.95}
 @keyframes snow-sphere-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}8%{opacity:.9}50%{transform:translate3d(24px,52vh,0) rotate(180deg)}92%{opacity:.9}100%{transform:translate3d(-18px,110vh,0) rotate(360deg);opacity:0}}
 @media(max-width:800px){.category-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.category-tab{min-height:58px}}
@@ -120,3 +120,7 @@ footer{border-color:#34443c}
 .snowflake:nth-child(4n){opacity:.28}
 .snowflake:nth-child(5n){opacity:.17}
 @media(max-width:520px){.snowflake{opacity:.24}.snowflake:nth-child(5n){opacity:.13}}
+
+/* Keep the snowfall layer pinned to the viewport while the page scrolls */
+.snowfall{position:fixed!important;inset:0!important;height:100vh;height:100dvh;overflow:visible!important;pointer-events:none!important;transform:none!important}
+.snowflake{position:absolute!important;will-change:transform;pointer-events:none!important}
