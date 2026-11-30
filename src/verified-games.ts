@@ -2774,13 +2774,6 @@ export const verifiedGames: Game[] = [
     "description": "MAKE YOUR WAY TO THE TOP OF MINDSCAPE TOWER. DELVE INTO THE MINDS OF YOUR OPPONENTS IN THIS MICROGAME FRENZY. BE CONSUMED BY THE TRUTH THEY SPEAK TO YOU, IN THE CEREBRAL BATTLE OF SIGHT AND SOUND HIDDEN WITHIN EACH OF US."
   },
   {
-    "appId": 2875110,
-    "name": "Commander Quest Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Congratulations! You just found a 'one of a kind' roguelike that combines deck-building card game and auto battle strategy game! Consider unit counters, then create powerful synergy by breaking down the boundaries between the battlefield and cards, then lead your army to victory!"
-  },
-  {
     "appId": 3472400,
     "name": "PHASE ZERO Demo",
     "kind": "demo",
@@ -2814,13 +2807,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Dive into the Little Big Adventure – Twinsen’s Quest remake with this first ever exclusive demo!"
-  },
-  {
-    "appId": 2941730,
-    "name": "Bloodthief Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bloodthief is an ultra-fast melee dungeon-runner where you use momentum to parkour through hazardous dungeons and brutally slash through enemies. Speed-run through medieval dungeons and castles and learn what dark secrets lie beneath the surface."
   },
   {
     "appId": 3112070,
@@ -2884,20 +2870,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "In a hand-drawn black and white dungeon crawler RPG inspired by classic D&amp;D of the 80’s - Roll Dice, Fight Monsters, Loot Dungeons, Embrace Death, and unravel The Secret of Weepstone."
-  },
-  {
-    "appId": 2893830,
-    "name": "The Precinct Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game."
-  },
-  {
-    "appId": 2940200,
-    "name": "Haste Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Run fast, soar through the air, and master your landings as you speed through procedural worlds to outrun the end of the universe!"
   },
   {
     "appId": 3033620,
@@ -5294,34 +5266,6 @@ export const verifiedGames: Game[] = [
     "description": "Enter the world of CHORDIOID, the musical JRPG where you battle to the beat, and get a taste of the action in CHORDIOID: First Breath, a demo spanning the opening chapter of the full game."
   },
   {
-    "appId": 2925280,
-    "name": "Tlatoani: Aztec Cities Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Discover the wonders of the Aztec Civilization as you build your own magnificent metropolis in this ancient city builder adorned with beautiful hand drawn 2D graphics. From humble beginnings rise to build, trade and conquer to become Tlatoani (Emperor)."
-  },
-  {
-    "appId": 2924270,
-    "name": "Hazard Pay Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "In this pixel-art dystopian block-pushing puzzler, a shadowy client has hired you to navigate a network of hazardous secret labs. Find a way to clean the scene and destroy the ███████. Take the money, do the job, don’t ask questions."
-  },
-  {
-    "appId": 2934700,
-    "name": "Grit and Valor - 1949 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dieselpunk real-time tactics roguelite set in an alt-history World War 2. In this Demo version of Grit and Valor – 1949, you’ll take command of an elite Mech Squadron in an against-the-odds campaign to Liberate the British Isles!"
-  },
-  {
-    "appId": 2935360,
-    "name": "Blood Typers Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "TYPE TO KILL in this survival horror adventure. Alone or with friends, explore a sprawling cursed film studio as its horror movies bleed into reality. Choose from a roster of characters then plan your escape from this bloody homage to old school horror. But remember... death is just a typo away."
-  },
-  {
     "appId": 2928230,
     "name": "There is NO PLAN B - Episode 0",
     "kind": "demo",
@@ -5765,6 +5709,86 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG",
     "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5536390,
+    "name": "Glyphwild",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Glyphwild is a 3D bullet-heaven roguelite where runes combine. Socket a fireball under a lightning rune and fireballs rain on shocked foes. Wire wild rune chains, carve through thousands of creatures and towering bosses across 6 living vales, alone or in online co-op.",
+    "coop": true
+  },
+  {
+    "appId": 4633650,
+    "name": "Cluckin' Crash",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Cluckin’ Crash is an asymmetrical multiplayer party game where a chicken sprints through wild platform courses while a driver tries to crash, ram, and knock it off the map. Fast-paced best-of-five rounds create unpredictable physics chaos.",
+    "coop": true
+  },
+  {
+    "appId": 3513130,
+    "name": "Infinilearn Math Game",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A retro-style math RPG where students battle monsters by solving math problems. Explore an epic story, level up your character, and master math. Used by 100,000+ students and teachers.",
+    "coop": true
+  },
+  {
+    "appId": 5099900,
+    "name": "Bundoro",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A Pomodoro timer, desktop companion, and Steam Inventory game.",
+    "coop": true
+  },
+  {
+    "appId": 5513350,
+    "name": "Up, Up! Neon Stairs",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Same way? Climb. Other way? Turn. A two-button neon stair race where your brain must keep up with your fingers. Who's the fastest thinker? Find out in 1v1s, 4-player races with items and crumbling-stair Survival. 300+ outfits, Neon Pets, an idle world stroll. Free to play, with browser cross-play.",
+    "coop": true
+  },
+  {
+    "appId": 4773320,
+    "name": "Bet Shop Simulator Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Run the neighborhood betting shop! Print bet slips, count out change and watch the match with your customers. A goal shakes the whole shop, a losing slip gets a TV smashed. Clean up, decorate, expand.",
+    "coop": false
+  },
+  {
+    "appId": 5584050,
+    "name": "AI Mogul",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "AI Mogul is a management sim about running an AI company. You start with a small team, find enough GPUs and power to train your models, and then try to sell them in a market where several other AI companies want the same customers.",
+    "coop": false
+  },
+  {
+    "appId": 3784840,
+    "name": "H.A.M. – Hamster Automated Mining",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An idle clicker-management hybrid: Exploit your hamsters (yes, humanely, of course) to mine Bitecoins for you. But watch out — they have needs. SO send them to the spa or get some burgers at the inbuild diner and don’t let them unionize!",
+    "coop": false
+  },
+  {
+    "appId": 5386090,
+    "name": "HexWorldDefence",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A hex-tile tower defense where every unit you place becomes part of the enemy's path. Build a maze, evolve your units and hold out for 51 waves.",
+    "coop": false
+  },
+  {
+    "appId": 5547370,
+    "name": "文明融合",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A history-driven merge puzzler. Water meets fire and becomes steam; steam pushes the first machine — 223 elements, 10 Chinese dynasties, 74 levels, from a Stone Age campfire to a Qing-era firearms workshop. Every invention cites a real source.",
     "coop": false
   }
 ];
