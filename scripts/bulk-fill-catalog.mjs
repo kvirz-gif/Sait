@@ -71,7 +71,7 @@ for(const category of ["demo","free","coop"]) {
   if(count(category)>=TARGETS[category]S[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
-    if(added>=PER_CATEGORY||count(category)>=TARGET) break;
+    if(added>=PER_CATEGORY||count(category)>=TARGETS[category]) break;
     scanned++;
     const old=byId.get(id);
     if(old && (category!=="coop" || old.coop===true)) continue;
@@ -92,7 +92,7 @@ for(const category of ["demo","free","coop"]) {
     await wait(180);
   }
   console.log("BULK RESULT",category,"count",count(category),"added",added,"scanned",scanned);
-  if(count(category)>=TARGET) state.complete[category]=true;
+  if(count(category)>=TARGETS[category]) state.complete[category]=true;
 }
 const result=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
 const output="import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = "+JSON.stringify(result,null,2)+";\n";
