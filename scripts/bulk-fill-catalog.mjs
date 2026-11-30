@@ -68,7 +68,7 @@ function count(category) {
 }
 for(const category of ["demo","free","coop"]) {
   let added=0, scanned=0;
-  if(count(category)>=TARGETS[category]S[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
+  if(count(category)>=TARGETS[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
     if(added>=PER_CATEGORY||count(category)>=TARGETS[category]) break;
