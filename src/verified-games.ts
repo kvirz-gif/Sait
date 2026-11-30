@@ -278,7 +278,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Приключение · Симулятор",
     "description": "Попробуйте независимую демоверсию с достижениями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183990/744e609acd3e43449eb6f30ea3a6ad1de62c66fe/header.jpg?t=1789931054"
   },
   {
     "appId": 5324260,
@@ -286,7 +287,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Инди · Симулятор",
     "description": "Исследуйте необычную инди-демоверсию.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324260/2bf32430f12ec098845f1e8c85a73060977f187c/header.jpg?t=1791861546"
   },
   {
     "appId": 5153260,
@@ -294,7 +296,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Инди · Симулятор",
     "description": "Попробуйте демоверсию независимого проекта.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153260/b1d0887bc72ec242e08d4f99bd57d5b7d0c3f4c1/header.jpg?t=1791199439"
   },
   {
     "appId": 730,
@@ -302,7 +305,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Тактический шутер",
     "description": "Соревновательный командный шутер.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
   },
   {
     "appId": 2767030,
@@ -310,7 +314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · Командный шутер",
     "description": "Командные сражения с героями вселенной Marvel.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c82a472adcccdc8ad28c3a764150fb9629998a87/header_alt_assets_11.jpg?t=1795685356"
   },
   {
     "appId": 1172470,
@@ -318,7 +323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Королевская битва",
     "description": "Командная королевская битва с уникальными легендами.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367"
   },
   {
     "appId": 230410,
@@ -326,7 +332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · RPG",
     "description": "Динамичный кооперативный экшен в научно-фантастической вселенной.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104"
   },
   {
     "appId": 236390,
@@ -334,7 +341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Военный симулятор",
     "description": "Сражения на самолётах, танках и кораблях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702"
   },
   {
     "appId": 570,
@@ -342,7 +350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MOBA · Стратегия",
     "description": "Глубокая командная стратегия с сотнями героев.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503"
   },
   {
     "appId": 1085660,
@@ -350,7 +359,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Шутер · MMO",
     "description": "Научно-фантастический шутер с кооперативными миссиями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889"
   },
   {
     "appId": 438100,
@@ -358,7 +368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Социальная песочница",
     "description": "Общайтесь и исследуйте миры, созданные сообществом.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1795528802"
   },
   {
     "appId": 2139460,
@@ -366,7 +377,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Выживание · Открытый мир",
     "description": "Выживайте в странном постапокалиптическом мире.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1795070830"
   },
   {
     "appId": 2141910,
@@ -374,7 +386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Карточная стратегия",
     "description": "Собирайте колоды и сражайтесь в карточной стратегии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141910/894f736356409672add0bfd2b6a1ce13d30120c8/header.jpg?t=1794936786"
   },
   {
     "appId": 3513350,
@@ -382,7 +395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · RPG",
     "description": "Исследуйте открытый мир и сражайтесь в динамичной RPG.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/e8eba9795ee09675873ba60232a7ddcc4f222ad9/header.jpg?t=1794439536"
   },
   {
     "appId": 1973530,
@@ -390,7 +404,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Тактическая RPG",
     "description": "Соберите команду и отправляйтесь в мрачное приключение.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1793975559"
   },
   {
     "appId": 1449850,
@@ -398,7 +413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Карточная игра",
     "description": "Сражайтесь в цифровой версии коллекционной карточной игры.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158"
   },
   {
     "appId": 440,
@@ -406,7 +422,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Командный шутер",
     "description": "Классический командный шутер с разными классами персонажей.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372"
   },
   {
     "appId": 2073850,
@@ -414,7 +431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Шутер · Разрушения",
     "description": "Командные сражения на аренах с разрушаемым окружением.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1794480042"
   },
   {
     "appId": 578080,
@@ -422,7 +440,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Королевская битва",
     "description": "Высаживайтесь на остров и сражайтесь за победу.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1792718193"
   },
   {
     "appId": 552990,
@@ -430,7 +449,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Морской экшен",
     "description": "Управляйте боевыми кораблями в морских сражениях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/b98f971c803a39526941349ade8a8c8ad1bb7c25/header_alt_assets_18.jpg?t=1795788318"
   },
   {
     "appId": 2357570,
@@ -438,7 +458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Командный шутер",
     "description": "Командный геройский шутер с уникальными персонажами.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501"
   },
   {
     "appId": 1284210,
@@ -446,7 +467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG",
     "description": "Исследуйте огромный фэнтезийный мир вместе с другими игроками.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg?t=1791907845"
   },
   {
     "appId": 2074920,
@@ -454,7 +476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Кооперативный шутер · RPG",
     "description": "Сражайтесь с инопланетными противниками в кооперативе.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1794892609"
   },
   {
     "appId": 2507950,
@@ -462,7 +485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Тактический шутер",
     "description": "Масштабные тактические операции и командные бои.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1795759725"
   },
   {
     "appId": 9900,
@@ -470,7 +494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Космос",
     "description": "Создайте капитана и исследуйте вселенную Star Trek.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9900/52958e0d6ccd1f2397074b1d866513b5c5f49e79/header.jpg?t=1790701552"
   },
   {
     "appId": 714010,
@@ -478,7 +503,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Тренировка · Экшен",
     "description": "Тренируйте точность и реакцию в интерактивных упражнениях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1795555692"
   },
   {
     "appId": 2707930,
@@ -486,7 +512,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Приключение · Симулятор жизни",
     "description": "Стройте дом, занимайтесь ремёслами и исследуйте уютный мир.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/9684b2812591bfafc0085adfd1e7128e9203385e/header.jpg?t=1778603601"
   },
   {
     "appId": 291550,
@@ -494,7 +521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Файтинг · Платформер",
     "description": "Быстрые платформенные бои с десятками бойцов.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/9b8872bfc11df391e8eb3c1194a38a7bee4529e9/header_alt_assets_13.jpg?t=1795011072"
   },
   {
     "appId": 238960,
@@ -502,7 +530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action RPG",
     "description": "Исследуйте мрачный мир и создавайте собственную сборку героя.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224"
   },
   {
     "appId": 24200,
@@ -510,7 +539,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Супергерои",
     "description": "Создайте супергероя или злодея во вселенной DC.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24200/a7cb4d4f549431bb0e27d6bfa8b5a9c6766a422b/header.jpg?t=1792434219"
   },
   {
     "appId": 2437170,
@@ -518,7 +548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MOBA · Экшен",
     "description": "Сражайтесь богами мифов в командной MOBA.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437170/f9c294d02f4e9c2b6e262712dc4f3d1af0521d27/header_alt_assets_30.jpg?t=1794919952"
   },
   {
     "appId": 2429640,
@@ -526,7 +557,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Фэнтези",
     "description": "Исследуйте масштабный мир и участвуйте в массовых сражениях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429640/497cc638fa3186f1aeefddaff89eaaf6f0c2e7dd/header.jpg?t=1794461500"
   },
   {
     "appId": 99900,
@@ -534,7 +566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Приключение · Кооператив",
     "description": "Исследуйте подземелья и сражайтесь вместе с друзьями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/99900/header.jpg?t=1789593263"
   },
   {
     "appId": 225840,
@@ -542,7 +575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Шутер · Кооператив",
     "description": "Проходите кампанию Half-Life вместе с друзьями.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225840/header.jpg?t=1794376667"
   },
   {
     "appId": 223750,
@@ -550,7 +584,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Авиасимулятор · Кооператив",
     "description": "Управляйте военной авиацией и выполняйте задания вместе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223750/header.jpg?t=1795693998"
   },
   {
     "appId": 212500,
@@ -558,7 +593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Исследуйте Средиземье и отправляйтесь в приключения с друзьями.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212500/625fe5b96ed86652771ebfdabdeaceaf30882fae/header_alt_assets_8.jpg?t=1793216982"
   },
   {
     "appId": 206480,
@@ -566,7 +602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Проходите подземелья и сражайтесь в группе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206480/8d12e548ec3af349f6d7643522b55308f264c261/header_alt_assets_8.jpg?t=1793820247"
   },
   {
     "appId": 5214090,
@@ -574,7 +611,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Приключение · Кооператив",
     "description": "Управляйте маленькими гномами и исследуйте океан вместе с друзьями.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214090/d477420a65cc54a7540d8e0400bd793391922be4/header.jpg?t=1789775825"
   },
   {
     "appId": 5471710,
@@ -582,7 +620,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Физическая песочница",
     "description": "Стройте дороги, перемещайте камни и экспериментируйте с физикой.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471710/f6f7bd0685a71735fbd79045666ed019f5d6139b/header.jpg?t=1794878040"
   },
   {
     "appId": 5541510,
@@ -590,7 +629,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Инди · Симулятор",
     "description": "Попробуйте демоверсию необычной космической игры.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541510/07efe4ed569154a0681a02b8fb476c36c23137fb/header.jpg?t=1795366326"
   },
   {
     "appId": 5208630,
@@ -598,7 +638,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Кооператив · Комедия",
     "description": "Играйте с друзьями в комедийной кооперативной демоверсии.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208630/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1791984107"
   },
   {
     "appId": 5363350,
@@ -606,7 +647,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Хоррор · Приключение",
     "description": "Исследуйте мрачный мир в демоверсии хоррора.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363350/784c36f86cb069bf42894c749dd912d177053669/header.jpg?t=1793763431"
   },
   {
     "appId": 5166840,
@@ -614,7 +656,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Симулятор · Казуальная",
     "description": "Попробуйте демоверсию настольного компаньона.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166840/02c5560a4f7a9c4b27a927b0092e6be100911dd6/header.jpg?t=1793034106"
   },
   {
     "appId": 4264980,
@@ -622,7 +665,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Экшен · Кооператив",
     "description": "Охотьтесь на уток в кооперативной демоверсии.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264980/d628f9b074dec18334867b3d55fe425fa252aca6/header.jpg?t=1795723810"
   },
   {
     "appId": 5417580,
@@ -630,7 +674,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Хоррор · Экшен",
     "description": "Выживайте в аналоговом хорроре с необычными противниками.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417580/69315087a421a9120ccbe1e70865d11192fcb549/header.jpg?t=1793030540"
   },
   {
     "appId": 5374670,
@@ -638,7 +683,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Экшен · Приключение",
     "description": "Один игрок охотится, остальные пытаются спастись.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374670/48a4332982182a5b3a91bf23fea37fbb0732549f/header.jpg?t=1793558618"
   },
   {
     "appId": 5230460,
@@ -646,7 +692,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG · Стратегия",
     "description": "Попробуйте демоверсию ролевой стратегии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230460/8820a873ba502493fbffab43014ead7ea94a5d65/header.jpg?t=1789760668"
   },
   {
     "appId": 5539120,
@@ -654,7 +701,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Экшен",
     "description": "Короткая демоверсия независимой игры.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539120/c87fcacb795352861a94be56f4aeca9e6cfdded1/header.jpg?t=1794480097"
   },
   {
     "appId": 4957140,
@@ -662,7 +710,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Психологический хоррор",
     "description": "Исследуйте опасный комплекс и принимайте решения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957140/8cee1712c6173245e3714ac304d1ceffc5309436/header.jpg?t=1796031028"
   },
   {
     "appId": 5591760,
@@ -670,7 +719,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Приключение",
     "description": "Исследуйте открытое небо в демоверсии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591760/469a8620fd668cc2e3b5ad521a0a57c604c78088/header.jpg?t=1796054800"
   },
   {
     "appId": 5557290,
@@ -678,7 +728,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Стратегия · Симулятор",
     "description": "Управляйте ресурсами и исследуйте космическую среду.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557290/39f96ae3bedb7ed563307d446254841522c6b2d9/header.jpg?t=1795884072"
   },
   {
     "appId": 5553870,
@@ -686,7 +737,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG · Выживание",
     "description": "Постройте развитие персонажа в демоверсии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553870/84e9fe914d906dc3e6287c1b1ec68c5a6d151902/header.jpg?t=1795691116"
   },
   {
     "appId": 5344800,
@@ -694,7 +746,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Приключение",
     "description": "Откройте первую главу сюжетного приключения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344800/4bb8e0ef221363dd12c02d97dcd446bcb2ad1cc1/header.jpg?t=1792750033"
   },
   {
     "appId": 5226520,
@@ -702,7 +755,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Приключение · Головоломка",
     "description": "Решайте головоломки в необычном мире.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226520/62065aa99abff0d14fa931c356c8f79f6a0bae94/header.jpg?t=1793911865"
   },
   {
     "appId": 4370010,
@@ -710,7 +764,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Roguelike · Стратегия",
     "description": "Попробуйте демоверсию тактического roguelike.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370010/d9080c4a5ef1d87e919b0c163de704a47560450a/header.jpg?t=1784200391"
   },
   {
     "appId": 4305320,
@@ -718,7 +773,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Симулятор",
     "description": "Исследуйте необычную симуляцию.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4305320/7fa245b55673ea8bb7aafc4fd22430137978ce27/header.jpg?t=1782049280"
   },
   {
     "appId": 4153840,
@@ -726,7 +782,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Стратегия · Приключение",
     "description": "Попробуйте демоверсию фэнтезийного приключения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153840/a533e8d4e50471999633380e3f8d3023f275f8a1/header.jpg?t=1794645963"
   },
   {
     "appId": 5115550,
@@ -734,7 +791,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Симулятор · Стратегия",
     "description": "Проверьте свои навыки в симуляторе рынка.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1795706311"
   },
   {
     "appId": 5038150,
@@ -742,7 +800,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Симулятор · Стратегия",
     "description": "Планируйте логистику и управляйте потоками ресурсов.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038150/35a68f1922226478ba15dbd217b219d7df78d12d/header.jpg?t=1786047095"
   },
   {
     "appId": 3126370,
@@ -750,7 +809,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Стратегия · Градостроительство",
     "description": "Постройте поселение в демоверсии стратегии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1795529262"
   },
   {
     "appId": 216150,
@@ -758,7 +818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Исследуйте яркий двухмерный мир и объединяйтесь с другими игроками.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/ccb02aa28f3e7f1436887d1a9f75876dda94eef1/header_alt_assets_23.jpg?t=1795633849"
   },
   {
     "appId": 1222670,
@@ -766,7 +827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Симулятор жизни",
     "description": "Создавайте персонажей, стройте дома и управляйте историями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1793293287"
   },
   {
     "appId": 3564740,
@@ -774,7 +836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · RPG · Открытый мир",
     "description": "Исследуйте фэнтезийный мир боевых искусств.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485"
   },
   {
     "appId": 1962663,
@@ -782,7 +845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Королевская битва · Шутер",
     "description": "Масштабные онлайн-сражения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1794350475"
   },
   {
     "appId": 1607250,
@@ -790,7 +854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Командный экшен",
     "description": "Командные битвы героев с уникальными способностями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607250/609881717ea2123b86cc44909a60ebbc790e7c39/header.jpg?t=1795658399"
   },
   {
     "appId": 1599340,
@@ -798,7 +863,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Отправляйтесь в масштабное приключение и сражайтесь вместе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg?t=1763571534"
   },
   {
     "appId": 799960,
@@ -806,7 +872,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Магическое приключение с пошаговыми боями.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799960/header.jpg?t=1778853004"
   },
   {
     "appId": 1476970,
@@ -814,7 +881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Развивайте персонажей и исследуйте мир вместе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/header.jpg?t=1783034427"
   },
   {
     "appId": 1974050,
@@ -822,7 +890,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action RPG",
     "description": "Собирайте билды и сражайтесь с монстрами.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/8239fb450914aadc70a6fe79e9583673acc2be5e/header.jpg?t=1794568224"
   },
   {
     "appId": 1665460,
@@ -830,7 +899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Спортивный симулятор",
     "description": "Бесплатный футбольный симулятор.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665460/86619d0fb7126b3d5276004175f9a62181223c0f/header.jpg?t=1792635226"
   },
   {
     "appId": 3557620,
@@ -838,7 +908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Тактическая RPG",
     "description": "Соберите команду героев и пройдите сюжет.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557620/b723141fa8cf93bb2bb56d03789561341a2cad62/header.jpg?t=1779773548"
   },
   {
     "appId": 380600,
@@ -846,7 +917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Симулятор рыбалки",
     "description": "Реалистичная рыбалка в живописных локациях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/header.jpg?t=1795295743"
   },
   {
     "appId": 2325290,
@@ -854,7 +926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Приключение · Кооператив",
     "description": "Исследуйте небесный мир и помогайте другим игрокам.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325290/758dff11b25ce6163bbcce01b49d3f550218ddc8/header.jpg?t=1791580167"
   },
   {
     "appId": 961200,
@@ -862,7 +935,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MOBA · Командный экшен",
     "description": "Командные сражения на арене.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/3b33db4543cae4bd3edf720b3a3a5cab3808eea8/header.jpg?t=1793810136"
   },
   {
     "appId": 1419170,
@@ -870,7 +944,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Симулятор",
     "description": "Собирайте необычных музыкальных существ.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419170/c9b9e41f585dcfe1222b0257e7bb37d56f087094/header_alt_assets_60.jpg?t=1795014451"
   },
   {
     "appId": 459820,
@@ -878,7 +953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Казуальная игра",
     "description": "Лёгкая игра-знакомство с элементами коллекционирования.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/459820/7a4be8e671a0a155c01150d16e4f1b9dd515dd79/header.jpg?t=1795111394"
   },
   {
     "appId": 1335200,
@@ -886,7 +962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · RPG",
     "description": "Сражайтесь с противниками в динамичном экшене.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335200/b4451d6a49308f7f76dd11436a6eb027009c62dd/header.jpg?t=1754155148"
   },
   {
     "appId": 444200,
@@ -894,7 +971,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Танковый экшен",
     "description": "Быстрые танковые сражения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444200/bd64dd64069d31a55e803ca181f4e1b6df7c9ae5/header.jpg?t=1795607419"
   },
   {
     "appId": 767560,
@@ -902,7 +980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "PvP · Экшен",
     "description": "Управляйте боевыми роботами в командных боях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/0d291b863576b43b588ab30a49d9991aea694ed8/header.jpg?t=1790758165"
   },
   {
     "appId": 1407200,
@@ -910,7 +989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Танковый симулятор",
     "description": "Командные танковые сражения.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/819fc92f7ddb96ef10792a6d72382c5b814d671a/header.jpg?t=1795004013"
   },
   {
     "appId": 386180,
@@ -918,7 +998,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Экшен · Кооператив",
     "description": "Собирайте боевые машины и сражайтесь вместе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386180/bb6ed52294d8461622661e69785db1005fda02d3/header.jpg?t=1796021957"
   },
   {
     "appId": 2051620,
@@ -926,7 +1007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Военный шутер · Кооператив",
     "description": "Командные сражения пехоты и техники.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051620/e457983f97e463dc065ecedbd00c8e306f4e4abc/header.jpg?t=1793693220"
   },
   {
     "appId": 304930,
@@ -934,7 +1016,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Выживание · Кооператив",
     "description": "Выживайте в мире зомби вместе с друзьями.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304930/161ec2d6ace8a03afdb7a423510ff8f7d8b301ba/header.jpg?t=1783436894"
   },
   {
     "appId": 444090,
@@ -942,7 +1025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Командный шутер",
     "description": "Геройские сражения на аренах.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444090/header.jpg?t=1713560419"
   },
   {
     "appId": 761890,
@@ -950,7 +1034,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Исследуйте открытый мир и объединяйтесь в гильдии.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761890/ff6acbb6e6a1d9c3a64a297dc3f772bc5481835d/header.jpg?t=1788194761"
   },
   {
     "appId": 8500,
@@ -958,7 +1043,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Космическая MMORPG",
     "description": "Исследуйте космос и участвуйте в масштабной экономике.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/c5570fc37eaed386bd40cc6f2c06d704f2fdccd7/header_alt_assets_21.jpg?t=1794836994"
   },
   {
     "appId": 109600,
@@ -966,7 +1052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Приключения во вселенной Dungeons & Dragons.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg?t=1794934895"
   },
   {
     "appId": 212070,
@@ -974,7 +1061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Космический экшен",
     "description": "Пилотируйте корабли в космических сражениях.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212070/00ee576ee18e18da1626d1c3dc55970941898276/header.jpg?t=1793944185"
   },
   {
     "appId": 304050,
@@ -982,7 +1070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "MMORPG · Кооператив",
     "description": "Стройте миры и исследуйте подземелья вместе.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304050/8aef81520b394d978a55c7d43c0445237a4cd1a3/header.jpg?t=1788509356"
   },
   {
     "appId": 1625450,
@@ -990,7 +1079,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Выживание · Кооператив",
     "description": "Собирайте ресурсы и переживайте волны монстров.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625450/header.jpg?t=1625163481"
   },
   {
     "appId": 1568590,
@@ -998,7 +1088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Социальная дедукция · Кооператив",
     "description": "Играйте с друзьями и вычисляйте предателей.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/header.jpg?t=1778102536"
   },
   {
     "appId": 700330,
@@ -1006,7 +1097,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Хоррор · Кооператив",
     "description": "Выживайте в секретной лаборатории вместе с другими.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/700330/57931a3aa75ae823086fd945d891d6a5c98d6172/header.jpg?t=1794595733"
   },
   {
     "appId": 224260,
@@ -1014,7 +1106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Зомби-шутер · Кооператив",
     "description": "Отбивайтесь от орд зомби в команде.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224260/header.jpg?t=1696263772"
   },
   {
     "appId": 355180,
@@ -1022,7 +1115,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Шутер · Кооператив",
     "description": "Выполняйте задания и сражайтесь с зомби.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/355180/header.jpg?t=1771185738"
   },
   {
     "appId": 1782210,
@@ -1030,7 +1124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Party · Кооператив",
     "description": "Соревнуйтесь в безумных мини-играх.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608"
   },
   {
     "appId": 843380,
@@ -1038,7 +1133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Королевская битва",
     "description": "Сражайтесь в мультяшной королевской битве.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/17701fe1f209bcbb2489a46b167998bb4253a59e/header_alt_assets_23.jpg?t=1793221475"
   },
   {
     "appId": 489520,
@@ -1046,7 +1142,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Карточная стратегия",
     "description": "Собирайте колоды и командуйте армией.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489520/header.jpg?t=1776070207"
   },
   {
     "appId": 1276390,
@@ -1054,7 +1151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Стратегия · PvP",
     "description": "Соревнуйтесь в защите башнями.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276390/ecac662d1249f677cfd4c947015c276039f24e46/header.jpg?t=1774011972"
   },
   {
     "appId": 823130,
@@ -1062,7 +1160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Королевская битва",
     "description": "Необычная физическая королевская битва.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/823130/header.jpg?t=1736758204"
   },
   {
     "appId": 4867020,
@@ -1070,7 +1169,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Стратегия",
     "description": "Проверьте тактические решения в демоверсии.",
-    "coop": false
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867020/480a7fce7c2b374602f25e3280a496631b2ae376/header.jpg?t=1782493356"
   },
   {
     "appId": 5081050,
@@ -2811,13 +2911,6 @@ export const verifiedGames: Game[] = [
     "description": "Yuman’s, the player, once solitary home and routine are now invaded by five beautiful women! Each has her unique charm – the 'childhood friend of 20 years,' the 'first love and former idol,' the 'demanding boss,' the 'bold younger girl,' and the 'shy recluse.' Who will you choose?"
   },
   {
-    "appId": 3653800,
-    "name": "Town to City Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build an idyllic 19th century Mediterranean town and help it flourish into a prosperous city. Freely place and customise each element to create the perfect home for your growing population in this cozy city builder from the creators of Station to Station."
-  },
-  {
     "appId": 3021340,
     "name": "Little Big Adventure - Twinsen's Quest Demo",
     "kind": "demo",
@@ -2851,13 +2944,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "THE CRITICALLY ACCLAIMED, IMMERSIVE VISUAL NOVEL of text, music, animation, and art. In a world between life and death after the moon falls, uncover the truth behind final calls from souls unable to accept their deaths—just 21 nanoseconds before humanity is lost."
-  },
-  {
-    "appId": 3676860,
-    "name": "After Inc: Revival Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Can you rebuild civilisation after a zombie apocalypse? From the creator of Plague Inc. comes a unique blend of strategic simulation, survival city builder and ‘mini 4X’. Build settlements, harvest resources and shape society as you lead Humanity out of the darkness."
   },
   {
     "appId": 3682970,
@@ -2952,13 +3038,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
     "coop": true
-  },
-  {
-    "appId": 3674060,
-    "name": "Dispatch Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero."
   },
   {
     "appId": 3763830,
@@ -5341,47 +5420,11 @@ export const verifiedGames: Game[] = [
     "description": "Immersive survival-adventure. Wake up in deep space with no memory, amid debris and dangerous 5D fractals of an alien world. Piece together the catastrophe, build a base, drive vehicles, laser-cut asteroids, fight for life and remember who you are among these secrets."
   },
   {
-    "appId": 3667600,
-    "name": "Puni the Florist Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Puni the Florist is a cozy flower shop simulation game that highlights creative expressions. Manage the shop, design unique bouquets, and join Puni on a silly, wholesome, and relatable journey of self-discovery."
-  },
-  {
-    "appId": 3668060,
-    "name": "Down with the Ship Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Strategic auto battler where you design a heavily-armed spaceship. Draft 200+ items, outfit your hull, and unleash it in async PvP. Blend captains and factions for absurd combos and galactic domination. Roll, buy, place, pray.",
-    "coop": true
-  },
-  {
-    "appId": 3672480,
-    "name": "Map Map - A Game About Maps Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "In this game YOU make the maps! Become the cartographer of a small crew of adventurers and use proper navigation tools like a real explorer. Map the environment to turn unknown islands into a hand-drawn journey toward a legendary treasure."
-  },
-  {
-    "appId": 3672930,
-    "name": "Smash it Wild Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Smash it Wild is a tactical turn-based game combining volleyball and dodgeball in a fantasy universe. Upgrade your players and defeat your opponents in an intense roguelike competition!"
-  },
-  {
     "appId": 3673170,
     "name": "GodsTV Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Demo for the chaotic action roguelite where you compete for immortality by pleasing clout-obbessed Gods in a combat-filled reality show. Kill &amp; kill again to build a fanbase and earn heavenly rewards to grow stronger and ascend to stardom!"
-  },
-  {
-    "appId": 3675810,
-    "name": "Eriksholm: The Stolen Dream Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience an isometric, narrative-driven stealth game and join Hanna’s adventure in the vibrant city of Eriksholm. The mysterious disappearance of her brother, Herman, ignites a chain of catastrophic events that will forever change their lives and the fate of the entire city."
   },
   {
     "appId": 5382690,
@@ -6434,5 +6477,275 @@ export const verifiedGames: Game[] = [
     "description": "Hatch koi eggs, breed unique bloodlines, evolve rare traits, and send 3-koi teams into idle battles. Build a living collection where genes, rarity, lineage, and battle growth decide every koi's value.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855670/9a2dd7ce58e155ed66face695288c207598954e0/header.jpg?t=1795951876"
+  },
+  {
+    "appId": 5584490,
+    "name": "Definitely a Panda Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Play the first three days of Definitely a Panda. The animals have escaped, the visitors are already here, and you have a panda suit. Perform on cue, sprint backstage, switch costumes, and don't stand up while they're watching. Co-op for 1–4 players.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584490/3fc19e53b05c4f047b5d80551294a5b7e9583240/header.jpg?t=1795940008",
+    "coop": true
+  },
+  {
+    "appId": 5587640,
+    "name": "Cleared for Profit: Airline Management Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Fly your airline's first year from Denver: twelve monthly turns against Corvane Air, the same year each time you fly it. The full game runs three years from four home airports, adds Hard, a ten-scenario ladder and 30 achievements, and brings Skylark, a low-cost rival, in year three.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587640/4e7a27f43e605c3640043c344ae0839a1de64d93/header.jpg?t=1796011185",
+    "coop": false
+  },
+  {
+    "appId": 5558510,
+    "name": "Sun Smith Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Help an ancient derelict repair itself. Harvest power, mine ore, fabricate components, clone colonists, and research technologies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558510/ffd7b55d23f0b72ca1b3ec2b9273bb42d5c6df61/header.jpg?t=1795907338",
+    "coop": false
+  },
+  {
+    "appId": 5599280,
+    "name": "the moon is a gun Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A free demo of a planet-defense roguelite where the moon is your gun. Use the planet's gravity to bend your shots and defend its cities from waves of enemies. Survive five nights, build your arsenal and take down the Sling.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599280/e03e84273516184dc1e76d6aa7ef88a05d3e3965/header.jpg?t=1795905739",
+    "coop": false
+  },
+  {
+    "appId": 5591200,
+    "name": "La Famiglia Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Free demo: Mafia management game. Plan each week, grow your crime family, rule the city.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591200/3ecf3b0d8f869e6d14b73ceed084c63b0f360f20/header.jpg?t=1795898772",
+    "coop": false
+  },
+  {
+    "appId": 4951780,
+    "name": "Code Rescue Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The free demo for Code Rescue, the cozy coding game. Play Tutorial Island and the first district, PHPWorld – find the bugs, close the gaps and bring the city back to life with real code, one line at a time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951780/16b84dc17d31ff6a14ac797ea18304aacedc6559/header.jpg?t=1795898578",
+    "coop": false
+  },
+  {
+    "appId": 5412030,
+    "name": "Dragon Inn - Free Version",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412030/0697b47490b1fd93ce43d91592d1ddcce6b73a5e/header.jpg?t=1795895949",
+    "coop": true
+  },
+  {
+    "appId": 5664720,
+    "name": "Sixshooters: A 6 Player Split-Screen FPS Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664720/a710af860719be3ace16a2a7c13189ad8410d632/header.jpg?t=1795891350",
+    "coop": true
+  },
+  {
+    "appId": 5565770,
+    "name": "KINGDOM OF REQUIEM Chapter One Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "&quot;The truth sits under a mountain of lies and deception...&quot; KINGDOM OF REQUIEM is a royal drama-based fantasy visual novel following the lives of various royals, their courts, and the embittered emperor who threatens to upend their lives.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565770/ed8f810703732ad7e88f3998ccd5d2fd12c5ff9e/header.jpg?t=1795884575",
+    "coop": false
+  },
+  {
+    "appId": 5590210,
+    "name": "One duck too many Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590210/527b47377417bd9ca2d90b5ac67b0cf761a90c97/header.jpg?t=1795882146",
+    "coop": false
+  },
+  {
+    "appId": 5564540,
+    "name": "Upper Morkezela: A Weird Game Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564540/5aaea5a2a7a7dd5e13108950433deca590a3ce88/header.jpg?t=1795778760"
+  },
+  {
+    "appId": 5428340,
+    "name": "Menio Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Runch leans on the reception desk. There's a chair right there. Could he sit down while Pell checks what the MENIO clinic can do for him? Play the opening two scenes of MENIO.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428340/8bc3e7a11275a41710382bdf0fab984da4916362/header.jpg?t=1795778422"
+  },
+  {
+    "appId": 5341650,
+    "name": "Aeathel Mine Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Build a sprawling automated factory across a hand-crafted solar system. Mine, smelt, refine, then route everything by belt, train, and cargo ship — powered by a real electrical grid. 15 orbital launcher milestones stand between you and a finished starship. Steam EA Oct 12.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341650/5ef19b091f605ebaf36a85b824ccd22bfce1b3e2/header.jpg?t=1795776998"
+  },
+  {
+    "appId": 5642070,
+    "name": "AFK Throne Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A chibi dark-fantasy squad idle looter that lives at the bottom of your desktop. Between work and study, spend your idle earnings to power up and push further, team up with other players against bosses, or duel them.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642070/8d3b81fa72871a534a317a4d29895e54f85cebcc/header.jpg?t=1795857885"
+  },
+  {
+    "appId": 5576030,
+    "name": "影灯りの怪盗 ― 光と影のパズル Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576030/092dc8edfc9ab94fb2254bcca7f7cba042a5727c/header.jpg?t=1795773669"
+  },
+  {
+    "appId": 5500270,
+    "name": "混乱几何大战 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500270/8243415baea1559e6f1c230bb0d870199afdd4a1/header.jpg?t=1795772777"
+  },
+  {
+    "appId": 5485340,
+    "name": "Battleship Blitz Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Experience Battleship Blitz, a modern 3D take on the classic Battleship game!Build your fleet, plan your strategy, and challenge AI opponents in this free demo.Please note: Multiplayer is not available in the demo and is reserved for the full game.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485340/0bee18d03a4a9b160c5d4790236650d7cd016fcd/header.jpg?t=1795772112"
+  },
+  {
+    "appId": 5552250,
+    "name": "Cell Eats City Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552250/b9cf9a4cb875f6262f9f5e8fc79721f7fce3bc85/header.jpg?t=1795771322"
+  },
+  {
+    "appId": 5671690,
+    "name": "Alura Quest Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671690/a9f8ecf67741ab315ecba14abd66db6ed91e7c70/header.jpg?t=1795770676"
+  },
+  {
+    "appId": 5578330,
+    "name": "Endless Summer Syndrome Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You ended the world. She, the one who holds every card, gave you an endless summer as your reward. Now your only way out is through sugar, jellyfish, sunlight, and blood — into the deepest reaches of her mind, or be dissolved along the way. Choose your path in this psycho-thriller visual novel.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578330/ddf431cb16822fa57db6b0b9632abda803d7ebf1/header.jpg?t=1795770419"
+  },
+  {
+    "appId": 4724840,
+    "name": "Legacy of Legend",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Face-down bluffing and piercing strikes! 1v1 tactical turn-based card battle.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724840/3d69891ba70d37c05094e96f7a28965d0376dfa7/header.jpg?t=1795176487"
+  },
+  {
+    "appId": 3517360,
+    "name": "Pathfinding",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Every day is a new chance to rise to the top of the leaderboard! Dodge those filthy squares, push your reflexes to the limit, and prove you’ve got what it takes to see the Matrix. Only the sharpest players will survive long enough to claim the crown. Can you outlast them all and become the one?",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517360/9353c085d97b7fbd9fb4483491acc73c481ee6f3/header.jpg?t=1795173676"
+  },
+  {
+    "appId": 5068630,
+    "name": "小星光 · 甜甜",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Little Light - Tiantian brings live-action erhu performances and four companion moods to your desktop. Enjoy music as you work or unwind, check her live status and open her Douyin stream with a click. Use the app through Steam for a chance to earn tradable digital collectibles.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5068630/c3837200ed7688f0bf1ae9ea65cf3001ab3fdcc2/header.jpg?t=1796009332"
+  },
+  {
+    "appId": 5407690,
+    "name": "Catjong 7: Purradise Heights",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Escape to Purradise Heights with your playful cat! Solve 200 cozy mahjong-3 levels and restore a sunlit Mediterranean resort rising above the sea.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407690/af0f13cdb683136e1b396dd95597e52679f0b868/header.jpg?t=1795159344"
+  },
+  {
+    "appId": 3953490,
+    "name": "Infinite Fantasy Battlefront",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Infinite Fantasy Battlefront is a sci-fi fantasy RTS. Command diverse, ever-expanding factions with unique heroes and armies. Battle solo or with friends across various PvP &amp; PvE modes.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3953490/29d2616a720bdea6a9701ba71132c0d421d5cfb9/header.jpg?t=1795966632"
+  },
+  {
+    "appId": 5218360,
+    "name": "Vector Quake",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Vector Quake is a 3D puzzle-action game where the room itself rotates. Step off the edge and the wall becomes your floor. Every crate is a path, a key, and a weapon.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218360/1aa2be5a08da024040160f4ed2b7f05923c66569/header.jpg?t=1795155644"
+  },
+  {
+    "appId": 5471210,
+    "name": "Pickleball Pro",
+    "kind": "free",
+    "genre": "Sports",
+    "description": "Pickleball Pro is a 3D doubles pickleball game with the real rules: the kitchen, the two-bounce rule and 0-0-2 scoring. Dink, drop and drive through a 16-team Pro Tour, or take on a friend in online multiplayer. Every shot is here, from the third-shot drop to the Erne.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471210/bf2466e2ed03b076efedc18ca5eaa0aed4ce65f4/header.jpg?t=1795152884"
+  },
+  {
+    "appId": 5087750,
+    "name": "Maiden Party",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Maiden Party, an anime waifu idle card RPG. Collect hundreds of Live2D maidens, build decks for tactical battles and gain rewards offline. Explore fantasy dungeons, farm &amp; fish in your homestead, raid world bosses with guildmates and unlock character bonds.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087750/6f885d3652973350ff815d75cf882d28c1e68fc9/header.jpg?t=1795808517"
+  },
+  {
+    "appId": 5224490,
+    "name": "Imago.Zero",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "This is a fan-made InaSure visual novel inspired by ALDNOAH.ZERO.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224490/4a9dfbbe0ecf909021b67b69300ae185efca69ab/header.jpg?t=1795138330"
+  },
+  {
+    "appId": 5230330,
+    "name": "Eldon Desktop Buddy",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A free desktop buddy with 13 characters from Eldon the Unemployed. Click them, drag them around and let them interrupt your day. Play pinball, PeeBitties Mania and the online text adventure Legend of the Red Droar. Human voice actors, original music and plenty of bad company.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230330/96688395e253a57204900fe9f16bf0b8cd994339/header.jpg?t=1795914060"
   }
 ];
