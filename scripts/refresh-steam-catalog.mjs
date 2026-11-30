@@ -9,8 +9,8 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse the existing verified catalogue");
 const existing = JSON.parse(match[1]);
 const byId = new Map(existing.map(game => [game.appId, game]));
-let state = { demoCursor: 0, discoveryCursor: 0 };
-try { state = { ...state, ...JSON.parse(await readFile(statePath, "utf8")) }; } catch { /* first run */ }
+let state = { demoCursor: 0, discoveryCursor: 0, discoveryOffsets: { demo: 0, free: 0 } };
+try { const saved = JSON.parse(await readFile(statePath, "utf8")); state = { ...state, ...saved, discoveryOffsets: { ...state.discoveryOffsets, ...(saved.discoveryOffsets || {}) } }; } catch { /* first run */ }
 
 const BATCH_SIZE = 10;
 const PAGE_SIZE = 50;
