@@ -95,11 +95,12 @@ export function steamStoreUrl(appId: number): string {
 
 export function steamImageCandidates(appId: number): string[] {
   return [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/header.jpg",
     "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/header.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/header.jpg",
     "https://cdn.cloudflare.steamstatic.com/steam/apps/" + appId + "/header.jpg",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/library_600x900.jpg",
-    "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/capsule_616x353.jpg"
+    "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/capsule_616x353.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + appId + "/capsule_616x353.jpg",
+    "https://cdn.akamai.steamstatic.com/steam/apps/" + appId + "/library_600x900.jpg"
   ];
 }
 
