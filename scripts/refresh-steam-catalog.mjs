@@ -62,7 +62,6 @@ async function searchIds(kind) {
       infinite: "1",
       dynamic_data: ""
     });
-    if (kind === "free") params.set("maxprice", "free");
     const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
     let pageIds = payload ? extractIds(payload) : [];
     if (page === 0 && payload) console.log("Steam search response shape", kind, Object.keys(payload), "sample", JSON.stringify(payload.items?.[0] || payload).slice(0, 900));
@@ -74,7 +73,6 @@ async function searchIds(kind) {
         l: "english",
         ndl: "1"
       });
-      if (kind === "free") fallbackParams.set("maxprice", "free");
       const fallbackUrl = "https://store.steampowered.com/search/?" + fallbackParams.toString();
       const response = await fetch(fallbackUrl, {
         headers: { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36" },
@@ -118,7 +116,7 @@ async function verify(id, kind) {
 async function fillKind(kind) {
   const current = [...byId.values()].filter(game => game.kind === kind).length;
   if (current >= TARGET_PER_KIND) return;
-  console.log("Steam catalogue discovery:", kind, "current", current, "target", TARGET_PER_KIND);
+  console.log("Steam catalogue discovery:", kind, "current", current, "target", TARGET_PER_KIND, "(Steam App Details will confirm exact type and free status)");
   const candidates = await searchIds(kind);
   console.log("Steam search candidates:", kind, candidates.length);
   let checked = 0;
