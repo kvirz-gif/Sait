@@ -234,10 +234,10 @@ export default function App() {
             <nav className="category-tabs" aria-label="Категории игр">
               {(["demo", "coop", "free", "all"] as Filter[]).map(value => <button key={value} className={filter === value ? "category-tab active" : "category-tab"} onClick={() => { setFilter(value); setGenreFilter("Все жанры"); }}>{value === "demo" ? "ДЕМО" : value === "coop" ? "КООП" : value === "free" ? "БЕСПЛАТНЫЕ ИГРЫ" : "ВСЕ ИГРЫ"}<small>{value === "demo" ? games.filter(game => game.kind === "demo").length : value === "coop" ? games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length : value === "free" ? games.filter(game => game.kind === "free").length : games.length}</small></button>)}
             </nav>
+            <div className="genre-toolbar"><span>ЖАНРЫ</span>{genreOptions.map(genre => <button key={genre} className={genreFilter === genre ? "genre-chip active" : "genre-chip"} onClick={() => setGenreFilter(genre)}>{genre}</button>)}</div>
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
             </div>
-            <div className="genre-toolbar"><span>ЖАНРЫ</span>{genreOptions.map(genre => <button key={genre} className={genreFilter === genre ? "genre-chip active" : "genre-chip"} onClick={() => setGenreFilter(genre)}>{genre}</button>)}</div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
