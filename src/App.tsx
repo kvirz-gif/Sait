@@ -12,12 +12,22 @@ import {
 } from "./steam";
 
 type Filter = "all" | "free" | "demo" | "coop";
+const vipCandidates: Game[] = [
+  { appId: 5271700, name: "Clear the Snow Demo", kind: "demo", genre: "Симулятор · Кооператив", description: "Расчищайте город от снега вместе с друзьями.", coop: true, featured: true },
+  { appId: 4895870, name: "Dumpster Gang Demo", kind: "demo", genre: "Экшен · Симулятор · Кооператив", description: "Играйте за енотов, выполняйте безумные задания в кооперативе.", coop: true, featured: true },
+  { appId: 5667540, name: "Put Out The Sun Demo", kind: "demo", genre: "Симулятор · Кооператив · Стратегия", description: "Вместе тушите звезду в необычной кооперативной игре.", coop: true, featured: true },
+  { appId: 4019420, name: "REANIMAL Demo", kind: "demo", genre: "Хоррор · Приключение · Кооператив", description: "Исследуйте мрачный мир и выживайте вдвоём.", coop: true, featured: true },
+  { appId: 224260, name: "No More Room in Hell", kind: "free", genre: "Экшен · Хоррор · Кооператив", description: "Бесплатный кооперативный зомби-шутер.", coop: true, featured: true },
+  { appId: 3564740, name: "Where Winds Meet", kind: "free", genre: "Экшен · RPG · Открытый мир", description: "Исследуйте большой мир древнего Китая в бесплатном приключении.", featured: true },
+];
 
 export default function App() {
   const [games, setGames] = useState<Game[]>([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
+  const [genreFilter, setGenreFilter] = useState("Все жанры");
+  const [vipOpen, setVipOpen] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
   const [detailsLoading, setDetailsLoading] = useState(false);
@@ -76,7 +86,9 @@ export default function App() {
   useEffect(() => {
     // Use the latest CI-verified Steam snapshot immediately. The catalogue no longer
     // depends on third-party CORS proxies at page startup.
-    setGames(verifiedGames);
+    const existingIds = new Set(verifiedGames.map(game => game.appId));
+    const vipOnly = vipCandidates.filter(game => !existingIds.has(game.appId));
+    setGames([...verifiedGames, ...vipOnly]);
     setLoading(false);
   }, []);
 
@@ -112,8 +124,12 @@ export default function App() {
     const query = search.trim().toLocaleLowerCase("ru");
     const matchesText = !query || game.name.toLocaleLowerCase("ru").includes(query) || game.genre.toLocaleLowerCase("ru").includes(query);
     const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true && (game.kind === "free" || game.kind === "demo") : game.kind === filter);
-    return matchesText && matchesFilter;
-  }), [games, search, filter]);
+    const matchesGenre = genreFilter === "Все жанры" || game.genre.toLocaleLowerCase("ru").includes(genreFilter.toLocaleLowerCase("ru"));
+    return matchesText && matchesFilter && matchesGenre;
+  }), [games, search, filter, genreFilter]);
+
+  const genreOptions = useMemo(() => ["Все жанры", ...Array.from(new Set(games.flatMap(game => game.genre.split(" · ").map(value => value.trim())))).sort((a,b) => a.localeCompare(b, "ru"))], [games]);
+  const vipGames = useMemo(() => games.filter(game => vipCandidates.some(vip => vip.appId === game.appId)), [games]);
 
   const activeGame = games.find(game => game.appId === selected);
 
@@ -127,6 +143,7 @@ export default function App() {
         </a>
         <div className="topbar-actions">
           <span className="top-note"><i /> НОВОГОДНИЙ КАТАЛОГ</span>
+          <button className="vip-button" type="button" onClick={() => { setSelected(null); setVipOpen(value => !value); }}>{vipOpen ? "✦ ЗАКРЫТЬ VIP" : "✦ VIP"}</button>
           <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить музыку" : "Включить музыку"} title={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"}>
             <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "ЗИМНИЙ БИТ ВКЛ" : "ЗИМНИЙ БИТ ВЫКЛ"}
           </button>
@@ -174,6 +191,7 @@ export default function App() {
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
+            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><span className="vip-total">{vipGames.length} ИГР</span></div><div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><img src={steamImageUrl(game.appId)} alt="" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
               <div className="filters" aria-label="Фильтр игр">
