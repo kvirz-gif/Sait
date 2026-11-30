@@ -58,3 +58,11 @@ footer{border-color:#34443c}
 .genre-chip.active{background:#f2c96d;border-color:#f2c96d;color:#20251c;font-weight:800}
 @media(max-width:800px){.vip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.vip-button{padding:0 9px;font-size:9px}.vip-panel{padding:14px}.vip-panel-head h2{font-size:19px}.vip-grid{grid-template-columns:1fr}.vip-game img{width:88px}}
+
+.vip-head-actions{display:flex;align-items:center;gap:12px}
+.vip-add-toggle,.vip-add-form button{border:1px solid #e8c66c;border-radius:5px;padding:9px 12px;background:#f2c96d;color:#20251c;font-size:9px;font-weight:900;letter-spacing:.6px;cursor:pointer}
+.vip-add-form{display:grid;grid-template-columns:1.2fr .8fr .8fr 1fr auto auto;gap:8px;align-items:center;margin:0 0 18px;padding:12px;border:1px solid #536044;border-radius:7px;background:#111d19}
+.vip-add-form>input,.vip-add-form>select{min-width:0;width:100%;height:36px;padding:0 9px;border:1px solid #455044;border-radius:4px;background:#1c2a23;color:#f3f4f6;font-size:10px}
+.vip-add-form label{display:flex;align-items:center;gap:5px;color:#cbd4ca;font-size:9px;white-space:nowrap}
+@media(max-width:800px){.vip-add-form{grid-template-columns:repeat(2,minmax(0,1fr))}.vip-add-form button{min-height:36px}}
+@media(max-width:520px){.vip-head-actions{flex-direction:column;align-items:flex-end}.vip-add-toggle{font-size:8px;padding:8px}.vip-add-form{grid-template-columns:1fr}.vip-add-form label{padding:5px}}
