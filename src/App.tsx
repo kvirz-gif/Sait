@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from "react";
 import type { Game } from "./games";
 import { verifiedGames } from "./verified-games";
 import {
@@ -18,7 +18,7 @@ function GameCover({ game, className, alt = "" }: { game: Game; className: strin
   const [src, setSrc] = useState(game.headerImage || steamImageUrl(game.appId));
   const tried = useRef(new Set<string>());
   const detailsRequested = useRef(false);
-  async function handleError(event: React.SyntheticEvent<HTMLImageElement>) {
+  async function handleError(event: SyntheticEvent<HTMLImageElement>) {
     const image = event.currentTarget;
     tried.current.add(image.currentSrc || image.src);
     if (!detailsRequested.current) {
