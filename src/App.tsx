@@ -172,7 +172,7 @@ export default function App() {
 
   return (
     <main className="shell">
-      <div className="snowfall" aria-hidden="true" />
+      <div className="snowfall" aria-hidden="true">{Array.from({ length: 32 }, (_, index) => <span key={index} className="snowflake" style={{ left: `${(index * 37) % 100}%`, animationDelay: `${-((index * 1.73) % 22)}s`, animationDuration: `${12 + (index % 9) * 2}s`, width: `${5 + (index % 5) * 2}px`, height: `${5 + (index % 5) * 2}px` }} />)}</div>
       <header className="topbar">
         <a className="brand" href="#" onClick={event => { event.preventDefault(); setSelected(null); }} aria-label="На главную">
           <span className="brand-mark">S<span>+</span></span>
