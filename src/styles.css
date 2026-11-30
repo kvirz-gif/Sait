@@ -140,3 +140,6 @@ footer{border-color:#34443c}
 .vip-game.image-failed img{display:none}
 .detail-cover{display:block!important;visibility:visible!important;opacity:1!important}
 .detail-card.image-failed .detail-cover{display:none!important}
+
+/* Keep a gentle snowfall even when the OS requests reduced motion */
+@media(prefers-reduced-motion:reduce){.snowfall{display:block!important}.snowflake{display:block!important;animation:snowflake-drift 24s linear infinite!important;animation-play-state:running!important}}
