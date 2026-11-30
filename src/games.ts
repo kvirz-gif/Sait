@@ -6,6 +6,7 @@ export type Game = {
   description: string;
   featured?: boolean;
   coop?: boolean;
+  headerImage?: string;
 };
 
 // Candidate list comes from live Steam store demo pages and curated demo lists.
