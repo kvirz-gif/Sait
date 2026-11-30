@@ -1,12 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { seedGames, type Game } from "./games";
-import { coopDemoGames } from "./coop-demos";
-
-const catalogSeeds: Game[] = [...seedGames, ...coopDemoGames];
+import type { Game } from "./games";
+import { verifiedGames } from "./verified-games";
 import {
   getSteamDetails,
   getSteamReviews,
-  loadVerifiedSeeds,
   steamImageUrl,
   steamImageCandidates,
   steamStoreUrl,
@@ -74,20 +71,10 @@ export default function App() {
   }
 
   useEffect(() => {
-    let active = true;
-    // Do not expose candidate entries before Steam confirms their actual type and price.
-    setGames([]);
-    loadVerifiedSeeds(catalogSeeds)
-      .then(found => {
-        if (active && found.length > 0) setGames(found);
-      })
-      .catch(() => {
-        if (active) setGames([]);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
-      });
-    return () => { active = false; };
+    // Use the latest CI-verified Steam snapshot immediately. The catalogue no longer
+    // depends on third-party CORS proxies at page startup.
+    setGames(verifiedGames);
+    setLoading(false);
   }, []);
 
   useEffect(() => {
