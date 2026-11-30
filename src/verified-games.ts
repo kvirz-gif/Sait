@@ -3827,5 +3827,1187 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Simulation",
     "description": "Are you ready, comrades? In this turn-based hex wargame akin to Unity of Command, you will command the People's Liberation Army of China to strike a heavy blow against the revanchist reactionary forces during the War of Liberation and achieve the liberation of all China!"
+  },
+  {
+    "appId": 1491000,
+    "name": "War Robots: Frontiers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Gear up for tactical mech action in War Robots: Frontiers, a free-to-play multiplayer mech shooter. Construct and customize, squad up with Pilots online, and fire up your engines in massive intergalactic battles.",
+    "coop": true
+  },
+  {
+    "appId": 980610,
+    "name": "Quaver",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Quaver is a community-driven and open-source competitive rhythm game with two game modes and online leaderboards. Create your own maps, or challenge the world in online multiplayer matches.",
+    "coop": true
+  },
+  {
+    "appId": 4957110,
+    "name": "群侠传：幸存者",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Survive 20 waves in this wuxia action roguelite. Master 153 martial arts, collect 247 items, and face 55 enemy types from 8 factions. Combine Outer, Inner, and Movement Arts, then snowball your build with Resonance, Stored Power, Combos, and training bonuses to become a martial arts master."
+  },
+  {
+    "appId": 1712830,
+    "name": "Baldi's Basics Classic Remastered",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Escape Baldi's schoolhouse again in this new remastered version of Baldi's Basics Classic! Use stealth and strategy to collect all 7 notebooks and win! Featuring three games in one, gameplay improvements, a more authentic art style, accessibility improvements, and brand new ways to play!"
+  },
+  {
+    "appId": 4510830,
+    "name": "Myth of Empires: Throne",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Myth of Empires: Throne is a free-to-play seasonal multiplayer war sandbox. Explore worlds and maps, tame creatures, and ride flying mounts for aerial exploration and combat. Wield 100+ melee weapons and siege engines, build your faction, launch cross-server campaigns, and fight for the throne!",
+    "coop": true
+  },
+  {
+    "appId": 2302530,
+    "name": "MementoMori",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Dive into a World Where Sorrow Meets Beauty",
+    "coop": true
+  },
+  {
+    "appId": 332950,
+    "name": "Dark Deception",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Death awaits you in Dark Deception, a story-driven first-person horror maze game. There's nowhere to hide &amp; nowhere to catch your breath. Run or die - it's your choice. Trapped in a realm of nightmarish mazes with a mysterious woman, your only hope of survival is to find a way to escape."
+  },
+  {
+    "appId": 307950,
+    "name": "Caliber",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Caliber is a team-based online shooter focused on special forces units from all over the world. More than 70 operators with unique abilities and weapons as well as various game modes and maps are waiting for you.",
+    "coop": true
+  },
+  {
+    "appId": 1446890,
+    "name": "Shadow Fight Arena",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Shadow Fight Arena is a fighting game in which you will take part in an epic Shadow Tournament. Choose your Hero and prove what you are capable of!",
+    "coop": true
+  },
+  {
+    "appId": 215080,
+    "name": "WAKFU",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Immerse yourself in the WAKFU universe with this free to play MMORPG. Select your class, travel the world, meet adventurers to challenge powerful monsters in epic turn-based battles.Participate in the kingdom’s economy and politics and create your own legend!",
+    "coop": true
+  },
+  {
+    "appId": 3902430,
+    "name": "War of Dots",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Easy to learn, hard to master. A simple &amp; free RTS game.",
+    "coop": true
+  },
+  {
+    "appId": 5045040,
+    "name": "Traymon World: Taskbar Monster RPG",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The world’s smallest idle monster-collecting RPG. Hatch special monsters from eggs and trade with players around the world. Battles play out automatically, so don’t stop until you’ve built the strongest squad!"
+  },
+  {
+    "appId": 2203070,
+    "name": "Dragonheir: Silent Gods",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Ultimate Rewards Await! Enter the Chaos Carnival! Brand-new SP Hero &quot;Child of Chaos&quot; arrives, full-server Faction War erupts, 100 free summons up for grabs, and the limited-edition Dark Lady figure makes its debut. This year's biggest update is here—now is the perfect time to join.",
+    "coop": true
+  },
+  {
+    "appId": 4104440,
+    "name": "Dragon Traveler",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Love x Comedy x Isekai = The Ultimate Bishoujo RPG! Welcome to the wild world of Dragon Traveler!",
+    "coop": true
+  },
+  {
+    "appId": 3165680,
+    "name": "Avakin Life",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Avakin Life is an endless social world waiting for you. Live your dream life, from unique and customizable avatars to stylish fashion outfits and personalized dream homes. Hang out with friends, join parties, and embark on adventures in a world where you are in control of everything.",
+    "coop": true
+  },
+  {
+    "appId": 1948800,
+    "name": "Yi Xian: The Cultivation Card Game",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Yi Xian: The Cultivation Card Game is an online DBG which contains a PVE mode called Uncharted Realms and a PVP mode. Every game is a deck building from scratch. Players can have stronger decks by changing cards, and then build more powerful routines to defeat all opponents to win.",
+    "coop": true
+  },
+  {
+    "appId": 5135440,
+    "name": "DPS: Desktop Pension Squad",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A desktop idle RPG where monsters battle on their own while you work or study! Recruit a colorful cast of monsters, build your own squad, and reclaim the Dungeon Cores stolen by humans."
+  },
+  {
+    "appId": 4212480,
+    "name": "Ragnarok: The New World",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Ragnarok: The New World is Gravity's officially licensed cross-platform MMORPG, reimagining RO's cute, classic Midgard with high-quality visuals and audio on PC and mobile. Choose 8 Classes, including the new Druid. Explore, tame MVPs as Mounts, trade freely, and customize 100+ looks with friends!"
+  },
+  {
+    "appId": 3703520,
+    "name": "Slap 'em UP!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Get in on the casual party card game where every hand is a chance to roast your friends! Slap them down with the higher cards, blast them with mocking stickers, or drop emotes they won’t forget. Dress to impress and make your way to the crown. Who’s the real king now?",
+    "coop": true
+  },
+  {
+    "appId": 1623660,
+    "name": "MIR4",
+    "kind": "free",
+    "genre": "Action",
+    "description": "MIR4 is a free-to-play open world K-fantasy MMORPG that can be cross-played on both PC and mobile devices. MIR4 is full of action and features numerous large scale clan PVP battles. Join now and become a legend.",
+    "coop": true
+  },
+  {
+    "appId": 1468260,
+    "name": "Leaf Blower Revolution - Idle Game",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Blow leaves, upgrade your gear, and automate your progress as you explore the Leaf Universe. A satisfying incremental idle game where every leaf blown brings you closer to the next big upgrade. Simple, relaxing, and endlessly rewarding. Let the leaves fall, and your progress rise!"
+  },
+  {
+    "appId": 582500,
+    "name": "We Were Here",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Lost in a frozen wasteland and split up from your partner inside an abandoned castle, the only possession you have left is a walkie-talkie with a familiar voice on the other end. Can the two of you find your way out in time?",
+    "coop": true
+  },
+  {
+    "appId": 311730,
+    "name": "DEAD OR ALIVE 5 Last Round: Core Fighters",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The free version of the final word in fighting entertainment - DEAD OR ALIVE 5 Last Round!"
+  },
+  {
+    "appId": 4042800,
+    "name": "Poker Fate - Anime NEEDY GIRL OVERDOSE Collab Coming!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Poker Fate is an anime-style Texas Hold'em game featuring beautiful heroines. It combines easy-to-learn tutorials for beginners, high-stakes duels for top players, and a variety of thrilling tournaments. Join now and uncover the cards of your destiny with us!",
+    "coop": true
+  },
+  {
+    "appId": 99910,
+    "name": "Puzzle Pirates",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Every activity in Puzzle Pirates is a uniquely fun puzzle: be it sailing, gunning, or hauling treasure, your own puzzling skill determines your success!",
+    "coop": true
+  },
+  {
+    "appId": 2819520,
+    "name": "Viking Rise",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Race against other players to explore Valhalla and conquer Midgard!",
+    "coop": true
+  },
+  {
+    "appId": 4214820,
+    "name": "Game of Thrones Kingsroad",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Game of Thrones: Kingsroad is an action RPG game based on HBO's TV series, bringing Westeros to life on an unprecedented scale with incredible detail. As darkness stirs beyond the Wall and the order of the kingdoms collapses, your choices will forge a new history for Westeros.",
+    "coop": true
+  },
+  {
+    "appId": 1546320,
+    "name": "Your Chronicle",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "&quot;Let's begin your own story.&quot; This is a text-based idle RPG game. There are already more than 3,000 unique story actions and it's still growing."
+  },
+  {
+    "appId": 4641700,
+    "name": "Sill Cats ",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Tiny cats have moved into your desktop. They pad around the screen, bat at your cursor, curl up to sleep somewhere, and suddenly break into a sprint in the middle of the night. Dote on their delightfully cat-like antics. Adopt two cats for free."
+  },
+  {
+    "appId": 3446920,
+    "name": "Mecharashi",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Mecharashi is a mecha-themed tactical turn-based game. The game adopts a unique part-destruction combat system, where you can assemble mechas however you want, equip a wide selection of weapons, and choose your favorite pilots to engage in battle."
+  },
+  {
+    "appId": 384180,
+    "name": "Prominence Poker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to Prominence Poker, a card game that pits players from around the world against each other – and devious AI – to build the rep, prestige, and bankroll needed to be, and beat, the best of the best.",
+    "coop": true
+  },
+  {
+    "appId": 1131620,
+    "name": "Dominion",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Expand a small kingdom to a mighty Dominion! Play the Spiel des Jahres winning boardgame beloved by millions around the world. Discover the game that defined a genre, Dominion was first to popularize deck-building and remains a staple of tabletop. This is the officially licensed implementation.",
+    "coop": true
+  },
+  {
+    "appId": 3918850,
+    "name": "Might and Magic The Card Game",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Might &amp; Magic Fates TCG is an original card battle game where you command Heroes, summon iconic creatures, cast devastating spells, and build tactical structures. Collect tons of cards, build unique decks and crush rivals in epic duels to become a legend of the Sea of Fates.",
+    "coop": true
+  },
+  {
+    "appId": 1473480,
+    "name": "A.V.A Global",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A.V.A is a classic FPS shooter game featuring various types game Modes. Depending on the battlefield, you can choose Pointman, Rifleman, and Sniper and enjoy strategic team play.",
+    "coop": true
+  },
+  {
+    "appId": 4223760,
+    "name": "Foundation: Galactic Frontier",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Command Asimov's OFFICIAL Foundation universe! Live the life as an interstellar trader to exploit your trade routes! Build your starship home, crush enemies in explosive shootouts &amp; outsmart rivals with fleet strategies in epic space wars - with new content expanding your saga!",
+    "coop": true
+  },
+  {
+    "appId": 1399720,
+    "name": "Antimatter Dimensions",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Earn antimatter through dimensions! Gain Infinite antimatter to collapse the universe!"
+  },
+  {
+    "appId": 1397920,
+    "name": "Mr.Mine",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore the depths of the earth and uncover hidden treasures in this addictive idle mining game. Unlock the power of your drill with hundreds of upgrades, discover mysterious relics, and unearth priceless gems. Can you master the mines and reveal their deepest secrets? Dive in and dig deep!"
+  },
+  {
+    "appId": 3114410,
+    "name": "Skill Legends Royale",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is a free multiplayer PvP strategy game that incorporates rogue-like and auto chess elements, players need to equip their auto-battling heroes with the right treasures and skills to ultimately defeat all other players and become the champion.",
+    "coop": true
+  },
+  {
+    "appId": 1173370,
+    "name": "Slapshot: Rebound",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Slapshot: Rebound is a physics-based multiplayer game where you play an arcade style match of hockey. No shoot button, no puck glue, no RNG. It’s up to you and your team to take control of the puck, pass, shoot, outplay your opponents. Play with your friends or team up with other Slapshot players!",
+    "coop": true
+  },
+  {
+    "appId": 551170,
+    "name": "Onmyoji",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Onmyoji is a turn-based fantasy strategy game with PVP or PVE battles, where you can strengthen your beloved shikigami to build your dream tactical team and defeat various demons to become the ultimate onmyoji. Cross-platform play available for both Steam and English mobile versions."
+  },
+  {
+    "appId": 3393070,
+    "name": "KAIJU NO. 8 THE GAME",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Crush colossal Kaiju with a game-changing blow! Experience exhilarating attacks with intuitive controls! Explore the world of Kaiju No. 8, recreated with stunning visuals!"
+  },
+  {
+    "appId": 236110,
+    "name": "Dungeon Defenders II",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dungeon Defenders II is a cooperative Action Tower Defense game packed with roleplaying elements like loot, leveling, and pets.",
+    "coop": true
+  },
+  {
+    "appId": 850170,
+    "name": "EMERGENCY",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Save lives – be a hero! Join forces against the chaos in the newest title of the award-winning EMERGENCY series. Take up your shift as incident commander and coordinate with other players to fight fires, arrest gangsters and rescue injured civilians. Your city needs you!",
+    "coop": true
+  },
+  {
+    "appId": 636040,
+    "name": "Pixel Worlds: MMO Sandbox",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Pixel Worlds is a free-to-play sandbox MMO where players build worlds, craft items, explore dungeons, farm resources, and trade in a player-driven economy, all within a shared online universe rebuilt as a fresh start for a fair and stable long-term experience.",
+    "coop": true
+  },
+  {
+    "appId": 466170,
+    "name": "Idling to Rule the Gods",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Idling to Rule the Gods is a free to play Idle-Game with a lot of content and some Minigames. Depending on your play-style, you can play it fast or slow. Either way it can be fun for hundreds of hours!"
+  },
+  {
+    "appId": 1927780,
+    "name": "Galaxy Life",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "The universe is full of Starlings, tiny orange aliens that want to take over the galaxy. Create your own space colony, fight epic battles and discover new planets. Train your soldiers, develop your technology and create unimaginable gadgets. Enjoy this huge social game with friends!",
+    "coop": true
+  },
+  {
+    "appId": 2962300,
+    "name": "Royal Quest Online",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Fantasy comes alive in this vast yet cozy free-to-play MMORPG! Choose between 4 classes and 8 subclasses, explore hundreds of locations, thousands of quests, dive into varied PvE and PvP modes, enter the unique vibrant world, and trade with other players. Play, explore, fight and be victorious!",
+    "coop": true
+  },
+  {
+    "appId": 705210,
+    "name": "Cube Racer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Cube Racer is a round based multiplayer racing game with cubes. Every round, all players race against each other to the finish line. Before every round, the players get to build one or more obstacles on the map. In the next round, all players have to pass all the obstacles, which have been built yet.",
+    "coop": true
+  },
+  {
+    "appId": 3064370,
+    "name": "Dark Hours: Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dark Hours: Prologue is a free co-op survival horror game for 1-4 players. Your heist has been disrupted by a supernatural event, and your team of robbers is now trapped with a monster. Forget your plan, your mission: survive! Explore and cooperate to find a way out or hide and wish for daylight.",
+    "coop": true
+  },
+  {
+    "appId": 5052450,
+    "name": "Desktop Wallet Heroes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An intense idle RPG that unfolds right on your desktop! Desktop Wallet Heroes is an overlay idle RPG where characters hunt monsters at the bottom of your screen without interrupting your work. Upgrade items, collect loot, and trade on the Steam Community Market!"
+  },
+  {
+    "appId": 2415010,
+    "name": "A Date with Death",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Fight against &amp; romance the one hunting for your soul in A Date with Death, a romance chat simulator where you date(?) the Grim Reaper himself. Create your own character, decorate your apartment, and chat away with the charming yet dangerous Grim Reaper through text and video calls."
+  },
+  {
+    "appId": 992070,
+    "name": "Idle Wizard",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "RPG/Idle hybrid about becoming the most powerful wizard there is. Pick a class, get a pet, configure and improve your character in a myriad ways!"
+  },
+  {
+    "appId": 1138190,
+    "name": "Poker Championship",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Play real-time Texas Hold’em Poker with real players from around the world. No bots, no house players, no dealing manipulation — just fair poker with cash games, tournaments, rankings, and rewards.",
+    "coop": true
+  },
+  {
+    "appId": 444640,
+    "name": "Bloons TD Battles",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Go head to head with other players in a Bloon-popping battle for victory. From the creators of best-selling Bloons TD 6, this all new Battles game is specially designed for multiplayer combat, featuring the ability to control bloons directly and send them charging past your opponent's defenses."
+  },
+  {
+    "appId": 3042650,
+    "name": "Race Max Pro",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Race through Street, Drift, and Drag with real licensed cars. Master every turn, upgrade your ride, and dominate solo or online. The mobile racing hit, now free-to-play on PC.",
+    "coop": true
+  },
+  {
+    "appId": 3749720,
+    "name": "The Division Resurgence",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Jump into this free‑to‑play looter‑shooter RPG featuring tactical combat, deep progression, and an exclusive canon storyline, playable solo or with friends.",
+    "coop": true
+  },
+  {
+    "appId": 1182020,
+    "name": "WGT Golf",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Experience iconic golf courses like Pebble Beach, St Andrews and Wolf Creek in the most realistic free golf game, and connect with millions of players all over the world!",
+    "coop": true
+  },
+  {
+    "appId": 2668080,
+    "name": "Snowbreak: Containment Zone",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The new 3D Waifu Sci-Fi RPG Shooter is here! Aim at fate, fight by our side! Clear the specified stage to claim an Orange-Tier Operative!",
+    "coop": true
+  },
+  {
+    "appId": 3456950,
+    "name": "Pixel Gun 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fast-paced multiplayer shooter with destructible arenas, wild builds, and matches that never play the same. Break the map, adapt on the fly, and outplay your opponents in short, chaotic PvP battles.",
+    "coop": true
+  },
+  {
+    "appId": 994910,
+    "name": "Poker Master - Texas Hold'em, Roulette, Blackjack, Baccarat, Omaha, Slots, Teen Patti, Mahjong, Landlord, Showhand, Bullfighting, Chinese poker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games.",
+    "coop": true
+  },
+  {
+    "appId": 1278060,
+    "name": "FPV SkyDive : FPV Drone Simulator",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "FPV SkyDive is a free-to-play realistic drone racing and freestyle simulator. Feel the adrenaline of high speed first-person view drone racing in single-player or multi-player scenarios. The future is now, become an FPV pilot today!",
+    "coop": true
+  },
+  {
+    "appId": 1280770,
+    "name": "Redmatch 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A free fast-paced online multiplayer FPS with grapple hooks where you upgrade your stats with kills!",
+    "coop": true
+  },
+  {
+    "appId": 2420510,
+    "name": "HoloCure - Save the Fans!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play as your favorite Vtubers from Hololive! Fight, explore, and clear your way through armies of fans and save them from their mind-control in this unofficial free fan-game."
+  },
+  {
+    "appId": 2439510,
+    "name": "Doomsday: LS x Dune: Part 3",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "DOOMSDAY IS COMING",
+    "coop": true
+  },
+  {
+    "appId": 528740,
+    "name": "Operation: New Earth",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Operation: New Earth is an intense sci-fi multiplayer strategy game in which you must command an advanced military facility to defend Earth from a hostile alien invasion. Create an alliance, gather resources, and unlock advanced technology to level up your stronghold!",
+    "coop": true
+  },
+  {
+    "appId": 389430,
+    "name": "Knight Online",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Great Battle between Karus and El Morad has arrived to Steam! Pledge allegiance to one of the Nations and put your skills to the test in one of the best PvP system in the MMORPG universe!"
+  },
+  {
+    "appId": 797430,
+    "name": "HD Poker: Texas Hold'em",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "HD Poker - The High Def Poker experience! Crush the competition with the newest FREE poker game.",
+    "coop": true
+  },
+  {
+    "appId": 1179680,
+    "name": "Wurm Online",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A sandbox MMORPG that has pushed the boundaries on what it means to be open world and stood the test of time. Dig, mine, shape the world around you and make your lasting mark!",
+    "coop": true
+  },
+  {
+    "appId": 891040,
+    "name": "Pool 2D - Poolians",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Pool 2D is a free pool game including 8-ball,9-ball,15-ball,3-ball,rotation and blackjack. The graphics are spectacular and the physics are realistic and accurate. Whether you play against the computer or against real players from all over the world online, the action is smooth and fast paced!",
+    "coop": true
+  },
+  {
+    "appId": 4789870,
+    "name": "Muv-Luv Girls Garden",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The latest Muv-Luv title, with over 800,000 copies sold worldwide! Become an amnesiac commander and lead girls piloting giant humanoid machines called &quot;MGs&quot; in this full-auto idle RPG. Explore the underground abyss known as the Maze and uncover the hidden truth behind the world.",
+    "coop": true
+  },
+  {
+    "appId": 3887700,
+    "name": "Girls' Frontline",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "As a Commander for Griffin &amp; Kryuger PMC. Navigate faction power struggles, deploy forces strategically, and work to restore order in a war-torn world."
+  },
+  {
+    "appId": 3224420,
+    "name": "Milky Way Idle",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Milky Way Idle: A multiplayer idle RPG where automation replaces grinding. Level up skills, gather resources, craft powerful items, and battle monsters—all while AFK. Trade in the marketplace, join a guild, team up for party combat, and socialize in chat as you progress effortlessly.",
+    "coop": true
+  },
+  {
+    "appId": 3681810,
+    "name": "Blue Protocol: Star Resonance",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Blue Protocol: Star Resonance expands the Blue Protocol universe with a vibrant MMORPG experience. Create your own hero, team up for strategic raids, or simply relax and have fun with friends fishing, crafting, and endless exploration. Adventure awaits!",
+    "coop": true
+  },
+  {
+    "appId": 736590,
+    "name": "Operation: Harsh Doorstop",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Operation: Harsh Doorstop is the ultimate, free to play, tactical shooter sandbox. Play singleplayer, multiplayer, or co-op modes and explore thousands of community-created maps, weapons, and vehicles via the Steam Workshop. Created by developers of the cancelled Project Reality 2 project.",
+    "coop": true
+  },
+  {
+    "appId": 2226280,
+    "name": "BAPBAP",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join BAPBAP, the Roguelike Party game where no two matches are ever the same. Round up your homies, pick a character, and build a giga-unfair build that'll make them hate you - then do it all over again!",
+    "coop": true
+  },
+  {
+    "appId": 1520470,
+    "name": "Soul Dossier",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Soul Dossier is a multiplayer game based on Oriental culture (5vS1). The game is based on a variety of traditional Oriental cultures, including five elements, eight diagrams and folklore.",
+    "coop": true
+  },
+  {
+    "appId": 1352330,
+    "name": "Zoo 2: Animal Park",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Zoo 2: Animal Park – Take care of wild and tame zoo animals in this animal game!"
+  },
+  {
+    "appId": 4399360,
+    "name": "时光餐厅",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "《时光餐厅》是一款轻松休闲的餐厅经营游戏。你将从一家小餐馆开始，安排厨师做菜、服务员上菜，接待不断到来的顾客。随着生意越来越好，你可以扩展餐厅规模、解锁更多菜品，让自己的餐厅变得越来越热闹。"
+  },
+  {
+    "appId": 1641650,
+    "name": "Airline Manager",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Create and manage your own airline. Create both passenger and cargo routes all over the world while you upgrade and expand your fleet of airplanes and airports. Airline Manager is among the most realistic of its genre - so prove yourself and beat your friends and other real life managers.",
+    "coop": true
+  },
+  {
+    "appId": 4437450,
+    "name": "Nekopara Sekai Connect",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A heartwarming Neko comedy that connects these felines from all across the globe! With over 7 million copies sold worldwide, the latest entry in the popular adventure game series NEKOPARA is here!"
+  },
+  {
+    "appId": 2064650,
+    "name": "Tower of Fantasy",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam.",
+    "coop": true
+  },
+  {
+    "appId": 1671200,
+    "name": "Honkai Impact 3rd",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Honkai Impact 3rd - Ultimate anime action made real! HD cel-shading, infinite combos, explosive feedback... Experience next-gen real-time action! An original tale told across media, immersive stage events, star-studded voice cast... Become part of the legend!",
+    "coop": true
+  },
+  {
+    "appId": 2783360,
+    "name": "Age of Empires Mobile: PC Edition",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Build empires, forge alliances and conquer hundreds of players in real time.",
+    "coop": true
+  },
+  {
+    "appId": 47410,
+    "name": "Stronghold Kingdoms",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "A massively multiplayer grand strategy game, Stronghold Kingdoms is about forging alliances, political mind games, city-building and castle sieges with thousands of other players!",
+    "coop": true
+  },
+  {
+    "appId": 604500,
+    "name": "Tank Force: Online Shooter Game",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Tank Force - the coolest free online tank shooter! This is a new word in online tank battles, which combines the best qualities of a tank simulator and thrilling arcade battles.",
+    "coop": true
+  },
+  {
+    "appId": 2140510,
+    "name": "Town of Salem 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A multiplayer online social deduction game for 7–15 players. Use deception, strategy, and teamwork to find the truth—or get away with murder.",
+    "coop": true
+  },
+  {
+    "appId": 5366290,
+    "name": "ARES: THE IRON VANGUARD",
+    "kind": "free",
+    "genre": "Action",
+    "description": "▣ Stylish Sci-Fi Action RPG ▣ ■ Switch combat suits and classes in real time. ■ Master parries, perfect dodges, and powerful combos. ■ Battle massive enemies across vast battlefields with other Guardians.",
+    "coop": true
+  },
+  {
+    "appId": 1949740,
+    "name": "Banana Shooter",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dave is the banana man who is keep shooting enemies and get their banana,and use some cool mechanic such as dash,double jump,grapple hook and rocket jump.If you are finding fast paced shooter game,this is what you need",
+    "coop": true
+  },
+  {
+    "appId": 4122860,
+    "name": "Z.A.T.O. // I Love the World and Everything In It",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "USSR, 1986. A girl goes missing in the closed city of Vorkuta-5, yet not a soul seems to be concerned. Uncover the mystery behind her disappearance and transmit your signal to the universe."
+  },
+  {
+    "appId": 550650,
+    "name": "Black Squad",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Black Squad is a free-to-play military first-person-shooter. Players can master their skills and show off their strategies with a wide range of game maps, modes, and weapons to choose from. Join thousands of FPS players worldwide in one of the most played games on Steam!"
+  },
+  {
+    "appId": 2626940,
+    "name": "Life Makeover",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Explore Life Makeover: Unleash your style, dye outfits, and design freely. Dive into unlimited dress-up, build your dream home - all for free.",
+    "coop": true
+  },
+  {
+    "appId": 707010,
+    "name": "Will To Live Online",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Will To Live is a MMORPG-shooter whose action takes place in a severe post-apocalyptic world. Explore the world, engage in fights with mutants and other survivors, join the clans in the struggle for existence and prove your right to Live.",
+    "coop": true
+  },
+  {
+    "appId": 308600,
+    "name": "Skillshot City",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Skillshot City is a chaotic battle royale with roguelite skill builds and infinite revives. Level up fast, create ridiculous skill combos on the fly, and unleash them on cops, cars and other players. If you die, keep fighting outside the circle and try to revive before the final showdown!",
+    "coop": true
+  },
+  {
+    "appId": 1870300,
+    "name": "SOVL: Fantasy Warfare",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "SOVL is a ruleset for playing fantasy wargames. It can be played with miniatures on a table or digitally on Steam.",
+    "coop": true
+  },
+  {
+    "appId": 3953520,
+    "name": "MU: Dark Epoch",
+    "kind": "free",
+    "genre": "Action",
+    "description": "MU: Dark Epoch is a fantasy MMORPG mobile game that combines high quality, fast-paced gameplay, and innovative features. As the best MU instalment in the series by far, it offers impressive dynamic costumes and stunning graphic performance. Log in now and win the Archangel Set!"
+  },
+  {
+    "appId": 3969080,
+    "name": "MapleStory M",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The MapleStory you missed is calling you. MapleStory M is an MMORPG full of MapleStory's signature charm and worldview. Enjoy jobs bursting with personality, lighthearted battles, an easy leveling-up system, and even co-op gameplay. Begin your own adventure in this adorable 2D side-scrolling world.",
+    "coop": true
+  },
+  {
+    "appId": 1252780,
+    "name": "Bloons Monkey City",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Create, upgrade, and customize your very own Bloons Monkey City in this groundbreaking blend of city building and tower defense awesomeness!"
+  },
+  {
+    "appId": 2920270,
+    "name": "Super Sus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Welcome to join the multiplayer social deduction game - Super Sus! Engage in intense gameplay with global players, as you strategize to safeguard your spaceship from the cunning Impostors determined to sabotage the mission and eliminate everyone aboard!",
+    "coop": true
+  },
+  {
+    "appId": 3706810,
+    "name": "Electoral Carnage",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Electoral Carnage is an absurd 2D fighting game featuring America's most famous (and infamous) politicians. If you don't download it you hate America. Also JFK can assassinate himself. What more do you need to know?",
+    "coop": true
+  },
+  {
+    "appId": 5449680,
+    "name": "Mini Legends Idle",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A voxel fantasy idle RPG about farming loot, leveling up and refining your build. Collect weapons and armor, upgrade your gear and unlock rare spells!"
+  },
+  {
+    "appId": 234330,
+    "name": "MARVEL Puzzle Quest",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Collect Marvel characters and upgrade your unstoppable squad in this epic Super Hero Puzzle RPG! Fight on the tactical Match-3 board where every move is crucial, and master head-to-head PvP tournaments alongside high-stakes events all year round!",
+    "coop": true
+  },
+  {
+    "appId": 3247080,
+    "name": "UNLIGHT:Revive",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "This is a story-centered competitive training card game.",
+    "coop": true
+  },
+  {
+    "appId": 3577060,
+    "name": "World War Legion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join fast-paced World War 2 action-packed combat. Play World War Legion -- AAA experience on any hardware. Best-in-class multiplayer gunfight. WW2 weapons gunsmith. Next-level extreme performance. Lightning-speed loading time and a whole lot more.",
+    "coop": true
+  },
+  {
+    "appId": 3139440,
+    "name": "GunZ: The Duel",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Master the legendary K-Style combat that redefined action shooters. Wall-run, dash, and unleash breathtaking combos in fast-paced PvP and co-op PvE. Customize your fighter and experience the remastered classic—for free.",
+    "coop": true
+  },
+  {
+    "appId": 11020,
+    "name": "TrackMania Nations Forever",
+    "kind": "free",
+    "genre": "Racing",
+    "description": "A free game in the truest sense of the word, TrackMania Nations Forever lets you drive at mind-blowing speeds on fun and spectacular tracks in solo and multiplayer modes.TrackMania Nations Forever offers a new &quot;Forever&quot; version of the Stadium environment, a solid solo mode and 65 brand new, progressively challenging tracks."
+  },
+  {
+    "appId": 663090,
+    "name": "Granado Espada",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Granado Espada, the long-standing MMORPG beloved in dozens of countries around the world for its unique control system that allows you to take the role of up to 3 different characters simultaneously! Now available in English to Southeast Asia players, from imcgames.",
+    "coop": true
+  },
+  {
+    "appId": 678800,
+    "name": "SAS: Zombie Assault 4",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Purge the undead! Intense action-shooter with deep rpg elements, including upgradeable guns and armor, unique class skills, and class special abilities. Entire game can be played single player or as a 4-player online co-op game, including PvP events like Last Man Standing.",
+    "coop": true
+  },
+  {
+    "appId": 2100280,
+    "name": "World of Tanks: HEAT",
+    "kind": "free",
+    "genre": "Action",
+    "description": "World of Tanks: HEAT is the first ever hero-driven tank action game. Choose your Agent, personalize your tank, and combine skill and strategy to dominate the battlefield.",
+    "coop": true
+  },
+  {
+    "appId": 563560,
+    "name": "Alien Swarm: Reactive Drop",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Co-operative top-down shooter game available for free. An epic bug hunt featuring a unique blend of co-op play and squad-level tactics.",
+    "coop": true
+  },
+  {
+    "appId": 3330280,
+    "name": "Free Solitaire",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Free solitaire collection, no ads. 120+ variants. Highly customizable. Card editor."
+  },
+  {
+    "appId": 2103530,
+    "name": "Idle Clans",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Idle Clans offers the classic MMORPG grind and experience we all know and love, but in a way that respects your time. Dozens of skills, clans, a player-driven economy, quests, bosses, raids and more. Frequently updated and shaped by the community.",
+    "coop": true
+  },
+  {
+    "appId": 4952980,
+    "name": "My Party Is Grinding",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "A desktop idle RPG where your party of five heroes fights, loots, and grows in a small window while you work."
+  },
+  {
+    "appId": 212160,
+    "name": "Vindictus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Vindictus is an Action RPG that delivers the highest level of combat mechanics and high-quality visuals. Featuring a fully interactive environment, dungeon objects and monsters become part of your arsenal. Experience unique, creative action gameplay that sets a new standard for online RPGs.",
+    "coop": true
+  },
+  {
+    "appId": 2962810,
+    "name": "Galaxy Idle Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Embark on an interstellar journey with Galaxy Idle Clicker! Conquer galaxies, upgrade your spaceship, and face off against a myriad of enemy ships. With engaging minigames, powerful upgrades, GIC delivers an unparalleled idle space adventure. Join the cosmic conquest today and dominate the universe!"
+  },
+  {
+    "appId": 4517460,
+    "name": "Total Football Online",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Build your All-Star lineup in Total Football Online! Easy to pick up, it lets you dive into pure football fun at your fingertips. With events and player updates syncing with real-world tournaments, get ready for a truly immersive football experience.",
+    "coop": true
+  },
+  {
+    "appId": 3594780,
+    "name": "Blackjack 21: Blackjackist",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Blackjack is an exciting game that any player is sure to enjoy. Place your bet, get more points than the dealer and win chips. Feel the risk as you dive into the casino atmosphere and hit the big time!",
+    "coop": true
+  },
+  {
+    "appId": 1969870,
+    "name": "Battle Teams 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries.",
+    "coop": true
+  },
+  {
+    "appId": 3739730,
+    "name": "Skull Hotel",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Skull Hotel is a horror game where you clean hotel rooms while creatures hide, waiting to kill you."
+  },
+  {
+    "appId": 610080,
+    "name": "Realm Grinder",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Grow your realm, build alliances, and explore one of the deepest idle RPGs ever!"
+  },
+  {
+    "appId": 3754990,
+    "name": "GodsArena Online",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "A classic MMORPG about the war between Athens and Sparta. Four classes, dozens of pets and mounts, castle sieges and massive PvP battles with up to 1000 players on one map. Dungeons, world bosses, guilds and gear that never goes out of date."
+  },
+  {
+    "appId": 4002270,
+    "name": "FrontWars",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "FrontWars is a free-to-play multiplayer strategy game where hundreds of players battle for global domination! Build alliances, command armies, grow your economy, and unleash nuclear strikes to wipe your rivals off the map. No pay-to-win: only the strongest will rule the world.",
+    "coop": true
+  },
+  {
+    "appId": 769560,
+    "name": "月圆之夜 (Night of Full Moon)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;Night of the Full Moon&quot; is a stand-alone roguelike card game. Take adventure into Black Forest. Random event, random plot leads to different endings."
+  },
+  {
+    "appId": 3809440,
+    "name": "Cheese Rolling",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Chase a cheese wheel down a steep hill! Tumble with friends in this ragdoll recreation of an English tradition.",
+    "coop": true
+  },
+  {
+    "appId": 1687670,
+    "name": "LAST CLOUDIA",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fantasy RPG that weaves a sprawling tale with quirky characters and cinematic effects. Its gorgeous, fast-paced battles feature pixel art characters sweeping though 3D playspaces.",
+    "coop": true
+  },
+  {
+    "appId": 738060,
+    "name": "Freddy Fazbear's Pizzeria Simulator",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Start your own Freddy Fazbear's Pizzeria with Freddy Fazbear Pizzeria Simulator!"
+  },
+  {
+    "appId": 2064870,
+    "name": "Deceit 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Deceit 2 is an online social deduction horror game. Inspire fear as the Infected, investigate as the Innocent, or create mayhem as the Cursed. Trapped with friends and strangers: who can you trust to help you escape?",
+    "coop": true
+  },
+  {
+    "appId": 1129190,
+    "name": "Our Life: Beginnings & Always",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A twenty-dollar bill, four summers, fifteen years, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable visual novel where you grow from childhood to adulthood with the lonely boy next door."
+  },
+  {
+    "appId": 1148350,
+    "name": "The Powder Toy",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "The Powder Toy is a classic physics sandbox game, which simulates air pressure and velocity, heat, gravity and a countless number of interactions between different substances"
+  },
+  {
+    "appId": 2289450,
+    "name": "Idle Cave Miner",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Idle Cave Miner is an idle game about crafting items, mining gems, and building your team of miners. Prestige, craft, and travel to other mines to increase your strength to dig deeper, and find what lurks below."
+  },
+  {
+    "appId": 1241100,
+    "name": "POLYGON",
+    "kind": "free",
+    "genre": "Action",
+    "description": "POLYGON is a tactical multiplayer team 1st person shooter. Using various weapons, you will battle with up to 32 players on large-scale maps. Properly managing your arsenal and skills, you will lead your team to victory!",
+    "coop": true
+  },
+  {
+    "appId": 1170970,
+    "name": "Marbles on Stream",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!",
+    "coop": true
+  },
+  {
+    "appId": 1549250,
+    "name": "UNDECEMBER: The Farside",
+    "kind": "free",
+    "genre": "Action",
+    "description": "UNDECEMBER is a Hack &amp; Slash Action RPG in which players are able to surpass the conventional limits of skills by endlessly combining variety of Skill and Link Runes. Become a Rune Hunter and experience the joy of farming and growth!",
+    "coop": true
+  },
+  {
+    "appId": 3257000,
+    "name": "SCP: Containment Breach 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Survive the chaos of SCP Foundation! Step into a thrilling SCP horror experience with story-driven co-op, intense PvP Breach mode, and randomized maps. Play as Class-D, scientist, SCPs, and more, each role bringing unique challenges in an unpredictable, immersive facility.",
+    "coop": true
+  },
+  {
+    "appId": 331470,
+    "name": "Everlasting Summer",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Visual novel loved by many – Everlasting Summer – now on Steam!"
+  },
+  {
+    "appId": 3298520,
+    "name": "Idle Iktah",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Idle Iktah is a game about leveling up in the Pacific Northwest. It features local plants and animals, 18 skills, 5+ minigames, items affected by the phase of the moon, and even a real-time Oregon coast tide tracker. If you like idle RPGs, give this one a shot!"
+  },
+  {
+    "appId": 1881700,
+    "name": "Undawn",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore, adapt, and survive in Undawn, a free-to-play open-world survival RPG for mobile and PC developed by LightSpeed Studios and published by Level Infinite. Embark on an adventure with other survivors four years after a worldwide disaster where hordes of infected roam a shattered world.",
+    "coop": true
+  },
+  {
+    "appId": 3673150,
+    "name": "Vegas Casino & Slots: Slottist",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Discover the world's best Casino Slots Games! Play slots with unique game mechanics, explore amazing mini-games and master your casino skills!",
+    "coop": true
+  },
+  {
+    "appId": 4429430,
+    "name": "Origins Trading Card Game",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Outplay rivals in a fast PvP card game where both players move at once. Adapt your strategy and battle for three of 100+ rotating locations. Build decks with reimagined legends like Robin Hood and Mulan. Every competitive card is free. Rip packs for rare, limited-edition variants to trade on Steam.",
+    "coop": true
+  },
+  {
+    "appId": 3103840,
+    "name": "TCG Card Shop Simulator: Prologue",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Open your local game store early with the Prologue version, which includes main gameplay of the full version, but with limited progression. Stock shelves with booster packs, or crack them and collect the cards for yourself. Set your own prices, sell cards to customer."
+  },
+  {
+    "appId": 3882350,
+    "name": "Resonance Solstice",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Resonance is a real-time trading RPG built around rail travel, blending train travel, route planning, commerce, and real-time card battles. Take the helm as a conductor of the COLUMBA Chamber of Commerce, haul goods between cities, cross a fractured continent, and reconnect a post-apocalyptic world."
+  },
+  {
+    "appId": 672680,
+    "name": "Supremacy: Call of War 1942",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Take over the control of one of the mighty nations during the times of World War 2 in this persisting long-term strategy game. Conquer provinces, forge alliances and build up your economy in real-time. Research top secret weapons of World War 2 and become the one true superpower!",
+    "coop": true
+  },
+  {
+    "appId": 3058500,
+    "name": "Cucumber",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "One cucumber. One space bar. Every three hours of in-game activity earns you one cucumber item. Jump, collect and craft. Drop designs and recipes change regularly. Once a design leaves the drop pool, it never drops again. Free to play, with optional cosmetic shop items.",
+    "coop": true
+  },
+  {
+    "appId": 1478220,
+    "name": "Puzzle Together Multiplayer Jigsaw Puzzles",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Multiplayer jigsaw puzzles with voice chat! Play on your own or with friends, and feel like you're all sitting around the same table. Millions of puzzle images, upload your own, or create any puzzle you can imagine just by describing it!",
+    "coop": true
+  },
+  {
+    "appId": 1690710,
+    "name": "Incremental Epic Hero 2",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A mixture of incremental/idle and roleplaying game set in fantasy world filled with monsters and things to explore, where battling is constant, almost everything can be upgraded, and with wide array of various prestige mechanics to always keep things interesting and moving forward!"
+  },
+  {
+    "appId": 2989820,
+    "name": "Pocket Waifu: Desktop Pet",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Elevate your desktop experience by adopting a desktop waifu! Similar to a tamagotchi, she will keep you company on your desktop while you work or play other games! Pat her head, feed her snacks, give her plushies, or go fishing. Bring a little joy and cozy vibes to your daily routine!"
+  },
+  {
+    "appId": 4264230,
+    "name": "Vampire's Fall 2",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Rise as a vampire in a handcrafted 2D dark-fantasy RPG. Master devastating powers, confront horrific enemies, and forge your destiny in a world shattered by a brutal civil war between humans and vampires.",
+    "coop": true
+  },
+  {
+    "appId": 429790,
+    "name": "AdventureQuest 3D",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Void King is raising an army in secret. Death has chosen you as his champion to bring him down. Adventure &amp; quest alongside your friends in this bizarre cross-platform MMORPG from the creators of the original, and comically-redundantly named... AdventureQuest! Weekly releases!",
+    "coop": true
+  },
+  {
+    "appId": 666860,
+    "name": "Bit Heroes Quest",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Collect and craft thousands of pieces of loot to increase your power. Build your team by capturing monsters and bosses to fight at your side in old school, turn-based combat. Prove you’re the mightiest hero in the land by competing in the PvP arena, Raids, and weekly events for awesome prizes!",
+    "coop": true
+  },
+  {
+    "appId": 4224240,
+    "name": "Jujutsu Kaisen Phantom Parade",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "◆The world of &quot;TV Anime&quot; and the story of &quot;Jujutsu Kaisen&quot; unique to the game◆ The anime story is recreated with new full voices. Additionally, the story is told from the perspectives of various characters, fully voiced.",
+    "coop": true
+  },
+  {
+    "appId": 2178380,
+    "name": "SCP – Containment Breach",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A procedural first-person horror adventure. You are on your own after something goes terribly wrong in this top-secret containment facility. Collect items to aid in your escape and try to uncover the truth, as horror lurks behind every door. Can you make it out alive?"
+  },
+  {
+    "appId": 2936310,
+    "name": "The Walking Dead: No Man's Land",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Step into the dangerous world of The Walking Dead: No Man's Land. Lead survivors in turn-based strategy battles, manage resources, and make tough choices to ensure their survival. Fight walkers, build your base, and face endless dangers.",
+    "coop": true
+  },
+  {
+    "appId": 577940,
+    "name": "Killer Instinct",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The legendary fighting franchise is back with over-the-top action, a wild cast of combatants, rocking reactive music, and C-C-C-COMBO BREAKERS!!! Choose your ultimate combatants each with fluid animations, unique combat tactics, and enthralling special attacks.",
+    "coop": true
+  },
+  {
+    "appId": 2674290,
+    "name": "Kings Call",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Collect an array of creature and skill cards through quests, upgrades and trading, and craft your ultimate deck by choosing your favorite cards and prepare for epic battles. Dive into the exhilaration of strategic gameplay and let your inner tactician shine to outsmart your opponents!",
+    "coop": true
+  },
+  {
+    "appId": 2963870,
+    "name": "Metal Slug: Awakening",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Metal Slug: Awakening continues the classic gameplay loved by fans, with exciting new features like World Adventure, 3-player Team-up, and Roguelike challenges. Join forces with your friends online to take on powerful bosses anytime, anywhere!",
+    "coop": true
   }
 ];
