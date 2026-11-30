@@ -11,14 +11,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 441960,
-    "name": "American Truck Simulator Demo",
-    "kind": "demo",
-    "genre": "Симулятор",
-    "description": "Почувствуйте атмосферу дальних поездок по дорогам США.",
-    "coop": false
-  },
-  {
     "appId": 4682290,
     "name": "Slayblade Demo",
     "kind": "demo",
@@ -1331,14 +1323,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 530620,
-    "name": "Resident Evil 7 Teaser: Beginning Hour",
-    "kind": "demo",
-    "genre": "Хоррор",
-    "description": "Исследуйте заброшенный дом.",
-    "coop": false
-  },
-  {
     "appId": 872200,
     "name": "Rogue Company",
     "kind": "free",
@@ -1638,7 +1622,8 @@ export const verifiedGames: Game[] = [
     "name": "Our Life: Now & Forever",
     "kind": "free",
     "genre": "Casual",
-    "description": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable, choice-heavy story where you grow from childhood to adulthood."
+    "description": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable, choice-heavy story where you grow from childhood to adulthood.",
+    "coop": false
   },
   {
     "appId": 977400,
@@ -2822,13 +2807,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Build an idyllic 19th century Mediterranean town and help it flourish into a prosperous city. Freely place and customise each element to create the perfect home for your growing population in this cozy city builder from the creators of Station to Station."
-  },
-  {
-    "appId": 632810,
-    "name": "Soundpad Demo",
-    "kind": "demo",
-    "genre": "Audio Production",
-    "description": "Play sounds in voice chats in high digital quality. Add sounds or music to your microphone signal so others will hear it, too."
   },
   {
     "appId": 3021340,
@@ -5147,20 +5125,6 @@ export const verifiedGames: Game[] = [
     "description": "Dandelion -Wishes brought to you- is a female-oriented game developed by Cheritz. The game was released in South Korea in August, 2012. The English translation for Dandelion was released on Nov, 2012. Dandelion is known as a unique dating simulation with a sensational storyline and charming characters."
   },
   {
-    "appId": 334660,
-    "name": "NEKOPARA Vol. 1 Demo",
-    "kind": "demo",
-    "genre": "Sexual Content",
-    "description": "What's NEKOPARA? Why, it's a cat paradise! Kashou Minaduki, the son of a long line of Japanese confection makers moved out to open his own shop &quot;La Soleil&quot; as a patisserie."
-  },
-  {
-    "appId": 340740,
-    "name": "Sunrider Academy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You are Kayto Shields, an ordinary man thrown into an extraordinary adventure. Control Kayto's day to day life as well as his responsibilities as club manager in this stat management sim."
-  },
-  {
     "appId": 285540,
     "name": "Among the Sleep Demo",
     "kind": "demo",
@@ -5189,39 +5153,11 @@ export const verifiedGames: Game[] = [
     "description": "The world’s first underwater stealth trivia game! Play as a foreign exchange diver student in a school for dolphins, cheating, sabotaging, and manipulating your way through classes, extracurricular activities, and fellow classmates!"
   },
   {
-    "appId": 362710,
-    "name": "fault milestone two Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "fault - milestone two side:above is a Cinematic Visual Novel that takes place right after the events of milestone one. Please note that this novel is a direct sequel to fault - milestone one and contains massive spoilers of the first story. Play through of the first title is highly advised."
-  },
-  {
-    "appId": 375890,
-    "name": "Football, Tactics & Glory Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "XCOM meets Football Manager. Develop your club, earn experience in turn-based matches, learn new skills, achieve new classes, upgrade your facilities, buy and sell footballers, grow your youth academy, make difficult choices. It's a deep strategy game that respects your time."
-  },
-  {
     "appId": 1131860,
     "name": "Fractal Space Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Live the memorable experience of a first-person, story-driven adventure and puzzle game! Avoid traps, use your Jetpack and Taser-Gun to think your way through Zero-Gravity puzzles of this mysterious space station."
-  },
-  {
-    "appId": 1871580,
-    "name": "Our Life: Now & Forever Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable, choice-heavy story where you grow from childhood to adulthood."
-  },
-  {
-    "appId": 1887390,
-    "name": "PEPPERED Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You have only one shot at stopping God of Death. One shot at everything. Pass platforming challenges, explore, solve really dumb puzzles, fight bosses, make choices affecting the story, try to save the world, and fail. Dark humor. Multiple endings. Regret."
   },
   {
     "appId": 2549340,
@@ -5749,6 +5685,86 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Krakonoš’s elite squadron has vanished, and detective Gustav Mlha is on the case! Explore 10 locations, from a bus stop and timber cottage to a pub and the mayor’s office, in this free demo of a humorous pixel-art point-and-click adventure.",
+    "coop": false
+  },
+  {
+    "appId": 5558010,
+    "name": "Inko: Draw, Paint & Sketch Demo",
+    "kind": "demo",
+    "genre": "Design & Illustration",
+    "description": "Inko is a new experimental drawing and painting app for PC being made by real artists. Over 300 brushes, real pressure and tilt, layers, animation and a full comic inking kit, pattern creation, pixel art for game assets and more.",
+    "coop": false
+  },
+  {
+    "appId": 5022880,
+    "name": "Increlemental Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Master the four elements in this incremental bullet heaven. Defeat waves of monsters before an arcane defense system floods the dungeon, and uncover what’s causing chaos in your village.",
+    "coop": false
+  },
+  {
+    "appId": 5530640,
+    "name": "Sweep Together Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The world’s famous monuments are closed. The reason? Mountains of trash! Join the Sweeper Crew, upgrade your tools, and get these iconic sights ready to reopen. Clean solo, team up in online co-op, or work for rival companies in PvP. Race to finish your cleanup first and claim the prize!",
+    "coop": true
+  },
+  {
+    "appId": 5539180,
+    "name": "Centauri B Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5533940,
+    "name": "Carrot Planet Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
+    "coop": true
+  },
+  {
+    "appId": 5425660,
+    "name": "ADVENTURES OF MORABOB Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5404300,
+    "name": "Sea Days Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Sail a bluewater cruising yacht through real currents and tides. Plot your course on the chart, then take the helm yourself or engage the autopilot. Dock to resupply and rest before setting sail again.",
+    "coop": false
+  },
+  {
+    "appId": 5587350,
+    "name": "Time To Work! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5585420,
+    "name": "Monolith Zero - An Incremental Odyssey Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5491780,
+    "name": "Double Trouble Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
     "coop": false
   }
 ];
