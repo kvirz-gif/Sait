@@ -12,7 +12,7 @@ const byId = new Map(games.map(game => [game.appId, game]));
 const TARGETS = { demo: 1050, free: 1116, coop: 986 };
 const PER_CATEGORY = 10;
 const PAGE_SIZE = 50;
-let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {} };
+let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
   const saved = JSON.parse(await readFile(statePath, "utf8"));
   state = { ...state, ...saved, offsets: { ...state.offsets, ...(saved.offsets || {}) }, complete: { ...(saved.complete || {}) } };
@@ -59,7 +59,7 @@ async function search(category) {
   return idsFrom(payload);
 }
 function make(id,data,kind,isCoop) {
-  return {appId:id,name:data.name||"Steam game",kind,genre:data.genres?.[0]?.description||(kind==="demo"?"Демоверсия":"Бесплатная игра"),description:data.short_description||"Игра Steam.",coop:isCoop};
+  return {appId:id,name:data.name||"Steam game",kind,genre:data.genres?.[0]?.description||(kind==="demo"?"Демоверсия":"Бесплатная игра"),description:data.short_description||"Игра Steam.",coop:isCoop,...(data.header_image?{headerImage:data.header_image}:{})};
 }
 function count(category) {
   if(category==="demo") return [...byId.values()].filter(g=>g.kind==="demo").length;
@@ -93,6 +93,21 @@ for(const category of ["demo","free","coop"]) {
   }
   console.log("BULK RESULT",category,"count",count(category),"added",added,"scanned",scanned);
   if(count(category)>=TARGETS[category]) state.complete[category]=true;
+}
+// Hydrate real Steam header image URLs for existing catalogue entries in rotating batches.
+const imageGames=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
+if(imageGames.length){
+  const start=Math.max(0,Number(state.imageCursor||0))%imageGames.length;
+  const batch=Array.from({length:Math.min(30,imageGames.length)},(_,i)=>imageGames[(start+i)%imageGames.length]);
+  for(const game of batch){
+    const data=await details(game.appId);
+    if(data?.header_image){
+      byId.set(game.appId,{...game,headerImage:data.header_image});
+      console.log("IMAGE UPDATED",game.appId,data.name||game.name);
+    }
+    await wait(120);
+  }
+  state.imageCursor=(start+batch.length)%imageGames.length;
 }
 const result=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
 const output="import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = "+JSON.stringify(result,null,2)+";\n";
