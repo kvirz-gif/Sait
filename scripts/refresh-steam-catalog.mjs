@@ -64,25 +64,30 @@ async function searchIds(kind) {
     });
     if (kind === "free") params.set("maxprice", "free");
     const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
-    if (!payload) {
-      console.warn("Steam search unavailable for", kind, "page", page + 1);
-      break;
-    }
-    let pageIds = extractIds(payload);
-    if (page === 0) console.log("Steam search response shape", kind, Object.keys(payload), "sample", JSON.stringify(payload.items?.[0] || payload).slice(0, 900));
+    let pageIds = payload ? extractIds(payload) : [];
+    if (page === 0 && payload) console.log("Steam search response shape", kind, Object.keys(payload), "sample", JSON.stringify(payload.items?.[0] || payload).slice(0, 900));
     if (pageIds.length === 0) {
-      const fallbackUrl = "https://store.steampowered.com/search/?" + new URLSearchParams({
+      const fallbackParams = new URLSearchParams({
         category1: kind === "demo" ? "10" : "998",
         start: String(page * PAGE_SIZE),
-        maxprice: kind === "free" ? "free" : "",
         cc: "us",
-        l: "english"
-      }).toString();
-      const response = await fetch(fallbackUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; FreeplayRadar/2.0)" }, signal: AbortSignal.timeout(15000) }).catch(() => null);
+        l: "english",
+        ndl: "1"
+      });
+      if (kind === "free") fallbackParams.set("maxprice", "free");
+      const fallbackUrl = "https://store.steampowered.com/search/?" + fallbackParams.toString();
+      const response = await fetch(fallbackUrl, {
+        headers: { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36" },
+        signal: AbortSignal.timeout(12000)
+      }).catch(() => null);
       if (response?.ok) {
         const html = await response.text();
         pageIds = extractIds({ results_html: html });
       }
+    }
+    if (pageIds.length === 0) {
+      console.warn("No Steam IDs found for", kind, "page", page + 1, "API status:", payload?.success ?? "unavailable");
+      break;
     }
     pageIds.forEach(id => ids.add(id));
     if (pageIds.length === 0 || (Number(payload.total_count) > 0 && page * PAGE_SIZE >= Number(payload.total_count))) break;
