@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
   pages: write
   id-token: write
 
@@ -36,6 +37,8 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Refresh verified Steam catalogue"
             git push
+            sleep 30
+            gh workflow run deploy-pages.yml --ref main
           fi
       - name: Typecheck
         run: npm run typecheck
