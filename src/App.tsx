@@ -110,6 +110,12 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
+    const initialIds = new Set(verifiedGames.map(game => game.appId));
+    setGames([...verifiedGames, ...vipCandidates.filter(game => !initialIds.has(game.appId))]);
+    try {
+      const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[];
+      if (Array.isArray(saved)) setCustomGames(saved);
+    } catch { /* ignore invalid local custom catalogue */ }
     const loadLatestCatalogue = async () => {
       try {
         const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
