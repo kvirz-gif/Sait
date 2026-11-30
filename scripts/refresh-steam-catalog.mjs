@@ -90,7 +90,7 @@ async function searchIds(kind) {
       break;
     }
     pageIds.forEach(id => ids.add(id));
-    if (pageIds.length === 0 || (Number(payload.total_count) > 0 && page * PAGE_SIZE >= Number(payload.total_count))) break;
+    if (pageIds.length === 0 || (Number(payload?.total_count) > 0 && page * PAGE_SIZE >= Number(payload.total_count))) break;
     await pause(250);
   }
   return [...ids];
