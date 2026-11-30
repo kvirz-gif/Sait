@@ -62,6 +62,7 @@ async function searchIds(kind) {
       infinite: "1",
       dynamic_data: ""
     });
+    if (kind === "free") params.set("maxprice", "free");
     const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
     let pageIds = payload ? extractIds(payload) : [];
     if (page === 0 && payload) console.log("Steam search response shape", kind, Object.keys(payload), "sample", JSON.stringify(payload.items?.[0] || payload).slice(0, 900));
@@ -73,6 +74,7 @@ async function searchIds(kind) {
         l: "english",
         ndl: "1"
       });
+      if (kind === "free") fallbackParams.set("maxprice", "free");
       const fallbackUrl = "https://store.steampowered.com/search/?" + fallbackParams.toString();
       const response = await fetch(fallbackUrl, {
         headers: { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36" },
@@ -135,8 +137,10 @@ async function fillKind(kind) {
   }
 }
 
-await fillKind("demo");
+// Search and validate free games first, before the larger demo sweep can trigger Steam rate limits.
 await fillKind("free");
+await pause(5000);
+await fillKind("demo");
 const result = [...byId.values()].filter(game => game.kind === "demo" || game.kind === "free");
 const demos = result.filter(game => game.kind === "demo").length;
 const free = result.filter(game => game.kind === "free").length;
