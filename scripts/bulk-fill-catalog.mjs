@@ -98,14 +98,14 @@ for(const category of ["demo","free","coop"]) {
 const imageGames=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
 if(imageGames.length){
   const start=Math.max(0,Number(state.imageCursor||0))%imageGames.length;
-  const batch=Array.from({length:Math.min(30,imageGames.length)},(_,i)=>imageGames[(start+i)%imageGames.length]);
+  const batch=Array.from({length:Math.min(100,imageGames.length)},(_,i)=>imageGames[(start+i)%imageGames.length]);
   for(const game of batch){
     const data=await details(game.appId);
     if(data?.header_image){
       byId.set(game.appId,{...game,headerImage:data.header_image});
       console.log("IMAGE UPDATED",game.appId,data.name||game.name);
     }
-    await wait(120);
+    await wait(70);
   }
   state.imageCursor=(start+batch.length)%imageGames.length;
 }
