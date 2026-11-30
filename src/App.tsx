@@ -44,8 +44,10 @@ export default function App() {
     const master=context.createGain(), limiter=context.createDynamicsCompressor();
     master.gain.value=0.36; limiter.threshold.value=-22; limiter.knee.value=22; limiter.ratio.value=3;
     master.connect(limiter); limiter.connect(context.destination);
-    const chords=[[130.81,164.81,196],[110,130.81,164.81],[87.31,110,130.81],[98,123.47,146.83]];
-    const bassNotes=[65.41,55,43.65,49], melody=[261.63,329.63,392,329.63,293.66,349.23,392,349.23];
+    const chords=[[130.81,164.81,196,261.63],[110,130.81,164.81,220],[87.31,110,130.81,174.61],[98,123.47,146.83,196]];
+    const bassNotes=[65.41,55,43.65,49];
+    const melody=[392,440,392,329.63,392,440,493.88,440,392,329.63,293.66,329.63,392,329.63,293.66,261.63];
+    const bells=[783.99,880,987.77,1174.66,987.77,880,783.99,659.25];
     let step=0;
     const tone=(frequency:number,duration:number,volume:number,type:OscillatorType,cutoff:number)=>{
       const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain(),filter=context.createBiquadFilter();
@@ -62,9 +64,10 @@ export default function App() {
     const playStep=()=>{
       if(context.state==="closed") return;
       const beat=Math.floor(step/4)%4,bar=Math.floor(step/16)%chords.length;
-      if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,4.2,0.006-index*0.0007,"sine",760));
+      if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,4.2,0.005-index*0.00045,"sine",920));
       if(step%4===0){if(beat===0||beat===2)kick();tone(bassNotes[bar],0.58,0.045,"triangle",145);}
-      if(step%8===4)tone(melody[(step/2)%melody.length],0.9,0.008,"sine",1100);
+      if(step%8===4)tone(melody[(step/2)%melody.length],0.95,0.009,"sine",1450);
+      if(step%16===12)tone(bells[(step/4)%bells.length],1.45,0.006,"sine",2600);
       step+=1;
     };
     void context.resume(); playStep(); musicTimerRef.current=window.setInterval(playStep,300); setMusicOn(true);
@@ -116,15 +119,16 @@ export default function App() {
 
   return (
     <main className="shell">
+      <div className="snowfall" aria-hidden="true" />
       <header className="topbar">
         <a className="brand" href="#" onClick={event => { event.preventDefault(); setSelected(null); }} aria-label="На главную">
           <span className="brand-mark">S<span>+</span></span>
           <span>FREEPLAY <b>RADAR</b></span>
         </a>
         <div className="topbar-actions">
-          <span className="top-note"><i /> ДАННЫЕ STEAM</span>
-          <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить музыку" : "Включить музыку"} title={musicOn ? "Выключить спокойную музыку" : "Включить спокойную музыку"}>
-            <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "МУЗЫКА ВКЛ" : "МУЗЫКА ВЫКЛ"}
+          <span className="top-note"><i /> НОВОГОДНИЙ КАТАЛОГ</span>
+          <button className="music-toggle" type="button" onClick={toggleMusic} aria-pressed={musicOn} aria-label={musicOn ? "Выключить музыку" : "Включить музыку"} title={musicOn ? "Выключить новогоднюю музыку" : "Включить новогоднюю музыку"}>
+            <span aria-hidden="true">{musicOn ? "♫" : "♪"}</span> {musicOn ? "ЗИМНИЙ БИТ ВКЛ" : "ЗИМНИЙ БИТ ВЫКЛ"}
           </button>
         </div>
       </header>
@@ -153,10 +157,10 @@ export default function App() {
         <>
           <section className="hero">
             <div className="hero-content">
-              <div className="eyebrow"><span className="pulse" /> ТВОЯ СЛЕДУЮЩАЯ ИГРА — БЕСПЛАТНО</div>
-              <h1>Играй больше.<br /><span>Плати меньше.</span></h1>
-              <p>Находи бесплатные игры и демоверсии Steam в одном месте. Без мусора, скрытых платежей и лишнего поиска.</p>
-              <div className="hero-meta"><span>STEAM-КАТАЛОГ</span><b>✳</b><span>БЕСПЛАТНО</span><b>✳</b><span>ОБНОВЛЯЕМЫЕ ДАННЫЕ</span></div>
+              <div className="eyebrow"><span className="pulse" /> НОВОГОДНИЙ ИГРОВОЙ ВАЙБ</div>
+              <h1>Зима. Игры.<br /><span>Бесплатно.</span></h1>
+              <p>500 игр Steam в трёх подборках: демоверсии, бесплатные игры и кооператив. Включай зимний бит и выбирай, во что играть.</p>
+              <div className="hero-meta"><span>500 ИГР</span><b>✳</b><span>ДЕМО + FREE</span><b>✳</b><span>CO-OP</span><b>✳</b><span>ЗИМНИЙ БИТ</span></div>
             </div>
             <div className="hero-art" aria-hidden="true">
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
@@ -168,7 +172,7 @@ export default function App() {
           <section className="catalog">
             <div className="catalog-heading">
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
-              <div className="game-count"><strong>{games.length.toString().padStart(2, "0")}</strong><small>ПРОВЕРЕНО</small></div>
+              <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
@@ -180,7 +184,7 @@ export default function App() {
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
                   <div className="game-image-wrap"><img src={steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(game.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
-                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "БЕСПЛАТНОЕ ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ПЛАТНАЯ ИГРА"} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
+                  <div className="game-info"><div className="game-kind">{game.kind === "demo" ? "БЕСПЛАТНОЕ ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ИГРА"} {game.coop ? <em> · CO-OP</em> : null} <span>STEAM</span></div><h3>{game.name}</h3><p>{game.genre}</p></div>
                 </button>)}
               </div>
             ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : "Steam временно не подтвердил игры. Обнови страницу позже."}</div>}
