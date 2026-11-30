@@ -26,6 +26,8 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
+      - name: Refresh verified Steam catalogue
+        run: npm run catalog:refresh
       - name: Typecheck
         run: npm run typecheck
       - name: Build
