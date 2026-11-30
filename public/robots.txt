@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freeplayradar.svyat3957.workers.dev/sitemap.xml
