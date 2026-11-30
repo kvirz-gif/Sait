@@ -129,16 +129,19 @@ function extractIds(payload) {
 }
 
 async function searchIds(kind) {
+  const start = Math.max(0, Number(state.discoveryOffsets[kind] || 0));
   const params = new URLSearchParams({
-    query: "", start: "0", count: String(PAGE_SIZE),
+    query: "", start: String(start), count: String(PAGE_SIZE),
     category1: kind === "demo" ? "10" : "998",
     json: "1", l: "english", cc: "us", infinite: "1", dynamic_data: "",
     sort_by: "Released_DESC"
   });
   if (kind === "free") params.set("maxprice", "free");
   const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
-  if (payload) return extractIds(payload);
-  return [];
+  if (!payload) return { ids: [], total: 0, start };
+  const total = Number(payload.total_count || payload.total || 0);
+  state.discoveryOffsets[kind] = total > 0 && start + PAGE_SIZE >= total ? 0 : start + PAGE_SIZE;
+  return { ids: extractIds(payload), total, start };
 }
 
 let added = 0;
@@ -146,9 +149,9 @@ const discoveryOrder = Number(state.discoveryCursor || 0) % 2 === 0 ? ["demo", "
 state.discoveryCursor = (Number(state.discoveryCursor || 0) + 1) % 2;
 for (const kind of discoveryOrder) {
   if (added >= BATCH_SIZE) break;
-  const candidates = await searchIds(kind);
-  console.log("Steam discovery", kind, candidates.length, "candidates");
-  for (const id of candidates) {
+  const page = await searchIds(kind);
+  console.log("Steam discovery", kind, "page", page.start, "of", page.total, "—", page.ids.length, "candidates");
+  for (const id of page.ids) {
     if (added >= BATCH_SIZE) break;
     if (byId.has(id)) continue;
     const data = await appDetails(id);
