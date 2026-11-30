@@ -13,6 +13,7 @@ import {
 
 type Filter = "all" | "free" | "demo" | "coop";
 const vipCandidates: Game[] = [
+  { appId: 5214090, name: "Grr Grr Gnomes Demo", kind: "demo", genre: "Кооп · Экшен · Приключение · Симулятор", description: "Кооперативное приключение про гномов, которые путешествуют на корабле между островами.", coop: true, featured: true },
   { appId: 5271700, name: "Clear the Snow Demo", kind: "demo", genre: "Симулятор · Кооператив", description: "Расчищайте город от снега вместе с друзьями.", coop: true, featured: true },
   { appId: 4895870, name: "Dumpster Gang Demo", kind: "demo", genre: "Экшен · Симулятор · Кооператив", description: "Играйте за енотов, выполняйте безумные задания в кооперативе.", coop: true, featured: true },
   { appId: 5667540, name: "Put Out The Sun Demo", kind: "demo", genre: "Симулятор · Кооператив · Стратегия", description: "Вместе тушите звезду в необычной кооперативной игре.", coop: true, featured: true },
