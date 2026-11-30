@@ -58,7 +58,9 @@ async function searchIds(kind) {
       category1: kind === "demo" ? "10" : "998",
       json: "1",
       l: "english",
-      cc: "us"
+      cc: "us",
+      infinite: "1",
+      dynamic_data: ""
     });
     if (kind === "free") params.set("maxprice", "free");
     const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
@@ -66,7 +68,22 @@ async function searchIds(kind) {
       console.warn("Steam search unavailable for", kind, "page", page + 1);
       break;
     }
-    const pageIds = extractIds(payload);
+    let pageIds = extractIds(payload);
+    if (page === 0) console.log("Steam search response shape", kind, Object.keys(payload), "sample", JSON.stringify(payload.items?.[0] || payload).slice(0, 900));
+    if (pageIds.length === 0) {
+      const fallbackUrl = "https://store.steampowered.com/search/?" + new URLSearchParams({
+        category1: kind === "demo" ? "10" : "998",
+        start: String(page * PAGE_SIZE),
+        maxprice: kind === "free" ? "free" : "",
+        cc: "us",
+        l: "english"
+      }).toString();
+      const response = await fetch(fallbackUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; FreeplayRadar/2.0)" }, signal: AbortSignal.timeout(15000) }).catch(() => null);
+      if (response?.ok) {
+        const html = await response.text();
+        pageIds = extractIds({ results_html: html });
+      }
+    }
     pageIds.forEach(id => ids.add(id));
     if (pageIds.length === 0 || (Number(payload.total_count) > 0 && page * PAGE_SIZE >= Number(payload.total_count))) break;
     await pause(250);
