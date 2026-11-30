@@ -28,6 +28,13 @@ export default function App() {
   const [filter, setFilter] = useState<Filter>("all");
   const [genreFilter, setGenreFilter] = useState("Все жанры");
   const [vipOpen, setVipOpen] = useState(false);
+  const [customGames, setCustomGames] = useState<Game[]>([]);
+  const [showAddGame, setShowAddGame] = useState(false);
+  const [newGameName, setNewGameName] = useState("");
+  const [newGameId, setNewGameId] = useState("");
+  const [newGameKind, setNewGameKind] = useState<"demo" | "free">("demo");
+  const [newGameGenre, setNewGameGenre] = useState("Экшен");
+  const [newGameCoop, setNewGameCoop] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
   const [detailsLoading, setDetailsLoading] = useState(false);
@@ -89,6 +96,7 @@ export default function App() {
     const existingIds = new Set(verifiedGames.map(game => game.appId));
     const vipOnly = vipCandidates.filter(game => !existingIds.has(game.appId));
     setGames([...verifiedGames, ...vipOnly]);
+    try { const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[]; if (Array.isArray(saved)) { setCustomGames(saved); setGames(current => [...current, ...saved.filter(item => !current.some(game => game.appId === item.appId))]); } } catch { /* ignore invalid local custom catalogue */ }
     setLoading(false);
   }, []);
 
@@ -129,7 +137,19 @@ export default function App() {
   }), [games, search, filter, genreFilter]);
 
   const genreOptions = useMemo(() => ["Все жанры", ...Array.from(new Set(games.flatMap(game => game.genre.split(" · ").map(value => value.trim())))).sort((a,b) => a.localeCompare(b, "ru"))], [games]);
-  const vipGames = useMemo(() => games.filter(game => vipCandidates.some(vip => vip.appId === game.appId)), [games]);
+  const vipGames = useMemo(() => [...games.filter(game => vipCandidates.some(vip => vip.appId === game.appId)), ...customGames], [games, customGames]);
+
+  function addCustomVipGame() {
+    const appId = Number(newGameId.trim());
+    const name = newGameName.trim();
+    if (!name || !Number.isSafeInteger(appId) || appId <= 0 || games.some(game => game.appId === appId)) return;
+    const game: Game = { appId, name, kind: newGameKind, genre: newGameGenre.trim() || "Инди", description: "Добавлено пользователем в VIP-подборку.", coop: newGameCoop, featured: true };
+    const next = [...customGames, game];
+    setCustomGames(next);
+    setGames(current => [...current, game]);
+    try { window.localStorage.setItem("freeplay-radar-vip-games", JSON.stringify(next)); } catch { /* storage may be unavailable */ }
+    setNewGameName(""); setNewGameId(""); setNewGameGenre("Экшен"); setNewGameCoop(false); setShowAddGame(false);
+  }
 
   const activeGame = games.find(game => game.appId === selected);
 
@@ -191,7 +211,7 @@ export default function App() {
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
-            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><span className="vip-total">{vipGames.length} ИГР</span></div><div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><img src={steamImageUrl(game.appId)} alt="" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
+            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В VIP</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><img src={steamImageUrl(game.appId)} alt="" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
               <div className="filters" aria-label="Фильтр игр">
