@@ -5111,56 +5111,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 1522,
-    "name": "DEFCON Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Inspired by the 1983 cult classic film, Wargames, DEFCON superbly evokes the tension, paranoia and suspicion of the Cold War era, playing on the fascinating aspects of psychological gameplay that occur during strategic nuclear warfare. You play a General hidden deep within an underground bunker.",
-    "coop": true
-  },
-  {
-    "appId": 34350,
-    "name": "Total War: SHOGUN 2 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 48010,
-    "name": "LIMBO Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 55410,
-    "name": "Warhammer 40,000: Space Marine Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 202290,
-    "name": "Sonic Generations Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 210470,
-    "name": "Sniper Elite V2 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 200240,
-    "name": "Batman Arkham City Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Бесплатная игра Steam."
-  },
-  {
     "appId": 216690,
     "name": "XCOM: Enemy Unknown Demo",
     "kind": "demo",
@@ -5251,27 +5201,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "XCOM meets Football Manager. Develop your club, earn experience in turn-based matches, learn new skills, achieve new classes, upgrade your facilities, buy and sell footballers, grow your youth academy, make difficult choices. It's a deep strategy game that respects your time."
-  },
-  {
-    "appId": 48710,
-    "name": "Mount & Blade: Warband Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 50280,
-    "name": "Mafia II Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Бесплатная игра Steam."
-  },
-  {
-    "appId": 65900,
-    "name": "Sid Meier's Civilization® V: Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Бесплатная игра Steam."
   },
   {
     "appId": 1131860,
@@ -5741,5 +5670,85 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Experience an isometric, narrative-driven stealth game and join Hanna’s adventure in the vibrant city of Eriksholm. The mysterious disappearance of her brother, Herman, ignites a chain of catastrophic events that will forever change their lives and the fate of the entire city."
+  },
+  {
+    "appId": 5382690,
+    "name": "Emerging Giants Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 5322000,
+    "name": "Incremensaw Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Incremensaw is a relaxing incremental game about mining asteroids. Collect fragments, sell them, buy upgrades, and become even stronger.",
+    "coop": false
+  },
+  {
+    "appId": 5474940,
+    "name": "Saikei: A Zen Water Garden Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A tiny voxel world in a glass jar that lives on your desktop. Dig with a toy shovel, pour sand and water, plant trees and build little houses, then watch crabs, fish and birds go about their day in stop-motion clay. No goals, no failing. Just a small world to poke at.",
+    "coop": false
+  },
+  {
+    "appId": 4047490,
+    "name": "桌面仙途：人在工位坐，仙在桌上修 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5627710,
+    "name": "REST STOP Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Alone at a highway rest stop in the middle of the Appalachian Mountains, the night breeze begins to caress your cheek. The scent of wet pine whispers that you’re home. The taste of iron in your mouth reminds you that you can’t stay here forever.",
+    "coop": false
+  },
+  {
+    "appId": 5586290,
+    "name": "Bar of Betrayal Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 5584480,
+    "name": "Melonpan Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5572290,
+    "name": "Bulgasari: Blocks & Bullets Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Bulgasari: Blocks &amp; Bullets is a multitasking action roguelike where combat and block puzzle happen at the same time. Devour scrap to grow stronger, create your own build, and survive against endless machine hordes.",
+    "coop": false
+  },
+  {
+    "appId": 5566520,
+    "name": "Ium Idle Companions Odyssey Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Monster-collecting auto-battler desktop companion. Assemble, customize, strategize elemental synergies, craft powerful skill loadouts, and conquer regions as your squad fights autonomously in fast-paced real-time combat at the edge of your screen while you work, study, or play.",
+    "coop": false
+  },
+  {
+    "appId": 5655760,
+    "name": "Gustav Mlha: Záhada Krkonoš Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Krakonoš’s elite squadron has vanished, and detective Gustav Mlha is on the case! Explore 10 locations, from a bus stop and timber cottage to a pub and the mayor’s office, in this free demo of a humorous pixel-art point-and-click adventure.",
+    "coop": false
   }
 ];
