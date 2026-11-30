@@ -39,3 +39,22 @@ footer{border-color:#34443c}
 .game-kind em{font-style:normal;font-size:8px;color:#d8ded7;border:1px solid #526052;border-radius:3px;padding:3px 5px;letter-spacing:.8px}
 .game-kind span{margin-left:auto;font-size:8px}
 .game-info .game-subgenres{font-size:10px;line-height:1.5;color:#a5b2aa;margin-top:3px}
+
+/* VIP collection and genre sub-filters */
+.vip-button{height:36px;padding:0 15px;border:1px solid #e8c66c;border-radius:6px;background:linear-gradient(135deg,#f4d77e,#bd853d);color:#20251c;font-size:10px;font-weight:900;letter-spacing:1px;cursor:pointer;box-shadow:0 5px 20px #e8c66c20}
+.vip-panel{margin:0 0 28px;padding:22px;border:1px solid #806b3c;border-radius:10px;background:linear-gradient(135deg,#2a3026,#172923 70%);box-shadow:0 12px 40px #0003}
+.vip-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}
+.vip-panel-head h2{margin:7px 0;font-size:24px}.vip-panel-head h2 span{color:#f2c96d}
+.vip-panel-head p{margin:0;color:#a5b2aa;font-size:11px;line-height:1.6}
+.vip-total{font:11px 'DM Mono';color:#f2c96d;white-space:nowrap}
+.vip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.vip-game{display:flex;align-items:center;gap:11px;min-width:0;padding:9px;border:1px solid #455044;border-radius:7px;background:#111d19;color:#f4f6f8;text-align:left;cursor:pointer}
+.vip-game:hover{border-color:#f2c96d;transform:translateY(-2px)}
+.vip-game img{width:76px;height:48px;object-fit:cover;border-radius:4px;background:#27372e}
+.vip-game span{display:flex;flex-direction:column;gap:6px;min-width:0}.vip-game b{font-size:11px;line-height:1.35}.vip-game small{font:8px 'DM Mono';color:#f2c96d;letter-spacing:.7px}
+.genre-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:-8px 0 22px}
+.genre-toolbar>span{font:9px 'DM Mono';letter-spacing:1px;color:#f2c96d;margin-right:4px}
+.genre-chip{border:1px solid #34443c;border-radius:20px;padding:6px 10px;background:#172923;color:#aeb8af;font-size:9px;cursor:pointer}
+.genre-chip.active{background:#f2c96d;border-color:#f2c96d;color:#20251c;font-weight:800}
+@media(max-width:800px){.vip-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.vip-button{padding:0 9px;font-size:9px}.vip-panel{padding:14px}.vip-panel-head h2{font-size:19px}.vip-grid{grid-template-columns:1fr}.vip-game img{width:88px}}
