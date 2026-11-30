@@ -6,7 +6,8 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse the existing verified catalogue");
 const existing = JSON.parse(match[1]);
 const byId = new Map(existing.map(game => [game.appId, game]));
-const TARGET_PER_KIND = 250;
+const TARGET_PER_KIND = 352; // add at least 100 verified entries to each existing category
+const TARGET_COOP = 263; // add at least 100 verified co-op entries overall
 const PAGE_SIZE = 50;
 const MAX_PAGES = 80;
 
@@ -116,13 +117,14 @@ async function verify(id, kind) {
 }
 
 async function fillKind(kind) {
-  const current = [...byId.values()].filter(game => game.kind === kind).length;
-  if (current >= TARGET_PER_KIND) return;
-  console.log("Steam catalogue discovery:", kind, "current", current, "target", TARGET_PER_KIND, "(Steam App Details will confirm exact type and free status)");
+  const countKind = () => [...byId.values()].filter(game => game.kind === kind).length;
+  const countCoop = () => [...byId.values()].filter(game => game.coop && (game.kind === "demo" || game.kind === "free")).length;
+  if (countKind() >= TARGET_PER_KIND && countCoop() >= TARGET_COOP) return;
+  console.log("Steam catalogue discovery:", kind, "current", countKind(), "target", TARGET_PER_KIND, "co-op", countCoop(), "target", TARGET_COOP, "(Steam App Details confirms exact type, free status and co-op tags)");
   const candidates = await searchIds(kind);
   console.log("Steam search candidates:", kind, candidates.length);
   let checked = 0;
-  for (let offset = 0; offset < candidates.length && [...byId.values()].filter(game => game.kind === kind).length < TARGET_PER_KIND; offset += 8) {
+  for (let offset = 0; offset < candidates.length && (countKind() < TARGET_PER_KIND || countCoop() < TARGET_COOP); offset += 8) {
     const batch = await Promise.all(candidates.slice(offset, offset + 8).map(async id => {
       if (byId.has(id)) return null;
       return verify(id, kind);
@@ -130,8 +132,7 @@ async function fillKind(kind) {
     for (const game of batch) if (game) byId.set(game.appId, game);
     checked += batch.length;
     if (checked % 80 === 0) {
-      const count = [...byId.values()].filter(game => game.kind === kind).length;
-      console.log("Steam verified", kind, count + "/" + TARGET_PER_KIND, "checked", checked);
+      console.log("Steam verified", kind, countKind() + "/" + TARGET_PER_KIND, "co-op", countCoop() + "/" + TARGET_COOP, "checked", checked);
     }
     await pause(300);
   }
@@ -150,8 +151,8 @@ if (result.length <= existing.length) {
   console.warn("No new verified games found; keeping the last working snapshot.");
   process.exit(0);
 }
-if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND) {
-  console.warn("Partial verified catalogue saved; next deployment will continue filling the missing category.");
+if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND || coop < TARGET_COOP) {
+  console.warn("Partial verified catalogue saved; next deployment will continue filling missing categories.");
 }
 const output = "import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = " + JSON.stringify(result, null, 2) + ";\n";
 await writeFile(snapshotPath, output, "utf8");
