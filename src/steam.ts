@@ -69,7 +69,7 @@ export async function verifyDemo(game: Game): Promise<Game | null> {
   if (game.kind === "demo" && details.type !== "demo") return null;
   if (game.kind === "free" && (details.type !== "game" || details.is_free !== true)) return null;
   if (game.kind === "paid" && (details.type !== "game" || details.is_free === true)) return null;
-  if (game.coop && !details.categories?.some(category => [9, 36, 37].includes(category.id) || /co-op/i.test(category.description))) return null;
+  if (game.coop && ((game.kind !== "free" && game.kind !== "demo") || !details.categories?.some(category => [9, 36, 37].includes(category.id) || /co-op/i.test(category.description)))) return null;
   return {
     ...game,
     name: details.name || game.name,
@@ -86,9 +86,8 @@ export async function loadVerifiedSeeds(games: Game[]): Promise<Game[]> {
   }
   const verifiedDemos = verified.filter(game => game.kind === "demo").length;
   const verifiedFree = verified.filter(game => game.kind === "free").length;
-  // GitHub Actions validates this curated snapshot. If the public proxy is down or
-  // Steam is temporarily rate-limiting, keep the catalogue usable instead of blank.
-  if (verifiedDemos < 30 || verifiedFree < 30) return games;
+  // Fail closed: never show unverified candidates when Steam or the proxy is unavailable.
+  // In particular, never fall back to the raw list, which can contain paid games.
   return verified;
 }
 
