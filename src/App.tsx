@@ -175,7 +175,7 @@ export default function App() {
 
   return (
     <main className="shell">
-      <div className="snowfall" aria-hidden="true">{Array.from({ length: 32 }, (_, index) => <span key={index} className="snowflake" style={{ left: `${(index * 37) % 100}%`, animationDelay: `${-((index * 1.73) % 22)}s`, animationDuration: `${12 + (index % 9) * 2}s`, width: `${5 + (index % 5) * 2}px`, height: `${5 + (index % 5) * 2}px` }} />)}</div>
+      <div className="snowfall" aria-hidden="true">{Array.from({ length: 32 }, (_, index) => <span key={index} className="snowflake" style={{ left: `${(index * 37) % 100}%`, animationDelay: `${-((index * 1.73) % 22)}s`, animationDuration: `${16 + (index % 9) * 2}s`, width: `${24 + (index % 5) * 8}px`, height: `${24 + (index % 5) * 8}px` }}><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5V59 M32 16L22 8 M32 16L42 8 M32 48L22 56 M32 48L42 56 M8 18L56 46 M18 24L5 25 M18 24L16 12 M46 40L59 39 M46 40L48 52 M8 46L56 18 M18 40L5 39 M18 40L16 52 M46 24L59 25 M46 24L48 12" /></svg></span>)}</div>
       <header className="topbar">
         <a className="brand" href="#" onClick={event => { event.preventDefault(); setSelected(null); }} aria-label="На главную">
           <span className="brand-mark">S<span>+</span></span>
@@ -222,7 +222,7 @@ export default function App() {
             <div className="hero-art" aria-hidden="true">
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
               <div className="game-cube"><span>PLAY</span><strong>FREE</strong><i>↗</i></div>
-              <div className="floating-tag tag-one">NO PAYWALL</div><div className="floating-tag tag-two">STEAM / RADAR</div>
+              <div className="floating-tag tag-one">NO PAYWALL</div><div className="floating-tag tag-two">STEAM / RADAR</div><div className="holiday-tree" aria-hidden="true"><i></i><b></b><em></em><span></span></div><div className="holiday-snowman" aria-hidden="true"><i></i><b></b><em></em></div>
             </div>
           </section>
 
