@@ -54,40 +54,57 @@ export default function App() {
     setMusicOn(false);
   }
 
-  function toggleMusic() {
-    if (musicOn) { stopMusic(); return; }
-    const AudioContextConstructor=window.AudioContext; if(!AudioContextConstructor) return;
-    const context=new AudioContextConstructor(); audioRef.current=context;
-    const master=context.createGain(), limiter=context.createDynamicsCompressor();
-    master.gain.value=0.36; limiter.threshold.value=-22; limiter.knee.value=22; limiter.ratio.value=3;
-    master.connect(limiter); limiter.connect(context.destination);
-    const chords=[[130.81,164.81,196,261.63],[110,130.81,164.81,220],[87.31,110,130.81,174.61],[98,123.47,146.83,196]];
-    const bassNotes=[65.41,55,43.65,49];
-    const melody=[392,440,392,329.63,392,440,493.88,440,392,329.63,293.66,329.63,392,329.63,293.66,261.63];
-    const bells=[783.99,880,987.77,1174.66,987.77,880,783.99,659.25];
-    let step=0;
-    const tone=(frequency:number,duration:number,volume:number,type:OscillatorType,cutoff:number)=>{
+  function startMusic() {
+    if (audioRef.current && audioRef.current.state !== "closed") {
+      void audioRef.current.resume().then(() => setMusicOn(audioRef.current?.state === "running"));
+      return;
+    }
+    const AudioContextConstructor = window.AudioContext;
+    if (!AudioContextConstructor) return;
+    const context = new AudioContextConstructor();
+    audioRef.current = context;
+    const master = context.createGain();
+    const limiter = context.createDynamicsCompressor();
+    master.gain.value = 0.36;
+    limiter.threshold.value = -22;
+    limiter.knee.value = 22;
+    limiter.ratio.value = 3;
+    master.connect(limiter);
+    limiter.connect(context.destination);
+    const chords = [[130.81,164.81,196,261.63],[110,130.81,164.81,220],[87.31,110,130.81,174.61],[98,123.47,146.83,196]];
+    const bassNotes = [65.41,55,43.65,49];
+    const melody = [392,440,392,329.63,392,440,493.88,440,392,329.63,293.66,329.63,392,329.63,293.66,261.63];
+    const bells = [783.99,880,987.77,1174.66,987.77,880,783.99,659.25];
+    let step = 0;
+    const tone = (frequency:number,duration:number,volume:number,type:OscillatorType,cutoff:number) => {
       const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain(),filter=context.createBiquadFilter();
       osc.type=type; osc.frequency.setValueAtTime(frequency,now); filter.type="lowpass"; filter.frequency.value=cutoff;
       gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(volume,now+0.025); gain.gain.exponentialRampToValueAtTime(0.0001,now+duration);
       osc.connect(filter); filter.connect(gain); gain.connect(master); osc.start(now); osc.stop(now+duration+0.03);
     };
-    const kick=()=>{
+    const kick = () => {
       const now=context.currentTime,osc=context.createOscillator(),gain=context.createGain();
       osc.type="sine"; osc.frequency.setValueAtTime(105,now); osc.frequency.exponentialRampToValueAtTime(43,now+0.16);
       gain.gain.setValueAtTime(0.0001,now); gain.gain.exponentialRampToValueAtTime(0.11,now+0.012); gain.gain.exponentialRampToValueAtTime(0.0001,now+0.25);
       osc.connect(gain); gain.connect(master); osc.start(now); osc.stop(now+0.27);
     };
-    const playStep=()=>{
+    const playStep = () => {
       if(context.state==="closed") return;
       const beat=Math.floor(step/4)%4,bar=Math.floor(step/16)%chords.length;
       if(step%16===0) chords[bar].forEach((frequency,index)=>tone(frequency,4.2,0.005-index*0.00045,"sine",920));
       if(step%4===0){if(beat===0||beat===2)kick();tone(bassNotes[bar],0.58,0.045,"triangle",145);}
-      if(step%8===4)tone(melody[(step/2)%melody.length],0.95,0.009,"sine",1450);
-      if(step%16===12)tone(bells[(step/4)%bells.length],1.45,0.006,"sine",2600);
-      step+=1;
+      if(step%8===4)tone(melody[Math.floor(step/2)%melody.length],0.95,0.009,"sine",1450);
+      if(step%16===12)tone(bells[Math.floor(step/4)%bells.length],1.45,0.006,"sine",2600);
+      step += 1;
     };
-    void context.resume(); playStep(); musicTimerRef.current=window.setInterval(playStep,300); setMusicOn(true);
+    void context.resume().then(() => { if (audioRef.current === context) setMusicOn(context.state === "running"); }).catch(() => setMusicOn(false));
+    playStep();
+    musicTimerRef.current = window.setInterval(playStep,300);
+  }
+
+  function toggleMusic() {
+    if (musicOn) { stopMusic(); return; }
+    startMusic();
   }
 
   useEffect(() => {
@@ -212,11 +229,11 @@ export default function App() {
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
             {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В VIP</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><img src={steamImageUrl(game.appId)} alt="" onError={event => { event.currentTarget.style.opacity = "0"; }} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
+            <nav className="category-tabs" aria-label="Категории игр">
+              {(["demo", "coop", "free", "all"] as Filter[]).map(value => <button key={value} className={filter === value ? "category-tab active" : "category-tab"} onClick={() => { setFilter(value); setGenreFilter("Все жанры"); }}>{value === "demo" ? "ДЕМО" : value === "coop" ? "КООП" : value === "free" ? "БЕСПЛАТНЫЕ ИГРЫ" : "ВСЕ ИГРЫ"}<small>{value === "demo" ? games.filter(game => game.kind === "demo").length : value === "coop" ? games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length : value === "free" ? games.filter(game => game.kind === "free").length : games.length}</small></button>)}
+            </nav>
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
-              <div className="filters" aria-label="Фильтр игр">
-                {(["all", "free", "demo", "coop"] as Filter[]).map(value => <button key={value} className={filter === value ? "filter active" : "filter"} onClick={() => setFilter(value)}>{value === "all" ? `Все (${games.length})` : value === "free" ? `Бесплатные (${games.filter(game => game.kind === "free").length})` : value === "demo" ? `Демо (${games.filter(game => game.kind === "demo").length})` : `Кооп (${games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length})`}</button>)}
-              </div>
             </div>
             <div className="genre-toolbar"><span>ЖАНРЫ</span>{genreOptions.map(genre => <button key={genre} className={genreFilter === genre ? "genre-chip active" : "genre-chip"} onClick={() => setGenreFilter(genre)}>{genre}</button>)}</div>
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
