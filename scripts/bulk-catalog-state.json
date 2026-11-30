@@ -1,8 +1,9 @@
 {
   "offsets": {
-    "demo": 100,
-    "free": 100,
-    "coop": 100
+    "demo": 150,
+    "free": 150,
+    "coop": 150
   },
-  "complete": {}
+  "complete": {},
+  "imageCursor": 30
 }
