@@ -9,7 +9,7 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse the existing verified catalogue");
 const existing = JSON.parse(match[1]);
 const byId = new Map(existing.map(game => [game.appId, game]));
-let state = { demoCursor: 0 };
+let state = { demoCursor: 0, discoveryCursor: 0 };
 try { state = { ...state, ...JSON.parse(await readFile(statePath, "utf8")) }; } catch { /* first run */ }
 
 const BATCH_SIZE = 10;
@@ -142,7 +142,9 @@ async function searchIds(kind) {
 }
 
 let added = 0;
-for (const kind of ["demo", "free"]) {
+const discoveryOrder = Number(state.discoveryCursor || 0) % 2 === 0 ? ["demo", "free"] : ["free", "demo"];
+state.discoveryCursor = (Number(state.discoveryCursor || 0) + 1) % 2;
+for (const kind of discoveryOrder) {
   if (added >= BATCH_SIZE) break;
   const candidates = await searchIds(kind);
   console.log("Steam discovery", kind, candidates.length, "candidates");
