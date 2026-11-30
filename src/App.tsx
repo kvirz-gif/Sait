@@ -12,6 +12,30 @@ import {
 } from "./steam";
 
 type Filter = "all" | "free" | "demo" | "coop";
+
+const COVER_PLACEHOLDER = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 353"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#294438"/><stop offset="1" stop-color="#101b19"/></linearGradient></defs><rect width="616" height="353" fill="url(#g)"/><path d="M0 290 180 160l110 90 100-120 226 170v53H0Z" fill="#d6b765" opacity=".18"/><text x="308" y="184" fill="#f2c96d" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="5">STEAM GAME</text></svg>');
+function GameCover({ game, className, alt = "" }: { game: Game; className: string; alt?: string }) {
+  const [src, setSrc] = useState(game.headerImage || steamImageUrl(game.appId));
+  const tried = useRef(new Set<string>());
+  const detailsRequested = useRef(false);
+  async function handleError(event: React.SyntheticEvent<HTMLImageElement>) {
+    const image = event.currentTarget;
+    tried.current.add(image.currentSrc || image.src);
+    if (!detailsRequested.current) {
+      detailsRequested.current = true;
+      const details = await getSteamDetails(game.appId);
+      if (details?.header_image && !tried.current.has(details.header_image)) {
+        setSrc(details.header_image);
+        return;
+      }
+    }
+    const next = steamImageCandidates(game.appId).find(url => !tried.current.has(url));
+    if (next) setSrc(next);
+    else setSrc(COVER_PLACEHOLDER);
+  }
+  return <img className={className} src={src} alt={alt} loading="lazy" onError={event => { if (src === COVER_PLACEHOLDER) return; void handleError(event); }} />;
+}
+
 const vipCandidates: Game[] = [
   { appId: 5214090, name: "Grr Grr Gnomes Demo", kind: "demo", genre: "Кооп · Экшен · Приключение · Симулятор", description: "Кооперативное приключение про гномов, которые путешествуют на корабле между островами.", coop: true, featured: true },
   { appId: 5271700, name: "Clear the Snow Demo", kind: "demo", genre: "Симулятор · Кооператив", description: "Расчищайте город от снега вместе с друзьями.", coop: true, featured: true },
@@ -221,7 +245,7 @@ export default function App() {
         <section className="detail-view">
           <button className="back-button" onClick={() => setSelected(null)}>← Назад к каталогу</button>
           <div className="detail-card">
-            <img className="detail-cover" src={details?.header_image || activeGame.headerImage || steamImageUrl(activeGame.appId)} alt="" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(activeGame.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} />
+            <GameCover game={{ ...activeGame, headerImage: details?.header_image || activeGame.headerImage }} className="detail-cover" />
             <div className="detail-copy">
               <span className="eyebrow">{activeGame.kind === "demo" ? "STEAM DEMO" : activeGame.kind === "free" ? "STEAM FREE TO PLAY" : "STEAM GAME"} · APP ID {activeGame.appId}</span>
               <h1>{details?.name || activeGame.name}</h1>
@@ -258,7 +282,7 @@ export default function App() {
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
-            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В VIP</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><img src={game.headerImage || steamImageUrl(game.appId)} alt={game.name} loading="lazy" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(game.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
+            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">VIP ПОДБОРКА</div><h2>Игры с твоего списка<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В VIP</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="vip-cover" alt={game.name} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
             <nav className="category-tabs" aria-label="Категории игр">
               {(["demo", "coop", "free", "all"] as Filter[]).map(value => <button key={value} className={filter === value ? "category-tab active" : "category-tab"} onClick={() => { setFilter(value); setGenreFilter("Все жанры"); }}>{value === "demo" ? "ДЕМО" : value === "coop" ? "КООП" : value === "free" ? "БЕСПЛАТНЫЕ ИГРЫ" : "ВСЕ ИГРЫ"}<small>{value === "demo" ? games.filter(game => game.kind === "demo").length : value === "coop" ? games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length : value === "free" ? games.filter(game => game.kind === "free").length : games.length}</small></button>)}
             </nav>
@@ -269,7 +293,7 @@ export default function App() {
             {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
               <div className="game-grid">
                 {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
-                  <div className="game-image-wrap"><img src={game.headerImage || steamImageUrl(game.appId)} alt="" loading="lazy" onError={event => { const image = event.currentTarget; const urls = steamImageCandidates(game.appId); const next = Number(image.dataset.fallback || "0") + 1; if (next < urls.length) { image.dataset.fallback = String(next); image.src = urls[next]; } else { image.style.display = "none"; image.parentElement?.classList.add("image-failed"); } }} /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
+                  <div className="game-image-wrap"><GameCover game={game} className="catalog-cover" /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
                   <div className="game-info"><div className="game-kind"><strong>{game.coop ? "КООП" : game.kind === "demo" ? "ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ИГРА"}</strong>{game.coop ? <em>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}</em> : null}<span>STEAM</span></div><h3>{game.name}</h3><p className="game-subgenres">{game.genre}</p></div>
                 </button>)}
               </div>
