@@ -122,7 +122,7 @@ export default function App() {
   const visibleGames = useMemo(() => games.filter(game => {
     const query = search.trim().toLocaleLowerCase("ru");
     const matchesText = !query || game.name.toLocaleLowerCase("ru").includes(query) || game.genre.toLocaleLowerCase("ru").includes(query);
-    const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true && game.kind !== "paid" : game.kind === filter);
+    const matchesFilter = filter === "all" || (filter === "coop" ? game.coop === true && (game.kind === "free" || game.kind === "demo") : game.kind === filter);
     return matchesText && matchesFilter;
   }), [games, search, filter]);
 
