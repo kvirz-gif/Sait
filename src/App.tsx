@@ -13,6 +13,17 @@ import {
 
 type Filter = "all" | "free" | "demo" | "coop";
 
+type UserReview = { id: string; target: string; name: string; rating: number; text: string; date: string };
+const REVIEWS_KEY = "freeplay-radar-user-reviews-v1";
+function readUserReviews(): UserReview[] {
+  try { const value = JSON.parse(localStorage.getItem(REVIEWS_KEY) || "[]"); return Array.isArray(value) ? value : []; }
+  catch { return []; }
+}
+function averageRating(items: UserReview[]): string {
+  return items.length ? (items.reduce((sum, item) => sum + item.rating, 0) / items.length).toFixed(1) : "—";
+}
+
+
 const COVER_PLACEHOLDER = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 353"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#294438"/><stop offset="1" stop-color="#101b19"/></linearGradient></defs><rect width="616" height="353" fill="url(#g)"/><path d="M0 290 180 160l110 90 100-120 226 170v53H0Z" fill="#d6b765" opacity=".18"/><text x="308" y="184" fill="#f2c96d" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="5">STEAM GAME</text></svg>');
 function GameCover({ game, className, alt = "" }: { game: Game; className: string; alt?: string }) {
   const [src, setSrc] = useState(game.headerImage || steamImageUrl(game.appId));
@@ -63,6 +74,14 @@ export default function App() {
   const [details, setDetails] = useState<SteamDetails | null>(null);
   const [detailsLoading, setDetailsLoading] = useState(false);
   const [reviews, setReviews] = useState<SteamReviewSummary | null>(null);
+  const [userReviews, setUserReviews] = useState<UserReview[]>([]);
+  const [reviewRating, setReviewRating] = useState(5);
+  const [reviewName, setReviewName] = useState("");
+  const [reviewText, setReviewText] = useState("");
+  const [siteRating, setSiteRating] = useState(5);
+  const [siteName, setSiteName] = useState("");
+  const [siteText, setSiteText] = useState("");
+  const [siteReviewsOpen, setSiteReviewsOpen] = useState(false);
   const [musicOn, setMusicOn] = useState(false);
   const audioRef = useRef<AudioContext | null>(null);
   const musicTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -257,6 +276,16 @@ export default function App() {
                 <div><small>ОТЗЫВЫ</small><strong>{reviews?.total_reviews?.toLocaleString("ru-RU") || "—"}</strong></div>
               </div>
               <a className="steam-button" href={steamStoreUrl(activeGame.appId)} target="_blank" rel="noreferrer">Открыть в Steam ↗</a>
+              <section className="reviews-panel">
+                <div className="reviews-heading"><div><span className="eyebrow">МНЕНИЕ ИГРОКОВ</span><h2>Отзывы об игре</h2></div><div className="review-average"><strong>★ {averageRating(userReviews.filter(item => item.target === String(activeGame.appId)))}</strong><small>{userReviews.filter(item => item.target === String(activeGame.appId)).length} отзывов</small></div></div>
+                <form className="review-form" onSubmit={event => { event.preventDefault(); saveReview(String(activeGame.appId), reviewRating, reviewName, reviewText); setReviewText(""); }}>
+                  <label>Ваша оценка <select value={reviewRating} onChange={event => setReviewRating(Number(event.target.value))}>{[5,4,3,2,1].map(value => <option key={value} value={value}>{value} из 5 ★</option>)}</select></label>
+                  <input value={reviewName} onChange={event => setReviewName(event.target.value)} maxLength={40} placeholder="Ваше имя (необязательно)" />
+                  <textarea value={reviewText} onChange={event => setReviewText(event.target.value)} maxLength={1000} required placeholder="Поделитесь впечатлением об игре…" />
+                  <button type="submit">ОСТАВИТЬ ОТЗЫВ</button>
+                </form>
+                <div className="review-list">{userReviews.filter(item => item.target === String(activeGame.appId)).map(item => <article className="review-item" key={item.id}><div><b>{item.name}</b><span className="review-stars">{"★".repeat(item.rating)}{"☆".repeat(5-item.rating)}</span></div><time>{new Date(item.date).toLocaleDateString("ru-RU")}</time><p>{item.text}</p></article>)}{!userReviews.some(item => item.target === String(activeGame.appId)) ? <p className="review-empty">Пока нет отзывов. Будьте первым!</p> : null}</div>
+              </section>
             </div>
           </div>
         </section>
@@ -300,6 +329,17 @@ export default function App() {
           </section>
         </>
       )}
+      <section className="site-reviews reviews-panel">
+        <div className="reviews-heading"><div><span className="eyebrow">ОБРАТНАЯ СВЯЗЬ</span><h2>Отзывы о сайте</h2><p>Оцените каталог и расскажите, что стоит улучшить.</p></div><div className="review-average"><strong>★ {averageRating(userReviews.filter(item => item.target === "site"))}</strong><small>{userReviews.filter(item => item.target === "site").length} отзывов</small></div></div>
+        <button className="site-reviews-toggle" type="button" onClick={() => setSiteReviewsOpen(value => !value)}>{siteReviewsOpen ? "СКРЫТЬ ОТЗЫВЫ" : "НАПИСАТЬ ОТЗЫВ О САЙТЕ"}</button>
+        {siteReviewsOpen ? <form className="review-form" onSubmit={event => { event.preventDefault(); saveReview("site", siteRating, siteName, siteText); setSiteText(""); }}>
+          <label>Оценка сайта <select value={siteRating} onChange={event => setSiteRating(Number(event.target.value))}>{[5,4,3,2,1].map(value => <option key={value} value={value}>{value} из 5 ★</option>)}</select></label>
+          <input value={siteName} onChange={event => setSiteName(event.target.value)} maxLength={40} placeholder="Ваше имя (необязательно)" />
+          <textarea value={siteText} onChange={event => setSiteText(event.target.value)} maxLength={1000} required placeholder="Что понравилось или что исправить?" />
+          <button type="submit">ОТПРАВИТЬ ОТЗЫВ</button>
+        </form> : null}
+        <div className="review-list">{userReviews.filter(item => item.target === "site").map(item => <article className="review-item" key={item.id}><div><b>{item.name}</b><span className="review-stars">{"★".repeat(item.rating)}{"☆".repeat(5-item.rating)}</span></div><time>{new Date(item.date).toLocaleDateString("ru-RU")}</time><p>{item.text}</p></article>)}{!userReviews.some(item => item.target === "site") ? <p className="review-empty">Отзывов о сайте пока нет.</p> : null}</div>
+      </section>
       <footer><span>FREEPLAY RADAR © 2026</span><span>НЕЗАВИСИМЫЙ КАТАЛОГ · НЕ СВЯЗАН С VALVE</span></footer>
     </main>
   );
