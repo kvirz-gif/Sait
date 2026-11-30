@@ -1,0 +1,131 @@
+import { readFile, writeFile } from "node:fs/promises";
+
+const snapshotPath = new URL("../src/verified-games.ts", import.meta.url);
+const source = await readFile(snapshotPath, "utf8");
+const match = source.match(/export const verifiedGames: Game\\[\\] = ([\\s\\S]*);\\s*$/);
+if (!match) throw new Error("Cannot parse the existing verified catalogue");
+const existing = JSON.parse(match[1]);
+const byId = new Map(existing.map(game => [game.appId, game]));
+const TARGET_PER_KIND = 250;
+const PAGE_SIZE = 50;
+const MAX_PAGES = 80;
+
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function fetchJson(url) {
+  for (let attempt = 0; attempt < 4; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { "User-Agent": "FreeplayRadar/2.0 (+https://github.com/kvirz-gif/Sait)" },
+        signal: AbortSignal.timeout(15000)
+      });
+      if (response.status === 429 || response.status >= 500) {
+        await pause(900 * (attempt + 1));
+        continue;
+      }
+      if (!response.ok) return null;
+      return await response.json();
+    } catch {
+      await pause(700 * (attempt + 1));
+    }
+  }
+  return null;
+}
+
+function extractIds(payload) {
+  const ids = new Set();
+  for (const item of payload?.items || []) {
+    const id = Number(item.id || item.appid);
+    if (Number.isInteger(id) && id > 0) ids.add(id);
+  }
+  const html = payload?.results_html || payload?.html || "";
+  for (const m of html.matchAll(/data-ds-appid=["']([0-9,]+)["']/g)) {
+    for (const raw of m[1].split(",")) {
+      const id = Number(raw);
+      if (Number.isInteger(id) && id > 0) ids.add(id);
+    }
+  }
+  for (const m of html.matchAll(/data-ds-itemkey=["']App_(\\d+)["']/g)) ids.add(Number(m[1]));
+  return [...ids];
+}
+
+async function searchIds(kind) {
+  const ids = new Set();
+  for (let page = 0; page < MAX_PAGES && ids.size < 1800; page += 1) {
+    const params = new URLSearchParams({
+      query: "",
+      start: String(page * PAGE_SIZE),
+      count: String(PAGE_SIZE),
+      category1: kind === "demo" ? "10" : "998",
+      json: "1",
+      l: "english",
+      cc: "us"
+    });
+    if (kind === "free") params.set("maxprice", "free");
+    const payload = await fetchJson("https://store.steampowered.com/search/results/?" + params.toString());
+    if (!payload) {
+      console.warn("Steam search unavailable for", kind, "page", page + 1);
+      break;
+    }
+    const pageIds = extractIds(payload);
+    pageIds.forEach(id => ids.add(id));
+    if (pageIds.length === 0 || (Number(payload.total_count) > 0 && page * PAGE_SIZE >= Number(payload.total_count))) break;
+    await pause(250);
+  }
+  return [...ids];
+}
+
+async function verify(id, kind) {
+  const payload = await fetchJson("https://store.steampowered.com/api/appdetails?appids=" + id + "&l=english");
+  const data = payload?.[String(id)]?.data;
+  if (!payload?.[String(id)]?.success || !data || data.release_date?.coming_soon === true) return null;
+  if (kind === "demo" && data.type !== "demo") return null;
+  if (kind === "free" && (data.type !== "game" || data.is_free !== true)) return null;
+  const coop = (data.categories || []).some(category =>
+    [9, 36, 37].includes(category.id) || /co-op/i.test(category.description || "")
+  );
+  return {
+    appId: id,
+    name: data.name || "Steam game",
+    kind,
+    genre: data.genres?.[0]?.description || (kind === "demo" ? "Демоверсия" : "Бесплатная игра"),
+    description: data.short_description || "Бесплатная игра Steam.",
+    ...(coop ? { coop: true } : {})
+  };
+}
+
+async function fillKind(kind) {
+  const current = [...byId.values()].filter(game => game.kind === kind).length;
+  if (current >= TARGET_PER_KIND) return;
+  console.log("Steam catalogue discovery:", kind, "current", current, "target", TARGET_PER_KIND);
+  const candidates = await searchIds(kind);
+  console.log("Steam search candidates:", kind, candidates.length);
+  let checked = 0;
+  for (let offset = 0; offset < candidates.length && [...byId.values()].filter(game => game.kind === kind).length < TARGET_PER_KIND; offset += 8) {
+    const batch = await Promise.all(candidates.slice(offset, offset + 8).map(async id => {
+      if (byId.has(id)) return null;
+      return verify(id, kind);
+    }));
+    for (const game of batch) if (game) byId.set(game.appId, game);
+    checked += batch.length;
+    if (checked % 80 === 0) {
+      const count = [...byId.values()].filter(game => game.kind === kind).length;
+      console.log("Steam verified", kind, count + "/" + TARGET_PER_KIND, "checked", checked);
+    }
+    await pause(300);
+  }
+}
+
+await fillKind("demo");
+await fillKind("free");
+const result = [...byId.values()].filter(game => game.kind === "demo" || game.kind === "free");
+const demos = result.filter(game => game.kind === "demo").length;
+const free = result.filter(game => game.kind === "free").length;
+const coop = result.filter(game => game.coop).length;
+console.log("FINAL CATALOGUE:", result.length, "total;", demos, "demos;", free, "free;", coop, "co-op");
+if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND) {
+  console.warn("Steam search did not return enough verifiable entries; keeping the last working snapshot.");
+  process.exit(0);
+}
+const output = "import type { Game } from \"./games\";\\n\\n// Automatically refreshed from Steam Store search and App Details.\\nexport const verifiedGames: Game[] = " + JSON.stringify(result, null, 2) + ";\\n";
+await writeFile(snapshotPath, output, "utf8");
+console.log("Updated src/verified-games.ts with", result.length, "Steam-verified games.");
