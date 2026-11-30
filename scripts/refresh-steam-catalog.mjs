@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const snapshotPath = new URL("../src/verified-games.ts", import.meta.url);
 const source = await readFile(snapshotPath, "utf8");
-const match = source.match(/export const verifiedGames: Game\\[\\] = ([\\s\\S]*);\\s*$/);
+const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*$/);
 if (!match) throw new Error("Cannot parse the existing verified catalogue");
 const existing = JSON.parse(match[1]);
 const byId = new Map(existing.map(game => [game.appId, game]));
@@ -44,7 +44,7 @@ function extractIds(payload) {
       if (Number.isInteger(id) && id > 0) ids.add(id);
     }
   }
-  for (const m of html.matchAll(/data-ds-itemkey=["']App_(\\d+)["']/g)) ids.add(Number(m[1]));
+  for (const m of html.matchAll(/data-ds-itemkey=["']App_(\d+)["']/g)) ids.add(Number(m[1]));
   return [...ids];
 }
 
@@ -126,6 +126,6 @@ if (demos < TARGET_PER_KIND || free < TARGET_PER_KIND) {
   console.warn("Steam search did not return enough verifiable entries; keeping the last working snapshot.");
   process.exit(0);
 }
-const output = "import type { Game } from \"./games\";\\n\\n// Automatically refreshed from Steam Store search and App Details.\\nexport const verifiedGames: Game[] = " + JSON.stringify(result, null, 2) + ";\\n";
+const output = "import type { Game } from \"./games\";\n\n// Automatically refreshed from Steam Store search and App Details.\nexport const verifiedGames: Game[] = " + JSON.stringify(result, null, 2) + ";\n";
 await writeFile(snapshotPath, output, "utf8");
 console.log("Updated src/verified-games.ts with", result.length, "Steam-verified games.");
