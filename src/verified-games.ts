@@ -2739,13 +2739,6 @@ export const verifiedGames: Game[] = [
     "description": "Have a human MEATGRINDER with Obi the freelance hitman! Fulfill contracts all over the planet, open a beer, turn off your brain: it's time to kill and solve the financial problems of Obi and her peculiar family!"
   },
   {
-    "appId": 3271420,
-    "name": "Insider Trading Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Insider Trading is a roguelike deckbuilder where you bend the market to your will. Synergize perks, manipulate stock prices, and trade wisely or risk pricing yourself out."
-  },
-  {
     "appId": 3101730,
     "name": "Game Of Fate Demo",
     "kind": "demo",
@@ -2830,13 +2823,6 @@ export const verifiedGames: Game[] = [
     "description": "The Hotel Galactic Demo combines cozy management with a heartfelt story. Help Gustav and Maklo run the hotel amidst the lively chaos of nightly guest arrivals. Expand the building, craft furniture, and tend to your backyard farm while meeting travelers from all across the galaxy."
   },
   {
-    "appId": 3425900,
-    "name": "Love is All Around 2 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "烽火恋佳人，这一次，故事的格局不再局限于二人世界。乱世烽烟中，家国大义与赤诚纯爱如蛛网般缠绕，每一次选择都可能让历史的齿轮转向截然不同的轨道。我们埋下了数十条隐藏线索与叙事，真相或许残酷，但每一份“意难平”背后，都将是你亲手写下的、独一无二的史诗。"
-  },
-  {
     "appId": 3490390,
     "name": "Sandustry Demo",
     "kind": "demo",
@@ -2906,21 +2892,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You are a disease. Infect the human body as a lone pathogen in this cellular roguelike shooter. Collect organelles to evolve your parasite in a microscopic arms race against your host's immune system. Conquer a beautiful, procedurally generated world of tiny proportions.",
     "coop": true
-  },
-  {
-    "appId": 3205720,
-    "name": "Schedule I: Free Sample",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Jump into the streets of Hyland Point and take the first steps from small-time dope pusher to kingpin. Manufacture and distribute a range of drugs to reach the peak of the underworld. Now available in 4-player co-op!",
-    "coop": true
-  },
-  {
-    "appId": 3218540,
-    "name": "White Knuckle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "White Knuckle is a first-person roguelite speed-climbing game. Ascend through the guts of SUB-STRUCTURE 17 using precision movement mechanics. Sharp reflexes and resource management will bring you out from under ten thousand meters of concrete and decay."
   },
   {
     "appId": 3221930,
@@ -5167,25 +5138,11 @@ export const verifiedGames: Game[] = [
     "description": "Astro Prospector Prologue is an incremental bullet hell about mining cofferoids and fighting SpaceCorp. Collect resources, upgrade your ship and become unstoppable. Return AstroCoffee to humanity!"
   },
   {
-    "appId": 3437660,
-    "name": "Project Songbird Teaser: Faceless",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "This is what I’m most afraid of... What-... What did you do to their face...?"
-  },
-  {
     "appId": 3506690,
     "name": "Golden Swirl Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Golden Swirl is a dark fantasy, semi-real-time action deckbuilder. Master tactical movement to dodge fierce attacks while managing your hand. Fully voiced with custom heroes, fine-tune your deck, relics, and runes to repel the Swirl. Can you survive the madness?"
-  },
-  {
-    "appId": 3461940,
-    "name": "Abra-Cooking-Dabra Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Abra-Cooking-Dabra is a cooking card game. Manage ingredients and make British dishes to keep toves, borogoves, and mome raths fed. Meet timers and fulfill puzzling orders despite the angry wacky Cat being your boss. You are Wonderland's new chef."
   },
   {
     "appId": 3462260,
@@ -5243,13 +5200,6 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Stranded in the year 10,000, Kent—an average Joe turned clone—must survive, explore, and rebuild civilization with the help of a snarky AI. Craft, farm, and automate in this 2D craftervania adventure as you uncover Earth’s secrets and kickstart humanity, one machine at a time."
-  },
-  {
-    "appId": 3442130,
-    "name": "Underboard Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Tactical team-building roguelike auto-battler with active and passive playstyles. Draft a team as you explore maps full of monsters, build synergies, equip items and cast spells to support your team during battles and help them escape the Underboard."
   },
   {
     "appId": 3514930,
@@ -5789,6 +5739,86 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A history-driven merge puzzler. Water meets fire and becomes steam; steam pushes the first machine — 223 elements, 10 Chinese dynasties, 74 levels, from a Stone Age campfire to a Qing-era firearms workshop. Every invention cites a real source.",
+    "coop": false
+  },
+  {
+    "appId": 5357280,
+    "name": "MeteorMunch: Planet Eater Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An incremental planet-eating game. Kidnapped by MunchCorp, you herd hungry animals across doomed worlds, click up the coins they drop and upgrade your herd until every last leaf is gone and the meteor hits. Pay off an absurd debt before your home planet goes boom.",
+    "coop": false
+  },
+  {
+    "appId": 5473340,
+    "name": "Hanafuda Solitaire Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5651740,
+    "name": "Mind My Mines Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": true
+  },
+  {
+    "appId": 5609000,
+    "name": "Eltaros Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5632130,
+    "name": "Arcana Autonoma: Fourteen Races Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5520640,
+    "name": "The Welcome Inn Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run a cozy medieval tavern and build it from the ground up. Cook warm meals, serve ale to thirsty travelers, expand your inn, and watch your humble tavern grow into a bustling medieval inn!",
+    "coop": false
+  },
+  {
+    "appId": 5584810,
+    "name": "Kaiten Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5560130,
+    "name": "Office Cleanup Co. Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Clean an entire abandoned office building! Pick up trash for money, upgrade your equipment, and clean your way to the top floor!",
+    "coop": false
+  },
+  {
+    "appId": 3516400,
+    "name": "Princess Maker: Children of Revelation Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "coop": false
+  },
+  {
+    "appId": 5551200,
+    "name": "Blast Project Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A 2D action platformer inspired by the old greats like MegaMan X and Contra. Battle your way through the robot horde, with classic platformer levels and high speed shoot-em-up style stages",
     "coop": false
   }
 ];
