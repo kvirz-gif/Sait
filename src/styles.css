@@ -143,3 +143,14 @@ footer{border-color:#34443c}
 
 /* Keep a gentle snowfall even when the OS requests reduced motion */
 @media(prefers-reduced-motion:reduce){.snowfall{display:block!important}.snowflake{display:block!important;animation:snowflake-drift 24s linear infinite!important;animation-play-state:running!important}}
+
+/* Robust snowfall: animate vertical position itself, not only transform */
+.snowfall{position:fixed!important;top:0!important;right:0!important;bottom:0!important;left:0!important;height:100vh!important;height:100dvh!important;overflow:hidden!important;pointer-events:none!important;z-index:2!important;transform:none!important}
+.snowflake{position:absolute!important;top:-70px!important;display:block!important;animation-name:snowflake-fall-fixed!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important;animation-fill-mode:both!important;will-change:top,transform!important}
+@keyframes snowflake-fall-fixed{
+0%{top:-70px;transform:translate3d(0,0,0) rotate(0deg);opacity:0}
+8%{opacity:.34}
+50%{top:50vh;transform:translate3d(24px,0,0) rotate(180deg);opacity:.34}
+100%{top:110vh;transform:translate3d(-18px,0,0) rotate(360deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.snowflake{animation-name:snowflake-fall-fixed!important;animation-duration:24s!important;animation-play-state:running!important;display:block!important}}
