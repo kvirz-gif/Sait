@@ -9,7 +9,7 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
-const TARGET = 700;
+const TARGETS = { demo: 1050, free: 1116, coop: 986 };
 const PER_CATEGORY = 10;
 const PAGE_SIZE = 50;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {} };
@@ -68,7 +68,7 @@ function count(category) {
 }
 for(const category of ["demo","free","coop"]) {
   let added=0, scanned=0;
-  if(count(category)>=TARGET){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
+  if(count(category)>=TARGETS[category]S[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
     if(added>=PER_CATEGORY||count(category)>=TARGET) break;
