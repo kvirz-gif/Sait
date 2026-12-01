@@ -2,6 +2,9 @@ name: Build Freeplay Radar promo video
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "promo-video/trigger.txt"
 
 permissions:
   contents: write
