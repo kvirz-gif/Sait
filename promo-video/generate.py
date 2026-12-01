@@ -1,8 +1,8 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, os, random
 W,H=540,960
-FPS=15
-DUR=10
+FPS=24
+DUR=15
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(ROOT,'freeplay-radar-promo.mp4')
 frames=os.path.join(ROOT,'frames')
@@ -43,14 +43,14 @@ def draw_frame(t):
         d.ellipse((x,yy,x+r,yy+r),fill=(160,210,255,a))
     rounded(d,(120,48,420,100),22,(22,32,65,230),(64,95,160,255),2)
     center(d,59,'ИГРОВОЙ КАТАЛОГ',font(17),(165,210,255,255))
-    if t<2.6:
+    if t<3.5:
         center(d,210,'НАДОЕЛО ИСКАТЬ',font(34),(255,255,255,255))
         center(d,270,'ИНТЕРЕСНЫЕ ИГРЫ?',font(35),(255,220,90,255))
         cx,cy=270,450; rr=90+int(6*math.sin(t*5))
         d.ellipse((cx-rr,cy-rr,cx+rr,cy+rr),outline=(70,220,255,255),width=16)
         d.line((cx+65,cy+65,cx+160,cy+160),fill=(70,220,255,255),width=24)
         center(d,720,'Есть решение!',font(48),(255,255,255,255))
-    elif t<5.2:
+    elif t<7.0:
         center(d,190,'ЗНАКОМЬСЯ С',font(36),(220,230,255,255))
         center(d,245,'FREEPLAY',font(76),(75,225,255,255),2,(10,40,90,255))
         center(d,320,'RADAR',font(88),(255,255,255,255),2,(30,60,130,255))
@@ -60,7 +60,7 @@ def draw_frame(t):
         ang=t*2.7; ex=270+120*math.cos(ang); ey=550+120*math.sin(ang)
         d.line((270,550,ex,ey),fill=(100,255,210,255),width=8)
         d.ellipse((258,538,282,562),fill=(255,255,255,255))
-    elif t<8.5:
+    elif t<11.8:
         center(d,175,'ИГРАЙ ВО ЧТО ХОЧЕШЬ',font(28),(255,255,255,255))
         items=[('FREE','БЕСПЛАТНЫЕ ИГРЫ',(50,220,170)),('DEMO','ДЕМО-ВЕРСИИ',(80,170,255)),('CO-OP','КООПЕРАТИВ',(190,115,255))]
         for i,(tag,label,col) in enumerate(items):
@@ -86,6 +86,55 @@ def draw_frame(t):
     d.rounded_rectangle((50,910,50+int(440*t/DUR),916),radius=4,fill=(70,230,210,255))
     return im.convert('RGB')
 for i in range(FPS*DUR):
-    draw_frame(i/FPS).save(f'{frames}/{i:04d}.jpg',quality=90)
-os.system(f"ffmpeg -y -loglevel error -framerate {FPS} -i {frames}/%04d.jpg -c:v libx264 -preset veryfast -crf 22 -pix_fmt yuv420p -movflags +faststart -an '{OUT}'")
+    draw_frame(i/FPS).save(f'{frames}/{i:04d}.jpg',quality=92)
+
+# Russian narration, generated locally with eSpeak NG
+import subprocess, wave
+voice_text = (
+    "Надоело искать интересные игры? Есть решение! "
+    "Заходи на Freeplay Radar. Здесь тебя ждут бесплатные игры, "
+    "демоверсии и кооператив. Каталог постоянно пополняется, "
+    "так что каждый день можно найти что-то новое. "
+    "Переходи на Freeplay Radar! Ссылка в комментариях."
+)
+voice_wav=os.path.join(ROOT,'voice.wav')
+subprocess.run(['espeak-ng','-v','ru','-s','148','-p','42','-a','165','-w',voice_wav,voice_text],check=True)
+
+# Original, quiet electronic background bed (soft pads + gentle pulse)
+sr=44100
+n=sr*DUR
+audio=np.zeros(n,dtype=np.float32)
+chords=[(196.00,246.94,293.66),(174.61,220.00,261.63),(146.83,185.00,220.00),(164.81,207.65,246.94)]
+for ci,start in enumerate(range(0,DUR,4)):
+    end=min(DUR,start+4)
+    a=int(start*sr); b=int(end*sr)
+    tt=np.arange(b-a,dtype=np.float32)/sr
+    env=np.minimum(1,tt*1.8)*np.minimum(1,(end-start-tt)*1.5)
+    for fi,freq in enumerate(chords[ci%len(chords)]):
+        audio[a:b] += (0.020/3)*np.sin(2*np.pi*freq*tt + fi*.3)*env
+# quiet, rounded rhythmic pulse
+tt=np.arange(n,dtype=np.float32)/sr
+pulse=(np.maximum(0,np.sin(2*np.pi*1.8*tt))**8)*0.012
+audio += pulse*np.sin(2*np.pi*98*tt)
+audio=np.clip(audio,-0.12,0.12)
+music_wav=os.path.join(ROOT,'music.wav')
+stereo=np.column_stack([audio,audio])
+with wave.open(music_wav,'wb') as wf:
+    wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(sr)
+    wf.writeframes((stereo*32767).astype('<i2').tobytes())
+
+# Keep narration clear over the quiet music; fade music in/out and finish cleanly
+cmd=[
+ 'ffmpeg','-y','-loglevel','error',
+ '-framerate',str(FPS),'-i',f'{frames}/%04d.jpg',
+ '-i',voice_wav,'-i',music_wav,
+ '-filter_complex',
+ '[1:a]adelay=350|350,volume=1.0,afade=t=out:st=13:d=1.5[voice];'
+ '[2:a]volume=0.28,afade=t=in:st=0:d=1.5,afade=t=out:st=13.5:d=1.5[music];'
+ '[voice][music]amix=inputs=2:duration=longest:dropout_transition=1[a]',
+ '-map','0:v','-map','[a]','-t',str(DUR),
+ '-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',
+ '-r',str(FPS),'-c:a','aac','-b:a','160k','-movflags','+faststart',OUT
+]
+subprocess.run(cmd,check=True)
 print(OUT,os.path.getsize(OUT))
