@@ -11,6 +11,7 @@ const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
 const TARGETS = { demo: 1000, free: 1000, coop: 1000 };
 const PER_CATEGORY = 20;
+const MAX_SCAN = { demo: 50, free: 50, coop: 250 };
 const PAGE_SIZE = 50;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
@@ -71,7 +72,7 @@ for(const category of ["demo","free","coop"]) {
   if(count(category)>=TARGETS[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
-    if(added>=PER_CATEGORY||count(category)>=TARGETS[category]) break;
+    if(added>=PER_CATEGORY||scanned>=MAX_SCAN[category]||count(category)>=TARGETS[category]) break;
     scanned++;
     const old=byId.get(id);
     if(old && (category!=="coop" || old.coop===true)) continue;
@@ -98,7 +99,7 @@ for(const category of ["demo","free","coop"]) {
 const imageGames=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
 if(imageGames.length){
   const start=Math.max(0,Number(state.imageCursor||0))%imageGames.length;
-  const batch=Array.from({length:Math.min(300,imageGames.length)},(_,i)=>imageGames[(start+i)%imageGames.length]);
+  const batch=Array.from({length:Math.min(80,imageGames.length)},(_,i)=>imageGames[(start+i)%imageGames.length]);
   for(const game of batch){
     const data=await details(game.appId);
     if(data?.header_image){

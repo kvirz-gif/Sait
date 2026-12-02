@@ -33,6 +33,8 @@ jobs:
         run: node scripts/refresh-steam-catalog.mjs
       - name: Expand catalogue toward 1,000 demos, 1,000 free games and 1,000 co-op games
         run: node scripts/bulk-fill-catalog.mjs
+      - name: Validate catalogue and publish progress summary
+        run: node scripts/catalog-summary.mjs
       - name: Commit refreshed catalogue and cursor
         env:
           GH_TOKEN: ${{ github.token }}
