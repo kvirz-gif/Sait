@@ -9,7 +9,7 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse the existing verified catalogue");
 const existing = JSON.parse(match[1]);
 const byId = new Map(existing.map(game => [game.appId, game]));
-let state = { demoCursor: 0, discoveryCursor: 0, discoveryOffsets: { demo: 0, free: 0 } };
+let state = { demoCursor: 0, freeCursor: 0, discoveryCursor: 0, discoveryOffsets: { demo: 0, free: 0 } };
 try { const saved = JSON.parse(await readFile(statePath, "utf8")); state = { ...state, ...saved, discoveryOffsets: { ...state.discoveryOffsets, ...(saved.discoveryOffsets || {}) } }; } catch { /* first run */ }
 
 const BATCH_SIZE = 10;
@@ -109,6 +109,27 @@ if (demos.length) {
     await pause(250);
   }
   state.demoCursor = (start + batch.length) % demos.length;
+}
+
+// Re-check a rotating batch of free-to-play games; remove any title that has become paid.
+const freeGames = [...byId.values()].filter(game => game.kind === "free").sort((a,b) => a.appId-b.appId);
+if (freeGames.length) {
+  const start = Number(state.freeCursor || 0) % freeGames.length;
+  const batch = Array.from({ length: Math.min(BATCH_SIZE, freeGames.length) }, (_, index) => freeGames[(start + index) % freeGames.length]);
+  for (const oldGame of batch) {
+    const data = await appDetails(oldGame.appId);
+    if (!data) {
+      console.log("Steam unavailable; retain free listing", oldGame.appId);
+    } else if (data.type === "game" && data.is_free === true && data.release_date?.coming_soon !== true) {
+      byId.set(oldGame.appId, makeGame(oldGame.appId, data, "free"));
+      console.log("RECONFIRMED FREE", oldGame.appId, data.name);
+    } else {
+      byId.delete(oldGame.appId);
+      console.log("REMOVED NO LONGER FREE", oldGame.appId, data.name || oldGame.name);
+    }
+    await pause(250);
+  }
+  state.freeCursor = (start + batch.length) % freeGames.length;
 }
 
 // Discover new demos and free-to-play releases; at most ten additions per cycle.
