@@ -396,7 +396,7 @@ export const verifiedGames: Game[] = [
     "genre": "Тактический шутер",
     "description": "Масштабные тактические операции и командные бои.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1795759725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1796177710"
   },
   {
     "appId": 9900,
@@ -5806,15 +5806,6 @@ export const verifiedGames: Game[] = [
     "description": "An incremental planet-eating game. Kidnapped by MunchCorp, you herd hungry animals across doomed worlds, click up the coins they drop and upgrade your herd until every last leaf is gone and the meteor hits. Pay off an absurd debt before your home planet goes boom.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357280/9c34f6bb3e2bce4777b5fc714c49ae612147a5ab/header.jpg?t=1796025618"
-  },
-  {
-    "appId": 5473340,
-    "name": "Hanafuda Solitaire Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473340/f36b0ee934afe3b40280474351d0d883c4368fb8/header.jpg?t=1796051375"
   },
   {
     "appId": 5651740,
@@ -12150,7 +12141,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Waterjacked! is a turn-based roguelike where you are a gunslinging succulent chosen to wield the GRID. Uncover destructive combos and develop clever strategies from an assortment of Modules, Augments, and Herbals to push back the invading robots from The Valley.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3878980/527d80735847a788f9538a880a264658b94446ec/header.jpg?t=1796148269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3878980/527d80735847a788f9538a880a264658b94446ec/header.jpg?t=1796170141"
   },
   {
     "appId": 5063480,
@@ -13222,5 +13213,275 @@ export const verifiedGames: Game[] = [
     "description": "POSER is a narrative-driven rhythm game where you move to the beat to explore an underground club, and dance battle your way through it to uncover its darkest secrets.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763600/fe3708679e89b950a6cdc2df266401bfe2bf6700/header.jpg?t=1788078166"
+  },
+  {
+    "appId": 5544210,
+    "name": "The Legend of Legendaria: Where Legends are Born Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544210/d3800bddbbd4df62e546e02686a20553d9070267/header.jpg?t=1795286052",
+    "coop": false
+  },
+  {
+    "appId": 5652150,
+    "name": "OVERSPRAY Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Free demo of OVERSPRAY, a tactical 4v4 first-person paintball shooter. Play Casual online on Impulse and Manor, or warm up in Practice. When the queue is empty, bots fill the match. Nobody dies — everybody gets soaked.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652150/2830ad3b407519a0c6f559a537abf9d76ea6c4eb/header.jpg?t=1795293521",
+    "coop": true
+  },
+  {
+    "appId": 5647800,
+    "name": "Sea Life Explorer Collector's Edition Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Demo gameplay of Sea Life Explorer.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647800/45cbedfef20518fa1ab94bad5efb307416bbb4fd/header.jpg?t=1795285340",
+    "coop": false
+  },
+  {
+    "appId": 5625840,
+    "name": "Gweilo 1886 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625840/e531e49065b502df50aaf30cbe0891d42513abde/header.jpg?t=1795284964",
+    "coop": false
+  },
+  {
+    "appId": 5627100,
+    "name": "Kickoff Arcade Demo",
+    "kind": "demo",
+    "genre": "Sports",
+    "description": "Play with or against friends in fast-paced 3D arcade soccer matches, from 3v3 to 5v5. Control your own player, make quick passes, score amazing goals, or pull off game-saving stops as goalkeeper. Play together against bots or challenge them solo!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627100/3006a680a5138d076ba5be519f86bd7886658810/header.jpg?t=1795280104",
+    "coop": true
+  },
+  {
+    "appId": 5370620,
+    "name": "Crystalcaller Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370620/d1c0dbeeba563bd636dbbc6bb8851e614254077a/header.jpg?t=1795279549",
+    "coop": false
+  },
+  {
+    "appId": 5594740,
+    "name": "Sherlock Mysteries: Victorian Investigations Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594740/714b7de2644814111d501a54a4c2d644e956ee19/header.jpg?t=1795278250",
+    "coop": false
+  },
+  {
+    "appId": 5256170,
+    "name": "Monster Farm DEMO",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256170/1ca1404bdbdbf04de71d76da95d34a0881dc625e/header.jpg?t=1795272733",
+    "coop": false
+  },
+  {
+    "appId": 5559970,
+    "name": "Catnip Wars : Nine Lives Racing Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559970/4506fff1c2848c3f9ea933f2c01ecab86052079e/header.jpg?t=1795269338",
+    "coop": false
+  },
+  {
+    "appId": 5531310,
+    "name": "Escape From Streamer House Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "It's 23:30. ZAPPO, a loud, sporty streamer, has a video of you, and the premiere starts at midnight. You're trapped inside his house. Get to his PC, delete the video, and find a way out before the clock hits twelve. ZAPPO is live the whole time, and so is his chat",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531310/8b35166d79376b116c9ba1f1f26d37af9c56e161/header.jpg?t=1795268244",
+    "coop": false
+  },
+  {
+    "appId": 5309850,
+    "name": "Bio Inc. Total Defense Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Bio Inc. Total Defense is an incremental tower defense game set inside your body. Command your immune system against massive hordes of viruses, bacteria, and other pathogens. Upgrade your defenses, place them wisely, and fight for every inch of your body.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309850/eb6e58c451b24b729216e694fcd2e8c12a3b84e8/header.jpg?t=1794506245"
+  },
+  {
+    "appId": 5558280,
+    "name": "Kingdomsweeper Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558280/fd2dff145a523cfa672f3c310a1146fe93cfdd24/header.jpg?t=1794505700"
+  },
+  {
+    "appId": 5428020,
+    "name": "Harmony Strike Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428020/9b3269f8a41fdec982490cad864b9fde0825c168/header.jpg?t=1794505069"
+  },
+  {
+    "appId": 5499110,
+    "name": "The Orphaned House Teaser Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Step into the mystery of The Orphaned House. Explore its rooms, manipulate the environment to solve puzzles, and follow your intuition to uncover every hidden secret in this atmospheric adventure game.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499110/a588e79e69622e44f21878d89c024384aff76396/header.jpg?t=1794503065"
+  },
+  {
+    "appId": 2626950,
+    "name": "Mighty Mini Golf Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Mighty Mini Golf is a wild mini golf adventure! Golf through the first world in this demo, including a single 18 hole course, a mini game, and boss fight! Also try out 1 on 1 multiplayer locally or online via Remote Play Together.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626950/b5af959fc7ddcf7b19e6589bb6ee181e19ffcd5b/header.jpg?t=1794502983"
+  },
+  {
+    "appId": 5536210,
+    "name": "桌游时间 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "I't Table Time Demo is out! Play 10 classics: Dou Dizhu, Hold'em, Blackjack, Solitaire, Xiangqi, Chess, Gomoku, Yacht Dice, Mastermind &amp; Minesweeper. Features solo play, multi-level AI, local pass-and-play, visual rules, profiles &amp; auto-save. Try it free, share feedback &amp; wishlist the full game!",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536210/fea14a0c4fbac7e77d854a48171c5822ecbd0c4c/header.jpg?t=1794501671"
+  },
+  {
+    "appId": 5436930,
+    "name": "Endless Hunter Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436930/d0523cf23d0e80cda1521894ea7e9f4078ffafcd/header.jpg?t=1794500394"
+  },
+  {
+    "appId": 5550170,
+    "name": "PongBall Demo",
+    "kind": "demo",
+    "genre": "Sports",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550170/6d27d08f62ab071d8ccb4f92d3bfa4dac22a751b/header.jpg?t=1794499701"
+  },
+  {
+    "appId": 5440620,
+    "name": "Spotlight Tennis Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Spotlight Tennis Demo is a dynamic classic tennis game. Sharpen your skills, play to win, and become a champion!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440620/dbc7df980b47a1166db14408a089840f381129f9/header.jpg?t=1794499429"
+  },
+  {
+    "appId": 5503760,
+    "name": "Ba-Dum-Chit Dungeon Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503760/004d8fad662ccd0539dd5a13fcc290add4f05c51/header.jpg?t=1794498632"
+  },
+  {
+    "appId": 4957510,
+    "name": "Mochi",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A cozy desktop companion where your time becomes part of your collection. Decorate your room, collect Steam Inventory collectibles, trade on the Steam Community Market, visit other players' cozy spaces, and grow your collection while you work or study.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957510/400423cdab2d6ae1bd63c94889ba46481eaf2059/header.jpg?t=1789178751"
+  },
+  {
+    "appId": 4337270,
+    "name": "BomberBird",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play as members of Dokibird's Dokiverse in this Bomber inspired action game! Drop egg bombs across the battlefield, get powerups, choose your path through the levels and go head to head with bosses! Be the last one standing before the time runs out!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4337270/be412713a84a048c9c52bd7a5d9156a110bdb5b1/header.jpg?t=1787834727"
+  },
+  {
+    "appId": 5007440,
+    "name": "Grimveil",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A classic-style MMORPG built solo from scratch. Pick from 6 classes, grind real progression, loot your gear, and team up with a party or guild in an actively developed world made by someone who loves the genre.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007440/6a3de89e4ee8d79727076dc78cbb95ac6b60eb67/header.jpg?t=1789786619"
+  },
+  {
+    "appId": 4389950,
+    "name": "Fractured Universe",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A Turn based RPG with a focus on team building and character development. Explore the Fractured Universe, and what life would be like if the multiverse was destroyed. Featured various art styles and aesthetics.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4389950/eceab07fec3401cf27474599a0fdf6e9ddede101/header.jpg?t=1789689351"
+  },
+  {
+    "appId": 4972140,
+    "name": "Pandora Battle",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A free-to-play multiplayer arena action game for up to 6 players. Pair six Pandora powers (fire, ice, light, darkness, lightning and machine) with swords, axes, daggers, bows, pistols and rifles, then outfight rival teams or take on a dragon boss in Boss Raid.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972140/57187611178461f9ee5dadd0167a3885d7bff931/header.jpg?t=1795736639"
+  },
+  {
+    "appId": 5051410,
+    "name": "Mistbound City",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Content Demo. Step into Mistbound City, a cinematic interactive mystery where every clue matters and every choice has consequences. Investigate a rain-soaked manor, question suspicious characters, uncover hidden secrets, and shape the story toward multiple possible endings.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051410/697a5fc04a3cc4939aa41b3171db4357fd275f11/header.jpg?t=1787821251"
+  },
+  {
+    "appId": 5072730,
+    "name": "Planet Genesis 2",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Design your own solar systems and enjoy watching them orbit, collide and smash each other in a cosmic dance!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072730/2ed75da54185fbad78a1a9c72128edb3078c7cbc/header.jpg?t=1788705381"
+  },
+  {
+    "appId": 4672200,
+    "name": "捉迷藏 - Hide and Seek",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "长泽小学的一年级女生结奈，和青梅竹马的好朋友真也约好了一起玩捉迷藏。但是，最近他们的身边似乎出现了可疑的人物，街道的氛围也变得紧张了起来。即便如此，今天放学后也要去公园玩捉迷藏哦……",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4672200/e8aaf6ba71a8aa88485c91728e5ea8771913214e/header.jpg?t=1787821669"
+  },
+  {
+    "appId": 4822670,
+    "name": "Call the Cat",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Explore and paint tiny planets with Ruru in a spacesuit. Upgrade your home and spaceship, then enter Dream LogNyang, a separate survival mode where you fight monsters and bosses while building new ability combinations.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822670/a252030a5a25cdf1c37851e55ed7e9ce89f14d9e/header.jpg?t=1790597819"
+  },
+  {
+    "appId": 4653740,
+    "name": "Blood & Lineage",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Battle massive hordes in a 1 to 4-player LAN co-op roguelike Musou game. Choose from four unique demigod classes, optimize your stats and loot to survive tougher difficulties and defeat Hades.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4653740/defbc7ff71fbd6088f925557ba6dc97c2ff019d0/header.jpg?t=1787762682"
   }
 ];
