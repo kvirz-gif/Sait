@@ -10,10 +10,10 @@ if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
 const TARGETS = { demo: 1000, free: 1000, coop: 1000 };
-const PER_CATEGORY = 40;
-const MAX_SCAN = { demo: 100, free: 100, coop: 350 };
+const PER_CATEGORY = 100;
+const MAX_SCAN = { demo: 300, free: 300, coop: 800 };
 const TARGET_UNIQUE = 3000;
-const PAGE_SIZE = 50;
+const PAGE_SIZE = 100;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
   const saved = JSON.parse(await readFile(statePath, "utf8"));
@@ -91,7 +91,7 @@ for(const category of ["demo","free","coop"]) {
     if(!old) added++;
     if(old&&category==="coop") console.log("MARKED CO-OP",id,data.name);
     else console.log("BULK ADDED",category,id,data.name);
-    await wait(180);
+    await wait(120);
   }
   console.log("BULK RESULT",category,"count",count(category),"added",added,"scanned",scanned);
   if(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE)) state.complete[category]=true;
