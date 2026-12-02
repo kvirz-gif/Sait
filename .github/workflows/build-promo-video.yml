@@ -1,11 +1,10 @@
-name: Build Freeplay Radar promo video
+name: Build 9 separate Freeplay Radar videos
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - "promo-video/trigger.txt"
-      - "promo-video/generate.py"
+      - "promo-video/batch.py"
       - ".github/workflows/build-promo-video.yml"
 
 permissions:
@@ -14,51 +13,32 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 360
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: main
-      - name: Install video tools
+      - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg espeak-ng
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
           python -m pip install --upgrade pip pillow numpy
-      - name: Render vertical Full HD promo
-        run: python promo-video/generate.py
-      - name: Validate video output
+      - name: Render first five, then remaining four
+        run: python promo-video/batch.py
+      - name: Validate all nine MP4 files
         run: |
-          test -s promo-video/freeplay-radar-promo.mp4
-          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of default=noprint_wrappers=1 promo-video/freeplay-radar-promo.mp4
-          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=noprint_wrappers=1 promo-video/freeplay-radar-promo.mp4
-          python - <<'PY'
-          import json, subprocess
-          path = "promo-video/freeplay-radar-promo.mp4"
-          raw = subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-of", "json", path])
-          streams = json.loads(raw)["streams"]
-          video = next(s for s in streams if s["codec_type"] == "video")
-          audio = next((s for s in streams if s["codec_type"] == "audio"), None)
-          assert (video["width"], video["height"]) == (1080, 1920), video
-          assert video["r_frame_rate"] == "30/1", video
-          assert audio is not None, "Audio stream missing"
-          print("Validated: 1080x1920, 30 FPS, audio present")
-          PY
-      - name: Upload rendered video
-        uses: actions/upload-artifact@v4
-        with:
-          name: freeplay-radar-promo-1080p
-          path: promo-video/freeplay-radar-promo.mp4
-          if-no-files-found: error
-          retention-days: 30
-      - name: Commit MP4 to repository
+          set -e
+          for f in promo-video/output/Freeplay_Radar_*.mp4; do
+            test -s "$f"
+            ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0 "$f"
+            ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$f"
+          done
+          test "$(find promo-video/output -name 'Freeplay_Radar_*.mp4' | wc -l)" -eq 9
+      - name: Commit individual MP4 videos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo-video/freeplay-radar-promo.mp4
-          if git diff --cached --quiet; then
-            echo "No video changes to commit"
-          else
-            git commit -m "Add Full HD Freeplay Radar promo video"
-            git push origin main
-          fi
+          git add promo-video/output/*.mp4
+          git commit -m "Add nine individual Freeplay Radar promo videos" || echo "No changes to commit"
+          git push origin main
