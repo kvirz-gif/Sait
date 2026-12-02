@@ -1,5 +1,5 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-import os, math, subprocess, wave, numpy as np
+import os, math, subprocess, wave, numpy as np, json, urllib.request, urllib.error
 
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(ROOT,"output")
@@ -19,14 +19,51 @@ VIDEOS=[
 ("08","Отправь другу","У каждого есть друг, который постоянно спрашивает: во что поиграть? Отправь ему Freeplay Radar. Здесь можно искать бесплатные игры, демоверсии и кооперативные приключения. Ссылка на сайт — в описании под этим видео!",["ЕСТЬ ДРУГ-ГЕЙМЕР?","ОТПРАВЬ ЕМУ","FREEPLAY RADAR"]),
 ("09","Не пропускай демоверсии","Не уверен, понравится ли игра? Попробуй демоверсию перед покупкой. Это отличный способ познакомиться с проектом и понять, стоит ли продолжать. Ищи интересные демоверсии на Freeplay Radar. Ссылка на сайт — в описании под этим видео!",["СНАЧАЛА","ПОПРОБУЙ ДЕМО","А ПОТОМ РЕШАЙ"])
 ]
+def elevenlabs_request(url, api_key, payload=None):
+    data = json.dumps(payload).encode("utf-8") if payload is not None else None
+    req = urllib.request.Request(url, data=data, headers={
+        "xi-api-key": api_key,
+        "Content-Type": "application/json",
+        "Accept": "application/json" if payload is None else "audio/mpeg"
+    }, method="POST" if payload is not None else "GET")
+    try:
+        with urllib.request.urlopen(req, timeout=90) as response:
+            return response.read()
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:1000]
+        raise RuntimeError(f"ElevenLabs API error {exc.code}: {detail}") from exc
+
+def get_elevenlabs_voice_id():
+    api_key = os.environ.get("ELEVENLABS_API_KEY")
+    if not api_key:
+        raise RuntimeError("Missing ELEVENLABS_API_KEY GitHub Actions secret")
+    wanted = os.environ.get("ELEVENLABS_VOICE_NAME", "Nikolay").strip().casefold()
+    raw = elevenlabs_request("https://api.elevenlabs.io/v1/voices", api_key)
+    voices = json.loads(raw.decode("utf-8")).get("voices", [])
+    matches = [v for v in voices if wanted in v.get("name", "").casefold()]
+    if not matches:
+        names = ", ".join(v.get("name", "") for v in voices[:30])
+        raise RuntimeError(f"Voice '{wanted}' not found in this ElevenLabs account. Available voices: {names}")
+    chosen = matches[0]
+    print(f"Using ElevenLabs voice: {chosen.get('name')} ({chosen.get('voice_id')})", flush=True)
+    return api_key, chosen["voice_id"]
+
 PALETTES=[((7,12,34),(0,210,220)),((18,8,38),(255,185,70)),((8,22,35),(80,230,180)),((20,8,34),(185,115,255)),((8,17,40),(80,165,255)),((24,9,32),(255,105,155)),((7,20,38),(80,230,205)),((18,10,38),(255,190,80)),((8,18,35),(120,170,255))]
 def ease(x): return x*x*(3-2*x)
-def render(item,idx):
+def render(item,idx,api_key,voice_id):
     num,title,voice,lines=item
     bg,accent=PALETTES[idx]
-    wav=os.path.join(ROOT,f"voice_{num}.wav")
-    subprocess.run(["espeak-ng","-v","ru","-s","142","-p","43","-a","175","-w",wav,voice],check=True)
-    cmd=["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-i",wav,
+    audio=os.path.join(ROOT,f"voice_{num}.mp3")
+    audio_bytes=elevenlabs_request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+        api_key,
+        {"text": voice, "model_id": "eleven_multilingual_v2", "voice_settings": {
+            "stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True
+        }}
+    )
+    with open(audio,"wb") as audio_file:
+        audio_file.write(audio_bytes)
+    cmd=["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-i",audio,
          "-f","lavfi","-i",f"sine=frequency={165+idx*17}:sample_rate=44100:duration={DUR}",
          "-filter_complex", "[2:a]volume=0.025,lowpass=f=500,afade=t=out:st=22:d=2[m];[1:a]adelay=250|250,volume=1.15,afade=t=out:st=21:d=2[v];[v][m]amix=inputs=2:duration=longest[a]",
          "-map","0:v","-map","[a]","-t",str(DUR),"-vf","scale=1080:1920:flags=lanczos,format=yuv420p",
@@ -82,5 +119,6 @@ def render(item,idx):
     code=proc.wait()
     if code: raise RuntimeError(f"ffmpeg failed for video {num}: {code}")
     print("CREATED",os.path.join(OUT,f"Freeplay_Radar_{num}.mp4"),flush=True)
+api_key, voice_id = get_elevenlabs_voice_id()
 for i,item in enumerate(VIDEOS):
-    render(item,i)
+    render(item,i,api_key,voice_id)
