@@ -10,8 +10,9 @@ if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
 const TARGETS = { demo: 1000, free: 1000, coop: 1000 };
-const PER_CATEGORY = 20;
-const MAX_SCAN = { demo: 50, free: 50, coop: 250 };
+const PER_CATEGORY = 40;
+const MAX_SCAN = { demo: 100, free: 100, coop: 350 };
+const TARGET_UNIQUE = 3000;
 const PAGE_SIZE = 50;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
@@ -69,10 +70,10 @@ function count(category) {
 }
 for(const category of ["demo","free","coop"]) {
   let added=0, scanned=0;
-  if(count(category)>=TARGETS[category]){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
+  if(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE)){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
-    if(added>=PER_CATEGORY||scanned>=MAX_SCAN[category]||count(category)>=TARGETS[category]) break;
+    if(added>=PER_CATEGORY||scanned>=MAX_SCAN[category]||(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE))) break;
     scanned++;
     const old=byId.get(id);
     if(old && (category!=="coop" || old.coop===true)) continue;
@@ -93,7 +94,7 @@ for(const category of ["demo","free","coop"]) {
     await wait(180);
   }
   console.log("BULK RESULT",category,"count",count(category),"added",added,"scanned",scanned);
-  if(count(category)>=TARGETS[category]) state.complete[category]=true;
+  if(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE)) state.complete[category]=true;
 }
 // Hydrate real Steam header image URLs for existing catalogue entries in rotating batches.
 const imageGames=[...byId.values()].filter(g=>g.kind==="demo"||g.kind==="free");
@@ -116,4 +117,4 @@ await mkdir(new URL("../public/",import.meta.url),{recursive:true});
 await writeFile(snapshotPath,output,"utf8");
 await writeFile(jsonPath,JSON.stringify(result),"utf8");
 await writeFile(statePath,JSON.stringify(state,null,2)+"\n","utf8");
-console.log("BULK TOTAL",result.length,"demos",count("demo"),"free",count("free"),"coop",count("coop"),"targets",JSON.stringify(state.complete));
+console.log("BULK TOTAL",result.length,"unique target",TARGET_UNIQUE,"demos",count("demo"),"free",count("free"),"coop",count("coop"),"targets",JSON.stringify(state.complete));
