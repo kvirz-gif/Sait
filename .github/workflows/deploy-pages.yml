@@ -30,6 +30,8 @@ jobs:
         run: npm run typecheck
       - name: Build
         run: npm run build
+      - name: Validate catalogue and report category counts
+        run: node scripts/catalog-summary.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
