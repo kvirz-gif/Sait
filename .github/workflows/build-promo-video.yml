@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - "promo-video/trigger.txt"
+      - "promo-video/generate.py"
+      - ".github/workflows/build-promo-video.yml"
 
 permissions:
   contents: write
@@ -12,6 +14,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,8 +25,32 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng
           python -m pip install --upgrade pip pillow numpy
-      - name: Render vertical promo
+      - name: Render vertical Full HD promo
         run: python promo-video/generate.py
+      - name: Validate video output
+        run: |
+          test -s promo-video/freeplay-radar-promo.mp4
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of default=noprint_wrappers=1 promo-video/freeplay-radar-promo.mp4
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=noprint_wrappers=1 promo-video/freeplay-radar-promo.mp4
+          python - <<'PY'
+          import json, subprocess
+          path = "promo-video/freeplay-radar-promo.mp4"
+          raw = subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-of", "json", path])
+          streams = json.loads(raw)["streams"]
+          video = next(s for s in streams if s["codec_type"] == "video")
+          audio = next((s for s in streams if s["codec_type"] == "audio"), None)
+          assert (video["width"], video["height"]) == (1080, 1920), video
+          assert video["r_frame_rate"] == "30/1", video
+          assert audio is not None, "Audio stream missing"
+          print("Validated: 1080x1920, 30 FPS, audio present")
+          PY
+      - name: Upload rendered video
+        uses: actions/upload-artifact@v4
+        with:
+          name: freeplay-radar-promo-1080p
+          path: promo-video/freeplay-radar-promo.mp4
+          if-no-files-found: error
+          retention-days: 30
       - name: Commit MP4 to repository
         run: |
           git config user.name "github-actions[bot]"
@@ -32,6 +59,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No video changes to commit"
           else
-            git commit -m "Add generated Freeplay Radar promo video"
+            git commit -m "Add Full HD Freeplay Radar promo video"
             git push origin main
           fi
