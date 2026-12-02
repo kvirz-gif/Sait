@@ -1,7 +1,7 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, os, random
-W,H=540,960
-FPS=24
+W,H=1080,1920
+FPS=30
 DUR=15
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(ROOT,'freeplay-radar-promo.mp4')
@@ -133,7 +133,7 @@ cmd=[
  '[2:a]volume=0.28,afade=t=in:st=0:d=1.5,afade=t=out:st=13.5:d=1.5[music];'
  '[voice][music]amix=inputs=2:duration=longest:dropout_transition=1[a]',
  '-map','0:v','-map','[a]','-t',str(DUR),
- '-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',
+ '-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',
  '-r',str(FPS),'-c:a','aac','-b:a','160k','-movflags','+faststart',OUT
 ]
 subprocess.run(cmd,check=True)
