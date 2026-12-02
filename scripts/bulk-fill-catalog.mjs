@@ -9,9 +9,9 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
-const TARGETS = { demo: 1000, free: 1000, coop: 1000 };
-const PER_CATEGORY = 100;
-const MAX_SCAN = { demo: 300, free: 300, coop: 800 };
+const TARGETS = { demo: 1500, free: 1500, coop: 1000 };
+const PER_CATEGORY = 200;
+const MAX_SCAN = { demo: 200, free: 200, coop: 400 };
 const TARGET_UNIQUE = 3000;
 const PAGE_SIZE = 100;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
@@ -48,17 +48,27 @@ async function details(id) {
   return e?.success ? e.data : null;
 }
 async function search(category) {
-  const start=Math.max(0,Number(state.offsets[category]||0));
-  const p=new URLSearchParams({query:"",start:String(start),count:String(PAGE_SIZE),json:"1",l:"english",cc:"us",infinite:"1",dynamic_data:"",sort_by:"Released_DESC"});
-  if(category==="demo") p.set("category1","10");
-  if(category==="free"){p.set("category1","998");p.set("maxprice","free");}
-  if(category==="coop") p.set("category1","9");
-  const payload=await getJson("https://store.steampowered.com/search/results/?"+p.toString());
-  if(!payload) return [];
-  const total=Number(payload.total_count||payload.total||0);
-  state.offsets[category]=total>0&&start+PAGE_SIZE>=total?0:start+PAGE_SIZE;
-  console.log("BULK PAGE",category,start,"/",total);
-  return idsFrom(payload);
+  const found = new Set();
+  const limit = MAX_SCAN[category];
+  let pages = 0;
+  while (found.size < limit && pages < Math.ceil(limit / PAGE_SIZE)) {
+    const start = Math.max(0, Number(state.offsets[category] || 0));
+    const p = new URLSearchParams({query:"",start:String(start),count:String(PAGE_SIZE),json:"1",l:"english",cc:"us",infinite:"1",dynamic_data:"",sort_by:"Released_DESC"});
+    if(category==="demo") p.set("category1","10");
+    if(category==="free"){p.set("category1","998");p.set("maxprice","free");}
+    if(category==="coop") p.set("category1","9");
+    const payload = await getJson("https://store.steampowered.com/search/results/?"+p.toString());
+    if (!payload) break;
+    const total = Number(payload.total_count || payload.total || 0);
+    const ids = idsFrom(payload);
+    for (const id of ids) found.add(id);
+    console.log("BULK PAGE",category,start,"/",total,"found",found.size);
+    const reachedEnd = total > 0 && start + PAGE_SIZE >= total;
+    state.offsets[category] = reachedEnd ? 0 : start + PAGE_SIZE;
+    pages++;
+    if (reachedEnd || ids.length === 0) break;
+  }
+  return [...found];
 }
 function make(id,data,kind,isCoop) {
   return {appId:id,name:data.name||"Steam game",kind,genre:data.genres?.[0]?.description||(kind==="demo"?"Демоверсия":"Бесплатная игра"),description:data.short_description||"Игра Steam.",coop:isCoop,...(data.header_image?{headerImage:data.header_image}:{})};
