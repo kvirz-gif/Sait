@@ -1,3 +1,4 @@
+// Freeplay Radar application entry component.
 import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from "react";
 import type { Game } from "./games";
 import { verifiedGames } from "./verified-games";
