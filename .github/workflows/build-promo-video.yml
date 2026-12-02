@@ -22,9 +22,12 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip pillow numpy
-      - name: Render first five, then remaining four
+      - name: Render first five, then remaining four with ElevenLabs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_NAME: Nikolay
         run: python promo-video/batch.py
       - name: Validate all nine MP4 files
         run: |
