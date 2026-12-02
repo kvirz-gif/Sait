@@ -318,8 +318,8 @@ export default function App() {
             <div className="hero-content">
               <div className="eyebrow"><span className="pulse" /> НОВОГОДНИЙ ИГРОВОЙ ВАЙБ</div>
               <h1>Зима. Игры.<br /><span>Бесплатно.</span></h1>
-              <p>{games.length >= 500 ? "500 проверенных игр Steam: демоверсии, бесплатные игры и кооператив." : `${games.length} проверенных игр уже в каталоге. Подборки демоверсий, бесплатных игр и кооператива расширяются автоматически.`} Включай зимний бит и выбирай, во что играть.</p>
-              <div className="hero-meta"><span>500 ИГР</span><b>✳</b><span>ДЕМО + FREE</span><b>✳</b><span>CO-OP</span><b>✳</b><span>ЗИМНИЙ БИТ</span></div>
+              <p>{games.length.toLocaleString("ru-RU")} проверенных игр Steam в каталоге: демоверсии, бесплатные игры и кооператив. Выбирай, во что играть, и проверяй статус в Steam.</p>
+              <div className="hero-meta"><span>{games.filter(game => game.kind === "demo").length.toLocaleString("ru-RU")} ДЕМО</span><b>✳</b><span>{games.filter(game => game.kind === "free").length.toLocaleString("ru-RU")} FREE</span><b>✳</b><span>{games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length.toLocaleString("ru-RU")} CO-OP</span><b>✳</b><span>STEAM RADAR</span></div>
             </div>
             <div className="hero-art" aria-hidden="true">
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
