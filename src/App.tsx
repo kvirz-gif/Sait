@@ -64,13 +64,6 @@ export default function App() {
   const [filter, setFilter] = useState<Filter>("all");
   const [genreFilter, setGenreFilter] = useState("Все жанры");
   const [vipOpen, setVipOpen] = useState(false);
-  const [customGames, setCustomGames] = useState<Game[]>([]);
-  const [showAddGame, setShowAddGame] = useState(false);
-  const [newGameName, setNewGameName] = useState("");
-  const [newGameId, setNewGameId] = useState("");
-  const [newGameKind, setNewGameKind] = useState<"demo" | "free">("demo");
-  const [newGameGenre, setNewGameGenre] = useState("Экшен");
-  const [newGameCoop, setNewGameCoop] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
   const [detailsLoading, setDetailsLoading] = useState(false);
@@ -165,10 +158,6 @@ export default function App() {
     let active = true;
     const initialIds = new Set(verifiedGames.map(game => game.appId));
     setGames([...verifiedGames, ...vipCandidates.filter(game => !initialIds.has(game.appId))]);
-    try {
-      const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[];
-      if (Array.isArray(saved)) setCustomGames(saved);
-    } catch { /* ignore invalid local custom catalogue */ }
     const loadLatestCatalogue = async () => {
       try {
         const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
@@ -177,24 +166,15 @@ export default function App() {
         if (!active || !Array.isArray(latest)) return;
         const valid = latest.filter(game => Number.isInteger(game.appId) && game.appId > 0 && (game.kind === "demo" || game.kind === "free"));
         setGames(() => {
-          let saved: Game[] = [];
-          try {
-            const parsed = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]");
-            if (Array.isArray(parsed)) saved = parsed;
-          } catch { /* ignore invalid local custom catalogue */ }
           const ids = new Set(valid.map(game => game.appId));
-          const extras = [...vipCandidates, ...saved].filter(game => !ids.has(game.appId));
-          return [...valid, ...extras.filter((game, index) => extras.findIndex(item => item.appId === game.appId) === index)];
+          const extras = vipCandidates.filter(game => !ids.has(game.appId));
+          return [...valid, ...extras];
         });
       } catch { /* keep the last verified catalogue when refresh is unavailable */ }
       finally { if (active) setLoading(false); }
     };
     void loadLatestCatalogue();
     const refreshTimer = window.setInterval(() => { void loadLatestCatalogue(); }, 30_000);
-    try {
-      const saved = JSON.parse(window.localStorage.getItem("freeplay-radar-vip-games") || "[]") as Game[];
-      if (Array.isArray(saved)) setCustomGames(saved);
-    } catch { /* ignore invalid local custom catalogue */ }
     return () => { active = false; window.clearInterval(refreshTimer); };
   }, []);
 
@@ -250,19 +230,7 @@ export default function App() {
   }), [games, search, filter, genreFilter]);
 
   const genreOptions = useMemo(() => ["Все жанры", ...Array.from(new Set(games.flatMap(game => game.genre.split(" · ").map(value => value.trim())))).sort((a,b) => a.localeCompare(b, "ru"))], [games]);
-  const vipGames = useMemo(() => [...games.filter(game => game.appId !== 224260 && vipCandidates.some(vip => vip.appId === game.appId)), ...customGames.filter(game => game.appId !== 224260)], [games, customGames]);
-
-  function addCustomVipGame() {
-    const appId = Number(newGameId.trim());
-    const name = newGameName.trim();
-    if (!name || !Number.isSafeInteger(appId) || appId <= 0 || games.some(game => game.appId === appId)) return;
-    const game: Game = { appId, name, kind: newGameKind, genre: newGameGenre.trim() || "Инди", description: "Добавлено пользователем в премиум-подборку.", coop: newGameCoop, featured: true };
-    const next = [...customGames, game];
-    setCustomGames(next);
-    setGames(current => [...current, game]);
-    try { window.localStorage.setItem("freeplay-radar-vip-games", JSON.stringify(next)); } catch { /* storage may be unavailable */ }
-    setNewGameName(""); setNewGameId(""); setNewGameGenre("Экшен"); setNewGameCoop(false); setShowAddGame(false);
-  }
+  const vipGames = useMemo(() => games.filter(game => game.appId !== 224260 && vipCandidates.some(vip => vip.appId === game.appId)), [games]);
 
   const activeGame = games.find(game => game.appId === selected);
 
@@ -334,7 +302,7 @@ export default function App() {
               <div><div className="eyebrow">КОЛЛЕКЦИЯ</div><h2>Открой что-то новое<span>.</span></h2></div>
               <div className="game-count"><strong>{games.length.toString().padStart(3, "0")}</strong><small>ИГР В КАТАЛОГЕ</small><small>{games.filter(game => game.kind === "demo").length} ДЕМО · {games.filter(game => game.kind === "free").length} FREE · {games.filter(game => game.coop).length} CO-OP</small></div>
             </div>
-            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">ПРЕМИУМ ИГРЫ</div><h2>Премиум игры<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span><button className="vip-add-toggle" type="button" onClick={() => setShowAddGame(value => !value)}>＋ ДОБАВИТЬ ИГРУ</button></div></div>{showAddGame ? <form className="vip-add-form" onSubmit={event => { event.preventDefault(); addCustomVipGame(); }}><input required value={newGameName} onChange={event => setNewGameName(event.target.value)} placeholder="Название игры" /><input required type="number" min="1" value={newGameId} onChange={event => setNewGameId(event.target.value)} placeholder="Steam App ID" /><select value={newGameKind} onChange={event => setNewGameKind(event.target.value as "demo" | "free")}><option value="demo">Демо</option><option value="free">Бесплатная игра</option></select><input value={newGameGenre} onChange={event => setNewGameGenre(event.target.value)} placeholder="Жанр, например Симулятор" /><label><input type="checkbox" checked={newGameCoop} onChange={event => setNewGameCoop(event.target.checked)} /> Кооператив</label><button type="submit">СОХРАНИТЬ В ПРЕМИУМ</button></form> : null}<div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="vip-cover" alt={game.name} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
+            {vipOpen ? <section className="vip-panel"><div className="vip-panel-head"><div><div className="eyebrow">ПРЕМИУМ ИГРЫ</div><h2>Премиум игры<span>.</span></h2><p>Только бесплатные игры и демоверсии. Платные и уже добавленные в основной каталог исключены.</p></div><div className="vip-head-actions"><span className="vip-total">{vipGames.length} ИГР</span></div></div><div className="vip-grid">{vipGames.map(game => <button className="vip-game" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="vip-cover" alt={game.name} /><span><b>{game.name}</b><small>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span></button>)}</div></section> : null}
             <nav className="category-tabs" aria-label="Категории игр">
               {(["demo", "coop", "free", "all"] as Filter[]).map(value => <button key={value} className={filter === value ? "category-tab active" : "category-tab"} onClick={() => { setFilter(value); setGenreFilter("Все жанры"); }}>{value === "demo" ? "ДЕМО" : value === "coop" ? "КООП" : value === "free" ? "БЕСПЛАТНЫЕ ИГРЫ" : "ВСЕ ИГРЫ"}<small>{value === "demo" ? games.filter(game => game.kind === "demo").length : value === "coop" ? games.filter(game => game.coop && (game.kind === "free" || game.kind === "demo")).length : value === "free" ? games.filter(game => game.kind === "free").length : games.length}</small></button>)}
             </nav>
