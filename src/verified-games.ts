@@ -6354,7 +6354,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Relax with Charmosaic, a cozy, free-to-play diamond painting game. Match colors, place thousands of tiny diamonds, and watch beautiful pictures come to life. Choose from three difficulty levels and enjoy new free paintings every month.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467680/5e93c00bf11b6d4cde23f651c8af7ae42f42bf8f/header.jpg?t=1795716166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467680/5e93c00bf11b6d4cde23f651c8af7ae42f42bf8f/header.jpg?t=1796134796"
   },
   {
     "appId": 871460,
@@ -7065,7 +7065,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Mountain Home is a 2D adventure about a monk who has forgotten who he is and is forced to journey through cursed lands, interact with forest spirits, battle malevolent demons, help sorrow filled ghosts to ultimately uncover the secret of his past.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441390/8822106960d0562d312eb98b0328ae536a83a7d8/header.jpg?t=1796117743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441390/8822106960d0562d312eb98b0328ae536a83a7d8/header.jpg?t=1796150701"
   },
   {
     "appId": 5511820,
@@ -7128,7 +7128,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Build a five-spell loadout and outplay rival wizards in a free-to-play online arena for up to eight players. Aim your casts, dodge incoming magic, and combine 40+ spells across free-for-all, team battles, and Deathmatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222880/eec2f65d95402cf8e8ff0b24595f43a49cdb6196/header.jpg?t=1794971841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222880/eec2f65d95402cf8e8ff0b24595f43a49cdb6196/header.jpg?t=1796149069"
   },
   {
     "appId": 5520310,
@@ -7155,7 +7155,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build a global airline from a single prop-plane. Your planes fly real routes on a living globe and keep earning while you're away. Grow hubs, unlock new regions, then sell your airline and start a holding company of subsidiaries. A relaxing idle tycoon that lives on your desktop.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518020/9093476e8893b94db4eac049def8bf96e6cc1232/header.jpg?t=1795400782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518020/9093476e8893b94db4eac049def8bf96e6cc1232/header.jpg?t=1796155119"
   },
   {
     "appId": 5532770,
@@ -8109,7 +8109,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Click the Stone is an incremental game about clicking a stone to receive rocks and coins that deliver incredible rewards. Build game-changing upgrade combos, and let your tribespeople join the fun. Improve your skills to become the strongest.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617130/00b4dc87e3fe71c0817f856d4c209d70d12508ea/header.jpg?t=1795490039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617130/00b4dc87e3fe71c0817f856d4c209d70d12508ea/header.jpg?t=1796176742"
   },
   {
     "appId": 5566550,
@@ -12243,15 +12243,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5458150,
-    "name": "Redline Rookie: A 4WD Racing Career Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Round 1 of the full game, free. Swap motors, gears, tires and rollers in the garage, run a practice lap to read the data, then set your car on Rookie Loop against nine rivals over 5 laps. You can’t touch the car once it’s running. Your save carries into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458150/62ed5b7946bef2cf4757c44398792ff2e86de152/header.jpg?t=1795444595",
-    "coop": false
-  },
-  {
     "appId": 5543480,
     "name": "DEEP FORTRESS Demo",
     "kind": "demo",
@@ -12700,5 +12691,275 @@ export const verifiedGames: Game[] = [
     "description": "A cozy cat on your desktop while you goof off. Idle fish, crack chests, dress up—turn your desk corner into a wholesome little nook. Come adopt an adorable kitty. Some antivirus software may falsely flag this game as a virus. If that bothers you, please don't download it. Thank you.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4515550/d7d182a93c80ce65f2fc36f9b6b758330df996fa/header.jpg?t=1790001454"
+  },
+  {
+    "appId": 5664640,
+    "name": "2 birds 1 stone Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664640/e25233d06dcad3c6a134b08b7dcbd0e5e5645cd2/header.jpg?t=1795390962",
+    "coop": false
+  },
+  {
+    "appId": 5619820,
+    "name": "Monster League Baseball Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "In Monster League Baseball, manage a team of creatures and critters by optimizing your layout, upgrading stats, and slugging out to score as many runs as possible. Monster League Baseball puts YOU in control of your own team of nine.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619820/6305bf0fad1789c94550bfbf769780267675c063/header.jpg?t=1795383842",
+    "coop": false
+  },
+  {
+    "appId": 5670200,
+    "name": "Unhallowed Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670200/e751a765aa0600ae9f9aaa5032ceaf0eda06ec4c/header.jpg?t=1795381953",
+    "coop": false
+  },
+  {
+    "appId": 5669150,
+    "name": "Milk Can Clicker Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669150/3ed26eb5f3803c95322b9be5f54c3499b9141140/header.jpg?t=1795381947",
+    "coop": false
+  },
+  {
+    "appId": 5613510,
+    "name": "CODE.BREACH Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "I've been waiting for you. Beyond the high walls of London-1, millions fight to survive in the slums. Only one of them dreams of us. Guide him through a cyberpunk story of mercenary life, dark secrets and ha-- ...Hold on, this connection is unverified. Are you there?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613510/2fb84cd8920e4c3d2a0e47aceff6280f4dbcc4e9/header.jpg?t=1795381403",
+    "coop": false
+  },
+  {
+    "appId": 5604400,
+    "name": "Garment Line Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604400/d78eae90df2ecbf3dfcc562799fbff36a8caa147/header.jpg?t=1795378894",
+    "coop": false
+  },
+  {
+    "appId": 5545010,
+    "name": "Braumeister: Der Brauerei-Tycoon Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "About this demoPlay missions 1 to 3 of the campaign in Beer Baron: The Brewery Tycoon and get to know this turn-based business simulation.The demo is playable in English and German. Free play is not included in this demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545010/beff903fc8177eb625899e284241ce33c7f95734/header.jpg?t=1795375701",
+    "coop": false
+  },
+  {
+    "appId": 5642490,
+    "name": "BuddySkill Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642490/161210b4028645a2c340c67200a95690d8ac84ad/header.jpg?t=1795365524",
+    "coop": false
+  },
+  {
+    "appId": 5437180,
+    "name": "Dominions of War Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437180/73b7c834cbdf30e3b5079a3dc92a7add1e9aa5db/header.jpg?t=1795364868",
+    "coop": false
+  },
+  {
+    "appId": 5558820,
+    "name": "Clash Pandemic: Forest Hell Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558820/173f7771b27e38c87f8648c012fd991737c71a62/header.jpg?t=1795359502",
+    "coop": true
+  },
+  {
+    "appId": 5441050,
+    "name": "Dwarven Digging Machine Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Command dwarves as they build a huge dwarven digging machine. Harvest resources, find powerful artifacts, defend against your foes and conquer the underground in this incremental strategy game.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441050/33c796b35eb48ecd1b19e04eb2f7d5372fd42090/header.jpg?t=1794592206"
+  },
+  {
+    "appId": 5551510,
+    "name": "BallsCommander Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551510/cd02bd652a538e263e817bd788375c68acba4a5b/header.jpg?t=1794591964"
+  },
+  {
+    "appId": 5537420,
+    "name": "Realm Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537420/9e653ed875700874c74b0d2b11fd229d2bcefff2/header.jpg?t=1794590419"
+  },
+  {
+    "appId": 5364800,
+    "name": "Drift Scrappers Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build a crew of space scavengers in this sci-fi roguelite autobattler. Recruit scrappers, gear them up, set your formation, and watch the tactical chaos play out!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364800/24e66153d5c70f4ba151d6410d33f4c2c71e4f46/header.jpg?t=1794589565"
+  },
+  {
+    "appId": 5458970,
+    "name": "Travelling to Woolokii Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Solve cases, investigate mysteries, and explore the Island of Woolok in this chapter-based Point &amp; Click / Visual Novel.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458970/4149ce2af1a2a7827b3cb6a783207dd20d9853ce/header.jpg?t=1794588920"
+  },
+  {
+    "appId": 5548980,
+    "name": "Climbing Gym Manager Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548980/4d9b1eba953537579176e9b4a8704ca2d5a2a481/header.jpg?t=1795339153"
+  },
+  {
+    "appId": 5519370,
+    "name": "Moonkey Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519370/8ddb4900dee336461b7dc6fb88fdfcc2ea5cd937/header.jpg?t=1794588300"
+  },
+  {
+    "appId": 5459600,
+    "name": "Sort The Plushie Store Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Welcome to your new job at the coziest, most chaotic plushie store! Sort 400 out of 4000 adorable plushies, unlock quirky vending-machine buffs, and sort alt-universe variants in this satisfying, physics-based organization game.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459600/de58127732ebfb840ad5ad08bdad3f2241e75b57/header.jpg?t=1794587436"
+  },
+  {
+    "appId": 5378340,
+    "name": "Fruit Auto Fighters Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "In this auto battler, every fruit on your team is slowly rotting. Draft a squad, arm them with weapons, and compost the spoiled ones into fertilizer for whoever's left. Then send them out to fight teams built by real players.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378340/0f8ff8bf14bcb9ae0d2350b7085d10f224993dd4/header.jpg?t=1795153983"
+  },
+  {
+    "appId": 4761150,
+    "name": "Stem The Tide Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Try the free demo of Stem The Tide, a hybrid auto-battler and roguelite. Build your camp, recruit and merge units, combine Peasants, Order, Chaos and Technology into powerful synergies, and hold the last bastion against procedurally generated waves of the Swarm!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761150/1f553161d28c21cb52a92349b4106e5078123967/header.jpg?t=1794586253"
+  },
+  {
+    "appId": 5059040,
+    "name": "Game Arena X",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A skill-based competitive gaming platform where players battle in FPS, racing, and multiplayer challenges. Compete online, climb the rankings, improve your skills, and prove you're among the best in Game Arena X.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059040/42c36af904ef7bf4fc3bffc4f025c5dd0ead274e/header.jpg?t=1788448166"
+  },
+  {
+    "appId": 5077080,
+    "name": "Mall Tidy Up Frenemies",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Chaos in, order out. Sort a mall's worth of misplaced products back onto the shelves they belong on, using each item's packaging as the clue. Unlock perks, climb the standings against your friends, and restore the whole mall in online co-op for up to eight, AI players included.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077080/3947d54412a121cecd4a397c8dd9b1509c2ad7a3/header.jpg?t=1796027650"
+  },
+  {
+    "appId": 3592420,
+    "name": "Knight Musume",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Wield unstable dimensional powers from a mysterious magenta traveler! Visit random times and places in Knight Musume worlds, collect their items, and uncover their stories.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3592420/61f258b38197a2f12b3fb06044c8ee44aaf303f3/header.jpg?t=1788401070"
+  },
+  {
+    "appId": 5069920,
+    "name": "Asteroids Arena Online",
+    "kind": "free",
+    "genre": "Action",
+    "description": "-Fight others in PvP with movement and physics of a classic. -Survive SOLO or COOP in waves mode. -Use different weapons and powerups to survive. -Get to top of leaderboards",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069920/d5001bd78ba49809ba8e97fbb9e8e3b3fc7502d0/header.jpg?t=1788393217"
+  },
+  {
+    "appId": 2883120,
+    "name": "League of Rings",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Descend the dungeon to collect the 4 rings and defeat the mighty dragon. Supports 1-4 players.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883120/104487f5c3928003b00b2e415d7b7504079d9aa4/header.jpg?t=1788373818"
+  },
+  {
+    "appId": 4560080,
+    "name": "Grimoire Garden: A Taskbar Tale",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Grow a magical garden right above your taskbar! Join your apprentice Pip and sparrow Jack Jr. to plant enchanted crops, fight thieving goblins with your typing skills, and earn gold for powerful magic upgrades. Turn your desktop into a peaceful retreat while you work, study, or surf!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560080/5075dac2bf631585e55c5b65c714b421b24dc77e/header.jpg?t=1793222187"
+  },
+  {
+    "appId": 3653420,
+    "name": "Storytime Cats - Meows and Mistletoes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Storytime Cats – Meows and Mistletoes invites you into a heartwarming Christmas adventure. Explore cozy, hand-drawn holiday scenes filled with festive cheer as you search for hidden cats tucked away in the magic of the season!",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3653420/1b68e2e815f30c1b2b776467bad4f2e6317af54a/header.jpg?t=1788372211"
+  },
+  {
+    "appId": 4900170,
+    "name": "Depths' Tale",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Depths’ Tale is a short first-person cosmic horror experience about a lone fisherman working the night shift. Far from shore, only the waves keep you company... for now.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900170/355908f6a7f22053fa305f5df596936d12a8285d/header.jpg?t=1793109264"
+  },
+  {
+    "appId": 5009270,
+    "name": "Daily Botanica",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Daily Botanica is a relaxing desktop idler about raising mysterious plants. Pet and water each seedling, discover what makes it flourish, and arrange a living collection around your screen - even while you work, study, or step away.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009270/51c6a6b996652561628c8b9a2022694f0c9ede8e/header.jpg?t=1790015606"
+  },
+  {
+    "appId": 5043410,
+    "name": "Snop",
+    "kind": "free",
+    "genre": "Action",
+    "description": "SNOP is a brutally unforgiving physics-based snowboarding challenge inspired by games like QWOP, where every movement matters and every mistake can send you crashing down the mountain.",
+    "coop": false,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043410/d8e87fd5b69431d7bcef9985e9d986c32d0fb133/header.jpg?t=1788367689"
   }
 ];
