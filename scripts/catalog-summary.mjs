@@ -22,7 +22,8 @@ const lines = [
   "|---|---:|---:|",
   `| Demo games | ${counts.demos} | 1,000 |`,
   `| Free games | ${counts.free} | 1,000 |`,
-  `| Co-op games | ${counts.coop} | 1,000 |`,
+  `| Co-op games | ${counts.coop} | 1,000+ |`,
+  `| Unique games total | ${games.length} | 3,000 |`,
   "",
   `Validated ${games.length} unique Steam app IDs.`,
   ""
