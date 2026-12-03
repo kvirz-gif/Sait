@@ -789,10 +789,10 @@ export const verifiedGames: Game[] = [
     "appId": 961200,
     "name": "Predecessor",
     "kind": "free",
-    "genre": "MOBA · Командный экшен",
-    "description": "Командные сражения на арене.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/3b33db4543cae4bd3edf720b3a3a5cab3808eea8/header.jpg?t=1793810136"
+    "genre": "Action",
+    "description": "The tactical depth and iconic heroes of a hardcore MOBA meets the explosive verticality of a 5v5 3D shooter.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/3b33db4543cae4bd3edf720b3a3a5cab3808eea8/header.jpg?t=1793810136",
+    "coop": true
   },
   {
     "appId": 1419170,
@@ -1646,7 +1646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The epic story of evolution, technology, humanity, and dinosaurs is yours to tap.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977400/18df06775ff7263f490958666e07d99240799cce/header.jpg?t=1794435777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977400/18df06775ff7263f490958666e07d99240799cce/header.jpg?t=1794435777",
+    "coop": false
   },
   {
     "appId": 766570,
@@ -1698,8 +1699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grand Chase is a free side-scrolling online action RPG with anime inspired graphics. Enjoy exciting adventures in dungeons and PvP with unique characters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985810/2a5619ea67ae5e6e109a270bc6f174f32bd1cf94/header.jpg?t=1795582376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985810/2a5619ea67ae5e6e109a270bc6f174f32bd1cf94/header.jpg?t=1795582376",
+    "coop": true
   },
   {
     "appId": 1343400,
@@ -1953,7 +1954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013320/e5b373eafa5875f0baf153c7253e7c25bbb3007c/header.jpg?t=1795519177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013320/e5b373eafa5875f0baf153c7253e7c25bbb3007c/header.jpg?t=1796294658",
+    "coop": false
   },
   {
     "appId": 2333480,
@@ -2701,7 +2703,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing coloring by numbers game. Enjoy completing a variety of images with differing themes, complexity, and sizes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897330/185aa1c7d212b69d3f23a0ed215904c6d68867f0/header_alt_assets_3.jpg?t=1796211124"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897330/185aa1c7d212b69d3f23a0ed215904c6d68867f0/header_alt_assets_3.jpg?t=1796211124",
+    "coop": false
   },
   {
     "appId": 251670,
@@ -3771,8 +3774,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Quaver is a community-driven and open-source competitive rhythm game with two game modes and online leaderboards. Create your own maps, or challenge the world in online multiplayer matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/980610/header.jpg?t=1728170196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/980610/header.jpg?t=1728170196",
+    "coop": true
   },
   {
     "appId": 4957110,
@@ -4207,7 +4210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "RPG/Idle hybrid about becoming the most powerful wizard there is. Pick a class, get a pet, configure and improve your character in a myriad ways!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992070/30f786a4fcf49452e8c45bcc92f664604f37fe8f/header_alt_assets_0.jpg?t=1789472448"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992070/30f786a4fcf49452e8c45bcc92f664604f37fe8f/header_alt_assets_0.jpg?t=1789472448",
+    "coop": false
   },
   {
     "appId": 1138190,
@@ -4278,8 +4282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Free chips!Including Texas Hold'em, Slots, Blackjack, Teen Patti, Omaha, Baccarat, Roulette, Mahjong, Landlord and more poker games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994910/9703c9c5da5d9c91076d412388f6d0ec8be5efeb/header.jpg?t=1793670545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994910/9703c9c5da5d9c91076d412388f6d0ec8be5efeb/header.jpg?t=1793670545",
+    "coop": true
   },
   {
     "appId": 1278060,
@@ -4358,8 +4362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pool 2D is a free pool game including 8-ball,9-ball,15-ball,3-ball,rotation and blackjack. The graphics are spectacular and the physics are realistic and accurate. Whether you play against the computer or against real players from all over the world online, the action is smooth and fast paced!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/891040/header.jpg?t=1794369884"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/891040/header.jpg?t=1794369884",
+    "coop": true
   },
   {
     "appId": 4789870,
@@ -9419,7 +9423,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "A 10,000-ton dam to drain. One paper cup to start. Play with up to 4 players, sell water, buy pumps, build a filtering and bottling plant, and find out what lies at the bottom. An incremental game about one extremely bad plan.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561170/0501a96eb018c83e618f6ae4abe950384277eb41/header.jpg?t=1795766800",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561170/0501a96eb018c83e618f6ae4abe950384277eb41/header.jpg?t=1796289614",
     "coop": true
   },
   {
@@ -20597,8 +20601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A game that combines real-time strategy, card collection and role-playing. It's based on Greek mythology. You can play as heroes who can manipulate the power of Rune, summon the army and cast magic to defeat enemies, challenge or defend the authority of the Gods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982380/header.jpg?t=1783345880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982380/header.jpg?t=1783345880",
+    "coop": false
   },
   {
     "appId": 4838390,
@@ -27457,5 +27461,95 @@ export const verifiedGames: Game[] = [
     "description": "Get your first taste of running a bakery in space in this free introduction to Cosmic Crumbs: Bakery Simulator. Bake sweet treats, serve coffee, put your robot helper to work, and adopt a cat — solo or with friends in online co-op for up to 4 players.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485410/908a2958bb4209ba2398a53d73335c4d19ce8d7f/header.jpg?t=1795041934"
+  },
+  {
+    "appId": 5602160,
+    "name": "Tidles Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602160/0589bb1cfca35b6f448f38b411edef2d44d60d0a/header.jpg?t=1794936136",
+    "coop": false
+  },
+  {
+    "appId": 5329490,
+    "name": "Idle Misadventures Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Recruit a party of classic RPG heroes and send them adventuring for levels and loot. Conquer the realm, then retire your heroes to unlock meta bonuses that make the next generation even stronger. Play actively to speed your progress, or idle your way to victory!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329490/8a10242a2eb149a4001db8cde0aaa5650e21c162/header.jpg?t=1796125478",
+    "coop": false
+  },
+  {
+    "appId": 5573990,
+    "name": "Chain Detonator Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Two mines. One lure. A room full of robots. Try the free solo demo of Chain Detonator: prepare your trap, trigger an explosive chain reaction and escape your own blast. Includes the first campaign level, reusable lure and game options.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573990/4f393b22b3da5546a02a1dee0a4cd6054b4be745/header.jpg?t=1795462337",
+    "coop": false
+  },
+  {
+    "appId": 5619710,
+    "name": "Gorse Roll Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619710/3dcb79e406b504bf59f3ce63d3905d55e0255ff9/header.jpg?t=1794934774",
+    "coop": false
+  },
+  {
+    "appId": 5491930,
+    "name": "Survivor Rat vs Zombies Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491930/b590c4aa224737680e0aa9471d1dbc41bfaa66ef/header.jpg?t=1794934668",
+    "coop": false
+  },
+  {
+    "appId": 5495570,
+    "name": "Curatio Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A laid-back puzzle game about discovering and combining pieces of jumbled up paintings. A cross between a jigsaw, a memory game and a leisurely stroll through a peaceful art gallery.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495570/29f7eaf850abff1e056c6ea651c93c81c32f59c5/header.jpg?t=1794934618",
+    "coop": false
+  },
+  {
+    "appId": 2584770,
+    "name": "Dragon Acres Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Create a thriving farm and raise adorable dragons in this casual Farming RPG! Explore a breathtaking new world as you uncover the truth about your dragon’s mysterious powers. Form bonds with your dragons and they will help you on the farm!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584770/942853651011bf605456e796a3fadb187d420c59/header.jpg?t=1795158369",
+    "coop": false
+  },
+  {
+    "appId": 4703980,
+    "name": "Watchievements Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Welcome, human. Meet the button, your new best friend. Feel free to interact with it however you like. We'll be watching closely. After all... it's not like you have anything better to do, right?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703980/9af6fbcb70275fb102bb32649eadb13caa3fdc3b/header.jpg?t=1794928631",
+    "coop": false
+  },
+  {
+    "appId": 5524930,
+    "name": "Heal Me Faster Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524930/cb547016971fff868cde3491daaa4faf9c044b02/header.jpg?t=1795216158",
+    "coop": false
+  },
+  {
+    "appId": 5483620,
+    "name": "Do Not Access: Creepypasta Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "About this demoA first-person Korean school horror game inspired by Napolitan-style rule stories. Read posts and comments on a strange school website, uncover the rules, and use them to survive.This v0.0.6 demo includes the prologue and the first-period listening exam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483620/2c7e4271251b3a970411be0f4addca34a25a8703/header.jpg?t=1794928275",
+    "coop": false
   }
 ];
