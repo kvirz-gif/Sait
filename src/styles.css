@@ -236,3 +236,16 @@ footer{border-color:#34443c}
 .ai-empty{color:#aebeb8}
 @media(max-width:760px){.ai-game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-intro{flex-wrap:wrap}.ai-toggle{margin-left:71px}}
 @media(max-width:520px){.ai-recommend{padding:17px 14px}.ai-controls{grid-template-columns:1fr}.ai-game-grid{grid-template-columns:1fr}.ai-game-cover{flex-basis:92px;width:92px;height:64px}.ai-toggle{margin-left:0;width:100%}.ai-icon{flex-basis:46px;height:46px}}
+
+
+/* Quiet continuous snowfall: small, slow flakes stay behind the content. */
+.snowfall{position:fixed!important;inset:0!important;z-index:0!important;overflow:hidden!important;pointer-events:none!important;opacity:1!important;background:none!important}
+.snowfall:after{content:none!important}
+.snowflake{position:absolute!important;top:-32px!important;display:block!important;width:14px!important;height:14px!important;border-radius:0!important;background:none!important;box-shadow:none!important;opacity:.2!important;animation-name:snowflake-soft-fall!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important;will-change:transform!important}
+.snowflake:nth-child(3n){opacity:.13!important}
+.snowflake:nth-child(4n){opacity:.17!important}
+.snowflake:nth-child(5n){opacity:.1!important}
+.snowflake svg{display:block!important;width:100%!important;height:100%!important;filter:none!important}
+.snowflake svg path{stroke:#eaf5f2!important;stroke-width:5!important}
+@keyframes snowflake-soft-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg)}50%{transform:translate3d(18px,52vh,0) rotate(160deg)}100%{transform:translate3d(-12px,110vh,0) rotate(320deg)}}
+@media(prefers-reduced-motion:reduce){.snowfall{display:none!important}}
