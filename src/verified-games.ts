@@ -726,10 +726,10 @@ export const verifiedGames: Game[] = [
     "appId": 799960,
     "name": "Wizard101",
     "kind": "free",
-    "genre": "MMORPG · Кооператив",
-    "description": "Магическое приключение с пошаговыми боями.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799960/header.jpg?t=1778853004"
+    "genre": "Adventure",
+    "description": "Unleash your inner magic and prepare to unravel the mysteries surrounding a death professor gone rogue. Darkness threatens to engulf the Spiral as you master powerful spells, explore over 22 whimsical worlds, and team-up with friends in this nostalgic wizard turn-based deckbuilding MMORPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799960/header.jpg?t=1778853004",
+    "coop": true
   },
   {
     "appId": 1476970,
@@ -987,10 +987,10 @@ export const verifiedGames: Game[] = [
     "appId": 843380,
     "name": "Super Animal Royale",
     "kind": "free",
-    "genre": "Королевская битва",
-    "description": "Сражайтесь в мультяшной королевской битве.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/17701fe1f209bcbb2489a46b167998bb4253a59e/header_alt_assets_23.jpg?t=1793221475"
+    "genre": "Action",
+    "description": "Welcome to the coziest way to kill your friends. Super Animal Royale is a 64-player, top-down 2D battle royale where adorably murderous animals fight tooth, claw, and machine gun. Then, relax in Super Animal World with fishing, hamsterball races, and story quests before the next fight to the death.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/17701fe1f209bcbb2489a46b167998bb4253a59e/header_alt_assets_23.jpg?t=1793221475",
+    "coop": true
   },
   {
     "appId": 489520,
@@ -1014,10 +1014,10 @@ export const verifiedGames: Game[] = [
     "appId": 823130,
     "name": "Totally Accurate Battlegrounds",
     "kind": "free",
-    "genre": "Королевская битва",
-    "description": "Необычная физическая королевская битва.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/823130/header.jpg?t=1736758204"
+    "genre": "Action",
+    "description": "Grab your balloon crossbow and trusty inflatable hammer, because things are about to get wobbly! Be the last weirdo standing in the world-leading physics-based Battle Royale game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/823130/header.jpg?t=1736758204",
+    "coop": true
   },
   {
     "appId": 4867020,
@@ -1302,10 +1302,10 @@ export const verifiedGames: Game[] = [
     "appId": 872200,
     "name": "Rogue Company",
     "kind": "free",
-    "genre": "Тактический шутер",
-    "description": "Участвуйте в командных тактических матчах.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872200/header.jpg?t=1702321005"
+    "genre": "Action",
+    "description": "Join 20+ million players in Rogue Company, the ultimate third-person tactical action shooter! Become an agent of Rogue Company and wield powerful weapons, high-tech gadgets, and game-changing abilities. Accept the mission and jump into a variety of 4v4 and 6v6 game modes. Play FREE today!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872200/header.jpg?t=1702321005",
+    "coop": true
   },
   {
     "appId": 265630,
@@ -1724,8 +1724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Conqueror's Blade gives you a chance to be a true warlord. Commanding medieval troops in epic 15 vs. 15 siege battles, conquering cities with allies in the open world or fighting against players from all over the world – it's you who make the choice.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/835570/78da23288e974e833dcd913bd9e6a4fdd9e17a3c/header.jpg?t=1789982309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/835570/78da23288e974e833dcd913bd9e6a4fdd9e17a3c/header.jpg?t=1789982309",
+    "coop": true
   },
   {
     "appId": 1240440,
@@ -2549,8 +2549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "PokerStars presents Vegas Infinite, a world of entertainment with no limits. Leap into VR or PC with no headset required! Take on the house at blackjack and roulette. Light up the dice at craps. Play dazzling slots and challenge real players at authentic poker. Your seat is open.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/886250/138611d5a12b0c64c4b5799ed32f67537be82083/header.jpg?t=1794840053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/886250/138611d5a12b0c64c4b5799ed32f67537be82083/header.jpg?t=1794840053",
+    "coop": true
   },
   {
     "appId": 3664010,
@@ -2567,7 +2567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the ultimate FNAF mashup, featuring 50 selectable characters and custom difficulties!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871720/header.jpg?t=1568143255"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871720/header.jpg?t=1568143255",
+    "coop": false
   },
   {
     "appId": 2776900,
@@ -4127,8 +4128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Save lives – be a hero! Join forces against the chaos in the newest title of the award-winning EMERGENCY series. Take up your shift as incident commander and coordinate with other players to fight fires, arrest gangsters and rescue injured civilians. Your city needs you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850170/header.jpg?t=1776168432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850170/header.jpg?t=1776168432",
+    "coop": true
   },
   {
     "appId": 636040,
@@ -4339,8 +4340,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "HD Poker - The High Def Poker experience! Crush the competition with the newest FREE poker game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797430/header.jpg?t=1656439525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797430/header.jpg?t=1656439525",
+    "coop": true
   },
   {
     "appId": 1179680,
@@ -6367,8 +6368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up with up to three friends in a free-to-play action RPG. Build your hero from 720 skills, find rare gear, socket gems into your gear, and fight through 840 kinds of monsters and 14 colossal bosses on ever-harder world difficulties.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871460/5193eb7de2b8e0e26f45022522af00be8acd3c4e/header.jpg?t=1795715517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871460/5193eb7de2b8e0e26f45022522af00be8acd3c4e/header.jpg?t=1795715517",
+    "coop": true
   },
   {
     "appId": 4054580,
@@ -22562,15 +22563,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5438110/a04948ce2fa1a19d963ec83762a8d13896c6f666/header.jpg?t=1793290870"
   },
   {
-    "appId": 5400410,
-    "name": "Seashell Hoarder Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Seashell Hoarder's cozy first-person collecting and sorting loop. Gather shells on the beach, carry them to the workshop, and place 500 shells on the correct shelves before the demo ends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400410/52217a1fc4cfb5cddac27e14677f0d7b4252a2a1/header.jpg?t=1793289778"
-  },
-  {
     "appId": 5244250,
     "name": "Northern Saga Demo",
     "kind": "demo",
@@ -27249,5 +27241,221 @@ export const verifiedGames: Game[] = [
     "description": "A cozy idle MMO where tiny creatures called Xu share your days. Gather, craft and wander a painted world that keeps turning while you're away, then gather with the whole realm for boss visits, festivals and guild feasts.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033020/dad5090d59b691788ca10635cf104311331eaf18/header.jpg?t=1795062603"
+  },
+  {
+    "appId": 5220360,
+    "name": "HemoSim",
+    "kind": "free",
+    "genre": "Action",
+    "description": "HemoSim is a hemodynamic simulation game: you take the controls of a patient in shock and have to keep them alive. Three conditions, drugs that act instantly, a classic monitor or a cockpit of analog gauges. Real physiology, bent freely to make it playable.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220360/7fd9c88cc37089bdf04445dc022f0ea18f8313a6/header.jpg?t=1790264348",
+    "coop": false
+  },
+  {
+    "appId": 5147020,
+    "name": "Sanidade Zero",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Sanidade Zero is an online cooperative cross-platform horror game where you and other survivors must explore an abandoned hospital marked by secret experiments.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147020/585727205f53846db19cc1ac87fb5103ac858fb0/header.jpg?t=1792834178",
+    "coop": true
+  },
+  {
+    "appId": 5183080,
+    "name": "Blitz Jong",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Same tiles. New way to play. Riichi mahjong with the turns taken out: everyone draws and discards at once, and every discard is up for grabs. Free to play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183080/49db4d0412c2f38f6ba8ce2b9c3bfabdeaa2e816/header.jpg?t=1790130839",
+    "coop": true
+  },
+  {
+    "appId": 4883240,
+    "name": "Fuel Up",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Juggle emergency drone calibrations against the clock as you assemble technology to save planets on the brink of collapse. Make choices based on real-world science as a Planetary Engineer at the Habitable Planet Coalition. Remember, a Habitable Planet is a HAPPY Planet.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883240/862f24a04975096830f2d3481322a7c286bde3fd/header.jpg?t=1790109708",
+    "coop": false
+  },
+  {
+    "appId": 4574760,
+    "name": "Overdrive Reloaded",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Drop into a stunning reimagining of Overdrive, built from the ground up with relentless PvE combat, action-packed Arena modes, an open world Survival experience, and all-new skill tree and roguelike progression systems. Prepare for Overdrive, you are cleared for deployment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574760/a071b351bfcae2aad2e7094d73e663c917632968/header.jpg?t=1790687059",
+    "coop": false
+  },
+  {
+    "appId": 1133700,
+    "name": "Curve Fever Pro",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Curve Fever is a high-energy multiplayer snake-like game with powers, easy to learn and hard to master. Steer your ship, avoid deadly trails, steal points, and outplay up to 9 opponents in fast-paced online arenas. Climb the ranked ladder, level up, and unlock new powers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133700/8f0baa293ea1420dbcc2d12ce71b757d8ba8ac33/header.jpg?t=1791567224",
+    "coop": true
+  },
+  {
+    "appId": 4967790,
+    "name": "Catson Files: Wizard Town",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "All one hundred cats of Wizard Town are gone. The mayor promises a reward, the Academy asks that no questions be asked. Good advice. I need someone with a free evening and a good pair of eyes. — the Client",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967790/9e4fc549dd11a1e12364312539224ed2294feae6/header.jpg?t=1790062967",
+    "coop": false
+  },
+  {
+    "appId": 5142990,
+    "name": "Laryen",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Take back a world overrun by machines, room by room. Laryen 2.0 is a free-to-play action RPG: pick Breaker, Seeker or Conduit, clear Incursion runs with up to 4 friends, keep the gear you find and duel in the Arena. Built for desktop: WASD, mouse and keys.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142990/03f66d215dd8d831f0511cb32f4adb9539b5bfd6/header.jpg?t=1796281547",
+    "coop": true
+  },
+  {
+    "appId": 4270850,
+    "name": "SCREENSIDE FISHER",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sit back and relax with a desktop fishing game that stays in the corner of your screen. Catch fish, cook recipes, upgrade your gear, and complete your collection guide. Customize your character’s look and even design your very own custom fish to catch!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4270850/358aea01c2ddd7c9d3e6c3e2778572ff2a04723c/header.jpg?t=1790482562",
+    "coop": false
+  },
+  {
+    "appId": 5109380,
+    "name": "A Decent Farewell",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A Decent Farewell is a short narrative VR experience that blends psychological horror with an emotional story about memory, loss, and saying goodbye. Explore an unsettling environment, interact with objects, and uncover the meaning behind a deeply personal farewell.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109380/18845e8f365c923845a579586150025af5a2b30e/header.jpg?t=1790038177",
+    "coop": false
+  },
+  {
+    "appId": 4398690,
+    "name": "MoSimulator",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "MoSimulator is a robotics simulation game with an arcade feel that lets players mod in their own robots. Experience the excitement of competitive student robotics in a fun, accessible format where you can bring your own robot designs to life and compete in simulated matches.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398690/31cde74ba653e0b4d606e3abb95f3202b5a933a3/header.jpg?t=1795057587"
+  },
+  {
+    "appId": 5593970,
+    "name": "I Can't See You Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593970/0ff933340eb9c3ef198b8d85913b443a35d4ea33/header.jpg?t=1795049233"
+  },
+  {
+    "appId": 5518270,
+    "name": "Slipstreak Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518270/f63bfee9bfad058b84f6d83c0430ddf4aa02f85a/header.jpg?t=1795043676"
+  },
+  {
+    "appId": 5578880,
+    "name": "BokoBoko Strike Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578880/44cadfb9d4c204f6344351c66111940cfcfe8be4/header.jpg?t=1795351094"
+  },
+  {
+    "appId": 5581490,
+    "name": "RABIDZ Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "RABIDZ Demo is an open-world zombie survival experience where you scavenge for supplies, battle the infected, and explore a dangerous post-apocalyptic world. Survive, loot, and fight your way through the outbreak.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581490/6769b54c7c6f7376fe2311f36bf766e0d9eb267d/header.jpg?t=1795042010"
+  },
+  {
+    "appId": 5613160,
+    "name": "War History: Napoleon in Spain Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Command your armies in Napoleonic Spain. Plan your movements on the campaign map and fight real-time tactical battles. Coordinate infantry, cavalry and artillery, use the terrain to your advantage and commit your reserves to turn the tide of battle.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613160/21a1da01842544ba425e691b615fe62f987ed91c/header.jpg?t=1795038898"
+  },
+  {
+    "appId": 4987460,
+    "name": "L'Eternel Retour, Death Gamble Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The opening of a bullet heaven roguelite, free. Play the first two levels of the retreat — dodge a surging horde, draft a build, and unlock archetypes and permanent perks as you push north. Solo or online co-op. Wishlist the full game to keep going.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987460/5df1271ab9b4d992420a8ddc28228dd035fd0486/header.jpg?t=1796244883"
+  },
+  {
+    "appId": 5532190,
+    "name": "Oustwit",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A tactical 1v1 board duel on a 6×6 grid where every piece you place shoves its neighbours. Line up three or deploy all eight to win. Quick online matches against players on PC and mobile, or play the AI offline. Outwit. Oust. Win.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532190/0e9e58d1afcea694040f39e3b98a7ab2cdc78781/header.jpg?t=1795036591"
+  },
+  {
+    "appId": 5322700,
+    "name": "Eclipse Conquest",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Eclipse Conquest is a 3D fantasy trading card game. Build your deck, open boosters and face other players in tactical turn-based duels, or sharpen your strategy against the AI on richly detailed battlefields.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322700/2f7677f6f8e0dfd04876295b58b0eaaa5083fa89/header.jpg?t=1795037716"
+  },
+  {
+    "appId": 5569450,
+    "name": "Cozy Campfire Club Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Grab your friends and set up a cozy campfire. Chat and make friends as you relax by the campfire, customize your campsite, forage in the forest, fish in the river, catch bugs, and cook up different foods in this cute multiplayer hangout game.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569450/dd95fa03a268b272922757d4c814c3a42b570c04/header.jpg?t=1796064815"
+  },
+  {
+    "appId": 5608790,
+    "name": "Saucer Rumble Showdown Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608790/7006edaf4bea566431fd6bd2c7863e4d694c32ec/header.jpg?t=1795012809"
+  },
+  {
+    "appId": 5303830,
+    "name": "Petrol Empire",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An idle tycoon about the fuel trade. Set your price per litre against the pump down the road, buy out his chain when you win, and work back up the supply chain until you own the refinery and the oil field. Seventy markets, each with its own map. Your stations keep running while you are away.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303830/eb5c2d0e5aa06cdd120fc720c5a0c2f09955c5fc/header.jpg?t=1795012538"
+  },
+  {
+    "appId": 5629160,
+    "name": "The Song Must Go On Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629160/8dfa36db3da1d0010aa21c466da3b8627331272d/header.jpg?t=1795011304"
+  },
+  {
+    "appId": 5485410,
+    "name": "Cosmic Crumbs: Bakery Simulator - First Bite",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Get your first taste of running a bakery in space in this free introduction to Cosmic Crumbs: Bakery Simulator. Bake sweet treats, serve coffee, put your robot helper to work, and adopt a cat — solo or with friends in online co-op for up to 4 players.",
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485410/908a2958bb4209ba2398a53d73335c4d19ce8d7f/header.jpg?t=1795041934"
   }
 ];
