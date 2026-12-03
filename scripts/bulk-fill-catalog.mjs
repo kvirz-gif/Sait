@@ -9,10 +9,10 @@ const match = source.match(/export const verifiedGames: Game\[\] = ([\s\S]*);\s*
 if (!match) throw new Error("Cannot parse verified catalogue");
 const games = JSON.parse(match[1]);
 const byId = new Map(games.map(game => [game.appId, game]));
-const TARGETS = { demo: 1500, free: 1500, coop: 1000 };
-const PER_CATEGORY = 200;
-const MAX_SCAN = { demo: 200, free: 200, coop: 400 };
-const TARGET_UNIQUE = 3000;
+const TARGETS = { demo: 10000, free: 13099, coop: 5000 };
+const PER_CATEGORY = 400;
+const MAX_SCAN = { demo: 500, free: 500, coop: 700 };
+const TARGET_UNIQUE = 23099;
 const PAGE_SIZE = 100;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
