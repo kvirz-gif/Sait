@@ -220,12 +220,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 1172470,
-    "name": "Apex Legends",
+    "name": "Apex Legends™",
     "kind": "free",
-    "genre": "Королевская битва",
-    "description": "Командная королевская битва с уникальными легендами.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367"
+    "genre": "Action",
+    "description": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+    "coop": true
   },
   {
     "appId": 230410,
@@ -1876,8 +1876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Take over the world in RISK: Global Domination, the iconic strategy board game with 100+ original and classic maps and millions of players",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/header.jpg?t=1792714455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128810/header.jpg?t=1792714455",
+    "coop": true
   },
   {
     "appId": 2225070,
@@ -2414,7 +2414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "NGU Idle is a Free To Play Idle game that's full of weird humor, tons of upgrades and hundreds of hours of content! Try out NGU Idle today and experience the joy of Numbers Going Up!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147690/header.jpg?t=1698784381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147690/header.jpg?t=1698784381",
+    "coop": false
   },
   {
     "appId": 2569510,
@@ -4036,8 +4037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Expand a small kingdom to a mighty Dominion! Play the Spiel des Jahres winning boardgame beloved by millions around the world. Discover the game that defined a genre, Dominion was first to popularize deck-building and remains a staple of tabletop. This is the officially licensed implementation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131620/header.jpg?t=1738861920"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131620/header.jpg?t=1738861920",
+    "coop": true
   },
   {
     "appId": 3918850,
@@ -4097,8 +4098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slapshot: Rebound is a physics-based multiplayer game where you play an arcade style match of hockey. No shoot button, no puck glue, no RNG. It’s up to you and your team to take control of the puck, pass, shoot, outplay your opponents. Play with your friends or team up with other Slapshot players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173370/header.jpg?t=1744997858"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173370/header.jpg?t=1744997858",
+    "coop": true
   },
   {
     "appId": 551170,
@@ -4220,8 +4221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play real-time Texas Hold’em Poker with real players from around the world. No bots, no house players, no dealing manipulation — just fair poker with cash games, tournaments, rankings, and rewards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138190/header.jpg?t=1779860883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138190/header.jpg?t=1779860883",
+    "coop": true
   },
   {
     "appId": 444640,
@@ -4872,7 +4873,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A twenty-dollar bill, four summers, fifteen years, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable visual novel where you grow from childhood to adulthood with the lonely boy next door.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129190/header.jpg?t=1795821376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129190/header.jpg?t=1795821376",
+    "coop": false
   },
   {
     "appId": 1148350,
@@ -4880,7 +4882,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "The Powder Toy is a classic physics sandbox game, which simulates air pressure and velocity, heat, gravity and a countless number of interactions between different substances",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/header.jpg?t=1718645975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/header.jpg?t=1718645975",
+    "coop": false
   },
   {
     "appId": 2289450,
@@ -4905,8 +4908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1793132119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1793132119",
+    "coop": true
   },
   {
     "appId": 1549250,
@@ -11009,7 +11012,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fallgate is a dynamic multiplayer arena FPS inspired by classic arena shooters, featuring advanced movement, projectile-based weapons, wallbangs and competitive PvP combat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1794254872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1796250556"
   },
   {
     "appId": 5230000,
@@ -13055,15 +13058,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556870/919163d934c1a2ec61574063710084998bbe3595/header.jpg?t=1794546925"
   },
   {
-    "appId": 5412530,
-    "name": "Les Arches du Crépuscule Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412530/d8581b14f85d4d3400810f8d2794eaa2f6e8c602/header.jpg?t=1794546656"
-  },
-  {
     "appId": 5553280,
     "name": "Last Bastion Demo",
     "kind": "demo",
@@ -14846,15 +14840,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531720/5c5a2df74944331731a930706e0c6250565ef190/header.jpg?t=1794058047"
   },
   {
-    "appId": 5416360,
-    "name": "Dicellion Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Dicellion: three minutes on the clock to set your best score. Dicellion is the kind of game you can learn in a minute, take a weekend to master and are still chasing one more chain long after you meant to stop.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416360/f626dcc5da5a6950a857c71db5518ca35e872b5a/header.jpg?t=1794052369"
-  },
-  {
     "appId": 5483910,
     "name": "Snake rush Demo",
     "kind": "demo",
@@ -16358,15 +16343,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869690/8ba1eb9ee1b5c7c3e1f128b6ac04b8c161d0dd11/header.jpg?t=1796031111"
   },
   {
-    "appId": 5414800,
-    "name": "JANOLITH Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414800/543a3084ba121e922d75cf0bb0cfa3c1b07bc824/header.jpg?t=1795067656",
-    "coop": false
-  },
-  {
     "appId": 5599410,
     "name": "World Of Arena Demo",
     "kind": "demo",
@@ -17355,15 +17331,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475740/999d89051c1201d53a69af3bd54d7f3314d626ba/header.jpg?t=1793686905"
-  },
-  {
-    "appId": 5411820,
-    "name": "Art Fraud Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Four to eight pub animals share one canvas and one secret word — all except the Art Fraud, who has no idea what everyone is drawing. One stroke each, then 90 seconds of voice chat to find the liar. Point, vote, unmask. The loser gets tomatoes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411820/84c4161d505fa825abb5815e959c598a5d743b66/header.jpg?t=1793685649"
   },
   {
     "appId": 5435680,
@@ -22496,15 +22463,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456400/a055a39aeabfede1bef2c618194b8e6b04947322/header.jpg?t=1793291923"
   },
   {
-    "appId": 5413580,
-    "name": "The Knight of Turn Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A turn-based tactical puzzle with the soul of a board game. Plan every move, master swords, shields, arrows, and magic, escape the dungeons, and free the Kingdom of Abalgrade from the invading Druuls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413580/452352b6a1ad07a816d28b7f94ea6c224342ec29/header.jpg?t=1793291787"
-  },
-  {
     "appId": 5337770,
     "name": "CREEPER BEAR: THE DEMO",
     "kind": "demo",
@@ -27624,5 +27582,95 @@ export const verifiedGames: Game[] = [
     "description": "Race, drift, and cause explosive chaos! Unlock all 6 unique human and alien racers, master the tracks, and dominate the competition.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825160/331b0f38e73d3b4bc23b6590260fb96351d93e60/header.jpg?t=1792452770",
     "coop": true
+  },
+  {
+    "appId": 5496910,
+    "name": "EchoKey Demo",
+    "kind": "demo",
+    "genre": "Audio Production",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496910/8e90d88eb41e852c45f5a07d2ea377d73af0b953/header.jpg?t=1794913042",
+    "coop": false
+  },
+  {
+    "appId": 5396700,
+    "name": "zombie train demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fight zombie hordes aboard your train in this pixel-art action survival demo. Play the first four stages, collect resources, choose upgrades and build your combat setup. A free preview of the opening journey in Zombie Train.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396700/0e52bd6139ad5ef34d9356584f20fdd2277709e9/header.jpg?t=1795747031",
+    "coop": false
+  },
+  {
+    "appId": 5577240,
+    "name": "Cursed Cards Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Build a deck of hungry monsters in this free roguelike autobattler demo. Feed, merge and sacrifice your creatures, collect strange relics and hold back the zombie swarm. Play Chapter 1 and unlock tougher runs through Ascensions 1–5.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577240/e27f0449ee89c69348490a4d6f78445a01174f32/header.jpg?t=1794911193",
+    "coop": false
+  },
+  {
+    "appId": 5479060,
+    "name": "Toñita Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1794910228",
+    "coop": false
+  },
+  {
+    "appId": 5586530,
+    "name": "KEGGER Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play the free KEGGER demo nowDeliver kegs. Dodge traffic. Shove your friends into trouble. Try three boards for free: Hopside Loading Dock, Festival Frenzy and Marina Madness. Play solo against computer-controlled rivals or compete with up to four players on one shared screen.Three boards. Three kinds of chaos.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586530/188eab31f9bf1c515a61bab3cffeafda9d930ce1/header.jpg?t=1795524568",
+    "coop": true
+  },
+  {
+    "appId": 4938230,
+    "name": "Minutes to Meltdown Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Everything breaks on your 6 minute shift in this 1960s nuclear power plant. You and up to 3 colleagues keep the power flowing, the town lit, and the reactor from melting down. Push for one more shift, or clock out while you're ahead?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938230/faa8796a15e28b9808fdd8dc38db0913c0dea407/header.jpg?t=1794951183",
+    "coop": true
+  },
+  {
+    "appId": 5556130,
+    "name": "Frankenstein: Awakening of Horror Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556130/f4e442197091da8c3c86fe9895e2097fffe0082c/header.jpg?t=1794906283",
+    "coop": false
+  },
+  {
+    "appId": 5618680,
+    "name": "NEXT CHALLENGER! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618680/6e26e789c54946152890d50ac8f0bdf2b9ce6c11/header.jpg?t=1794904951",
+    "coop": false
+  },
+  {
+    "appId": 5562570,
+    "name": "Tidy Up: Street Market: Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try the first corner of the market for free. Tidy Up: Street Market is a cozy first-person organizing game. In this demo you sort nearly 600 items across 3 stalls, and if you finish it, you start the full game with extra money.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562570/c7e1c48fb273242746a85321e7cba40c46f0c7cd/header.jpg?t=1794904564",
+    "coop": false
+  },
+  {
+    "appId": 5441440,
+    "name": "COCORUSH Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Roll, jump, and get crushed! COCORUSH is a 3D physics-based action platformer about a little soda can racing through a dangerous world to find someone who will drink it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441440/bd9a61c3876c1ce7c75e73b24224160a6fb3ba71/header.jpg?t=1794903904",
+    "coop": false
   }
 ];
