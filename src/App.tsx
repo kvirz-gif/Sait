@@ -66,6 +66,7 @@ export default function App() {
   const [aiOpen, setAiOpen] = useState(false);
   const [aiGenre, setAiGenre] = useState("Любой жанр");
   const [aiStyle, setAiStyle] = useState("Любой формат");
+  const [aiPrompt, setAiPrompt] = useState("");
   const [vipOpen, setVipOpen] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
@@ -234,8 +235,53 @@ export default function App() {
 
   const genreOptions = useMemo(() => ["Все жанры", ...Array.from(new Set(games.flatMap(game => game.genre.split(" · ").map(value => value.trim())))).sort((a,b) => a.localeCompare(b, "ru"))], [games]);
   const aiRecommendations = useMemo(() => {
+    const aliases: Record<string, string[]> = {
+      horror: ["хоррор", "ужасы", "страш", "horror", "психологический"],
+      scary: ["хоррор", "ужасы", "страш", "horror"],
+      "страш": ["хоррор", "ужасы", "horror", "психологический"],
+      "ужас": ["хоррор", "страш", "horror"],
+      friends: ["кооп", "кооператив", "мультиплеер", "онлайн"],
+      friend: ["кооп", "кооператив", "мультиплеер", "онлайн"],
+      "друз": ["кооп", "кооператив", "мультиплеер", "онлайн"],
+      "вмест": ["кооп", "кооператив", "мультиплеер"],
+      coop: ["кооп", "кооператив", "совместная"],
+      multiplayer: ["кооп", "кооператив", "мультиплеер", "онлайн"],
+      racing: ["гонки", "автомобил", " racing"],
+      "гонк": ["racing", "автомобил", "машин"],
+      "машин": ["гонки", "racing", "автомобил"],
+      "стрел": ["шутер", "экшен", "action", "fps"],
+      shooter: ["шутер", "стрел", "экшен", "fps"],
+      "выжив": ["выживание", "survival", "крафт"],
+      survival: ["выжив", "выживание", "крафт"],
+      "маг": ["магия", "фэнтези", "rpg"],
+      fantasy: ["фэнтези", "магия", "rpg"],
+      "расслаб": ["казуаль", "уют", "симулятор", "cozy"],
+      cozy: ["уют", "казуаль", "симулятор"],
+      puzzle: ["головоломка", "логика", "пазл"],
+      "головолом": ["puzzle", "логика", "пазл"],
+      strategy: ["стратегия", "тактика"],
+      "стратег": ["strategy", "тактика"],
+      rpg: ["ролевая", "ролев", "приключение"],
+      "приключ": ["adventure", "rpg", "исследован"],
+      "платформ": ["platformer", "прыжки"],
+      "симулятор": ["simulation", "симуляция"]
+    };
+    const ignored = new Set(["хочу","нужна","нужен","игра","игру","игры","мне","для","чтобы","где","есть","или","как","the","and","with"]);
+    const queryTerms = aiPrompt.toLocaleLowerCase("ru").replace(/ё/g, "е").match(/[a-zа-я0-9]+/g) || [];
+    const expanded = new Set<string>();
+    queryTerms.filter(term => term.length > 2 && !ignored.has(term)).forEach(term => {
+      expanded.add(term);
+      Object.entries(aliases).forEach(([key, values]) => {
+        if (term.includes(key) || key.includes(term)) {
+          expanded.add(key);
+          values.forEach(value => expanded.add(value));
+        }
+      });
+    });
     const scored = games.map(game => {
+      const corpus = `${game.name} ${game.genre} ${game.description} ${game.kind === "demo" ? "демо демоверсия" : "бесплатная free"} ${game.coop ? "кооп кооператив друзья онлайн multiplayer" : "одиночная singleplayer"}`.toLocaleLowerCase("ru").replace(/ё/g, "е");
       let score = 0;
+      expanded.forEach(term => { if (term.length > 2 && corpus.includes(term)) score += term.length > 5 ? 3 : 2; });
       if (aiGenre !== "Любой жанр" && game.genre.toLocaleLowerCase("ru").includes(aiGenre.toLocaleLowerCase("ru"))) score += 5;
       if (aiStyle === "Кооп" && game.coop) score += 4;
       if (aiStyle === "Одиночная" && !game.coop) score += 2;
@@ -243,10 +289,12 @@ export default function App() {
       if (aiStyle === "Бесплатная" && game.kind === "free") score += 4;
       if (game.featured) score += 1;
       return { game, score };
-    }).filter(item => (aiGenre === "Любой жанр" || item.score > 0) &&
-      (aiStyle === "Любой формат" || (aiStyle === "Кооп" ? item.game.coop : aiStyle === "Одиночная" ? !item.game.coop : aiStyle === "Демо" ? item.game.kind === "demo" : item.game.kind === "free")));
-    return scored.sort((a, b) => b.score - a.score || a.game.name.localeCompare(b.game.name, "ru")).slice(0, 6).map(item => item.game);
-  }, [games, aiGenre, aiStyle]);
+    }).filter(item =>
+      (aiGenre === "Любой жанр" || item.game.genre.toLocaleLowerCase("ru").includes(aiGenre.toLocaleLowerCase("ru"))) &&
+      (aiStyle === "Любой формат" || (aiStyle === "Кооп" ? item.game.coop : aiStyle === "Одиночная" ? !item.game.coop : aiStyle === "Демо" ? item.game.kind === "demo" : item.game.kind === "free"))
+    );
+    return scored.sort((a, b) => b.score - a.score || a.game.name.localeCompare(b.game.name, "ru")).slice(0, 100).map(item => item.game);
+  }, [games, aiGenre, aiStyle, aiPrompt]);
   const vipGames = useMemo(() => games.filter(game => game.appId !== 224260 && vipCandidates.some(vip => vip.appId === game.appId)), [games]);
 
   const activeGame = games.find(game => game.appId === selected);
@@ -322,15 +370,18 @@ export default function App() {
             <section className="ai-recommend">
               <div className="ai-intro">
                 <span className="ai-icon">✦</span>
-                <div><div className="eyebrow">FREEPLAY RADAR AI</div><h2>Подберём игру под тебя<span>.</span></h2><p>Выбери жанр и формат — умный подборщик найдёт подходящие игры в каталоге.</p></div>
+                <div><div className="eyebrow">FREEPLAY RADAR AI</div><h2>Подберём игру под тебя<span>.</span></h2><p>Напиши своими словами, какую игру ищешь. Подборщик поймёт жанр, настроение и кооператив и покажет до 100 вариантов.</p></div>
                 <button className="ai-toggle" type="button" onClick={() => setAiOpen(value => !value)}>{aiOpen ? "СВЕРНУТЬ" : "ПОДОБРАТЬ ИГРУ"} <span>↗</span></button>
               </div>
               {aiOpen ? <div className="ai-results">
+                <label className="ai-prompt">ОПИШИ, ВО ЧТО ХОЧЕШЬ ИГРАТЬ
+                  <input value={aiPrompt} onChange={event => setAiPrompt(event.target.value)} onKeyDown={event => { if (event.key === "Enter") event.preventDefault(); }} placeholder="Например: страшная кооперативная игра с друзьями…" />
+                </label>
                 <div className="ai-controls">
                   <label>ЖАНР<select value={aiGenre} onChange={event => setAiGenre(event.target.value)}><option>Любой жанр</option>{genreOptions.filter(item => item !== "Все жанры").map(item => <option key={item}>{item}</option>)}</select></label>
                   <label>ФОРМАТ ИГРЫ<select value={aiStyle} onChange={event => setAiStyle(event.target.value)}>{["Любой формат","Кооп","Одиночная","Демо","Бесплатная"].map(item => <option key={item}>{item}</option>)}</select></label>
                 </div>
-                <div className="ai-result-heading"><b>ТВОЯ ПОДБОРКА</b><span>{aiRecommendations.length} ИГР</span></div>
+                <div className="ai-result-heading"><b>ТВОЯ ПОДБОРКА</b><span>ДО {aiRecommendations.length} ИГР</span></div>
                 {aiRecommendations.length ? <div className="ai-game-grid">{aiRecommendations.map(game => <button className="ai-game-card" key={game.appId} onClick={() => setSelected(game.appId)}><GameCover game={game} className="ai-game-cover" alt={game.name}/><span><b>{game.name}</b><small>{game.genre} · {game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}{game.coop ? " · КООП" : ""}</small></span><i>↗</i></button>)}</div> : <p className="ai-empty">По этим параметрам игр не нашлось. Попробуй изменить фильтры.</p>}
               </div> : null}
             </section>
