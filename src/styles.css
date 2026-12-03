@@ -249,3 +249,10 @@ footer{border-color:#34443c}
 .snowflake svg path{stroke:#eaf5f2!important;stroke-width:5!important}
 @keyframes snowflake-soft-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg)}50%{transform:translate3d(18px,52vh,0) rotate(160deg)}100%{transform:translate3d(-12px,110vh,0) rotate(320deg)}}
 @media(prefers-reduced-motion:reduce){.snowfall{display:none!important}}
+
+
+.ai-prompt{display:grid;gap:8px;margin:0 0 18px;color:#e5d39b;font-size:11px;font-weight:800;letter-spacing:.08em}
+.ai-prompt input{width:100%;min-width:0;padding:14px 16px;border:1px solid #e5c97855;border-radius:10px;background:#0c191f;color:#f3f4ed;font:inherit;font-size:14px;letter-spacing:0;outline:none}
+.ai-prompt input:focus{border-color:#e5c978;box-shadow:0 0 0 3px #e5c97818}
+.ai-prompt input::placeholder{color:#82958f}
+.ai-game-grid{max-height:980px;overflow:auto;padding:2px 4px 8px 0}
