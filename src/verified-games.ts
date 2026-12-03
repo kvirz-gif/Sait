@@ -258,10 +258,10 @@ export const verifiedGames: Game[] = [
     "appId": 1085660,
     "name": "Destiny 2",
     "kind": "free",
-    "genre": "Шутер · MMO",
-    "description": "Научно-фантастический шутер с кооперативными миссиями.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889"
+    "genre": "Action",
+    "description": "Explore the mysteries of Sol and experience exhilirating first-person shooter combat in Destiny 2. Unlock powerful abilities and collect unique gear across story missions, co-op, and PvP modes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
+    "coop": true
   },
   {
     "appId": 438100,
@@ -1320,10 +1320,10 @@ export const verifiedGames: Game[] = [
     "appId": 1046930,
     "name": "Dota Underlords",
     "kind": "free",
-    "genre": "Автобаттлер · Стратегия",
-    "description": "Собирайте отряд и побеждайте в автоматических сражениях.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046930/header.jpg?t=1745368592"
+    "genre": "Casual",
+    "description": "Hire a crew and destroy your rivals in this new strategy battler set in the world of Dota. Introducing Season One: Explore White Spire and earn rewards on the Battle Pass. Pick from several different game modes, play on your own or with friends, and take advantage of crossplay on PC and mobile.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046930/header.jpg?t=1745368592",
+    "coop": true
   },
   {
     "appId": 262410,
@@ -1489,8 +1489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "Eternal Return is a free-to-play, 2.5D perspective Battle Royale game. Search, Craft, Hunt, and Fight using a variety of characters. Plan your strategy and become the last survivor on this eternal experiment.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cc407c5386e0374e0dca503419847562a53bfbf0/header.jpg?t=1794879050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cc407c5386e0374e0dca503419847562a53bfbf0/header.jpg?t=1794879050",
+    "coop": true
   },
   {
     "appId": 3061570,
@@ -1999,8 +1999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Phantasy Star Online 2 New Genesis is a free-to-play action MMO. Join players around the world to explore the planet Halpha and fight in epic battles as ARKS Defenders! Unleash your imagination with our ultimate character creation experience and creative spaces to create your own phantasy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_21.jpg?t=1795139494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_21.jpg?t=1796283673",
+    "coop": true
   },
   {
     "appId": 2386720,
@@ -2070,8 +2070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Clash with global players in this epic real-time strategy game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041320/header.jpg?t=1785907023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041320/header.jpg?t=1785907023",
+    "coop": true
   },
   {
     "appId": 412220,
@@ -2596,8 +2596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "War Selection is a compelling RTS game featuring base building, resource extraction and warfare. Evolve from a stone age tribe to a distinct industrial nation with unique game mechanics and battle for supremacy with dozens of players on a unique procedurally generated map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1022450/7e24ecfcff4f075a1dbbc5a5c8a38dfd92f37e1c/header.jpg?t=1757592456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1022450/7e24ecfcff4f075a1dbbc5a5c8a38dfd92f37e1c/header.jpg?t=1757592456",
+    "coop": true
   },
   {
     "appId": 212200,
@@ -2685,8 +2685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "RetroArch is an open source and cross platform frontend/framework for emulators, game engines, video games, media players and other applications",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118310/header.jpg?t=1717271255"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118310/header.jpg?t=1717271255",
+    "coop": true
   },
   {
     "appId": 2349820,
@@ -2730,7 +2730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Book of Yog is a 3D idle RPG game presented with a Cel-Shading art style. You can rally heroes, develop the kingdom and explore the secrets of a lost world. Dozens of heroes, hundreds of skills, thousands of loot for you to combine freely. Come to embark on a journey to build the strongest team!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097430/dbe119756f5a14fb0ab551656dcdf0ed32e03d82/header.jpg?t=1780297834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097430/dbe119756f5a14fb0ab551656dcdf0ed32e03d82/header.jpg?t=1780297834",
+    "coop": false
   },
   {
     "appId": 1105420,
@@ -2738,8 +2739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Game of Thrones Winter is Coming is a PC strategy game based on the HBO drama television series, officially licensed by Warner Bros. Interactive Entertainment under HBO, and developed and published by YOOZOO Games. Interactive Entertainment and HBO.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105420/header.jpg?t=1751064680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105420/header.jpg?t=1751064680",
+    "coop": true
   },
   {
     "appId": 767320,
@@ -10593,7 +10594,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Play the first three battles of the Chu–Han War, three tournament rounds, four lessons and 20 stratagems free, with Sun Tzu as your teacher. Your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1795834838",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1796252041",
     "coop": true
   },
   {
@@ -18814,15 +18815,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503440/0813b38c94562338689a2566f1b1f1daa1681ff5/header.jpg?t=1793459707"
   },
   {
-    "appId": 5410110,
-    "name": "MEOWBOUND LEGENDS Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "MEOWBOUND LEGENDS is an idle RPG starring a cast of adventurous cats! A group of cats finds themselves transported to another world, where they build a village of their own. They'll head out to fight monsters, collect equipment, and grow stronger—all on their own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410110/8b1ad74c3c94de1cf3de4b7ba90d730e0b24d507/header.jpg?t=1794641364"
-  },
-  {
     "appId": 4006810,
     "name": "Underway: Tales Of A Killer",
     "kind": "demo",
@@ -21944,15 +21936,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473370/977bd21cac3b9a1755c4e412ffdd9d48a0b2f72f/header.jpg?t=1793349236"
-  },
-  {
-    "appId": 5410620,
-    "name": "SCROLLS: Tidy up the Library of Olympus! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Restore order to a divine library by sorting 3,048 scattered scrolls, reuniting ancient collections, and unlocking powers worthy of Olympus. Read the markings, gather the volumes, and give the wisdom of the gods its rightful place in solo or co-op!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410620/adbef95f4113af803b56bf931d908fa6b80aa8ab/header.jpg?t=1795709218"
   },
   {
     "appId": 5336740,
@@ -27551,5 +27534,95 @@ export const verifiedGames: Game[] = [
     "description": "About this demoA first-person Korean school horror game inspired by Napolitan-style rule stories. Read posts and comments on a strange school website, uncover the rules, and use them to survive.This v0.0.6 demo includes the prologue and the first-period listening exam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483620/2c7e4271251b3a970411be0f4addca34a25a8703/header.jpg?t=1794928275",
     "coop": false
+  },
+  {
+    "appId": 4279850,
+    "name": "Paperman",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Want to become the new boss of a thriving paper company whose owner mysteriously died? Track down the culprit and catch them to become the new boss. But beware, your adventure will be littered with some tricky obstacles...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4279850/beac535ea4b3014577b27f79183c8f2c33475764/header.jpg?t=1789493271",
+    "coop": false
+  },
+  {
+    "appId": 3179160,
+    "name": "Chef Hands : Kitchen Mayhem",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fun physics based co-op hand simulator in which you prepare food in 5 crazy kitchens. 4 Chef hands can share the kitchen at the same time locally.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3179160/5d09b2ffc5f68c667d84dd42e5a78769f84bb9fd/header.jpg?t=1789470848",
+    "coop": true
+  },
+  {
+    "appId": 4955220,
+    "name": "竜狩りRPG",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Defeating the Sealed Dragon First, defeat enemies to level up and fight the Forest Lord Defeat the Forest Lord to obtain a sealing stone Use the sealing stone to break the seal and hunt the dragon",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955220/5b1e63d953dd98a0b51469bda48f928167cb63db/header.jpg?t=1789462521",
+    "coop": false
+  },
+  {
+    "appId": 4900460,
+    "name": "Poly Peacocks",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 2-16 player party game about competitive fashion disasters. Sculpt an outfit from geometric shapes to match a secret prompt, pick your pose and your walk, then strut the runway while everyone else rates you. Best average score is crowned The Peacock of the Show.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900460/69cb6da71da6ac65565fa4094813948bec652fc5/header.jpg?t=1791996193",
+    "coop": true
+  },
+  {
+    "appId": 5077450,
+    "name": "TapyBuddy",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "TapyBuddy the stupid but loyal capybara will accompany you every time you work, play, or just spending time at your PC. Collect some accessories and design your buddy to look cool, cute, or funny. Let him/her brighten your days.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077450/8640e71be358c38345c90690d2e39dbee616882c/header.jpg?t=1791882401",
+    "coop": false
+  },
+  {
+    "appId": 4884730,
+    "name": "AvalonClash",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Avalon Clash is an 8-player online turn-based card battler fusing hidden identities with tactical card combat. Pick a legendary hero, draw a secret role, and duel with strikes, spells, and legendary weapons across a 111-card deck. Outplay rivals and smart AI in ranked and arena matches.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884730/0e640c8eefc9e255990199cd8fb4734035f5b979/header.jpg?t=1789449389",
+    "coop": true
+  },
+  {
+    "appId": 4938070,
+    "name": "我的钓鱼世界2",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "主打专业台钓的写实多人钓鱼沙盒。还原滑漂、飞铅、跑铅实战钓组，单人野钓、组队垂钓、大型联机赛事模式齐全。数百种真实生态鱼种，鱼塘繁育、自定义赛事规则，永久免费持续更新内容。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938070/411380de58ba3c211a2110fec2c78fd9778442af/header.jpg?t=1796046480",
+    "coop": true
+  },
+  {
+    "appId": 4506950,
+    "name": "Lucky Duckies",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Lucky Duckies is a whimsical co-op adventure where two players become parent rubber duckies, herding their adorable duckling flock through a giant bathtub full of bubbles, toys, and playful puzzles. Work together, float together, and embrace the chaos!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506950/d73e86ab0d3640178b4e2652f722b1ce9db3ce17/header.jpg?t=1789418796",
+    "coop": true
+  },
+  {
+    "appId": 5111710,
+    "name": "黑暗之手",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "在灰烬废墟中组建三人小队，用卡牌改写命运。速度决定生死，应对逆转战局。搜打撤，重写那本破碎的书。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111710/09dd7d98b44515e6ebd27c147cc9fafc3210ffd6/header.jpg?t=1789416534",
+    "coop": false
+  },
+  {
+    "appId": 4825160,
+    "name": "Drift Invaders",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Race, drift, and cause explosive chaos! Unlock all 6 unique human and alien racers, master the tracks, and dominate the competition.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825160/331b0f38e73d3b4bc23b6590260fb96351d93e60/header.jpg?t=1792452770",
+    "coop": true
   }
 ];
