@@ -47942,7 +47942,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Crystal Conquest is a free-to-play VR game where you control the elements and battle for victory. Harness the power of fire, water, earth, and air in epic 3v3 MOBA-inspired combat or intense dueling modes!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1788480546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1796498741"
   },
   {
     "appId": 4191440,
@@ -86290,8 +86290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Escape from the Cursed Convent is a narrative-driven adventure game set in a medieval girls' convent, offering a rich storytelling experience, and several gameplay styles including QTE, hunting, cooking, and puzzle-solving.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142740/header.jpg?t=1785369647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142740/header.jpg?t=1785369647",
+    "coop": false
   },
   {
     "appId": 3002330,
@@ -129184,8 +129184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a playable technology showcase that introduces game mechanics which will be in a new game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142180/header.jpg?t=1707079216"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142180/header.jpg?t=1707079216",
+    "coop": false
   },
   {
     "appId": 2736350,
@@ -135745,8 +135745,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Parcel Mania is a frantic online or local splitscreen party game supporting up to 4 players in a match. Your #1 goal? Collect and deliver the most parcels and become the best courier connoisseur of the match! Collect parcels from their stations, or smack ‘em out of your friends hands.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142020/header.jpg?t=1701929713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142020/header.jpg?t=1701929713",
+    "coop": true
   },
   {
     "appId": 2674120,
@@ -175745,15 +175745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783410/761d4c0c661a99a53450901db78ddaf7230b6442/header.jpg?t=1780904138"
   },
   {
-    "appId": 4706830,
-    "name": "Idle Asteroids Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An incremental arcade survival game combining classic retro space combat with deep permanent progression. Survive intense rounds to gather resources, buy weapon upgrades, and transform your basic fighter into a fully automated, idle asteroid-mining dreadnought.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4706830/385eb6b879e3aabd69f43f4927edf54a7f0456c0/header.jpg?t=1780626455"
-  },
-  {
     "appId": 4752030,
     "name": "Drive To Meet Demo",
     "kind": "demo",
@@ -176249,15 +176240,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770370/749b449db306c30b4ce3c468c739ddd733879954/header.jpg?t=1795962392"
   },
   {
-    "appId": 4701750,
-    "name": "AstroDig Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mine, defend, and profit across planets. Expand your operation, survive enemy waves, and discover dangerous hidden worlds in this minimalist sci-fi strategy shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701750/f12ed1afe90194958f14d4668a6b7f7d86bbaf23/header.jpg?t=1784132379"
-  },
-  {
     "appId": 4745280,
     "name": "Static Line Demo",
     "kind": "demo",
@@ -176427,15 +176409,6 @@ export const verifiedGames: Game[] = [
     "description": "Glowy is a minimal yet atmospheric puzzle experience where light is both your only guide, and your greatest fear. In this journey through a mind trapped between light and darkness, you’ll help a fragile being rediscover who they truly are.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787790/8fc821733eed0b36b253810d2cc82d12e496e4a9/header.jpg?t=1780584936"
-  },
-  {
-    "appId": 4702340,
-    "name": "False Hero Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "False Hero is a fast-paced soulslike adventure where you steal your enemies’ attacks and chain them into deadly combos. Explore the corrupted Land of the Gods and put your combat skills to the true test in challenging boss fights. Will you fight for the Gods or become an apostle of Death?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702340/e4937260e4d9e0e9295384e0abc0ecf79df538c3/header.jpg?t=1790089012"
   },
   {
     "appId": 4329250,
@@ -177138,15 +177111,6 @@ export const verifiedGames: Game[] = [
     "description": "The Options Menu is a game where you play as a 'Player' and experience a life filled with Options. Explore countless endings to uncover a game that may surprise you as the real friend all along was your Options Menu in this Comedic Story.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794440/f8f6ac8f436bd56d355d10b8446f445142879de8/header.jpg?t=1780515564"
-  },
-  {
-    "appId": 4701790,
-    "name": "Monster Travels Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701790/2eff003c20b18b66c05b066e68d7e8198cd828c6/header.jpg?t=1780515164"
   },
   {
     "appId": 4740620,
@@ -181474,8 +181438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the world of Dogtopia! Here in Dogtopia, dogs are your greatest companion! They often like to play around, bark at inanimate objects, and fetch stuff! They also seem to have a keen eye for shiny things!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142530/header.jpg?t=1647739046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142530/header.jpg?t=1647739046",
+    "coop": false
   },
   {
     "appId": 1884750,
@@ -202165,8 +202129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run, jump, scratch and fight to be the purrrfect combat cat! Choose from a variety of different characters each with its own unique ability and skills. Shoot weapons and throw grenades at all those that dare to stand in your way! Fight in the craziest, silliest and most random arenas ever!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141880/header.jpg?t=1727719405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141880/header.jpg?t=1727719405",
+    "coop": true
   },
   {
     "appId": 492840,
@@ -202597,8 +202561,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A chaotic football arcade game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142730/header.jpg?t=1665081120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142730/header.jpg?t=1665081120",
+    "coop": false
   },
   {
     "appId": 1283250,
@@ -204846,8 +204810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Radial is a 2D speedrun oriented platformer in which you will be able to use teleportation portals. Be ready to acrobatic moves, fights againts creatures, hidden challenges and race against the clock! Will you master the portals powers and take up the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141850/header.jpg?t=1581002020"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141850/header.jpg?t=1581002020",
+    "coop": false
   },
   {
     "appId": 732850,
@@ -206951,8 +206915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "D.A.B. Your foes in co-op &amp; PvP battles. (D)efend bases with weapons and skill. (A)ttack with clever AI armies. (B)uild amazingly creative defenses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142130/header.jpg?t=1590685452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142130/header.jpg?t=1590685452",
+    "coop": true
   },
   {
     "appId": 1115860,
@@ -207113,8 +207077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the North Pole, where Pumpking is now the ruler! Help Santa defeat Pumpking and his minions once and for all by collecting all the stolen presents and saving all the Santas to save Christmas!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142320/header.jpg?t=1611095465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142320/header.jpg?t=1611095465",
+    "coop": false
   },
   {
     "appId": 1151320,
@@ -207977,8 +207941,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight as a Rogue Cyberpunk Ninja-Robot in DeltaBlade 2700: an Action-Packed, High-Energy, Competitive Local Multiplayer Brawler with Explosive, Fast-Paced Sword Combat... and Jetpacks. Think on your feet, react quickly, fight cleverly: take advantage of every moment to turn the tide.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143450/header.jpg?t=1670243353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143450/header.jpg?t=1670243353",
+    "coop": true
   },
   {
     "appId": 1095520,
@@ -209292,6 +209256,96 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Chop, upgrade, repeat. Venture into a fast-regrowing forest in this top-down incremental roguelite. Draft cards to expand your level-up deck, recruit woodcutter friends, and scale your logging empire to harvest massive amounts of timber.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4399780/fa253754af35156cd1e1302e9f58d54a4065572a/header.jpg?t=1793330786",
+    "coop": false
+  },
+  {
+    "appId": 4455480,
+    "name": "Unbounded",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fast-paced top-down bullet hell roguelike where every input matters. Fight, dodge, upgrade, repeat. Push yourself to the limit and see how far you can go.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455480/b3f66a5fd0e29ddad8d0b4566cf8aabceb6ae37d/header.jpg?t=1781044185",
+    "coop": false
+  },
+  {
+    "appId": 3694040,
+    "name": "Synthopolis",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Free-to-play first-person tag at 300 km/h. Grab the Elyr and run: up to 4 players hunt each other through a vertical city with two grappling hooks, wall-runs and shots that knock you out of the sky. Bots, solo speedrun, LAN and ranked online. No pay-to-win.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694040/5d2b1a1b54fe8769495970ae1afabcedb5d559f6/header_alt_assets_0.jpg?t=1796239261",
+    "coop": true
+  },
+  {
+    "appId": 4415480,
+    "name": "有網蜘災",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "You are a spider. Weave your web across empty frames to expand your territory. Hunt insects to regain energy. The weather shifts unpredictably. Flowers bloom where insects gather then shed petals that damage your web. How long can you balance growth against destruction?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4415480/ff3c3ff9c4681594ca87a86235ed02f73257e20c/header.jpg?t=1774537796",
+    "coop": false
+  },
+  {
+    "appId": 3450220,
+    "name": "コインスロット",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "It's a coin pusher game where you can drop a large number of coins. Try to line up the numbers to win coins!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450220/header.jpg?t=1779028755",
+    "coop": false
+  },
+  {
+    "appId": 4500370,
+    "name": "OMVROS",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Experience the deep fusion of rhythm and visuals in this innovative fixed-track rhythm game. Through meticulously designed charts and performance effects, every track presents a unique sensory world for you to explore.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4500370/579155c722b3e53b76de53ce14f48c7ca10119d5/header.jpg?t=1789314291",
+    "coop": false
+  },
+  {
+    "appId": 4459470,
+    "name": "Purr Bricks",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Smash through over 100 brick-packed levels in this fast-paced arcade brick breaker! Collect wild powerups, dodge chaotic curses, and build up FURY to unleash devastating board-clearing strikes. Easy to play, hard to master, and packed with mayhem.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459470/164c1dbbfec4d173eacdb808e2e602a3c868c80f/header_alt_assets_0.jpg?t=1789280112",
+    "coop": false
+  },
+  {
+    "appId": 937350,
+    "name": "Food Drive: Race against Hunger",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Food Drive: Race against Hunger is a fun driving adventure into food bank awareness. By collecting food and making timely deliveries you can work your way through 3 levels of driving, delivery, and fun.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/937350/header.jpg?t=1774407558",
+    "coop": false
+  },
+  {
+    "appId": 3902490,
+    "name": "SkyRunner",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fast-paced first-person platformer with enemies, abilities and changing dimensions. Experience the exhilarating story and adapt to the different worlds you dash through.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902490/57e8451dfc4afd81cd98cf8cb8a90074c1f0f46e/header.jpg?t=1783901354",
+    "coop": false
+  },
+  {
+    "appId": 4332700,
+    "name": "6 Floors",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "You find yourself in a strange place and the only way out is within. Navigate liminal corridors and rooms filled with psychological terrors as you traverse all six floors of this mysterious place in order to save your soul.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4332700/08445a66b5bd6fa38f11b99dd1435974e64f4e8f/header.jpg?t=1774393976",
+    "coop": false
+  },
+  {
+    "appId": 4456300,
+    "name": "Oops! INC. Emergency Center",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Run the galaxy’s most chaotic hospital in Oops! INC. Emergency Center! Play as a diploma-free robot doctor, diagnose bizarre space illnesses, craft the right remedies, and treat patients fast before insurance turns you into a fridge. Funny, frantic, and out of this world!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4456300/723c32c3ccef1f3a95db0e99471ff0a710749dd1/header.jpg?t=1794304832",
     "coop": false
   }
 ];
