@@ -43028,7 +43028,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Manage your adventurer's guild and send your party to the frontlines against demon foot soldiers and powerful commanders. Watch your tank, warrior, mage and ranger battle monsters, collect loot, train, grow stronger and set out again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334250/28e96e4fca56adb8fb0d12f9cfe2e6e593b65b7f/header.jpg?t=1793915108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334250/28e96e4fca56adb8fb0d12f9cfe2e6e593b65b7f/header.jpg?t=1796426196"
   },
   {
     "appId": 5275180,
@@ -205755,8 +205755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Neotokio is the capital city of Japan in the year 3020. A place whose control is fought over between two Yakuza clans: the conservative clan Minashigo and the progressive clan Kuroi Taiyo. Put yourself into the position of Kaito, who has to rescue Aiko and recover his lost honour as samurái of the clan Minashigo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124130/header.jpg?t=1577106369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124130/header.jpg?t=1577106369",
+    "coop": false
   },
   {
     "appId": 1193040,
@@ -207005,8 +207005,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Would you make a good predator? This ‘citizen science’ game from researchers at the University of Lincoln lets you to test your skills as a predator and aid in our research. In this game, you are a hungry animal and your aim is to capture as many flies as you can with your retractable tongue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123570/header.jpg?t=1584999743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123570/header.jpg?t=1584999743",
+    "coop": false
   },
   {
     "appId": 920710,
@@ -207239,8 +207239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Lightning Wings II&quot; is a game using Brogent's somatosensory system. Log-in to the mobile app, players can choose their robot. Log-in to the simulators with the QR code generated, players can enjoy the most exciting battle game in Brogent's E-sport base in Kaohsiung.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124850/header.jpg?t=1572155675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124850/header.jpg?t=1572155675",
+    "coop": false
   },
   {
     "appId": 1142320,
@@ -207590,8 +207590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Cut the trees, catch some fish, upgrade your castle and environment. Guard the treasure against waves of enemies and lead your dwarves on their way to victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123300/header.jpg?t=1680428129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123300/header.jpg?t=1680428129",
+    "coop": false
   },
   {
     "appId": 1081800,
@@ -207887,8 +207887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Accept incredible brain twister challenge - try immersive VR experience that is simple, but very exciting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1125730/header.jpg?t=1574073597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1125730/header.jpg?t=1574073597",
+    "coop": false
   },
   {
     "appId": 1133730,
@@ -207905,8 +207905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A museum presentation of church artefacts and full size scanned medieval Churches.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123150/header.jpg?t=1568192088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123150/header.jpg?t=1568192088",
+    "coop": false
   },
   {
     "appId": 1083700,
@@ -208130,8 +208130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Sacred Siren is a psychedelic virtual reality experience created for ᔕᙡᓮᙢ ᔕᗢᘎᒪᔕ's debut album, &quot;𝔾𝕠𝕕𝕕𝕖𝕤𝕤&quot;, released on Business Casual.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124640/header.jpg?t=1567439661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124640/header.jpg?t=1567439661",
+    "coop": false
   },
   {
     "appId": 1141640,
@@ -209058,6 +209058,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try Seashell Hoarder's cozy first-person collecting and sorting loop. Gather shells on the beach, carry them to the workshop, and place 500 shells on the correct shelves before the demo ends.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400410/52217a1fc4cfb5cddac27e14677f0d7b4252a2a1/header.jpg?t=1793289778",
+    "coop": false
+  },
+  {
+    "appId": 5487300,
+    "name": "Gloamfall Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play the first two acts of Gloamfall, a pixel-art dark-fantasy roguelike with twin-stick combat and action-RPG loot. Three heroes, four biomes and four lords to topple, with a new arsenal every run.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/160d8056847bd4c5db82c42415c2652a336682f0/header.jpg?t=1795554816",
+    "coop": false
+  },
+  {
+    "appId": 5434590,
+    "name": "僕と彼の危険な同居生活 Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434590/c6d4f0342593446cb268f807a19e6201ee20358c/header.jpg?t=1793251811",
+    "coop": false
+  },
+  {
+    "appId": 5456050,
+    "name": "Brilliante Photo Viewer Demo",
+    "kind": "demo",
+    "genre": "Photo Editing",
+    "description": "The one viewer for every photo, from every device: HDR, motion photos, 3D, VR, and more!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456050/4388620f7bc0dc05d78a021cd1e24c022405b52c/header.jpg?t=1793251706",
+    "coop": false
+  },
+  {
+    "appId": 5435030,
+    "name": "RUNEBLADE Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435030/a4056445a28c7cecc1ea6d6c817b85a62250bbe8/header.jpg?t=1793248239",
+    "coop": false
+  },
+  {
+    "appId": 5463150,
+    "name": "忌質物管理局　第七保管室 体験版",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463150/18d5031235a699b55c64eeee3bf5d7b1ddcd5996/header.jpg?t=1793246464",
+    "coop": false
+  },
+  {
+    "appId": 5404770,
+    "name": "Outbreak Checkpoint Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Outbreak Checkpoint Demo is a survival defense game where your inventory shapes your firepower. Arrange weapons, merge upgrades, and fit attachments into a limited grid. Combine four elements to unleash powerful reactions and hold the line against growing enemy hordes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404770/135a3f185ba34a73e5b6155d142a04372251d181/header.jpg?t=1793244737",
+    "coop": false
+  },
+  {
+    "appId": 5470250,
+    "name": "The Last Interview: Into the Furnace Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Read the case files, interrogate the robots, and decide their fate: back to society, or into the furnace. Your verdicts genuinely shape how the city develops — and watch out for the robots who refuse to jump.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470250/2f1bff5809ebae24589b66619921714311fbceda/header.jpg?t=1793244179",
+    "coop": false
+  },
+  {
+    "appId": 5470420,
+    "name": "Haunted Brazil: File 01 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470420/13f5f842de784ccc0f4f55cdd0b972c4ba10c00e/header.jpg?t=1793254940",
+    "coop": false
+  },
+  {
+    "appId": 5295890,
+    "name": "SALVOR ADRIFT Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295890/76ac2d01061b20ad05cf3d1612512c8d2c63c39d/header.jpg?t=1793242921",
+    "coop": false
+  },
+  {
+    "appId": 4501100,
+    "name": "ESTELLA - The Sin of Time - Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4501100/459b39ca4f87e274a756327a6177b6faf7d89d0d/header.jpg?t=1793242828",
     "coop": false
   }
 ];
