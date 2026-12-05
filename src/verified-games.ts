@@ -82028,15 +82028,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321550/eab2ef90350563ab389e88ddc54237888c172b38/header.jpg?t=1796226354"
   },
   {
-    "appId": 4678170,
-    "name": "桂冠之人 Laureate Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678170/6a566395e0f87a6d9d8e25f2a5a1f8a8e14615d2/header.jpg?t=1790847000"
-  },
-  {
     "appId": 5262470,
     "name": "Twisted Wicked Bloops Demo",
     "kind": "demo",
@@ -136906,8 +136897,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "I Wanna Maker is a precision platformer with a robust level editor and online level sharing, based on I Wanna Be The Guy fangames. Create complex levels using a variety of objects, a powerful events system, and customizable visuals. Browse levels online, take on challenge modes, and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114940/header.jpg?t=1745611963"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114940/header.jpg?t=1745611963",
+    "coop": false
   },
   {
     "appId": 2654570,
@@ -162362,15 +162353,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4540920/1cff4e37307e145fc6278fd5e8b50c317deb0781/header.jpg?t=1785297308"
   },
   {
-    "appId": 4678360,
-    "name": "Fill the Fridge Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678360/00f87e7004ed5d419f869285115d4d74634532c3/header.jpg?t=1781512994"
-  },
-  {
     "appId": 4817420,
     "name": "Alyanom Demo",
     "kind": "demo",
@@ -163512,15 +163494,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581680/1f2a3cc1c2e5426de567b3e9ce2aefe9fce9e3e1/header.jpg?t=1781453047"
-  },
-  {
-    "appId": 4679680,
-    "name": "SiN Reloaded Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "SiN: Reloaded is a completely remastered experience of the 1998 shooter. This diamond-in-the-rough, story-driven FPS features memorable characters, horrific enemies, and a devastating arsenal that pushed the Quake II Engine to its limits. Now with remastered graphics and overhauled control schemes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4679680/9f0463c6ec5265474ba4c22f975898aa878bcee3/header.jpg?t=1790613520"
   },
   {
     "appId": 4743420,
@@ -182536,8 +182509,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Roll the dice, take cover, and outwit your rivals in a turn-based tactics board game starring 13 customizable rifle girls. Battle with up to six players, make every life count in Stock mode, or team up against the horde in Zombies co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116110/e1026e8976a581e28462f218db374420b5bdcb21/header.jpg?t=1791805609"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116110/e1026e8976a581e28462f218db374420b5bdcb21/header.jpg?t=1791805609",
+    "coop": true
   },
   {
     "appId": 1835930,
@@ -186739,8 +186712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Exciting racing party game for up to 4 players. Quick game sessions, hundreds of maps and eye-catching visuals. There's also a challenging speedrun mode for single player.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115400/header.jpg?t=1691352872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115400/header.jpg?t=1691352872",
+    "coop": true
   },
   {
     "appId": 1539600,
@@ -200698,8 +200671,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A turn based tactics game where the player commands a cast of unique heroes as they travel across space and time in order to power up and defeat the evil lord Cthulhu. Build up your party by destroying mini-bosses and their lackeys in preparation for the final battle to save the universe!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116280/header.jpg?t=1595869219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116280/header.jpg?t=1595869219",
+    "coop": false
   },
   {
     "appId": 1309940,
@@ -205512,8 +205485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Be prepared for a trip into yesteryear! Bryce's Movement Engine¹ is an MSDOS Ware meets Post-Trainwreck-era game set in the halcyon days of 1998! An all-new classic adventure, BME¹ is the ultimate tribute to a mega-cool era of awesome gaming!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117420/header.jpg?t=1674426135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117420/header.jpg?t=1674426135",
+    "coop": false
   },
   {
     "appId": 1205150,
@@ -207176,8 +207149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BOMTILES is a turn-based, player-versus-player, competitive strategy game, where the goal is to destroy your opponent! Be the first to discover the bombs, and claim their unique powers for yourself! Strategies evolve as the game develops... Do you have what it takes to be the best?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115860/header.jpg?t=1709219389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115860/header.jpg?t=1709219389",
+    "coop": true
   },
   {
     "appId": 1099470,
@@ -207482,8 +207455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic bullet hell, easy to learn, difficult to master. Stop whining and git gut.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117810/header.jpg?t=1573488291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117810/header.jpg?t=1573488291",
+    "coop": false
   },
   {
     "appId": 1151080,
@@ -207662,8 +207635,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "How would you react to your child's mother ending her own life? Would you make the same choices I made? Would you feel the same regret? How would you support your child through this painful moment of life?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116490/header.jpg?t=1649683503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116490/header.jpg?t=1649683503",
+    "coop": false
   },
   {
     "appId": 1123300,
@@ -208157,8 +208130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Something for Someone Else is a short atypical experience, a brief journey into the mind of a distressed game developer that feels haunted by a game he made. All in the form of a poorly hand drawn narrative platformer accompanied by the beautiful musics of Celluloid Jam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115980/header.jpg?t=1583753514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115980/header.jpg?t=1583753514",
+    "coop": false
   },
   {
     "appId": 1144760,
@@ -208310,8 +208283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CyberRunner is a VR running game for playing with your Cybershoes®",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117000/header.jpg?t=1667390074"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117000/header.jpg?t=1667390074",
+    "coop": false
   },
   {
     "appId": 1113640,
@@ -209013,6 +208986,96 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Free those stuck in regret while uncovering the secrets of the world. Let the path you choose shape who you are and the world you envision.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4640200/e4ce459c8198765c916cc0efacfe57f184e6c047/header.jpg?t=1779220358",
+    "coop": false
+  },
+  {
+    "appId": 4642060,
+    "name": "InVein",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Traverse this never-ending hospital as you discover clues of where and who you are. As each day passes by, the world around you decays, and you can’t help but wonder what is real. Utilize your time and resources as you roam these collapsing halls, but be careful; you may not be alone after all...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642060/c6d418004c3fddeabcef3d92fd9094d294658113/header.jpg?t=1778778178",
+    "coop": false
+  },
+  {
+    "appId": 4517240,
+    "name": "sportive",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sportive is a online deck building card game with a sports theme. You compete against a Bot or other players, building up your playbook, gaining points, and redeeming them for trophies. The person with the most trophies at the end of the game wins.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4517240/dd995eed545890ca246b9bfe4bd251bda2d104d2/header.jpg?t=1778776714",
+    "coop": true
+  },
+  {
+    "appId": 4186170,
+    "name": "Funny Park Reawakening",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dive into this terrifying adventure as you solve challenging puzzles that will put your skills to the test. Equip your charge crossbow and activate the colored buttons in time. Run and use your wits to survive Funnybear, who will be stalking you in every corner of the park.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4186170/273d31db91b75ca632671dbcf39b4a3f7210ecda/header.jpg?t=1778774564",
+    "coop": false
+  },
+  {
+    "appId": 4405050,
+    "name": "Onslaught",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Onslaught is an action-adventure game set in a western mining civilization. Explore a dangerous town, descend into eerie mines, and fight to survive a brutal world bent on mining and murder. Surrounded by enemies, there is only one path to salvation: up.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405050/a29e96591d8650310db2320635d5e76979940c39/header.jpg?t=1778766137",
+    "coop": false
+  },
+  {
+    "appId": 4543920,
+    "name": "A Playground Afternoon",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 3D platforming party game, play with your friends in a colourful environment and enjoy yourselves!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4543920/55c21424fae9c027c2b6b3649d979bf973b94031/header.jpg?t=1782140501",
+    "coop": true
+  },
+  {
+    "appId": 4490870,
+    "name": "Jewels of Rome: Match-3 Game and City Builder",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A story-driven match-3 game set in the Roman Empire. Rebuild a fallen settlement and turn it into a large, thriving city. Choose what to build first, complete character quests to explore the story, and solve challenging puzzles. Join limited-time events, play mini-games, and team up with friends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4490870/edfc3800e4500fba28277dd3cb8ae03e5b40f79d/header.jpg?t=1785833779",
+    "coop": true
+  },
+  {
+    "appId": 4660760,
+    "name": "Skate Rush: 90s Retro Arcade",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fast free-to-play retro arcade skating game where you dodge obstacles, keep your speed, and chase a better score in quick single-player runs inspired by classic 90s energy. Many real life skate tricks included!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660760/55cfff9ddcd12444fbe55ce055b693c72dc0a96d/header.jpg?t=1779634889",
+    "coop": false
+  },
+  {
+    "appId": 4541690,
+    "name": "Disillusion",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "After an exploratory mission gone wrong, you find yourself crashed on an unknown alien planet, separated from your crew and running out of oxygen. In Disillusion, you explore alien caves in search for your missing crewmates in an attempt to send one final message home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4541690/ecc0f6146eb49e8a72c4093da316541d7603293d/header.jpg?t=1778719167",
+    "coop": false
+  },
+  {
+    "appId": 4581410,
+    "name": "CAMERAMAN NEVER DIES",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An interactive horror-comedy adventure where you play as a cameraman trapped in a surreal nightmare. React to quick-time events, make life-or-death choices, and survive AI-generated terror in this cinematic FMV experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581410/26dca9f0096e50f5543557fc28eb66c7586576b6/header.jpg?t=1778687688",
+    "coop": false
+  },
+  {
+    "appId": 4574270,
+    "name": "Wiped-Out VR",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Parkour your way through an obstacle course in VR by punching the virtual ground, using realistic physics, and progressing through the stage! Try not to fall in the water!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574270/d0e921c5ad77fe70c9551ad7af0a370016b340e5/header.jpg?t=1778685136",
     "coop": false
   }
 ];
