@@ -46438,8 +46438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rogue Masters is a 6 player co-op horde survival game with souls-like combat and extensive character customization where you fight Entropy in long-lost civilizations.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063590/header.jpg?t=1768051617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063590/header.jpg?t=1768051617",
+    "coop": true
   },
   {
     "appId": 4178370,
@@ -141689,15 +141689,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980640/12e78a25ed9b93e9af5bcfd9b0f5ea6db95dd009/header.jpg?t=1785117842"
   },
   {
-    "appId": 4646520,
-    "name": "STARCULT Night Twisted Age Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dark fantasy VN with romance and horror. Kill all your enemies! Manipulate! Survive the investigation! Create or join a Cult. Enjoy power and peaceful moments... as a Villainess Artist with your palette, until bigger problems arise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646520/c811097ec009c08fed17e4ddf85a073b4bc0a660/header.jpg?t=1794501143"
-  },
-  {
     "appId": 4990700,
     "name": "Billionth Soul Demo",
     "kind": "demo",
@@ -169670,15 +169661,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810010/8ff22c6e28bddc24ac160285038d7ee7fb8e5cce/header.jpg?t=1781115238"
   },
   {
-    "appId": 4645440,
-    "name": "Mouse X Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4645440/1fdb6b56e34a6bf34fed533db7b349e8a51ccbdf/header.jpg?t=1781114098"
-  },
-  {
     "appId": 4813860,
     "name": "Silky Rails Demo",
     "kind": "demo",
@@ -174625,8 +174607,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free multiplayer team shooter. Join a group ready to break all laws for the sake of wealth and glory. You are waiting for team battles in various locations. Build fortifications, buy ammunition and shoot, but remember that not everyone is destined to get to the goal alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064600/header.jpg?t=1682530323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064600/header.jpg?t=1682530323",
+    "coop": true
   },
   {
     "appId": 2061510,
@@ -179422,8 +179404,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you good or evil? Choose your role. Shape this world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1068350/ee40e5992a6eb293a6b2bc27ff1487ef8b2df2ec/header.jpg?t=1768987550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1068350/ee40e5992a6eb293a6b2bc27ff1487ef8b2df2ec/header.jpg?t=1768987550",
+    "coop": true
   },
   {
     "appId": 1981970,
@@ -194659,8 +194641,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "secretly the most overpowered game in existence",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064340/header.jpg?t=1791731889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064340/header.jpg?t=1791731889",
+    "coop": true
   },
   {
     "appId": 1520110,
@@ -198880,8 +198862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An Interactive Comic with PUNCHING in it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064030/header.jpg?t=1771341771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064030/header.jpg?t=1771341771",
+    "coop": false
   },
   {
     "appId": 1394090,
@@ -202426,8 +202408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "HaberDashers is a console-style arcade (kart) racer for the PC in which players control miniature humanoid inhabitants of an everyday home, racing past outsized household items and through rooms as they compete against human and AI opponents with both driving skills and item pick-ups.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062100/header.jpg?t=1709309999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062100/header.jpg?t=1709309999",
+    "coop": true
   },
   {
     "appId": 1310270,
@@ -202615,8 +202597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SUPER RECOILFIGHT is a one-button projectile brawler-shooter that recalls the fun of a coin-op arcade for up to 4 players on a single keyboard. Time your shots right to win against your friends, AI or both.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063950/header.jpg?t=1789386356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063950/header.jpg?t=1789386356",
+    "coop": true
   },
   {
     "appId": 1020780,
@@ -205251,8 +205233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Knock your friends or foes into oblivion in Block Busters! An exciting &amp; chaotic brawler where up to 4 players bust their way to victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065550/header.jpg?t=1592746001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065550/header.jpg?t=1592746001",
+    "coop": true
   },
   {
     "appId": 1215950,
@@ -205728,8 +205710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step inside the TARDIS with the Doctor in this beautiful, animated, interactive story from the Doctor Who team.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066400/header.jpg?t=1579525487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066400/header.jpg?t=1579525487",
+    "coop": false
   },
   {
     "appId": 1180520,
@@ -207950,8 +207932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cartoon Network Journeys VR is a collection of original VR experiences that give short glimpses into other worlds. Save your colony from collapse as a one-winged bee. Entertain the King and his subjects as jester of the court. Complete metaphysical lessons to become Supreme Deity of the Cosmos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063530/header.jpg?t=1606324780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063530/header.jpg?t=1606324780",
+    "coop": false
   },
   {
     "appId": 1131750,
@@ -208815,6 +208797,69 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Monster girls are adorable—collect them all! Defeat monsters, possess their bodies, or capture them for your Body Vault. Switch forms to conquer the tower, then fuse, evolve, and teach skills to grow stronger bodies. Hunt rare, mutated, and prismatic variants. Start with a tower. Take every body!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512300/38d847945806701d3837629c0c27fb48cfbb3a00/header.jpg?t=1793816545",
+    "coop": false
+  },
+  {
+    "appId": 5484200,
+    "name": "各就各位 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484200/9b7bc29eb9351a7ca6ad662debaf9e52de42db28/header.jpg?t=1793781575",
+    "coop": false
+  },
+  {
+    "appId": 5483600,
+    "name": "Beyond Solar Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Your first flight into Beyond SolarFight through the first six campaign missions, try different weapons and drones, and test your endurance in Survival mode. Between battles, visit your own Housing area and prepare for your next flight.What’s includedIntroductory training and the first six campaign missions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483600/4f06fda8683865d0fd745047f424e6fd84bfdda2/header.jpg?t=1793780046",
+    "coop": true
+  },
+  {
+    "appId": 5512950,
+    "name": "White Line North: Dog Sled Racing Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512950/7380032623ea960cdb984c6ece1c454b3b447386/header.jpg?t=1793750132",
+    "coop": false
+  },
+  {
+    "appId": 5213270,
+    "name": "Cultivation: Alchemy Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "**Cultivation: Alchemy Simulator** blends Chinese fantasy, incremental growth, management, and light roguelite elements. Grow spiritual herbs, refine pills, recover lost formulas, cultivate techniques, befriend fellow cultivators, and ascend toward immortality.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1796368981",
+    "coop": false
+  },
+  {
+    "appId": 5430520,
+    "name": "Trophy Rex Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The first two hunting grounds of Trophy Rex. Stalk 12 dinosaur species in a misty fern valley and a frozen forest at dusk with a .243, a .45-70 lever-action, a flintlock musket and a .38 revolver. Place the shot, read what it hit, and bring the trophy home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430520/2d29adf9458a345e097a900f55ee2777c4977a91/header.jpg?t=1796418133",
+    "coop": false
+  },
+  {
+    "appId": 5517630,
+    "name": "Home Sweet Bunker: Bunker Tycoon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517630/487fa5c951bfe4f5463cf84cf48a88e09c3faeeb/header.jpg?t=1795810254",
+    "coop": false
+  },
+  {
+    "appId": 5363140,
+    "name": "CottageCore Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build your first cottages, add paths and ponds, and welcome villagers in this free CottageCore demo. Explore a small glade, discover five trades from farming to fishing, and enjoy village life at your own pace.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363140/b12c929a79e0aa8ad1c8ed36660ca8caf1a97b2a/header.jpg?t=1794015092",
     "coop": false
   }
 ];
