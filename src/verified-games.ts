@@ -72749,15 +72749,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281590/40185c517ba061c6ce79364cdf7aa056589f7fcf/header.jpg?t=1791339545"
   },
   {
-    "appId": 4696960,
-    "name": "Anomaly Core: Hospital Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "You are a patient. You should avoid treatment at the old hospital. The crazy doctor's strange methods raise doubts. The treatment may not go as you imagine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696960/04365fb1be2dee661fafd1c33d1937176c2b25ce/header.jpg?t=1791339077"
-  },
-  {
     "appId": 5319800,
     "name": "Celestial Sentinel Demo",
     "kind": "demo",
@@ -163073,15 +163064,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813320/eff8555c1f20064d4b758d06d6faa2a24ab226c0/header.jpg?t=1781474455"
   },
   {
-    "appId": 4695180,
-    "name": "Rails & Rivals Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4695180/cd639f4ade0896959de5f21df01944353355249c/header.jpg?t=1781473767"
-  },
-  {
     "appId": 4736100,
     "name": "Sibir Demo",
     "kind": "demo",
@@ -193003,8 +192985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CosmicBreak Universal is an MMO action game that lets you play massive battles of up to 30 vs 30 players using customizable robots and humanoids! Create your own original character and aim for victory with your allies!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140620/header.jpg?t=1756448058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140620/header.jpg?t=1756448058",
+    "coop": true
   },
   {
     "appId": 1551910,
@@ -193246,8 +193228,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A maze-building tower defense game where every randomized map demands a new strategy. Climb the single-player leaderboards or face another player in real-time battles on fair, mirrored maps.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140030/2a6935639275439a368f367bf5d7c6b8cfdc7645/header.jpg?t=1787568401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140030/2a6935639275439a368f367bf5d7c6b8cfdc7645/header.jpg?t=1787568401",
+    "coop": true
   },
   {
     "appId": 1477870,
@@ -204990,8 +204972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Two Weeks in Painland is a story-driven game about a run-of-the-mill hacker spying on gangsters who are anything but, all while trying to keep his life and limbs in the process. Easier said than done.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139950/header.jpg?t=1595003825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139950/header.jpg?t=1595003825",
+    "coop": false
   },
   {
     "appId": 1217160,
@@ -207581,8 +207563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wrestle Lab is the official companion app for Action Arcade Wrestling (AAW) that allows you to create your ultimate wrestler, arena, or federation and play them in the game. Test your imagination and bring your Wrestle Lab creations to life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137700/header.jpg?t=1596834246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137700/header.jpg?t=1596834246",
+    "coop": false
   },
   {
     "appId": 1126260,
@@ -207617,8 +207599,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;In that sleep of death what dreams may come.&quot; Shadows and Dust is a short ghost story about regret. Real horror. Anxiety and depression. Suicide. Choices that can't be taken back.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138130/header.jpg?t=1582081006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138130/header.jpg?t=1582081006",
+    "coop": false
   },
   {
     "appId": 1157020,
@@ -207914,8 +207896,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 2D Puzzle Game where you move different blocks simultaneously like a hive mind. Form blocks into shapes and match the lock patterns in over 200 crafty levels, in order to free the world from mysterious chains",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138990/header.jpg?t=1768928623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138990/header.jpg?t=1768928623",
+    "coop": false
   },
   {
     "appId": 1133570,
@@ -208013,8 +207995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Work together to defend a punk rock band from an army of evil robots in this two-player co-op beat-'em-up.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137870/header.jpg?t=1670244497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137870/header.jpg?t=1670244497",
+    "coop": true
   },
   {
     "appId": 1146500,
@@ -208202,8 +208184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Enter the world of Fantasy Gladiators, where creatures span from the normal (Kings) to the unexpected (a tiny, murderous clown). You must carefully craft your dream roster and mercilessly take down your opponent. Every decision could make or break your entire dynasty.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140510/header.jpg?t=1567261793"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140510/header.jpg?t=1567261793",
+    "coop": true
   },
   {
     "appId": 1033810,
@@ -208220,8 +208202,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "I Am Gooey is a top-down 2D atmospheric puzzle game where you must use your flame to light your way. As you ascend a certain ancient tower, time will pass, but you must reach the top by daybreak to fulfill your life's goal... To become the sun, so the world's daily cycle can continue!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137900/header.jpg?t=1670244147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137900/header.jpg?t=1670244147",
+    "coop": false
   },
   {
     "appId": 5495490,
