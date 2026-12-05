@@ -45809,7 +45809,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Apprentice Mage Gale is an Autobattler RPG where your entire party depends on you. You are their ONLY damage dealer, so master 16 spells, build your mage through 100+ skill nodes, overcome monsters and bosses, and fight across eight lands on the road to the Demon Lord.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221600/b1072ca08ba51a73e65aa58a30d0cfe9248d5053/header.jpg?t=1796307933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221600/b1072ca08ba51a73e65aa58a30d0cfe9248d5053/header.jpg?t=1796482954"
   },
   {
     "appId": 5362860,
@@ -54781,8 +54781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The train is the only escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135700/header.jpg?t=1762199518"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135700/header.jpg?t=1762199518",
+    "coop": false
   },
   {
     "appId": 4064550,
@@ -137203,8 +137203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "One day the protagonist meets an alien girl and the story turns...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135440/header.jpg?t=1739299897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135440/header.jpg?t=1739299897",
+    "coop": false
   },
   {
     "appId": 2122980,
@@ -163757,15 +163757,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4607880/1c8f7f752f089f6ab6289b263dcc6471f362303a/header.jpg?t=1789032556"
   },
   {
-    "appId": 4694090,
-    "name": "Typomagical Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Combine words to cast spells! Typomagical is a spell-casting roguelike with a twist: create and cast spells by typing incantations! Spells and the elements are at your fingertips, literally -- creative synergies are the key to victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694090/b5bf7a7ad957f566cdd39581cff75cd5ae9e25b2/header.jpg?t=1784974637"
-  },
-  {
     "appId": 4248780,
     "name": "Pinball Bounce 2d Demo",
     "kind": "demo",
@@ -167569,8 +167560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Home alone in the American midwest, there's a storm coming and something's trying to break into your house at night.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135560/header.jpg?t=1679064102"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135560/header.jpg?t=1679064102",
+    "coop": false
   },
   {
     "appId": 2148320,
@@ -171351,15 +171342,6 @@ export const verifiedGames: Game[] = [
     "description": "Build miniature diorama scenes, piece by piece. Complete beautiful book nooks as you place furniture, decorations, and small details. Relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530570/0b37e5a78e82b7c76d5d133508e3115fedf58267/header.jpg?t=1792063809"
-  },
-  {
-    "appId": 4694360,
-    "name": "Milki Delivery Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Rebuild a community one bottle at a time in this tiny delivery adventure with your pet cow Milki. Gather resources and upgrade your barn, then bike along dirt paths, breezy meadows, and seaside cliffs to bring fresh milk back to the sleepy countryside.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694360/505a9c5e2d1366f1dced34c661218a16e321c13f/header.jpg?t=1781254807"
   },
   {
     "appId": 4800140,
@@ -203326,8 +203308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GLADOM it's a new and free to play multiplayer game PVP oriented with a focus on skill rather than progression.Play game modes of Deathmatch and Capture The Flag, in 1v1, 2v2, 3v3, and 4v4 matches.Easy to play, hard to master sliding physics-based mechanics.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134320/header.jpg?t=1587574503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134320/header.jpg?t=1587574503",
+    "coop": true
   },
   {
     "appId": 557900,
@@ -205782,8 +205764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Not a single jumpscare. Pure psychological terror.Unique horror experience.The kids of the neighbourhood tells a story about a man made out of paper that lives inside the forest. Solve the mystery. Find the truth about that “Paperman”.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134030/header.jpg?t=1576922091"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134030/header.jpg?t=1576922091",
+    "coop": false
   },
   {
     "appId": 1175570,
@@ -206402,8 +206384,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the role of a guardian protector of the fool, practice and enhance your mouse skills, use your reflexes and quick thinking and make your way through the leaderboard in this brain-melting and unique arcade game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135480/header.jpg?t=1756145840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135480/header.jpg?t=1756145840",
+    "coop": false
   },
   {
     "appId": 1176000,
@@ -207419,8 +207401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "First person videogame that uses teleportation to solve all kinds of skill and puzzle challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134070/header.jpg?t=1626125938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1134070/header.jpg?t=1626125938",
+    "coop": false
   },
   {
     "appId": 1160870,
@@ -207833,8 +207815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Second Galaxy is an open world sci-fi game that combines RPG and SLG elements. You can navigate hundreds of different space ships, team up with players to form alliances, and engage in intergalactic battles with other players around the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133730/header.jpg?t=1582712242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133730/header.jpg?t=1582712242",
+    "coop": true
   },
   {
     "appId": 1123150,
@@ -208202,8 +208184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nekrotronic VR is an intensely immersive sci-fi shoot ‘em up. Featuring insane action and creepy ghosts from the feature film Nekrotronic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137170/header.jpg?t=1574706506"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137170/header.jpg?t=1574706506",
+    "coop": false
   },
   {
     "appId": 1133780,
@@ -208211,8 +208193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bandit the game is an old-school open-world RPG inspired by classics like Gothic, featuring unique quests, character progression, intense combat and exploration, with optional tower defense, city building and gang management.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133780/46ae78de4d29b3a8d9d4e26cae35a463f1461243/header.jpg?t=1794770700"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133780/46ae78de4d29b3a8d9d4e26cae35a463f1461243/header.jpg?t=1794770700",
+    "coop": false
   },
   {
     "appId": 1140510,
@@ -209274,6 +209256,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Only Farms Tidy Up is a relaxing game about organizing a farm. Arrange 1248 animals. and relax!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404180/f8b3d3fe2c0d06441fca2d26846527a450ddbf1f/header.jpg?t=1793709581",
+    "coop": false
+  },
+  {
+    "appId": 5404320,
+    "name": "Dice On The Rocks Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Roll physical dice, build hands, and place score-changing stickers on their faces in a roguelike deckbuilder. Upgrade hand levels, collect rule-bending Garnishes, and let the auto-optimal system arrange every effect into your strongest scoring chain.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404320/0b90c97d7b14da0a97b78c94fd364155e2d8d800/header.jpg?t=1793085682",
+    "coop": false
+  },
+  {
+    "appId": 5463170,
+    "name": "Sky Motors: Flying Car Factory Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463170/10b32a5a1fdd7f339f8d33596def902134af8011/header.jpg?t=1793084805",
+    "coop": false
+  },
+  {
+    "appId": 5465560,
+    "name": "My Gaming Shop Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465560/719f2a57fafbeea98c1755ca87622650ec18b18b/header.jpg?t=1793082592",
+    "coop": false
+  },
+  {
+    "appId": 5395960,
+    "name": "AfterCursor Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395960/db775de871ea250bd336b715492c85bd6a42d1c1/header.jpg?t=1793082488",
+    "coop": false
+  },
+  {
+    "appId": 5451860,
+    "name": "The Prometheus Saga Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "An unknown fleet is approaching, and only one ship can still leave. Build a colony, hold out against the waves in real time, unlock the secrets of xeno technology, then retake the twelve systems of the Road Home one by one, all the way to the homeworld of those who hunt you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451860/c21f9a31946dbfc6af04518e6aa1616b311d89ec/header.jpg?t=1793081978",
+    "coop": false
+  },
+  {
+    "appId": 5463380,
+    "name": "Deuce Agency 2027 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463380/c972ace3d4c5aa5ead48e17e8c14bbc786fc4243/header.jpg?t=1793078862",
+    "coop": false
+  },
+  {
+    "appId": 5289470,
+    "name": "Tower of Sequence Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289470/5bd639960d2cf6f204a4e8e6402ac7d772a0cd31/header.jpg?t=1793074242",
+    "coop": false
+  },
+  {
+    "appId": 5405220,
+    "name": "分秒之间：发条乐章 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405220/9d247ff96fae8ed154c821860ba36aef5692a68b/header.jpg?t=1793073702",
+    "coop": false
+  },
+  {
+    "appId": 5465340,
+    "name": "Lianur: Shadows of the Divine Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465340/e44911dbd19f018d2d5f285cb219b6a090fa4cc6/header.jpg?t=1793068864",
+    "coop": false
+  },
+  {
+    "appId": 4399780,
+    "name": "Treeternal Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Chop, upgrade, repeat. Venture into a fast-regrowing forest in this top-down incremental roguelite. Draft cards to expand your level-up deck, recruit woodcutter friends, and scale your logging empire to harvest massive amounts of timber.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4399780/fa253754af35156cd1e1302e9f58d54a4065572a/header.jpg?t=1793330786",
     "coop": false
   }
 ];
