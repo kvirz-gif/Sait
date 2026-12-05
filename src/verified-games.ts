@@ -20995,8 +20995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your goal: hit the red button with the ball! Each click teleports the ball across the screen, jumping between all four corners. Time your clicks, control the movement, and land every shot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667570/6288c62b99426b3bdeb6942a00d2ea835d17ca2b/header.jpg?t=1782981451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667570/6288c62b99426b3bdeb6942a00d2ea835d17ca2b/header.jpg?t=1782981451",
+    "coop": false
   },
   {
     "appId": 4441060,
@@ -96581,15 +96581,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162810/f2a4bdf94463cd3b8f2e40384113c3dc7140edce/header.jpg?t=1796054297"
   },
   {
-    "appId": 4666690,
-    "name": "The Assessment Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An archaeologist is hired to assess a forgotten castle and uncovers the truth behind the human sacrifices entombed within its walls. Perform rituals, release trapped souls, and explore Gabrielle's most painful memories, corrupted by the castle's spirits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666690/969432b0a08c007050ead09964331b169dbb56fe/header.jpg?t=1790107330"
-  },
-  {
     "appId": 5157480,
     "name": "Word Link Demo",
     "kind": "demo",
@@ -149366,15 +149357,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849860/6a12f8cb12fdce2c5ef85f210366ef7f3af58f83/header.jpg?t=1792609851"
   },
   {
-    "appId": 4665930,
-    "name": "KUBB Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Kubb — a roguelike block-stacker where every piece tells a story. Build your deck, survive disasters and step into dimensions with 35 starting blocks. The full game unlocks 30+ more. Easy to learn. Impossible to master. One more run?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665930/36fd353852a2ea517b60cc3a7197d5856a3bded9/header.jpg?t=1786037682"
-  },
-  {
     "appId": 4713470,
     "name": "The Red Weight Demo",
     "kind": "demo",
@@ -156521,15 +156503,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814000/e9314d5d8d6abe78642a85ee89c1fab8b2e7b8dd/header.jpg?t=1781931690"
   },
   {
-    "appId": 4666170,
-    "name": "Antarctic Showdown 남극결투 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Kill your friend! Antarctic Showdown is a 1v1 roguelike shooter. Grow stronger with every defeat and claim victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666170/753b0c1aa75f1101b0072f11a639c9042312e839/header.jpg?t=1793636162"
-  },
-  {
     "appId": 4702580,
     "name": "Worlda Demo",
     "kind": "demo",
@@ -163017,15 +162990,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4677160/d87d0a3c054bb7ad0eb334cc9f7744313df9df2e/header.jpg?t=1781487873"
-  },
-  {
-    "appId": 4667590,
-    "name": "Bouncy Ball Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Your goal: hit the red button with the ball! Each click teleports the ball across the screen, jumping between all four corners. Time your clicks, control the movement, and land every shot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667590/6288c62b99426b3bdeb6942a00d2ea835d17ca2b/header.jpg?t=1781487049"
   },
   {
     "appId": 4772440,
@@ -170028,15 +169992,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782090/1a88bae928c61bbfed5e390391a59794a3243fe8/header.jpg?t=1781024734"
-  },
-  {
-    "appId": 4666320,
-    "name": "Character Limit Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "12 Letters, No Mercy. The demo of the fast-paced typing word game. How long can you last before you hit your Character Limit?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666320/5c05f50f80876798b343acded2f2902362062f9a/header.jpg?t=1781023633"
   },
   {
     "appId": 4686860,
@@ -177437,15 +177392,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716350/8cb4142619ca66a4ebc448f36ef76e9ce911ece5/header.jpg?t=1789079165"
   },
   {
-    "appId": 4666910,
-    "name": "Glowbot Tower Defense Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Competitive endless sci-fi tower defense demo with global leaderboards where you place and upgrade Glowbots to defend against waves of enemies on the Cosmic Orbit map.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666910/c6c0ecf42070fe18fbf0cebfb99d4546b8c0abd1/header.jpg?t=1781298578"
-  },
-  {
     "appId": 4725120,
     "name": "KOOO TO JUMP! Demo",
     "kind": "demo",
@@ -180115,8 +180061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A new way to experience the battle royale genre! Choose a siege weapon, defend your castle, outwit and out-survive! In a death match elimination. After all enemies have fallen, if you're still alive, you win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100880/header.jpg?t=1759364153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100880/header.jpg?t=1759364153",
+    "coop": false
   },
   {
     "appId": 1899680,
@@ -186226,8 +186172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Since the tragedy of the Last Moon, the Lands of Noara are once again under threat. Take up arms and dive into this competitive turn-based game, build your army, react in real time to your opponent's actions and try to win the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101030/header.jpg?t=1765983773"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101030/header.jpg?t=1765983773",
+    "coop": true
   },
   {
     "appId": 1742850,
@@ -204523,8 +204469,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jar Wars is a slap-stick multiplayer VR game. Battling with friends and foes using impractical weapons like giant rockets, a hologram sword, and boxing gloves. Will you be the last brain standing?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1095060/header.jpg?t=1582738636"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1095060/header.jpg?t=1582738636",
+    "coop": true
   },
   {
     "appId": 1229200,
@@ -205224,8 +205170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Be prepared to survive in a custom-generated, low poly environment, fighting against other players from all over the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097300/header.jpg?t=1581076823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097300/header.jpg?t=1581076823",
+    "coop": true
   },
   {
     "appId": 1202610,
@@ -207320,8 +207266,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Karl BOOM is a fast-paced Bomberman-style action game with interactive maps and a coop survival mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099470/header.jpg?t=1672583840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099470/header.jpg?t=1672583840",
+    "coop": true
   },
   {
     "appId": 1155810,
@@ -207635,8 +207581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gather your wits and enter the council chamber. The king has fallen, but the five of you remain in the fight. You can mourn the loss of his majesty later; your own survival still depends on how you respond to this war. Undoubtedly, figuring out how to respond will be easier than convincing the others to listen.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1098720/header.jpg?t=1618231464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1098720/header.jpg?t=1618231464",
+    "coop": false
   },
   {
     "appId": 1092700,
@@ -207761,8 +207707,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as Doctor Athena, a passionate young woman with mixed alien heritage—and the sole survivor of refugee camp ITOH. Three days remain on the trip 'home'—with only the ship's unsettlingly polite Captain Odysseus and the cryptic alien war criminal Chiron for company. But is everything really as it seems?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100270/header.jpg?t=1570683442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1100270/header.jpg?t=1570683442",
+    "coop": false
   },
   {
     "appId": 701610,
@@ -207959,8 +207905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "&quot;Versailles: The Palace is yours&quot; offers you a unique visit to the palace built by Louis XIV. Paintings, sculptures, furniture, the Hall of Mirrors – everything is within your reach as you have unlimited access to the treasures of Versailles. Happy exploring! Realized in collaboration with Google Arts &amp; Culture.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1098190/header.jpg?t=1569394743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1098190/header.jpg?t=1569394743",
+    "coop": false
   },
   {
     "appId": 1143610,
@@ -208337,8 +208283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Itch is a 2D platformer centered around using heart rate as a resource to make objects move, grow, and shoot in order to find a doctor who can cure a deadly virus. The path to the doctor is full of obstacles as you traverse cavernous environments filled with plant life and people.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1095520/header.jpg?t=1615430782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1095520/header.jpg?t=1615430782",
+    "coop": false
   },
   {
     "appId": 1124640,
@@ -208797,6 +208743,87 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "MEOWBOUND LEGENDS is an idle RPG starring a cast of adventurous cats! A group of cats finds themselves transported to another world, where they build a village of their own. They'll head out to fight monsters, collect equipment, and grow stronger—all on their own.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410110/8b1ad74c3c94de1cf3de4b7ba90d730e0b24d507/header.jpg?t=1794641364",
+    "coop": false
+  },
+  {
+    "appId": 4712660,
+    "name": "Time of the Lilies",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A spy thriller featuring an escaped State Security agent navigating a conspiracy involving federal police, foreign agitators, and a familiar face from years past.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712660/f7328dc6a10e9b44c553f4bf5ae45187e1291a32/header.jpg?t=1779816897",
+    "coop": false
+  },
+  {
+    "appId": 4624780,
+    "name": "Prettiest Morgue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A deckbuilding dress-up game where you run your own morgue fueled beauty agency that uses corpses as models.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4624780/74da83d7bb722168bed6a851975035e4396c3f79/header.jpg?t=1779814429",
+    "coop": false
+  },
+  {
+    "appId": 4672860,
+    "name": "Donut Smash",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Donut Smash is a fast, simple, and absurdly hungry arcade game where you feed a cat with donuts, avoid suspicious vegetables, and chase the highest score possible. Tap fast, don’t miss, and never trust broccoli.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4672860/22e7fd714172166b6b4b1ad0c652db641288587b/header.jpg?t=1787831640",
+    "coop": false
+  },
+  {
+    "appId": 4360930,
+    "name": "Dark Room",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is Dark Room, an indie game made by an 11-year-old in which a ball traverses a procedurally generated maze with a flashlight in hand and attempts to escape. This game is great for people who like surprises around every corner.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4360930/c2a99bd2a78420125380d6c43e0c75154a5e3d0d/header.jpg?t=1779754301",
+    "coop": false
+  },
+  {
+    "appId": 4555900,
+    "name": "Farmnana Defence",
+    "kind": "free",
+    "genre": "Action",
+    "description": "▎ Defend your farm with magical bananas! Collect and enhance 20+ bananas across 5 tiers, build your farm by day, and survive monster waves by night. Face 5 epic bosses in 25 waves and endless Infinite Mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555900/8b1efab928220e2c372bb47eb90681773a62ec6b/header.jpg?t=1779731307",
+    "coop": false
+  },
+  {
+    "appId": 2529010,
+    "name": "One More Try: Prologue",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Fight your way through the lands of the magical kingdom in this turn-based, roguelike deck builder game. Fight your enemies by combining powerful poker combinations, enhance their effects, endow them with new properties, find magical relics and choose new classes for your hero.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529010/6485394069e7efd0d11c0a7b60332936908e6128/header.jpg?t=1793002082",
+    "coop": false
+  },
+  {
+    "appId": 4517340,
+    "name": "PATCHED",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "PATCHED is about a lonely, abandoned doll who awakens in an empty, decrepit factory. In search of answers, they begin to explore the factory and piece themselves back together, encountering other dolls along the way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4517340/87c2621da7bd55cc12e8cef185f26218d0c49d2f/header.jpg?t=1779708023",
+    "coop": false
+  },
+  {
+    "appId": 4713700,
+    "name": "The Circle Move",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Explore a strange and mysterious world and challenge your mind with intricate puzzles with The Circle Move",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4713700/594268dc1622854b3542ee6136484280a67716cd/header.jpg?t=1779707374",
+    "coop": false
+  },
+  {
+    "appId": 4704190,
+    "name": "Groovy Gig",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is cozy game where you have arrived to planet Earth at the golden age of the 70's. Collect little trinkets, admire your trophies and nurture plants you have found. Relax and enjoy the music!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704190/74c498292fda05af2e1c9af6b49560b2968d9362/header.jpg?t=1779702306",
     "coop": false
   }
 ];
