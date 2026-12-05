@@ -83788,8 +83788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this game you play up to 9 minigames at the same time, at game speeds of 50-300%. You use the numberpad and QWE down, which match where the minigame is on the grid. Push for a new high score, trash talk your friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111280/header.jpg?t=1772310644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111280/header.jpg?t=1772310644",
+    "coop": false
   },
   {
     "appId": 3424600,
@@ -98926,8 +98926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "An exceptional sci-fi strategy game based on space adventure as its core.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108270/header.jpg?t=1730497155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108270/header.jpg?t=1730497155",
+    "coop": false
   },
   {
     "appId": 3076770,
@@ -169427,15 +169427,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814780/9f417cccaf95f443fe4d87986b108b4562808f3f/header.jpg?t=1788534128"
   },
   {
-    "appId": 4671990,
-    "name": "Invisible Ascent Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A rage-inducing memory platformer where the path disappears before you jump. Study the platforms, trust your memory, and climb upward one painful mistake at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4671990/753984f6670d168ee1ffe27ab230349715825224/header.jpg?t=1783536913"
-  },
-  {
     "appId": 4805590,
     "name": "Averi the Accursed Demo",
     "kind": "demo",
@@ -175916,15 +175907,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4728810/17d7b7cda0e3b4a3c0fe6579d9d19e7d9d943d73/header.jpg?t=1796075789"
   },
   {
-    "appId": 4674290,
-    "name": "Revenger3 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "ガラケー時代のレトロRPG、リベンジャーシリーズ第三作！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4674290/32001553d38be7ab8df312b8ef436a354a61b5db/header.jpg?t=1780628421"
-  },
-  {
     "appId": 4558980,
     "name": "Frutiger Home Demo",
     "kind": "demo",
@@ -176841,15 +176823,6 @@ export const verifiedGames: Game[] = [
     "description": "A loot-driven action role-playing game (ARPG) crafted by a solo loot enthusiast. Switch classes anytime, with hundreds of random affix combinations for gear stats, a unique forging system, and tough bosses, rifts, ruins, and trials awaiting your challenge.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743300/a46013e642b0500018284a9f867941101d529742/header.jpg?t=1780569596"
-  },
-  {
-    "appId": 4674690,
-    "name": "GlyphBound Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4674690/ad7bf2e011a2e7ee24a322037fcee246c140dfc6/header.jpg?t=1780569374"
   },
   {
     "appId": 4784910,
@@ -205926,8 +205899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "World of Guns: VR lets you delve into the inner workings of guns from the largest gears to the smallest screws now in VR",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111760/header.jpg?t=1576952162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111760/header.jpg?t=1576952162",
+    "coop": false
   },
   {
     "appId": 488440,
@@ -206196,8 +206169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Through the ages the Greek and the Latin worlds shaped Europe and left culture, arts and laws... but left also a darker and deeper evil, which was not recognized or fighted by the next dominations. Thus, the ancient stories became Myth; the Myth became Legends, and everything was forgotten.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106720/header.jpg?t=1579296772"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106720/header.jpg?t=1579296772",
+    "coop": false
   },
   {
     "appId": 1092150,
@@ -206870,8 +206843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Light Hunters Duel is an online card game, form your battalion of 3 heroes of different classes, and fight until decimate all heroes of your opponents! Each hero has 5 skills that you can activate to reduce the health of enemy heroes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105530/header.jpg?t=1690020138"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105530/header.jpg?t=1690020138",
+    "coop": true
   },
   {
     "appId": 675410,
@@ -206960,8 +206933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Simply wanted to find a job, but turned out to cause so much trouble. Then I received a mysterious test item... a young girl?! Am I gonna start living happily ever after? or just the prelude of a disaster! My story with her has just begun... Hope this game can make you feel a little touched.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1109460/header.jpg?t=1654877259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1109460/header.jpg?t=1654877259",
+    "coop": false
   },
   {
     "appId": 1179400,
@@ -207014,8 +206987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This hardcore hard style with high penalty and high reward requires players to deeply understand the complete motion system and various values, weapon activity, counterattack, enemy fury and execution, etc., with the uninterrupted fast-paced attack and defense of the enemy and the enemy, let the player experience Stimulating battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108560/header.jpg?t=1748582251"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108560/header.jpg?t=1748582251",
+    "coop": false
   },
   {
     "appId": 1173070,
@@ -207563,8 +207536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Perspective is an experimental platformer. The player avatar moves in a 2D space that transforms when the player changes perspective in 3D space. The player needs to use this mechanic navigate the 2D avatar to a goal in order to progress from level to level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1109410/header.jpg?t=1670244937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1109410/header.jpg?t=1670244937",
+    "coop": false
   },
   {
     "appId": 1153170,
@@ -208184,8 +208157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Shepherd of Light is a student made game where you control a young shepherd who loses his sheep, and must brave a wolf-infested forest to get them to safety. Rescue sheep with different special abilities and direct them to solve environmental puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106770/header.jpg?t=1617905667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106770/header.jpg?t=1617905667",
+    "coop": false
   },
   {
     "appId": 950260,
@@ -208879,5 +208852,95 @@ export const verifiedGames: Game[] = [
     "description": "Unfanged is a 2D action-platformer where you help Dracula's disappointing son fight back against the injustices he had to face. Jump, suck and stomp your way to the highscores! Stand against fierce boss battles, old acquaintances and new faces alike. Prove to all that dying is easy, living is hard!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408130/b28593132e843fc6e3ee4be14b034e1a7ff44806/header.jpg?t=1793393880",
     "coop": false
+  },
+  {
+    "appId": 2839160,
+    "name": "Enthrallor",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Enthrallor is a oldschool adventure puzzle game set in a world scarred by forgotten mage wars. You play as a young mage trapped inside a sentient, decaying armor called an Enthrallor that refuses to let him go. Are you smart enough to weasel your way out of this?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839160/26933a2315d3fcd0d2df97ab3f4dd0f7cc82091a/header.jpg?t=1779701250",
+    "coop": false
+  },
+  {
+    "appId": 4604180,
+    "name": "Once Upon",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "An AI-driven narrative RPG that grows alongside your focus sessions. Set a real-life task, start a 25-minute Pomodoro, and return to a fresh chapter written while you worked. Choose a fantasy cooking journey or a sci-fi survival mystery. Free AI built in.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4604180/ac305a8b68b3b20cfa39e54ae4b46cff969bb8d2/header.jpg?t=1779644145",
+    "coop": false
+  },
+  {
+    "appId": 4547570,
+    "name": "Recall Rogue",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "The knowledge roguelite. Answer questions to hit harder, skip them to die faster. The deeper you go, the more the dungeon punishes ignorance. Bosses shrug off everything but proven knowledge. 98 decks, 7 languages, 67,000 real facts. Guilt-free gaming, with added Anki import/export!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4547570/22ada8df2bdf4114c588070a95d0ac86133d2b5f/header.jpg?t=1781786921",
+    "coop": false
+  },
+  {
+    "appId": 4703450,
+    "name": "Another Zombie Shooter",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Every shot counts. A real-time accuracy tracker keeps you honest, rewarding precision over panic. Bullet spray, shell casings, muzzle flash, and tracer rounds bring every firefight to life. Headshots are rewarded. Missed shots are punished. Clear every wave to win. How long can you last?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703450/3292cbc005411062733c14b0e11c4bcb97e6f0dc/header.jpg?t=1795771951",
+    "coop": true
+  },
+  {
+    "appId": 4688580,
+    "name": "Fun Park Simulator: Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Rebuild an abandoned theme park in this first-person simulation. Build rides, shops, and decorations, keep guests happy, earn stars, unlock upgrades, hire staff, stop troublemakers, and turn your park into a famous attraction.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4688580/6b919430029a0b6844eb7a4b61f40c6978f2c196/header.jpg?t=1779603950",
+    "coop": false
+  },
+  {
+    "appId": 4692360,
+    "name": "Hero Company",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Run a hero recruitment agency! Question suspicious applicants, catch the liars, and hire only the real deal — before your gold runs out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692360/d45378b555d6599e79bf069e3687cab465167f95/header.jpg?t=1779602305",
+    "coop": false
+  },
+  {
+    "appId": 4465440,
+    "name": "Mulligan Keep",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Mulligan Keep is a cooperative deck building dungeon crawler where you play as one of four adventurers delving into a mages castle with up to three of your closest friends. Play cards to help you dodge monsters, escape traps and find your way closer to the hidden artifact.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465440/cf4c8d16a86189428362b16eb674f5efa403ee87/header.jpg?t=1779588675",
+    "coop": true
+  },
+  {
+    "appId": 3854540,
+    "name": "The Pinkman Files",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The Pinkman Files is a mini-game rich, fast paced, rhythm based combat game with a side of visual novel, that will challenge your detective skills and allow you to uncover the secrets of a peculiar town.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3854540/a13ebf1fe5cd5598eeb1a3e9631dbdacdfbde3a1/header.jpg?t=1794437397",
+    "coop": false
+  },
+  {
+    "appId": 4702360,
+    "name": "Crown Chaos",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Crown Chaos is a multiplayer party game where you try to gain points by being the only one in the zone while everyone else is trying to shove you off. Every time the zone moves, the game slows down and you pick an upgrade that changes how you play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702360/8f2d5b25e4a4ad6bffa5b378acbd9704c3620a4b/header.jpg?t=1794097863",
+    "coop": true
+  },
+  {
+    "appId": 4551370,
+    "name": "Knockout Carnival",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Knockout Carnival is an action-packed party game where every mode becomes a fight. Punch rivals, disrupt their plays, survive unpredictable challenges, and take on Solo Chaos or online multiplayer with up to 12 players.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551370/2ba4a3f5732330bfed8c3959c404c5b8152216e8/header.jpg?t=1787834929",
+    "coop": true
   }
 ];
