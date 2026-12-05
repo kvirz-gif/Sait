@@ -175493,15 +175493,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792780/81e6047266a2c5ddf8a2022e87a2b795d0932bb7/header.jpg?t=1780673816"
   },
   {
-    "appId": 4688660,
-    "name": "Hovertron Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Hoverboard your way through a physics-based platformer. Easy to learn but hard to master; Flow and flip through a series of levels to chase perfect runs. Compete on a global scoreboard, or hunt down the secrets hidden throughout the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4688660/a01dacc3c10d44fb2015c3fd9655fa062329a423/header.jpg?t=1780672849"
-  },
-  {
     "appId": 4744780,
     "name": "Loop Dungeon - Incremental Demo",
     "kind": "demo",
@@ -204819,8 +204810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WELCOME is a hardcore survival game that will be in a newer version with a bit of battleroyale style, where the task of the players is to survive on the map and wisely use sprint for stamina. Search for things to survive like food and drink, craft trees, stones and shrubs to extract the necessary resources to build a base where he can...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126100/header.jpg?t=1662041981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126100/header.jpg?t=1662041981",
+    "coop": true
   },
   {
     "appId": 1179010,
@@ -205287,8 +205278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "He was a skater frog, she said see ya later dog.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127470/header.jpg?t=1721532390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127470/header.jpg?t=1721532390",
+    "coop": false
   },
   {
     "appId": 1222260,
@@ -206726,8 +206717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "POWER is a moddable multiplayer FPS. Our community can create, share, and play endless content using the full power of Unreal Engine 4.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126850/header.jpg?t=1718297159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126850/header.jpg?t=1718297159",
+    "coop": true
   },
   {
     "appId": 1166090,
@@ -207374,8 +207365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to Stonyford, a small town nestled in the mountains. Here, everyone knows each other, and your neighbors are like family. Nothing bad ever happens here...until now. When a close friend is found dead by apparent suicide, the town is grieving. You most of all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127210/header.jpg?t=1738239991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127210/header.jpg?t=1738239991",
+    "coop": false
   },
   {
     "appId": 1151570,
@@ -207671,8 +207662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Serpent Fusion is a difficult puzzle game based on Snake where you grow longer by attaching boxes to your back instead of eating food. From this, you also gain the ability to stand still and move backwards, allowing you to reverse into boxes and stick to them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126260/header.jpg?t=1569694715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126260/header.jpg?t=1569694715",
+    "coop": false
   },
   {
     "appId": 1005950,
@@ -208148,8 +208139,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You wake up once again, but something has changed this time… Something is different… But everyone else is doing the same thing over and over again, just like they always do… You drift further and further into insanity with every action but you must escape… Don't go insane...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127620/header.jpg?t=1567600938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127620/header.jpg?t=1567600938",
+    "coop": false
   },
   {
     "appId": 1122960,
@@ -208193,8 +208184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A free platformer game with a bunch of unique enemies and landscapes. Jump your way through 24 different levels to find that delicious pint.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127360/header.jpg?t=1574356914"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127360/header.jpg?t=1574356914",
+    "coop": false
   },
   {
     "appId": 748940,
@@ -209148,6 +209139,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4501100/459b39ca4f87e274a756327a6177b6faf7d89d0d/header.jpg?t=1793242828",
+    "coop": false
+  },
+  {
+    "appId": 4966610,
+    "name": "PRIEST Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Lead an army as its healer in PRIEST: a fantasy autobattler with an emphasis on healing. Arrange your army, keep them alive, and grow them in strength and number using four talent trees. Battle across 23 campaign levels then see how far you can get in endless mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966610/4949b6209d32988d7bb35f34b2303403ecc09ca7/header.jpg?t=1795308434",
     "coop": false
   }
 ];
