@@ -124418,15 +124418,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116100/f7b64573b29017cdb3b43850658d92ed479837b8/header.jpg?t=1787605474"
   },
   {
-    "appId": 4699820,
-    "name": "Neuville Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Neuville, Survivors combines tower defense, exploration, and roguelike gameplay. By day, explore a planet tile by tile to gather energy and build your defenses. By night, defend your vehicle and upgrade your two decks after each run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699820/09111baafe59920b2a51a7d1218d9430e03758e1/header.jpg?t=1796290234"
-  },
-  {
     "appId": 5088500,
     "name": "Duck Duck Gone Demo",
     "kind": "demo",
@@ -159568,8 +159559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slash the enemies, improve yourself, join to arena, kill monsters, skeletons, golems.Join the infinity adventure of the Risnuch!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141170/header.jpg?t=1676919573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141170/header.jpg?t=1676919573",
+    "coop": false
   },
   {
     "appId": 2225130,
@@ -168851,15 +168842,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776910/7df323d8f4db54b63dabaaa594f978d4dd8fc7d2/header.jpg?t=1781552417"
   },
   {
-    "appId": 4699690,
-    "name": "Horrorvania Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The protagonist's wife disappears under mysterious circumstances in an enigmatic place shrouded in terrifying rumors. As the protagonist, embark on a search for her. The demo version features three locations and one boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699690/1e3dad97a8d5cd2639e1151dff492e4ef8dd2952/header.jpg?t=1781197070"
-  },
-  {
     "appId": 4736030,
     "name": "Vape Store Miami Demo",
     "kind": "demo",
@@ -173338,8 +173320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore through Idle Campaign! A DnD-inspired idle/incremental game about slaughtering enemies with a group of heroes through an endless campaign!This game has no rebirth; level continuously without having to repeat levels!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141320/header.jpg?t=1754004261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141320/header.jpg?t=1754004261",
+    "coop": false
   },
   {
     "appId": 2104450,
@@ -176015,15 +175997,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749730/c5b10ff798120017513eaf4d1ea84708a61e5bca/header.jpg?t=1780599278"
   },
   {
-    "appId": 4701020,
-    "name": "Medic Please! Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701020/e6c2c36c7714ad3f730c182c0884188f0882fec3/header.jpg?t=1780599216"
-  },
-  {
     "appId": 4789980,
     "name": "Plant Game Demo",
     "kind": "demo",
@@ -176985,15 +176958,6 @@ export const verifiedGames: Game[] = [
     "description": "Late Ming: Magistrate Simulation and Management is a county-building sim set in the chaotic late Ming Dynasty. Rule as a magistrate, rebuild your border town, raise troops, gather intelligence, explore underground treasures, and expand your power across overseas islands amid endless chaos.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745540/f2ab6f934639b1198eec472c377809e8f6024219/header.jpg?t=1780527734"
-  },
-  {
-    "appId": 4699100,
-    "name": "Slay the Horde Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699100/024df761336cd1188acdc4a09cf51ba83fe92c02/header.jpg?t=1789571559"
   },
   {
     "appId": 4770820,
@@ -190447,8 +190411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Use an in-game computer to chat with friends to stay connected and help each other. Explore your 'empty' apartment building for items to assist them and uncover lost messages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141030/header.jpg?t=1743586642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141030/header.jpg?t=1743586642",
+    "coop": false
   },
   {
     "appId": 1660910,
@@ -194983,8 +194947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chroma: Bloom and Blight is a truly free-to-play competitive card game set in the story-rich lands of Arholt. Every card and game mode in Chroma is free, including all future expansions. Find your hero, build your deck and tell your story...without worrying about the cost of cards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140740/header.jpg?t=1612495535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140740/header.jpg?t=1612495535",
+    "coop": true
   },
   {
     "appId": 1378060,
@@ -202903,8 +202867,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play a story-driven room escape game with unique puzzles enjoyed by tens of millions of players. Solve mysteries, puzzle through escape rooms, and find the clue that will crack the case in a critically acclaimed puzzle adventure game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141020/6c77afd2ab038aec6a39ecba2d72f6b6aa197850/header.jpg?t=1786084038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141020/6c77afd2ab038aec6a39ecba2d72f6b6aa197850/header.jpg?t=1786084038",
+    "coop": false
   },
   {
     "appId": 1014240,
@@ -205935,8 +205899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "You are a wizard tasked with defending the castle from invading monsters. Inside the castle, you can manage resources, harvest crops, gain experience points to level up, and learn new skills and abilities to battle increasingly powerful enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141150/header.jpg?t=1747582427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141150/header.jpg?t=1747582427",
+    "coop": false
   },
   {
     "appId": 1169510,
@@ -206708,8 +206672,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Niche Puzzle RPG that can be played for 10,000 hours.　A resource management game with overwhelming &quot;functionality&quot; to conquer games with overwhelmingly high difficulty.　This game is inspired by Tower of the Sorcerer.　(The free main package can only be played for just 1000 hours.)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141290/header.jpg?t=1787525314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141290/header.jpg?t=1787525314",
+    "coop": false
   },
   {
     "appId": 1176460,
@@ -207437,8 +207401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lovecraft. Procedural generation. Roguelike experience. Digging. Cosmic horror. The Chasm has opened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140900/header.jpg?t=1662038821"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140900/header.jpg?t=1662038821",
+    "coop": false
   },
   {
     "appId": 1100270,
@@ -207860,8 +207824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "◇２時間程度のホラーノベルアドベンチャー◇　悪夢からは逃げられない。日向ヨウは夢を見た。中学生のころのなつかしい思い出だ。しかし、ヨウにはそのころの記憶がなかった。なぜ記憶がないのか。なぜ、今になって思い出したのか。 ヨウはかつての面影をもとめてなつかしの校舎へ向かう。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141660/header.jpg?t=1633498586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141660/header.jpg?t=1633498586",
+    "coop": false
   },
   {
     "appId": 1025230,
@@ -208040,8 +208004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DISCLAIMER: Made by one dev. Slaveblade is the story of Idraxymus the Enslaver. Already dead and tormented, Idraxymus makes a deal for resurrection. Everything in his path must be slain and his final destination is a mystery. Slaveblade is an exploration about what it means to live and die.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141640/header.jpg?t=1589986096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141640/header.jpg?t=1589986096",
+    "coop": false
   },
   {
     "appId": 1127620,
