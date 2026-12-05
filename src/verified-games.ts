@@ -96869,15 +96869,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247760/0c92302dc3e9d9774e9e48d280a41143b00d8702/header.jpg?t=1789980149"
   },
   {
-    "appId": 4664560,
-    "name": "THE BOY'S WORD DEMO",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A prologue to the visual novel &quot;The Boy's Word.&quot; Spend Lena's last evening before moving to a new Moscow suburb, right up to her first day at a new school. A 10-15 minute atmospheric demo with a few branching choices - the start of a story about growing up, friendship and the price of belonging.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664560/433a9ac11092fceb9faaf40a9b4af644857caf58/header.jpg?t=1792239092"
-  },
-  {
     "appId": 5197210,
     "name": "Project Burnout Demo",
     "kind": "demo",
@@ -113533,8 +113524,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;AfterM.A.T.H. (Mobile Arsenal Tactical Hunter)&quot; is a sci-fi action game where players pilot advanced mechs to combat the deadly Venomarch creatures. Engage in diverse missions including enemy elimination, hive destruction, new weapon testing, and giant boss battles in a post-apocalyptic world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092610/header.jpg?t=1747128571"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092610/header.jpg?t=1747128571",
+    "coop": false
   },
   {
     "appId": 3050010,
@@ -163640,15 +163631,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821840/f9af2c566efef0c4d1d26dc6ee15dd0c9d54ca5e/header.jpg?t=1785819317"
   },
   {
-    "appId": 4664190,
-    "name": "The Lucky Hive Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play poker with your friends in The Hive! Relax, enjoy yourself, maybe you'll get a royal flush? Who knows what else you might get? Lots to uncover in this simple game of poker...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664190/b12898bf7210d41d615875cf6c56c9753667f52a/header.jpg?t=1781530108"
-  },
-  {
     "appId": 4744890,
     "name": "Save Princess Torosso Demo",
     "kind": "demo",
@@ -173158,8 +173140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《梦塔防》是一款由杭州电魂自主研发的全新形式的塔防类客户端网络游戏，集经典塔防玩法之大成，并拥有独特的竞技塔防模式，丰富的收集和养成要素更是令人欲罢不能，结合时下流行的各种玩法元素，开创全新竞技塔防网游模式！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091740/header.jpg?t=1661999363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091740/header.jpg?t=1661999363",
+    "coop": true
   },
   {
     "appId": 2050150,
@@ -174886,8 +174868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DEPO is a first person 3D platformer where you control a rebel pixel inside a computer with an evil Operating System governing everything. You'll find final bosses, cinematic scenes, arcade mini-games, 70 huge levels full of surprises, ¡and big stories to discover!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091320/header.jpg?t=1768253690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091320/header.jpg?t=1768253690",
+    "coop": true
   },
   {
     "appId": 1763150,
@@ -175941,15 +175923,6 @@ export const verifiedGames: Game[] = [
     "description": "CONNECTION ESTABLISHED TO 137 BETA BRANCH WELCOME USER",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748340/14a00b8f4adfa819640b52434c40e8ce78fde061/header.jpg?t=1780646691"
-  },
-  {
-    "appId": 4664290,
-    "name": "Blueprint: EV Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Blueprint: EV is a single-player strategy game about founding an electric vehicle company and running it through six fiscal years. Make three founding decisions, then guide pricing, production, R&amp;D, and finance across 24 quarters of real P&amp;L against three rival companies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664290/50a105746c0b95fdc7ce030006ec0001bdc3ad05/header.jpg?t=1784103919"
   },
   {
     "appId": 2470150,
@@ -196513,8 +196486,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BOMJMAN is a hardcore indie shooter, based on the author’s cartoon of the same name, about a hobo-superhero, who punishes evil in the futuristic city, ridden with crime. Evil must be defeated but our hero must answer one question – what for?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092040/header.jpg?t=1684155541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092040/header.jpg?t=1684155541",
+    "coop": false
   },
   {
     "appId": 1382160,
@@ -197854,8 +197827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "👹 Puny humans have entered your domain and think they can chase you out of it – prove them wrong. Use your fiery breath and incredible agility to defend your Cathedral for as long as possible and let this fast-paced, arcade, endless arena FPS transport you back to the 90s! 👹",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091590/header.jpg?t=1793362878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091590/header.jpg?t=1793362878",
+    "coop": false
   },
   {
     "appId": 1448940,
@@ -202894,8 +202867,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Block&quot; is a 2D puzzle type game, inspired by &quot;I wanna fa trap&quot;, which is highly difficult and highly recommended for players who like challenges. In the game, the player mainly controls a box that can change the color to play the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1093870/header.jpg?t=1589540298"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1093870/header.jpg?t=1589540298",
+    "coop": false
   },
   {
     "appId": 1259000,
@@ -206322,8 +206295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drainlive is an Action RPG with a unique gameplay and experience, very different from its peers, focused on frenetic battles and a very well developed PVP. With regular updates it constantly improves and evolves its gameplay, features and heroes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092150/header.jpg?t=1792807089"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092150/header.jpg?t=1792807089",
+    "coop": true
   },
   {
     "appId": 454240,
@@ -207122,8 +207095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A town flourished with woodworking and mining, &quot;Babel's Hill Top&quot;. A Ruggles family who contributed greatly to the development of this town several centuries ago. The tragedy that happened at the residence of them. In this residence where blood and hatred are ingrained, their nightmare begins.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1094030/header.jpg?t=1679572226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1094030/header.jpg?t=1679572226",
+    "coop": false
   },
   {
     "appId": 1108560,
@@ -207671,8 +207644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Original Pre-Alpha of Hello Neighbor, a Stealth Horror Game about sneaking into your neighbor's house and figuring out what he's hiding in the basement. Play against an advanced AI that learns from your actions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092700/header.jpg?t=1781539055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092700/header.jpg?t=1781539055",
+    "coop": false
   },
   {
     "appId": 1109410,
@@ -208283,8 +208256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A local team-based multiplayer game for 2-4 players where players control rats and score points by feeding a ball of cheese to their team’s giant baby rat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1090960/header.jpg?t=1788522344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1090960/header.jpg?t=1788522344",
+    "coop": true
   },
   {
     "appId": 719630,
@@ -208806,6 +208779,24 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "HOA Sim is a comedic suburban patrol game where you enforce neighborhood rules as an overzealous homeowners association officer. Cruise the streets, inspect properties, issue citations, and chase your daily fine quota while balancing speed, accuracy, and pure petty power.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661020/713f6bedaf126167403f336dfce3787aaa8f36e8/header.jpg?t=1790617116",
+    "coop": false
+  },
+  {
+    "appId": 5405120,
+    "name": "Lyra Mahjong manager",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "&quot;Lyra Mahjong Manager&quot; is a career simulation game for professional mahjong players. Players will oversee a mahjong team, and a mahjong players, experiencing the full spectrum of mahjong league matches.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405120/0783a9d4df3f7d0df00d2dd27e64e3440d8f614c/header.jpg?t=1793505865",
+    "coop": false
+  },
+  {
+    "appId": 5410110,
+    "name": "MEOWBOUND LEGENDS Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "MEOWBOUND LEGENDS is an idle RPG starring a cast of adventurous cats! A group of cats finds themselves transported to another world, where they build a village of their own. They'll head out to fight monsters, collect equipment, and grow stronger—all on their own.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410110/8b1ad74c3c94de1cf3de4b7ba90d730e0b24d507/header.jpg?t=1794641364",
     "coop": false
   }
 ];
