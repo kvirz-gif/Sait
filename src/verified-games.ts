@@ -27083,15 +27083,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374510/f39d851bbe7ba7d3a8b27d28611d7c6384fd6907/header.jpg?t=1795169186"
   },
   {
-    "appId": 4670440,
-    "name": "Bunny Tower Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try Bunny Tower free for 3 days! Hop up an endless tower through 8 colorful worlds, dodge breaking platforms, ride springs and grab coins. The demo includes 6 bunnies with unique abilities. Enjoyed it? The full game unlocks all 35 skins.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670440/1df1369a927438fb4838315dec2d597bb7e2961d/header.jpg?t=1795170056"
-  },
-  {
     "appId": 5472990,
     "name": "猫猫放置",
     "kind": "free",
@@ -38312,7 +38303,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "A roguelike tower defense where you draw the road the enemy walks. Drive back the mist around you if you want to survive, protect your torches and hold the hill. A final boss will be waiting for you in this free demo of The Long Watch.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300940/d4b5d07376d8215358d7d0d131c396d2827a0dad/header.jpg?t=1792413039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300940/d4b5d07376d8215358d7d0d131c396d2827a0dad/header.jpg?t=1796343613"
   },
   {
     "appId": 5402610,
@@ -38780,7 +38771,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Turn your desktop into a living battleground! In this free-to-play idle RPG, your stickman fighter battles while you work. Collect loot and chests, merge items into stronger gear, improve your build, and hunt for rare tradable items.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177210/236485322914f5583ab8c8421014179c2a9b7df8/header.jpg?t=1792562606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177210/236485322914f5583ab8c8421014179c2a9b7df8/header.jpg?t=1796468161"
   },
   {
     "appId": 4025880,
@@ -144781,8 +144772,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Man Came Around is a survival game with narrative choices. Play five activists fleeing a police state. Cross the border. Evade the cops. Scavenge resources. Survive the elements. Will you put your group at risk to help others along the way, or betray your principles to survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104920/header.jpg?t=1735656733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104920/header.jpg?t=1735656733",
+    "coop": false
   },
   {
     "appId": 2465830,
@@ -160911,15 +160902,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727570/aaf9d51c8a76dea65005e483182a6c1271d2a7d1/header.jpg?t=1781555319"
-  },
-  {
-    "appId": 4670790,
-    "name": "Stone to Stove Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670790/26c249dd5d53c9f858bab82ce344f22c92f90353/header.jpg?t=1781553644"
   },
   {
     "appId": 2583820,
@@ -177284,15 +177266,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4736320/83f87b5dd093f41c389c10fe429e94e784abc527/header.jpg?t=1780523958"
   },
   {
-    "appId": 4670280,
-    "name": "BEATSHIFT ARENA Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fight to be the last color standing in a beat-synced arena shooter where every song reshapes the battlefield, fallen players become physical cover, and taking damage turns you into a massive moving target.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670280/e41fa1152dd0f794d725e24665013ad612edb807/header.jpg?t=1795972745"
-  },
-  {
     "appId": 4717210,
     "name": "RuneKingdom Demo",
     "kind": "demo",
@@ -177399,15 +177372,6 @@ export const verifiedGames: Game[] = [
     "description": "A free taste of the ultimate voice-controlled precision platformer! Survive the first 19 camera zones of a brutal, foddian-style map. Test your vocal cords (or controller skills) in this hardcore rage game demo. Practice Mode included!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725120/aeb9ac726afec7788b6508d7cbfb6efc4f10b280/header.jpg?t=1780518042"
-  },
-  {
-    "appId": 4671150,
-    "name": "Tessera Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "You've been handed a Tessera — a ticket into an underground tactical combat league. Build your roster, manage the money, call the strategy, and fight for the championship from behind your broker's desk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4671150/a195da981a595fc56786f2b914d2b6390edfa803/header.jpg?t=1780517348"
   },
   {
     "appId": 4780130,
@@ -182770,8 +182734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Arcadius is a relaxing but grindy multiplayer resource gathering sim. Explore an open world while collecting and gathering 100s of unique resources with other players. Compete to be the best at your skill &amp; enjoy over 90 achievable achievements on launch.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105130/header.jpg?t=1790184470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105130/header.jpg?t=1790184470",
+    "coop": false
   },
   {
     "appId": 1857550,
@@ -195631,8 +195595,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Dragon Call&quot; is a non P2W card game. In the ancient war, the demigods expelled the Dragon Legion, but the effects of the war will never disappear. For thousands of years, intruders often ravaged the land. Now the summoners rise, they can use the energy of the earth to summon various helpers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101420/header.jpg?t=1718604878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101420/header.jpg?t=1718604878",
+    "coop": true
   },
   {
     "appId": 1337650,
@@ -199285,8 +199249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "About: The Tower of TigerQiuQiu is a nes-like game collection include：Super Tigerio、Bomber Tiger、Ninja Tiger:QiuQiu、Tiger Tank G、Tiger 1952 etc",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1103410/header.jpg?t=1608686008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1103410/header.jpg?t=1608686008",
+    "coop": false
   },
   {
     "appId": 1383670,
@@ -199987,8 +199951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pakicetus is a deep-sea rogue-lite exploration game. As captain of the Salvation, you must balance resource collection, system upgrades, and a dwindling food supply as you battle against an unknown enemy bent on stopping your search for a new home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105240/header.jpg?t=1596831324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105240/header.jpg?t=1596831324",
+    "coop": false
   },
   {
     "appId": 1356800,
@@ -203659,8 +203623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Because who wouldn't want to get trapped in an elevator with a yappy little dude? Check out this totally unique remake of the old-school RPGs. Run amok in a tower full of gold, weapons, magic, and of course--enemies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102740/header.jpg?t=1696509487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102740/header.jpg?t=1696509487",
+    "coop": false
   },
   {
     "appId": 1215750,
@@ -204909,8 +204873,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Players can access the map option in campaign mode, and choose different maps to fight on. Players can only access three maps in the beginning. You can only unlock advanced maps when you upgrade to the silver or gold level of your current class.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104320/header.jpg?t=1592748580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104320/header.jpg?t=1592748580",
+    "coop": true
   },
   {
     "appId": 1236070,
@@ -205071,8 +205035,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“You are Celest, a young innocent creature. Celest awakens, no memories, no notion of the change that is happening around her. She is simply alone. The one thing that drives her forward, is to find the answer; “What am I?”",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101050/header.jpg?t=1582321415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101050/header.jpg?t=1582321415",
+    "coop": false
   },
   {
     "appId": 1065550,
@@ -206187,8 +206151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grab your hats and your food, it's time for a mage battle! Dive in a world where magic makes everyone crazy for power and food. Choose your special mage and combine your magic towards victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101170/header.jpg?t=1576248882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1101170/header.jpg?t=1576248882",
+    "coop": true
   },
   {
     "appId": 1141150,
@@ -206681,8 +206645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Mages are as powerful as their imagination.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102940/header.jpg?t=1574488654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102940/header.jpg?t=1574488654",
+    "coop": false
   },
   {
     "appId": 1008580,
@@ -208824,6 +208788,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "This is cozy game where you have arrived to planet Earth at the golden age of the 70's. Collect little trinkets, admire your trophies and nurture plants you have found. Relax and enjoy the music!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704190/74c498292fda05af2e1c9af6b49560b2968d9362/header.jpg?t=1779702306",
+    "coop": false
+  },
+  {
+    "appId": 5372380,
+    "name": "Little Waters Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372380/2d45d485a66a1c5a91fac3191511de410fede355/header.jpg?t=1793397881",
+    "coop": false
+  },
+  {
+    "appId": 4298970,
+    "name": "GG Land: Build & Play",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A game where building is fun and easy. Featuring a challenge mode to truly test your skills in building! Once you are done, you can share your creation with your friends and see if they can beat your time!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298970/cb94a37c535bd59148f17950eaea521fc6c24b2f/header.jpg?t=1793583661",
+    "coop": false
+  },
+  {
+    "appId": 5474890,
+    "name": "Cultist: The Ritual  Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474890/3e2524279c9e39eb63d49694ce9bc895662cf4f3/header.jpg?t=1793396835",
+    "coop": false
+  },
+  {
+    "appId": 5503030,
+    "name": "Grid & Loot Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503030/2d6fc4f8b000d48630ad1af3cf2f03ca58905c81/header.jpg?t=1793396765",
+    "coop": false
+  },
+  {
+    "appId": 5495960,
+    "name": "Grave Ambition Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495960/46b902e0dc35eede0c8feaf54b19f5f3ed00aa82/header.jpg?t=1793396638",
+    "coop": false
+  },
+  {
+    "appId": 5477890,
+    "name": "装甲奇兵 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Drive Eileen's Ghost tank through waves of enemies across three demo stages: Desert, Twin Bridges and Frostline Railway. Clear Easy to unlock Hard and Nightmare for each stage, and complete all three to see Eileen's ending. Wishlist Armored Raiders for more.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477890/c942b31c67c9d51b9e2e2668722dc50c1a1c1414/header.jpg?t=1794790318",
+    "coop": false
+  },
+  {
+    "appId": 5460790,
+    "name": "Frogball Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Classic 90's GameBoy style Pinball... this time with frogs! Compete against your friends and the world for the highest scores on 8 unique, interlinked pinball tables. It's fast, fun and impossible to put down!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460790/855432ea56f20bc48247f4be31d61230d2409909/header.jpg?t=1793395610",
+    "coop": false
+  },
+  {
+    "appId": 5488800,
+    "name": "天空のミーニャ Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "You’ll control Minya as she takes on the graduation exam at Sky Magic Academy, aiming to pass the exam and graduate. If you defeat a host of enemies and take down the final boss, Minya will graduate successfully. This game focuses primarily on third-person combat and treasure hunting.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5488800/aec16e03a861a2b1783bfd4133d8a276e4409413/header.jpg?t=1793394938",
+    "coop": false
+  },
+  {
+    "appId": 5444390,
+    "name": "Card Counters Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Card Counters is a stimulating mashup of two other popular games – the memory card game Concentration, and the casino card game Blackjack. The object of the game is to find sets of three cards that total 21 within the number of allotted turns per round.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5444390/e4e968424bfdabf278e7eb7e5f06e365d0dc2598/header.jpg?t=1793404928",
+    "coop": false
+  },
+  {
+    "appId": 5408130,
+    "name": "Unfanged: All fight, no bite Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Unfanged is a 2D action-platformer where you help Dracula's disappointing son fight back against the injustices he had to face. Jump, suck and stomp your way to the highscores! Stand against fierce boss battles, old acquaintances and new faces alike. Prove to all that dying is easy, living is hard!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408130/b28593132e843fc6e3ee4be14b034e1a7ff44806/header.jpg?t=1793393880",
     "coop": false
   }
 ];
