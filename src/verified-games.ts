@@ -44576,7 +44576,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Necrotel: No Checkout is a unique management and crafting simulator set within the walls of a grim, gothic hotel. You play as an underground surgeon managing a getaway for eccentric nobles and monsters to fund your forbidden necromantic experiments.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258250/f7f2b52817048c307c0d0e701c200622d9ec8234/header.jpg?t=1793097477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258250/f7f2b52817048c307c0d0e701c200622d9ec8234/header.jpg?t=1796390641"
   },
   {
     "appId": 5359520,
@@ -44585,7 +44585,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "A multiplayer junkyard game for 1 to 4 players, as a team or as rivals. Smash junk with a sledgehammer, sort it, bale it and sell it in town. Invent machines and vehicles, build a line that runs itself, and turn a pile of scrap into a machine empire",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359520/a1b8ae9e93620450d9eb992cb464ca928f2223c3/header.jpg?t=1795002497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359520/a1b8ae9e93620450d9eb992cb464ca928f2223c3/header.jpg?t=1796393255"
   },
   {
     "appId": 5338390,
@@ -113506,8 +113506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bop your banana.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128980/header.jpg?t=1720381012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1128980/header.jpg?t=1720381012",
+    "coop": false
   },
   {
     "appId": 2999540,
@@ -169013,15 +169013,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4793790/ac1e456bc597a8525c2a9937471f6d24aec8e48c/header.jpg?t=1781188645"
   },
   {
-    "appId": 4690510,
-    "name": "Warding Witches Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Warding Witches Demo offers a classic, unapologetic bullet hell shoot ‘em up challenge while also putting defense into players’ hands. Experience an adrenaline-filled flow alternating between attacking, defending and dodging.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690510/af08b19994038c3ef9c999c1b43fb8d26a10969f/header.jpg?t=1781709310"
-  },
-  {
     "appId": 4484040,
     "name": "Brainkilled Demo",
     "kind": "demo",
@@ -169596,15 +169587,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4764500/6d7acee98f1e1beb5343615978a5bbe32cf97ad0/header.jpg?t=1781087607"
-  },
-  {
-    "appId": 4690560,
-    "name": "Increbouncer Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Increbouncer is a short incremental ball game where you launch balls, earn two different currencies from wall bounces and ball collisions, unlock new balls, and level up a skill tree to maximize your income.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690560/f2604260f82e522313cc9c067ddecf175aa50aba/header.jpg?t=1781086390"
   },
   {
     "appId": 4724750,
@@ -175673,15 +175655,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788740/968195e63572b4c378940524651498c102602e5c/header.jpg?t=1780654771"
   },
   {
-    "appId": 4690530,
-    "name": "Shepherd Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A post‑apocalyptic visual novel centering on humanity, violence and faith. In the wasteland where human civilization has collapsed and all order crumbled, what conflicts and connections will arise from the encounter of a handful of survivors? Is death the end? And how shall a new world dawn?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690530/378543a14b8c4956e4535d92ce8baeb93a2c3f5d/header.jpg?t=1780653913"
-  },
-  {
     "appId": 4715920,
     "name": "SCAVENGER ZERO Demo",
     "kind": "demo",
@@ -176013,15 +175986,6 @@ export const verifiedGames: Game[] = [
     "description": "Sanctus Wars is a small indie dark fantasy action game. Summon hellish units, cast spells, grow your heroine, and defend the portal against waves of enemies.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753200/bf513c327623d75d47fa395651dacf65f84c2782/header.jpg?t=1783433616"
-  },
-  {
-    "appId": 4690250,
-    "name": "Billion Egg Farm Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Billion Egg Farm is a first-person automation game where you put chickens to work laying eggs and build production lines for eggs, meat, and processed goods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690250/bc2d630d17a651f8f09514167f1835b708e9d91e/header.jpg?t=1790425099"
   },
   {
     "appId": 4712770,
@@ -195775,8 +195739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore vast, forgotten lands, cryptic abandoned ruins, and mysterious caverns, in this open-world voxel action-RPG. Create your own uniquely crafted class. Build multiplayer dungeon, PvP, or siege experiences. Run, vault, and leap effortlessly across endless wilderness, or delve deep underground.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129730/header.jpg?t=1610045205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129730/header.jpg?t=1610045205",
+    "coop": true
   },
   {
     "appId": 1301770,
@@ -195874,8 +195838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "NERTS! Online is a fast-paced competitive solitaire game for you and up to five of your friends, played the same way we play it at the Zachtronics office!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131190/header.jpg?t=1667070415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131190/header.jpg?t=1667070415",
+    "coop": true
   },
   {
     "appId": 1471250,
@@ -206258,8 +206222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "It's fight or flight! Battle it out in the sky as four unique combatants in this free movement fighting game. It's anyone's game, think on the fly! Play with up to four players locally or online with Steam Remote Play Together!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130510/header.jpg?t=1721532283"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130510/header.jpg?t=1721532283",
+    "coop": true
   },
   {
     "appId": 1169430,
@@ -206852,8 +206816,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight through enemies with multiple tools and shut down a massive computer in this arcade-style thriller! Non-Woke | Non-AI GRX",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130970/674c2a9e6a50946a7f8fce84f588a48dbf6179f0/header.jpg?t=1794059992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130970/674c2a9e6a50946a7f8fce84f588a48dbf6179f0/header.jpg?t=1794059992",
+    "coop": false
   },
   {
     "appId": 1153130,
@@ -206960,8 +206924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Disfruta de esta porción del juego RPG Old School, encarna a este detective que investiga una serie de asesinatos perpetrados por una secta satánica, impide que se desate el caos y evita que &quot;el culto&quot; reviva a un antiguo demonio del infierno.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129480/header.jpg?t=1575430217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129480/header.jpg?t=1575430217",
+    "coop": false
   },
   {
     "appId": 1180790,
@@ -207131,8 +207095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Connect blocks of the same colors on the constantly changing gravity! Try to survive as long as possible - you can call for help many mighty powerups or even craft your own!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129690/header.jpg?t=1767279981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129690/header.jpg?t=1767279981",
+    "coop": false
   },
   {
     "appId": 1151060,
@@ -207167,8 +207131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lodestone is a single player action spellcaster made exclusively for VR. Hold the power to summon and bend stones at your will, prove yourself against enemies while exploring an underground world and do your best to get to the end! We dare you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129650/header.jpg?t=1657543335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129650/header.jpg?t=1657543335",
+    "coop": false
   },
   {
     "appId": 780820,
@@ -207347,8 +207311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Come at visit us (virtually) at our office in Las Palmas de Gran Canaria. Enjoy a very simple VR sandbox experience for all, VR newbies and enthusiasts. Experience in first person the sensations of a digital twin environment. Learn how to move around and interact with objects in VR.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129550/header.jpg?t=1571738198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129550/header.jpg?t=1571738198",
+    "coop": false
   },
   {
     "appId": 1165490,
@@ -209148,6 +209112,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lead an army as its healer in PRIEST: a fantasy autobattler with an emphasis on healing. Arrange your army, keep them alive, and grow them in strength and number using four talent trees. Battle across 23 campaign levels then see how far you can get in endless mode.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966610/4949b6209d32988d7bb35f34b2303403ecc09ca7/header.jpg?t=1795308434",
+    "coop": false
+  },
+  {
+    "appId": 5420020,
+    "name": "Cuby Clicker Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420020/121b9e57dd3876c9c9088441314110f48ffa4660/header.jpg?t=1793142628",
+    "coop": false
+  },
+  {
+    "appId": 4289850,
+    "name": "Rat of Infinity: Idle Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Click, collect and upgrade your lab. Rat of Infinity is an idle clicker where you obtain vials, gather scientific cards, prestige your lab and chase endless heights!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289850/edd24fde74d897ddc23e7f71ac033398b566c584/header.jpg?t=1776983374",
+    "coop": false
+  },
+  {
+    "appId": 4488380,
+    "name": "Cat Adventure",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Cat Adventure is a fast-paced 2D endless rooftop platformer where you chain precise jumps, use power-ups, chase high scores, and unlock cosmetic cat and platform skins.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488380/9ed0d14ee1ffaa4dc6dd870bf832f37734c103b9/header.jpg?t=1776987121",
+    "coop": false
+  },
+  {
+    "appId": 4563570,
+    "name": "Battle 3D - Strategy game",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Control the military units from above or handle whichever one you want.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563570/15cf7f4c906c560842c3c40a519b7f823af0ca56/header.jpg?t=1795782630",
+    "coop": true
+  },
+  {
+    "appId": 4582030,
+    "name": "Coin$ Pusher Ltd",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Push money into a hole, and do it quickly. If you are squeamish about using your left mouse button, beware! This is a tactile, satisfying, short 20-40 minute experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582030/903c0d2db80798f7d728b77b6f3dd03e26e29e1c/header.jpg?t=1776972043",
+    "coop": false
+  },
+  {
+    "appId": 4559300,
+    "name": "Yuumi-Chan: Rent is Due!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this city, not even the power of friendship can stave off the threat of rising housing costs. So, put on your glittery big girl gloves, and get ready to punch, bash, thwack, and twinkle through enemies to rack up a small fortune of rent funds in Yuumi-Chan: Rent is Due!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559300/52eecdbc3c0365e841fb957948dbbdf9ef19e7b1/header.jpg?t=1776956312",
+    "coop": false
+  },
+  {
+    "appId": 4602960,
+    "name": "Elusive Ilan",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A 3D arena fighter bullet hell where you must dodge, dash, block and cast musical spells to defeat your many enemies. Challenge yourself In a world where the source of your power is music itself. Do you have what it takes to be called the elusive Ilan?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602960/69d292bf4149e9e8d408f73487fc80fadd5d6a63/header.jpg?t=1776952563",
+    "coop": false
+  },
+  {
+    "appId": 3831400,
+    "name": "Anchor's Lament",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Anchor's Lament is a multiplayer roguelite strategy game where you build your team to fight other players with a unique gameplay mechanic! Everything follow the beat of the anchor!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3831400/d627d8d3dab94914ae56083de543c28342a60db9/header.jpg?t=1776946943",
+    "coop": false
+  },
+  {
+    "appId": 3327820,
+    "name": "Escape Camp Stranded",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "First person, single player horror game with puzzle elements. Solve the puzzles and explore to Escape Camp Stranded.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327820/header.jpg?t=1795195508",
+    "coop": false
+  },
+  {
+    "appId": 2310850,
+    "name": "Sophie's Grids",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Solve scrambled grids by turning their rows and columns.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310850/875208620d4c4cefd2925012acef892679d5188a/header.jpg?t=1776933496",
     "coop": false
   }
 ];
