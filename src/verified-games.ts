@@ -35108,7 +35108,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A first-person 3D online murder mystery for you and your friends. Each player takes a role, walks the same crime scene, hunts for clues, and argues their way to the truth. Start with a free case. For paid episodes, one player buys and the whole group joins.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451420/1090b95376c31806ce4fcfef8637ce433bdb002d/header.jpg?t=1795760502"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451420/1090b95376c31806ce4fcfef8637ce433bdb002d/header.jpg?t=1796379133"
   },
   {
     "appId": 5553480,
@@ -53962,8 +53962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Multiverse Designer is a 3D virtual tabletop and map creator, a unique toolbox for storytellers. Create any kind of scene, environment, character or cutscenes you can imagine, for any setting from fantasy to sci-fi, horror, cyberpunk..., in the most immersive RPG experience you've ever played!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1068500/4147d69244714e54ccaf2169289a97e6bf4afcf3/header.jpg?t=1773406476"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1068500/4147d69244714e54ccaf2169289a97e6bf4afcf3/header.jpg?t=1773406476",
+    "coop": true
   },
   {
     "appId": 3979420,
@@ -116912,15 +116912,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895980/0ddaf957d9b13901b29918c01216f6107e0cf1da/header.jpg?t=1788335611"
   },
   {
-    "appId": 4647200,
-    "name": "Ashen Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free opening of Ashen: fight the creatures of the Ember, climb the Ember Crypt and wear your build. Between fights, fish, farm and cook in Braseval. A top-down pixel art action RPG, made solo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4647200/e28bf5e04ef4c547d145e076d1c3006326805187/header.jpg?t=1793773449"
-  },
-  {
     "appId": 4948880,
     "name": "Type the World Demo",
     "kind": "demo",
@@ -127951,8 +127942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover a humorous, supernatural adventure with a jester's ghost seeking revenge on the king. Use spectral powers to haunt and vex in a kingdom blending comedy with gothic horror. Become the master of spectral pranks in this unique, ghostly rebellion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072090/header.jpg?t=1727563239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072090/header.jpg?t=1727563239",
+    "coop": false
   },
   {
     "appId": 2622750,
@@ -156296,15 +156287,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866190/f6584d8b9672aa8e21ebae8877124e51dac11ad8/header.jpg?t=1791989657"
   },
   {
-    "appId": 4653500,
-    "name": "Zentrya Dungeon Dive Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4653500/567e3a4ae646dc43019d4c3a8db1bc44a587c6b1/header.jpg?t=1782143402"
-  },
-  {
     "appId": 4632930,
     "name": "Sun Catcher Demo",
     "kind": "demo",
@@ -158911,8 +158893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Netherverse is a Free-to-play, Third-person, Team-based, 3v3 Multiplayer Deathmatch online game set in a dystopian world. Team up, choose a class &amp; fight to survive. Discover our unique world shifting mechanic, as well as the Human &amp; the Nether worlds.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071620/header.jpg?t=1678390660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071620/header.jpg?t=1678390660",
+    "coop": true
   },
   {
     "appId": 627570,
@@ -165094,8 +165076,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take up your sword and shield and go on a quest with your friends in QUEST TOGETHER Online, the VR MMORPG. Rise up the ranks in the adventurers guild, hang out with your fellow questers, make new friends, team up together for adventure, or partake in some PVP matches!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1070840/70ca56c7c0a9813ee6effaa6922796ff1d281698/header.jpg?t=1781875274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1070840/70ca56c7c0a9813ee6effaa6922796ff1d281698/header.jpg?t=1781875274",
+    "coop": true
   },
   {
     "appId": 2248870,
@@ -174643,8 +174625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Iron Ruler provides that quick 20-60 minute strategy break you need while your food is cooking, or your code is compiling, or the paint is drying... Iron Ruler's unique ruleset uses the triangular number sequence.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1074440/header.jpg?t=1659252531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1074440/header.jpg?t=1659252531",
+    "coop": true
   },
   {
     "appId": 2018490,
@@ -177453,15 +177435,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772810/ed293f638008c0784092d22296e237ac85398429/header.jpg?t=1780522748"
-  },
-  {
-    "appId": 4654490,
-    "name": "YOU BECOME FROG 🐸 DEMO",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A short incremental bullet heaven game about becoming animals. Laser eye frog, unicorn cow, bomb slug. Each have their own abilities and weapons. Build weird builds and combos. Explore and find new animals. BECOME.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654490/fdf10593916c0be416cdbc9af48d8bb44e7dc06a/header.jpg?t=1786461871"
   },
   {
     "appId": 4789470,
@@ -182356,8 +182329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A quick paced platformer with enemies that you can kill to earn points and rewards!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069080/header.jpg?t=1795778385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069080/header.jpg?t=1795778385",
+    "coop": false
   },
   {
     "appId": 1856970,
@@ -204172,8 +204145,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SLAYERS FOR HIRE® is a free-to-play indie platform fighter with an emphasis on speed, precision, and creative characters. If you want something fresh to play with your friends, look no further. Playable online or locally with 2-16 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1070150/header.jpg?t=1761585062"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1070150/header.jpg?t=1761585062",
+    "coop": true
   },
   {
     "appId": 1238280,
@@ -205269,8 +205242,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Valgrave is a free-to-play combo focused Battle Royale game. Every game you'll decide if are a spell-slinging sorcerer or prefer to let your fists do the talking. Grab a combo and level up to show up your opponents. There are over 100,000 combinations.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076500/header.jpg?t=1589960383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076500/header.jpg?t=1589960383",
+    "coop": true
   },
   {
     "appId": 1228430,
@@ -205341,8 +205314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Prepare to enter the Geogrid.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069960/header.jpg?t=1671749993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069960/header.jpg?t=1671749993",
+    "coop": false
   },
   {
     "appId": 1219740,
