@@ -161084,15 +161084,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782810/07df6a6434f7020bea1f2c4fe60389e42d2029fa/header.jpg?t=1786655986"
   },
   {
-    "appId": 4639020,
-    "name": "The Crimson Contract Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Every contract pays. Some cost what’s left of your humanity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639020/055d4e917e2d9d9beb63396bd1a8d4ddb826199a/header.jpg?t=1781546302"
-  },
-  {
     "appId": 4766460,
     "name": "Grapixo Arte em Guerra Demo",
     "kind": "demo",
@@ -162182,15 +162173,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822620/58669bde8e88d617e4e132a0c17d80d7a611472e/header.jpg?t=1781532343"
   },
   {
-    "appId": 4640010,
-    "name": "Pizza Man Simulator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Burned the pizza? Just drown it in ketchup! In your restaurant, microwaving a frozen Hawaiian is literally an everyday thing. Serve picky customers, upgrade your pizzeria and improvise in the kitchen. The most important rules? Nobody gets food poisoning… and the cash actually adds up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4640010/b3599c6d7de664c4c7a919f8f1e7c3ce9d5ce311/header.jpg?t=1781540201"
-  },
-  {
     "appId": 4212360,
     "name": "Hariti Demo",
     "kind": "demo",
@@ -163062,15 +163044,6 @@ export const verifiedGames: Game[] = [
     "description": "Don't Knife Me! is a funny knife-throwing game. Throw knives at the target and hope that you hit it. You'll be laughing by the end of the game!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667600/a111f4ab3628dda9f0f9052981b6e83ce1ea6b40/header.jpg?t=1781491738"
-  },
-  {
-    "appId": 4641950,
-    "name": "妹控计划 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "你的妹妹「诗萌」，不想仅仅只是与你在一个游戏里经历一段不虚此行的时光，她想和你一起度过更加漫长的人生。但你们所处的世界隔着屏幕彼此相连，为了实现陪伴在哥哥你身边的目标，你的妹妹诗萌启动了「妹控计划」。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641950/8ad0e8f50fc9a6698b97f2035ca80f55c3500ba2/header.jpg?t=1781488879"
   },
   {
     "appId": 4745190,
@@ -204811,8 +204784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pilot a mech through the barrens of Texas and fight off the threat of an insect horde. Tex-Mechs was made by students at SMU Guildhall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062070/header.jpg?t=1709310063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062070/header.jpg?t=1709310063",
+    "coop": false
   },
   {
     "appId": 1062060,
@@ -204829,8 +204802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Goofballs is a goofy physics-based soccer game made by students at SMU Guildhall. Players roll, dash, and ground pound their way to victory. With a variety of ball types, playing surfaces, and arenas there are hundreds of combinations to play! Proceeds go to support student development.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062080/header.jpg?t=1709310038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062080/header.jpg?t=1709310038",
+    "coop": true
   },
   {
     "appId": 969220,
@@ -208544,8 +208517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Build your cities, manage resources, train soldiers and fight for supremacy in a vast world with other player controlled empires",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057740/header.jpg?t=1567183776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057740/header.jpg?t=1567183776",
+    "coop": false
   },
   {
     "appId": 1127360,
@@ -208752,6 +208725,96 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "A zoo game without fences. Clone lions, medieval knights and sentient trucks into your safari park, then route your visitors past the chaos. You control the paths, the buildings and your robot staff. The one thing you don’t control is the animals.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257760/a98615f4e5d1776794efbdbd10c922ade524ab6b/header.jpg?t=1794427992",
+    "coop": false
+  },
+  {
+    "appId": 4676890,
+    "name": "Lennon and Luca Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Find healing from a mundane life by decorating the old house, all while playing personal babysitter for the 'little imp' in the mirror, helping him pass his boring days. In a sliver of frozen, misplaced time, you must find your own happiness.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676890/b319a5cb294ef9cdab59470e1614ad6276a056bc/header.jpg?t=1793843342",
+    "coop": false
+  },
+  {
+    "appId": 5510710,
+    "name": "Blood of Rome Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510710/ab3c6f89565b4e7fc00cf3b4eda35bbc9d8dace3/header.jpg?t=1795740416",
+    "coop": false
+  },
+  {
+    "appId": 5495010,
+    "name": "Lucremachine Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495010/fd46c6fbdd2a35230b08c48f4394c98f4fad42f7/header.jpg?t=1796173876",
+    "coop": false
+  },
+  {
+    "appId": 5375110,
+    "name": "Fruitless Campaign Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375110/99cc1e7ecb27535a05abf3ce182abf5fd4c21fab/header.jpg?t=1796392465",
+    "coop": false
+  },
+  {
+    "appId": 5364450,
+    "name": "Nocta Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364450/6f4821260c26a7d58d1b76aeb76c852a2faafb0a/header.jpg?t=1793827378",
+    "coop": false
+  },
+  {
+    "appId": 5494370,
+    "name": "Pokart Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494370/49eabc530590f55cfd731d0dbece87de59baa2e7/header.jpg?t=1795014767",
+    "coop": true
+  },
+  {
+    "appId": 5467070,
+    "name": "Roma 2443 - RTS",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Roma 2443 demo",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467070/af8169b1ddf432c6a20cd3d6dfae98ffbee88401/header.jpg?t=1793821313",
+    "coop": true
+  },
+  {
+    "appId": 5503060,
+    "name": "Nori2 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503060/fb01741b86232da1c3d57e54a158d1a8ac88dd2b/header.jpg?t=1793818570",
+    "coop": true
+  },
+  {
+    "appId": 3980320,
+    "name": "Switch Girl: Special Rescue Beauty - Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Creatures of the world are being corrupted by a dark nebula. Switch Girl, a living doll with the power of love and teleportation, devotes herself to protect the peace and bring love to everyone in a pacifist platformer game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3980320/b26f4202d3fe8a483053739ce9b99f2321e2aefe/header.jpg?t=1794840344",
+    "coop": false
+  },
+  {
+    "appId": 5512300,
+    "name": "萌塔物语 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Monster girls are adorable—collect them all! Defeat monsters, possess their bodies, or capture them for your Body Vault. Switch forms to conquer the tower, then fuse, evolve, and teach skills to grow stronger bodies. Hunt rare, mutated, and prismatic variants. Start with a tower. Take every body!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512300/38d847945806701d3837629c0c27fb48cfbb3a00/header.jpg?t=1793816545",
     "coop": false
   }
 ];
