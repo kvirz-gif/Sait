@@ -127163,15 +127163,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4684980/93ffb2c9c15512d676700f1bf136e47046c2804f/header.jpg?t=1787077049"
   },
   {
-    "appId": 4684390,
-    "name": "Grandma Left Me A Building Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy apartment management sim where you restore the ruined building your grandma left you. Find tenants, collect rent, upgrade the place. But don't make the mistake of having a midnight guitar-shredding elf and a philosophy-lecturing yeti as neighbors. Endless requests, sweet chaos await.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4684390/154a69759795576b419025e5a831346724316ff8/header.jpg?t=1794868025"
-  },
-  {
     "appId": 3658120,
     "name": "Starshapes Demo",
     "kind": "demo",
@@ -168167,15 +168158,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783040/f7d90d3e9a448c30726c6b4001ba8c717aac17f9/header.jpg?t=1785224206"
   },
   {
-    "appId": 4684440,
-    "name": "Cannon Clicker Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your army from nothing to military supremacy! Cannon Clicker blends addictive idle clicker action with real strategy in a WWII setting. Expand your skill tree, juggle three currencies, and command infantry, tanks and aircraft. Crush the enemy base and dominate every battlefield!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4684440/2c7b7ebd97e1aed4903b81060905d0229e6ad022/header.jpg?t=1781266296"
-  },
-  {
     "appId": 4737190,
     "name": "Duper Demo",
     "kind": "demo",
@@ -204235,8 +204217,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tongue-in-cheek couch-multiplaying, trident-hurling, death-o-gasm of an aquatic mammal simulation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121860/header.jpg?t=1582817559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121860/header.jpg?t=1582817559",
+    "coop": true
   },
   {
     "appId": 1219110,
@@ -204720,8 +204702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arcade action -- control the phase and frequency of your sine wave shield to defend the city from incoming lasers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122900/header.jpg?t=1581812705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122900/header.jpg?t=1581812705",
+    "coop": false
   },
   {
     "appId": 1226250,
@@ -205557,8 +205539,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Go For a Walk through a world made of music with your canine companion!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121820/header.jpg?t=1579983104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121820/header.jpg?t=1579983104",
+    "coop": false
   },
   {
     "appId": 1208870,
@@ -206519,8 +206501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Avalo Legends is a first person melee (FPM) multiplayer game. Located in the distant galaxy of Iska, it’s a frantic melee match which takes place in the stadium of the capital of the galaxy, Khot. Choose one of the different champions available and fight in wild battles for an absolute victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121570/header.jpg?t=1574546738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121570/header.jpg?t=1574546738",
+    "coop": true
   },
   {
     "appId": 1182790,
@@ -206780,8 +206762,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hold Your Ground is a Virtual Reality Archery Defense game, in which You, the sole defender of your keep, need to hold off multiple waves of increasingly numerous enemies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121190/header.jpg?t=1573660392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121190/header.jpg?t=1573660392",
+    "coop": false
   },
   {
     "appId": 1172900,
@@ -207779,8 +207761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the most delicious dating simulator ever created. Do you have what it takes to be the business partner of and win the heart of the most famous chicken salesman of all time? Play to find out! Go ahead, Colonel Sanders is waiting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121910/header.jpg?t=1569326440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121910/header.jpg?t=1569326440",
+    "coop": false
   },
   {
     "appId": 4654100,
@@ -208175,8 +208157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sail above the clouds and explore a shattered world in the search for a special key. Navigate your ship through the sky and discover unexpected creatures and locations in this relaxing VR adventure game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122960/header.jpg?t=1567267500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122960/header.jpg?t=1567267500",
+    "coop": false
   },
   {
     "appId": 1035550,
@@ -209058,6 +209040,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420520/1fd51b8aa75221c40c6b269a932e506fde4f2cfb/header.jpg?t=1793340380",
+    "coop": false
+  },
+  {
+    "appId": 5413580,
+    "name": "The Knight of Turn Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A turn-based tactical puzzle with the soul of a board game. Plan every move, master swords, shields, arrows, and magic, escape the dungeons, and free the Kingdom of Abalgrade from the invading Druuls.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413580/452352b6a1ad07a816d28b7f94ea6c224342ec29/header.jpg?t=1793291787",
+    "coop": false
+  },
+  {
+    "appId": 5400410,
+    "name": "Seashell Hoarder Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try Seashell Hoarder's cozy first-person collecting and sorting loop. Gather shells on the beach, carry them to the workshop, and place 500 shells on the correct shelves before the demo ends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400410/52217a1fc4cfb5cddac27e14677f0d7b4252a2a1/header.jpg?t=1793289778",
     "coop": false
   }
 ];
