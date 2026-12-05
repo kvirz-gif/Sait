@@ -67349,15 +67349,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254460/c25665f9ecf8934489cbc44f9ed46b3f407c8369/header.jpg?t=1794859816"
   },
   {
-    "appId": 4675720,
-    "name": "Music Manager Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "This is the demo version of Music Manager. The demo lets you play for 18 in-game months. Demo save compatibility with the full game is planned where possible but cannot be guaranteed while the game is still in development. Major updates may make some demo saves incompatible with the full release.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675720/045123770fbcca6810e9c9d9c3eac132d1f8febf/header.jpg?t=1791403655"
-  },
-  {
     "appId": 5233350,
     "name": "Check-In Anomaly Demo",
     "kind": "demo",
@@ -85039,8 +85030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arcade space shooter that gets progressively harder, the longer you play. It's a simple a matter of shooting the alien missiles, before they hit you. How long can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112910/9bd155d35f894538e9c5c302719f5bec44d3b090/header.jpg?t=1791644656"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112910/9bd155d35f894538e9c5c302719f5bec44d3b090/header.jpg?t=1791644656",
+    "coop": false
   },
   {
     "appId": 3422900,
@@ -92293,8 +92284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In My Plushy Shift, your Task is to collect around the Office. Sounds simple enough, though things get difficult as you start hallucinating about toys and - walking Plushies. Collect around all Rooms while struggling through the Plushy Hallucinations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113270/b0a1d6d84b904e7deb8d6262f107545ead564280/header.jpg?t=1744132040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113270/b0a1d6d84b904e7deb8d6262f107545ead564280/header.jpg?t=1744132040",
+    "coop": false
   },
   {
     "appId": 3133180,
@@ -160621,8 +160612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Compete for #1. Best in the West is a Wild West shoot out experience! Grab a gun and blast your opponents with revolvers, double barreled shotguns, and other western weapons. Explore the woods and find loot to survive to be the last one standing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113880/header.jpg?t=1674426792"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113880/header.jpg?t=1674426792",
+    "coop": true
   },
   {
     "appId": 2269170,
@@ -169002,15 +168993,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4671300/e8212972c02e20422515fa30898ce1deec90ce3b/header.jpg?t=1781307058"
-  },
-  {
-    "appId": 4677130,
-    "name": "ShoreTiles Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4677130/ef9c46b73f9e93f017b9e63ab15925ea4566d752/header.jpg?t=1781196741"
   },
   {
     "appId": 4820230,
@@ -203407,8 +203389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "RTS and RPG in one game! Build your castle and see it from the view of your villagers. Design your character - build and defend your castle - get an army - fight back",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113240/header.jpg?t=1609443533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113240/header.jpg?t=1609443533",
+    "coop": true
   },
   {
     "appId": 1255660,
@@ -205656,8 +205638,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience Malieun's quest for vengeance in this first-person action adventure exploration game! Having barely survived an assassination attempt by the wandering wizard Noor, Malieun discovers a newfound power that enables him to exchange his magical energy and life force.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113850/header.jpg?t=1579736527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113850/header.jpg?t=1579736527",
+    "coop": false
   },
   {
     "appId": 1046470,
@@ -205935,8 +205917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Classic Free to Play MMO Racer from the late 2000s is coming back online with all your favourite game modes like Sim, Drift, Drag, CTF and Thunder Alley.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112400/header.jpg?t=1783452437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112400/header.jpg?t=1783452437",
+    "coop": true
   },
   {
     "appId": 1134030,
@@ -206699,8 +206681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shelter in Place is an open-ended sandbox game in which the only goal is to explore and have fun in an immersive virtual reality environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112840/header.jpg?t=1585885278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112840/header.jpg?t=1585885278",
+    "coop": false
   },
   {
     "appId": 756890,
@@ -207167,8 +207149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore the mysterious room by traversing time, while you watch a man succumb to the room syndrome.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114030/header.jpg?t=1703202293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114030/header.jpg?t=1703202293",
+    "coop": false
   },
   {
     "appId": 1145240,
@@ -207743,8 +207725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Сardaria is a simple and smart collectible card game with unusual mechanics",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112870/header.jpg?t=1605199976"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112870/header.jpg?t=1605199976",
+    "coop": true
   },
   {
     "appId": 1150650,
@@ -208337,8 +208319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape from Labyrinth is a multiplayer horror game consisting of two modes. The player chooses who to be, a victim or a murderer. The victim is to find a way out of the maze with 3 other victims and leave it before the killer finds you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113640/header.jpg?t=1573107642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113640/header.jpg?t=1573107642",
+    "coop": true
   },
   {
     "appId": 1035880,
@@ -208942,5 +208924,95 @@ export const verifiedGames: Game[] = [
     "description": "Knockout Carnival is an action-packed party game where every mode becomes a fight. Punch rivals, disrupt their plays, survive unpredictable challenges, and take on Solo Chaos or online multiplayer with up to 12 players.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551370/2ba4a3f5732330bfed8c3959c404c5b8152216e8/header.jpg?t=1787834929",
     "coop": true
+  },
+  {
+    "appId": 3059250,
+    "name": "Violet Mansion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Violet Mansion is a horror puzzle game where you and your friends must survive against various enemies by using absurd items, finding creative solutions... and pushing people down stairs. Or you alone get to uncover the story of two friends who made a promise.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059250/027a2f5435ad73525c5e62ee695615ff0144e273/header.jpg?t=1780696236",
+    "coop": true
+  },
+  {
+    "appId": 4694100,
+    "name": "SwarmFall",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Top-down co-op shooter powered by explosive EDM/Metal beats. Survive endless hordes solo or with up to 4 friends online. Intense roguelite action where every drop shakes the arena. LET'S GO SWARM!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694100/14db992bd2de2b1cc719a9d5fd6a014f4b34d0e8/header.jpg?t=1779308753",
+    "coop": true
+  },
+  {
+    "appId": 4646860,
+    "name": "Gator Hucker",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Gator Hucker is a fast-paced brawler where you craft your own unique playstyle! You are alien alligators with wacky abilities locked in battle, in teams or a chaotic free-for-all! Huck into the arena with the help of cybernetically enhanced gorillas and cause chaos for glory and entertainment!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646860/c3f2da8993a9b60d8e928e9f2f34cdd3ba64369a/header.jpg?t=1779297850",
+    "coop": true
+  },
+  {
+    "appId": 4169720,
+    "name": "局外人局内人outsiders&insiders",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "&quot;Outsiders&amp;Insiders&quot; is a suspenseful and romantic visual novel for women, featuring three characters you can pursue. You will take on the role of a noble lady in this game, and in the midst of a complex mystery, uncover the secret of your lost memory...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4169720/a4ef5595e4e258414c59aa0ad6ad6ba102465468/header.jpg?t=1784377673",
+    "coop": false
+  },
+  {
+    "appId": 3118140,
+    "name": "Infernal Battles",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "A strategic autobattler where you assemble a powerful army and buy upgrades to enhance it. Balance your resources wisely between miners and units. Refine your tactics to defeat the King and improve your high score!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3118140/ae7d568df6cb495ec68eaf400c27e3e7184c6ebe/header.jpg?t=1794662184",
+    "coop": false
+  },
+  {
+    "appId": 4411940,
+    "name": "Auragami",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Auragami is a VR rhythm game that blends cosmic visuals with healing frequencies to create a meditative, motion-driven experience. It delivers atmospheric sensations, engaging you so that you may Unfold and Flow",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411940/cb56bd5998c6a9c3869b6363de68565855037ada/header.jpg?t=1779239078",
+    "coop": false
+  },
+  {
+    "appId": 4441130,
+    "name": "Qiú 泅",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A rescue robot had lost all teammates in a tsunami. Experience the emotional struggle and empathy in the post-apocalyptic world of Qiú, where, through a series of side-scrolling puzzle games, you help the robot achieve its dream, even at the cost of death.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4441130/5344436e0921dc7d1cb62e41e309886b9fb64d64/header.jpg?t=1779236963",
+    "coop": false
+  },
+  {
+    "appId": 4551940,
+    "name": "SpellCatcher",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Spell Catcher is an Open-World Animal-Collection 3D-Platformer where the goal of the game is using magical spells to collect all of the possible animals and send their data back to Big Magic University.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551940/cf5d41480a982cdc671609c8c1688b39e8829bc8/header.jpg?t=1779235043",
+    "coop": false
+  },
+  {
+    "appId": 4275420,
+    "name": "93, Kuindzhi",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Kuindzhi, 93 is an atmospheric first-person narrative vignette about an 18-year-old boy from Donbas. The story takes us to March 2022, when the world changed forever — into a space where the past, fears, and doubts find their voice.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4275420/14f63cb162a77ad01226316b47fe1764b7013d80/header.jpg?t=1792094519",
+    "coop": false
+  },
+  {
+    "appId": 4640200,
+    "name": "Without Regret",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Free those stuck in regret while uncovering the secrets of the world. Let the path you choose shape who you are and the world you envision.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4640200/e4ce459c8198765c916cc0efacfe57f184e6c047/header.jpg?t=1779220358",
+    "coop": false
   }
 ];
