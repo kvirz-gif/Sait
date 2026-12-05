@@ -35414,7 +35414,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399520/22cdc5ff26cf306f0484210bc32bba1a6999e0fb/header.jpg?t=1792472719"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399520/04a3921998f1d3698133e599f504a9f774130922/header.jpg?t=1796361903"
   },
   {
     "appId": 5414530,
@@ -135466,8 +135466,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Voxel World Town Building and Survival game with building tools, combat, destruction, and multiplayer",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1079300/header.jpg?t=1702461252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1079300/header.jpg?t=1702461252",
+    "coop": true
   },
   {
     "appId": 2553440,
@@ -176960,15 +176960,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711540/c62bdf7d577aede6d5c0ce15838e06278db1a66c/header.jpg?t=1786690574"
   },
   {
-    "appId": 4656170,
-    "name": "Just Dying Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A Roguelite survivor starring streamers. Rescue your followers to stay off the unemployment line, unlock unique characters, stack powerful runes, and become a wrecking ball of total chaos. Learn. Die. Repeat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656170/ec5a1244b511fea0c7ea1c1ad26e4fea62ba3e32/header.jpg?t=1793190118"
-  },
-  {
     "appId": 4743300,
     "name": "RuinsofDawnDemo",
     "kind": "demo",
@@ -177721,8 +177712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "To Your Stations! is a couch co-op spaceship management game where up to four players work together to crew a spaceship. Coordinate the torpedoes, lasers, and shields of your ship to fight off asteroids, aliens, and other deep space entities.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1078360/header.jpg?t=1715310300"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1078360/header.jpg?t=1715310300",
+    "coop": true
   },
   {
     "appId": 1964970,
@@ -194470,8 +194461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Design and build a universe of tiny terrariums in this quirky and futuristic farm sim and management game with it's goal set on automation. With a little time and tending you'll unlock everything required to fully automate your terrariums and turn your creation into a berry producing machine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081070/header.jpg?t=1714737595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081070/header.jpg?t=1714737595",
+    "coop": false
   },
   {
     "appId": 1555640,
@@ -195343,8 +195334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;This application is no longer supported. Please switch to Fitforce2&quot; No matter what happens outside, keep exercising at home using only a computer and a smartphone. Entertain your workout with interactive gameplay. Have fun and get fit with Fitforce.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081670/header.jpg?t=1748509725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081670/header.jpg?t=1748509725",
+    "coop": true
   },
   {
     "appId": 1494440,
@@ -196000,8 +195991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Upgrade your Castle and Unlock new tiers of Skills and Weapons to Defend vs Monsters and Bosses across VARIOUS ZONES! Find Rare ITEMS dropped from monsters and bosses and upgrade them to their full potential! Defeat RAID Mega-Bosses to find LEGENDARY items!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1083600/922abe3bdf5ff5fef573e87ba3825ca69e26ec05/header.jpg?t=1756790412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1083600/922abe3bdf5ff5fef573e87ba3825ca69e26ec05/header.jpg?t=1756790412",
+    "coop": false
   },
   {
     "appId": 1333530,
@@ -199024,8 +199015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Reise per Zug durch verschiedene Städte, löse knifflige Aufgaben und sei vor deinem autofahrenden Kontrahenten am Ziel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1077080/header.jpg?t=1600277342"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1077080/header.jpg?t=1600277342",
+    "coop": false
   },
   {
     "appId": 1406740,
@@ -199987,8 +199978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Free intro to upcoming Anomaly Hunter - hidden object puzzler about time-traveling detective. Tame the chaos of time (no Hitler killing!).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1077740/header.jpg?t=1646329130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1077740/header.jpg?t=1646329130",
+    "coop": false
   },
   {
     "appId": 1044180,
@@ -204811,8 +204802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Challenging gothic Hack &amp; Slash with gore action and platform phases.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1079940/header.jpg?t=1729020434"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1079940/header.jpg?t=1729020434",
+    "coop": false
   },
   {
     "appId": 1231740,
@@ -207887,8 +207878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A simple puzzle game. Place 3D blocks in virtual reality and clear lines to earn points. How high of a score can you earn?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081800/header.jpg?t=1570118185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081800/header.jpg?t=1570118185",
+    "coop": false
   },
   {
     "appId": 1026420,
@@ -208310,8 +208301,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The free trial version of Born of Fire includes the fully integrated Roguelike tower mode, card upgrade system, chest system, and the exciting worldwide 1 vs 1 match mode. Initially, there will be two heroes with different features: Commander and Mage.、",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081470/header.jpg?t=1579247985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081470/header.jpg?t=1579247985",
+    "coop": true
   },
   {
     "appId": 1120960,
@@ -208833,6 +208824,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build your first cottages, add paths and ponds, and welcome villagers in this free CottageCore demo. Explore a small glade, discover five trades from farming to fishing, and enjoy village life at your own pace.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363140/b12c929a79e0aa8ad1c8ed36660ca8caf1a97b2a/header.jpg?t=1794015092",
+    "coop": false
+  },
+  {
+    "appId": 5449810,
+    "name": "Mox Nox Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Unleash Mox Nox's ferocious combat system: precision swordplay, reactive enemy AI, brutal dismemberment, and advanced blood physics. Deflect arrows, command phantom allies, challenge devastating bosses, and become an unstoppable force in Purgatory's endless Gauntlet!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449810/e6ae0df3d887e321de38464f81b89eed92722b69/header.jpg?t=1793639298",
     "coop": false
   }
 ];
