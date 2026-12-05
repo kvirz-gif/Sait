@@ -163991,15 +163991,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833020/4069b32d189f303c5f8a09caaa277bfa09216883/header.jpg?t=1794194084"
   },
   {
-    "appId": 4714340,
-    "name": "TimelineTown-タイムラインタウン Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Invite friends to TimelineTown and grow your SNS together! Enjoy a relaxing sandbox-style simulation where numbers keep rising and new features unlock as your SNS levels up. Create trends, chat, and make posts go viral!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714340/ff964447a7db766900238ece26e5d5102f091527/header.jpg?t=1781318499"
-  },
-  {
     "appId": 4744340,
     "name": "Scrap Isle Demo",
     "kind": "demo",
@@ -169560,15 +169551,6 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to the Next Fest demo of Personality Imprint, a tactical RPG where your strategic choices and character traits shape the battlefield.What's included in this demo:Tactical Combat: Experience the core grid-based strategy and test your tactical prowess.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817120/42da6b0ed176d924cdf7e9707a425ee228498c46/header.jpg?t=1781064866"
-  },
-  {
-    "appId": 4715120,
-    "name": "Tap Dungeon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Pixel-art isekai roguelike dungeon crawler! 5 classes, mix skills &amp; items freely in turn-based combat across deadly random dungeons. Fight goblins, orcs, undead; collect artifacts, beat hidden bosses. Death = rebirth, endless builds await. Become the hero saving the kingdom!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715120/4be104a94f374b6a80cf8f56647f00efdd7b06a3/header.jpg?t=1787041638"
   },
   {
     "appId": 4800670,
@@ -175682,15 +175664,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4755980/45bd0e6339c99012cc5f0bb97cc042b9af2b5023/header.jpg?t=1785065006"
   },
   {
-    "appId": 4714100,
-    "name": "Veritas Tales: Witch of the Dark Castle Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dice-driven dark fantasy RPG inspired by solo tabletop adventures. Charge in sword in hand, talk your way out of danger, or ignore it all and keep walking. Every roll, every choice has a price. Handcrafted over six years by a 30-year Vanillaware veteran.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714100/2747fd83d21a6b199d0cd4066ec23a9da08b1710/header.jpg?t=1790864202"
-  },
-  {
     "appId": 4789930,
     "name": "Cards of Sparkle Demo",
     "kind": "demo",
@@ -177012,15 +176985,6 @@ export const verifiedGames: Game[] = [
     "description": "Vous venez d'hériter d'une maison sur une petite île agricole. Cultivez, récoltez et sympathisez avec ses habitants… Mais ce qui s’annonçait comme une nouvelle vie paisible va rapidement tourner à l'enquête.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625840/5f19d8d2f9be8b16536e733602d1e9d4aa3a04de/header.jpg?t=1781080642"
-  },
-  {
-    "appId": 4716350,
-    "name": "Look to the Birds Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716350/8cb4142619ca66a4ebc448f36ef76e9ce911ece5/header.jpg?t=1789079165"
   },
   {
     "appId": 4725120,
@@ -197098,8 +197062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mech battle royale and team deathmatch! New type of battle royale mode, built around a vertically rising death zone, instead of the common constricting circle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146730/header.jpg?t=1615015650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146730/header.jpg?t=1615015650",
+    "coop": true
   },
   {
     "appId": 1455590,
@@ -202849,8 +202813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Does the infection work? There is only one way to find it out: be the virus!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146330/header.jpg?t=1588483874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146330/header.jpg?t=1588483874",
+    "coop": true
   },
   {
     "appId": 1254720,
@@ -205674,8 +205638,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Punchline!! is a slice-of-life comedy visual novel. Enter the not-so-sane daily life of an eccentric, good-for-nothing bum with an unhealthy interest in peculiar conspiracies and a snarky, cynical part-time drunk as they navigate the weird and wacky city of Noo Yawk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147390/header.jpg?t=1612529046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147390/header.jpg?t=1612529046",
+    "coop": false
   },
   {
     "appId": 1089570,
@@ -206726,8 +206690,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You awake in a small world, in the small house that you share with your brother. His bed is cold and empty, and there’s no sign of his whereabouts. Something doesn’t feel right. Explore the land and gear up, finding your brother is going to be no walk in the park.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147850/header.jpg?t=1726015170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147850/header.jpg?t=1726015170",
+    "coop": false
   },
   {
     "appId": 1036930,
@@ -206978,8 +206942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face off against your friends with wacky guns that don't shoot straight! Misfire is a Casual PVP Platform Shooter created by one person. Compete in matches of 2-4 players, earn coins to unlock stylish new space suits, and ruin some friendships along the way!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145270/header.jpg?t=1673378949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145270/header.jpg?t=1673378949",
+    "coop": true
   },
   {
     "appId": 1150810,
@@ -206996,8 +206960,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gather your troops and embark on a journey! The capital awaits you, but will you have what it takes to survive the journey, or will you fail like many others before you?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147020/header.jpg?t=1745491470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147020/header.jpg?t=1745491470",
+    "coop": false
   },
   {
     "appId": 1157300,
@@ -207761,8 +207725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After hearing about a number of student couples forming at her school, Himeka Uchida decides to look for a girlfriend of her own. As she gets wrapped up in the daily lives of her friends and classmates at Solana Academy, will she find the romance she seeks?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148400/header.jpg?t=1785265929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148400/header.jpg?t=1785265929",
+    "coop": false
   },
   {
     "appId": 1138990,
@@ -207878,8 +207842,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Adventure Slime is a 2-D side-scrolling platformer where a slime traverses through a magical forest in their quest to find the bounciest mushroom room. Avoid noxious goop as you spring from mushroom to mushroom, collecting shiny golden leaves, and enjoy the casual atmosphere and catchy music.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146500/header.jpg?t=1670242321"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146500/header.jpg?t=1670242321",
+    "coop": false
   },
   {
     "appId": 1143450,
@@ -209391,6 +209355,96 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Vanish from sight in this third-person stealth shooter as you infiltrate enemy strongholds, evade guards using dynamic detection meters, execute silent takedowns, and stop the Reapers' plans.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130300/6959bdf48d184e2604de6193de28095b261005db/header.jpg?t=1792771825",
+    "coop": false
+  },
+  {
+    "appId": 4430760,
+    "name": "鬼島傳奇",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Ghost Island Legend Death is just a new shift. In this corporate Roguelike, fight toxic bosses with a deck built from scraps. Craft &quot;Dialysis Bubble Tea&quot; and survive the grind. A psychological stress test where inflation is high and sanity is low. Can you flip the script? Welcome to the afterlife.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430760/3ecc7511dd5ef72fcb383fa31a016b5afd2cdd4d/header.jpg?t=1777233730",
+    "coop": false
+  },
+  {
+    "appId": 3303200,
+    "name": "BitSlaps",
+    "kind": "free",
+    "genre": "Action",
+    "description": "BitSlaps is a FREE-TO-PLAY online multiplayer party game where players race through chaotic obstacle courses, use hilarious slap abilities, and compete in fast-paced matches. With Twitch, YouTube, and Kick integration, viewers can join the action and create unforgettable moments of pure chaos.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303200/d7d20c019a5a3aaacba57680072c8eeb7dbc6862/header.jpg?t=1794482674",
+    "coop": true
+  },
+  {
+    "appId": 4335440,
+    "name": "Focus Knight: Productivity RPG",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Focus Knight is a relaxing focus and productivity RPG. Set a timer, stay focused, and watch your hero automatically explore dungeons, fight enemies, and grow stronger. The longer you focus, the greater the rewards.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4335440/8dca3ee43268b318d8b9bd649704ab065e03629c/header.jpg?t=1774297290",
+    "coop": true
+  },
+  {
+    "appId": 4106090,
+    "name": "Wandering Okali",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Discover magical creatures while exploring a fantasy world in this whimsical, art-filled visual novel!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4106090/de2cb6510d7af29a06ec8abddabf399bdaf4b128/header.jpg?t=1774280292",
+    "coop": false
+  },
+  {
+    "appId": 4239460,
+    "name": "Target Menace : The Awakening",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You woke up on a island full of spiders...Uncover, Fight, Explore in the target menace universe ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239460/3969b9b8cc17192a77a1fc47e6d7c7df249d80e7/header.jpg?t=1774272598",
+    "coop": false
+  },
+  {
+    "appId": 4393140,
+    "name": "Al'ulA",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Al’ulA is a first-person non-euclidean puzzle game set in a strange fractal dimension inspired by medieval Morocco. You will use an alien artefact to solve puzzles while guided by a strange alien entity.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393140/cf77bcd70f089cf47891d74fd041ca9b5f2da3f6/header.jpg?t=1786383033",
+    "coop": false
+  },
+  {
+    "appId": 4321290,
+    "name": "Mall Ryders",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Mall Ryders is a high-energy arcade adventure where you blaze through a chaotic mall as unforgettable characters, mastering movement, smashing obstacles, and embracing playful destruction. Race, drift, and explore in fast-paced mayhem with quirky style and unmatched momentum.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4321290/def8b6eea0678ac81482f673b9ceb380cc63dcf9/header.jpg?t=1774266202",
+    "coop": false
+  },
+  {
+    "appId": 1327640,
+    "name": "Kart Attack",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Kart Attack is a split-screen multiplayer racing game featuring whacky characters with unique special abilities. Want to race as a failed hot dog that shoots ketchup? Or two dudes chilling in a recliner having a cold one? This game is for you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1327640/ff1e28b767d65ac0fb975858a81653e15b1ddbdf/header.jpg?t=1774238752",
+    "coop": true
+  },
+  {
+    "appId": 4457870,
+    "name": "G.I.R.L.S. will be Girls",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A grid based tactical tower defense game set in a fictional Post Apocalyptic world where androids roam the deserted lands.  Inspired by the group ITZY and songs Girls will be Girls / Imaginary Friend. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457870/3e0d46be0f1c4ab73e771aea242ba835a8e05d1d/header.jpg?t=1774313413",
+    "coop": false
+  },
+  {
+    "appId": 4489340,
+    "name": "Twenty One",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "You wake up in a velvet-draped casino that seems suspended in a void, run by faceless dealers and watched by an unseen Host. You're told you owe a &quot;debt of existence&quot; and must earn your right to live another day by beating the Quota. You have 5 rounds to meet the quota, or… you're out. Permanently.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489340/f2d9c9be040f867de983df76860e427c2efdea2e/header.jpg?t=1781316008",
     "coop": false
   }
 ];
