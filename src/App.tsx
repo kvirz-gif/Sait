@@ -157,7 +157,9 @@ export default function App() {
   useEffect(() => {
     let active = true;
     const initialIds = new Set(verifiedGames.map(game => game.appId));
-    setGames([...verifiedGames, ...vipCandidates.filter(game => !initialIds.has(game.appId))]);
+    const initialGames = verifiedGames.slice(0, 15000);
+    const initialGameIds = new Set(initialGames.map(game => game.appId));
+    setGames([...initialGames, ...vipCandidates.filter(game => !initialGameIds.has(game.appId)).slice(0, Math.max(0, 15000 - initialGames.length))]);
     const loadLatestCatalogue = async () => {
       try {
         const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
@@ -166,9 +168,10 @@ export default function App() {
         if (!active || !Array.isArray(latest)) return;
         const valid = latest.filter(game => Number.isInteger(game.appId) && game.appId > 0 && (game.kind === "demo" || game.kind === "free"));
         setGames(() => {
-          const ids = new Set(valid.map(game => game.appId));
-          const extras = vipCandidates.filter(game => !ids.has(game.appId));
-          return [...valid, ...extras];
+          const limited = valid.slice(0, 15000);
+          const ids = new Set(limited.map(game => game.appId));
+          const extras = vipCandidates.filter(game => !ids.has(game.appId)).slice(0, Math.max(0, 15000 - limited.length));
+          return [...limited, ...extras];
         });
       } catch { /* keep the last verified catalogue when refresh is unavailable */ }
       finally { if (active) setLoading(false); }
