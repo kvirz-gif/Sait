@@ -36296,7 +36296,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106820/58c2454098d843ccac533c07ba7ca7d004a6892a/header.jpg?t=1794862833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106820/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796349352"
   },
   {
     "appId": 5393370,
@@ -36485,7 +36485,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309980/80f91e1f1339f02a13626c69001027510a8f1d64/header.jpg?t=1792447774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309980/80f91e1f1339f02a13626c69001027510a8f1d64/header.jpg?t=1796326810"
   },
   {
     "appId": 5307880,
@@ -120328,8 +120328,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Living Dead is a fun coop wave based 3D shooter from a top view perspective. The Game takes place in a simulation of a zombie shooter and the goal is to survive as much waves as possible or beat them all. Each wave becomes more difficult than the previous one.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084840/header.jpg?t=1715515678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084840/header.jpg?t=1715515678",
+    "coop": true
   },
   {
     "appId": 2872700,
@@ -139169,15 +139169,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024000/f40a2d31053f1bb78d23ef311490a3e0be734fc1/header.jpg?t=1791384266"
   },
   {
-    "appId": 4661030,
-    "name": "H.O.A Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "HOA Sim is a comedic suburban patrol game where you enforce neighborhood rules as an overzealous homeowners association officer. Cruise the streets, inspect properties, issue citations, and chase your daily fine quota while balancing speed, accuracy, and pure petty power.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661030/c87b902d694c6517876e0efb9c11f904a60e1b1e/header.jpg?t=1785795632"
-  },
-  {
     "appId": 5006340,
     "name": "What the Buck?! Demo",
     "kind": "demo",
@@ -152539,8 +152530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Earth Rising - A game about building CubeSat and learning more about this small satellite and how it functions. You are in the role of a robot that has a mission to put into space as many CubeSat satellites as you can so you can find different resources for future space flight development.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084440/header.jpg?t=1683614223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084440/header.jpg?t=1683614223",
+    "coop": false
   },
   {
     "appId": 2330400,
@@ -170183,15 +170174,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806250/950d53da6fe7b5493217377e21da0d06a7058ca7/header.jpg?t=1786878447"
   },
   {
-    "appId": 4660740,
-    "name": "Idle Aqua Driller Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Dive into the depths of the first four platforms of an offshore drilling rig and develop underwater resource extraction! Manage drilling rigs, hire divers, and send submarines to new levels. Unlock increasingly valuable layers, upgrade decks, and improve extraction speed and team efficiency.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660740/ced7f4e520849d3fb931a2a2e547ff520e7c4fa1/header.jpg?t=1781013054"
-  },
-  {
     "appId": 4805950,
     "name": "Crystalyn Demo",
     "kind": "demo",
@@ -170370,15 +170352,6 @@ export const verifiedGames: Game[] = [
     "description": "Denari is a narrative action game about a boy with telekinetic powers who must fight to save his people from the invasion of an empire. Master fast-paced hack and slash combat, take down epic bosses and follow a young warrior's coming-of-age journey as he becomes the protector of his people.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564620/295825ca9feb1990a11af56341859ef85481b04a/header.jpg?t=1788929467"
-  },
-  {
-    "appId": 4658760,
-    "name": "Mythmon: Mythic Monsters Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build the ultimate monster party and defeat the Demon King in this hack-and-slash strategy game! Combine quirky Mythmon, equipment, and formations to craft the perfect strategy and lead your forces to victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658760/4883b8949b72df30cb4615d2b4b445be5658e781/header.jpg?t=1785980825"
   },
   {
     "appId": 4676510,
@@ -171369,15 +171342,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581920/a23804e4477f2e99e023696b96efb77062426734/header.jpg?t=1780827455"
-  },
-  {
-    "appId": 4660160,
-    "name": "Blowing Off Steam Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660160/0267a28a44712891cff3d774ac566600ed62aac5/header.jpg?t=1780824884"
   },
   {
     "appId": 4781370,
@@ -195064,8 +195028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run throughout a simulated city and use your power Orb to get to the end as fast as possible in this fast paced runner in first person.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1090700/header.jpg?t=1698925452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1090700/header.jpg?t=1698925452",
+    "coop": false
   },
   {
     "appId": 1439460,
@@ -198187,8 +198151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Scribble It! is a multiplayer drawing and guessing game. Get in a lobby with up to 16 players and choose from thousands of official words, packaged in a variety of high-quality themes and 3 multiplayer game modes. Perfect for game nights, parties or just hanging out with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088150/header.jpg?t=1739184017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088150/header.jpg?t=1739184017",
+    "coop": true
   },
   {
     "appId": 712080,
@@ -202084,8 +202048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Can you survive and kill the monster in the night forest? Or fall in a fight with this dangerous creature",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084350/header.jpg?t=1701287573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084350/header.jpg?t=1701287573",
+    "coop": true
   },
   {
     "appId": 1283810,
@@ -202633,8 +202597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "3D platformer where you play as Neko the cat. Your objective is to collect different objects and move them to their rightful place so you may advance towards the next level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1087020/header.jpg?t=1590143474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1087020/header.jpg?t=1590143474",
+    "coop": false
   },
   {
     "appId": 1284480,
@@ -206187,8 +206151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Get ready for AO Tennis 2 with the incredible AO Tennis 2 Tools. Through this, give yourself a head start by creating all your players, venues and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089570/header.jpg?t=1725351528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089570/header.jpg?t=1725351528",
+    "coop": false
   },
   {
     "appId": 1189250,
@@ -206223,8 +206187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Spelling Quest Online is a real-time multiplayer competitive word game: flex on friends and strangers with your vocabulary and typing ability.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086630/header.jpg?t=1576704279"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086630/header.jpg?t=1576704279",
+    "coop": false
   },
   {
     "appId": 1174920,
@@ -208193,8 +208157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This Australian Indie studio is committed to converting the old Infocom text adventures to 3d first person adventures. 3D Text Adventure is the first of these to be developed. These infocom remakes are practically exactly the same as the originals.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1083700/header.jpg?t=1572215893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1083700/header.jpg?t=1572215893",
+    "coop": false
   },
   {
     "appId": 1017100,
@@ -208833,6 +208797,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Unleash Mox Nox's ferocious combat system: precision swordplay, reactive enemy AI, brutal dismemberment, and advanced blood physics. Deflect arrows, command phantom allies, challenge devastating bosses, and become an unstoppable force in Purgatory's endless Gauntlet!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449810/e6ae0df3d887e321de38464f81b89eed92722b69/header.jpg?t=1793639298",
+    "coop": false
+  },
+  {
+    "appId": 4661020,
+    "name": "H.O.A Simulator",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "HOA Sim is a comedic suburban patrol game where you enforce neighborhood rules as an overzealous homeowners association officer. Cruise the streets, inspect properties, issue citations, and chase your daily fine quota while balancing speed, accuracy, and pure petty power.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661020/713f6bedaf126167403f336dfce3787aaa8f36e8/header.jpg?t=1790617116",
     "coop": false
   }
 ];
