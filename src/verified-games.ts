@@ -59816,15 +59816,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4549850/bf33b138a4dce7d2829d2543b09bd85724b57c42/header.jpg?t=1794377345"
   },
   {
-    "appId": 4709060,
-    "name": "10 Hours Before Sunrise Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A brutal 8-bit boomer shooter inspired by the best 80s trash horror. You are Samuel Alvarez, a broken man who finds a cabin worse than any nightmare. Survive the night and face the forces of Wendakor — or you will not see the dawn.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4709060/819b51478ba5e5ab5452997332db206836dbf19f/header.jpg?t=1791535545"
-  },
-  {
     "appId": 5122500,
     "name": "Warped Point Demo",
     "kind": "demo",
@@ -163397,15 +163388,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814010/e10ef57b1d54949e1d577e386a51c5ddd8261217/header.jpg?t=1781604062"
   },
   {
-    "appId": 4711530,
-    "name": "Moon Fishies Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Moonfishies is relaxing desktop fish simulator. Customize your dream aquarium, catch new fish and breed unique hybrids!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711530/5c683776b2d08efbd9be536326954533fd7fe665/header.jpg?t=1789675596"
-  },
-  {
     "appId": 4343980,
     "name": "Protect the Pit Demo",
     "kind": "demo",
@@ -164043,15 +164025,6 @@ export const verifiedGames: Game[] = [
     "description": "Step into Greyholt as Ava, a would-be adventurer taking a chance to register with her father's guild. Will this bring the independence she craves, or something more dangerous? A psychological, choice-driven visual novel where every decision shapes the road ahead and the journey beneath her own skin.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830040/7f28536f7575a5d7c2351b51bef716c0521d4d8c/header.jpg?t=1785482450"
-  },
-  {
-    "appId": 4709650,
-    "name": "Agrocracy Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A farming management game focused on planning and numbers. This is not a farming sim - no driving, animals, or role-playing. Manage weather, labor, capital, and time on a large isometric map.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4709650/08a7acd8ba1b88df4174f54ea4517dc380a3e324/header.jpg?t=1781312624"
   },
   {
     "appId": 4718390,
@@ -170786,15 +170759,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766510/5321eeb75078ac18571d90c87c3f2e2a9a733eb9/header.jpg?t=1781586622"
   },
   {
-    "appId": 4710300,
-    "name": "Artesnaut Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A hardcore medieval fantasy idle RPG, almost entirely in text. Build characters with races, jobs, and epithets. Over 1,000 items to loot. A story 93% of players rated &quot;great.&quot; Combat and exploration are fully auto—just check your results. Now in Chapter 5, unfolding across five major updates.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4710300/9160315d887fed1924fc049a0a0db85d8a982231/header.jpg?t=1780896874"
-  },
-  {
     "appId": 4800310,
     "name": "Quillhollow Demo",
     "kind": "demo",
@@ -176420,15 +176384,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4329250/7cbcb7fd2843f8ae9aaedb606f0fe3db784c3f9b/header.jpg?t=1780581724"
   },
   {
-    "appId": 4708970,
-    "name": "Friendly Steps Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A physics-based 1-4 player co-op disaster about getting home after a wild night out. It was a fun night! Now grab your buddies and walk home. IF YOU REMEMBER HOW.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708970/795c2822d050c5503bfed3c0cb4a23e0d63f5806/header.jpg?t=1788787978"
-  },
-  {
     "appId": 4475610,
     "name": "Galdromeda Demo",
     "kind": "demo",
@@ -176553,15 +176508,6 @@ export const verifiedGames: Game[] = [
     "description": "Become Zhong Kui, the legendary demon hunter!  Hack and slash through hordes of monsters. Morph into your foes and turn their own powers against them. Journey across a supernatural world of ancient magic to uncover the secrets of the Underworld in this myth inspired ARPG.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693180/18afd4b3311920258fd579b46fb09d6499daf535/header.jpg?t=1792029583"
-  },
-  {
-    "appId": 4711540,
-    "name": "GameZone Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run your own game store, by yourself or with your friends! Stock shelves, sell games, and serve customers in this 1-4 player co-op simulator.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711540/c62bdf7d577aede6d5c0ce15838e06278db1a66c/header.jpg?t=1786690574"
   },
   {
     "appId": 4743300,
@@ -201949,8 +201895,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drop In - VR F2P is a Free to play Low poly social game space. In Early Access players will be able to hang out in a lobby, play mini games, Squad up for Apoc, Zombies or Sandbox. Missions are being actively developed. DLC will be added after the game comes out of early access.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1659568833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1659568833",
+    "coop": true
   },
   {
     "appId": 1294170,
@@ -204118,8 +204064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Travel through the Northern Lights, D.Tiffany's song as imagined by Jack Rothwell.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144620/header.jpg?t=1585001335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144620/header.jpg?t=1585001335",
+    "coop": false
   },
   {
     "appId": 1229090,
@@ -206177,8 +206123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MANIC is a thrilling and brutal action game where you must fight off swarms of enemies whilst seeking vengeance against the mysterious group that murdered your family.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144850/header.jpg?t=1615714610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144850/header.jpg?t=1615714610",
+    "coop": false
   },
   {
     "appId": 1156550,
@@ -206465,8 +206411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Open World Game: the Open World Game is the purest open world game experience. Enjoy simplified mechanics, minimal graphics, and an extremely short main story; all so you can get to work removing every icon from the map with the least resistance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144110/header.jpg?t=1786741245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144110/header.jpg?t=1786741245",
+    "coop": false
   },
   {
     "appId": 1185400,
@@ -206501,8 +206447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "MMORPG and strategy gameplay in one. Living realms of Chaos Champions battle in PVE and PVP strategic combat. Persistent army management and constant live events. Collect Warlords, manage resources, and conquer your foes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144170/header.jpg?t=1778750999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144170/header.jpg?t=1778750999",
+    "coop": true
   },
   {
     "appId": 1165850,
@@ -206906,8 +206852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The Great Dragon War has returned to the land of Tor'gyyl in this challenging turn based RPG. Engage in strategic turn based combat, join friends in challenging and unique guild activities, and embark on an adventurous journey to save the kingdom from the fiery doom of the fearsome war dragons!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145240/header.jpg?t=1572626339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145240/header.jpg?t=1572626339",
+    "coop": true
   },
   {
     "appId": 1142130,
@@ -207176,8 +207122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You play as a gnome digger who wants to collect all the diamonds in order to return home. It will not be easy for him to do this, because at every step he is in danger - from red-hot lava to poisoned darts. Be careful and attentive, and you can help the dwarf collect all the diamonds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144630/header.jpg?t=1709660690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144630/header.jpg?t=1709660690",
+    "coop": false
   },
   {
     "appId": 1129550,
@@ -207581,8 +207527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Virtual Reality dungeon adventure. How many crystals can you collect?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143610/header.jpg?t=1569389728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143610/header.jpg?t=1569389728",
+    "coop": false
   },
   {
     "appId": 1121910,
@@ -207914,8 +207860,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vectrix is a rhythmic, techno, top-down shoot 'em up with a synthwave soundtrack and a grid of enemies based on John Conway's &quot;Game of Life&quot; cellular automaton!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144760/header.jpg?t=1670246015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144760/header.jpg?t=1670246015",
+    "coop": false
   },
   {
     "appId": 1137870,
@@ -209346,6 +209292,105 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run the galaxy’s most chaotic hospital in Oops! INC. Emergency Center! Play as a diploma-free robot doctor, diagnose bizarre space illnesses, craft the right remedies, and treat patients fast before insurance turns you into a fridge. Funny, frantic, and out of this world!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4456300/723c32c3ccef1f3a95db0e99471ff0a710749dd1/header.jpg?t=1794304832",
+    "coop": false
+  },
+  {
+    "appId": 4485620,
+    "name": "Artesnaut",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A hardcore medieval fantasy idle RPG, almost entirely in text. Build characters with races, jobs, and epithets. Over 1,000 items to loot. A story 93% of players rated &quot;great.&quot; Combat and exploration are fully auto—just check your results. Now in Chapter 5, unfolding across five major updates.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4485620/9160315d887fed1924fc049a0a0db85d8a982231/header.jpg?t=1784427971",
+    "coop": false
+  },
+  {
+    "appId": 5423770,
+    "name": "Mogilev: Apocalypse Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "All missions 1–7 in a free demo.Experience the current opening of Mogilev: Apocalypse, a single-player, first-person survival game. The demo takes place inside Tadas’s locked club in central Mogilev.Meet Natasa and Erika, play Durak for in-game gold, buy water and canned food, and manage hunger, thirst and sleep.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423770/1501ad07bdfe71eabb73c577c236a6f8bf01813e/header.jpg?t=1792779185",
+    "coop": false
+  },
+  {
+    "appId": 5392980,
+    "name": "8 Worlds Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392980/b810d96727d1e3ff5ae7aeb5f45a1d994bad607a/header.jpg?t=1792777578",
+    "coop": false
+  },
+  {
+    "appId": 5387300,
+    "name": "Prowlers Shift Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387300/c6bb4b7147721477ce63a824fd54bfd15b6bb1ba/header.jpg?t=1792776250",
+    "coop": false
+  },
+  {
+    "appId": 5428580,
+    "name": "The Death Deliriant Prologue",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The Death Deliriant Prologue is a first-person survival horror game that blends cosmic horror with realistic mechanics and tells the story of the corpse, who is also the first victim in the main game, Find items to escape while evading enemies, complete mechanical tasks while facing terror.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428580/e14f11fab17689b848eb051c284e82283b6dd312/header.jpg?t=1793274882",
+    "coop": false
+  },
+  {
+    "appId": 5427700,
+    "name": "Farmkill Remastered Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427700/dca042a57a559d3acf264c0edad2118ef951f97a/header.jpg?t=1792775520",
+    "coop": false
+  },
+  {
+    "appId": 5420980,
+    "name": "Pongzi Scheme Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420980/03f6b14aece339e8dac31d04e6510efea93f1828/header.jpg?t=1793567134",
+    "coop": false
+  },
+  {
+    "appId": 5367270,
+    "name": "After Frame Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Some things can only be seen through the camera. The longer you look, the more clearly they see you. Can you uncover the truth before something notices you? A first-person psychological horror game built around paranormal investigation and unseen anomalies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367270/0eae15e916e1e3700cd54c9acf5dce0bbea5b270/header.jpg?t=1792832791",
+    "coop": false
+  },
+  {
+    "appId": 5443490,
+    "name": "SYSTEM INTRUDER Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Explore the dark secrets of ASGARD-04 in a retro-cyberpunk survival horror inspired by classic 3D games. Search for clues, solve puzzles, fight enemies, manage limited resources, and survive the horrors lurking within a mysterious research complex.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443490/d5f007032b69dbb89e70cd5e2ad60700e07ad633/header.jpg?t=1794139545",
+    "coop": false
+  },
+  {
+    "appId": 5419190,
+    "name": "WAKABOOM Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419190/90406b73cf3c3c3b7df9f02fe38433d3654518d1/header.jpg?t=1792824344",
+    "coop": false
+  },
+  {
+    "appId": 5130300,
+    "name": "Society Ciphers: The Invisible Man Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Vanish from sight in this third-person stealth shooter as you infiltrate enemy strongholds, evade guards using dynamic detection meters, execute silent takedowns, and stop the Reapers' plans.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130300/6959bdf48d184e2604de6193de28095b261005db/header.jpg?t=1792771825",
     "coop": false
   }
 ];
