@@ -1,7 +1,7 @@
 {
   "offsets": {
     "demo": 13100,
-    "free": 15900,
+    "free": 16400,
     "coop": 23300
   },
   "complete": {
@@ -9,5 +9,5 @@
     "demo": true,
     "coop": true
   },
-  "imageCursor": 3457
+  "imageCursor": 3537
 }
