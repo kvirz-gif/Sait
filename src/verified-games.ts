@@ -3131,14 +3131,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/cb9162e696ad3053aa36fbecea6f69b25cd60eb5/header.jpg?t=1795789360"
   },
   {
-    "appId": 4634920,
-    "name": "光与影之恋 Chiaroscuro Lovers Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A domineering CEO-like older sister who’s gentle only to her sister, a childhood friend who became her doctor, and a cheerful girl only she can see… Who was Chu Hebai before losing her memories, and how did she become entangled with them? A melancholic yuri AVG about regret and unspoken love.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634920/a8d63cda95b9d9a68086d5bb8ba0336211a8fd35/header.jpg?t=1781027093"
-  },
-  {
     "appId": 4694840,
     "name": "Outpour Demo",
     "kind": "demo",
@@ -68417,15 +68409,6 @@ export const verifiedGames: Game[] = [
     "description": "A wave-based survival roguelike with deep build crafting. Evolve and combine your shapes, buy various items, create unique builds, and survive!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298680/668a335dbd92c66c7ce564e3f791cc3a14f744ec/header.jpg?t=1791377366"
-  },
-  {
-    "appId": 4635590,
-    "name": "Block By Block Tycoon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your city in a relaxing tycoon where every placement matters. Balance residential, commercial, industrial, and park districts to create powerful synergies, upgrade your buildings for bigger profits, and expand into new land as your growing streets come to life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4635590/e38ef8fc664228a5ea591c422bc0515c155281f7/header.jpg?t=1791377209"
   },
   {
     "appId": 5338950,
@@ -169444,15 +169427,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197770/2a9ab5363b9db05e3404459bf1a888b00849c40f/header.jpg?t=1781152050"
   },
   {
-    "appId": 4636270,
-    "name": "Still in the Fog Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A first-person horror adventure that combines environmental exploration, combat, strategic puzzles, and intense encounters in a fog-covered town that refuses to let you escape. Can you find a way out?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636270/f1806e356655bc43ec5b90fe2ea4cd57c69e869e/header.jpg?t=1781150404"
-  },
-  {
     "appId": 4827370,
     "name": "Chiggas - Survival of the Mitiest Demo",
     "kind": "demo",
@@ -172635,8 +172609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Idle Skilling is the ultimate Idle Game with years of content! Meant to be played for 5-10 minutes a day, you gradually unlock new skills like mining, fishing, pet breeding, crusading, potion-making, lab-research, construction, and more! With new updates coming, you'll never run out of stuff to do!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1048370/header.jpg?t=1727223898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1048370/header.jpg?t=1727223898",
+    "coop": false
   },
   {
     "appId": 1736730,
@@ -177720,8 +177694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Qorena is a top-down, bullet hell, action-arena shooter of pure, survival, action! Bundled with a wide variety of multiplayer levels of bullet-raining hell, numerous monsters to fight, and the ability to customize the world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049640/header.jpg?t=1779965933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049640/header.jpg?t=1779965933",
+    "coop": true
   },
   {
     "appId": 2050920,
@@ -202101,8 +202075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiplayer action game where you can assemble your robot from spare parts and go into battle with it.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051870/header.jpg?t=1591869742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051870/header.jpg?t=1591869742",
+    "coop": true
   },
   {
     "appId": 1326870,
@@ -203757,8 +203731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Enter a magical 2D world online with thousands of players in this MMORPG! Make new friends and play with thousands online! The adventure is yours.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1050280/header.jpg?t=1785540060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1050280/header.jpg?t=1785540060",
+    "coop": true
   },
   {
     "appId": 1240810,
@@ -206878,8 +206852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Classic platformer inspired by early NES games, telling a story about hardships of Mr. Zulin: video blogger, sex symbol, and overall just a swell guy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047430/header.jpg?t=1667048622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047430/header.jpg?t=1667048622",
+    "coop": false
   },
   {
     "appId": 1121570,
@@ -208689,5 +208663,95 @@ export const verifiedGames: Game[] = [
     "description": "I Am Gooey is a top-down 2D atmospheric puzzle game where you must use your flame to light your way. As you ascend a certain ancient tower, time will pass, but you must reach the top by daybreak to fulfill your life's goal... To become the sun, so the world's daily cycle can continue!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137900/header.jpg?t=1670244147"
+  },
+  {
+    "appId": 5495490,
+    "name": "Furniture Store Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Open your furniture store. Order, unpack and place the LOFT Living Room collection, set your prices, then ring up customers. For a piece of furniture, fetch the box and hand it over at the pickup counter. Your reputation follows their reviews.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495490/7dd1712aa169f703050d368347c4590a0ce38411/header.jpg?t=1794997337",
+    "coop": false
+  },
+  {
+    "appId": 5457950,
+    "name": "Buddha's Lotus Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457950/ceac38959ebec6f474f5faaac7a2a94a2d022d6a/header.jpg?t=1793901690",
+    "coop": false
+  },
+  {
+    "appId": 5380320,
+    "name": "Foldvalley Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380320/ef302a713dccf41713b0c379b8e51bc0d901b0e8/header.jpg?t=1795676904",
+    "coop": false
+  },
+  {
+    "appId": 5491500,
+    "name": "Ember Crown Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Acompanhe a princesa em fuga nos oito primeiros capítulos do Modo História. Mova-se para os lados, enfrente perseguições e resgate companheiros que podem mudar o rumo da jornada. Esta demo gratuita também inclui Fuga Infinita e Cerco.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491500/78c14505e9474c1735d2b4e85d7c45795205842b/header.jpg?t=1795323032",
+    "coop": false
+  },
+  {
+    "appId": 3946690,
+    "name": "RiftTavern Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946690/5fd90d62b535002783b9d5ff24ecb0a81d6e6fdd/header.jpg?t=1796282375",
+    "coop": false
+  },
+  {
+    "appId": 5521940,
+    "name": "HEXWING Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521940/7bcc7500827293df0f192f36cfcc17ad645329ff/header.jpg?t=1793901083",
+    "coop": false
+  },
+  {
+    "appId": 5497640,
+    "name": "桌边小农场 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run a pixel farm on your desktop. Grow crops, hire farmers, raise chickens and arrange buildings your way. Assign farmers to sow, water and harvest, then sell crops to expand your land. Check in on the farm now and then while you work, study or take a break.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497640/c7bd03e857694835bf934f7f26f06826861aaf40/header.jpg?t=1794034048",
+    "coop": false
+  },
+  {
+    "appId": 5510120,
+    "name": "Echoes of Eras Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510120/ab25a9da1b6b6aec2eaa9c9b26d6fcab22cf283a/header.jpg?t=1795028964",
+    "coop": false
+  },
+  {
+    "appId": 5370580,
+    "name": "Splitter Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Try Splitter's free demo: shoot or slice through swarms of shapes, spend the pieces on permanent upgrades and take on six boss machines across chapters 0–5. Both modes share your progress.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370580/dd4aa910e997494b5bcc8e48031957ae84adfcd3/header.jpg?t=1793899227",
+    "coop": false
+  },
+  {
+    "appId": 5257760,
+    "name": "Captain Contraption’s Safari Park Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "A zoo game without fences. Clone lions, medieval knights and sentient trucks into your safari park, then route your visitors past the chaos. You control the paths, the buildings and your robot staff. The one thing you don’t control is the animals.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257760/a98615f4e5d1776794efbdbd10c922ade524ab6b/header.jpg?t=1794427992",
+    "coop": false
   }
 ];
