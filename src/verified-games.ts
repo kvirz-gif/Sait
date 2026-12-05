@@ -122533,8 +122533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Snapshot is a VR arena shooter built for e-sports with competitive solo and team play. Inspired by the real-life sport, Snapshot feels like playing paintball in the future. One shot, one kill. In competitive teams of up to 5, communication and coordination are the keys to victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133580/header.jpg?t=1751239670"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133580/header.jpg?t=1751239670",
+    "coop": true
   },
   {
     "appId": 2474460,
@@ -156611,15 +156611,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828290/75bb6ee707e96e21ee0defa6eac2f47a86b223e5/header.jpg?t=1781887022"
   },
   {
-    "appId": 4692710,
-    "name": "Monologin Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Leo’s twenty-three, working the till and trying to sneak in a little EdenVale... please let whoever just rang the bell be someone who doesn’t know him. This is the free demo of Monologin, the 11th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692710/61419d48a007386f8df015225af336178319fda3/header.jpg?t=1796290944"
-  },
-  {
     "appId": 4860300,
     "name": "Backrooms: Splatter Demo",
     "kind": "demo",
@@ -162227,15 +162218,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4587310/428203c0d76e99c1b482f8373bd548bfa5ee06b1/header.jpg?t=1781528329"
   },
   {
-    "appId": 4693080,
-    "name": "The Guild 1 Remake: Europa 1410 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Forge your path to power in medieval Europe. Choose your profession and master trade, politics, and intrigue to climb the social ladder and found a dynasty. Secure your legacy and dominate history in this immersive economic simulation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693080/333becf2d9b5b3312c4ef200c2312fca33b24c1a/header.jpg?t=1787227045"
-  },
-  {
     "appId": 4736390,
     "name": "Desktop Legends Demo",
     "kind": "demo",
@@ -164473,8 +164455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A visual 2D icon-based environment, with puzzles, traps, and obstacles, and no written text. Try to beat every level in a single run with limited lives, or see how fast you can run in a random level sequence time attack mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133520/header.jpg?t=1716851412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133520/header.jpg?t=1716851412",
+    "coop": false
   },
   {
     "appId": 2234400,
@@ -197323,8 +197305,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Aegis Online is the virtual tabletop for all your game night needs. For classic role playing games, traditional wargaming, and more! Aegis Online has the tools to bring your friends to the table even when they can't be in the room.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131590/header.jpg?t=1604374668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131590/header.jpg?t=1604374668",
+    "coop": true
   },
   {
     "appId": 1434890,
@@ -204496,8 +204478,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Evergreen Blues is a suite of interactive songs by David Su and Dominique Star. All the world's a stage 🎶🎭",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131870/header.jpg?t=1592422881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131870/header.jpg?t=1592422881",
+    "coop": true
   },
   {
     "appId": 1243140,
@@ -206151,8 +206133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Gunk is a 2D Platformer inspired by games and it is quite possibly the best game ever made. From the creators of absolutely nothing comes 2019s biggest hit! In this game you play as a snail in a French restaurant.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131830/header.jpg?t=1575881953"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131830/header.jpg?t=1575881953",
+    "coop": false
   },
   {
     "appId": 522940,
@@ -207581,8 +207563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "You are a homeless extraterrestrial living in a futuristic version of Japan. Struggle to survive in this new style of RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131750/header.jpg?t=1642776266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131750/header.jpg?t=1642776266",
+    "coop": false
   },
   {
     "appId": 945490,
@@ -207932,8 +207914,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action packed polygon physics based Basketball game! Fun alone, and with friends!!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131840/header.jpg?t=1567804990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131840/header.jpg?t=1567804990",
+    "coop": true
   },
   {
     "appId": 1148400,
@@ -207959,8 +207941,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Game development project.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133570/c25bee04502cfa0f962be592ee34c3e048238dbc/header.jpg?t=1782961399"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133570/c25bee04502cfa0f962be592ee34c3e048238dbc/header.jpg?t=1782961399",
+    "coop": false
   },
   {
     "appId": 467650,
@@ -209202,6 +209184,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Solve scrambled grids by turning their rows and columns.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310850/875208620d4c4cefd2925012acef892679d5188a/header.jpg?t=1776933496",
+    "coop": false
+  },
+  {
+    "appId": 5393060,
+    "name": "Castlefolk Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A SHORT FIRST LOOK AT CASTLEFOLKThe Castlefolk Demo is a very short introduction to the game, designed to give you around 30 minutes of gameplay.It is not a full sandbox experience.Instead, it is a compact first look at Castlefolk's core systems, atmosphere, and gameplay loop: gathering resources, building your settlement, recruiting...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393060/1b5e483bebb6370b808e5e611d8e678f2201e5f6/header.jpg?t=1793127921",
+    "coop": false
+  },
+  {
+    "appId": 5391980,
+    "name": "BlockBabe Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "She says she isn't interested, yet follows your every move. Meet two anime companions in a flirty match-3 adventure: plan cascades, clear bubbles and unlock linked hearts. Try 20 levels, two bosses, expressive reactions and FEVER bursts in this demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391980/ebeea4458f7e2ba5bfc38599ab0ac2abfe6d5a9f/header.jpg?t=1793110467",
+    "coop": false
+  },
+  {
+    "appId": 5396080,
+    "name": "SplitOut Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Split Out - The Ultimate Auto Battle Racing Experience Embark on an epic journey through the world of rally racing in Split Out, where your dream of becoming the #1 racer in the Race of Champions begins with a single street kart and rise to the global championship glory.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396080/a405ee035bad7826f2c5d4a24f7b019ae82486e0/header.jpg?t=1793108246",
+    "coop": false
+  },
+  {
+    "appId": 5463360,
+    "name": "AfterShift Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463360/e2d3465f40fc64964ca7648e082dd621acccecb7/header.jpg?t=1793104653",
+    "coop": false
+  },
+  {
+    "appId": 5407000,
+    "name": "Kill The Boss Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Commander. A boss just walked into your lands. It did not come alone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407000/5987dce5721be02c74ec3f524edafee414c0b984/header.jpg?t=1793139656",
+    "coop": false
+  },
+  {
+    "appId": 5412700,
+    "name": "The Spread Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412700/ab0b27dbc92f4f7b8841c2dd464a11e241e1a0e3/header.jpg?t=1793099416",
+    "coop": false
+  },
+  {
+    "appId": 5427250,
+    "name": "Skyhold Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play the 5 levels of Chapter 1, &quot;Mist Gorge&quot;, for free: hold off the first swarms, the bombers and the Bell Jellyfish, and keep the dome intact. The full game has 25 levels in 5 chapters, plus Endless and Challenge modes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427250/daeeabdda743a1dfbbfafe593b72dcb60f0c4788/header.jpg?t=1793096544",
+    "coop": false
+  },
+  {
+    "appId": 5463340,
+    "name": "El Borracho Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Demo of 2D platformer action-metroidvania &quot;El Borracho&quot;. Mexican bandit setting of 50s. Made by a single developer. In this short demo version of the game, you can try out some of the mechanics on one of the game's levels.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463340/d5699be09841249bf9132a6dcb5df8f223e56434/header.jpg?t=1793094182",
+    "coop": false
+  },
+  {
+    "appId": 5467540,
+    "name": "Kaerun Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Begin your journey into the forgotten mysteries of Asterveen. Explore ancient landscapes, uncover archaeological discoveries, solve environmental puzzles, and piece together the secrets of a lost civilization in this atmospheric exploration adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467540/f48c118de59f6fcf136ad25c8353680f7d57fdd8/header.jpg?t=1794607677",
+    "coop": false
+  },
+  {
+    "appId": 5404180,
+    "name": "OnlyFarms: Tidy Up Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Only Farms Tidy Up is a relaxing game about organizing a farm. Arrange 1248 animals. and relax!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404180/f8b3d3fe2c0d06441fca2d26846527a450ddbf1f/header.jpg?t=1793709581",
     "coop": false
   }
 ];
