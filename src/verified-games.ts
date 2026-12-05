@@ -41552,7 +41552,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Become an android repair technician in a cyberpunk city where the sun never rises. Rotate the unique circular puzzle 'D1AL' and merge modules to fix their broken bodies and hearts. Your precise repair is the conversation starter. Turn the dial and listen to their stories.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4270390/8d1fda34ab7757086f44fdb5be72faa6fcd25ee3/header.jpg?t=1784341846"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4270390/8d1fda34ab7757086f44fdb5be72faa6fcd25ee3/header.jpg?t=1796419307"
   },
   {
     "appId": 4270800,
@@ -140087,15 +140087,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981640/438cbeeef335c7668a271287de2745e2b1a2c8e0/header.jpg?t=1785510736"
   },
   {
-    "appId": 4682820,
-    "name": "ANOMALITH Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682820/e1738658c79907eabffd383ae770de8f2050b197/header.jpg?t=1785510123"
-  },
-  {
     "appId": 5005220,
     "name": "Duelgrounds Demo",
     "kind": "demo",
@@ -168851,15 +168842,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745820/883bb8c3579045cbeb3bd7a147540a4d5f721328/header.jpg?t=1781536287"
   },
   {
-    "appId": 4682950,
-    "name": "Bravest! Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682950/7a217f76603b344d9fd4ea54abfa0485c4653d16/header.jpg?t=1790779070"
-  },
-  {
     "appId": 4613700,
     "name": "A Little Space Demo",
     "kind": "demo",
@@ -169398,15 +169380,6 @@ export const verifiedGames: Game[] = [
     "description": "This demo features some of the groovy levels included in the full game. Splash the monsters back to their own reality in style. Explore the elements of both games with monsters made of water and sand.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825340/18009c8c0495848db67536b971c01e6f49adad48/header.jpg?t=1781125752"
-  },
-  {
-    "appId": 4682010,
-    "name": "Discremental Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682010/8cf015bc9074981e4f5b2233b2eb7625dfc0d262/header.jpg?t=1784075376"
   },
   {
     "appId": 4826720,
@@ -171369,15 +171342,6 @@ export const verifiedGames: Game[] = [
     "description": "Pelican Post is a cozy narrative game about building community by delivering mail to a town of charming characters. As Port Pleasant's mailman, you'll get to know the townsfolk and make a difference in their lives.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803200/63fb522120098d56cca96d04e966e8410d8779fc/header.jpg?t=1780769691"
-  },
-  {
-    "appId": 4682290,
-    "name": "Slayblade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your battle-top and become King of the Streets! Collect 60+ parts, Merge their Powers, and Dominate opponents in this Chill Roguelite! Skate around a vibrant Y2K city, winning Cash and Upgrades on your way to the top. And if you Die in the game, you Die in real life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682290/349e0e44dd8541b5e0037867f6722f0e701f9f30/header.jpg?t=1781360823"
   },
   {
     "appId": 4672550,
@@ -205557,8 +205521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The only way to wake up is to die. The player must decide for himself whether he is inside a dream or is in reality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120690/header.jpg?t=1582959544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120690/header.jpg?t=1582959544",
+    "coop": false
   },
   {
     "appId": 1217100,
@@ -206294,8 +206258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Old Town, 1927. Ignithium technology has caused a huge leap leading to the dawn of war robots. In a city of smuggling and crime, Rose, an upper class girl, joins the Irish mafia to fight off Rusty Jack's robotic mafia, using advanced weapons in a frantic adventure to write her story in Old Town.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120850/header.jpg?t=1575715332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120850/header.jpg?t=1575715332",
+    "coop": false
   },
   {
     "appId": 1193120,
@@ -206483,8 +206447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wood 'n Stones is an innovative rogue-lite survival game set in the Stone Age, where cooperation between the player and the other NPCs is the key to the final victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118470/header.jpg?t=1658520850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118470/header.jpg?t=1658520850",
+    "coop": false
   },
   {
     "appId": 958750,
@@ -206852,8 +206816,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Beyond Shattered Isles is a fast paced first person parkour game. Grapple, dash and jump through this beautiful broken world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119620/header.jpg?t=1573545774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119620/header.jpg?t=1573545774",
+    "coop": false
   },
   {
     "appId": 1141290,
@@ -207743,8 +207707,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Meta: Assembled is a space oriented magical cardgame. Defeat your opponent by attacking his planet and ships, stealing his resources and asteroids and many more actions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118640/header.jpg?t=1569565132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118640/header.jpg?t=1569565132",
+    "coop": false
   },
   {
     "appId": 1138130,
@@ -208085,8 +208049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crafting Block World is an adventure with sandbox elements that will help you build your ideal world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120960/header.jpg?t=1757965964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120960/header.jpg?t=1757965964",
+    "coop": false
   },
   {
     "appId": 1090960,
@@ -209076,6 +209040,24 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Parkour your way through an obstacle course in VR by punching the virtual ground, using realistic physics, and progressing through the stage! Try not to fall in the water!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574270/d0e921c5ad77fe70c9551ad7af0a370016b340e5/header.jpg?t=1778685136",
+    "coop": false
+  },
+  {
+    "appId": 5410620,
+    "name": "SCROLLS: Tidy up the Library of Olympus! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Restore order to a divine library by sorting 3,048 scattered scrolls, reuniting ancient collections, and unlocking powers worthy of Olympus. Read the markings, gather the volumes, and give the wisdom of the gods its rightful place in solo or co-op!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410620/adbef95f4113af803b56bf931d908fa6b80aa8ab/header.jpg?t=1795709218",
+    "coop": false
+  },
+  {
+    "appId": 5420520,
+    "name": "Soviet Backrooms Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420520/1fd51b8aa75221c40c6b269a932e506fde4f2cfb/header.jpg?t=1793340380",
     "coop": false
   }
 ];
