@@ -39464,15 +39464,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268440/c4d77f42ec08659bf4507eb823d07c727108eb40/header.jpg?t=1791766167"
   },
   {
-    "appId": 4891050,
-    "name": "Network Engineer Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a server empire from a rural farm. Place buildings and generators, rack routers and servers, cable real networks, power everything correctly, then sign clients and keep them online as you grow from a shed into a serious hosting business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891050/ba2b9d65d2dd937cb3eec5cb7fdf1d33581b44a6/header.jpg?t=1791764931"
-  },
-  {
     "appId": 5182940,
     "name": "Your Reputation Precedes You Demo",
     "kind": "demo",
@@ -65174,7 +65165,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down action-adventure inspired by the classics. Master physics-based combat, solve intricate environmental puzzles, and explore a non-linear island full of magic and mystery. Download the free demo to play the entire first chapter!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210860/020bf7a474f8bb2c041aac86f4e07d84eea1161f/header.jpg?t=1790361774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210860/020bf7a474f8bb2c041aac86f4e07d84eea1161f/header.jpg?t=1796575241"
   },
   {
     "appId": 4961750,
@@ -100358,15 +100349,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891220/86a25929323b2ddf08eb38142e8dbd8cd9bee2b6/header.jpg?t=1789192538"
   },
   {
-    "appId": 4889790,
-    "name": "The Rich Die First Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Build wealth, outsmart your rivals, and become the last millionaire standing in this multiplayer strategy card game. Play against friends or challenge AI opponents in a battle for financial dominance.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4889790/4df82a834e58ba0ba54cffbd170a6836b93cd13f/header.jpg?t=1785801697"
-  },
-  {
     "appId": 4146400,
     "name": "Echoes of the Core Demo",
     "kind": "demo",
@@ -100554,15 +100536,6 @@ export const verifiedGames: Game[] = [
     "description": "Master swinging, walljumps, and momentum based movement across 3 handcrafted maps. Improve your personal bests, race against ghosts, and experience a taste of the full game featuring 15+ maps, global leaderboards, clothing unlocks, and more.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895100/5f8d77dd1ca85ca1810560fdc46e073abe42b4a6/header.jpg?t=1785156600"
-  },
-  {
-    "appId": 4890200,
-    "name": "KOKO Dungeon Mania Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "KOKO Dungeon Mania is a dungeon crawler adventure where you explore mysterious chambers, solve puzzles, battle monsters, and uncover the path forward. Each new level expands the dungeon with more chambers, tougher enemies, and greater challenges to overcome.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890200/b0ce80a8f2a831548e3803919251e5b75edf2026/header.jpg?t=1787917273"
   },
   {
     "appId": 4845890,
@@ -123646,8 +123619,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face off against friends and foes in this vacuum fighting arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1294720/header.jpg?t=1619875111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1294720/header.jpg?t=1619875111",
+    "coop": true
   },
   {
     "appId": 1433990,
@@ -127480,8 +127453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A very special challenge: people. Deal with the darkest parts of our modern day society in a story with elements of a film noir. Don't let the humorous dialogue or the seducing smile of a stranger fool you - your choices decide the fate of Jack Hayes, his partner and every other person!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295750/header.jpg?t=1680456817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295750/header.jpg?t=1680456817",
+    "coop": false
   },
   {
     "appId": 1363170,
@@ -128731,8 +128704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become the Test Subject and attempt to complete a challenging experiment to awaken emotional responses in your Artificial Intelligence. Jump, wall-run, and parkour your way through the free-to-play prequel to the upcoming game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296560/header.jpg?t=1602626393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296560/header.jpg?t=1602626393",
+    "coop": false
   },
   {
     "appId": 1286480,
@@ -128848,8 +128821,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A single player strategy game in the style of euro board games. Around 30 minutes per game. Collect resources. Explore. Recruit adventurers and fight monsters or complete quests. Improve lands. Research spells. Unlock races, adventurers, land &amp; quest cards, spells and monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297200/header.jpg?t=1607617034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297200/header.jpg?t=1607617034",
+    "coop": false
   },
   {
     "appId": 1285750,
@@ -129001,8 +128974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "As a wizard &quot;Marisa Kirisame&quot;, Fly in the Gensokyo! This is fun game of &quot;Touhou Project&quot;! See beautiful danmaku of touhou characters. Develop your weapon, armor, spell card to get strong. Let's play &quot;Danmaku&quot;!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299420/header.jpg?t=1677780786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299420/header.jpg?t=1677780786",
+    "coop": false
   },
   {
     "appId": 1295490,
@@ -129010,8 +128983,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In a world where time is the most precious commodity of them all. You must guide your team of D.A.W.N agents in the epic struggle against the band of rebels led by their charismatic leader Manes. It’s up to you, will world order prevail or slip into the chaos that awaits…Beyond Dawn?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295490/header.jpg?t=1601388250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295490/header.jpg?t=1601388250",
+    "coop": false
   },
   {
     "appId": 1274290,
@@ -129127,8 +129100,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Prologue to Whateverland, an upcoming point-n-click adventure set in a bizarrely beautiful hand-drawn world, where everyone gets what they truly deserve. Experience the beginning of the journey of Vincent, an unfortunate thief, who can either find a way out or stay trapped there forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299990/header.jpg?t=1728387730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299990/header.jpg?t=1728387730",
+    "coop": false
   },
   {
     "appId": 1283630,
@@ -129154,8 +129127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fun games are suitable for players of all ages, and moderate play can enhance our sense of pleasure and relieve our physical and mental stress. Now join us to get the game props easily, and there are plenty of time-limited rewards for you to receive every day. What are you waiting for?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296720/header.jpg?t=1591663122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296720/header.jpg?t=1591663122",
+    "coop": false
   },
   {
     "appId": 1316640,
@@ -129667,8 +129640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Isorropia Is built to level the skills of players by auto-balancing the power of your characters. This allows players of different skill levels to have a fair chance at a competitive multiplayer fighting game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297480/header.jpg?t=1589685839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297480/header.jpg?t=1589685839",
+    "coop": true
   },
   {
     "appId": 1280180,
@@ -129829,8 +129802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shape Storm is a sort-of roguelike where you dodge shapes. That's it. Dodge shapes, do it well and win. The game contains 20 unique boss fights where the unique boss uniquely attacks you with unique shapes causing you to dodge the shapes in a unique way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1294630/header.jpg?t=1628510701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1294630/header.jpg?t=1628510701",
+    "coop": false
   },
   {
     "appId": 1291680,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Your cousin, a lowkey high school girl Hikariko, ran away from home and came to live with you! Have a chat, get lap pillows, sleep side-by-side! Enjoy a cool yet super sweet, affectionate yet nonchalant, lovey-dovey cohabit simulator with Hikariko♪",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256000/48f37fb311b3fdbb376487583109c42aa90358c5/header.jpg?t=1792393818",
+    "coop": false
+  },
+  {
+    "appId": 4123920,
+    "name": "Gaussian Mansion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Explore a cursed hotel in this FREE rail shooter. Face off against hordes of ghosts, uncover hidden secrets, and fight for the best time in this 10-15 minute experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4123920/fc5d5f582073f0ccfb2d45ea439cfe8d0432b499/header.jpg?t=1765698316",
+    "coop": false
+  },
+  {
+    "appId": 3628380,
+    "name": "SAS：绝响诡计 | Case 0 风暴蝴蝶",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "这是一款以中式校园为背景的推理类文字游戏，你将扮演一名高中生司空茂，在开学第一天目击密室杀人事件的现场，并经过调查和推理解决案件，找出真正的犯人和真相背后更深的阴谋。但在享受侦探游戏的同时，请千万不要忽视学习。保持情绪稳定，尽量维持活下去的念头...记住，你的成绩，永远比案件要更重要。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3628380/3e05f89bf22b114ea7e0b9b1d8688d9093ba5d6a/header.jpg?t=1765595116",
+    "coop": false
+  },
+  {
+    "appId": 4196200,
+    "name": "EXODUS2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A high-velocity movement-shooter following CPL CHAI on his vengeful assault against the Zephari homeworld after their failed invasion of Earth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4196200/d6718a5dd2f6af34f8652140741015a67344b150/header.jpg?t=1768020767",
     "coop": false
   }
 ];
