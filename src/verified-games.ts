@@ -163640,15 +163640,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894420/5d5530f1ee8c588d3e3e7b97e7bbccc6ecda1081/header.jpg?t=1781375625"
   },
   {
-    "appId": 4759210,
-    "name": "Isles of Arcana Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759210/194dbd64171e58e5f2c35fe6c8e0c9f7e959bd9e/header.jpg?t=1791671124"
-  },
-  {
     "appId": 4747690,
     "name": "Pirate İsland Demo",
     "kind": "demo",
@@ -170901,15 +170892,6 @@ export const verifiedGames: Game[] = [
     "description": "Rift Rumble is a lightning fast, platform party fighter where fighters from across the universe have come to battle for control of The Rift. Play with unlimited players locally across numerous unique maps.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800140/ed958fc832c095f1e14de74c8d7a75771971c31f/header.jpg?t=1780754904"
-  },
-  {
-    "appId": 4758550,
-    "name": "LOST ZION Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758550/d01ea6cd0ac451fb692944f29f49871836423bb0/header.jpg?t=1780754431"
   },
   {
     "appId": 4727840,
@@ -181186,8 +181168,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced online arena FPS with jetpacks, hang gliders, fast respawns, 6-minute rounds and instant matches",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190150/header.jpg?t=1785392418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190150/header.jpg?t=1785392418",
+    "coop": true
   },
   {
     "appId": 1612900,
@@ -195982,8 +195964,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Small online multiplayer shooter with friends and customizable gamemodes. Loads of weapons to unlock. Storymode with a final boss; Try to travel as far as possible while avoiding the cheap lava!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189060/header.jpg?t=1734879606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189060/header.jpg?t=1734879606",
+    "coop": true
   },
   {
     "appId": 1251200,
@@ -203479,8 +203461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A new university graduate is perplexed about his future. Through serendipity, he decides to go on a self-exploration trip to Izumi, where is rich in tourism resources. In this trip, you will meet several girls with different personalities and find romance along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189850/header.jpg?t=1602729096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189850/header.jpg?t=1602729096",
+    "coop": false
   },
   {
     "appId": 1121860,
@@ -204864,8 +204846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Minimalistic ragdoll fighting game created in 7 days. Only play this game if you're curious where Drunken Wrestlers 2 came from, or feeling nostalgic.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188720/header.jpg?t=1663599371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188720/header.jpg?t=1663599371",
+    "coop": true
   },
   {
     "appId": 1216220,
@@ -204945,8 +204927,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Town Defence is a Tower defence RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189350/header.jpg?t=1577845681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189350/header.jpg?t=1577845681",
+    "coop": false
   },
   {
     "appId": 1197060,
@@ -205017,8 +204999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Top-down scifi ARPG set in the future around the orbits of Jupiter. You take the role of a mercenary that works contract missions to various corporations operating in the solar system.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190690/header.jpg?t=1577124238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190690/header.jpg?t=1577124238",
+    "coop": false
   },
   {
     "appId": 1124130,
@@ -205143,8 +205125,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Stage 0 is a puzzle-based VR room escape adventure game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189590/header.jpg?t=1662426842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189590/header.jpg?t=1662426842",
+    "coop": false
   },
   {
     "appId": 967460,
@@ -205188,8 +205170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control a spaceship in this local-multiplayer game and eliminate the other player(s) from the arena. Will you be crowned champion or will you be eliminated. Choose free-for-all or team-battle. Will you charge your attack for more damage or will you shoot a burst of smaller projectiles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189250/header.jpg?t=1583267584"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189250/header.jpg?t=1583267584",
+    "coop": true
   },
   {
     "appId": 1054370,
@@ -205754,8 +205736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arrow is a local twin-stick shooter game, playable from 2 to 4 players where you need to gather weapons and bonus to blow up your friends !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190180/header.jpg?t=1587693668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190180/header.jpg?t=1587693668",
+    "coop": true
   },
   {
     "appId": 1047430,
@@ -205862,8 +205844,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The vampire who died was given the right to seek truth because of rebirth. As the identity changed, she changed from a victim to a criminal suspect... How can this be self-certified?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188710/header.jpg?t=1679985345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188710/header.jpg?t=1679985345",
+    "coop": false
   },
   {
     "appId": 1112840,
