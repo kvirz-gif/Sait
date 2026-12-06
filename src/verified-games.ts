@@ -56195,7 +56195,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Cuber is a low-poly endless runner game in which you have to keep an ice cube alive. There are many obstacles, as well as items that influence the effect of the obstacles. So you have to make smart decisions: do you avoid obstacles, or do you try to destroy them with the help of the items?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3924320/e6a122bec78fb7dc0106c9176004bb61165864b2/header.jpg?t=1765203615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3924320/e6a122bec78fb7dc0106c9176004bb61165864b2/header.jpg?t=1796540189"
   },
   {
     "appId": 3908410,
@@ -154712,15 +154712,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853780/106fe843f6f9b48d965173e80113655c0a60ed23/header.jpg?t=1782815001"
   },
   {
-    "appId": 4744300,
-    "name": "At Night : Freakshow Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4744300/8a1777e558c906e996e40830a489b766301123be/header.jpg?t=1782751895"
-  },
-  {
     "appId": 4854570,
     "name": "PAGANS Demo",
     "kind": "demo",
@@ -162740,15 +162731,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667600/a111f4ab3628dda9f0f9052981b6e83ce1ea6b40/header.jpg?t=1781491738"
   },
   {
-    "appId": 4745190,
-    "name": "Yandere Virus Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "An online co-op horror game for up to 4 players. Play solo or with your friends to collect Platonic Pumpkins and save your precious friend infected by the terrifying Yandere Virus.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745190/ddd9672e5c6f8469f243739d9b7b5cf7b169502b/header.jpg?t=1795323926"
-  },
-  {
     "appId": 4677160,
     "name": "A Mountain Called Hope Demo",
     "kind": "demo",
@@ -170606,15 +170588,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803080/a9115d5b92fee8eb8ada9f24d9d39f544c30d958/header.jpg?t=1796368366"
   },
   {
-    "appId": 4745270,
-    "name": "RZIR Free",
-    "kind": "demo",
-    "genre": "Design & Illustration",
-    "description": "Browse animated WebP, GIF, and web videos inside ZIP/RAR archives, with HDR filters, Steam Workshop wallpaper mode, and multiple comic browsing features.The plugin supports real-time manga translation and web manga source browsing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745270/41bdf24bf2722c36d65d5b5d6a5797970e7bb1d6/header.jpg?t=1795763527"
-  },
-  {
     "appId": 4579710,
     "name": "Too Hot to Be True Demo",
     "kind": "demo",
@@ -173356,8 +173329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play Single-and-Multiplayer social deduction game in which role-based play rewards those who rely on strategy and their creative instincts. Also features full cross-play, cross-progression, and a story-rich experience. Supports up to 8 players with any combination of humans and AI.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174380/header.jpg?t=1742080395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174380/header.jpg?t=1742080395",
+    "coop": true
   },
   {
     "appId": 2010530,
@@ -175158,15 +175131,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792780/81e6047266a2c5ddf8a2022e87a2b795d0932bb7/header.jpg?t=1780673816"
-  },
-  {
-    "appId": 4744780,
-    "name": "Loop Dungeon - Incremental Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4744780/0be0aba878742d32412f1513737df1a7940bc0f0/header.jpg?t=1792044992"
   },
   {
     "appId": 4755000,
@@ -189880,8 +189844,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A local and controller only western versus game featuring ricochets and 'realistic' weapon reloading.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174450/header.jpg?t=1625684278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174450/header.jpg?t=1625684278",
+    "coop": true
   },
   {
     "appId": 1672490,
@@ -202003,8 +201967,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "VELVETIST prototype introduces the vision of a third person action open world adventure game set in an old, socialist occupied town of the second half of the 20th century. Prototype contains only a basic structure on top of which we wish to build the VELVETIST: The City Of Machineguns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173330/header.jpg?t=1589875513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173330/header.jpg?t=1589875513",
+    "coop": false
   },
   {
     "appId": 804270,
@@ -205772,8 +205736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MouseWars is a real time multiplayer cursor war game. The cursors have to fight until only one remains.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173610/header.jpg?t=1754479195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173610/header.jpg?t=1754479195",
+    "coop": true
   },
   {
     "appId": 298610,
@@ -206258,8 +206222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Exciting Adventure About the Joys of Working at an Amazin' Fulfillment Center! Short, social commentary game that is 100% free, no micro-transactions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172900/header.jpg?t=1642209376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172900/header.jpg?t=1642209376",
+    "coop": false
   },
   {
     "appId": 1180530,
@@ -206384,8 +206348,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An exhilarating VR action game where you can enjoy exploding magic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173070/header.jpg?t=1667002073"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173070/header.jpg?t=1667002073",
+    "coop": false
   },
   {
     "appId": 1180800,
@@ -206483,8 +206447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In order to save the friend who was chosen as a victim, the girl embarked on the road alone... What will happen to this dreamy and mysterious road? What kind of role will you meet during the period? Also see the last.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172980/header.jpg?t=1573012936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172980/header.jpg?t=1573012936",
+    "coop": false
   },
   {
     "appId": 1123570,
@@ -206510,8 +206474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "2.5D fantasy adventure homage to &quot;The Little Prince &quot;. 2.5D world consisting of 3D sphere model and pixel art. A Fantastic world view with subtle original graphics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174300/header.jpg?t=1770548017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174300/header.jpg?t=1770548017",
+    "coop": false
   },
   {
     "appId": 609360,
@@ -209742,6 +209706,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419070/9ff09e4488c76dd94dcebb8285f2c60f652a1f21/header.jpg?t=1792510666",
+    "coop": false
+  },
+  {
+    "appId": 5130230,
+    "name": " Chicken Fall Again Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130230/6c111fdffbdcbb8a77054f8dcc114f12632d1d8f/header.jpg?t=1792495251",
     "coop": false
   }
 ];
