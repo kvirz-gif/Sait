@@ -19781,15 +19781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310570/ad467f5b48a56fff9f0917ea6e993c1101682b1a/header.jpg?t=1794028683"
   },
   {
-    "appId": 4905510,
-    "name": "Perfumed Palaces Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "3D Survival Horror Game Featuring Slot Machine-Nested RPG Mechanics And Evil Puppets. This game was restored from corrupted PS3 homebrew discs found at the long abandoned Bensen Rio Blair House.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905510/00d084e2350a9e1910bf0d1410f32db01b03a261/header.jpg?t=1793250606"
-  },
-  {
     "appId": 4728880,
     "name": "Skatebound Demo",
     "kind": "demo",
@@ -69494,7 +69485,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The Killing Shift is a survival horror sim where you work the night shift at a battery shipping company. Charge and ship batteries, complete your quotas, buy upgrades, and survive the dangers lurking inside the warehouse.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186220/c80caf0674162d94804be756b2bb3194bbedce42/header.jpg?t=1789303682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186220/c80caf0674162d94804be756b2bb3194bbedce42/header.jpg?t=1796414787"
   },
   {
     "appId": 5229020,
@@ -69674,7 +69665,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A first-person wave-defense shooter. Hold one bunker as infantry, armour and aircraft come across the meadow through clear days, black nights and blinding fog. Work up from a revolver to a machine gun, hire riflemen for the wall, throw flares into the dark and call artillery. Money survives death.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160450/6ca094ea4e08f3391730e93d530d78c34a86f0e6/header.jpg?t=1789230660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160450/6ca094ea4e08f3391730e93d530d78c34a86f0e6/header.jpg?t=1796418014"
   },
   {
     "appId": 4988780,
@@ -95525,15 +95516,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810770/e3951a80b9a8581374e3f05aefa8f5badfbc56b6/header.jpg?t=1787579141"
   },
   {
-    "appId": 4907080,
-    "name": "Hop 'n' Karty Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Hop and Marty are back in an all new Kart Racing game from Evilkookey games. Play as all your favourite characters from the Hop 'n' Marty and battle it out as you blast through the courses on your way to first place. Play alone or with friends and try to beat your best times.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907080/49891711e82d8875db3af56ed9f160d3c600f43e/header.jpg?t=1791389387"
-  },
-  {
     "appId": 4949850,
     "name": "Yakko Tako Demo",
     "kind": "demo",
@@ -97010,15 +96992,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872070/799b50f7c947b5a78bf85bfb64184c74b712bb3c/header.jpg?t=1783703134"
   },
   {
-    "appId": 4906570,
-    "name": "Slotbound Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelike auto-battler defense where luck meets strategy. Spin a 3x3 slot machine to summon units and grow your army by absorbing others. Use Items and Cores to manipulate the odds and survive challenging judgement waves and boss waves. Every spin and every choice counts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906570/3c04c8dadcb56124838f39abe512839bfc6b3257/header.jpg?t=1793118189"
-  },
-  {
     "appId": 4739870,
     "name": "Pistol Cat Demo",
     "kind": "demo",
@@ -97026,15 +96999,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739870/bd0dfdfe7d7872ed2c8fb411ec9d4fa22aef8a1b/header.jpg?t=1795046872"
-  },
-  {
-    "appId": 4905410,
-    "name": "ShapesFoundry Demo",
-    "kind": "demo",
-    "genre": "Design & Illustration",
-    "description": "Your stats, on top of the game. A no-code studio for live hardware dashboards: build unlimited custom widgets from CPU, GPU, temps and fans, then drop them as a click-through game overlay. No coding needed; power users also get a full formula engine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905410/6fbe25556953209bf0c153785651604451065d03/header.jpg?t=1783688740"
   },
   {
     "appId": 4908660,
@@ -121234,8 +121198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Disturbing Forest is a first-person adventure game set in a picturesque fantasy world filled with danger. Fight monsters, solve original puzzles, and get carried away by the rapid flow of the story that you co-create through numerous in-game choices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1322830/header.jpg?t=1724956835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1322830/header.jpg?t=1724956835",
+    "coop": false
   },
   {
     "appId": 1239940,
@@ -125347,8 +125311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Four model contents in public relations, which is one of the topics in public relations education, have been developed to support the educational process using virtual reality technology.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318520/header.jpg?t=1609178432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318520/header.jpg?t=1609178432",
+    "coop": false
   },
   {
     "appId": 1457480,
@@ -128029,8 +127993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Have YOU ever wanted to flip your friends? How about driving a forklift? Or maybe picking up boxes too heavy for the mortal man? Well now you can, in Forkdrift! Forkdrift is a online PVP game centered around action-packed, competitive forkdrifting!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318940/header.jpg?t=1617041368"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318940/header.jpg?t=1617041368",
+    "coop": true
   },
   {
     "appId": 847560,
@@ -128272,8 +128236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Call of Karen is a PC simulation comedy game about a 1950s suburban housewife whose home is being invaded by Cthulhu. Keep up appearances in the face of an unhappy marriage, ungrateful child, and eldritch madness!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1320550/header.jpg?t=1689562875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1320550/header.jpg?t=1689562875",
+    "coop": false
   },
   {
     "appId": 1271540,
@@ -128623,8 +128587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Vergjorn is a citybuilding strategy game. Vergjorn takes place in the Viking era, where you build your city, grow your population and go raiding for treasure. You have to build ships, train vikings and forge weapons to be able to conquer foreign lands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319430/header.jpg?t=1593090433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319430/header.jpg?t=1593090433",
+    "coop": false
   },
   {
     "appId": 773630,
@@ -128704,8 +128668,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Phaser presents a unique take on the 2D-platformer formula by allowing you to take control of each level. By learning the power of color-switching, you will be able to phase in and out challenging obstacles from your path, find new and creative ways to victory, and avoid otherwise certain death.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1320400/header.jpg?t=1661261499"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1320400/header.jpg?t=1661261499",
+    "coop": false
   },
   {
     "appId": 870390,
@@ -129100,8 +129064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A demo of Summer in Mara. Discover the beginning of this adventure and take care of your island by harvesting your crops, fishing on your pond, and cooking. Enjoy the opening act to this farming adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318420/header.jpg?t=1726136654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318420/header.jpg?t=1726136654",
+    "coop": false
   },
   {
     "appId": 762560,
@@ -129154,8 +129118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Virtual Exhibition makes it possible to visit a gallery from the comfort of your own home and behaves like a real curated gallery. New features and photographers will be added regularly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318980/header.jpg?t=1709308391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318980/header.jpg?t=1709308391",
+    "coop": false
   },
   {
     "appId": 1294360,
@@ -129172,8 +129136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dancing Angel is a place where you can select a cute anime character. Lets dance along to hot songs, find your couple and celebrate weddings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318210/header.jpg?t=1688295588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318210/header.jpg?t=1688295588",
+    "coop": true
   },
   {
     "appId": 1062100,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5019760/fa4132858bf542abfbe3923e6f15da59f6966b98/header.jpg?t=1792341684",
+    "coop": false
+  },
+  {
+    "appId": 3949890,
+    "name": "#Oyster Sooource 2120bb",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Destruction is Pleasure! Idle, upgrade, and dodge enemies in a Pac-Man-style action game with allies and endless retries.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949890/158c395b045629911596acae5dcc428213d5eed4/header.jpg?t=1764342001",
+    "coop": false
+  },
+  {
+    "appId": 4103550,
+    "name": "Night Patrol：Barracks",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "You patrol an abandoned Chinese apartment where time loops endlessly. Watch closely, find anomalies on every floor. If you ignore them, you will never escape this building.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103550/9c6a6a9c33640508133fe407f2dcc8dc2e67ebc8/header.jpg?t=1764917598",
+    "coop": false
+  },
+  {
+    "appId": 3553930,
+    "name": "MeCatVR",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Be a cat in a cozy witch’s house in VR. Explore at your pace, parkour over the clouds, and unveil the house secrets. Relaxed, family-friendly and no text, no HUD, no pop-ups.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3553930/0bb9c9e926800207b3cebaea322ba89f0b9072f5/header.jpg?t=1768389271",
+    "coop": false
+  },
+  {
+    "appId": 3427870,
+    "name": "I Will Never Fall For My Tsundere Classmate, So I Will Just Date A Background Character Instead!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A short parody visual novel about romance with a tsundere girl... Or not?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427870/470337ea28dafb738b63f6d9a1393b3d7cbd35cf/header.jpg?t=1779726859",
     "coop": false
   }
 ];
