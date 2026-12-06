@@ -66920,7 +66920,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Blast Course is a first-person puzzle-platformer centered around the classic game mechanic of Rocket Jumping. Control Kit in a day at work testing &quot;Hyperboom&quot;, a revolutionary transport technology based on explosives.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655220/header.jpg?t=1749658044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655220/header.jpg?t=1796380301"
   },
   {
     "appId": 2720070,
@@ -95201,15 +95201,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914120/bf11d53ccbacf0429cb3ef67a964d71cedc62ab7/header.jpg?t=1792428556"
   },
   {
-    "appId": 4895870,
-    "name": "Dumpster Gang Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895870/bf3d88dbe01b6dc18e2b63a253916d9b5f095733/header.jpg?t=1796152529"
-  },
-  {
     "appId": 5240980,
     "name": "WarHarvest RTS Demo",
     "kind": "demo",
@@ -100545,15 +100536,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869520/ec7bfedae78470de69c95fe6a9ded9ffccc6e6bd/header.jpg?t=1782774323"
-  },
-  {
-    "appId": 4895810,
-    "name": "Space Chickens Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In Space Chickens, you will Explore colorful miniature planets, breed unique chickens to complete your Chicken Codex, and upgrade your machines as you uncover secrets hidden across the galaxy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895810/d9a16bad4d2e52ff3de875bd647c2636e4892610/header.jpg?t=1782765713"
   },
   {
     "appId": 4871070,
@@ -125374,8 +125356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dura Vita Online is a multiplayer RPG in a medieval fantasy setting. You are an ordinary citizen living your life when The Occurrence happens. Now evil has started to spread across the land and you have no choice but to take up arms and destroy it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1303590/header.jpg?t=1695140825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1303590/header.jpg?t=1695140825",
+    "coop": false
   },
   {
     "appId": 1131190,
@@ -128128,8 +128110,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In the year 2045 scientists discover a new planet that has extraterrestrial life on it, which they brought back to Earth to study. It wasn't long before they mutated and escaped into the city. The only safe place left is on the outskirts of town, can Nicole and Rocky make it safely out of town?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304070/header.jpg?t=1696712700"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304070/header.jpg?t=1696712700",
+    "coop": false
   },
   {
     "appId": 1301850,
@@ -128299,8 +128281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race. Do not crash. Trap your enemies. Enter the maze. Dominate the zone. DO NOT CRASH.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306180/header.jpg?t=1796159611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306180/header.jpg?t=1796159611",
+    "coop": true
   },
   {
     "appId": 1303160,
@@ -128551,8 +128533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Embark on a perilous journey across a realm forsaken by the gods and devastated by an arcane cataclysm. Accompanied by a hardy crew, you must trade, fight, and explore your way to success as the leader of a traveling company in Vagrus, an award-winning turn-based post-apocalyptic fantasy RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304660/header.jpg?t=1762606681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304660/header.jpg?t=1762606681",
+    "coop": false
   },
   {
     "appId": 1237690,
@@ -128857,8 +128839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lightless: The 21st Sacrifice is the first episode of an atmospheric horror game series set in 2018 Iran, Saqqez that tells the story of Navid, a writer who finally comes home, only to find himself strangled by a dark past that will not let go.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305050/header.jpg?t=1666992549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305050/header.jpg?t=1666992549",
+    "coop": false
   },
   {
     "appId": 1214360,
@@ -129451,8 +129433,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This was supposed to be an ordinary day, in an ordinary life. But it isn't. You were in the town library, reading a good book when…You don't really remember. You know you passed out. When you wake up, you are surrounded by flames !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305490/header.jpg?t=1590140957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305490/header.jpg?t=1590140957",
+    "coop": false
   },
   {
     "appId": 756170,
@@ -129478,8 +129460,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A comedy scif-fi point &amp; click adventure game with several odd characters (all voiced by the same person) and multiple strange inventory objects to try out! References to classic sci-fi and point &amp; clicks abound.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305500/header.jpg?t=1674399070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305500/header.jpg?t=1674399070",
+    "coop": false
   },
   {
     "appId": 1311690,
@@ -129640,8 +129622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Form a party with your favorite Touhou characters and challenge the dungeon! Characters from &quot;紅魔郷&quot; to &quot;輝針城&quot; are lined up! Are there anyone who will walk through the ultimate dungeon of all 51 areas !?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305690/header.jpg?t=1596634644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305690/header.jpg?t=1596634644",
+    "coop": false
   },
   {
     "appId": 1290510,
@@ -129793,8 +129775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Delores is back home and working as a photographer for the Nickel News. Thimbleweed Park hasn’t changed at all in the year she’s been away… or has it? Sample Ron Gilbert’s new adventure game engine in this free prototype that uses “found art” from the award-winning Thimbleweed Park.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305720/header.jpg?t=1667234896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1305720/header.jpg?t=1667234896",
+    "coop": false
   },
   {
     "appId": 1308870,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278880/d3c2bbf59e8f15c4c4423514a62a70c22da4ae27/header.jpg?t=1792380485",
+    "coop": false
+  },
+  {
+    "appId": 4105510,
+    "name": "Desktop Waifu",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is an idle game. By idling in the game, you can unlock new outfits—and once unlocked, you can switch to them anytime.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4105510/c35f9537b660768f3cf13fa44b96c4ef9309d2ab/header.jpg?t=1765305808",
+    "coop": false
+  },
+  {
+    "appId": 3808010,
+    "name": "Non-violent Hero 非暴力系勇者！",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A hero rescues a princess without violence. Weapon: microphone",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808010/822551f6ea3e1ea3927f5386059686b63f7cbd28/header.jpg?t=1791544457",
     "coop": false
   }
 ];
