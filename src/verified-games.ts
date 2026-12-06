@@ -13166,15 +13166,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146780/58dc63684cedbf42beaceb91ec22bb8807f29b21/header.jpg?t=1796202959"
   },
   {
-    "appId": 4904250,
-    "name": "Extinction Cycle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904250/93d3b067462e3fc8d2067a4e96038fa865414d6e/header.jpg?t=1793542308"
-  },
-  {
     "appId": 5364720,
     "name": "The Last Vending Machine Demo",
     "kind": "demo",
@@ -68594,7 +68585,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Command from above. Fight from within. Viridian Corp. is a single-player sci-fi Action RTS and third-person shooter. Lead the Free Cluster, capture mining zones, direct your forces, then Mindwalk into a soldier and enter the battle yourself.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205260/c99c3fd8f04fca28e976303af41b07a1f824f1ea/header.jpg?t=1789564649"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205260/04d8358c5e3830dbd62b7ab99c76ce80189eedce/header.jpg?t=1796413118"
   },
   {
     "appId": 4829600,
@@ -68819,7 +68810,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Post Office: Tidy Up is a cozy first-person sorting game. A huge post office is buried under 3,268 parcels. Pick one up, look at it, put it where it belongs. Sort by colour, pattern and shape, learn post magic, and turn the mess into perfectly filled shelves.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219800/a549b5891a3ba9077aa2531239fd6ea8f24702af/header.jpg?t=1789493673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219800/157e48aff8cf4ec15f8654af88254e8dc6cfdf73/header_alt_assets_0.jpg?t=1796568447"
   },
   {
     "appId": 5108390,
@@ -83051,15 +83042,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060300/6865254e11fb4f67da02fd2274705b7c55140365/header.jpg?t=1787182267"
   },
   {
-    "appId": 4904230,
-    "name": "Pop Star Life Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Experience the first 100 days of Pop Star Life. Write songs, release music, perform live shows, grow your fanbase, and manage money, fame, stress, health, and relationships as you build your music career from nothing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904230/ee55e25c1c776cd73585a9127dc63791a92f2433/header.jpg?t=1787176542"
-  },
-  {
     "appId": 5065900,
     "name": "Train Trek Demo",
     "kind": "demo",
@@ -87063,15 +87045,6 @@ export const verifiedGames: Game[] = [
     "description": "Run a night-shift bakery inside a quarantine zone. Every customer looks human at first. Check their symptoms, fill the report, and make the call — bread, medicine, or the knife. Keep your supplies stocked and beware what waits outside the glass.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693200/2eda2f92f3d514ec7cbbb9e6cccdf61d97141689/header.jpg?t=1786528359"
-  },
-  {
-    "appId": 4904010,
-    "name": "Novalex Project Zero Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a car empire from a single garage. Design every model from the chassis up, run the factories, price sharp, and outsell 30 AI rivals — a turn-based automaker tycoon spanning decades. Out-engineer the competition or go bankrupt trying.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904010/bb11f2b3095e09ff7b3cacbd9fbedf28a20bf5f5/header_alt_assets_1.jpg?t=1795141243"
   },
   {
     "appId": 5032080,
@@ -97118,15 +97091,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911800/d001b2f4dd45b4b5d53b9d833f68df464e373333/header.jpg?t=1784281868"
   },
   {
-    "appId": 4904310,
-    "name": "ぺちぺちハクスラ Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "A hack-and-slash RPG where you defeat monsters, gather materials, and grow stronger through equipment crafting and skills. The more you upgrade, the faster your material farming becomes! Watching your stats steadily rise is irresistibly addictive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904310/7b2679330bb0b05acc7fb848adfc05c42cde428f/header.jpg?t=1783671137"
-  },
-  {
     "appId": 4878560,
     "name": "Mind Gazing Demo",
     "kind": "demo",
@@ -97134,15 +97098,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878560/2c165c6d0fb702fd1218584acbad16b405360336/header.jpg?t=1788996021"
-  },
-  {
-    "appId": 4904210,
-    "name": "幻想进度条 Fantasy Bar Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Fantasy Progress Bar is a medieval fantasy idle mobile game. Enjoy effortless AFK and free class switching, alongside mythical beast nurturing, equipment forging and mount exploration. You don’t need to keep your screen on — progress continues even offline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904210/e5ae7fa41c351ad29f863a2c0cd6bd2141685693/header.jpg?t=1783667148"
   },
   {
     "appId": 4847240,
@@ -121225,8 +121180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Eternal Dreamers is a battle-focused RPG offering deep tactical combat action. With a wide selection of classes and equipment pieces, the game puts much emphasis on customizability and player choice.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1317950/header.jpg?t=1762816845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1317950/header.jpg?t=1762816845",
+    "coop": false
   },
   {
     "appId": 1689550,
@@ -122296,8 +122251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Born as an university project, Blackstorm is an online multiplayer Battle Royale where players form crews of three pirates and face each other in deadly combat. Sail with your spaceship in a three-dimensional environment with total freedom of movement and rotation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315240/header.jpg?t=1740596470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315240/header.jpg?t=1740596470",
+    "coop": true
   },
   {
     "appId": 1561390,
@@ -124132,8 +124087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Primordials: Battle of Gods is a pure 1vs1 strategy game where players rule kingdoms and build armies to war for ever greater power. One Will Rise, Many Will Fall.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316870/header.jpg?t=1615322424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316870/header.jpg?t=1615322424",
+    "coop": true
   },
   {
     "appId": 1425410,
@@ -125833,8 +125788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After years of sending probes to Uranus, all the debris is now orbiting the planet as a ring of junk. The interplanetary commission has now sent a crack cleanup crew to clean the ring around Uranus. The team arrive at the planet and find that Uranus has been invaded by an alien presence!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314480/header.jpg?t=1706014444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314480/header.jpg?t=1706014444",
+    "coop": false
   },
   {
     "appId": 1427210,
@@ -126067,8 +126022,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Whether you're a 60s rolling stone, a 70s disco queen, an 80s big hair rocker or you're just a walking music database, prove your skills and steal the scene in this party game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315390/ff7b733d46b9654f7e5acaecc279c79109fe2b84/header.jpg?t=1796316276"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315390/ff7b733d46b9654f7e5acaecc279c79109fe2b84/header.jpg?t=1796316276",
+    "coop": true
   },
   {
     "appId": 1419860,
@@ -128002,8 +127957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Flicker of Hope is a suspense thriller where you play as a small candle in the ruins of a dark cathedral. Though the halls are littered with victims of a mysterious plague, you are not the only soul left. Use the properties of a candle, and a trusty douter to prevent yourself from being discovered.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314460/header.jpg?t=1608175662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314460/header.jpg?t=1608175662",
+    "coop": false
   },
   {
     "appId": 1194840,
@@ -128236,8 +128191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shoo, Box! is a silly sneaker adventure, where you play as a shoe box who comes to life with a pair of human legs. Use the shoes you collect to solve exciting stealth puzzles, explore the world in search of your owner, and ruin a bunch of peoples' days!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314880/header.jpg?t=1595223968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314880/header.jpg?t=1595223968",
+    "coop": false
   },
   {
     "appId": 1361810,
@@ -129028,8 +128983,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Ironsmith: Medieval Simulator - Prologue allows you to become the local blacksmith in medieval reality. Master your skills by ceaselessly crafting tools and weapons for various social classes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316640/header.jpg?t=1724958191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316640/header.jpg?t=1724958191",
+    "coop": false
   },
   {
     "appId": 1084350,
@@ -129064,8 +129019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;encrypt.&quot; is a competitive platformer! Build your own stages or play stages from the community and compete with other players! &quot;encrypt.&quot; brings back Retro-Game feelings with modern Pixel-Graphics. We can promise you, this Game will offer you a lot of fun and a nostalgic atmosphere!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314840/header.jpg?t=1591006050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314840/header.jpg?t=1591006050",
+    "coop": false
   },
   {
     "appId": 1310350,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "All of the color has been wiped from Huey's world! Run, jump, dash, swipe, and pogo your way through this hand-drawn platformer to restore color to the land.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160320/21645f75830941abd5f53220db928649a6fe6b15/header.jpg?t=1764611998",
+    "coop": false
+  },
+  {
+    "appId": 5373040,
+    "name": "The Big Grab Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373040/a343c92891f3d7239fbcbd64d38dcfba334cfca6/header.jpg?t=1792343241",
+    "coop": false
+  },
+  {
+    "appId": 5396570,
+    "name": "猫咪之家 CatHome Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396570/948bdaee85ea768ceb8d8d0b3c10f7f12be2d0e6/header.jpg?t=1792342607",
+    "coop": false
+  },
+  {
+    "appId": 5331710,
+    "name": "Afterwork Apocalypse Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331710/e0fa99939830b1a409153bd51242ce8e79884a55/header.jpg?t=1794688446",
+    "coop": false
+  },
+  {
+    "appId": 4926000,
+    "name": "Voivod: The Nuclear Warrior - Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926000/a6bf8edf7c095000163da8721894c2de3677a146/header.jpg?t=1792342368",
+    "coop": false
+  },
+  {
+    "appId": 5019760,
+    "name": "Leaf it in yourself Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5019760/fa4132858bf542abfbe3923e6f15da59f6966b98/header.jpg?t=1792341684",
     "coop": false
   }
 ];
