@@ -162020,15 +162020,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4673510/85888b4713d50af6dd7972fdd3bb4ab7fa1c8cb8/header.jpg?t=1781530952"
   },
   {
-    "appId": 4734340,
-    "name": "The Call Button Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A short horror observation thriller. Could you tell what's real and what isn't? You stole intel from your company. Now you wake up in a hospital every day with two choices: take your medication if something looks wrong, or hit the call button if you're sure the room is safe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734340/6721420f82c5eb5baac3806c9178532441d68b99/header.jpg?t=1781626696"
-  },
-  {
     "appId": 4745400,
     "name": "CAAAHR Demo",
     "kind": "demo",
@@ -170415,15 +170406,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4671120/697531f28491d30e73a12f2368f3c1892e2c256a/header.jpg?t=1780929854"
-  },
-  {
-    "appId": 4734820,
-    "name": "Pillars of Pantheon Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Pillars of Pantheon is a bullet-heaven “tower offense” roguelite. Build the ultimate Roman siege tower block by block and drive it through waves of mythological creatures while gaining divine abilities from the gods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734820/c376bfaa8e9b70c2d5afa089cd52547101407c82/header.jpg?t=1794326053"
   },
   {
     "appId": 4506370,
@@ -201274,8 +201256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Get ready to venture out as Warren, the ominous-looking warlock. Hurl your magic orb, invert gravity for yourself, and phase shift through walls. Fight your way to the leader of the invading horde in hopes of liberating your realm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162180/header.jpg?t=1592021103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162180/header.jpg?t=1592021103",
+    "coop": false
   },
   {
     "appId": 683260,
@@ -204693,8 +204675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Have you ever wanted to devote your time and energy to amassing a small fortune, and then place total trust in a complete stranger to not steal it all away from you?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162930/header.jpg?t=1612716410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162930/header.jpg?t=1612716410",
+    "coop": true
   },
   {
     "appId": 1221830,
@@ -205575,8 +205557,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Climate Trail is about climate refugees fleeing ever-worsening conditions after inaction on climate has rendered much of the USA (and the world) uninhabitable. The game combines the adventure and play of the journey north with visual novel elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162400/header.jpg?t=1576561249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162400/header.jpg?t=1576561249",
+    "coop": false
   },
   {
     "appId": 739100,
@@ -205934,8 +205916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Freud Gate is an interactive story game about the story of dream and redemption. Freud Gate, the &quot;door of heart&quot; in the game. Players will play as a spiritual mentor and help the depressed girl to find a breakthrough. The game is divided into two parts: the real world and the imaginary world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161270/header.jpg?t=1652712576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161270/header.jpg?t=1652712576",
+    "coop": false
   },
   {
     "appId": 1152210,
@@ -206177,8 +206159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In To Be Headed Or Not To Be, you and a friend will have to use your heads, both figuratively and literally, to solve enigmas and challenges in order to escape the mansion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165380/header.jpg?t=1607084333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165380/header.jpg?t=1607084333",
+    "coop": true
   },
   {
     "appId": 1183740,
@@ -206915,8 +206897,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's a cold morning in the dungeons of Castle Moonshine and cyberized hunk Ryukaze and his many friends and foes are moping around in their cells, dazed and confused... Their wretched lives are about to change however when a mysterious psychopath approaches them with a diabolical plan.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164570/cb85adc58a0d30d99ba5b42d171f73447840d646/header.jpg?t=1746814258"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164570/cb85adc58a0d30d99ba5b42d171f73447840d646/header.jpg?t=1746814258",
+    "coop": false
   },
   {
     "appId": 1172090,
@@ -207176,8 +207158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the role of a brave and clever soldier, your mission is to protect the wall from enemy attacks till your last breath with a bow as the main weapon. The enemies become increasingly dangerous through each wave, so you must keep focusing on each shot to ensure no enemy will pass through the wall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161840/header.jpg?t=1629943299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161840/header.jpg?t=1629943299",
+    "coop": false
   },
   {
     "appId": 1116490,
@@ -209499,6 +209481,96 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "🎠 A hypnotic melody. A vanished pendant. A carnival built on secrets. Uncover the conspiracy behind the music before the entire city falls under its spell.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987660/06ec620fb88299a10174bbe69bb29e85e80bbd7f/header.jpg?t=1792608093",
+    "coop": false
+  },
+  {
+    "appId": 4212130,
+    "name": "Mainframe Men",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Learn about the ancestors of your PC with this visual novel! ENIAC...UNIVAC... Wait, why are these machines so handsome?!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212130/d7587a5d145b3711ba9e2ce23f4e112136d1aa88/header.jpg?t=1771901838",
+    "coop": false
+  },
+  {
+    "appId": 4385670,
+    "name": "Mallow",
+    "kind": "free",
+    "genre": "Action",
+    "description": "mallow is a fast paced topdown action roguelike game heavily inspired by nuclear throne. you can pick your own enemies as well as lots of different upgrades.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385670/395e3765e2539399fcd21ff1421f1478168d0e93/header.jpg?t=1771896059",
+    "coop": false
+  },
+  {
+    "appId": 4339530,
+    "name": "Runeomicon: Training Room",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Practice rune drawing outside the ritual. Runeomicon: Training Room lets you train across multiple difficulty levels and sharpen your skills without the threat of failure. Learn the patterns, build muscle memory, and prepare yourself for the relentless pressure of the full ritual in Runeomicon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4339530/867379d7306dce3aa3a091cc2c91bd109b6e4e88/header.jpg?t=1779101150",
+    "coop": false
+  },
+  {
+    "appId": 4388040,
+    "name": "Escape Up",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Escape Up if you can. Climb the tower and defeat the monsters as you try to escape. Killing all the monsters in a room will unlock the next room. Challenge others climbers on the leaderboards and see how fast you can manage to escape. Ready, set, climb!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4388040/efe7502a9e0333d4c95b7b54a76a53fa16ca2b96/header.jpg?t=1771860260",
+    "coop": false
+  },
+  {
+    "appId": 4395960,
+    "name": "Halloween Filled With Cats",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Purrfectly Spooky Halloween awaits you! 🎃🐾 Dive into hand-drawn Halloween scene filled with cute, sneaky cats hiding in every corner. Relax, explore whimsical illustration, enjoy subtle animations, and see how many feline friends you can find in this cozy hidden object adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4395960/afa38bc34a417583e808b29fbb34f1ac62fada62/header.jpg?t=1791896269",
+    "coop": false
+  },
+  {
+    "appId": 4244490,
+    "name": "Blooming Ashes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In a shattered post-apocalyptic world, your story is forged through tension, intrigue, and humanity. Traverse hidden paths, witness multiple perspectives, and shape the fate of the last refuge. Will you wield cold steel or ignite the flame of empathy?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244490/b27bf2b0ee26f4190ef0746ca15ed88be62e25a1/header.jpg?t=1771842593",
+    "coop": false
+  },
+  {
+    "appId": 4261700,
+    "name": "Tight Man",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Tight Man is a fast-paced action roguelike where you use your own head as an explosive weapon. Explore dangerous dungeons, collect grotesque power-ups, and master the self-detonation mechanics to defeat hordes of enemies in this chaotic pixel-art shooter.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4261700/2ee320cdf7d9a5d0c06450e98e3d51706c050903/header.jpg?t=1788387062",
+    "coop": false
+  },
+  {
+    "appId": 4404450,
+    "name": "⟨Unknown_Terminal⟩",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Retro terminal mystery: explore a live IBM PS/2, decode corrupted logs, and learn who waits behind the blinking prompt.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4404450/a0fa289930ebf55ab14de124607a11ef5e6ca328/header.jpg?t=1793051846",
+    "coop": false
+  },
+  {
+    "appId": 4267820,
+    "name": "Competitive TicTacToe",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Revolutionize the classic game. In this fast-paced strategy title, your oldest piece disappears once the board is full. No draws, just deep tactical gameplay. Think ahead, trap your opponent, and climb the global ELO leaderboards in a battle where every move counts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4267820/b1b495e19a82a40add5edae1ea61000742bb7b57/header.jpg?t=1794519322",
+    "coop": true
+  },
+  {
+    "appId": 4201750,
+    "name": "CUPIES",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A 3D platformer where CU tries to reunite his clumsy friends PI and ES while navigating a world full of absurd dangers and “design choices” that test your sanity. Free, chaotic, and surprisingly challenging.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201750/70baec3081df1b4a4688d8a2cfc7b122907d714a/header.jpg?t=1771829583",
     "coop": false
   }
 ];
