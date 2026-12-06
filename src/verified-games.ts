@@ -67892,7 +67892,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An online RPG on the island of Moruah. Catch dinos and raise them as pets. Your pet attacks whatever you attack, and Auto Battle keeps the hunt going. Pets raised from Lv 1 grow strongest, and an appraisal reveals their Bloodline. Party up with other hunters on one island. In English and Korean.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1794620689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1796455910"
   },
   {
     "appId": 4974600,
@@ -87353,15 +87353,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014090/967f281616e1f7aa8d1a05407f624d9087eca943/header.jpg?t=1795869110"
   },
   {
-    "appId": 4901510,
-    "name": "Alpha 7: The Last Hope demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Alpha 7: The Last Hope: A frantic one-button bullet hell style space cyberpunk. Survive with Dave across different stages, master 4 ships, unlock 3 chapters of the official Lore, and enjoy a part of the original jukebox. An extreme, fully inclusive challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901510/dae702ff2ba0a022c79fc6c4e60eb98121ebdeb7/header.jpg?t=1794781409"
-  },
-  {
     "appId": 4998070,
     "name": "Temporal Anomaly Bureau Demo",
     "kind": "demo",
@@ -97226,15 +97217,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849860/6a12f8cb12fdce2c5ef85f210366ef7f3af58f83/header.jpg?t=1792609851"
   },
   {
-    "appId": 4900730,
-    "name": "Fabled Kingdoms Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play the opening Stormguard campaign and skirmish battles in this demo of a turn-based fantasy strategy game featuring tactical grid-based combat and unique factions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900730/b3f9dbb8e2852e70bd74a0b93929c93ab0a9dd87/header.jpg?t=1792191397"
-  },
-  {
     "appId": 4888370,
     "name": "Violet Requiem Demo",
     "kind": "demo",
@@ -99998,15 +99980,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905000/951dd8177c96d837fe5de4efa9ad235bcd84fbba/header.jpg?t=1795675517"
   },
   {
-    "appId": 4900770,
-    "name": "Speed King Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Chaotic Racing matches for up to 4 players through silly levels, with anything you can imagine: pigs, kaijus, wheelchairs, and so on. Use crazy power-ups, battle through unique arenas and opponents, and turn every friendly match into a chaotic showdown with friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900770/17a440601f64db571c97b3b8e6ec886c284a9e2b/header.jpg?t=1791751405"
-  },
-  {
     "appId": 4283020,
     "name": "SharedScreen Wagons 2 Demo",
     "kind": "demo",
@@ -100059,15 +100032,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of VLCNP Story, a 2D metroidvania where you switch between Akim, a short-faced tiger, and his very long-faced friends. Explore four areas and the farm hub, rescue your friends in any order, and get ready for a pretty wild ending!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861250/19469b2ba2530e8b67070f93e7cf41124dd2b12a/header.jpg?t=1793266747"
-  },
-  {
-    "appId": 4902100,
-    "name": "Mercenary Brotherhood Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "A deep turn‑based tactics RPG featuring emergent stories, procedural world events, enemy factions, magical loot with drawbacks, and a fully simulated fantasy sandbox. Build your mercenary company, survive brutal battles, and uncover new content. Solo‑dev indie project with active development.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902100/8388020f1404013a9a0959274a6a33deb2739fe0/header.jpg?t=1783564878"
   },
   {
     "appId": 4715820,
@@ -100410,15 +100374,6 @@ export const verifiedGames: Game[] = [
     "description": "Dracanea: The Ragtag Regalia is a comedy adventure game where Riker, an ex-teen hero, now lives life as a fully grown, slightly washed-up celebrity. Solve puzzles in the overworld to collect items, engage in turn-based battles with fighting-game button inputs, and even learn 150+ cooking recipes!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883690/6ce972ad3e199eee224c682bf7aaaa50016e155b/header.jpg?t=1782856480"
-  },
-  {
-    "appId": 4901120,
-    "name": "Von Neumann Project Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Von Neumann Project is a space based RTS where you build, mine, and expand across the universe in an attempt to find your creator's equals. Play across 4 different sectors with 28 handcrafted missions, with each sector introducing unique enemies, buildings, and missions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901120/3b8ada1ad69bf3f20c4831df654ac08f6a738f54/header.jpg?t=1789430865"
   },
   {
     "appId": 1478290,
@@ -128389,8 +128344,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hook your way through the colorful world of Lorera and solve its biggest mystery. From a little flower to a vicious warrior, Lorera is all about growth and persevering your way through obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309940/header.jpg?t=1686811554"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309940/header.jpg?t=1686811554",
+    "coop": false
   },
   {
     "appId": 1286140,
@@ -128632,8 +128587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Don't Be Afraid - The First Toy, is an introduction to the dramatic story of a boy kidnapped by a psychopath. Exploring the giant house of your torturer you will soon discover things worse than your childish nightmares. Take on the role of Jamie and see what phrase “The First Toy” actually means.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311250/header.jpg?t=1730272175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311250/header.jpg?t=1730272175",
+    "coop": false
   },
   {
     "appId": 1296560,
@@ -128902,8 +128857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A terrible storm has compromised the alchemist's tower. This is your chance! Jump, glide, and bounce your way through 20+ stages to get out at the top! The other slimes got stuck though, so don't leave them behind!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311140/header.jpg?t=1626096222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311140/header.jpg?t=1626096222",
+    "coop": false
   },
   {
     "appId": 1299420,
@@ -129118,8 +129073,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Have you ever dreamt of participating in a deathrace where everbody blows up??! Me neither! But thanks to the sick minds of our Game Design students now you can do it! In this frenetic game you have to avoid beeing last in each lap or you will die and look bad doing it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310350/header.jpg?t=1591030623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310350/header.jpg?t=1591030623",
+    "coop": false
   },
   {
     "appId": 754050,
@@ -129280,8 +129235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chromalition is a third-person skating platformer where you play as a graffiti artist who can become graffiti and bring graffiti to life. Find and complete graffiti murals around the city, unlock new abilities, and take down Company Corp!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310270/header.jpg?t=1590584769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310270/header.jpg?t=1590584769",
+    "coop": false
   },
   {
     "appId": 1217490,
@@ -129307,8 +129262,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drive a tank, destroy enemy, defend your homeland. Act alone or co-op with a friend and have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310590/header.jpg?t=1590468302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310590/header.jpg?t=1590468302",
+    "coop": true
   },
   {
     "appId": 1293950,
@@ -129352,8 +129307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take on your friends in a chaotic physics-based wrestling match using giant monsters that have been procedurally mutated to be unique every time you play. Or, craft a custom titan and take it for a walk through the neighbourhood, tearing up everything as you go!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313880/header.jpg?t=1599900805"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313880/header.jpg?t=1599900805",
+    "coop": true
   },
   {
     "appId": 488430,
@@ -129451,8 +129406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Let's find legendary bubble tea to cure grandpa! This is a puzzle RPG Maker game that take you on an adventurous journey across the world, through various dangers to find legendary treasures according to Grandpa's orders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311690/header.jpg?t=1613109615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311690/header.jpg?t=1613109615",
+    "coop": false
   },
   {
     "appId": 1283960,
@@ -129478,8 +129433,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "OMG: One Million Guns is a fast-paced, 2D, top-down, twin-stick shooter set in space, with LOTS of guns. Blast your way through waves of enemies with a multitude of weapons at your disposal. Full controller support included.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312540/header.jpg?t=1670244667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312540/header.jpg?t=1670244667",
+    "coop": false
   },
   {
     "appId": 1278100,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5293900/ff35d25e3535d772161a06844f081747a0802d0d/header.jpg?t=1792363011",
+    "coop": false
+  },
+  {
+    "appId": 4142630,
+    "name": "Bane of Darkness",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In Bohemia's shadows, hunt the Bane of Darkness. Explore, fight, and grow stronger on your quest to rescue your beloved from the wicked vampire lord.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4142630/2fe5b0b1168991296c03045dc6a4bad045ead7a0/header.jpg?t=1770586244",
+    "coop": false
+  },
+  {
+    "appId": 4024610,
+    "name": "重返1941—剧版玉梦cp同人衍生",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "一款由 RPG Maker MZ 制作的轻小说解谜游戏。玩家将在裘庄等场景中搜集线索、推理真相，体验紧张而悬疑的剧情故事。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4024610/f0987e664bc5f61ff4e95e59c99d1c82f1a9a1d9/header.jpg?t=1764759307",
+    "coop": false
+  },
+  {
+    "appId": 4182790,
+    "name": "I Sell Lemonade: Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "You’re the boss of the block. Sell lemonade, make cash, get a bike, impress the girls — and live the summer you’ll never forget.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182790/133db59a4e8e95163b29617da2d1d81cdec081e5/header.jpg?t=1765404242",
+    "coop": false
+  },
+  {
+    "appId": 3810390,
+    "name": "VIVARIUMS",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Descend the Typhon Obelisk in the first-ever blend of classic Sudoku and first-person horror.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810390/111edac194d8ae17947f4f58d2f2a807bf7c01c4/header.jpg?t=1777923016",
+    "coop": false
+  },
+  {
+    "appId": 4160320,
+    "name": "Pigment",
+    "kind": "free",
+    "genre": "Action",
+    "description": "All of the color has been wiped from Huey's world! Run, jump, dash, swipe, and pogo your way through this hand-drawn platformer to restore color to the land.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160320/21645f75830941abd5f53220db928649a6fe6b15/header.jpg?t=1764611998",
     "coop": false
   }
 ];
