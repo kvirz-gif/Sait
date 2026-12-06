@@ -2076,7 +2076,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle or play whenever and wherever you want. Customize the looking of your favorite Angels. Automatically accumulate resources all the time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1796364441",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1796458257",
     "coop": true
   },
   {
@@ -88046,15 +88046,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956410/2108b1b14c84215ac273ab91120acf1f48cac9de/header.jpg?t=1792835341"
   },
   {
-    "appId": 4911290,
-    "name": "Frost-Buried Truth Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Frost-Buried Truth is a first-person survival horror game. Trapped in a mysterious lab with no way to fight back, you must sneak, hide, and escape pursuit to find your only way out. The 30-minute demo includes all of level one and part of level two, without the full ending. Saves won't carry over.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911290/7d88b9a32cd67516991b644a90e3222f092dca00/header.jpg?t=1786845962"
-  },
-  {
     "appId": 4960300,
     "name": "Axis Flip Demo",
     "kind": "demo",
@@ -96038,15 +96029,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913330/7f1d01d067289239051eb831570bc443c04b8326/header.jpg?t=1785283052"
   },
   {
-    "appId": 4913310,
-    "name": "Disaster Scenario Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A comedic deckbuilder dressed up as a game show. Clear a gauntlet of absurd disasters with ridiculous tool combos and a little luck. Bring a crowd for the raucous pitch-and-bet party game — or go solo for a sharper, strategic run. First to the finish wins.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913310/5aa4fa832040e205d38d2a3a4b293dfc30b0902a/header_alt_assets_0.jpg?t=1796151022"
-  },
-  {
     "appId": 4929690,
     "name": "Lilac Prose Demo",
     "kind": "demo",
@@ -96126,15 +96108,6 @@ export const verifiedGames: Game[] = [
     "description": "In this Roguelike deckbuilder, arrange rooms for eccentric animal guests under overbooking pressure to meet KPIs. Upgrade rooms with furniture, and squeeze in your freeloading Panda Manager at peak capacity.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915850/1727bc5c65c517828d90262d580c205d1f47ef64/header.jpg?t=1793760263"
-  },
-  {
-    "appId": 4911870,
-    "name": "Guardian of Boss Neko - Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Guardian of Boss Neko is a 2D anime-style top-down survivor-like game that incorporates a gathering mechanic. You play as a maiden Guardian, guiding Boss Neko to gather Magic Crystals while beating up monsters (or getting beaten up by them).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911870/4b63e48441f18a8be9b82a2e09dc7ef93de7c622/header.jpg?t=1791344584"
   },
   {
     "appId": 4688530,
@@ -124807,8 +124780,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kingdoms In Chaos is an open world faction PVP MMO. Influenced by old school MMO's like Ultima Online. Choose from 3 races and battle for Brittania's riches! Travel anywhere, Hunt, Explore, Quest or form a war party and destroy your enemies. Form a guild and become Lord of a town!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333650/header.jpg?t=1649364149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333650/header.jpg?t=1649364149",
+    "coop": true
   },
   {
     "appId": 1469280,
@@ -125095,8 +125068,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Acolyte: Prologue is the first act in a dynamic narrative detective/puzzle game that gives you your own Acolyte; a digital assistant you can talk to freely without pre-defined dialogue options. Just like a real conversation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333530/header.jpg?t=1656445223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333530/header.jpg?t=1656445223",
+    "coop": false
   },
   {
     "appId": 1460830,
@@ -127507,8 +127480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Gladiator Guild Manager: Prologue is a battle sim about managing your own Gladiator Guild in an epic fantasy world. Build and run your own guild, hire and train gladiators, develop unique tactics, manage resources, compete for the rank in the arena, and much more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332470/header.jpg?t=1795370327"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332470/header.jpg?t=1795370327",
+    "coop": false
   },
   {
     "appId": 1167380,
@@ -128686,8 +128659,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Paws and Soul: First Step is a story introduction to Paws and Soul. Adventure game about reincarnation. Turn yourself into a wolf, explore mysterious forest and reveal every secret of your past life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331530/header.jpg?t=1726298661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331530/header.jpg?t=1726298661",
+    "coop": false
   },
   {
     "appId": 868770,
@@ -128704,8 +128677,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Change the direction of gravity to navigate through packs of levels in this fast-paced, high skill ceiling game! Designed for speed running, this game features a leaderboard, a split timer, and a level editor out of the box.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333090/header.jpg?t=1686975474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333090/header.jpg?t=1686975474",
+    "coop": false
   },
   {
     "appId": 1326220,
@@ -128812,8 +128785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Three humans fight against a boss shadow in multiple rounds. Fight to destroy an orb to become the first boss. At the end of each round the human with the most hits on the boss becomes the boss next round. The player who banishes the most humans as the boss wins!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333840/header.jpg?t=1670244764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333840/header.jpg?t=1670244764",
+    "coop": true
   },
   {
     "appId": 1282110,
@@ -129019,8 +128992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Try out the first trip! In this narrative card game about relationships and communication, navigate conversations in a colorful world reminiscent of our own. Learn and grow through the cards you choose to play. Who will you become? What will you leave behind?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332210/header.jpg?t=1590795851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332210/header.jpg?t=1590795851",
+    "coop": false
   },
   {
     "appId": 915320,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277440/6095820d02e621c66d2507f3851492f744ccec62/header.jpg?t=1792592695",
+    "coop": false
+  },
+  {
+    "appId": 4112050,
+    "name": "Macaron Mash",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Macaron Mash is a cute 3D candy puzzle where marshmallow players push, match, and pop colorful macarons on a shared arena. Play solo or in sweet 2-player duels filled with sugar chaos and pastel fun!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4112050/1aa2f701c9fad5e333be97d0d13eead382a27f4f/header.jpg?t=1777037601",
+    "coop": true
+  },
+  {
+    "appId": 4070790,
+    "name": "Palmier Island",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Cozy island RPG sim... but everyone only speaks French and you have to pay off your missing uncle's debt! Start a cafe, run a farm, fight demons in a school basement, go to court, and more as you discover each islander's lore and leave the island semi-fluent!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4070790/584bcbaabb0bbb36ccc9fd18bd142734e6087b1b/header.jpg?t=1763752072",
+    "coop": false
+  },
+  {
+    "appId": 4106390,
+    "name": "Out Of The Shadows (2025)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A stealth adventure thriller where every shadow is your ally. Escape a maximum-security prison as a framed scientist in this story-driven third-person game of survival and revenge.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4106390/c115bcb9b9bc07807b3e804b98af9db19ec7cd22/header.jpg?t=1764366883",
     "coop": false
   }
 ];
