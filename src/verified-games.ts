@@ -54242,7 +54242,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Alquiem is a new Medieval RPG made by a solo-dev in which you will be able to gain strength through numerous classes and talent trees, professions and equipment to face the creatures that inhabit the lands of Odenzur.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142300/1f5ec483d0370b3cae27af6a7386850a5e2c4e60/header.jpg?t=1791451752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142300/1f5ec483d0370b3cae27af6a7386850a5e2c4e60/header.jpg?t=1796467021"
   },
   {
     "appId": 3946970,
@@ -54341,7 +54341,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Two detectives. Five eerie levels. One fight for survival. Explore dark locations with a friend in this free two-player co-op horror game. Collect hidden documents and items, survive dangerous creatures, and compete for the fastest Backrooms completion time on a global leaderboard.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1795809194"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1796376459"
   },
   {
     "appId": 3938350,
@@ -162965,15 +162965,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813320/eff8555c1f20064d4b758d06d6faa2a24ab226c0/header.jpg?t=1781474455"
   },
   {
-    "appId": 4736100,
-    "name": "Sibir Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4736100/04c03f62a78b66eb8187e346775595df46b97096/header.jpg?t=1781473236"
-  },
-  {
     "appId": 4801760,
     "name": "Crownbreak Demo",
     "kind": "demo",
@@ -168723,15 +168714,6 @@ export const verifiedGames: Game[] = [
     "description": "Gnome Glade - a cozy city builder puzzle with deckbuilding. Help gnomes build a village in a magic forest! Grow and merge mushrooms, build your deck of cards, and raise a golden statue. Create a gnome paradise!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776910/7df323d8f4db54b63dabaaa594f978d4dd8fc7d2/header.jpg?t=1781552417"
-  },
-  {
-    "appId": 4736030,
-    "name": "Vape Store Miami Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Run your own retro Miami vape shop in this 1–4 player co-op simulator. Stock shelves, serve customers, craft e-liquids, handle phone and online orders, grow your reputation, and expand the business. Store progression in the demo is limited to Level 3.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4736030/2327b525dd806477eb01e417ae4130263ef6563a/header.jpg?t=1785018323"
   },
   {
     "appId": 4665470,
@@ -204387,8 +204369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "在某个和平的学园内突然发生了分身灵（ Doppelganger）事件， 主人公所在的神秘学研究部的部员们开始调查背后的阴谋。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167790/header.jpg?t=1649817709"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167790/header.jpg?t=1649817709",
+    "coop": false
   },
   {
     "appId": 844960,
@@ -205233,8 +205215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Let's go! Take off and dash around the map, jumping and collecting coins as you go! Improve your skills, master your movement, and take on the timed challenges!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167570/header.jpg?t=1602366570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167570/header.jpg?t=1602366570",
+    "coop": false
   },
   {
     "appId": 1203890,
@@ -206267,8 +206249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Step onto Michelangelo’s scaffold to learn about how he painted the ceiling, or enter a Vatican conservator’s mobile aerial platform to see the ceiling up close and learn about the controversial cleaning. Over 100 clickable elements about Michelangelo’s work.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165850/header.jpg?t=1584656850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165850/header.jpg?t=1584656850",
+    "coop": false
   },
   {
     "appId": 1058200,
@@ -206321,8 +206303,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short environmentally savvy text-based golf game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166090/header.jpg?t=1577824631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166090/header.jpg?t=1577824631",
+    "coop": false
   },
   {
     "appId": 1105530,
@@ -206888,8 +206870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "The Loopholes Chronicles is an escape game in virtual reality. In a futuristic fantasy universe, you will travel through time and time to solve unique riddles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167430/header.jpg?t=1694762682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167430/header.jpg?t=1694762682",
+    "coop": false
   },
   {
     "appId": 1164570,
@@ -206951,8 +206933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A visual novel set in a cyberpunk-dystopian world inspired by 'Choose Your Own Adventure' stories. You decide where your adventure will take you. Will you escape the oppressive technocracy of a nightmare future, or fall victim to the tyrannous regime of the Grey Authority?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165490/header.jpg?t=1668383557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1165490/header.jpg?t=1668383557",
+    "coop": false
   },
   {
     "appId": 1127210,
@@ -209571,6 +209553,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A 3D platformer where CU tries to reunite his clumsy friends PI and ES while navigating a world full of absurd dangers and “design choices” that test your sanity. Free, chaotic, and surprisingly challenging.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201750/70baec3081df1b4a4688d8a2cfc7b122907d714a/header.jpg?t=1771829583",
+    "coop": false
+  },
+  {
+    "appId": 5428690,
+    "name": "Homeless Kiosk Simulator Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428690/4deb8bd8b5dacf8716600811ffbc9cfc41dc61a0/header.jpg?t=1792549354",
+    "coop": false
+  },
+  {
+    "appId": 5351440,
+    "name": "Hero of the Sealed Labyrinth Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Explore floors B1–B10 in this demo of Hero of the Sealed Labyrinth, a single-player RPG with auto-battles, loot, and character growth. Support your hero with click attacks, upgrade equipment, and unlock sword skills and magic.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351440/e8ebfb14272c453a70e8d1269ebe54a1b62fb2e5/header.jpg?t=1792548214",
+    "coop": false
+  },
+  {
+    "appId": 5423450,
+    "name": "十国驿卒 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423450/f4966d3a95aac378fef25807b275c900736f0f25/header.jpg?t=1792546462",
+    "coop": false
+  },
+  {
+    "appId": 5426440,
+    "name": "Ranch Attack: Farmer on the Run Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The goats are back and they have hired a bull. Grab, hurl, and outrun the herd in this updated version of Ranch Attack Classic: a fast, funny arcade runner with two farmers, a barn full of unlockables, and the original prototype as a bonus.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426440/2433c391c2fc2b3c16022087893f60ff5d6aa559/header.jpg?t=1796159341",
+    "coop": false
+  },
+  {
+    "appId": 5437850,
+    "name": "Exile of Arcadia Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437850/206099ac9e0ebf8fb8157be2c2cf6ec8b6df53e6/header.jpg?t=1792545236",
+    "coop": false
+  },
+  {
+    "appId": 5430250,
+    "name": "Slime, Get out! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430250/b7f46c6df5f257f4240ae8de0fb039438ec5c116/header.jpg?t=1795081195",
+    "coop": false
+  },
+  {
+    "appId": 5437750,
+    "name": "WooferBeat Demo",
+    "kind": "demo",
+    "genre": "Audio Production",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437750/3bd8827fc82f0656ea47b35d68b73726a20c23f3/header.jpg?t=1792544718",
+    "coop": false
+  },
+  {
+    "appId": 5430740,
+    "name": "Galacto Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A cozy idle game that lives at the bottom of your  screen. Run a space gas station, refuel ships, hire bots,  chain combo for fat payouts, and rebuild an outpost into  the busiest stop in the galaxy!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430740/b17b48324427b7cc894c62041ad5192ce5289cde/header.jpg?t=1792555360",
+    "coop": false
+  },
+  {
+    "appId": 5437380,
+    "name": "Road Riot Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437380/858ce60dc3cc511b7514f166b2be810fd6a7ca4e/header.jpg?t=1794610889",
+    "coop": false
+  },
+  {
+    "appId": 5391180,
+    "name": "Flippin Broke Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Evicted, broke, and all you've got is a stupid bottle. Flip it, raid Crusty Carl's bin for weirder bottles, and build a team where every bottle has its own chaotic trait. Kick the curb and flip it till you’re rich!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391180/cb1de1d4e3161f944e5fd857c9acd5dde779e2c4/header.jpg?t=1792543836",
     "coop": false
   }
 ];
