@@ -64403,7 +64403,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Hunt monsters and continue to go up in level and skillsets and equip loot from monsters or sell it to buy new resources.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840890/0a2f920f41caec72409d47da34dcbbe7d25366b7/header.jpg?t=1796320872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840890/0a2f920f41caec72409d47da34dcbbe7d25366b7/header.jpg?t=1796368415"
   },
   {
     "appId": 3350870,
@@ -107044,8 +107044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A party platforming challenge! CRRL is a 8 player local party game to see who can survive in wide range of quick paced, frantic and deadly levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199200/header.jpg?t=1722961990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199200/header.jpg?t=1722961990",
+    "coop": true
   },
   {
     "appId": 3105670,
@@ -199231,8 +199231,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A unique turn-based strategy game set in modern time Westminster (UK), after a massive solar storm causes the end of the electric age.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198080/header.jpg?t=1758839760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198080/header.jpg?t=1758839760",
+    "coop": false
   },
   {
     "appId": 1027710,
@@ -202804,8 +202804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dead Ground Arcade is an action packed FPS VR shooter, ready to get your heart skip a beat during exciting standoffs with infected creatures. Players take on the role of a secret agent for Blackrain, for whom they are sent on a range of challenging missions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200350/header.jpg?t=1585809375"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200350/header.jpg?t=1585809375",
+    "coop": true
   },
   {
     "appId": 1264900,
@@ -202840,8 +202840,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You hold the fate of Sparta in your hands. Stand as a humble Hoplite and earn your way through the ranks as you become King of Sparta and all of Greece. Change the fate of History as you fight against Xerxes oncoming hordes and fight to win the day!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199540/header.jpg?t=1635962751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199540/header.jpg?t=1635962751",
+    "coop": false
   },
   {
     "appId": 1254110,
@@ -203659,8 +203659,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a journey as a small comet through a colorful galaxy and use black holes as a wormhole to explore over 20 different levels! Use the planet's gravities and galactic currents to hit the comet past various celestial bodies into the black hole and get warped to a new area.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200300/header.jpg?t=1795190408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200300/header.jpg?t=1795190408",
+    "coop": false
   },
   {
     "appId": 1225680,
@@ -203793,8 +203793,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A difficult arcade 3D platformer where you have to overcome various platforming challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199560/header.jpg?t=1634560432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1199560/header.jpg?t=1634560432",
+    "coop": false
   },
   {
     "appId": 1241950,
@@ -204846,8 +204846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "League of Pixels is a fast paced pixel art approach on the MOBA genre, with an average game length of 5-10 minutes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198760/header.jpg?t=1610547376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198760/header.jpg?t=1610547376",
+    "coop": true
   },
   {
     "appId": 1183650,
@@ -204873,8 +204873,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Brawl for a brighter future!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201220/header.jpg?t=1589303865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201220/header.jpg?t=1589303865",
+    "coop": true
   },
   {
     "appId": 1208520,
@@ -204891,8 +204891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "高中2年级的主人公，新学期转学到了新的学校。在兴奋地跑向新学校时，在路转角撞上了一个会说话的■物体。主人公被施了一种「帅哥的分辨率会变低的诅咒」。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198320/header.jpg?t=1788835878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198320/header.jpg?t=1788835878",
+    "coop": false
   },
   {
     "appId": 1190690,
@@ -205044,8 +205044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Explore a throbbing pink world full of strange naked creatures to gather food for your friend in this short, surreal experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200860/header.jpg?t=1721055245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200860/header.jpg?t=1721055245",
+    "coop": false
   },
   {
     "appId": 1147390,
@@ -210057,6 +210057,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Infinite Monkey Clicker is a clicker game inspired by the Infinite Monkey Theorem. Hire new monkeys typing nonstop on typewriters to generate letters and words and see if they can finally write Hamlet!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139830/02ab757797ab959799b54718f675e7fded4d6310/header.jpg?t=1769443237",
+    "coop": false
+  },
+  {
+    "appId": 5151090,
+    "name": "Neko Room Days Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Care for cats, collect furniture, and create a room of your own in this cozy 2D pixel-art simulation. Enjoy 60+ lo-fi tracks, a Pomodoro timer, and a stopwatch while you work, study, or unwind.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151090/0fbfde3da9cb54003637397a409a7a5f46086db2/header.jpg?t=1793353206",
+    "coop": false
+  },
+  {
+    "appId": 5313910,
+    "name": "Dark Well Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Dark Well is a roguelike turn-based card battler. Advance, fall back, and pick the ground that favors you. Equip different weapons to build your deck, socket gems to empower your cards, and descend — deeper and deeper into a well the sun never reaches.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313910/0fc31fe6c6cb606feb1b082222dd5716e5fc20fa/header.jpg?t=1795700688",
+    "coop": false
+  },
+  {
+    "appId": 5345820,
+    "name": "Zombie Tide Arena Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345820/949ccbf3d53298bdb231aea7abddf1d635921c93/header.jpg?t=1792394567",
+    "coop": false
+  },
+  {
+    "appId": 3910580,
+    "name": "Core Reset Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910580/b69086e3f0d34383613588093ebcf9c7e379e37b/header.jpg?t=1792394458",
+    "coop": false
+  },
+  {
+    "appId": 5093840,
+    "name": "The Lies: Impostor Heiress Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093840/46ff31645dba5be0a2b3cb176bfb0ce0497a87fc/header.jpg?t=1792668074",
+    "coop": false
+  },
+  {
+    "appId": 4617660,
+    "name": "孤狼之春 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617660/c1f7aff3d87e685fa8e3cf670f8f04c3228a7857/header.jpg?t=1792474150",
+    "coop": false
+  },
+  {
+    "appId": 5393850,
+    "name": "TRACE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "TRACE is a rhythm game combining arcade-style elements with the precision and competitiveness of PC rhythm games. Follow the music and experience the full energy of an arcade in the comfort of your own home!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393850/d23e72036b9c6cb67b3bf9382f2250b9113bf6ad/header.jpg?t=1795080010",
+    "coop": false
+  },
+  {
+    "appId": 5205890,
+    "name": "THERMOCLINE Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A BLIZZARD RAGES. Lone survivor, you are STRANDED upon a FRIGID CORPSE-PLANET. THEY seek your warmth, sucking Soul from the shadows. AND TONIGHT, THE WIND IS YOUR CLOSEST SEMBLANCE OF A FRIEND.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205890/b3e59c088e2b6e0265edde566fa82c1084f9ed99/header.jpg?t=1792392934",
+    "coop": false
+  },
+  {
+    "appId": 4212390,
+    "name": "На недельку до второго Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212390/21a1b298260330268c5d30e9594685a3cba96bf2/header.jpg?t=1792392700",
+    "coop": false
+  },
+  {
+    "appId": 5256000,
+    "name": "Living with a Runaway Girl ~A Lovey-Dovey Life with Lowkey Gamer High School Girl~ Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Your cousin, a lowkey high school girl Hikariko, ran away from home and came to live with you! Have a chat, get lap pillows, sleep side-by-side! Enjoy a cool yet super sweet, affectionate yet nonchalant, lovey-dovey cohabit simulator with Hikariko♪",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256000/48f37fb311b3fdbb376487583109c42aa90358c5/header.jpg?t=1792393818",
     "coop": false
   }
 ];
