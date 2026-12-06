@@ -169967,15 +169967,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4109910/94ad11eccec9d5da150a8a87de2ffd551f1ff1bd/header.jpg?t=1796329138"
   },
   {
-    "appId": 4765160,
-    "name": "Orb Breaker Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A minimalist Bullet Hell. Shoot bouncing orbs at enemies, buy upgrades, and embrace the chaos!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765160/be8b507757aab17b909cad8a3d5b9497b02ba191/header.jpg?t=1787861228"
-  },
-  {
     "appId": 4596330,
     "name": "Shape Survivors Demo",
     "kind": "demo",
@@ -170471,15 +170462,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792570/23b036e6b4c4d0f132413fb9f87d165a31888068/header.jpg?t=1780869764"
   },
   {
-    "appId": 4765750,
-    "name": "Amazing Curves Racing Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Amazing Curves Racing: the simple, fast, fun &amp; efficient VR racing simulator, where you start or join a race in seconds. The tire model works directly on cubic 3D surfaces, for a high-speed racing experience not available anywhere else.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765750/a66f6b005ef4cb110f2bec19d0594394e8c85463/header.jpg?t=1789329765"
-  },
-  {
     "appId": 4261900,
     "name": "Bloodspill Demo",
     "kind": "demo",
@@ -170847,15 +170829,6 @@ export const verifiedGames: Game[] = [
     "description": "Click, harvest, and sell! In this cozy pixel-art clicker game, tap to grow 7 unique crops on the left and manage your custom shop layout on the right. Upgrade your Click Power and hand size to build your ultimate chill farming market empire!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758900/11c35db6e1884f5adcd0282805ffd2d73f93f5a8/header.jpg?t=1781343612"
-  },
-  {
-    "appId": 4766030,
-    "name": "Rabbit Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Rabbit Simulator is an Action Adventure game with a strong emphasis on gun violence.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766030/1ac982f1a9889bd2802e4466c19e1db96e3d70c1/header.jpg?t=1780757010"
   },
   {
     "appId": 4530570,
@@ -193723,8 +193696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You have 9 hours to find your way out and defeat The Unherd. Are you up for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193790/header.jpg?t=1669991739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193790/header.jpg?t=1669991739",
+    "coop": false
   },
   {
     "appId": 1514070,
@@ -199240,8 +199213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Oliver in this retro-pixel and challenging platformer. Explore a cursed cave, full of traps, secrets and diamonds. Complete all levels, get the biggest diamond for your girlfriend and break the curse that is dooming you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194480/header.jpg?t=1628028999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194480/header.jpg?t=1628028999",
+    "coop": false
   },
   {
     "appId": 1222390,
@@ -199276,8 +199249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The classic web game, reborn! Enjoy this remaster in glorious 4k resolution! Follow this frog on its arcade action adventure through swarm of bugs and beyond! Purchase the hat DLC for the ultimate experience, if you want to eat bugs while wearing a hat!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194840/header.jpg?t=1643783840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194840/header.jpg?t=1643783840",
+    "coop": false
   },
   {
     "appId": 1367720,
@@ -202867,8 +202840,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "How do you see the world when nothing is real? An experimental metafictional visual novel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194740/header.jpg?t=1738431587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194740/header.jpg?t=1738431587",
+    "coop": false
   },
   {
     "appId": 1200350,
@@ -204810,8 +204783,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Celestial is an Open world Space survival game playing on a Spherical world of roughly 700km2. Survive in a hostile environment with a variety of roaming creatures. explore ancient ruins of an alien civilization, learn their technologies and use them to find a way back home.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194910/header.jpg?t=1647383364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194910/header.jpg?t=1647383364",
+    "coop": true
   },
   {
     "appId": 1188720,
@@ -204999,8 +204972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;The Land of Crows&quot; is a side-scroller gothic story adventure game, inspired by the literary works of the Masters of pre-romantic, romantic and gothic literature (E.A. Poe, J.W. Goethe, A. Mickiewicz, J. Slowacki) and lovecraftian mythos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194390/header.jpg?t=1584287132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194390/header.jpg?t=1584287132",
+    "coop": false
   },
   {
     "appId": 1188260,
@@ -205350,8 +205323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A hardcore antique-style arcade game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194600/header.jpg?t=1598633964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194600/header.jpg?t=1598633964",
+    "coop": false
   },
   {
     "appId": 959280,
@@ -205404,8 +205377,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Silver medal-winning Japanese otome horror visual novel FREE to download and play with three different endings. A gothic romance set in a mountain village where a curse makes flowers grow from people's bodies. Will you find a cure for the curse?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194870/header.jpg?t=1581408597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194870/header.jpg?t=1581408597",
+    "coop": false
   },
   {
     "appId": 1197320,
@@ -205601,8 +205574,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Indie Puzzle Game",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193900/header.jpg?t=1575059363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193900/header.jpg?t=1575059363",
+    "coop": false
   },
   {
     "appId": 1170200,
@@ -205628,8 +205601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slice the robots from evil corporations and dash your way trough their offices!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193950/header.jpg?t=1745491460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193950/header.jpg?t=1745491460",
+    "coop": false
   },
   {
     "appId": 1190900,
@@ -209949,6 +209922,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Travel through Poppy's dreams and realities to make friends or enemies. Help Poppy battle her inner demons in rhythm-based battles. Harmonize with the world to uncover the truth... or find what lurks in the darkest recesses of the mind.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352490/e4f603a176585d409d4a2fec394705685438386d/header.jpg?t=1794507858",
+    "coop": false
+  },
+  {
+    "appId": 5344700,
+    "name": "Click to Medieval Roguelite Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A fast strategic clicker medieval roguelite game. Click to grow and expand your medieval hamlet to a village or kingdom, then sell it for gold! Start another medieval hamlet with upgrades! Click to wear the crown today",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344700/1d3173ab92c8a91f47b23c21a05cc7fa8bc1e054/header.jpg?t=1792407100",
+    "coop": false
+  },
+  {
+    "appId": 5290090,
+    "name": "Cramped Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Eat the pigs to survive this oppressive concrete world. A short and surreal FPS.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290090/2219f239944344caa4f13f747d7b9fda6c0279f7/header.jpg?t=1793292448",
+    "coop": false
+  },
+  {
+    "appId": 5004460,
+    "name": "Dreadlight Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Try Dreadlight's 10-wave demo. Fight through a horror arena with your lantern as your lifeline, combine weapons and cursed relics, and decide which ritual scars to seal before the next wave. Survive the final boss, then wishlist the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004460/d84c792e0a011483b34100449822f3979d658c0a/header.jpg?t=1792406673",
+    "coop": false
+  },
+  {
+    "appId": 4959490,
+    "name": "AIR EMPIRE: Airline Tycoon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Run an airline in Tokyo, New York, or London from 1950 to 1960. Open routes, negotiate airport slots, buy aircraft, and set fares. Three campaigns let you grow your headquarters while keeping the airline solvent in this turn-based management demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1792406669",
+    "coop": false
+  },
+  {
+    "appId": 5387320,
+    "name": "Ribbit Robber Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A challenging stealth game where every move matters. Sneak, trick, and outsmart enemy guards using creative abilities in a medieval world of frog people.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387320/8a69e3cf3dd20ba0aba2cf5208995471d42d2013/header.jpg?t=1792406568",
+    "coop": false
+  },
+  {
+    "appId": 5252480,
+    "name": "Cloud Harvester Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252480/827c45937c8ebb4f996682cbdb1d69dcfcecde84/header.jpg?t=1794420576",
+    "coop": false
+  },
+  {
+    "appId": 5402220,
+    "name": "Deep World Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402220/c7bf5c02c6768ec1172d28d575e819566975efa4/header.jpg?t=1792397606",
+    "coop": false
+  },
+  {
+    "appId": 5329510,
+    "name": "Dream Daughter Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are the dreaming Daughter trapped in the World authored by others. You too must build the World. The rules are waiting for you. You build and watch the World forge your reality. Confront it and wake up or forever linger in its lies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329510/901af8d49c56e53dcf3fc122312f53e3b0e00270/header.jpg?t=1792397371",
+    "coop": false
+  },
+  {
+    "appId": 5198570,
+    "name": "Allegedly Innocent: Justice for Sale Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "팀 관포지교가 선보이는 가장 유쾌한 피카레스크! 진실보다는 현실을 좇는 변호사가 되어 반성의 여지 없는 의뢰인을 변호하는 게임입니다. 사건의 단서를 모아 '입맛대로' 진상을 재구성하고, 누가 봐도 죄가 깊은 의뢰인을 무죄로 만들어줍시다.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198570/356a1d38132f7c3d116ff19c77ff6794ac2b378b/header.jpg?t=1792694447",
+    "coop": false
+  },
+  {
+    "appId": 5347970,
+    "name": "Proper Football Boss Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Remember when football was proper? Let us take you back 40 years — to when naming two subs was still a luxury and the only seven-figure salaries were in Italian lira. The demo allows you to play one full season. Your save game will be compatible with the full release. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347970/5905a083eac0feb76a1fb5a16b06f8d21872c25a/header.jpg?t=1796045623",
     "coop": false
   }
 ];
