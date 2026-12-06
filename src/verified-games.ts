@@ -60434,7 +60434,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380720/dad06753043f863c24c3cb0d0bbc8f5895876827/header.jpg?t=1792102042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380720/dad06753043f863c24c3cb0d0bbc8f5895876827/header.jpg?t=1796425058"
   },
   {
     "appId": 5155350,
@@ -162056,15 +162056,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815750/5d95ed548f1dc90e3d70b0bf7e01553815a226e9/header.jpg?t=1781517316"
   },
   {
-    "appId": 4758130,
-    "name": "Picky Numbers Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Picky Numbers is a calm incremental/idle game based on lottery mechanics. Buy tickets, choose numbers, and watch as the drum draws results one by one. The more numbers you hit, the bigger the payout. Each ticket is a different strategy, with higher risk and higher reward, or a JACKPOT.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758130/5b4efa78cff3667502e8261c3d6beefd6716b6c1/header.jpg?t=1795210832"
-  },
-  {
     "appId": 4809450,
     "name": "ReEvolution Project Demo",
     "kind": "demo",
@@ -191176,8 +191167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Countrified is an online Survival simulator focused on player interaction. Hunt, build, control regions, survive, kill, die and more in our world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187920/header.jpg?t=1621797208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187920/header.jpg?t=1621797208",
+    "coop": true
   },
   {
     "appId": 1624760,
@@ -200581,8 +200572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Twitchoos RUN is an interactive platform game where your Twitch viewers can activate traps through comments. Easily playable online or offline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188630/header.jpg?t=1656409288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188630/header.jpg?t=1656409288",
+    "coop": false
   },
   {
     "appId": 1285750,
@@ -202570,8 +202561,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When news of a great treasure hidden in a small town breaks, a professional treasure hunter is tasked with solving the clues that lead to it in this voxel-style point and click game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186690/header.jpg?t=1788160201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186690/header.jpg?t=1788160201",
+    "coop": false
   },
   {
     "appId": 1225380,
@@ -204441,8 +204432,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Mix of realtime Strategy and MOBA in grimdark setting.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187520/header.jpg?t=1634654595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187520/header.jpg?t=1634654595",
+    "coop": true
   },
   {
     "appId": 1208380,
@@ -205062,8 +205053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Creature Card Idle is an incremental game that fuses strategic grid-based gameplay with the thrill of collecting cards. Experience an evolving journey across expansions, each introducing new mechanics and cards. Play for free without microtransactions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188260/header.jpg?t=1776985504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188260/header.jpg?t=1776985504",
+    "coop": false
   },
   {
     "appId": 1170370,
@@ -205431,8 +205422,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you a cowboy or a hipster? Choose your team and defend the city! Cowboys vs Hipsters is a real time strategy game. Spawn down your cowboys or your hipsters, send them into the city to stand and fight. May the worthy team win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186960/header.jpg?t=1575954507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186960/header.jpg?t=1575954507",
+    "coop": false
   },
   {
     "appId": 1195460,
@@ -205538,8 +205529,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "NARWHAR Project Hornwhale - the ray themed roaming 16-bit style action shmup.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187900/header.jpg?t=1672619859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1187900/header.jpg?t=1672619859",
+    "coop": false
   },
   {
     "appId": 1130510,
@@ -205700,8 +205691,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FPS game in which you defend Earth from monsters. You shoot the monsters with a double-barrel shotgun and other weapons and move through various buildings made of brick and stone. You make your way to the underground where the monsters came from and rid the planet of their presence.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186670/header.jpg?t=1582414845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186670/header.jpg?t=1582414845",
+    "coop": false
   },
   {
     "appId": 1118470,
@@ -205988,8 +205979,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "高楼上的微风轻拂少女的脸庞，她似乎已经准备好去迎接自己的结局。 果然，她期待已久的【银河铁道】已经向她驶来。 奇妙的星空之旅即将展开……",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186860/header.jpg?t=1573980272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186860/header.jpg?t=1573980272",
+    "coop": false
   },
   {
     "appId": 1182370,
