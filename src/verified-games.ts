@@ -162749,15 +162749,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4429810/460c8470caac905a9b3e67067b4008042d50784e/header.jpg?t=1781492939"
   },
   {
-    "appId": 4733680,
-    "name": "ZENONIA 1 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Remember the RPG that defined a generation? ZENONIA is back—faithfully restored and now on Steam. Relive the adventure that kept you playing for hours, or experience it for the first time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733680/74e846b11ab8e109d38a7691052607f4d55402e5/header.jpg?t=1792563188"
-  },
-  {
     "appId": 4817000,
     "name": "Aboxcalipse Demo",
     "kind": "demo",
@@ -169407,15 +169398,6 @@ export const verifiedGames: Game[] = [
     "description": "A transparent mini-room in a corner of your desktop and gentle Lo-Fi music to make your work time cozier. Try every feature of Lofi Cozy Room ahead of launch with the demo.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763940/8cea3ec060e8f7fa41870e8bc8df35e22da624c5/header.jpg?t=1781090944"
-  },
-  {
-    "appId": 4733030,
-    "name": "All one click Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733030/df15880e17a105621a514d4e81bb01fd1f9ee4b0/header.jpg?t=1781166407"
   },
   {
     "appId": 4764500,
@@ -203965,8 +203947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Thomas the Allergic Mailman gather all his lost letters in this challenging and unique 2D platformer! In Hayfever, the player takes control of Thomas – a young postman with a strong work ethic. There is just one tiny little issue… Thomas suffers from terrible (and we mean TERRIBLE) allergies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159450/header.jpg?t=1787320662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159450/header.jpg?t=1787320662",
+    "coop": false
   },
   {
     "appId": 1229650,
@@ -204675,8 +204657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Moe Era, the era of cute things! It has everything but a hero to help four adorable girls. You're the one they're waiting for!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159660/header.jpg?t=1595371339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159660/header.jpg?t=1595371339",
+    "coop": false
   },
   {
     "appId": 1220330,
@@ -204738,8 +204720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are a Mole. Collect sunflowers throughout the year and achieve serenity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158410/header.jpg?t=1645201485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158410/header.jpg?t=1645201485",
+    "coop": false
   },
   {
     "appId": 1202480,
@@ -206915,8 +206897,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "1BIT CASTLE is a little tower defense game in which we are defending castle from the monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158770/header.jpg?t=1712418545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158770/header.jpg?t=1712418545",
+    "coop": false
   },
   {
     "appId": 1167430,
@@ -207014,8 +206996,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Divan Chroniclesshould we sit on the couch while others decide the fate of Meme Power?You will be a true Meme Son, of Sofa Island! Choose history of your meme country, build it",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158390/header.jpg?t=1642463306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158390/header.jpg?t=1642463306",
+    "coop": false
   },
   {
     "appId": 1117810,
@@ -207113,8 +207095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In an ancient world (Jurassic and Cretaceous) when dangerous dinosaurs lived for hunt and survive. You have to preserve your life and our ancestors primates in this world. You will have much weapons to hunt and defend. With zoom you can be more accurate. In dark jungle you can use light to see better.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160870/header.jpg?t=1579464557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160870/header.jpg?t=1579464557",
+    "coop": true
   },
   {
     "appId": 1155470,
@@ -207140,8 +207122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "jigsaw puzzles with beautiful 2d girls Image.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161160/header.jpg?t=1792134765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161160/header.jpg?t=1792134765",
+    "coop": false
   },
   {
     "appId": 1156290,
@@ -209508,6 +209490,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The sequel to the minimalist word game Overwords, now with an infinite mode. Stack words on the board, let overlapping letters fuse into new ones, and chase your high score for as long as you can.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466900/d9b0597ff72618fcf8c4a120785df8d1b2532099/header.jpg?t=1793165096",
+    "coop": false
+  },
+  {
+    "appId": 4987660,
+    "name": "Detective Club: Carnival of Secrets Collector's Edition Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "🎠 A hypnotic melody. A vanished pendant. A carnival built on secrets. Uncover the conspiracy behind the music before the entire city falls under its spell.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987660/06ec620fb88299a10174bbe69bb29e85e80bbd7f/header.jpg?t=1792608093",
     "coop": false
   }
 ];
