@@ -52796,15 +52796,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196970/43ba6da3c87e6ade98b7f4fb990a53a9aa0360e0/header.jpg?t=1791935055"
   },
   {
-    "appId": 4762410,
-    "name": "Cultivation Legend Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Recruit five cultivators, build your formation, solve a sword-mark puzzle, and challenge Qingman in automatic battles with 1x, 2x, and 3x speed. Play and save the complete Chapter 1 journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4762410/29e9a28a081867adb3c498d17a83650b3f955618/header.jpg?t=1791933258"
-  },
-  {
     "appId": 4611620,
     "name": "ARKEVIL Demo",
     "kind": "demo",
@@ -163199,15 +163190,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/68bb2698c6c0c1713c694e2931766279affe8f6e/header.jpg?t=1795793198"
   },
   {
-    "appId": 4761820,
-    "name": "Runerock Arena Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Forge a lasting dynasty across a Gladiator League of Runerock in this turn-based strategy game with RPG aspects. Hire your team, outfit them with equipment and spells, then lead them into tactical combat. Guide careers from raw recruits to seasoned legends, training new successors for arena glory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761820/634e6f4385b7d2774ef5f46571b388461b5e185f/header.jpg?t=1781451707"
-  },
-  {
     "appId": 4646490,
     "name": "趋光本能 Pygmalion Demo",
     "kind": "demo",
@@ -167623,8 +167605,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play classic hardcore MMORPG featuring solo adventure, co-op battles, and intense online PvP in a vast multiplayer world. Strengthen your character through RPG progression, collect powerful gear, and carve out your own path through war and exploration.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191830/e06f435257b24d49e5522dae0275fb6c6be98d1d/header.jpg?t=1796119214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191830/e06f435257b24d49e5522dae0275fb6c6be98d1d/header.jpg?t=1796119214",
+    "coop": true
   },
   {
     "appId": 5006180,
@@ -176157,15 +176139,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4571460/a984294a6f7dd025927fcfe7fee5d0503b90da99/header.jpg?t=1787904358"
-  },
-  {
-    "appId": 4761500,
-    "name": "Cozy Grove: Camp Spirit Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761500/d5eff465e7d960b1dd30d09fdb2a86cf17a2e7a8/header.jpg?t=1787677232"
   },
   {
     "appId": 4785240,
@@ -196792,8 +196765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fifo’s Night is a 3D puzzle-platformer set in and around an enchanted, sprawling mansion. Explore elaborate rooms within, find hidden collectibles, fight a variety of monsters, and solve puzzles in an exciting game for all audiences.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191550/header.jpg?t=1714826526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191550/header.jpg?t=1714826526",
+    "coop": false
   },
   {
     "appId": 1427420,
@@ -198547,8 +198520,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Roast Party is an online party game that you can play with your friends! The goal of Roast Party is to write creative roasts on the pictures submitted by other players. Join games for free through the web browser or the mobile app! Owning the Steam game unlocks additional features!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193560/header.jpg?t=1631798779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193560/header.jpg?t=1631798779",
+    "coop": true
   },
   {
     "appId": 1278520,
@@ -204918,8 +204891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The original 5 Monkey GO Happy games have been compiled into one great app.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1192940/header.jpg?t=1577597826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1192940/header.jpg?t=1577597826",
+    "coop": false
   },
   {
     "appId": 1189350,
@@ -205017,8 +204990,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Eternal Battlefield is a free multiplayer royale-style arena game. 4 teams of 2 go head-to-head in an exciting, spell filled arena death match where the last team standing wins. Defeat neutral creeps and enemy players to grow your forces!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193040/header.jpg?t=1578625516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193040/header.jpg?t=1578625516",
+    "coop": true
   },
   {
     "appId": 1194390,
@@ -205071,8 +205044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic free-to-play open-world MMORPG with grind, PvP, and a risky upgrade system up to +10. Level 1–100 with no resets. 33 maps. Crossplay for PC &amp; mobile (Android beta).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191330/d102d8863083c1058bb9d68a189235691cd2b29d/header.jpg?t=1787307931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191330/d102d8863083c1058bb9d68a189235691cd2b29d/header.jpg?t=1787307931",
+    "coop": true
   },
   {
     "appId": 1033330,
@@ -205359,8 +205332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WarriOrb: Prologue is a free standalone demo for the action platformer WarriOrb, where you play as a mighty demon trapped in an unlikely body. The path ahead is not an easy one... Are you ready to do whatever it takes to regain your freedom?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193760/header.jpg?t=1591689074"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193760/header.jpg?t=1591689074",
+    "coop": false
   },
   {
     "appId": 1201400,
@@ -205502,8 +205475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A simple, fast-paced Game with 105 Unique Battles and Free Redistribution of Stats. Outmaneuver Enemies to get Flames, quickly switch between Skills to win Battles and defeat Bosses to gain new Skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193120/header.jpg?t=1616934973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193120/header.jpg?t=1616934973",
+    "coop": false
   },
   {
     "appId": 1187900,
@@ -205664,8 +205637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Legend of the 9 Swords: Side Story is a 2-Dimensional illustrated narrative role-playing game that is hand animated to give every hero and enemy there own style and feel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190900/header.jpg?t=1677947438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190900/header.jpg?t=1677947438",
+    "coop": false
   },
   {
     "appId": 1186670,
@@ -205700,8 +205673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Send the fleet to capture planets and expand your empire, until you vanquish them all! No ads, no in-app purchases, completely free. Local and internet multiplayer is supported in this galactic strategy game. Six levels of challenging AI await you for practice matches and for making up numbers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193550/header.jpg?t=1669120224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193550/header.jpg?t=1669120224",
+    "coop": true
   },
   {
     "appId": 1167900,
@@ -209886,6 +209859,96 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In a plague-devastated world, return as the Plague Doctor to a cursed city, recruit survivors and hunters, fight grotesque foes in a free to play rpg-roguelite. Randomized runs, perks, and a twisted fairytale art direction.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/926290/d567d2ee683828b212b25efe770478267c127008/header.jpg?t=1772004668",
+    "coop": false
+  },
+  {
+    "appId": 4778980,
+    "name": "GoGeez Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "GoGeez is a cozy idle incremental where cute chibi creatures stack into a self-growing engine of synergy, progression, and quiet obsession. Build, break, and rebuild - until the power goes out. You're alone in your room. Or are you?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778980/2d0d456648906e76fc358ff4cf58a3008c6c0944/header.jpg?t=1792509000",
+    "coop": false
+  },
+  {
+    "appId": 4920320,
+    "name": "Tropico 7 - Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920320/e47661004d11c941509cf7c2c4c1c8d21afc70f9/header.jpg?t=1792420266",
+    "coop": false
+  },
+  {
+    "appId": 4895950,
+    "name": "She Was King Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A dark, witchy pixel-art RPG dungeon crawler about hexed bonds, curious creatures, and finding your way home. Run, as fast as you can. Can you outfox what's coming, or will you let it consume you?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895950/8c96b2163ea2f20de40c43049f715ee554d5edcd/header.jpg?t=1792795549",
+    "coop": false
+  },
+  {
+    "appId": 4751440,
+    "name": "Caravanserai Simulator Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build, manage, and expand your own trading outpost on the harsh Silk Road. Draw water from the well, care for merchants' camels, trade goods, and upgrade your caravanserai from a dusty camp into a thriving desert empire.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751440/b1df931fdd1acaf7a409e66d03da3c97a2b22030/header.jpg?t=1792410856",
+    "coop": false
+  },
+  {
+    "appId": 5222840,
+    "name": "RPG MAKER U2U - P2D Map Editor Demo",
+    "kind": "demo",
+    "genre": "Game Development",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222840/ef33cf3390749405676b693d887800608d403176/header.jpg?t=1792410446",
+    "coop": false
+  },
+  {
+    "appId": 5052580,
+    "name": "Robot Vacuum Simulator Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052580/3808bbaf2bbf9430a5dac391442204c03cf40d78/header.jpg?t=1792409961",
+    "coop": false
+  },
+  {
+    "appId": 5383860,
+    "name": "OutGraft Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A high speed runner action game where you're always being chased. Vent your heat to knock enemies back, and survive with the power of parasites.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383860/d6c5eae1c22dba6ab8bcfe33cbb4b700e5ce0ccf/header.jpg?t=1792411865",
+    "coop": false
+  },
+  {
+    "appId": 5364300,
+    "name": "Treasure Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364300/f3a8322219293dec24598afaea6d72d2467a4005/header.jpg?t=1792662750",
+    "coop": false
+  },
+  {
+    "appId": 5306310,
+    "name": "The Inconvenience Store Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Explore an endless, procedurally generated furniture store where daylight gives you time to scavenge and build—but after dark, hostile employees begin to hunt. Gather supplies, craft tools, manage your needs, and survive each night.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306310/4621088497e9a60f6df85c5e229de76ffa135076/header.jpg?t=1795355015",
+    "coop": false
+  },
+  {
+    "appId": 5352490,
+    "name": "Poppy: Senescence Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Travel through Poppy's dreams and realities to make friends or enemies. Help Poppy battle her inner demons in rhythm-based battles. Harmonize with the world to uncover the truth... or find what lurks in the darkest recesses of the mind.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352490/e4f603a176585d409d4a2fec394705685438386d/header.jpg?t=1794507858",
     "coop": false
   }
 ];
