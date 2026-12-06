@@ -60272,7 +60272,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Lead three heroes with one shared deck in a dark fantasy tactical roguelite. Play each card as an action or a chess-inspired move. Read enemy attacks, break their formation and turn a desperate hand into a winning plan. Build your company. Brave the road.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327230/39e6efa0f2a5fdaaa0889ce6db60026c014465cf/header.jpg?t=1795174317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327230/39e6efa0f2a5fdaaa0889ce6db60026c014465cf/header.jpg?t=1796463640"
   },
   {
     "appId": 5311280,
@@ -145892,15 +145892,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714620/a5a9525f1afa5632d2f5437d9b34df4aaf1cfb46/header.jpg?t=1792389559"
   },
   {
-    "appId": 4755860,
-    "name": "Worldkampf '72 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Worldkampf is a 4X real-time grand strategy game set in a fractured 1970s interstellar empire. As an upstart noble following the Kaiser's assassination, develop tile-based economies, command battle walkers and combined-arms armies, and conquer a handcrafted universe to claim the throne.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4755860/e5d378e43e0c1a3c74224f6d50edeefc58c8bb8b/header.jpg?t=1795469916"
-  },
-  {
     "appId": 5352420,
     "name": "Chrono Cards Demo",
     "kind": "demo",
@@ -160949,15 +160940,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785140/853ee4b2ffb732350adcdd241b31aba15fe91081/header.jpg?t=1795936199"
   },
   {
-    "appId": 4754760,
-    "name": "CyberSushi Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play a focused slice of CyberSushi: a fast arcade roguelite where tiny sushi heroes race through collapsing dimensions, chain streaks, fill Sushi Surge, choose run-bending Sushi Hacks, and chase one more impossible run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754760/4e79dd00120af68ddcbd5d3fad40110dcf5985bc/header.jpg?t=1792207603"
-  },
-  {
     "appId": 4484980,
     "name": "Ghostslayers Demo",
     "kind": "demo",
@@ -168012,15 +167994,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782490/93af8a1da55bd9b7eedbea4aba479bf90aa044e9/header.jpg?t=1791023552"
-  },
-  {
-    "appId": 4755390,
-    "name": "Cozy Coasters Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4755390/e8baaa23957eecf479a02130076ede34e7f144c8/header.jpg?t=1781252396"
   },
   {
     "appId": 4164090,
@@ -176330,15 +176303,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4669220/72f1fd31ff076591344ef8646432de3daa30830e/header.jpg?t=1780539703"
   },
   {
-    "appId": 4755720,
-    "name": "Pixel Kitten Desktop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Meet your first pixel kitten in this desktop pet demo. Name it, feed, play, brush, and pet it as it wanders, stretches, and naps beside you. Place bowls, beds, and toys to make a tiny home, then return anytime to care for your kitten. Your demo kitten and progress can carry over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4755720/e11b34265d2a8c1e5fff78e17c1e8f4d6a67e54e/header.jpg?t=1793589528"
-  },
-  {
     "appId": 4745850,
     "name": "Cry Pic. Demo",
     "kind": "demo",
@@ -176535,15 +176499,6 @@ export const verifiedGames: Game[] = [
     "description": "Age of Resistance is a modern grand strategy set in South America. Manage your economy, internal stability, political ideologies, and regional conflicts in real-time with pause. Will you be able to dominate the continent?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789470/8b00faaf3e695c4ed699bc22f1faf21269f15565/header.jpg?t=1780521716"
-  },
-  {
-    "appId": 4755540,
-    "name": "Galactic Bounty Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Take on contract missions in this free first-person sci-fi bounty-hunting demo. Blast rogue droids and pirates, upgrade your gear and get a taste of Galactic Bounty’s intense action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4755540/48408e2741e317ed8ec3f2fd2fdbbb806546ee41/header.jpg?t=1792668378"
   },
   {
     "appId": 4728570,
@@ -198493,8 +198448,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Find you car somewhere in the garage by finding clues, before the time runs out. But you are not as alone as you think...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185370/header.jpg?t=1598976109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185370/header.jpg?t=1598976109",
+    "coop": false
   },
   {
     "appId": 1376420,
@@ -203767,8 +203722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Grace is a short story-based game about two field technicians working in the Sierra Nevada of California. They're tasked with monitoring the nests of the Ruddy Quail but discover that the study design won't work because of human impacts on the ecosystem.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185340/header.jpg?t=1582334892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185340/header.jpg?t=1582334892",
+    "coop": false
   },
   {
     "appId": 1062070,
@@ -205026,8 +204981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Top-down science fiction space shooter game with story inserted into dark space of universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183650/header.jpg?t=1768572443"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183650/header.jpg?t=1768572443",
+    "coop": false
   },
   {
     "appId": 1201870,
@@ -205332,8 +205287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Liquid Space lets you interact with ultra-realistic liquids in zero gravity on the international space station.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183750/header.jpg?t=1596529974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183750/header.jpg?t=1596529974",
+    "coop": false
   },
   {
     "appId": 1169420,
@@ -205637,8 +205592,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A SINGLEPLAYER score attack game for quick sessions of focused adrenaline where you complete various goals and beat difficult score challenges. Only pure combat where precision and technique is rewarded",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186160/header.jpg?t=1706295304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186160/header.jpg?t=1706295304",
+    "coop": false
   },
   {
     "appId": 792220,
@@ -205718,8 +205673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discover the secret ingredient of the best shawarma in Miracle Calamity Homeostasis novel. But be on the alert! If it comes to your taste then you are the chosen one to save our world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182820/header.jpg?t=1607003937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182820/header.jpg?t=1607003937",
+    "coop": false
   },
   {
     "appId": 1193950,
@@ -205835,8 +205790,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Vuinten, one of Paragon's most heroic warriors, has been imprisoned and thrown into the gladiatorial games known as Grudge TV for the murder of an Alt religious leader. Now, he must fight his way through hordes of genetically altered demons and ferocious bosses to win his freedom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182790/header.jpg?t=1599753906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182790/header.jpg?t=1599753906",
+    "coop": false
   },
   {
     "appId": 1102940,
@@ -205907,8 +205862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Yes, you will be &quot;Typing Hero&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183740/header.jpg?t=1577459986"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183740/header.jpg?t=1577459986",
+    "coop": false
   },
   {
     "appId": 1188710,
@@ -205970,8 +205925,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A game that looks pretty, but not easy",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185400/header.jpg?t=1742786741"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1185400/header.jpg?t=1742786741",
+    "coop": false
   },
   {
     "appId": 1157090,
@@ -206240,8 +206195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Enjoy Bundle Kitt; love Bundle Kitt. What sort of trouble will Bundle Kitt get into today?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183320/header.jpg?t=1573523871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183320/header.jpg?t=1573523871",
+    "coop": false
   },
   {
     "appId": 1180020,
@@ -209868,6 +209823,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Paperback is a short horror game that takes place in a public library at night with an aggressive thunderstorm raging in the vicinity where you take on the role of the newly hired novice librarian, Max.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303010/80db722d77c52962b89ee18ac7bbf24ca3e3f271/header.jpg?t=1770234597",
+    "coop": false
+  },
+  {
+    "appId": 4161230,
+    "name": "Tokë III",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Take control of the mysterious Doke in his search for his dear friend Tokë, who was kidnapped by the evil Tako-san! Doke was transformed into a skeleton while chasing his friend into a sinister portal. Discover your new abilities and conquer four levels to free your friend from the villain!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4161230/ebfd7c104ed6db8cc8fdf9153f88e392193a59b8/header.jpg?t=1769018261",
+    "coop": false
+  },
+  {
+    "appId": 3600440,
+    "name": "Lillapad",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Cursed into a tadpole, you’ll swap between frog and tadpole forms in this puzzle-platformer to explore a magical pond, solve puzzles, and become human again",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3600440/06f8203527e01fd21df1007cbb942df0568a5795/header.jpg?t=1769035355",
+    "coop": false
+  },
+  {
+    "appId": 3910050,
+    "name": "Kebechet Daughter of Anpu",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Kebechet Daughter of Anubis is a third person roguelike action game. Master the art of Seal Sequence Spell casting as you battle corrupted hordes to cleanse the Exanimus and restore Ma'at to the world. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910050/2ef933293f9412bbaff3b56902ce610987d3af85/header.jpg?t=1794404114",
+    "coop": false
+  },
+  {
+    "appId": 3010920,
+    "name": "Fortress Fury",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Fortress Fury is a survivor multiplayer tower defense roguelite. Endless hordes of enemies want to crush your tower! Buy weapons and upgrades to craft an array of overpowering builds. Will you be able to survive all waves and be the last tower?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010920/9e8e0c84ebae9899856ef279cc72fe1f1344d6e1/header.jpg?t=1796310834",
+    "coop": true
+  },
+  {
+    "appId": 3975770,
+    "name": "Paper Odyssey",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "You are nothing more than a crumpled paper ball—discarded, forgotten, and left to rot in the corners of a vast paper factory. But you’re not ready to be recycled just yet. Roll, bounce, and dodge your way past grinding machines, conveyor belts, and shredders as you make your daring escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3975770/b3e600a15f7182c28ea35ae2f4945de1ea5ec4d8/header.jpg?t=1768997010",
+    "coop": false
+  },
+  {
+    "appId": 4291330,
+    "name": "異洋館・異和館-The Disturbed Mansion",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "An Exit 8–style game. Escape from the ghost, find anomalies, and aim for the goal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291330/5c104780249e5b5be6c0a5bd8aaec21eb484a1bb/header.jpg?t=1781195301",
+    "coop": false
+  },
+  {
+    "appId": 3565900,
+    "name": "Running Horror",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A first-person horror game where you must explore a vast labyrinth, evade a relentless demonic Beast, and find trapped survivors to reverse a miscast spell and escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565900/2a8ef1026cb1a6ce7b9c64da81412973c183f510/header.jpg?t=1773121771",
+    "coop": false
+  },
+  {
+    "appId": 3360260,
+    "name": "Epiko World",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Epiko World is a fast-paced multiplayer battle game where players engage in PvP duels, team-based combat, and free-for-all chaos. Customize legendary heroes, summon tactical companions, and fight in dynamic maps inspired by global mythology and cultural epics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3360260/08fca647d8a8008918141ea11a40d04901b017ca/header.jpg?t=1791788339",
+    "coop": true
+  },
+  {
+    "appId": 4276890,
+    "name": "Glyph Chess",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Glyph Chess is a strategic board game infused with magical fantasy elements, derived from the Tales of Tarsylia. You will command mages with distinct abilities to escort your Scepter to the central &quot;Source of Magic&quot;, or to destroy the enemy's Scepter.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276890/54dcc85b996e61e79f0eb300c2c9c2cfa5da68e4/header.jpg?t=1768958444",
+    "coop": true
+  },
+  {
+    "appId": 926290,
+    "name": "Plague Hunters",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In a plague-devastated world, return as the Plague Doctor to a cursed city, recruit survivors and hunters, fight grotesque foes in a free to play rpg-roguelite. Randomized runs, perks, and a twisted fairytale art direction.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/926290/d567d2ee683828b212b25efe770478267c127008/header.jpg?t=1772004668",
     "coop": false
   }
 ];
