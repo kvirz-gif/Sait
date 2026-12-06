@@ -89390,15 +89390,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298530/481969655518abf642608ea0f4858643b1754001/header.jpg?t=1792722436"
   },
   {
-    "appId": 4749350,
-    "name": "Drive UP: Together Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "The demo of Drive UP: Together, a chaotic, physics-based co-op climbing game for up to 8 friends. It ends on purpose at a random height between 450 and 750 m. The full game goes all the way to the finish line. It has every map, including the new Neon Junction.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749350/767e9aa2d7a225d4415d157c0e258930d3ef0f5c/header.jpg?t=1796121181"
-  },
-  {
     "appId": 5301710,
     "name": "The Emperor Penguin Incident",
     "kind": "demo",
@@ -108196,8 +108187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fabergegg - the ultimate clicker game! Every 3 hours, get chests or keys with unique items. Unlock chests for rare Faberge eggs. All items have properties and rarity, and are tradable.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177540/header.jpg?t=1721839362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177540/header.jpg?t=1721839362",
+    "coop": false
   },
   {
     "appId": 2975350,
@@ -156728,15 +156719,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841970/b9e5ca755d8968c47e6f04302dfad63976b4d50f/header.jpg?t=1788256835"
   },
   {
-    "appId": 4749050,
-    "name": "Tetrabeasts Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Command a warband of monsters in Tetrabeasts,the explosive fusion of classic falling-block puzzles and tactical combat. Form deadly battle lines, clear rows to unleash devastating attacks on enemy castles, and survive relentless counterstrikes. Forge your army. Master the blocks. Conquer the realms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749050/2b80e37b2b47b723c038a10ac82a1c598d64ce85/header.jpg?t=1781739535"
-  },
-  {
     "appId": 4577880,
     "name": "Mechanical Defense Line Demo",
     "kind": "demo",
@@ -162326,15 +162308,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661360/15840f9f9ccd9cfdb81e7806353d9e8ca42c0c30/header.jpg?t=1781595106"
   },
   {
-    "appId": 4748790,
-    "name": "Love is a Demon Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748790/fa8e96397095409d3e21ece7a44eb8f4cbbca20f/header.jpg?t=1781506798"
-  },
-  {
     "appId": 4224670,
     "name": "Made in Lucifer City Demo",
     "kind": "demo",
@@ -163431,15 +163404,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619540/0ad313ccdf2029ec185183a198a370facf65aa6e/header.jpg?t=1791055176"
-  },
-  {
-    "appId": 4748760,
-    "name": "Crownhold Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748760/214711b0751a2ebd2def755e729d103e20d91aee/header.jpg?t=1781433414"
   },
   {
     "appId": 4416560,
@@ -170327,15 +170291,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560270/3d8e8a985df33e4087f7a5adda6886fa64de4176/header.jpg?t=1794910956"
   },
   {
-    "appId": 4748610,
-    "name": "Hammerhead Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748610/1b266c83aaaab281bd2d2fa3307ea49d4b217daf/header.jpg?t=1780924224"
-  },
-  {
     "appId": 4369740,
     "name": "Flip & Shop Simulator Demo",
     "kind": "demo",
@@ -172969,8 +172924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore new lands, slay monsters, gather loot and level up in this idle MMO simulation experience. Packed with unique and meaningful upgrades, moments of discovery, and gaming nostalgia, World of Talesworth is an homage to all our favorite RPGs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177970/header.jpg?t=1661564465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177970/header.jpg?t=1661564465",
+    "coop": false
   },
   {
     "appId": 1460510,
@@ -175329,15 +175284,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4771840/f10c7548559aebee8e7ddae510a7e502207a18cf/header.jpg?t=1780647490"
-  },
-  {
-    "appId": 4748340,
-    "name": "137_DEMO_BUILD",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "CONNECTION ESTABLISHED TO 137 BETA BRANCH WELCOME USER",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748340/14a00b8f4adfa819640b52434c40e8ce78fde061/header.jpg?t=1780646691"
   },
   {
     "appId": 2470150,
@@ -179944,8 +179890,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tile-matching puzzle game based on mix of classical mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177840/header.jpg?t=1675062280"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177840/header.jpg?t=1675062280",
+    "coop": false
   },
   {
     "appId": 1957150,
@@ -198862,8 +198808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Play the most authentic BLACKJACK GAME with players all over the world! Spend some lovely and relaxing time with our top-of-the-line game provided with many special features for you to feel real casino atmosphere.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178160/header.jpg?t=1620335545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178160/header.jpg?t=1620335545",
+    "coop": true
   },
   {
     "appId": 1377060,
@@ -204261,8 +204207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiplayer / Singleplayer Action platformer with customization, progression and custom PvP / races maps",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179010/header.jpg?t=1593793895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179010/header.jpg?t=1593793895",
+    "coop": true
   },
   {
     "appId": 652780,
@@ -204657,8 +204603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The white hair fox girl, Shirakami Fubuki, will take an adventure in a different world with her companions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178050/header.jpg?t=1580787268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178050/header.jpg?t=1580787268",
+    "coop": false
   },
   {
     "appId": 926420,
@@ -204756,8 +204702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Immanence is a 2D psychological Lovecraftian blend of religion and technology with surreal puzzles and dark atmosphere.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177430/header.jpg?t=1636655261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177430/header.jpg?t=1636655261",
+    "coop": false
   },
   {
     "appId": 1218670,
@@ -204882,8 +204828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The introduction to a wild ride with gangsters and deep state conspiracy theories",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178030/header.jpg?t=1758960225"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178030/header.jpg?t=1758960225",
+    "coop": false
   },
   {
     "appId": 1218710,
@@ -205494,8 +205440,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《月牙楼风云》 is an open-world ARPG game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177480/header.jpg?t=1695059915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177480/header.jpg?t=1695059915",
+    "coop": false
   },
   {
     "appId": 1106720,
@@ -205736,8 +205682,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Falling shapes drop from above, can you push them into the right place? Test your skills and fast reflexes in Shape Cascade!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177820/header.jpg?t=1771233093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177820/header.jpg?t=1771233093",
+    "coop": false
   },
   {
     "appId": 1186160,
@@ -209706,6 +209652,96 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128220/7618614eb601c3aa4f1ce5ae6626e75226f20a99/header.jpg?t=1793862812",
+    "coop": false
+  },
+  {
+    "appId": 5337050,
+    "name": "I'll Keep It Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337050/52e9c76be61c6eef24dd193d7927f2a50e073e53/header.jpg?t=1792428957",
+    "coop": false
+  },
+  {
+    "appId": 4538840,
+    "name": "Things to Forget – Lighthouse Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "James Miller, a 36-year-old lighthouse keeper, returns to work after a brief visit with his sister Olivia. Used to solitude, the sea and empty rooms, he senses the lighthouse feels different this time—and his routine shift is becoming something he never expected.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4538840/63e122c097d27d837a1330ee5e896fa0160a6113/header.jpg?t=1792443210",
+    "coop": false
+  },
+  {
+    "appId": 4902340,
+    "name": "Noyan: Club Chairman Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "In Noyan: Club Chairman, you’re the president, not the manager. Leave tactics to the coach; your job is to manage finances, lock down sponsors, and win over the fans. Remember: matches are played on the pitch, but the club’s future is won in the presidential office!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902340/23737dd6132080efa01349b0eaa2d6dce7ee3c96/header.jpg?t=1793707255",
+    "coop": false
+  },
+  {
+    "appId": 5367580,
+    "name": "Claimfall: ARPG Manager Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Inspired by Path of Exile, Claimfall distills the addictive depth of modern ARPGs into a loot-focused semi-idle management game. Customize skills, craft powerful items and make specialized builds for your characters. Explore the campaign and refine your strategy to conquer the endgame.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367580/ff0d1534929481079b00b5a1f7c923edd4b5fd5c/header.jpg?t=1792434011",
+    "coop": false
+  },
+  {
+    "appId": 5045080,
+    "name": "Mind the Goo Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Free demo of Mind the Goo, a cute tower-defense roguelite. Hold one tower against a thousand hungry slimes, pick 1 of 3 Powerups every wave, stack Charms and Combos, and fight through two acts to the Rock King. How long can your tower last?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045080/e9d11a4e3401bd344b9bbce2623210e41d6d7523/header.jpg?t=1792519401",
+    "coop": false
+  },
+  {
+    "appId": 4939230,
+    "name": "Helltower Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A Roguelike RPG mixing spectacular action and rhythmic combat, in a dystopic hell where each soul has to accept their death, and the regrets that come with it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939230/93bd1c28c9f395107661cf3d229eccf7af268835/header.jpg?t=1792446496",
+    "coop": false
+  },
+  {
+    "appId": 5139710,
+    "name": "ASMBL Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139710/5d00e3cda6b51857add84adcd9e036c1f63faf9b/header.jpg?t=1792428926",
+    "coop": false
+  },
+  {
+    "appId": 5408780,
+    "name": "E.G.O. Software Suite Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Superego Inc. presents the E.G.O. Software Suite Evaluation License. Preview Tempest, our flagship inter-universal browser, and TMessenger in a limited trial environment. Some features are unavailable in this version. Upgrade to the full suite to experience the Universe Wide Web.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408780/6fdb6c92e78f0e9f9eff979aaa58d149a54471ef/header.jpg?t=1793312425",
+    "coop": false
+  },
+  {
+    "appId": 5227000,
+    "name": "Fractured: Snowpine Strangers Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227000/da75cf9fcae814327712ce58255b9d99f7133c28/header.jpg?t=1792428902",
+    "coop": false
+  },
+  {
+    "appId": 5386550,
+    "name": "Deck & Defense Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386550/5598d729e5d7e299460fd060a9a450fd61e4f162/header.jpg?t=1794524116",
     "coop": false
   }
 ];
