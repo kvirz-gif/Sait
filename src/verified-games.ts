@@ -57428,7 +57428,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free fishing game made by one guy who has been making fishing games since 2008. Catch 100+ weird fish for the fridge door, work your way up from an Oak Branch to the Necro-pole, win the weekly derbies, beat real players 1v1, and tune the deck radio: 4 stations, DJs and 160+ original songs.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/5752132545a4cdbdd6a45e5a31b13a4a9ea754f9/header.jpg?t=1796263436"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/5752132545a4cdbdd6a45e5a31b13a4a9ea754f9/header.jpg?t=1796514492"
   },
   {
     "appId": 4918260,
@@ -136330,8 +136330,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Enter a dark Lovecraftian world where four supreme beings called Keymasters play a sinister card game over the control of worlds. The 4-player gameplay and fresh unique mechanics ensure there is no real meta, so you can enjoy endless deck combinations.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175700/279b1b3660cb91263c9a1f3c97a25e461fc8f4cc/header.jpg?t=1759096992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175700/279b1b3660cb91263c9a1f3c97a25e461fc8f4cc/header.jpg?t=1759096992",
+    "coop": true
   },
   {
     "appId": 2668710,
@@ -146682,15 +146682,6 @@ export const verifiedGames: Game[] = [
     "description": "OMEA is an AI-powered narrative RPG where you say what you would actually do, and the story responds. The demo is one full adventure called Odin's Trial.You are a Viking, washed up alone on a frozen island. Odin has given you one job: find the beast, the great wolf, and put it down.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735490/6df1871aef741045fec63fd56e4bed529a53812d/header.jpg?t=1790971739"
-  },
-  {
-    "appId": 4746170,
-    "name": "Traveloot Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Traveloot is a run-based incremental adventure where you guide a growing team of adventurers across islands. Gather resources, fight enemies, unlock branching skill tree, and find new party members to join your team. Play solo or in local co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746170/c368f085e22c192683c2adfd956da2fb38fa67a4/header.jpg?t=1793283573"
   },
   {
     "appId": 4947040,
@@ -160423,8 +160414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A &quot;Japanese&quot; MMORPG featuring renowned creators such as Yoshitaka Amano! Travel with your allies through vast fields where weather changes and dungeons where your role is crucial!! PVP is also possible on the field! Establish a legion and join a &quot;Siege&quot; where up to 200 players battle!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175210/header.jpg?t=1674639458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175210/header.jpg?t=1674639458",
+    "coop": true
   },
   {
     "appId": 2267810,
@@ -161685,15 +161676,6 @@ export const verifiedGames: Game[] = [
     "description": "Newport, 1997. Waterside gang member Henry Gallagher is thrust into a lethal spiral after a failed deal. Trapped between a police crackdown and the Sorvino Mafia, Henry must navigate a city ignited by &quot;Pulse&quot;—a volatile new drug turning every street into a warzone.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1785526287"
-  },
-  {
-    "appId": 4746580,
-    "name": "Bonki D Bonk Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Pick a weapon, survive waves of enemies, grab loot, and stack stats until you're cooking the screen or the screen cooks you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746580/df51de27652aac1d7496af1e5e8e3f2f3ce3e59e/header.jpg?t=1784192402"
   },
   {
     "appId": 4756620,
@@ -189538,8 +189520,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Behold, Billion Beat! It's a brutal boxing bonanza. Beat the bicuspids off a bevy of bizarre baddies. Be a badass and bet on your brawn to bag a billion bucks! Booyah, baby!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177330/header.jpg?t=1755310907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1177330/header.jpg?t=1755310907",
+    "coop": false
   },
   {
     "appId": 1545710,
@@ -201139,8 +201121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this cooperative third-person shooter, you take control of the P.U.N.K.’s. Rebels that shoot their way through an evil factory with high-powered paint blasters. Sabotage the tyrannical corporation and fight your way through their factory to achieve the highest chaos score!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175890/header.jpg?t=1594991699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175890/header.jpg?t=1594991699",
+    "coop": true
   },
   {
     "appId": 690980,
@@ -204351,8 +204333,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A visual novel about obsession, loneliness, and, based on your choices, varying amounts of murder.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174940/header.jpg?t=1581116029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174940/header.jpg?t=1581116029",
+    "coop": false
   },
   {
     "appId": 1101050,
@@ -205305,8 +205287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 2D abstract puzzle game where the goal is to find the right pattern to maximize your scores!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175570/header.jpg?t=1576859261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175570/header.jpg?t=1576859261",
+    "coop": false
   },
   {
     "appId": 1031670,
@@ -205404,8 +205386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive in the metaphorical universe of Blank, a third-person puzzle-platformer game with stealth aspects. In a world filled with headless people, you must escape from the claws of the Metropolis, switch perspective to find the right path through this dystopian world and recover Blank’s true identity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174920/header.jpg?t=1751124553"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174920/header.jpg?t=1751124553",
+    "coop": false
   },
   {
     "appId": 1000310,
@@ -205925,8 +205907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are a simple toy robot with no name, no memory and no serial number. You discover that your battery is damaged. Now the journey to repair your battery and save your life begins... In this journey you will need to: Run, Jump, Shoot and Solve Puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1176000/header.jpg?t=1574773970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1176000/header.jpg?t=1574773970",
+    "coop": false
   },
   {
     "appId": 1190180,
@@ -206240,8 +206222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Please use Xbox controller to play this game. This is an action game of collecting stars developed by HAL students which contains 20 levels in 4 different worlds. we are sorry to announce that the game won't support update as it is a finished student project.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175690/header.jpg?t=1573547240"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1175690/header.jpg?t=1573547240",
+    "coop": false
   },
   {
     "appId": 1119620,
@@ -206267,8 +206249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "THEY CAME FROM A COMMUNIST PLANET is a first-person riot game where aliens reach earth and trigger a socialist revolution. Break through police lines with bricks and molotovs as you follow the aliens into a communist future!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1176460/header.jpg?t=1585168950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1176460/header.jpg?t=1585168950",
+    "coop": false
   },
   {
     "appId": 926390,
@@ -209715,6 +209697,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130230/6c111fdffbdcbb8a77054f8dcc114f12632d1d8f/header.jpg?t=1792495251",
+    "coop": false
+  },
+  {
+    "appId": 5128220,
+    "name": "A coin toss roguelike Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128220/7618614eb601c3aa4f1ce5ae6626e75226f20a99/header.jpg?t=1793862812",
     "coop": false
   }
 ];
