@@ -43310,15 +43310,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2826530/b3bff8547c69d977d553211f145f9f442dbf66e5/header.jpg?t=1792355419"
   },
   {
-    "appId": 4727240,
-    "name": "Rascal Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727240/edda542325d882aada91ea3d3fe69f388bcfe1a9/header.jpg?t=1792354231"
-  },
-  {
     "appId": 5244520,
     "name": "What Lies Within Demo",
     "kind": "demo",
@@ -51389,7 +51380,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The whole first path of Path of Broken Builds: a real-time roguelike where you grow a skill tree while a tiny hero fights on his own. Fifteen floors, three lands, colossal bosses, the final and the endless Abyss beyond it. The deeper path is in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261610/f00b01d7a5047274f3703c569b39bbe88a47c2df/header.jpg?t=1795250884"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261610/f00b01d7a5047274f3703c569b39bbe88a47c2df/header.jpg?t=1796382926"
   },
   {
     "appId": 5217180,
@@ -51695,7 +51686,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DeadFront Demo is a 1-to-6 player co-op wave-based zombie survival shooter. Fight off hordes, upgrade weapons at the bench, buy perks from the mystery box, and survive the apocalypse!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338280/0f0afd44d4660029c47fb9b1bfa8fc256b4ab4e0/header.jpg?t=1792036269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338280/0f0afd44d4660029c47fb9b1bfa8fc256b4ab4e0/header.jpg?t=1796492701"
   },
   {
     "appId": 5367540,
@@ -114586,8 +114577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Let it go! Use flatulence to fly!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153720/header.jpg?t=1792224631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153720/header.jpg?t=1792224631",
+    "coop": false
   },
   {
     "appId": 2907700,
@@ -119106,15 +119097,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003490/8ce4d19db7e3a2f8f119ced35dde04f93379b7ac/header.jpg?t=1787936751"
-  },
-  {
-    "appId": 4726660,
-    "name": "SlotsNStocks Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Rig the market in this deckbuilding slot machine roguelite. Draft hundreds of bullish and bearish symbols, build money-making combinations, and manipulate the odds in your favor. Adapt to an ever-shifting market and make enough to survive your next margin call.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4726660/ff565e32207fff786c68aa16a93332c51762c0e0/header.jpg?t=1792731228"
   },
   {
     "appId": 5071600,
@@ -138274,8 +138256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Venture forth alone or with allies in a classic high fantasy VR MMORPG as you embark on quests, grow in power, hone your skills, learn new trades, and tackle dangerous challenges as you gain power in the ever-evolving online world of Ilysia!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154120/header.jpg?t=1789998195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154120/header.jpg?t=1789998195",
+    "coop": true
   },
   {
     "appId": 2516240,
@@ -160805,15 +160787,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816630/5169d4e360531de1af502e76a43c22e7bd217b50/header.jpg?t=1791792407"
   },
   {
-    "appId": 4727570,
-    "name": "Endless Roll Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727570/aaf9d51c8a76dea65005e483182a6c1271d2a7d1/header.jpg?t=1781555319"
-  },
-  {
     "appId": 2583820,
     "name": "Planet Arcade Demo",
     "kind": "demo",
@@ -176753,15 +176726,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773770/f05d6c7cf08fcd7015ddddc6c1639515f9d468c8/header.jpg?t=1780530978"
   },
   {
-    "appId": 4727010,
-    "name": "s[TOR-Y]telling: Closed Loop Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try local AI that writes your characters' replies in 26 languages and draws each scene on your own GPU, with no usage fees. Multi-character scenes, voice narration and idle storytelling, with 10 built-in stories to explore.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727010/a32ff1e9f1c74fac78a94492d5e0add82281028f/header.jpg?t=1795650151"
-  },
-  {
     "appId": 4756770,
     "name": "RogueBlocks Demo",
     "kind": "demo",
@@ -176949,15 +176913,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780130/12542b095d1fd8deb51d3717684b46ce4b3a4d4f/header.jpg?t=1780515998"
-  },
-  {
-    "appId": 4726370,
-    "name": "SkyFab Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Stranded on a floating island in the shadow of a mysterious cube planet, you must survive using only your wits and advanced engineering. Build intricate automation lines, manage power grids, and transform a single tree into a sprawling industrial space station. Will you find your way home?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4726370/bb58405ddce01d649a7e7282e94e7e12499fa62b/header.jpg?t=1780515990"
   },
   {
     "appId": 4794440,
@@ -181330,8 +181285,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drone Wars is a simple but unique multiplayer Sci-Fi first-person shooter, where you can play as a heavily armed combat drone or as a human special task force soldier.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155580/header.jpg?t=1683205800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155580/header.jpg?t=1683205800",
+    "coop": true
   },
   {
     "appId": 1706930,
@@ -195928,8 +195883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Juicy army is the sweetest action roguelike set in a dream universe where you'll have to fight an army of juicy creatures!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153060/header.jpg?t=1621299922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153060/header.jpg?t=1621299922",
+    "coop": false
   },
   {
     "appId": 1482830,
@@ -202660,8 +202615,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you ready for some accusations, lying, bluffing, interactive, brainstorming, and assassination? Use your voice to convince people to believe in you. Fun games to play with friends and meet other players in the world! Join now",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153880/header.jpg?t=1615199698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153880/header.jpg?t=1615199698",
+    "coop": true
   },
   {
     "appId": 1222720,
@@ -205674,8 +205629,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join in an adventure with hidden traps, escape from a fireball rains, drive a scooter, face a giant fox robot, explore caves, fly in a rocket and defeat the evil boss to bring the bunnies home!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154290/header.jpg?t=1708820135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154290/header.jpg?t=1708820135",
+    "coop": false
   },
   {
     "appId": 818390,
@@ -206303,8 +206258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The MAGICIAN'S RESEARCH is an RPG style IDLE - INCREMENTAL - MANAGEMENT Game! The Experiments of the Mage's Guild have broken out and you are tasked with tracking down, researching, and disposing of them before they can disturb the nearby towns or multiply!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155120/header.jpg?t=1583644701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155120/header.jpg?t=1583644701",
+    "coop": false
   },
   {
     "appId": 772110,
@@ -206555,8 +206510,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Experience a 10 minute dive into the unknown depths of the multiverse!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153130/header.jpg?t=1740984410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153130/header.jpg?t=1740984410",
+    "coop": false
   },
   {
     "appId": 1094030,
@@ -207131,8 +207086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight back against thieving Greyman Grifterham and his horde of beavery bullies and experience the thrill (and frustration) of herding low-poly beavers into a bottomless pit, retro-style!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153170/header.jpg?t=1736048811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153170/header.jpg?t=1736048811",
+    "coop": false
   },
   {
     "appId": 895670,
@@ -207185,8 +207140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Get to know the gods! This preview will give you a first glimpse into the world of Mythic Ocean, a narrative exploration game where your choices shape the fate of the cosmos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155470/header.jpg?t=1728677123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155470/header.jpg?t=1728677123",
+    "coop": false
   },
   {
     "appId": 1151460,
