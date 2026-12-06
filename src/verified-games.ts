@@ -49886,7 +49886,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/d7103e3618ae6ba3ee740dc49d8946aa9e599f2f/header.jpg?t=1794632945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/c600d842ab8ae40dde6fbf349a2ce48d60095671/header.jpg?t=1796487038"
   },
   {
     "appId": 5482730,
@@ -50137,7 +50137,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG",
     "description": "Slay monsters, harvest their Tears and power-up your party in this idle dungeon crawler RPG. Farm cleared floors while AFK, then leap back into action to lead your party down 100 handcrafted floors. Can you find the legendary Dragon's Tear?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509980/b84eb39e7f1a1cf36ccfd049f44bfe2e01893d61/header.jpg?t=1794929373",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509980/b84eb39e7f1a1cf36ccfd049f44bfe2e01893d61/header.jpg?t=1796390960",
     "coop": false
   },
   {
@@ -170336,15 +170336,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686920/05f8a629efe721733ec119ddacc2af240ab1f17b/header.jpg?t=1780936708"
   },
   {
-    "appId": 4720030,
-    "name": "Melon Rally Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720030/452aac239de651bc708fc9b0a262211d69e71530/header.jpg?t=1792509909"
-  },
-  {
     "appId": 4794510,
     "name": "私たちはどう死のうか Demo",
     "kind": "demo",
@@ -176607,15 +176598,6 @@ export const verifiedGames: Game[] = [
     "description": "FPS Mech Action! Pilot a mass of steel through a single player campaign set in a desolate landscape. Target enemy armor or weapons to wear them down piece by piece, find upgrades to improve your mech or change its loadout, and survive in a world of rust and decay. Discover, Destroy, Scavenge.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732860/a39df844d5da30c469f75c3cb9cb16246e08e7ec/header.jpg?t=1780546892"
-  },
-  {
-    "appId": 4718240,
-    "name": "Infinite Empire Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4718240/a45acc3ea4ecb0962fb3f8f3a720e32814adbc8b/header.jpg?t=1796398376"
   },
   {
     "appId": 4785820,
@@ -196684,8 +196666,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Book of Beasts is a strategic collectible card game, with cards representing the eponymous beasts, inspired by myths from around the world. In the game, two beast summoners compete against each other with their decks of cards and try to outwit each other.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150910/header.jpg?t=1619011860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150910/header.jpg?t=1619011860",
+    "coop": true
   },
   {
     "appId": 1315390,
@@ -205359,8 +205341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Yandere-Chan, Bob C. Leaner, Teslakid, Cole Black, Flying Hawk, Breakbone - all legendary fighters in one intense, fast-paced and action packed platform fighter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150040/header.jpg?t=1762970925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150040/header.jpg?t=1762970925",
+    "coop": true
   },
   {
     "appId": 801120,
@@ -206870,8 +206852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In this short and thrilling experience, join Thomas, a young explorer, and Lucy, a brave princess, on an adventure to restore order and peace between the demon, human, and fairy kingdoms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149180/header.jpg?t=1731469077"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149180/header.jpg?t=1731469077",
+    "coop": false
   },
   {
     "appId": 1129690,
@@ -206888,8 +206870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A horror visual novel set in a suburban city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151060/header.jpg?t=1584278419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151060/header.jpg?t=1584278419",
+    "coop": false
   },
   {
     "appId": 1169870,
@@ -206951,8 +206933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A classic take on match 4 puzzle games from the 90's. With 4 gameplay modes and local multiplayer, this fast-paced challenging puzzler will keep you on your toes! Highly customizable options for any style of play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150810/header.jpg?t=1709298673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150810/header.jpg?t=1709298673",
+    "coop": true
   },
   {
     "appId": 1147020,
@@ -207005,8 +206987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A minimalist arcade game with a challenging twist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150140/header.jpg?t=1613354402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150140/header.jpg?t=1613354402",
+    "coop": false
   },
   {
     "appId": 1151720,
@@ -207149,8 +207131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You have been hired as a dungeon master by the Dungeons Company. Your job is simple: Protect their dungeons! Legend of Keepers: Prologue is a playable alpha that will help you get familiar with the game mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151080/header.jpg?t=1636728160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151080/header.jpg?t=1636728160",
+    "coop": false
   },
   {
     "appId": 1098720,
@@ -207392,8 +207374,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "From the developers of War Theatre comes the next series installment, Blood of Winter. In this free-to-start turn-based strategy RPG, return to Kasalli, where the Endless War continues to rage and powerful new forces converge to determine the fate of the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150650/header.jpg?t=1570018067"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150650/header.jpg?t=1570018067",
+    "coop": true
   },
   {
     "appId": 1137700,
@@ -207599,8 +207581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An English version and a Japanese version enter together. I produce this game with a Japanese environmental PC. For the one where the toe roux end is not seen in, the version to be seen immediately enters together. It is freedom whether you use it. Three hours fastest as for the play time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148420/header.jpg?t=1576440712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148420/header.jpg?t=1576440712",
+    "coop": false
   },
   {
     "appId": 977050,
@@ -207680,8 +207662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project: Gemini is a Co-op game that sees Guttierez (Gutz) and Cricket work closely together to escape the city. Gutz acts as the foundation of the duo, providing stability and safety. Cricket is the tactical operative, supplying versatility and opportunity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149630/header.jpg?t=1670245135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149630/header.jpg?t=1670245135",
+    "coop": true
   },
   {
     "appId": 1016390,
@@ -209445,6 +209427,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "You wake up in a velvet-draped casino that seems suspended in a void, run by faceless dealers and watched by an unseen Host. You're told you owe a &quot;debt of existence&quot; and must earn your right to live another day by beating the Quota. You have 5 rounds to meet the quota, or… you're out. Permanently.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489340/f2d9c9be040f867de983df76860e427c2efdea2e/header.jpg?t=1781316008",
+    "coop": false
+  },
+  {
+    "appId": 5417070,
+    "name": "PAYDIRT: Gold Mining Tycoon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build your first mining camp in this free First Crew demo. Start with hand tools and no cash, pan and sell your first gold, improve your tools and hire a helper. Choose a man or woman prospector, bring Pepper and keep exploring after the first-crew milestone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417070/5e7aaaf670276a8ded255d6519f4f7d579e86523/header.jpg?t=1792771369",
+    "coop": false
+  },
+  {
+    "appId": 5424900,
+    "name": "What We Leave Behind Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Survive an Alaskan winter in this single-player demo. Gather wood, keep the cabin warm, prepare food and improve the refuge. Each survivor's skills die with them; their physical work can help the next life. You will die. What you build will remain.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424900/7701f2b1b5301dd86ed8a81fae81b8a01f28f513/header.jpg?t=1792771356",
+    "coop": false
+  },
+  {
+    "appId": 4670990,
+    "name": "Witch Please! Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Help Petra navigate her new life as Head Witch of Fenloft Academy! Juggle classes, train skills, make friends, and solve mysteries in this charming choose-your-own-adventure-style visual novel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670990/a71ea8c23aeec13882e541f0139d2e9e8b97d220/header.jpg?t=1792770837",
+    "coop": false
+  },
+  {
+    "appId": 5381060,
+    "name": "The Oink: Prelude",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A thriller about free will. Perform the daily livestock slaughter, find ways to escape, or try to uncover the truth. FORGET AND OBEY ███████",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381060/7a6a68cd22bac3bd7849d1bedc4debe23e13a964/header.jpg?t=1793296736",
+    "coop": false
+  },
+  {
+    "appId": 5401880,
+    "name": "The Lost Within II Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are trapped in dark, abandoned mines where your only way out is to run. Solve puzzles, avoid deadly traps, and try to survive while a bloodthirsty monster hunts you down in every corner. Can you make it to the light?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401880/36b1df48d2e9a9f81264b32bf280d150a29e5391/header.jpg?t=1795610344",
+    "coop": false
+  },
+  {
+    "appId": 5455900,
+    "name": "Unscrewed Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455900/c32b9007c890a7aafefbfc21950269562fc99933/header.jpg?t=1792768305",
+    "coop": false
+  },
+  {
+    "appId": 5452830,
+    "name": "Fallen City Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Free demo of an isometric zombie shooter: fight through hordes of the dead, upgrade your guns and burn the crimson out of a blacked-out town. The first 5 chapters of each of the three stories, plus Survival and Night Shift.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452830/d4f838df1282391f3c269b0c40804ee7c2a1e60d/header.jpg?t=1792767535",
+    "coop": false
+  },
+  {
+    "appId": 5453200,
+    "name": "Gloop: Liquid Physics Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453200/278d34cb8c44df158f1b3689297359fdf35178ba/header.jpg?t=1792766723",
+    "coop": false
+  },
+  {
+    "appId": 4890330,
+    "name": "The Wandering Her Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890330/a964ee61bc1283807c95925fce74f6927ca759ce/header.jpg?t=1792766525",
+    "coop": false
+  },
+  {
+    "appId": 5447110,
+    "name": "The Good Stuff: Story of a True Hero - Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A short game demo for The Good Stuff.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447110/15afa99e80b3ec800c671e951cae47d60876c351/header.jpg?t=1792766344",
     "coop": false
   }
 ];
