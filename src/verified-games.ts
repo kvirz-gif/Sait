@@ -58292,7 +58292,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206240/3744b792834642668a578644d90a988efe3e2f10/header.jpg?t=1794717105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206240/3744b792834642668a578644d90a988efe3e2f10/header.jpg?t=1796415974"
   },
   {
     "appId": 5339120,
@@ -168932,15 +168932,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800350/25a71c8a11c54e398e0c67a9e55842bfaecc1981/header.jpg?t=1781141548"
   },
   {
-    "appId": 4752230,
-    "name": "Asymptote Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752230/99b92c78880a290cdca7175da60f27124d2e4c4e/header.jpg?t=1781135586"
-  },
-  {
     "appId": 4756530,
     "name": "Nia and The Abyss Demo",
     "kind": "demo",
@@ -169182,15 +169173,6 @@ export const verifiedGames: Game[] = [
     "description": "Fold a net of a dice into a cube. This is the only video game in existence that relies on your 3D Spatial Reasoning skill.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700890/954e0fc90b70f3b20940fd36e6a9112bd6b3f7bd/header.jpg?t=1781189820"
-  },
-  {
-    "appId": 4750750,
-    "name": "Chreynard Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Rewind time and control clones to solve intricate puzzles in this innovative 2D action-puzzler. Use your wits and skills to conquer all 30 stages of charming, nostalgic pixel art.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750750/69c922ea5b54dd3ba03f4f09b347adae9b4c046d/header.jpg?t=1781096165"
   },
   {
     "appId": 4782510,
@@ -184066,8 +184048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A single player pixel 2D action platformer where you need to find your way through lethal castle dungeons and obtain their mythical gems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179570/header.jpg?t=1767811891"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179570/header.jpg?t=1767811891",
+    "coop": false
   },
   {
     "appId": 1821800,
@@ -190024,8 +190006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get your character, choose your skills, and be the next champion of the Chrono's Arena! A fresh air to the action multiplayer games. Three unique game modes, and dozens of combinations, one match will never be like another!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179110/header.jpg?t=1625767309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179110/header.jpg?t=1625767309",
+    "coop": true
   },
   {
     "appId": 1600970,
@@ -204639,8 +204621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "文字冒险 英格兰贵族洛各斯·因瑟恩再也忍受不了疾病的折磨，正当他决定自主了断生命时，遇到了一名黑发红瞳的旅人······吸血鬼安克里蒂·沃该依然在寻觅她想要的，在坎维岛上，她见到了一丝可能性······塔莉亚特·阿道尔追寻着她的仇人，一则消息传来······来自东方的杀手欧瑞特见证着。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180360/header.jpg?t=1764242114"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180360/header.jpg?t=1764242114",
+    "coop": false
   },
   {
     "appId": 1207380,
@@ -204855,8 +204837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A storm washed you upon the shore of a mysterious island with a horrific past. A terrifying first-person atmospheric horror game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180030/header.jpg?t=1705671046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180030/header.jpg?t=1705671046",
+    "coop": false
   },
   {
     "appId": 1216080,
@@ -206222,8 +206204,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "For car shows, trade shows and car people. A basic auto repair garage where you can run vehicle lifts up and down, look at animated transparent engines, install transmissions, and interact with mechanic tools and automotive parts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179400/header.jpg?t=1581872462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179400/header.jpg?t=1581872462",
+    "coop": false
   },
   {
     "appId": 904700,
@@ -206303,8 +206285,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short wordless adaptation of a Civil War story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180020/header.jpg?t=1573199931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180020/header.jpg?t=1573199931",
+    "coop": false
   },
   {
     "appId": 1182040,
@@ -206438,8 +206420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play the notes and chords along the music trail.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179750/header.jpg?t=1779095694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179750/header.jpg?t=1779095694",
+    "coop": false
   },
   {
     "appId": 1114030,
@@ -209742,6 +209724,96 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386550/5598d729e5d7e299460fd060a9a450fd61e4f162/header.jpg?t=1794524116",
+    "coop": false
+  },
+  {
+    "appId": 4539010,
+    "name": "TRAUMATA Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "TRAUMATA Demo - just a Clicker, no more! Click, click &amp; click! ...and one more click! ...Or is it? The full game drops the casual facade and hits you with pure, unadulterated action on steroids!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1792428641",
+    "coop": false
+  },
+  {
+    "appId": 5387570,
+    "name": "Cozy Sticker Home Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Decorate your dream home with over 500 adorable stickers! 🏡✨ Peel, place, and mix cute designs to create the coziest rooms filled with pillows, plants, pastries, and pure joy 💕🌿🧁✨",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387570/a2e51a965c3a376406e1b99a30f8af7904eb5690/header.jpg?t=1792428622",
+    "coop": false
+  },
+  {
+    "appId": 5402020,
+    "name": "Little Stitches Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402020/845b7523567e9945aeb547b1dbf93386a32c6369/header.jpg?t=1792428618",
+    "coop": false
+  },
+  {
+    "appId": 5339230,
+    "name": "Rejoin Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339230/403708f797fe69a37b76c233a71381fabf1b1899/header.jpg?t=1792428611",
+    "coop": false
+  },
+  {
+    "appId": 5266550,
+    "name": "Pumpkin Is Yummy!? Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266550/45e338f01c1d6f49dbd090a9f16bd014f8f997f6/header.jpg?t=1792428590",
+    "coop": false
+  },
+  {
+    "appId": 5375550,
+    "name": "Hostile Boards Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375550/af714dbf8321a45e92b20c114ed735fc003371cd/header.jpg?t=1795611148",
+    "coop": false
+  },
+  {
+    "appId": 5328830,
+    "name": "Arborrosa Insidia Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Intro of game, that will give you to dive into atmosphere and get acquainted with the plot. Enjoy ;)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328830/194c9d367920b3851dfa9b73f6de89290fa13957/header.jpg?t=1793412740",
+    "coop": false
+  },
+  {
+    "appId": 5062930,
+    "name": "命运星轨 Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Fate Startrail is a single-player roguelite strategy RPG demo. Launch your character through a field of dice, plan ricochets, roll results, and trigger familiar attacks, healing, and control effects.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062930/61c277d7edd781254155cfcdf9c80d390b87f3ac/header.jpg?t=1792428539",
+    "coop": false
+  },
+  {
+    "appId": 5241900,
+    "name": "The Last Match Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241900/fe48e07d40f3ed2609f91321f3ea23ae0f81bb15/header.jpg?t=1792428796",
+    "coop": false
+  },
+  {
+    "appId": 5314750,
+    "name": "LUCID Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "LUCID is a nerve-shredding psychological horror game set in liminal spaces. Step into a warped nightmare you cannot wake from. Every time the lights go out, reality shifts into endless corridors while something stalks your every breath. Will you find a way out, or be swallowed by the dark forever?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314750/f775bd5f1393d25d2a9cef509de370386a5ee453/header.jpg?t=1793205082",
     "coop": false
   }
 ];
