@@ -256,3 +256,8 @@ footer{border-color:#34443c}
 .ai-prompt input:focus{border-color:#e5c978;box-shadow:0 0 0 3px #e5c97818}
 .ai-prompt input::placeholder{color:#82958f}
 .ai-game-grid{max-height:980px;overflow:auto;padding:2px 4px 8px 0}
+
+.load-more-wrap{display:flex;justify-content:center;margin:28px 0 8px}
+.load-more{cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 38px;border:1px solid #d6b765;border-radius:999px;background:rgba(214,183,101,.1);color:#f2c96d;font:inherit;font-weight:700;letter-spacing:.12em}
+.load-more small{font-weight:400;letter-spacing:.04em;opacity:.75}
+.load-more:hover{background:rgba(214,183,101,.2)}

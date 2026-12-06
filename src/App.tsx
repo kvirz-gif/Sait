@@ -1,7 +1,6 @@
 // Freeplay Radar application entry component.
 import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from "react";
 import type { Game } from "./games";
-import { verifiedGames } from "./verified-games";
 import {
   getSteamDetails,
   getSteamReviews,
@@ -13,6 +12,11 @@ import {
 } from "./steam";
 
 type Filter = "all" | "free" | "demo" | "coop";
+
+// Сколько карточек показывать за один раз (остальные открываются кнопкой «Показать ещё»).
+const PAGE_SIZE = 60;
+// Как часто проверять, не обновился ли каталог (запрос лёгкий: если файл не менялся, он не скачивается заново).
+const CATALOG_CHECK_MS = 10 * 60 * 1000;
 
 type UserReview = { id: string; target: string; name: string; rating: number; text: string; date: string };
 const REVIEWS_KEY = "freeplay-radar-user-reviews-v1";
@@ -63,6 +67,9 @@ export default function App() {
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
   const [genreFilter, setGenreFilter] = useState("Все жанры");
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [loadError, setLoadError] = useState(false);
+  const catalogEtag = useRef<string | null>(null);
   const [vipOpen, setVipOpen] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [details, setDetails] = useState<SteamDetails | null>(null);
@@ -156,28 +163,30 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
-    const initialIds = new Set(verifiedGames.map(game => game.appId));
-    const initialGames = verifiedGames.slice(0, 15000);
-    const initialGameIds = new Set(initialGames.map(game => game.appId));
-    setGames([...initialGames, ...vipCandidates.filter(game => !initialGameIds.has(game.appId)).slice(0, Math.max(0, 15000 - initialGames.length))]);
+    const withVip = (list: Game[]) => {
+      const ids = new Set(list.map(game => game.appId));
+      return [...list, ...vipCandidates.filter(game => !ids.has(game.appId))];
+    };
     const loadLatestCatalogue = async () => {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}catalog.json?ts=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) return;
+        // "no-cache" = браузер спрашивает сервер, не изменился ли файл. Если нет — повторно ничего не качается.
+        const response = await fetch(`${import.meta.env.BASE_URL}catalog.json`, { cache: "no-cache" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const tag = response.headers.get("etag") || response.headers.get("last-modified");
+        if (tag && tag === catalogEtag.current) return; // каталог не менялся
         const latest = await response.json() as Game[];
         if (!active || !Array.isArray(latest)) return;
         const valid = latest.filter(game => Number.isInteger(game.appId) && game.appId > 0 && (game.kind === "demo" || game.kind === "free"));
-        setGames(() => {
-          const limited = valid.slice(0, 15000);
-          const ids = new Set(limited.map(game => game.appId));
-          const extras = vipCandidates.filter(game => !ids.has(game.appId)).slice(0, Math.max(0, 15000 - limited.length));
-          return [...limited, ...extras];
-        });
-      } catch { /* keep the last verified catalogue when refresh is unavailable */ }
-      finally { if (active) setLoading(false); }
+        catalogEtag.current = tag;
+        setGames(withVip(valid));
+        setLoadError(false);
+      } catch {
+        // Если каталог уже загружен — оставляем его; если нет — показываем сообщение об ошибке.
+        if (active) setLoadError(true);
+      } finally { if (active) setLoading(false); }
     };
     void loadLatestCatalogue();
-    const refreshTimer = window.setInterval(() => { void loadLatestCatalogue(); }, 30_000);
+    const refreshTimer = window.setInterval(() => { void loadLatestCatalogue(); }, CATALOG_CHECK_MS);
     return () => { active = false; window.clearInterval(refreshTimer); };
   }, []);
 
@@ -223,6 +232,8 @@ export default function App() {
     if (musicTimerRef.current !== null) window.clearInterval(musicTimerRef.current);
     if (audioRef.current && audioRef.current.state !== "closed") void audioRef.current.close();
   }, []);
+
+  useEffect(() => { setVisibleCount(PAGE_SIZE); }, [search, filter, genreFilter]);
 
   const visibleGames = useMemo(() => games.filter(game => {
     const query = search.trim().toLocaleLowerCase("ru");
@@ -313,14 +324,15 @@ export default function App() {
             <div className="toolbar">
               <label className="searchbox"><span>⌕</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Найти игру или жанр…" /></label>
             </div>
-            {loading ? <div className="empty-state">Проверяем игры в Steam…</div> : visibleGames.length ? (
+            {loading ? <div className="empty-state">Загружаем каталог…</div> : visibleGames.length ? (
               <div className="game-grid">
-                {visibleGames.map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
+                {visibleGames.slice(0, visibleCount).map((game, index) => <button className="game-card" key={game.appId} onClick={() => setSelected(game.appId)}>
                   <div className="game-image-wrap"><GameCover game={game} className="catalog-cover" /><span className="game-number">{String(index + 1).padStart(2, "0")}</span><span className="game-open">↗</span></div>
                   <div className="game-info"><div className="game-kind"><strong>{game.coop ? "КООП" : game.kind === "demo" ? "ДЕМО" : game.kind === "free" ? "БЕСПЛАТНАЯ ИГРА" : "ИГРА"}</strong>{game.coop ? <em>{game.kind === "demo" ? "ДЕМО" : "БЕСПЛАТНАЯ"}</em> : null}<span>STEAM</span></div><h3>{game.name}</h3><p className="game-subgenres">{game.genre}</p></div>
                 </button>)}
               </div>
-            ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : "Steam временно не подтвердил игры. Обнови страницу позже."}</div>}
+            ) : <div className="empty-state">{games.length ? "Ничего не найдено. Измени запрос или фильтр." : loadError ? "Не удалось загрузить каталог. Проверь интернет и обнови страницу." : "Каталог пуст. Обнови страницу позже."}</div>}
+            {!loading && visibleGames.length > visibleCount ? <div className="load-more-wrap"><button className="load-more" type="button" onClick={() => setVisibleCount(count => count + PAGE_SIZE)}>ПОКАЗАТЬ ЕЩЁ<small>показано {Math.min(visibleCount, visibleGames.length).toLocaleString("ru-RU")} из {visibleGames.length.toLocaleString("ru-RU")}</small></button></div> : null}
           </section>
         </>
       )}
