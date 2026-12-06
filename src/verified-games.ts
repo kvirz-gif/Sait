@@ -52109,7 +52109,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396990/2d60ac9d311331d1115f6b7ca70b27f2592c5260/header.jpg?t=1796253096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396990/2d60ac9d311331d1115f6b7ca70b27f2592c5260/header.jpg?t=1796412441"
   },
   {
     "appId": 4678010,
@@ -52361,7 +52361,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326050/b539823c6486d05f9670743d8077e4e219008449/header.jpg?t=1791978109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326050/3ca73ea4f946c7b85c48b8c82d36027cd661ed4a/header.jpg?t=1796473945"
   },
   {
     "appId": 5369040,
@@ -88272,15 +88272,6 @@ export const verifiedGames: Game[] = [
     "description": "Try MaMills free for Steam Next Fest: a cozy 3D four-in-a-row where gravity stacks your cylinders on a 4×4 grid of sticks. Play the Machine on 3 levels, 10 matches each, then face one Grandmaster match on Expert. Hotseat, Beginner Puzzles, the tutorial and our first theme, Halloween, are in.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296770/54cafc3b42bc5817603aeedf45f87f6a2591f0b0/header.jpg?t=1792958477"
-  },
-  {
-    "appId": 4729690,
-    "name": "Referee Life Simulator 2026 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play the opening weeks of a referee career for free! Create your official, take charge in the English and German second tiers, show cards, review goals with VAR and face the pressure and headlines that follow every call.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729690/8c4ae752343eb2235e405042944760035bb72856/header.jpg?t=1792367201"
   },
   {
     "appId": 5276720,
@@ -161687,15 +161678,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4623780/b97ed19a2b3b1675dd3616d0a8236fb61c1d81e6/header.jpg?t=1781537868"
   },
   {
-    "appId": 4730020,
-    "name": "Changeable Guardian ESTIQUE Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A spectacular, satisfying, and super-watchable defense battle! The ultimate 8-bit shoot 'em ups born in the 21st century, &quot;&quot;Changeable Guardian ESTIQUE&quot;&quot;, is now on Steam!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730020/4e60e6be6d231fdd61057488a845a542e739cf5a/header.jpg?t=1785392751"
-  },
-  {
     "appId": 4803220,
     "name": "Last Drone War Demo",
     "kind": "demo",
@@ -174850,8 +174832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Blackout Rugby is a modern, multiplayer, social, world-class Rugby Manager Game! Take control of a novice club and sidestep and fend your way to glory. Take on people all around the world as you strategise, conquer the league, battle your way up the ladder, and build up your club infrastructure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157960/header.jpg?t=1738186195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157960/header.jpg?t=1738186195",
+    "coop": false
   },
   {
     "appId": 2066920,
@@ -205575,8 +205557,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zombie Season is an Open World FPS, made for Oculus Rift. Walk, drive or fly around Pine City, find some weapons and try to stay alive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157120/header.jpg?t=1586937365"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157120/header.jpg?t=1586937365",
+    "coop": false
   },
   {
     "appId": 1086630,
@@ -205692,8 +205674,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "VITAL is a first person puzzle platformer taking place in a dream world. You have no idea where you are or how you got there. The only thing that is certain is that someone or something doesn't want you to wake up. Explore the mind of a fragile individual and solve physics-based puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155620/header.jpg?t=1750160453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155620/header.jpg?t=1750160453",
+    "coop": false
   },
   {
     "appId": 1177480,
@@ -205997,8 +205979,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enjoy the endless fun in endless dungeons! Uncover the truth about the destruction of the Guild and rebuild it from the ashes. Embark on epic, hand-crafted adventures as well as the random ones! Gather the best gear and defeat the toughest monsters and become the Hero of Avranche!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1156550/header.jpg?t=1678800259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1156550/header.jpg?t=1678800259",
+    "coop": true
   },
   {
     "appId": 811470,
@@ -206294,8 +206276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Have you ever wondered what it would be like to exist merely for the purpose of entertaining someone else? Have you wondered whether, since a purpose was programmed into you, you should pursue it, even if it seems wrong? Talk to the ladies of Eidolon University to learn their thoughts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157090/header.jpg?t=1574732995"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157090/header.jpg?t=1574732995",
+    "coop": false
   },
   {
     "appId": 523750,
@@ -206753,8 +206735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discover you inner Santa Claus in this Virtual Holiday Experience! Take a ride across the world and then through Mistletoe County, leading up to the Smiths house. It's up to you to decide if they have been naughty or nice this year. Choose the right gifts and cause some mayhem before you leave!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155810/header.jpg?t=1706516435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155810/header.jpg?t=1706516435",
+    "coop": false
   },
   {
     "appId": 987240,
@@ -206870,8 +206852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Last Shark Standing is a couch-play party game where you use your superior fishing skills to throw your friends out of the arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157300/header.jpg?t=1694112394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157300/header.jpg?t=1694112394",
+    "coop": true
   },
   {
     "appId": 1124850,
@@ -207167,8 +207149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Explore the Solar System! Stand next to the Sun and gain perspective for the true vastness of space beyond our home planet. You're in control of this virtual orrery. Fast-forward and rewind time itself as you highlight planetary orbits and discover a bit more about your nearest celestial neighbors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1156290/header.jpg?t=1589141541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1156290/header.jpg?t=1589141541",
+    "coop": false
   },
   {
     "appId": 1140900,
@@ -207347,8 +207329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kid friendly action game - to bring Christmas presents to Santa. For a low poly 3D shooter it has a unique gameplay. You have to hug key elves and deal with mischief ones to pass through levels. 1001 Hugs has a new game story, more levels, achievements, leaderboard, and character customization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157020/header.jpg?t=1668081633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157020/header.jpg?t=1668081633",
+    "coop": false
   },
   {
     "appId": 1151880,
@@ -207374,8 +207356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a ridiculous 4 minute musical journey through a world of pure muscle, intense strength, and stupid greatness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157920/header.jpg?t=1574107745"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157920/header.jpg?t=1574107745",
+    "coop": false
   },
   {
     "appId": 1098190,
