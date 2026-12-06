@@ -50534,7 +50534,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choose your unique spirit and descend into an endless procedural dungeon solo or with friends. Loot items, explore, and battle through hordes of enemies before they evolve and destroy you. Try the demo!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/d2e743da3ec1522fd187d0950c8604dd8f348c12/header.jpg?t=1796328323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/d2e743da3ec1522fd187d0950c8604dd8f348c12/header.jpg?t=1796510627"
   },
   {
     "appId": 5384730,
@@ -50750,7 +50750,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A turn-based roguelike deckbuilder where your deck is your health: every hit destroys cards. Descend through the Archive while it erases the floors behind you, gather cards worth keeping, and reach a Point of Return before your last card is gone.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286170/940a85680c074178f0a2590e1a044aa59f454e33/header.jpg?t=1792485102"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286170/940a85680c074178f0a2590e1a044aa59f454e33/header.jpg?t=1796380201"
   },
   {
     "appId": 5405580,
@@ -109406,15 +109406,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095050/b7852a48b2e59b050cab6b6a16a81624da72d60a/header.jpg?t=1789113752"
   },
   {
-    "appId": 4724990,
-    "name": "Heaven Miner Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Find outfits, fall in love with angels, and build a harem! Start a relaxing journey in Heaven Miner and build a unique harem.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724990/9f614dcb6e8decb5193a2c17755d302343d94478/header.jpg?t=1793024928"
-  },
-  {
     "appId": 5069300,
     "name": "Aviator Beta Demo",
     "kind": "demo",
@@ -126540,15 +126531,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084560/ed33f70023ef304af82a5637453a731ce58d2eee/header.jpg?t=1787157309"
-  },
-  {
-    "appId": 4724070,
-    "name": "Primordio Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724070/97d07c650265eef334361962e26d7df19c656423/header.jpg?t=1787157269"
   },
   {
     "appId": 5037380,
@@ -175547,15 +175529,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3382470/c7d7d5d0a036793753491ebf2824693be2f811d3/header.jpg?t=1780652574"
   },
   {
-    "appId": 4721120,
-    "name": "BOT.vinnik Chess: USSR vs the World Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4721120/dc2d44c986c9ba055bd3c01fe16acfb65414fd74/header.jpg?t=1794683159"
-  },
-  {
     "appId": 4798550,
     "name": "Carpet Cleaning Simulator Demo",
     "kind": "demo",
@@ -176967,15 +176940,6 @@ export const verifiedGames: Game[] = [
     "description": "Vous venez d'hériter d'une maison sur une petite île agricole. Cultivez, récoltez et sympathisez avec ses habitants… Mais ce qui s’annonçait comme une nouvelle vie paisible va rapidement tourner à l'enquête.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625840/5f19d8d2f9be8b16536e733602d1e9d4aa3a04de/header.jpg?t=1781080642"
-  },
-  {
-    "appId": 4725120,
-    "name": "KOOO TO JUMP! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A free taste of the ultimate voice-controlled precision platformer! Survive the first 19 camera zones of a brutal, foddian-style map. Test your vocal cords (or controller skills) in this hardcore rage game demo. Practice Mode included!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725120/aeb9ac726afec7788b6508d7cbfb6efc4f10b280/header.jpg?t=1780518042"
   },
   {
     "appId": 4780130,
@@ -179575,8 +179539,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A dark and atmospheric third person RPG with turn-based combat, puzzles, and a focus on exploration. Acquire party members and make choices that shape the world around you. Discover secrets lurking behind every corner!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152690/header.jpg?t=1652130821"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152690/header.jpg?t=1652130821",
+    "coop": false
   },
   {
     "appId": 1906070,
@@ -204145,8 +204109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PixelForces.io is a challenging 3D shooting online game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152620/header.jpg?t=1685800182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152620/header.jpg?t=1685800182",
+    "coop": true
   },
   {
     "appId": 763680,
@@ -205089,8 +205053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Color Defense is an idle/clicker game with a tower defense theme. You can choose between different towers and upgrades to survive as long as you can.....",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151920/header.jpg?t=1602535945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151920/header.jpg?t=1602535945",
+    "coop": false
   },
   {
     "appId": 1219020,
@@ -206060,8 +206024,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Do you like sappy holiday movies? Well, now you're in one. Save the day with your band of holiday elves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152210/header.jpg?t=1795858287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152210/header.jpg?t=1795858287",
+    "coop": false
   },
   {
     "appId": 1144850,
@@ -206978,8 +206942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Netsoccer 2 is a multiplayer online soccer game and it's free to play. Each gamer controls a player, not a team as is common in most soccer games. You can join different teams and have matches against other teams or you can just have a practice match online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151320/header.jpg?t=1769816711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151320/header.jpg?t=1769816711",
+    "coop": true
   },
   {
     "appId": 1150140,
@@ -206996,8 +206960,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game takes place today, in the multifaceted universe of SCP. The main character is Galen, a simple scientist in Site 13. Recently, Galen graduated from the Faculty of Psychology and was recruited to work with SCP objects. But is everything so simple here?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151720/header.jpg?t=1572371977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151720/header.jpg?t=1572371977",
+    "coop": false
   },
   {
     "appId": 1169490,
@@ -207104,8 +207068,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You are a robot named Ed with the ability to dream. Use your abilities to platform through levels and dream your way around obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151570/header.jpg?t=1571657902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151570/header.jpg?t=1571657902",
+    "coop": false
   },
   {
     "appId": 1158390,
@@ -207185,8 +207149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "当前游戏无法正常游玩，正在和steam以及Bluestacks蓝叠的工作人员确认后续该如何操作，详情请见游戏公告。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151610/header.jpg?t=1740477184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151610/header.jpg?t=1740477184",
+    "coop": false
   },
   {
     "appId": 1019400,
@@ -207230,8 +207194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "&quot;Obligation&quot; is a decryption game made by RPGMaker. The player learns what happened to the character by switching the character personality. Different personalities have different ideas and operations on the same item.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151460/header.jpg?t=1570431947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151460/header.jpg?t=1570431947",
+    "coop": false
   },
   {
     "appId": 1161160,
@@ -207437,8 +207401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Those Chosen By God Is a story driven, text heavy rpg that's more story than gameplay. It follows the life of Aden. (Pronounced in game as /ah, den/ ) Born into an appalling void known as the world. Aden must fight both mentally and physically If he wishes to survive the cruelty thrown at him.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151880/header.jpg?t=1575483609"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151880/header.jpg?t=1575483609",
+    "coop": false
   },
   {
     "appId": 376620,
@@ -209517,6 +209481,96 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A short game demo for The Good Stuff.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447110/15afa99e80b3ec800c671e951cae47d60876c351/header.jpg?t=1792766344",
+    "coop": false
+  },
+  {
+    "appId": 4348290,
+    "name": "NULL: INITIATIVE",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Shoot and slash your way through Enemies and Levels while upgrading, in Endless Mode and the Campaign in this fast-paced Hack 'n' Slash. You can even face these challenging levels while playing up to 64 players online!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348290/23be28995c23c2f0b021874b0f597c662af1b0a0/header.jpg?t=1792779612",
+    "coop": true
+  },
+  {
+    "appId": 4428660,
+    "name": "Comet Busters",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Comet Busters is a game similar to asteroids with it's own flare and uniqueness. You pilot the Destiny, an ancient warship converted to a mining vessel. It has advanced weaponry such as bombs, missiles, laser bullets, and spread fire bullets. You will face enemies and unique bosses.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428660/a21c8920334866de474843835c287458db03a8b6/header.jpg?t=1773855992",
+    "coop": false
+  },
+  {
+    "appId": 4453290,
+    "name": "Idle Hacking: An Inaction RPG",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A persistent idle MMORPG, with a text-based hacking theme. Enjoy the &quot;Inaction RPG&quot; design philosophy by crafting equpiment using ARPG influenced prefix/suffix systems, build or join player managed syndicates, trade on the marketplace, and compete in community events.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453290/1476024ca328cdba12fd44deb27586a4ec702438/header.jpg?t=1789082205",
+    "coop": true
+  },
+  {
+    "appId": 3046300,
+    "name": "The Moon Looks Beautiful Tonight: Definitive Edition",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Two girls must travel to the Moon's core after it has been thrown out of orbit. A PC98 inspired visual novel about fear of the unknown and people in love.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046300/header.jpg?t=1785266216",
+    "coop": false
+  },
+  {
+    "appId": 4123490,
+    "name": "Akkor",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "A two-player turn-based strategy game where you place planets on orbits, rotate and move your galaxy, and win by making one of your planets collide with the opponent's star.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4123490/f024e5e75aa94240bd3c7ce56692dbd8dc2be682/header.jpg?t=1773850155",
+    "coop": true
+  },
+  {
+    "appId": 3989900,
+    "name": "Cloudwalkers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A free short shooter-platformer in the clouds!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989900/753940090eb74d36ef44bc2e434462010d678bf1/header.jpg?t=1773846009",
+    "coop": false
+  },
+  {
+    "appId": 4265230,
+    "name": "Immortal Clan: Grandmastery",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Immortal Clan: Grandmastery is an Eastern fantasy xianxia sim-management game. As founding master, build a sect from scratch. Recruit disciples with unique quirks and personalities. Assign daily tasks, guide cultivation, and lead them from mortal to ascension.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4265230/a9018f768d13d59c04cdde198e69498df468eddf/header.jpg?t=1784097921",
+    "coop": true
+  },
+  {
+    "appId": 4481630,
+    "name": "Gunja Tteokbokki",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Orders pouring in, broth bubbling over, and the daily pressure of balancing the books! Manage your ingredients, cook tteokbokki to perfection, and run your very own shop in this culinary tycoon simulation game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4481630/884e2df633855cfa12ae724822d9d83b537e82d7/header.jpg?t=1773825617",
+    "coop": false
+  },
+  {
+    "appId": 4221740,
+    "name": "トー京Xtrip",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "架空の都市「トー京」を舞台に、“界隈”と呼ばれる若者たちと出会い共に過ごすなかで不可解な出来事に巻き込まれていく、ストーリー重視のSF青春アドベンチャーゲーム",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221740/d97865a2d8ff7acbe786b6082be167f9e800d286/header.jpg?t=1773926917",
+    "coop": false
+  },
+  {
+    "appId": 4466900,
+    "name": "Overwords: Infinity",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The sequel to the minimalist word game Overwords, now with an infinite mode. Stack words on the board, let overlapping letters fuse into new ones, and chase your high score for as long as you can.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466900/d9b0597ff72618fcf8c4a120785df8d1b2532099/header.jpg?t=1793165096",
     "coop": false
   }
 ];
