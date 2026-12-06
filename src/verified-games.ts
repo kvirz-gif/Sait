@@ -69881,7 +69881,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "GLITCHVERSE is a knowledge-lock Metroidvania puzzle game. You will explore this unknown and perilous world, acquire a variety of wondrous abilities, discover unexpected ways to use them, and ultimately unravel the secrets of this world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227280/c734441033d6baf33a8b8e81d870c3502e2dc30a/header.jpg?t=1791505611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227280/c734441033d6baf33a8b8e81d870c3502e2dc30a/header.jpg?t=1796377643"
   },
   {
     "appId": 5230650,
@@ -87011,15 +87011,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007800/285cebe46b34095e1660db4306a8899e4e6f02c1/header.jpg?t=1792416946"
   },
   {
-    "appId": 4908240,
-    "name": "Market Panic Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Market Panic Demo is a free slice of a finance roguelite where you queue trades, manage clients, inspect rivals, and survive escalating market crises in a faster 3-year run. Build the portfolio before panic breaks it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908240/22f00f3a3d8bec40000210fef9355ad4e223073d/header.jpg?t=1789806870"
-  },
-  {
     "appId": 5014860,
     "name": "Dungeon Monster Master Demo",
     "kind": "demo",
@@ -91257,15 +91248,6 @@ export const verifiedGames: Game[] = [
     "description": "Unleash your boundless imagination to freely build a deck that's uniquely yours, then play cards to fend off wave after wave of monsters! What's more, the unique Relic System lets you equip your cards with all sorts of powerful relics, forging a fantastic playstyle that's entirely your own.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886730/1686e5ba83dfa9ee5526dbdad9a8d97210b49470/header.jpg?t=1785665356"
-  },
-  {
-    "appId": 4909550,
-    "name": "Huiyu AI 3D Video Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Huiyu AI 3D Video is a realtime AI 3D depth video viewer that generates depth maps during playback and renders ordinary videos as depth-driven 3D scenes, with TensorRT acceleration, local depth caching, realtime parameter tuning, fullscreen viewing, and WebXR VR support.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909550/58d4a173ce9fe946b3dbab1db67ccabb37cc3aa0/header.jpg?t=1785646519"
   },
   {
     "appId": 4875980,
@@ -96783,15 +96765,6 @@ export const verifiedGames: Game[] = [
     "description": "1990. End of an era. Glam metal is on the ropes and one band is thrashing the local music scene. Fight for freedom from the mediocrity of your high school life, turning foes into fans while making lyrical choices during battle to create your own rock anthems. Turn-based tactics turned up to eleven!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831790/cce8b33323fc3291cb3370c5120d284231a19927/header.jpg?t=1795096029"
-  },
-  {
-    "appId": 4908490,
-    "name": "CRUSHCHOP DEMO",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "From a hidden bastard son to the Lord of Sunlit City! Rebuild a burned realm through gambling in an arena of clashing warriors. You will gamble, rally soldiers, build castles, mine resources, raid giants, and do it all in CRUSHCHOP!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908490/0689be25f235e9f32fd4580560b9a416331e3158/header.jpg?t=1786379600"
   },
   {
     "appId": 4855470,
@@ -124114,8 +124087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Blockchain card game on the Enjin platform. Do you have what it takes?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329240/header.jpg?t=1614633315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329240/header.jpg?t=1614633315",
+    "coop": true
   },
   {
     "appId": 1379270,
@@ -124609,8 +124582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "FREE TO PLAY: Kidnapped from your everyday life, you find yourself in a large theme park that feels more like an escape room. Solve puzzles, explore 12 themed islands, find resources, use your wits to escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325270/header.jpg?t=1696277925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325270/header.jpg?t=1696277925",
+    "coop": false
   },
   {
     "appId": 1439440,
@@ -124744,8 +124717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A single-/multiplayer 3D-Platform &quot;racer&quot;. Navigate skillfully through obstacle courses in a &quot;just-one-additional-round&quot;-manner to challange you friend's high-scores.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328490/header.jpg?t=1612777423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328490/header.jpg?t=1612777423",
+    "coop": true
   },
   {
     "appId": 1485370,
@@ -127201,8 +127174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "What if you are on an elephant toy battling around in your child-hood toy room? Operate your favorite toy tank mechanically but easily to explore through the cartoon-styled world. Search for the targets, and Ready, Aim, Fire!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1330290/header.jpg?t=1600140349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1330290/header.jpg?t=1600140349",
+    "coop": true
   },
   {
     "appId": 1368970,
@@ -127381,8 +127354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "As graduation looms, true feelings begin to surface. Will Grace find the courage to overcome her shyness and bare her heart to Sera, or will her handsome rival Akira get to her first? A free VN about being really gay for your best friend. Part of the NOISZ series, and prequel to NOISZ STΔRLIVHT.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329110/header.jpg?t=1633741971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329110/header.jpg?t=1633741971",
+    "coop": false
   },
   {
     "appId": 1383670,
@@ -127525,8 +127498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is 3D RPG Game. You can level up by defeating monsters, or grow through specific equipment and skills. And you can also see hidden stories through interactive elements found in the middle of the game. Defeat the Demon King and become a world-saving hero.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326170/header.jpg?t=1598663856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326170/header.jpg?t=1598663856",
+    "coop": false
   },
   {
     "appId": 1332470,
@@ -128488,8 +128461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Fantastic Adventure of Monsieur Grape is a 2.5D platformer where you play as Monsieur Grape: A high brow, high class, grape who is trying to save his friend Peanut from an evil piece of bread!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1330080/header.jpg?t=1593792058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1330080/header.jpg?t=1593792058",
+    "coop": false
   },
   {
     "appId": 1342340,
@@ -128740,8 +128713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "How many Waves will you succeed ? Test your skills in this nervous Twin Stick Shooter ! More Game modes are about to came ! So stay tuned",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326220/header.jpg?t=1625122814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326220/header.jpg?t=1625122814",
+    "coop": true
   },
   {
     "appId": 979800,
@@ -128821,8 +128794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your orders are to surrender, but you prefer death to dishonor. As you take on the enemy, their general will devote more resources to the fight in hopes of crushing you. He will send helicopters, tanks, planes, artillery barrages, and eventually grab his shotgun and come after you himself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329800/header.jpg?t=1637006934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329800/header.jpg?t=1637006934",
+    "coop": false
   },
   {
     "appId": 408900,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A short parody visual novel about romance with a tsundere girl... Or not?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427870/470337ea28dafb738b63f6d9a1393b3d7cbd35cf/header.jpg?t=1779726859",
+    "coop": false
+  },
+  {
+    "appId": 5409530,
+    "name": "Bibliotheca Anima Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409530/d4f5d0a0012cf715c8b6d8b81cf40162fefb4f00/header.jpg?t=1792320604",
+    "coop": false
+  },
+  {
+    "appId": 2285810,
+    "name": "Recovery Syndicate Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285810/00251f5a67ec73ddd6399470b7951af31886478a/header.jpg?t=1796163044",
+    "coop": false
+  },
+  {
+    "appId": 5277440,
+    "name": "Morpheus Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277440/6095820d02e621c66d2507f3851492f744ccec62/header.jpg?t=1792592695",
     "coop": false
   }
 ];
