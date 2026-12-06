@@ -25307,15 +25307,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377340/46fde78cf4b8f956d933833d1bcc8006683c8c5d/header.jpg?t=1792431295"
   },
   {
-    "appId": 4891360,
-    "name": "APARTMENT 001 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You awaken inside an unknown facility and must explore its mysterious spaces in order to recover your lost memories. Gather clues, follow the records and procedures left behind by the Bureau, and overcome the threatening anomalies that stand in your way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891360/6f8444b2027a2c3bdb9e5f0371dcc42e6b295afd/header.jpg?t=1792435674"
-  },
-  {
     "appId": 5299580,
     "name": "REUNION Demo",
     "kind": "demo",
@@ -97388,15 +97379,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918970/ef98212b8b14571f0adfee47e6a0eef929d0482f/header.jpg?t=1792248930"
   },
   {
-    "appId": 4891310,
-    "name": "Froggy's Adventures Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the free opening chapter of Froggy's Adventures! Create your own frog and explore cozy Lilypad City — recover the stolen Golden Fly, brave the pitch-dark Mossy Caverns for the sunken crown, and drive back the Oozing to become a hero. About 20 minutes. Wishlist the full 5-chapter adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891310/9ed01445c76ed08d2c57fcfb1acb5b22df63465f/header.jpg?t=1783448296"
-  },
-  {
     "appId": 4772820,
     "name": "Problem Space Demo",
     "kind": "demo",
@@ -100248,15 +100230,6 @@ export const verifiedGames: Game[] = [
     "description": "Nagase Junichi's life takes an unexpected turn when his fiancée, Katagiri Yuuhi transfers to his school but what would be a happy reunion crumbles due to a misunderstanding. Will this be an end to Junichi's formally peaceful, school life?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871610/0be376554cc013f7338a6342415d4b6495d35b16/header.jpg?t=1783356859"
-  },
-  {
-    "appId": 4891750,
-    "name": "Dark Spawn: Infestation Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dark Spawn: Infestation is a horror adventure game set in a Victorian-era inspired research facility. The protagonist got abducted by evil scientists, and has to solve puzzles and avoid strange creatures to escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891750/62ee374ac3160a27e786b817bf140bba89c0afd7/header.jpg?t=1783016051"
   },
   {
     "appId": 4318220,
@@ -117562,8 +117535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turbo Shot combines a puzzle-filled top-down adventure with exciting gun-based combat that plays out in regular seasons of free-to-play single player and PvP content.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302460/header.jpg?t=1642087890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302460/header.jpg?t=1642087890",
+    "coop": true
   },
   {
     "appId": 1862840,
@@ -126895,8 +126868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nebula Within is a contemplative yet challenging twin-stick shooter about exploring your emotions and finding self-acceptance. Plunge into a colorful consciousness and reveal a mysterious diary alone or with up to 8 of your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302730/header.jpg?t=1759452600"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302730/header.jpg?t=1759452600",
+    "coop": true
   },
   {
     "appId": 1346700,
@@ -127498,8 +127471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You only wanted to make a visit to your sick colleague, but what you encounter is beyond your imagination. Discover the secrets of your colleague and find a way to escape the trap.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301720/header.jpg?t=1733062817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301720/header.jpg?t=1733062817",
+    "coop": true
   },
   {
     "appId": 1401610,
@@ -128164,8 +128137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Birds high up in the sky, waves rolling in on the shore, the wind blowing through palm trees and plants that grow on your private secluded island all contribute both visually and in sound to a surreal experience that practically makes you feel the ocean breeze.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301850/header.jpg?t=1601569026"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301850/header.jpg?t=1601569026",
+    "coop": false
   },
   {
     "appId": 955500,
@@ -128335,8 +128308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's a real time multiplayer with fast-paced battles. Dig, blast and become the sole owner of a dungeon full of treasures. Everything needed to win is buried in the mine. Dig up weapons and get rid of your opponents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1303160/header.jpg?t=1720479158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1303160/header.jpg?t=1720479158",
+    "coop": true
   },
   {
     "appId": 1314880,
@@ -128839,8 +128812,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Set in a 90's retro future, Inertial Drift offers a driving experience genuinely unlike anything you've played before – boasting twin stick drifting mechanics that need to be felt to be believed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302110/header.jpg?t=1792068572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302110/header.jpg?t=1792068572",
+    "coop": false
   },
   {
     "appId": 1344810,
@@ -129118,8 +129091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Is that your first job here at Mars Power Industries? Okay... Let's learn how to supply your tiny colony. Think of this like a puzzle. Sparkly crystals make power and your buildings need that sweet, sweet blue jazz. Black goo? Right, umm... Best to ign#-$!ore it. We do&amp;!@ ONE #%&amp; OF &amp;#@ US %!&amp;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300560/header.jpg?t=1763384390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300560/header.jpg?t=1763384390",
+    "coop": false
   },
   {
     "appId": 1296720,
@@ -129217,8 +129190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Racing neon cars from the former Eastern Bloc. Start at the Berlin Wall. The first routes and quick race mode will give you a taste of the Electro Ride competition. Neon lights, superfast, unique, classic, iconic cars. Get crazy about colorful streets!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301990/header.jpg?t=1744741035"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301990/header.jpg?t=1744741035",
+    "coop": true
   },
   {
     "appId": 1247460,
@@ -129775,8 +129748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Would you like to escape the crisis with your furry partner and escape from this &quot;mysterious dungeon&quot;, or explore and understand the secret behind this mysterious underground facility?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300360/header.jpg?t=1708673489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300360/header.jpg?t=1708673489",
+    "coop": false
   },
   {
     "appId": 1210250,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A high-velocity movement-shooter following CPL CHAI on his vengeful assault against the Zephari homeworld after their failed invasion of Earth.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4196200/d6718a5dd2f6af34f8652140741015a67344b150/header.jpg?t=1768020767",
+    "coop": false
+  },
+  {
+    "appId": 4853830,
+    "name": "Dark Spawn: Infestation",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Dark Spawn: Infestation is a horror adventure game set in a Victorian-era inspired research facility. The protagonist got abducted by evil scientists, and has to solve puzzles and avoid strange creatures to escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853830/62ee374ac3160a27e786b817bf140bba89c0afd7/header.jpg?t=1793376069",
+    "coop": false
+  },
+  {
+    "appId": 5343750,
+    "name": "Unclaimed Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343750/070217bac4d50e050c0ce6b95be7644fd1e66ca4/header.jpg?t=1793375614",
+    "coop": false
+  },
+  {
+    "appId": 5278880,
+    "name": "Plushy's Playground: Into the Slide Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278880/d3c2bbf59e8f15c4c4423514a62a70c22da4ae27/header.jpg?t=1792380485",
     "coop": false
   }
 ];
