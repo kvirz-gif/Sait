@@ -96083,15 +96083,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960160/7cc666b713cb3e9eca96a087576c0369e01bc597/header.jpg?t=1789016462"
   },
   {
-    "appId": 4899740,
-    "name": "Pawnie: Focus Pals Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899740/aa9d344e28c2f6ec04707e5ab5fd17cf19c61ca2/header.jpg?t=1792170020"
-  },
-  {
     "appId": 4916960,
     "name": "Exiled Ark Demo",
     "kind": "demo",
@@ -100122,15 +100113,6 @@ export const verifiedGames: Game[] = [
     "description": "You return to your hometown after a decade of escapism, and no one from your past recognizes you. But that doesn’t matter, because you're not here for them. You are here for her. Midgårdsormen, singer and artist, pervert and goddess. She will help you reach true divinity. You refuse to remain human.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840260/bcef4194bc4e33088e715018b1989b04b04d32a5/header.jpg?t=1790522880"
-  },
-  {
-    "appId": 4900470,
-    "name": "Cleanup Crew Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A space station has gone dark and its captive alien specimens are loose. Fight through procedurally generated rooms, solve each planet's terminal puzzle, and unlock new weapons as you clear three hostile worlds in this 2D roguelite.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900470/e3983c5c09bd42a27f4aac058fd8cb92126dd6d1/header.jpg?t=1783091706"
   },
   {
     "appId": 4826210,
@@ -124933,8 +124915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a turn-based strategy game. You need to command your various monsters and chiefs to fight against humans, grabbing territories and gold resources will allow you to summon more demons to win the battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307270/header.jpg?t=1652412015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307270/header.jpg?t=1652412015",
+    "coop": false
   },
   {
     "appId": 1513740,
@@ -128038,8 +128020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sue's Story is the &quot;free to play&quot; version of TerrorPhage, a classic sci-fi horror game in the spirit and tradition of a classic space alien thriller. Awakening on a cryo ship hurtling towards a star, you are thrust into a game of hide and seek to fix the ship, and dock at an orbital platform.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307200/header.jpg?t=1665513596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307200/header.jpg?t=1665513596",
+    "coop": false
   },
   {
     "appId": 1194480,
@@ -129226,8 +129208,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a 3D-action-shooter. You were sent to a foreign planet to free the kidnapped Earth people. Find all the rocket parts. Assemble the rocket. Free all captives and put them in the rocket. Start the countdown and try not to die during this time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307490/header.jpg?t=1590724513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307490/header.jpg?t=1590724513",
+    "coop": false
   },
   {
     "appId": 1055210,
@@ -129244,8 +129226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take your first step toward a great adventure. Play the introduction to the Wanderlust: Travel Stories anthology. See the many faces of Bangkok in a narrative game from the makers of The Witcher, co-created with real-life adventurers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306990/header.jpg?t=1724948865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306990/header.jpg?t=1724948865",
+    "coop": false
   },
   {
     "appId": 1219060,
@@ -129352,8 +129334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a bad short Tower Defense game made from scratch as a new game developer. This game does all the basic things you expect from a tower defense. We have 3 types of enemies and 3 types of tower to destroy them with. Strategic placement of the towers will make your victory certain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309870/header.jpg?t=1590406482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309870/header.jpg?t=1590406482",
+    "coop": false
   },
   {
     "appId": 677260,
@@ -129487,8 +129469,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a Sandbox + Moba Third-Person Game, Players 2 vs 2 compete with each other; Players can create flame towers , city walls and soldiers on the map and You can kill enemy merchants so that enemy players can't buy items.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306840/header.jpg?t=1601817885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306840/header.jpg?t=1601817885",
+    "coop": true
   },
   {
     "appId": 1312540,
@@ -129532,8 +129514,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After an unfortunate accident at Sorley Paper Mill, the facility was abandoned and left to rot. Multiple urban explorers venture into the facility, never to be heard from again. Police eventually walled off the mill in order to keep trespassers out... Or to keep something in...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308840/header.jpg?t=1739637762"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308840/header.jpg?t=1739637762",
+    "coop": false
   },
   {
     "appId": 1173330,
@@ -129577,8 +129559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Journey to the Centre of the cell takes users on a journey to the microscopic world. Explore the surface and interior of a cancer cell, exploring and learning about cellular anatomy and processes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308470/header.jpg?t=1622616849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308470/header.jpg?t=1622616849",
+    "coop": false
   },
   {
     "appId": 1232510,
@@ -129784,8 +129766,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become a military hacker and help your black ops team reach their goal in this noir cyberpunk tactical game. Scan, hack, overtake, control and manage high tech devices, vehicles and even enemy cyborgs with cutting-edge implants.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308870/header.jpg?t=1726298602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308870/header.jpg?t=1726298602",
+    "coop": false
   },
   {
     "appId": 1287100,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A hero rescues a princess without violence. Weapon: microphone",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808010/822551f6ea3e1ea3927f5386059686b63f7cbd28/header.jpg?t=1791544457",
+    "coop": false
+  },
+  {
+    "appId": 5406980,
+    "name": "Outpost Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406980/d86e2c6e77ac0606aff433e2e984966c72edb947/header.jpg?t=1792363211",
+    "coop": false
+  },
+  {
+    "appId": 5293900,
+    "name": "Fish Them All! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5293900/ff35d25e3535d772161a06844f081747a0802d0d/header.jpg?t=1792363011",
     "coop": false
   }
 ];
