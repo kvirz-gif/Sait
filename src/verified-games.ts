@@ -19816,8 +19816,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "50 Years Classic is a minimalist turn-based strategy game where you can choose from a variety of nations, each with its own unique feature. The game offers fast, engaging gameplay with high replayability. This is a free version of the game &quot;50 years&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3914980/86a1bf2f174a44c560a86f4e796829fe2a84f569/header.jpg?t=1783444354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3914980/86a1bf2f174a44c560a86f4e796829fe2a84f569/header.jpg?t=1783444354",
+    "coop": false
   },
   {
     "appId": 4700250,
@@ -49030,8 +49030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Perfect Tower II is a mix between an incremental and a tower defense game. Build a town, manage resources and explore a variety of mini-games and tons of upgrades. Fully automate your game and watch numbers going up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197260/6646db584a6ba37182863a3a3b0968fba84640c5/header.jpg?t=1764515126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197260/6646db584a6ba37182863a3a3b0968fba84640c5/header.jpg?t=1764515126",
+    "coop": false
   },
   {
     "appId": 4154410,
@@ -111890,15 +111890,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199440/c062baa4724ec349b5581074caff7538f6ec938e/header.jpg?t=1788547479"
   },
   {
-    "appId": 4767890,
-    "name": "PRIDEBLOOD -Born of Claws- Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Real-world horse racing, swapped for monster battles in a fantasy world. The demo plays a full in-game year, all 48 weeks. Start with two monsters, pick entries from the calendar, face 2,000 rivals. 576 battles a year, up to eight at once, fully automatic. (No breeding or Owners Cup.)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767890/60f3b4dc23b2580fd59a49bd1df41cb3bc76c677/header.jpg?t=1793407192"
-  },
-  {
     "appId": 5191460,
     "name": "Eye, caramba! (Demo)",
     "kind": "demo",
@@ -160778,15 +160769,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782810/07df6a6434f7020bea1f2c4fe60389e42d2029fa/header.jpg?t=1786655986"
   },
   {
-    "appId": 4766460,
-    "name": "Grapixo Arte em Guerra Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Scratch in a 2.5D world that blends hip hop aesthetics with action/platforming, where urban art has come to life. Explore dynamic environments, face cleaning robots, and uncover secrets of this vibrant world as you reclaim your identity in this intense and colorful adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766460/803177b9e482187d605b2e5a326eab3dbd37403a/header.jpg?t=1781545324"
-  },
-  {
     "appId": 4817100,
     "name": "Birds of War Demo",
     "kind": "demo",
@@ -167897,15 +167879,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617200/d4525e1ce8e7b705c51193ac5886cfbda88be408/header.jpg?t=1791987071"
   },
   {
-    "appId": 4766540,
-    "name": "MatchMaker95 - Programmer Test",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766540/0a8ec205bdc9154775c740af833403ca9684d4e0/header.jpg?t=1781255837"
-  },
-  {
     "appId": 3566690,
     "name": "Children's Garden Demo",
     "kind": "demo",
@@ -169668,15 +169641,6 @@ export const verifiedGames: Game[] = [
     "description": "The rules on the chessboard have changed! Start as a single pawn, gather roguelike abilities, and take your revenge on the Queen by defeating powerful pieces. Plan your moves wisely, it's your turn to checkmate!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749540/fbd649b2d12254c4f9721220b5fa09a6c5a82ee8/header.jpg?t=1780993753"
-  },
-  {
-    "appId": 4766520,
-    "name": "Meow Time: cozy cat room Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "MeowTime",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766520/2d0fb4ac2f752e91bcc5e391b740fea63846c4aa/header.jpg?t=1780992254"
   },
   {
     "appId": 4688040,
@@ -175547,15 +175511,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803910/47e1dd5d87551c1c59fb4a681afe6092a45f1749/header.jpg?t=1787934759"
   },
   {
-    "appId": 4766610,
-    "name": "50 Years Classic Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "50 Years Classic is a minimalist turn-based strategy game where you can choose from a variety of nations, each with its own unique feature. The game offers fast, engaging gameplay with high replayability. This is a demo version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766610/dced2df6915160d38fc1d66e0d353b5b3e03cac2/header.jpg?t=1780594730"
-  },
-  {
     "appId": 4791420,
     "name": "The Remains Demo",
     "kind": "demo",
@@ -180664,8 +180619,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Minesweeper, but on steroids.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196300/header.jpg?t=1687389868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196300/header.jpg?t=1687389868",
+    "coop": false
   },
   {
     "appId": 1863280,
@@ -196441,8 +196396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Virtual tabletop experience for TTRPG groups with updated visuals and vast library support, including D&amp;D 5E, Pathfinder, and more. Create unforgettable adventures with tools like dice, sheets, tokens, and maps. Prep less, play better with automated game mechanics.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196310/f645bd60f58e3dcd70e16496b913b178f11b2ead/header.jpg?t=1793024306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196310/f645bd60f58e3dcd70e16496b913b178f11b2ead/header.jpg?t=1793024306",
+    "coop": true
   },
   {
     "appId": 1449580,
@@ -203811,8 +203766,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Grow your empire and dominate the world in this 100% free game, either through diplomacy or destruction. Forge alliances or go it alone, play as loyal men, elegant elves or brutish orcs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196880/header.jpg?t=1600120615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196880/header.jpg?t=1600120615",
+    "coop": true
   },
   {
     "appId": 1228950,
@@ -203964,8 +203919,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wild West City-Builder meets Top-Down Shooter! Challenge your shooting and management skills in this 2D indie game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195220/header.jpg?t=1581671362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195220/header.jpg?t=1581671362",
+    "coop": false
   },
   {
     "appId": 1232260,
@@ -204414,8 +204369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Solar Panic is a first-person comedy adventure game. Follow a true story that we made up and explore exotic places filled with funny and/or stupid encounters. Wield top-notch gadgets and meet weird and socially awkward characters as you stumble upon a SERIOUS mystery.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195920/header.jpg?t=1669067332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195920/header.jpg?t=1669067332",
+    "coop": false
   },
   {
     "appId": 1178050,
@@ -204882,8 +204837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "FUNGI is a strategic online multiplayer game. Grow from a single cell into a multicellular fungus by leeching mass from other players. With the right strategy even smaller fungi can be a threat, so watch out! Play classic Free For All or hold your own in the exciting Battle Royale.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197060/header.jpg?t=1596549662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197060/header.jpg?t=1596549662",
+    "coop": true
   },
   {
     "appId": 1198760,
@@ -205359,8 +205314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the nightmarish world of Last Year, where you and four other classmates try to survive, fight back and ultimately escape a horrifying Fiend in this unique horror asymmetric game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195460/header.jpg?t=1683217944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195460/header.jpg?t=1683217944",
+    "coop": true
   },
   {
     "appId": 1197520,
@@ -205368,8 +205323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Familia follows four protagonists through a journey to retake their homeland. The game’s style is highly influenced by 90s-style Japanese role-playing games like Final Fantasy 1-6.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197520/header.jpg?t=1671183180"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197520/header.jpg?t=1671183180",
+    "coop": false
   },
   {
     "appId": 1194870,
@@ -205386,8 +205341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game that an old woman walks in a long straight road.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197320/header.jpg?t=1613346832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1197320/header.jpg?t=1613346832",
+    "coop": false
   },
   {
     "appId": 1131830,
@@ -210012,6 +209967,96 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Remember when football was proper? Let us take you back 40 years — to when naming two subs was still a luxury and the only seven-figure salaries were in Italian lira. The demo allows you to play one full season. Your save game will be compatible with the full release. ",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347970/5905a083eac0feb76a1fb5a16b06f8d21872c25a/header.jpg?t=1796045623",
+    "coop": false
+  },
+  {
+    "appId": 4156480,
+    "name": "深夜観光TASOGARE",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "架空の日本観光地を旅するマルチエンドの探索アドベンチャー 緊迫していくストーリーと豊富なミニゲーム、魅力的な登場人物たちとの交流が楽しめます。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4156480/33c99446d7082591d6d9a28fadd84c9fbcaa615b/header.jpg?t=1767403200",
+    "coop": false
+  },
+  {
+    "appId": 4056360,
+    "name": "古惑仔：風雲再起",
+    "kind": "free",
+    "genre": "Action",
+    "description": "古惑仔漫畫IP，官方正版授權 全新2.0版本上線，忘不掉的友情歲月 昔日兄弟相隨，決戰K1擂臺",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4056360/2b930756c2373c4e45e353f5997ce3813d613eb7/header.jpg?t=1766044958",
+    "coop": true
+  },
+  {
+    "appId": 3728650,
+    "name": "Super-B",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Super-B is a free-to-play multiplayer game with AAA 3D graphics, where players become toy characters in a brick-built world. It features 12+ game modes at launch, offering fast-paced action and social interaction.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3728650/fe487ccb3fca3b3efb0422638df228afd20c4966/header.jpg?t=1768202717",
+    "coop": true
+  },
+  {
+    "appId": 4188720,
+    "name": "ASHOR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "ASHOR is a warrior simulation game. You start as a rookie with nothing; gather, craft, grow stronger, conquer fortresses, defeat bosses, and ultimately rise to rule the peak of ASHOR. Challenging enemies, epic loot, and a steadily climbing power journey await you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4188720/0fc65f73087b41c3f0564bf55d3cc6813567b098/header.jpg?t=1791376427",
+    "coop": false
+  },
+  {
+    "appId": 4180390,
+    "name": "Recyclamation",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Recyclamation is a gritty sci-fi job simulator. The victim of a mind-wiping process, you sort trash as you regain your lost memories and uncover the truth of who you are and the world around you. Will you learn who you were and how you came here, or will you continue your life as a mindless drone?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180390/a68977ba71c615e00fcb744e28cc814891d8f37b/header.jpg?t=1766013564",
+    "coop": false
+  },
+  {
+    "appId": 3502390,
+    "name": "MimiBird",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "MimiBird is a crafting exploration game set in a place full of colorful nature, where you must craft different tools after collecting various materials in order to capture birds and take them to your grandmother.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502390/header.jpg?t=1765998141",
+    "coop": false
+  },
+  {
+    "appId": 4073160,
+    "name": "Gilroy's Grove",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Step into the forest where your shovel is both your weapon and lifeline. Fight back against twisted forest creatures, claim their corrupted seeds, and bring them to your farm and grow your weapons. Restore the forest plant by plant, Will you break the curse, or will the forest claim you too?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4073160/1dab9969d00d5cbf90a08d4bdf3d87ac55f14769/header.jpg?t=1765992192",
+    "coop": false
+  },
+  {
+    "appId": 4162630,
+    "name": "MINOS: Home A-Labyrinth",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A free MINOS spin-off inspired by everyone's favorite holiday film. Build festive traps, defend a snow-covered home from clumsy intruders, and unleash winter-grade mischief in this legally distinct seasonal homage.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162630/95a165401864655b0a9b6ab30251128d69efd28b/header.jpg?t=1765988954",
+    "coop": false
+  },
+  {
+    "appId": 2481990,
+    "name": "Garganta",
+    "kind": "free",
+    "genre": "Action",
+    "description": "'Garganta' is a 3D Platformer influenced by Tsutomu Nihei's works. Embody Servo, an android racing to neutralise a device that'll engulf the Universe in innumerable singularities. Encounter peculiar characters and unveil secret plots designed by an AI, maddened by incomprehensible horrors.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2481990/b395ba785cfe17c983ff95755caf09504bc29aa8/header.jpg?t=1765970103",
+    "coop": false
+  },
+  {
+    "appId": 4139830,
+    "name": "Infinite Monkey Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Infinite Monkey Clicker is a clicker game inspired by the Infinite Monkey Theorem. Hire new monkeys typing nonstop on typewriters to generate letters and words and see if they can finally write Hamlet!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139830/02ab757797ab959799b54718f675e7fded4d6310/header.jpg?t=1769443237",
     "coop": false
   }
 ];
