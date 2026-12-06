@@ -127145,15 +127145,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041490/1ca09d39ba91de06102ad4b403ce9406c119add5/header.jpg?t=1787069330"
   },
   {
-    "appId": 4741520,
-    "name": "Dominus Gladiatus Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Experience the opening of Dominus Gladiatus. Recruit, train and equip gladiators, build your Ludus and make life or death decisions as you begin your fight against Rome’s rival Domini.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741520/9aae34801a519d3d71bbf36d5705af07c27651d9/header.jpg?t=1794090210"
-  },
-  {
     "appId": 5058700,
     "name": "Cute Contra Demo",
     "kind": "demo",
@@ -136483,8 +136474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stranded on a hostile and deadly planet, you must gather resources, build shelter, and fight to survive each night. But the secrets of this world await in a gripping sci-fi survival PvP game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170940/header.jpg?t=1765342587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170940/header.jpg?t=1765342587",
+    "coop": true
   },
   {
     "appId": 2631240,
@@ -140877,15 +140868,6 @@ export const verifiedGames: Game[] = [
     "description": "Jump, glide, and outsmart traps in this spooky 3D platformer! Smash obstacles, solve puzzles, and fend off evil spirits to defeat The Dream Master. Collect hidden treasures and restore joy to a world shrouded in darkness!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/576490/126026619c1b913e14fc2a0a53beb21b3acb0b3f/header.jpg?t=1794830092"
-  },
-  {
-    "appId": 4741800,
-    "name": "Rivendale Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741800/7cc11b3beaae28b9c8faa4cb039c1c10d7424c30/header.jpg?t=1792015016"
   },
   {
     "appId": 4342680,
@@ -170156,15 +170138,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765160/be8b507757aab17b909cad8a3d5b9497b02ba191/header.jpg?t=1787861228"
   },
   {
-    "appId": 4740710,
-    "name": "DoDonPachi Resurrection Reignite Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "CAVE's arcade bullet hell shooter returns as DoDonPachi Resurrection Reignite. New stages, a new character, new music, and other new elements set the stage for a new challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740710/f9b98d56e1e3ab1be37c783305625a3ef1f2f00e/header.jpg?t=1780938099"
-  },
-  {
     "appId": 4753130,
     "name": "Danmaku Fighters Demo",
     "kind": "demo",
@@ -176301,15 +176274,6 @@ export const verifiedGames: Game[] = [
     "description": "Become Zhong Kui, the legendary demon hunter!  Hack and slash through hordes of monsters. Morph into your foes and turn their own powers against them. Journey across a supernatural world of ancient magic to uncover the secrets of the Underworld in this myth inspired ARPG.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693180/18afd4b3311920258fd579b46fb09d6499daf535/header.jpg?t=1792029583"
-  },
-  {
-    "appId": 4743300,
-    "name": "RuinsofDawnDemo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A loot-driven action role-playing game (ARPG) crafted by a solo loot enthusiast. Switch classes anytime, with hundreds of random affix combinations for gear stats, a unique forging system, and tough bosses, rifts, ruins, and trials awaiting your challenge.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743300/a46013e642b0500018284a9f867941101d529742/header.jpg?t=1780569596"
   },
   {
     "appId": 4784910,
@@ -204720,8 +204684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Supper is a short adventure game about the darkest side of the human soul. Ms. Appleton was always a wellspring of kindness, until The Voice started talking to her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171370/da383dcebb49ddd10554f5e0966feef861917736/header.jpg?t=1775731331"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171370/da383dcebb49ddd10554f5e0966feef861917736/header.jpg?t=1775731331",
+    "coop": false
   },
   {
     "appId": 1217200,
@@ -205314,8 +205278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Whimsy is a hand-drawn point &amp; click game about a girl who lives in the forest stumbling upon little red footprints. Following these footsteps leads her on a whimsical journey through the forest to solve puzzles, assist woodland creatures and discover rituals.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170370/header.jpg?t=1622992113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170370/header.jpg?t=1622992113",
+    "coop": false
   },
   {
     "appId": 1111760,
@@ -205907,8 +205871,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ôpe is a 3D platforming game in which you play as a little hero named Bô. His quest will lead him through enchanted forest and temples where he’ll need to deliver shamans from corruption before the sun sets forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170200/header.jpg?t=1764165118"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170200/header.jpg?t=1764165118",
+    "coop": false
   },
   {
     "appId": 1182820,
@@ -206222,8 +206186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ride the bus in VR.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172280/header.jpg?t=1738330562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172280/header.jpg?t=1738330562",
+    "coop": false
   },
   {
     "appId": 1186860,
@@ -206564,8 +206528,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is the prologue chapter of &quot;When the Past was Around&quot;, an upcoming adventure point-and-click puzzle game about love, moving on, letting go, and the joy and pain of everything in between.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170640/header.jpg?t=1726552166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170640/header.jpg?t=1726552166",
+    "coop": false
   },
   {
     "appId": 790250,
@@ -206690,8 +206654,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A spooky, freeware RPG where you search the afterlife for your brother. Reap ghosts with your scythe, explore haunted caves, and eat ghostly treats on your journey through death.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170880/header.jpg?t=1630243141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170880/header.jpg?t=1630243141",
+    "coop": false
   },
   {
     "appId": 1129650,
@@ -206717,8 +206681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The story details the comedic and inspiring tale of a girl trying to recall her past, all the while trudging forward with the help of her ragtag, whimsical friends. With the simple intent to find out who her parents are, Deirdre will unknowingly dismantle the largest conspiracy of her era.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171110/header.jpg?t=1774575122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171110/header.jpg?t=1774575122",
+    "coop": false
   },
   {
     "appId": 1145270,
@@ -206843,8 +206807,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person 3D platforming experience through a broken mind turned against you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172090/header.jpg?t=1571911795"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172090/header.jpg?t=1571911795",
+    "coop": false
   },
   {
     "appId": 1022820,
@@ -209688,6 +209652,96 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Follow in the footsteps of Persia Kelborn - heir to the oldest dynasty on the continent of Ferrum. Uncover the dark secrets hidden within his family for centuries, and witness events that began long before he was born...",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053910/1c4245119bb368dd45749561cdd733ea54abd68f/header.jpg?t=1792515269",
+    "coop": false
+  },
+  {
+    "appId": 5425300,
+    "name": "Warstead Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Try WARSTEAD in this early singleplayer demo: build a medieval settlement, manage production chains and care for your citizens. Play up to 45 active minutes per campaign, with saving and loading. Multiplayer is not available in the demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425300/a34c3ca9af31ca23b300630c653b83a7a7e07d41/header.jpg?t=1794753713",
+    "coop": false
+  },
+  {
+    "appId": 4904670,
+    "name": "Robits: Quantum Descent Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Bounce, dash, and ricochet in this momentum-driven roguelite twin-stick shooter set in a procedurally generated, living quantum arena that never lets you settle in. Stack weapons and mods into a drone built to survive it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904670/3f8dd1db591661c8091636aa022f6c69b9b4f176/header.jpg?t=1792984993",
+    "coop": false
+  },
+  {
+    "appId": 5089990,
+    "name": "Cosmic Seance Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A cosmic detective game. Summon old gods, interpret visions, and trade your sanity for the truth. Unravel the enigma before madness takes you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089990/1ecd5880ba73e9bfc7762ee378cf9f89c6cebb0a/header.jpg?t=1793467420",
+    "coop": false
+  },
+  {
+    "appId": 5405740,
+    "name": "Devotheon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405740/3cd9a44327357b4bac174bddee9d09796928e6ee/header.jpg?t=1792513019",
+    "coop": false
+  },
+  {
+    "appId": 5412570,
+    "name": "Lost Ball: Homeward Bound Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "One lost ball. One epic journey home. Bounce, roll and blast your way through a 3D world of colourful environments from gritty cityscapes to fantastical worlds. Master new abilities, overcome tricky obstacles and solve challenging puzzles along the way. Ready to roll? Then let’s bounce",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412570/6adcae9083fe4021732fc2fb42e1ac476ecb55e8/header.jpg?t=1792512723",
+    "coop": false
+  },
+  {
+    "appId": 5356950,
+    "name": "The Black Hole Is Hungry! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356950/77ce90360e7c2f9bcbc149dd8c3ea3e4951a61b4/header.jpg?t=1792512452",
+    "coop": false
+  },
+  {
+    "appId": 5393760,
+    "name": "Conduct Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Short demo of the opening levels of Conduct.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393760/4a058f59cf7277dbe086eb0c52e84e0bdff38635/header.jpg?t=1792511898",
+    "coop": false
+  },
+  {
+    "appId": 5430200,
+    "name": "Oniria Dreamscapes Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430200/c2d31ed1db49dcfd58c8d8ec9b648571b84e48da/header.jpg?t=1792511499",
+    "coop": false
+  },
+  {
+    "appId": 5402680,
+    "name": "Backpack Inspector Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402680/25fa0f3c1825f547dccb78568f1dd11d2a5ea356/header.jpg?t=1792511437",
+    "coop": false
+  },
+  {
+    "appId": 5419070,
+    "name": "Fathoms Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419070/9ff09e4488c76dd94dcebb8285f2c60f652a1f21/header.jpg?t=1792510666",
     "coop": false
   }
 ];
