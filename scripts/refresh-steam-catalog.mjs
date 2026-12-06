@@ -12,6 +12,8 @@ const byId = new Map(existing.map(game => [game.appId, game]));
 let state = { demoCursor: 0, freeCursor: 0, discoveryCursor: 0, discoveryOffsets: { demo: 0, free: 0 } };
 try { const saved = JSON.parse(await readFile(statePath, "utf8")); state = { ...state, ...saved, discoveryOffsets: { ...state.discoveryOffsets, ...(saved.discoveryOffsets || {}) } }; } catch { /* first run */ }
 
+// Потолок каталога: больше этого числа игр робот не добавляет (лучшие игры отобраны вручную).
+const MAX_TOTAL = 15000;
 const BATCH_SIZE = 10;
 const PAGE_SIZE = 50;
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -170,11 +172,11 @@ let added = 0;
 const discoveryOrder = Number(state.discoveryCursor || 0) % 2 === 0 ? ["demo", "free"] : ["free", "demo"];
 state.discoveryCursor = (Number(state.discoveryCursor || 0) + 1) % 2;
 for (const kind of discoveryOrder) {
-  if (added >= BATCH_SIZE) break;
+  if (added >= BATCH_SIZE || byId.size >= MAX_TOTAL) break;
   const page = await searchIds(kind);
   console.log("Steam discovery", kind, "page", page.start, "of", page.total, "—", page.ids.length, "candidates");
   for (const id of page.ids) {
-    if (added >= BATCH_SIZE) break;
+    if (added >= BATCH_SIZE || byId.size >= MAX_TOTAL) break;
     if (byId.has(id)) continue;
     const data = await appDetails(id);
     if (!data || data.release_date?.coming_soon === true) continue;

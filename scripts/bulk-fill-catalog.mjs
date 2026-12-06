@@ -12,7 +12,9 @@ const byId = new Map(games.map(game => [game.appId, game]));
 const TARGETS = { demo: 10000, free: 13099, coop: 5000 };
 const PER_CATEGORY = 400;
 const MAX_SCAN = { demo: 500, free: 500, coop: 700 };
-const TARGET_UNIQUE = 23099;
+const TARGET_UNIQUE = 15000;
+// Потолок каталога: после 15 000 игр массовое пополнение отключено.
+const MAX_TOTAL = 15000;
 const PAGE_SIZE = 100;
 let state = { offsets: { demo: 0, free: 0, coop: 0 }, complete: {}, imageCursor: 0 };
 try {
@@ -80,10 +82,11 @@ function count(category) {
 }
 for(const category of ["demo","free","coop"]) {
   let added=0, scanned=0;
+  if(byId.size>=MAX_TOTAL){console.log("CATALOGUE FULL",byId.size);continue;}
   if(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE)){state.complete[category]=true;console.log("TARGET MET",category,count(category));continue;}
   const candidates=await search(category);
   for(const id of candidates) {
-    if(added>=PER_CATEGORY||scanned>=MAX_SCAN[category]||(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE))) break;
+    if(byId.size>=MAX_TOTAL||added>=PER_CATEGORY||scanned>=MAX_SCAN[category]||(count(category)>=TARGETS[category] && (category!=="coop" || byId.size>=TARGET_UNIQUE))) break;
     scanned++;
     const old=byId.get(id);
     if(old && (category!=="coop" || old.coop===true)) continue;
