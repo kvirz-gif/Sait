@@ -59408,7 +59408,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "&quot;Akari: Lovely Moments with You&quot; is a healing desktop companion game where players experience precious moments with elder sister Akari from Yuki's perspective. By gathering &quot;Inspiration&quot; from pomodoro timer, you can unlock more outfits, accessories, desktop wallpapers, BGM, and more story about her.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331420/f03576dc81e06ab7ff2ec07413bcb2e32813f0a2/header_alt_assets_0.jpg?t=1795348339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331420/f03576dc81e06ab7ff2ec07413bcb2e32813f0a2/header_alt_assets_0.jpg?t=1796433697"
   },
   {
     "appId": 5324960,
@@ -59471,7 +59471,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377820/154d845767e1038373b75ab516b96b9df0947047/header.jpg?t=1791555949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377820/154d845767e1038373b75ab516b96b9df0947047/header.jpg?t=1796418054"
   },
   {
     "appId": 5350530,
@@ -161543,15 +161543,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715170/132ad8fe5f908b4a4144a6e393a04d6b5d5fa029/header.jpg?t=1786986279"
   },
   {
-    "appId": 4753190,
-    "name": "Tomboy Adventure 2 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753190/16943c97b8a8b1b6af72adffcf6bf677361fcaf8/header.jpg?t=1781538821"
-  },
-  {
     "appId": 4575290,
     "name": "Stuck in the Sewers Demo",
     "kind": "demo",
@@ -170048,15 +170039,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765160/be8b507757aab17b909cad8a3d5b9497b02ba191/header.jpg?t=1787861228"
   },
   {
-    "appId": 4753130,
-    "name": "Danmaku Fighters Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753130/0f3c114627a8a7e70510f2a7f0a360d8b880ef69/header.jpg?t=1780938469"
-  },
-  {
     "appId": 4596330,
     "name": "Shape Survivors Demo",
     "kind": "demo",
@@ -170649,15 +170631,6 @@ export const verifiedGames: Game[] = [
     "description": "Build your set, outplay your rival, and win the Mélodus in a cute musical card battler where every match becomes a live performance.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291690/5ddf93d5106cc5fedb0872f1ae048410dc4bc9f5/header.jpg?t=1783331991"
-  },
-  {
-    "appId": 4753390,
-    "name": "Bloody Grids Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A single move to carve a path through blood.Use the information on the grid to avoid, fight, and devour unseen enemies in this Minesweeper-style puzzle adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753390/061e4ceeb80a5674c349ed0b46407dd04b480049/header.jpg?t=1783466854"
   },
   {
     "appId": 4787990,
@@ -176310,15 +176283,6 @@ export const verifiedGames: Game[] = [
     "description": "A SRPG where Flora, the young leader of the small outlaw group “Barrel-berry clan” fights to rebuild her struggling band alongside her companions.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4771260/600d07bb9195852d20adc1931f8aa89863670b49/header.jpg?t=1780543694"
-  },
-  {
-    "appId": 4752690,
-    "name": "Mischief Moves In Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752690/72866e4e4caf3138abef40518d1a65e9fa2c79da/header.jpg?t=1780543406"
   },
   {
     "appId": 4713010,
@@ -197359,8 +197323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Use your belly to your advantage! Challenge players all over the world and climb the leaderboards. Fight into the arena: charge, hit, dodge and defeat the opponents. Let's have some good old fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181790/header.jpg?t=1728056492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181790/header.jpg?t=1728056492",
+    "coop": true
   },
   {
     "appId": 1431630,
@@ -198736,8 +198700,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tell Me Why is the multi-award winning episodic adventure game from Dontnod Entertainment in which twins use their supernatural bond to discover the truth of their troubled past.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180660/header.jpg?t=1780349055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180660/header.jpg?t=1780349055",
+    "coop": false
   },
   {
     "appId": 1167380,
@@ -200887,8 +200851,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A thrilling first-person action-stealth game. Play as Dana, the inventor thief, and use your gadgets to fulfill your task; retrieving a special artifact from a private art collection in a mysterious palazzo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181640/header.jpg?t=1638207969"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181640/header.jpg?t=1638207969",
+    "coop": false
   },
   {
     "appId": 915200,
@@ -204765,8 +204729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Andromeda One is an First Person Shooter video game. The game take place in the far future where spatial exploration of galaxy is possible. The hero is in the military and try to bring order in the Andromeda galaxy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180520/header.jpg?t=1580197725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180520/header.jpg?t=1580197725",
+    "coop": false
   },
   {
     "appId": 1208420,
@@ -206078,8 +206042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Every kid has that one toy that scares them, imagine if it came to life. You play as Ruby, a young girl who has a fear of her handmade toy called Mr. Hopp. Things take a dark turn when Ruby sees that Mr. Hopp, who usually sits motionless in the corner of her room, is gone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182370/header.jpg?t=1605007063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182370/header.jpg?t=1605007063",
+    "coop": false
   },
   {
     "appId": 1126850,
@@ -206141,8 +206105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Simple, fast-pased multiplayer SRPG",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180530/header.jpg?t=1588522862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180530/header.jpg?t=1588522862",
+    "coop": true
   },
   {
     "appId": 1175690,
@@ -206267,8 +206231,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Please don't kill the cow.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180800/header.jpg?t=1573524663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180800/header.jpg?t=1573524663",
+    "coop": false
   },
   {
     "appId": 1183320,
@@ -206294,8 +206258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A remediation game designed for last attempt corrections for particularly troubled youth. Failure to complete this game may result in removal from society. Please do not attempt to find the surveillance units. They are only present for monitoring your progress. Have a pleasant day.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182040/header.jpg?t=1573606778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182040/header.jpg?t=1573606778",
+    "coop": false
   },
   {
     "appId": 1013340,
@@ -206339,8 +206303,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Image Striker is a 2D vertical scroll shooting game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180790/header.jpg?t=1751464221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180790/header.jpg?t=1751464221",
+    "coop": false
   },
   {
     "appId": 909100,
@@ -209814,6 +209778,96 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "LUCID is a nerve-shredding psychological horror game set in liminal spaces. Step into a warped nightmare you cannot wake from. Every time the lights go out, reality shifts into endless corridors while something stalks your every breath. Will you find a way out, or be swallowed by the dark forever?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314750/f775bd5f1393d25d2a9cef509de370386a5ee453/header.jpg?t=1793205082",
+    "coop": false
+  },
+  {
+    "appId": 3638670,
+    "name": "Ze Bomber",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Free Bomber game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3638670/e0d0dc10be8fe28b305c18ee4f95514e97b619e7/header.jpg?t=1770852884",
+    "coop": false
+  },
+  {
+    "appId": 4178190,
+    "name": "Astro Party EX",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Astro Party EX is a chaotic multiplayer space brawler. Blast enemy ships, run over pilots, and laugh while you do it. The twist? Ships can only turn right. (whaaaaa?)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4178190/ccffa66dfc0910dcb0c18b513a75872133429af2/header.jpg?t=1770733521",
+    "coop": true
+  },
+  {
+    "appId": 3146880,
+    "name": "피크? 삐끗!(Peak? Slip!)",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A stylish card game combined with rhythm-based action. Don’t wait for your turn — stay in the fight at all times.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146880/7b490d08f6c3aeef79157edb10cf897cb7eb0cd2/header.jpg?t=1769510554",
+    "coop": false
+  },
+  {
+    "appId": 4194830,
+    "name": "The Eternal Mines",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Upgrade your minions as you journey deeper into the mines. Explore different areas. Witness tens of miners at once.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4194830/56449b9b6c2a0def22ffb60d74e6c43fafecc64b/header.jpg?t=1769496973",
+    "coop": false
+  },
+  {
+    "appId": 4239810,
+    "name": "Escape Games World vs Escapers",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Unlock the world! Solve 201 thrilling escape room levels &amp; hidden object puzzle",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239810/f31459e0eaa32f8acc5fa772ef698ba126f7e589/header.jpg?t=1782476689",
+    "coop": false
+  },
+  {
+    "appId": 2168080,
+    "name": "Abyss Manager Idle",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is a short idle tower defense game that players can complete to 100% in 2 hours.Abyss Manager is an idle tower defense game where players need to assign jobs to various characters, collect resources, recruit and train characters, and excavate more floors to unlock further mechanics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168080/fa76a1a863341032030a198f8b3a2e1fc8a79a57/header.jpg?t=1773290333",
+    "coop": false
+  },
+  {
+    "appId": 4192030,
+    "name": "Eternal Core",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Eternal Core is an action platformer in which you control ROB, a robot created with the goal of destroying the Tower that’s draining the planet’s life. You’ll have to fight enemies to advance and reach the top, encountering powerful Bosses along the way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192030/37cd751bd5c9f5c180022aa727936cc2f75f3290/header.jpg?t=1769463229",
+    "coop": false
+  },
+  {
+    "appId": 4122740,
+    "name": "Hero Haven TD",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Hero Haven TD is an epic tower defense strategy game. Build powerful towers, recruit legendary heroes, and defend your kingdom against endless enemy waves. Master tactical base defense, upgrade your arsenal, and conquer challenging levels in this addictive TD adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4122740/03e5d2fd77fed2d1b8d58298c33b4562aabca865/header.jpg?t=1785396857",
+    "coop": false
+  },
+  {
+    "appId": 4276530,
+    "name": "C",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A game where number goes up",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276530/d32eb316b0ba1f6f35afa96f3129e5b8ce746d0d/header.jpg?t=1769442022",
+    "coop": false
+  },
+  {
+    "appId": 4303010,
+    "name": "Paperback",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Paperback is a short horror game that takes place in a public library at night with an aggressive thunderstorm raging in the vicinity where you take on the role of the newly hired novice librarian, Max.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303010/80db722d77c52962b89ee18ac7bbf24ca3e3f271/header.jpg?t=1770234597",
     "coop": false
   }
 ];
