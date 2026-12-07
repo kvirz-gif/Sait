@@ -84047,7 +84047,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Rule a tribe of tiny undead weirdos in a swampy mix of RTS and god game. Feed them, arm them, fling spells and weapons through physics-based brawls, and conquer rival ghoul tribes. Dancing is optional. Technically.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240300/header.jpg?t=1795343760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240300/header.jpg?t=1796659521"
   },
   {
     "appId": 2824500,
@@ -86469,15 +86469,6 @@ export const verifiedGames: Game[] = [
     "description": "Last Ride is a first-person paranormal investigation game. This demo includes the tutorial and one level. Explore an anomaly site, collect clues, identify the evil spirit, and capture it by following its rules.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000260/8977b96251066bc87f45c4a04002cd16db813bee/header.jpg?t=1787544503"
-  },
-  {
-    "appId": 4966680,
-    "name": "PlanetOrbit Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your own 3D casino planet in space! Play Chinchiro, Blackjack, and Roulette to earn chips. Use your winnings to place facilities, customize your bustling world, and welcome unique alien visitors. Experience the core gameplay and start building in this early demo!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966680/3377acf5fa36843245ac17f7cd21ef6e03bc2379/header.jpg?t=1786701028"
   },
   {
     "appId": 5045150,
@@ -90710,15 +90701,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/be20b2fceb5382e08567cb40c86844b7c53a6a1f/header.jpg?t=1796250754"
   },
   {
-    "appId": 4965600,
-    "name": "Typing Show Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Learn typing in a musical rhythm game with endlessly generated melodies. Each note of the melody turns into a letter. Instead of writing text, practice as if you were playing the piano in a band.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965600/c575101d80c20b8f1dcfbef6920696a0b0d7f9da/header.jpg?t=1785865913"
-  },
-  {
     "appId": 4965930,
     "name": "BLIGHTFALL Demo",
     "kind": "demo",
@@ -91680,15 +91662,6 @@ export const verifiedGames: Game[] = [
     "description": "The latest air traffic control puzzle is here! Set at Tokyo International Airport (HND/RJTT), experience two ways to enjoy the airport: Air Traffic Control Puzzle and the all-new Terminal Side. BOKUKAN evolves into a game where you can immerse yourself in the airport experience.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867510/985832d91d1f08cb51229ddc421053a796d702e0/header.jpg?t=1793763297"
-  },
-  {
-    "appId": 4966670,
-    "name": "Chronicles of the Fallen Realm Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Nine Hero classes. Five Acts of darkness. One Shadow Lord. Chronicles of the Fallen Realm is a dark fantasy turn-based RPG roguelite where defeat fuels your rise. Upgrade your Heroes, master unique skills, and push deeper into the Fallen Realm each run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966670/a454bfbb2cafa9109da80c1b82571fb8fba7c1ca/header.jpg?t=1785371825"
   },
   {
     "appId": 4823860,
@@ -95073,15 +95046,6 @@ export const verifiedGames: Game[] = [
     "description": "Play minigames with up to 6 players in this online minigame multiplayer game! Connect up with your friends or strangers as you battle it out to find a champion! All minigames are free to play, so get a friend or 5, what are you waiting for?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075140/header.jpg?t=1785816459",
     "coop": true
-  },
-  {
-    "appId": 4965950,
-    "name": "Liminal Protocol Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965950/61a0ca9c82b1c2bd56e44af9c7d46854eca58271/header.jpg?t=1792191473"
   },
   {
     "appId": 4952390,
@@ -121045,8 +121009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "4 player chaotic single screen battle arena, with multiple game modes, items, and quirky mechanics. Regurgitate what you eat onto opponents with various status effects depending on what you consumed. Burn it all to the ground!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1398410/header.jpg?t=1624554172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1398410/header.jpg?t=1624554172",
+    "coop": true
   },
   {
     "appId": 1614730,
@@ -124465,8 +124429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It is the dawn of World War 2 and you just joined the Royal Air Force! Fly over Europe and Northern Africa fighting against the enemy forces from above. Can you defeat the enemy and win the war?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1399180/header.jpg?t=1752084334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1399180/header.jpg?t=1752084334",
+    "coop": true
   },
   {
     "appId": 1501470,
@@ -126103,8 +126067,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Only some will reach the top. Will you be one of them? in this precision 3D platformer where every jump is a risk and easy to learn-hard to master controls you will certainly feel rewarded once you start climbing from the Pit of Despair. Just don't fall. FREE NOW",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397240/header.jpg?t=1675286328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397240/header.jpg?t=1675286328",
+    "coop": false
   },
   {
     "appId": 1181790,
@@ -126319,8 +126283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Transcender is a brief interactive experience that takes place in a surreal sci-fi setting. Figuring out how to play and what to do is the main attraction of the experience. It will hopefully leave you thinking &quot;Hmm, that was interesting&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1398440/header.jpg?t=1601491370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1398440/header.jpg?t=1601491370",
+    "coop": false
   },
   {
     "appId": 1367580,
@@ -126382,8 +126346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zordi Mi Lé is an open world game prototype on Reunion Island, explore the city of Saint-Pierre in search of &quot;dreams&quot;: One day I am possesed, One day I am at the plain of sands , chaos and mod run 200m st anne",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397940/header.jpg?t=1663393347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397940/header.jpg?t=1663393347",
+    "coop": false
   },
   {
     "appId": 1400980,
@@ -126661,8 +126625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Circle Tank is a one-button minimalist coffee-break tank action game. Through three acts, mash uncontrollably as an onslaught of cuboid enemies threaten your existence. Intentionally awkward controls make this a rage-inducing challenge that will put you to the test. Can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397850/header.jpg?t=1599486383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397850/header.jpg?t=1599486383",
+    "coop": false
   },
   {
     "appId": 1338360,
@@ -126706,8 +126670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Let’s the show begin! “The Last Show of Mr. Chardish: Act I” is a prologue of “The Last Show of Mr. Chardish” full game. Together with the Actress Ella, embark on a journey through the past and discover the secrets left by the brilliant Director in his magical performances.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397140/header.jpg?t=1726574515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397140/header.jpg?t=1726574515",
+    "coop": false
   },
   {
     "appId": 956540,
@@ -126742,8 +126706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A turn-based RPG set in a dystopian future. With Earth's population decimated and demons roaming the planet, the governing Council decides to outlaw hunting down the beasts. With their administration having failed them, it falls to a small group of rebellious Hunters to keep innocents safe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397040/header.jpg?t=1599132984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397040/header.jpg?t=1599132984",
+    "coop": false
   },
   {
     "appId": 1329110,
@@ -126832,8 +126796,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Welcome to the 1980s! This is a city which just started to develop, and you're in charge of this small urban village. How will the city's future be tied to this place? Manage your land, construct new buildings, explore the stories, and find out the ultimate fate of this urban village!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397010/header.jpg?t=1598858585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397010/header.jpg?t=1598858585",
+    "coop": false
   },
   {
     "appId": 561440,
@@ -133001,15 +132965,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4966610,
-    "name": "PRIEST Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Lead an army as its healer in PRIEST: a fantasy autobattler with an emphasis on healing. Arrange your army, keep them alive, and grow them in strength and number using four talent trees. Battle across 23 campaign levels then see how far you can get in endless mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966610/4949b6209d32988d7bb35f34b2303403ecc09ca7/header.jpg?t=1795308434",
-    "coop": false
-  },
-  {
     "appId": 4563570,
     "name": "Battle 3D - Strategy game",
     "kind": "free",
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386920/34137d35d87086ae131465c64f051e15a5e93900/header.jpg?t=1792086347",
+    "coop": false
+  },
+  {
+    "appId": 3965620,
+    "name": "Heart Snatcher",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Survive the trials in this fast-paced, top-down action game as you dodge hazardous obstacles and eliminate projectiles to claim your promised reward.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3965620/58261a6140422a2cff65f54f528a8f777a093b91/header.jpg?t=1759518854",
+    "coop": false
+  },
+  {
+    "appId": 3451930,
+    "name": "Tricks, Treats and Mirrors - An EoG Side Story",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;Trick-or-Treat&quot; doesn't always get you a treat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451930/header.jpg?t=1763934098",
+    "coop": false
+  },
+  {
+    "appId": 3925860,
+    "name": "Hydropawnics",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Take this shoot to the moon! Help this space cat on their mission to the stars by fixing generators, dodging lasers, and keeping the last plant alive in Hydropawnics!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3925860/2e47f8c7d233a8e3f934a17d7f0cc9d1b7455ed9/header.jpg?t=1759510521",
+    "coop": false
+  },
+  {
+    "appId": 3529390,
+    "name": "Bait & Tackle",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Catch exotic fish and fight comical sea-monsters as you chase after The One That Got Away in this fishing-centric boss rush!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529390/d959d0560499fc9684c5e83e25838b017e3a6d0c/header.jpg?t=1783724984",
+    "coop": false
+  },
+  {
+    "appId": 4025280,
+    "name": "Star Man",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A survival adventure where you build a raft and escape from a deserted island.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025280/0d23f44b60469d97cf850f62b4afd333c03ce458/header.jpg?t=1759493089",
     "coop": false
   }
 ];
