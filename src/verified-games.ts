@@ -78506,15 +78506,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128670/4ef8cc08261846794bb9d4500cf51a06c6d4a24c/header.jpg?t=1787932728"
   },
   {
-    "appId": 4976230,
-    "name": "IncrementalMagic Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A clicker that keeps your hands busy. Click to shoot, drag to slash, scroll to sweep the screen clean. Play the free demo: the first 2 of 8 dungeons, their bosses, and the start of the permanent skill tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976230/1e011a296df1e75ea429752b278aef4046aa082d/header.jpg?t=1790994580"
-  },
-  {
     "appId": 5049060,
     "name": "Make Her Real Demo",
     "kind": "demo",
@@ -78810,15 +78801,6 @@ export const verifiedGames: Game[] = [
     "description": "The free demo of Spell Unbound, a pixel-art roguelite where your only spell is the circle you draw. Bind your way down the whole descent, five acts and five bosses, and find the way into a secret area.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039250/25ca9972e315abe03bb5d8c4261937839c4aa877/header.jpg?t=1792420515"
-  },
-  {
-    "appId": 4977770,
-    "name": "HalfyHalfy Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "One sees but can't walk, the other runs but is blind! Carry your friend in this asymmetric co-op parkour game and overcome deadly obstacles. The seer guides, the blind hears and moves. Lose communication and you both fall! Time to test your friendship.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977770/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1789019651"
   },
   {
     "appId": 4964930,
@@ -85766,7 +85748,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Immerse yourself in the strange world of CipherCraft: CGI, where you'll perform repairs, network infiltration, programming, server management, active server administration, and meticulous assembly and cleaning of computer components. Win against an Anonymous hacker who keeps sabotaging the company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689130/header.jpg?t=1795464070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689130/header.jpg?t=1796597842"
   },
   {
     "appId": 2677150,
@@ -85829,7 +85811,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pool, underwater! A billiards game where your cue ball is a probe and the 6 numbered balls are sea mines. Sink them across 14 differently shaped tables, chase pocket multipliers and pick one of 3 captains who each bend the rules. Free, single-player, for all ages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1794177130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1796583177"
   },
   {
     "appId": 2731180,
@@ -85991,7 +85973,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The idle fishing RPG that has been running since 2008. Cast your line, walk away, and let your crew keep fishing while life happens. Catch and collect 2,200+ species across 111 towns, level up ridiculous poles, and find out what Cousin Earl keeps in the bait shed.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278050/493663dd320bd3c750c538b0a37b10407e500cd8/header.jpg?t=1796350579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278050/493663dd320bd3c750c538b0a37b10407e500cd8/header.jpg?t=1796599013"
   },
   {
     "appId": 5127780,
@@ -86414,7 +86396,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Build a medieval brewing empire in this tower defense game with a management twist! Grow ingredients, manage production chains, brew beer and mead, and serve waves of demanding customers. Place taverns strategically, optimize supplies and keep the thirsty crowds happy!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033680/58b5b9aae8e25c16573f1f377bb3ceb0cf84b66e/header.jpg?t=1796329110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033680/7e9dfe4f241bf2a78e73afc35dca4af2d492b5aa/header.jpg?t=1796683913"
   },
   {
     "appId": 5025300,
@@ -91527,15 +91509,6 @@ export const verifiedGames: Game[] = [
     "description": "A management simulation game where you run a battle royale. Host matches to increase revenue from gacha requests, expand the map, and place objects to improve the environment. You can also play on the maps you create yourself.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502400/effdd3ff336518c8bb80cfef50d144f534009a88/header.jpg?t=1786116955"
-  },
-  {
-    "appId": 4978190,
-    "name": "RIFTFALL DEMO",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "HELL DIDN'T CLOSE. IT EVOLVED. A fast, brutal retro indie FPS raised on the 90s classics: a 20-level campaign, 5 heavy weapons with alt-fires, 60+ enemy types, unique boss arenas, AI squadmates, permanent upgrades, skull keys, secrets and an epic soundtrack.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978190/19f8a6151b46e9de72f6fd8df405a3bc526b17ec/header.jpg?t=1787000395"
   },
   {
     "appId": 3493280,
@@ -120199,8 +120172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play, low-poly, open-world survival shooter where you’ll battle other players, explore massive monuments, and fight to stay alive. Build and fortify your base to defend against enemy raids, gather resources, and conquer a harsh, competitive world. Survival means doing whatever it takes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412190/header.jpg?t=1739434357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412190/header.jpg?t=1739434357",
+    "coop": true
   },
   {
     "appId": 1638930,
@@ -124240,8 +124213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Trikaya is an atmospheric first-person puzzle game where the player explores a long-forgotten temple and pieces together a mighty and mysterious artifact to master Wind, Earth, and Fire magic to solve puzzles and uncover the intriguing history of the extraordinary artifact.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410870/header.jpg?t=1709308112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410870/header.jpg?t=1709308112",
+    "coop": false
   },
   {
     "appId": 1410860,
@@ -124249,8 +124222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Puzzle Box Palace is an escape room style puzzle game where you are pulled into your grandfather's magical puzzle box. Solve puzzles, manipulate the puzzle box, and jump across furniture as you look for a way out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410860/header.jpg?t=1709308200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410860/header.jpg?t=1709308200",
+    "coop": false
   },
   {
     "appId": 1410850,
@@ -124258,8 +124231,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Space Smack! is a 1 to 4 player party game exploding with chaos and sabotage. Enter into the vast expanse of space and clash in a variety of minigames. In this controller-only game, cooperate or undermine your friends to become victorious!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410850/header.jpg?t=1709308296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410850/header.jpg?t=1709308296",
+    "coop": true
   },
   {
     "appId": 1509850,
@@ -124483,8 +124456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Magnus the Wizard has cursed you, turning you into a cat! Lift your curse and take your revenge by meowing, hiding, destroying things, and collecting spell books to break the spell. Curse That Magic Cat! is a lighthearted, single-player game made by students at SMU Guildhall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410830/header.jpg?t=1709308652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410830/header.jpg?t=1709308652",
+    "coop": false
   },
   {
     "appId": 1466260,
@@ -124600,8 +124573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Return of the action Master! GranAge!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412470/header.jpg?t=1629886041"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412470/header.jpg?t=1629886041",
+    "coop": true
   },
   {
     "appId": 1373880,
@@ -125374,8 +125347,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You crashed on an empty planet. Or is it...? Do you wait for rescue or do you take action and try to repair your rocket ? Explore random generated planets in SpaceCrash and enjoy the time spent!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411360/header.jpg?t=1612892536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411360/header.jpg?t=1612892536",
+    "coop": false
   },
   {
     "appId": 1431100,
@@ -126067,8 +126040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "First there was the Whip/Nae Nae, now it’s time to Wear The Purp with the greatest rappers of all time*! Dance along with the Whiteboyz Wit Attitude in an epic FMV rhythm game, and celebrate the launch of their new album The Pursuit of Money.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411670/header.jpg?t=1657633765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411670/header.jpg?t=1657633765",
+    "coop": false
   },
   {
     "appId": 1394410,
@@ -126202,8 +126175,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Casual farming simulator with unique, flexible gameplay. Autoclicker is built-in and free. Gather resources, upgrade critters and buildings, sell your farm when you want a bigger one and never stop expanding.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411200/header.jpg?t=1601827703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411200/header.jpg?t=1601827703",
+    "coop": false
   },
   {
     "appId": 1411710,
@@ -126211,8 +126184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Check out this game, its a puzzle game to test your speed and ability to go through mazes quickly. you take your forklift and you race it around pushing blue and red blocks, placing your red blocks into the striped zones to move to the next levels and beat the time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411710/header.jpg?t=1601800335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1411710/header.jpg?t=1601800335",
+    "coop": false
   },
   {
     "appId": 1394680,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Skate, jump, and claw your way through endless chaos! Astro Felix is a fast-paced, endless, retro-style platformer starring a fearless space cat on skating wheels.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791540/afca6cd40a3de26358469c71f4237e3caea1b55a/header.jpg?t=1759142590",
+    "coop": false
+  },
+  {
+    "appId": 5356630,
+    "name": "Lab Rats Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356630/c730299bee7ffa6d239c160c491d5d3bac96898c/header.jpg?t=1792055838",
+    "coop": false
+  },
+  {
+    "appId": 4110610,
+    "name": "IT BEGAN Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "IT BEGAN is a single-player tactical horror shooter set in a sunken world of cults, monsters, and your own fears — where escape is no longer an option.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4110610/44e4c5ab5c6b4e122ce2fb82e9192a6bc7e3ad2a/header.jpg?t=1792053131",
+    "coop": false
+  },
+  {
+    "appId": 5408000,
+    "name": "YBR-You Break Rock Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408000/de1d596ebb6160882ccd2616a8fee1ca86cb6561/header.jpg?t=1792053335",
     "coop": false
   }
 ];
