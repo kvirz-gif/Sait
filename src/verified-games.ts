@@ -55889,15 +55889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200230/5b12615310c5176ea1e8521d5228fd499ca13829/header.jpg?t=1791933138"
   },
   {
-    "appId": 4962300,
-    "name": "Potion-making: Path of the Alchemist Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Welcome to the demo of Potion Making Practice - the digital version of the cult classic board game! Brew elixirs, earn movement tokens, and reach three Places of Power to reignite the Flame of Life.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962300/e6d725d6ef965d55a409e41ca9a345360d7e9ed6/header.jpg?t=1796054859"
-  },
-  {
     "appId": 5221660,
     "name": "9.8 Demo",
     "kind": "demo",
@@ -81737,15 +81728,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057590/5a6f93e41389c1266aae96c7f9dff2f3fe247226/header.jpg?t=1788921419"
   },
   {
-    "appId": 4964520,
-    "name": "Fantasy Idle RPG Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "From the solo developer of Idle Trillionaire, set in a world of knights, dragons, dungeons, and magic. Purchase cards to earn gold and experience, unlock new quests, and watch your character grow. Every card is hand written with a touch of the developers signature humor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964520/a67f92a2785439cd091fd65d7b1290a630224cb5/header.jpg?t=1793212530"
-  },
-  {
     "appId": 5101660,
     "name": "Until I Reclaim It Demo",
     "kind": "demo",
@@ -87551,15 +87533,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016780/a6e81196e8992d642521abfefaf3ed2aa017595f/header.jpg?t=1793698065"
   },
   {
-    "appId": 4963230,
-    "name": "Toey Weedz Smoke Dead Mirror Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The final death blow to your remaining sanity! Fight your way through a chaotic city in this free demo and survive the rat plague in the subway station. Classic retro military shooter action, pitch-black humor, and maximum stoner-trash await you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4963230/1ecef28337d324f534e41b58fb9c1784803bbc3d/header.jpg?t=1795004677"
-  },
-  {
     "appId": 5011740,
     "name": "Selubra Demo",
     "kind": "demo",
@@ -92274,15 +92247,6 @@ export const verifiedGames: Game[] = [
     "description": "You are the heroine of a fantasy story… except you're a sword! Světlavoda is an old historical city, and you're just a Sword in Stone, asleep in the local library. None of it ever seemed to matter to you — until you woke up. You're given one chance: take human form and live in this city.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932240/fceeaa160d69ab80caceee0496258a8c57c1e5dc/header.jpg?t=1790762858"
-  },
-  {
-    "appId": 4964220,
-    "name": "Cyber Dive Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964220/86b42b50248739c8b793d2a05923f64c2178058a/header.jpg?t=1784918211"
   },
   {
     "appId": 4833730,
@@ -103081,8 +103045,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Be Your Own Boss!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395330/header.jpg?t=1687819837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395330/header.jpg?t=1687819837",
+    "coop": true
   },
   {
     "appId": 2248190,
@@ -113503,8 +113467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Human Diaspora is a Retro First-Person Shooter where you fight your way to save the remnants of your family and find what is happening on the post-human colony planet. Take action against small and big enemies. Are you up to the challenge and save humanity?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395420/header.jpg?t=1688988947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395420/header.jpg?t=1688988947",
+    "coop": false
   },
   {
     "appId": 1921270,
@@ -125869,8 +125833,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Unlike other similar soccer games, the user controls a single player instead of an entire team! World of Soccer RELOADED combines individuality and team play!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395310/header.jpg?t=1613845254"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395310/header.jpg?t=1613845254",
+    "coop": true
   },
   {
     "appId": 1091590,
@@ -126175,8 +126139,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience VR combat as if you were an anime character with special abilities!Draw a magic circle with your own hands! Swinging the sword sends a slashing wave into the air.PvP and PvE VR action game. Enjoy the speedy and tense combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394410/header.jpg?t=1618922715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394410/header.jpg?t=1618922715",
+    "coop": true
   },
   {
     "appId": 551130,
@@ -126292,8 +126256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Prologue to Almost My Floor, an upcoming horror-themed point'n'click adventure. Alex is a real fan of creepy stuff and horror movies, but he never expected to experience it himself just by taking the elevator back home! Can he avoid the madness and deal with the evil he's up against?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395230/header.jpg?t=1740846725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395230/header.jpg?t=1740846725",
+    "coop": false
   },
   {
     "appId": 1411200,
@@ -126319,8 +126283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A Low res horror game 14 years in the making, Soul Catcher has the player take the role of one of six characters who find themselves in a nightmarish remote mountainside trying to save a loved one from a demon worshiping cult. Navigate the mansion, solve the puzzles and evade the horrors that lurk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394680/header.jpg?t=1727446183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394680/header.jpg?t=1727446183",
+    "coop": false
   },
   {
     "appId": 1273570,
@@ -126481,8 +126445,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Raid is a three dimensional, base building tower defense game. Build and upgrade towers, capture castles and defend against increasing waves of enemies. Expend your coin in efforts to fend off your attackers while preparing for the final wave before you can move onto the next plot of land.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395180/header.jpg?t=1601260086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395180/header.jpg?t=1601260086",
+    "coop": false
   },
   {
     "appId": 1402460,
@@ -126661,8 +126625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Doobies journey in the land of Gump",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394400/header.jpg?t=1767982379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394400/header.jpg?t=1767982379",
+    "coop": true
   },
   {
     "appId": 1295750,
@@ -126769,8 +126733,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Classic Tic Tac Toe / Noughts &amp; Crosses game with a minimalist style.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1396490/02b7e1c06fdaf163cd9a4a289cd42fb0fb59da5d/header.jpg?t=1777219137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1396490/02b7e1c06fdaf163cd9a4a289cd42fb0fb59da5d/header.jpg?t=1777219137",
+    "coop": true
   },
   {
     "appId": 1397040,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405290/dc228932767e2a20a9c993292755d4b0793efe5e/header.jpg?t=1794220687",
+    "coop": false
+  },
+  {
+    "appId": 5056650,
+    "name": "Scale-A-Building Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A game about scaling a building",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056650/631568ce5ab23dec6dbf3dc8b002ab0948e1088f/header.jpg?t=1792089789",
+    "coop": false
+  },
+  {
+    "appId": 4925940,
+    "name": "Rats Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Survive endless hordes of rats in a fast-paced survivors-like game, upgrade your abilities, and fight to stay alive as the chaos intensifies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4925940/5a2ae508aa2bf2947d7209ffa966885a8d68b71d/header.jpg?t=1792088983",
+    "coop": false
+  },
+  {
+    "appId": 5406950,
+    "name": "The Death... And After? Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406950/ec82719cf8f3e8fae5ac76f8bafac6efae479acf/header.jpg?t=1792086775",
+    "coop": false
+  },
+  {
+    "appId": 5386920,
+    "name": "Perfectly Fair Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386920/34137d35d87086ae131465c64f051e15a5e93900/header.jpg?t=1792086347",
     "coop": false
   }
 ];
