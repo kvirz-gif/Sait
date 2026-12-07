@@ -77243,7 +77243,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Connect nodes to generate, transform, and blend colors in a relaxing factory automation game. Discover new recipes, unlock powerful nodes through research, and design increasingly efficient production networks as your color factory grows.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156310/d50316532624e6b3b12d4eef9c4af3861fa05a3e/header.jpg?t=1796366794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156310/d50316532624e6b3b12d4eef9c4af3861fa05a3e/header.jpg?t=1796432868"
   },
   {
     "appId": 4905220,
@@ -91394,15 +91394,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974800/66e4240560831af3e63a875d888da9bd59d60807/header.jpg?t=1785520827"
   },
   {
-    "appId": 4940880,
-    "name": "Garbage King Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A short turn-based resource management and strategy roguelike where you manage a collapsing empire. Gather resources, construct buildings, manage your army, survive disasters, and keep the empire alive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940880/4d78fff45225b88106d8376ab0e12d94c9fe0972/header.jpg?t=1786008655"
-  },
-  {
     "appId": 4882630,
     "name": "Voidrend Demo",
     "kind": "demo",
@@ -91563,15 +91554,6 @@ export const verifiedGames: Game[] = [
     "description": "In this cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665710/496cbc2468b2c5eece573850367a8cd586070a8f/header.jpg?t=1792945297"
-  },
-  {
-    "appId": 4941700,
-    "name": "Organomancer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In Arkwright’s underworld, build an organ-trafficking empire! Rush to the aid of patients seeking your help, protect your suppliers’ reputations, evade Commissioner Tyburn and keep the Syndicate happy. In Arkwright, sovereign isn’t the only currency.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941700/993173860ad299c050ebf3bf44506a3bce6ade7c/header.jpg?t=1789416098"
   },
   {
     "appId": 4929660,
@@ -96270,15 +96252,6 @@ export const verifiedGames: Game[] = [
     "description": "Tale Sweeper blends incremental progression with light loot mechanics. Hack and slash monsters, complete quests, and gather gold and materials. Use your loot to upgrade a massive skill tree, craft powerful weapons, and buy potions to gear up for your next adventure!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786320/d08a1ec40e0483e412a7b9e8331fa5601399a940/header.jpg?t=1786426974"
-  },
-  {
-    "appId": 4941000,
-    "name": "Witchtower: Spell Siege Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941000/412ee08ca462d9e9d3f1f30d070b295432fd987c/header.jpg?t=1784080102"
   },
   {
     "appId": 4905970,
@@ -119776,8 +119749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are the chosen, free of all, but in order to transcend, you must be the servant of many. For in order to gain the weak, ye must become the weak. Enter the Void, and walk the path of the Enigma. For many chase a corruptible crown, and you must prove that you are incorruptible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368480/header.jpg?t=1631810022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368480/header.jpg?t=1631810022",
+    "coop": false
   },
   {
     "appId": 1347250,
@@ -120190,8 +120163,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Online Football Game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370600/header.jpg?t=1726884168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370600/header.jpg?t=1726884168",
+    "coop": true
   },
   {
     "appId": 1262500,
@@ -124600,8 +124573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rezzil Index Lite is built on the same soccer simulation technology being used today in soccer clubs around the world to coach elite Premier League level players. Step onto the pitch and give it your best shot in Rezzil Index Lite's drills and challenges - VR soccer just got real.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370130/header.jpg?t=1627046480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370130/header.jpg?t=1627046480",
+    "coop": false
   },
   {
     "appId": 1485250,
@@ -126256,8 +126229,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fantasy beat'em'up with a bit of RPG flavor and couch co-op. Explore open map, fight brutal enemies, find and equip weapons, armor and artifacts, make your hero stronger by gaining experience and learning unique perks and combat moves!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369770/header.jpg?t=1621375537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369770/header.jpg?t=1621375537",
+    "coop": true
   },
   {
     "appId": 1393740,
@@ -126715,8 +126688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Arts And Craft Islands Awaits for your arrival, Join Coyote and General Warthog on a tropical Platforming Adventure across this creative archipelago, to save The Craft Kingdom from the Evil Captain Fat Cat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367780/header.jpg?t=1601049232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367780/header.jpg?t=1601049232",
+    "coop": false
   },
   {
     "appId": 1363430,
@@ -126895,8 +126868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "𝗘𝗥𝗖 𝗥𝗼𝘃𝗲𝗿 𝗠𝗲𝗰𝗵𝗮𝗻𝗶𝗰 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲 is an e-tournament based on the world's only simulator for repairing Mars Rovers. Take part in solving challenging tasks and become the master of leader board.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368970/header.jpg?t=1728554956"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368970/header.jpg?t=1728554956",
+    "coop": false
   },
   {
     "appId": 1371090,
@@ -126904,8 +126877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Go to the street and become the most wanted racer dominating the Underground.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371090/header.jpg?t=1726573426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371090/header.jpg?t=1726573426",
+    "coop": true
   },
   {
     "appId": 1212710,
@@ -127183,8 +127156,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Sandbox multiplayer farming simulation with no rules. Online &amp; Offline play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369400/header.jpg?t=1600651683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369400/header.jpg?t=1600651683",
+    "coop": true
   },
   {
     "appId": 1377150,
@@ -127336,8 +127309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A challenging collectathon platformer. You play as the character Nate attempting to save the kingdom from it's new invasive species. Play through 12 different levels spanning 3 unique worlds to reach the Starleon Kingdom and defeat Abaddon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370250/header.jpg?t=1685540023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370250/header.jpg?t=1685540023",
+    "coop": false
   },
   {
     "appId": 1350080,
@@ -127642,8 +127615,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Create your character, pick your ally and assemble a powerful team of over 70 champions. Fight your way through the VR Arena and become the greatest champion of the entire universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371350/header.jpg?t=1682944837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371350/header.jpg?t=1682944837",
+    "coop": true
   },
   {
     "appId": 1304070,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A caring teacher at your desk who will motivate and support you.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000510/cd26d4ace37328afc480293c9c4ffa75149d4122/header.jpg?t=1790596331",
+    "coop": false
+  },
+  {
+    "appId": 5390290,
+    "name": "Cozy Cottontail Desktop Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390290/f1753a059271e9ce12ca75d7b1570449aea1242a/header.jpg?t=1792165381",
+    "coop": false
+  },
+  {
+    "appId": 5334690,
+    "name": "Island Core Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334690/d0e3db8a232c1f93fe084fe36746bf86ca40fdb2/header.jpg?t=1792164786",
+    "coop": false
+  },
+  {
+    "appId": 5082510,
+    "name": "Skybreak Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Free demo for Skybreak. Learn the physics-driven flight model, run the practice drills, cruise the city in Free Roam, and fight AI drones in Team Deathmatch and Destroy the Base. Offline, no account needed. Online multiplayer is in the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082510/9f696fd7dbe52c9268640b99ca85c9bdc6f0b873/header.jpg?t=1792192433",
     "coop": false
   }
 ];
