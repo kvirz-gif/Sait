@@ -90436,8 +90436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive right into the crazy mix of extreme sports, vehicular destruction and break-neck speeds in a winner-takes-all elimination tournament between 18 players. Master the unique ejection mechanic allowing you to take to the skies to leave your rivals in the rear-view!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366850/header.jpg?t=1725013662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366850/header.jpg?t=1725013662",
+    "coop": true
   },
   {
     "appId": 2345570,
@@ -92438,15 +92438,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947750/418d00c6129c8097636300e9492879dc6a1666f7/header.jpg?t=1794700816"
   },
   {
-    "appId": 4936510,
-    "name": "Sealbound: Cthulhu Rising Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A Lovecraftian card battle game. Pair two heroes, roll across a board-game dungeon, and assemble combos that break the numbers wide open — before the Doom Counter hits ten and the world gates collapse for good.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936510/c6dca6f725f16560057c56453d8d9129f94e3c93/header.jpg?t=1784874899"
-  },
-  {
     "appId": 4965830,
     "name": "Tarrowmorr - Demo",
     "kind": "demo",
@@ -92535,15 +92526,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4372360/7e6105c1c93d62a3ff9e1791b7e3f42206d6b76e/header.jpg?t=1784825835"
-  },
-  {
-    "appId": 4938140,
-    "name": "UKNON Jones - Fighters Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A spin-off of the series: &quot;UKNON Jones &amp; Guynelk&quot; and developed by one person. A colorful, dynamic 2.D fighting game playable locally or online with characters possessing unique and varied abilities.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938140/73196e615d543ce7d32c36a962c167b67520670c/header.jpg?t=1795188458"
   },
   {
     "appId": 4527000,
@@ -96450,15 +96432,6 @@ export const verifiedGames: Game[] = [
     "description": "Haunted Echoes is a raw psychological horror game experienced through a bodycam perspective. Explore abandoned, eerie locations, manage your limited flashlight, face terrifying anomalies hidden in the dark, and try to survive a nightmare where every single move is being recorded.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883850/fc7f5870609b35834577ccfe55d9e2034d0a3ac8/header.jpg?t=1794914703"
-  },
-  {
-    "appId": 4938510,
-    "name": "Descent of Yomi Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The free demo of Descent of Yomi, a Japanese-folklore roguelike deckbuilder. Play through Chapter 1 — forge your deck, cut down yokai, and master the killing blow and the &quot;rewind of the afterlife.&quot; Enjoyed it? Wishlist the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938510/9657416fe10f08671c22f8a27ebc892dc64c598d/header.jpg?t=1787895001"
   },
   {
     "appId": 4872910,
@@ -125950,8 +125923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Emperor’s Own is a story-driven adventure game with RPG elements, set in an alternate universe, inspired by the Russian Empire at the dawn of the 19th century. It features multi-dimensional characters, difficult moral dilemmas, and a mature, branching narrative.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364800/header.jpg?t=1667202538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364800/header.jpg?t=1667202538",
+    "coop": false
   },
   {
     "appId": 1449750,
@@ -126247,8 +126220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ASTRA is an FPS with some platform twist to it, placed in an alien club. As an infiltrated human, you'll have to find and destruct the stolen generators, avoiding the enemies' attacks, who will get in your way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363810/header.jpg?t=1684861892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363810/header.jpg?t=1684861892",
+    "coop": false
   },
   {
     "appId": 1385670,
@@ -126670,8 +126643,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Among the 18 people who have a heart of justice, there is an evil that seeks murder. It is a mysterious and malicious death game of justice ADV. This is a free game made by an individual. Please note that this is an unfinished work.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367580/header.jpg?t=1781410420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367580/header.jpg?t=1781410420",
+    "coop": false
   },
   {
     "appId": 1382200,
@@ -126751,8 +126724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combining survival horror and static wave shooting, Propagation VR will get your adrenaline pumping as you try to survive a zombie apocalypse. Armed only with your guns and your fists, fight off terrifying zombies and other multi-species mutants. Will you get out alive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363430/header.jpg?t=1754038854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363430/header.jpg?t=1754038854",
+    "coop": false
   },
   {
     "appId": 1376870,
@@ -127228,8 +127201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jackie Shields wakes up to find everything in her world a little different than she remembers it. Trapped between her own dimension and a parallel one, she soon realizes that nothing can remain unchanged in her life. Especially not herself...because the other dimension has a Jackie of its own!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366060/header.jpg?t=1646147460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366060/header.jpg?t=1646147460",
+    "coop": false
   },
   {
     "appId": 1326170,
@@ -127273,8 +127246,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "While constantly working on a video game without any rest, a college student who's about to graduate quietly slipped into slumber several times. In those lucid dreams, he found himself in the game he was working on, the fantasy world of Dragon Spirits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363490/header.jpg?t=1755519628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363490/header.jpg?t=1755519628",
+    "coop": false
   },
   {
     "appId": 1167460,
@@ -127462,8 +127435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "--Dead or Discover Try to win undetected by the enemy! Real turn-based strategy",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364150/header.jpg?t=1596833820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364150/header.jpg?t=1596833820",
+    "coop": true
   },
   {
     "appId": 1105240,
@@ -127651,8 +127624,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "&quot;General War Memories&quot; is a 2.5D style MMO. It allows players to be involved in the endless battle of World War II and allows players to truly feel the scene of World War II.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367720/header.jpg?t=1629199378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367720/header.jpg?t=1629199378",
+    "coop": true
   },
   {
     "appId": 1361480,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4403680/0fc160ce05987d15130842b80f008f5b22027f75/header.jpg?t=1792521347",
+    "coop": false
+  },
+  {
+    "appId": 3454930,
+    "name": "Shadows Of Memory ll",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Go home, Alice. The past awaits you. This is the second chapter in the horror visual novel trilogy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454930/header.jpg?t=1788878407",
+    "coop": false
+  },
+  {
+    "appId": 4000100,
+    "name": "Dark Watching Chapter 1 ",
+    "kind": "free",
+    "genre": "Action",
+    "description": "your goal is to find your sister that went missing. Solve simple puzzles and avoid being found by the Watcher.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000100/d14c833986c559c8e75dd05fd89f7ed241f899f7/header.jpg?t=1793622015",
+    "coop": false
+  },
+  {
+    "appId": 4000510,
+    "name": "Your Teacher",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A caring teacher at your desk who will motivate and support you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000510/cd26d4ace37328afc480293c9c4ffa75149d4122/header.jpg?t=1790596331",
     "coop": false
   }
 ];
