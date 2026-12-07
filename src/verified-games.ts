@@ -73319,7 +73319,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Write Python-style code to program a repair patcher and rescue a corrupting 1.44MB floppy. Start with four commands; each file you restore unlocks loops, variables, functions and lists, until the rescue runs itself. The whole game fits on one floppy. The free demo runs until the soundtrack returns.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139920/1c1afadde505e8b04608b0708340d05c66746bfb/header.jpg?t=1791306256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139920/1c1afadde505e8b04608b0708340d05c66746bfb/header.jpg?t=1796406663"
   },
   {
     "appId": 4627080,
@@ -96011,15 +96011,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938630/57509047a941215dfac333a84a079152581ea11a/header.jpg?t=1793787259"
   },
   {
-    "appId": 4922170,
-    "name": "JettFuel+ Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922170/bf51aa656cf3d45b4be28dfbd895d301508a3ba9/header.jpg?t=1784299034"
-  },
-  {
     "appId": 4956310,
     "name": "Hammered Heroes Demo",
     "kind": "demo",
@@ -96245,15 +96236,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799900/7f364578a9126c48ca7f13e1bd02da3066faad6f/header.jpg?t=1794419338"
   },
   {
-    "appId": 4923550,
-    "name": "My Racing Car Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Drag rusted wrecks from the scrapyard and rebuild them from scratch, one part at a time. A raw open-world driving life-sim — fix your car, fuel it, and hit the road. Race for cash, explore a living forest town, and survive the grind. Drive. Don't stop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923550/301555b91b9a6f5cb202c34dedf8d5818d78d04c/header.jpg?t=1796135379"
-  },
-  {
     "appId": 3883080,
     "name": "Nui Goes to Town! Demo",
     "kind": "demo",
@@ -96261,15 +96243,6 @@ export const verifiedGames: Game[] = [
     "description": "Nui Goes to Town is a psychological horror game where you explore and interact with various animals - helping them with chores and discovering the dark secrets behind the world around you. You cut grass, dig holes, and stab....things.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883080/27772c3be1f4052450692e3a0a802721b07b5728/header.jpg?t=1784433546"
-  },
-  {
-    "appId": 4922850,
-    "name": "Mike the Hooper Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Mike the Hooper is a 2D basketball puzzle platformer where you shoot hoops, open doors, and help Mike get home. Find your way through each level, make tricky shots, and overcome platforming challenges along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922850/ccc2030d7487f53b4ae5ebe6e1b7ed6f67060276/header.jpg?t=1784664351"
   },
   {
     "appId": 4931240,
@@ -97098,15 +97071,6 @@ export const verifiedGames: Game[] = [
     "description": "Build the city. Watch it breathe. A city sim stripped to its essentials and pushed somewhere new. No popups. No budget spreadsheets. No fires to put out. Just zoning, roads, and a city that responds. Every vehicle, every commuter, every truck calculates its own path.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907990/82ad09c8c40754f149b9680c41b606afb834d975/header.jpg?t=1791290445"
-  },
-  {
-    "appId": 4922710,
-    "name": "Thugz VS Zombies Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your block defense, recruit wild THUGZ, earn cash, upgrade your crew, and survive the first boss fight in this cartoony tactical zombie defense demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922710/7a02cc42f60ada67bc2268c37d551676d125cb04/header.jpg?t=1783476828"
   },
   {
     "appId": 4858890,
@@ -123520,8 +123484,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Blocky Ball is a brand new take on a classic concept! Although its in offline only mode, you can still compete against the bot and see where we started out! Think of it as a museum piece! To continue the online party, check out the sequel Blocky Ball OT!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343040/header.jpg?t=1759421293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343040/header.jpg?t=1759421293",
+    "coop": false
   },
   {
     "appId": 765450,
@@ -126607,8 +126571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Put on your football player’s uniform, lace up your football shoes, and do not forget your shin guards. Join Robin on his big adventure against the thieving American football team. Players experience the adventures of Robin in numerous levels. Collect credits and improve his equipment and skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1346700/header.jpg?t=1683041687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1346700/header.jpg?t=1683041687",
+    "coop": false
   },
   {
     "appId": 670720,
@@ -128299,8 +128263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tread lightly in the ice cold heart of fear. DR MILOS REVENGE is a challenging horror experience with suspenseful stealth gameplay, light puzzle solving and minimal hand-holding. Unlock Nightmare Mode after beating the game, a much more challenging and definitive way to experience the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343850/header.jpg?t=1674752918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343850/header.jpg?t=1674752918",
+    "coop": false
   },
   {
     "appId": 1335350,
@@ -128353,8 +128317,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An experimental game. Simultaneous turn-based sci-fi combat. Simple controls, deep gameplay inspired by chess. Designed for randomised, 10 minute, low-stress, tactical matches to make you think. Play the first chapters and the arcade mode for free. Support development with feedback.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1344950/header.jpg?t=1722883450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1344950/header.jpg?t=1722883450",
+    "coop": false
   },
   {
     "appId": 1348270,
@@ -128443,8 +128407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After discovering his origins and enhanced abilities, Senko trains and masters them until perfection. Now he will need them to confront the horde of alien invaders looking to destroy his beloved city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1346310/header.jpg?t=1668344664"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1346310/header.jpg?t=1668344664",
+    "coop": false
   },
   {
     "appId": 1335030,
@@ -128551,8 +128515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Homeland: Lay to Rest is a third person action-adventure game about a monk in training who fights corrupted guardians with a thrown homing weapon to redeem their overrun childhood home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1344810/header.jpg?t=1670244038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1344810/header.jpg?t=1670244038",
+    "coop": false
   },
   {
     "appId": 1320400,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Lead the critters home as a retired Wizard, a caretaker of the world in this charming student project that takes you across floating islands and magical puzzles. Harness the energy of nature to fuel helpful spells. But beware, nature might fight back.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018430/f0a6b47332bdaa5f1299a2247dd6e016693ed995/header.jpg?t=1765810914",
+    "coop": false
+  },
+  {
+    "appId": 5265980,
+    "name": "DeepRise Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265980/8ecb6eaf4782200f6eb982801d968b1490b49d92/header.jpg?t=1792248897",
+    "coop": false
+  },
+  {
+    "appId": 5361930,
+    "name": "Deck Drop Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Perfect your deck or watch it burn! Deck Drop is a Roguelike Deckbuilder inspired by Chinese Poker and Balatro. Can you beat the Tipping Point?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361930/6d12e5a29bfecc77e610f4e1d63a79763fe830d2/header.jpg?t=1793868971",
+    "coop": false
+  },
+  {
+    "appId": 5392260,
+    "name": "Echoes of Another Sky Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392260/92e3ade95050d32cbeb83e6b961f1e592b4d36f1/header.jpg?t=1792243770",
+    "coop": false
+  },
+  {
+    "appId": 4075750,
+    "name": "方寸三国 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "《方寸三国》是一款融合了征战模式的自走棋策略游戏。你将掌控三国时期的一方势力，组建属于你的强力队伍，攻城掠地，逐步实现天下一统的宏图伟业。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/0d871ffb0ea3d303df46856490ebadcf91139233/header.jpg?t=1792243019",
     "coop": false
   }
 ];
