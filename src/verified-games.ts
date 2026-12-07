@@ -82103,7 +82103,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A roguelike deckbuilder that swaps cards for dice. Rebuild your dice face by face, back them with relics, and turn a single poker hand into thousands of times the target score. Not that Wonderland's Queens will stand for it.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884150/f5af5202876014efb856ee5ffb692bbaf311da6b/header.jpg?t=1795000151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884150/3dc3806918fd1060af9a5bdff61c7f11eaed0d09/header.jpg?t=1796423957"
   },
   {
     "appId": 5086610,
@@ -82535,7 +82535,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Skip stones as far as you can in this relaxing incremental game. Launch, bounce across the water, upgrade, and go further with every throw. Buy new upgrades and powers to become the ultimate stone skipper.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758450/01f2f365c9f70caed07245f535092bd8a6b79f87/header.jpg?t=1792016459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758450/01f2f365c9f70caed07245f535092bd8a6b79f87/header.jpg?t=1796562425"
   },
   {
     "appId": 4592220,
@@ -82589,7 +82589,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "This is an incremental game where you collect resources with your mouse, use those resources to unlock new buildings, and develop your village. Enhance your gathering abilities, unlock various buildings one by one, and turn your small village into a thriving community!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093420/18019843ea6221ba1e5b00780b86290d8d535907/header.jpg?t=1795796854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093420/18019843ea6221ba1e5b00780b86290d8d535907/header.jpg?t=1796636713"
   },
   {
     "appId": 5024620,
@@ -82769,7 +82769,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A speedy physics ball platformer inspired by Sonic Adventure and Ballance. Spin Dash, grind rails, and roll through a sunny Frutiger Aero world, solo or in online co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011940/c5e78b4bf7810a442b897da9c6ad27f7e77236f5/header.jpg?t=1792323619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011940/4a4c0c71726d8de61743cca07df759db835ff0e2/header.jpg?t=1796501228"
   },
   {
     "appId": 4851320,
@@ -84487,8 +84487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Supreme Fighters is a beat ‘em up combo style fighting game set in an urban fantasy environment. With enough playable characters you are guaranteed to find your own preferred fighting style and become The Supreme Fighter!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393680/header.jpg?t=1744280815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393680/header.jpg?t=1744280815",
+    "coop": true
   },
   {
     "appId": 2694220,
@@ -106690,8 +106690,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "⚠️ Note from the Developer Mythicard is a small free project I created back in 2020 during the pandemic. It’s no longer in active development or being updated, but I’m keeping it available for anyone who wants to check it out. Mythicard is an Online Auto Battler game based on Mythology.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393460/header.jpg?t=1761832714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393460/header.jpg?t=1761832714",
+    "coop": true
   },
   {
     "appId": 2177320,
@@ -124600,8 +124600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the midst of a site-wide containment breach, you must team up with other Class-D personnel to escape the underground, isolated facility while evading the dangerous anomalies that have breached containment.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394270/header.jpg?t=1638071021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394270/header.jpg?t=1638071021",
+    "coop": true
   },
   {
     "appId": 1281420,
@@ -125554,8 +125554,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DogFight is a &quot;Windows mixed reality&quot;- headset flight combat experience game. The focus of the game is to give a virtual reality cockpit experience of a world war 2 pilot. The game can be played using basic keyboard controls without having to deal with complex flight simulation controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391940/header.jpg?t=1609767738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391940/header.jpg?t=1609767738",
+    "coop": false
   },
   {
     "appId": 1440890,
@@ -125986,8 +125986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover, battle and explore this vast world of single player adventure. Make use of unique powers weapons and abilities and meet the charismatic characters that live in each biome. Will you be able to discover the great secret that Vincula holds?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393740/header.jpg?t=1652746071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393740/header.jpg?t=1652746071",
+    "coop": false
   },
   {
     "appId": 1441680,
@@ -126256,8 +126256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Block Arena is an exciting online game where you try to stay alive on a constantly breaking map!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393100/header.jpg?t=1604798530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393100/header.jpg?t=1604798530",
+    "coop": true
   },
   {
     "appId": 1429740,
@@ -126499,8 +126499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Demo for Power of Ten, a single star fighter trying to save as many civilians as possible before they are overrun by a marauder armada. You'll need to gather new weapons, upgrade your ship, find resources, trade with other ships and more to overcome the challenge before you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394090/header.jpg?t=1728952728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1394090/header.jpg?t=1728952728",
+    "coop": false
   },
   {
     "appId": 1359110,
@@ -126544,8 +126544,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a new concept card and flag game with the theme of Vietnam War. It is a light snack game prepared for the leisure transition of players who are tired of playing large-scale games like me and hand injured players. 2020.8.10",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392590/header.jpg?t=1724692120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392590/header.jpg?t=1724692120",
+    "coop": false
   },
   {
     "appId": 1409710,
@@ -126580,8 +126580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Leap over treacherous chasms, navigate past a sea of hazards, and locate all 12 bananas as you embark on an epic quest and travel the patience-testing path that lies ahead in this infuriatingly challenging, unforgiving, puzzling, memey platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393270/header.jpg?t=1600281807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1393270/header.jpg?t=1600281807",
+    "coop": false
   },
   {
     "appId": 1406740,
@@ -126859,8 +126859,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Back to the roots of a 90's style JRPG! Depending on the player's actions, the shape of the game changes in various ways. This is a full-length RPG with a combination of scenario and freedom. This game is in Japanese only.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392040/header.jpg?t=1601950405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392040/header.jpg?t=1601950405",
+    "coop": false
   },
   {
     "appId": 1397010,
