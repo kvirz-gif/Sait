@@ -77837,7 +77837,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Run your own trading card shop. Rip packs chasing the big pull, price the shelves, hire staff, and duel your customers in Battleforge, a full TCG built into the game. This free demo covers your shop's first full Spring season, and your save carries straight into the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062190/8dc41e8b422ca467ca16e346564acb4a56b61e1c/header.jpg?t=1788570687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062190/8dc41e8b422ca467ca16e346564acb4a56b61e1c/header.jpg?t=1796615168"
   },
   {
     "appId": 5134690,
@@ -77874,15 +77874,6 @@ export const verifiedGames: Game[] = [
     "description": "A racing platformer. Take control of a ball and set off on a wildly dangerous adventure. Master your momentum, chain power-ups, outwit the enemies on your tail, and whatever you do — don't fall. Play Solo with the demo version.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737550/9ab5cb918b32f205cb5ea9b556a863b0c2a1e543/header.jpg?t=1788246036"
-  },
-  {
-    "appId": 4943040,
-    "name": "Clogwork Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "CLOGWORK is a factory automation game. Cut, glue and rotate pieces into the shapes you need. Build conveyor belts and logic circuits, prevent jams, and deliver finished shapes to the Hub. Build in 2D, or switch to 3D at any time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943040/94a8105c4d7d4dec56b052645b4b82775feb3478/header.jpg?t=1794992736"
   },
   {
     "appId": 5174200,
@@ -78422,7 +78413,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Run a haunted attraction where you scare guests, harvest their emotions, automate production chains, and manage a team of monsters. Hide evidence of &quot;accidents&quot; before the supernatural bureau comes looking.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077440/9efe2b8e2c61960abec9eebca85d978a544769e3/header.jpg?t=1795247402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077440/9efe2b8e2c61960abec9eebca85d978a544769e3/header.jpg?t=1796613284"
   },
   {
     "appId": 4366950,
@@ -78476,7 +78467,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Drive the Cinderline as an anthropomorphic bird, exploring strange towns in an aging system. Gather ingredients to create the last S’MORE and deliver its delight to the Heart that keeps the system alive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1794529516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1796613748"
   },
   {
     "appId": 5075290,
@@ -90926,15 +90917,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021230/7015a8b5ed52683465b4b5c5981dcc6d3cc151f5/header.jpg?t=1785827218"
   },
   {
-    "appId": 4942260,
-    "name": "Vanguard Valiants Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Reclaim the lands taken by the Zahar. Build and lead armies to recover the villages seized by the enemy. Acquire better weapons and manage your soldiers throughout the liberation campaign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942260/bc68cffa512ef4870a6727765a06530458b925b8/header.jpg?t=1785808833"
-  },
-  {
     "appId": 5024410,
     "name": "TypeSlingers Demo",
     "kind": "demo",
@@ -91259,15 +91241,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4136920/3464572d10fe1307f71bac8ac587daa8a948ea43/header.jpg?t=1785570433"
   },
   {
-    "appId": 4943920,
-    "name": "The Greedy Knight demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "a snack-sized auto-battler roguelite. a greedy knight and his unreliable party fight entirely on their own; you pick the dungeon, draft their upgrades and spend the gold. the demo: two dungeons, two bosses, a money tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943920/df4818236c7c6a3e60466b05a2256a3bae2cd65e/header.jpg?t=1793197172"
-  },
-  {
     "appId": 4992090,
     "name": "Syncline Demo",
     "kind": "demo",
@@ -91311,15 +91284,6 @@ export const verifiedGames: Game[] = [
     "description": "Shape a living world in Vonkelveld's free two-act demo. Tend the First Valley, follow individual souls, then face a featured Long Winter with seven divine powers. People choose for themselves, the Chronicle remembers, and your save can continue in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004540/7142c271095bfc09cbb9f82f37d8f267fef4ab3d/header.jpg?t=1792191485"
-  },
-  {
-    "appId": 4942720,
-    "name": "Apothecary Grounds Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "No memory. No way out. Just a graveyard, a sealed crypt, and the Apothecary who hunts you. Explore the abandoned grounds, collect what you need to open the door, and discover the mystery hidden beneath the stone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942720/5455810f161553b9fafd294acaf0fcf77df69031/header.jpg?t=1785547361"
   },
   {
     "appId": 5012850,
@@ -92526,15 +92490,6 @@ export const verifiedGames: Game[] = [
     "description": "SmashCore is a short, physics based incremental game about smashing asteroids into dust with your gravity cursor and feeding it to the Core. Discover ancient technology and new ores in deep space and use your cash to buy upgrades in the huge skill tree.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949230/500681d6526c888d4de34654a0fd60d3c3933ddf/header.jpg?t=1785608108"
-  },
-  {
-    "appId": 4944030,
-    "name": "Mùa Hình (Trading-cards Season) Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944030/2a840a0db03a2914d8afd4fb3b55075ff63f2d74/header.jpg?t=1784819568"
   },
   {
     "appId": 4955230,
@@ -95712,15 +95667,6 @@ export const verifiedGames: Game[] = [
     "description": "My Cozy Cube is a cozy game about stickers. Collage stickers according to the reference, or combine them freely for your own cube. Have fun with the cozy collaging journey with your red panda guide, Chessie!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916570/23a651da3a0e482409962a13d90724408d1a64c0/header.jpg?t=1792596557"
-  },
-  {
-    "appId": 4943140,
-    "name": "Studs Up! Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943140/5e029adcf2454e6b022260e015939a4d32acb823/header.jpg?t=1793163972"
   },
   {
     "appId": 4954840,
@@ -117409,8 +117355,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A game where puking zombies try to puke over your trashcans, you have to defend your trashcans by placing automatic puking robots. Meanwhile you have to attack the zombie-printing machines.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373670/header.jpg?t=1640894515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373670/header.jpg?t=1640894515",
+    "coop": false
   },
   {
     "appId": 1841350,
@@ -124960,8 +124906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alpha 1 of Hello Neighbor 2 is back! It is a Stealth Horror Game where you’re being stalked by a mysterious creature as you try to track down Mr. Peterson who has disappeared after the events of the first game. Play against an advanced, self-learning AI that adapts to your every move.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373880/header.jpg?t=1781538077"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373880/header.jpg?t=1781538077",
+    "coop": false
   },
   {
     "appId": 1318520,
@@ -125599,8 +125545,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover an expansive online multiplayer world of battle, stories, and intrigue. Wield great weapons or conjure terrifying magics. Explore the world, solve quests, and slay great beasts and players alike.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373350/header.jpg?t=1701616853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373350/header.jpg?t=1701616853",
+    "coop": true
   },
   {
     "appId": 1462860,
@@ -126643,8 +126589,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mist of the Undead is the perfect laid back shoot em up zombies game. Fight off endless rounds of zombies meanwhile upgrading your weapons to do serious damage. Speed around the map with the speed boost and super jump. Purchase armor, or don't, can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373500/header.jpg?t=1601415928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373500/header.jpg?t=1601415928",
+    "coop": false
   },
   {
     "appId": 1414090,
@@ -127264,8 +127210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Reflect Horizons is a VR immersive art installation that explores the idea of reality within a virtual world. It borrows from familiar real-world installations, that abstract and manipulate reality, to see what happens when what's being abstracted is not actually real.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373110/header.jpg?t=1598350038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373110/header.jpg?t=1598350038",
+    "coop": false
   },
   {
     "appId": 1203500,
@@ -127291,8 +127237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Bakery Magnate is a game with a small plot in which you have to solve economic problems to keep the store afloat. At the same time, you intend to provide for your son, who constantly gets into trouble.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373780/header.jpg?t=1714229699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373780/header.jpg?t=1714229699",
+    "coop": false
   },
   {
     "appId": 1380150,
@@ -127336,8 +127282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project Crimson is a 2D action-arcade clicker where your movement is restricted to a straight line in front of you. Use objects to manipulate your movement and, with some luck and good timing, fly through 75 levels of fun and satisfying challenges. No advertisements, no microtransactions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372910/header.jpg?t=1626625874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372910/header.jpg?t=1626625874",
+    "coop": false
   },
   {
     "appId": 1044180,
@@ -127489,8 +127435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Inside the art - Oubey Samurai In this VR you’re in a tight space surrounded by the deep red of the painting. Discover “the picture behind the picture” whilst also leaving your own tracks in the painting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373310/header.jpg?t=1596704574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373310/header.jpg?t=1596704574",
+    "coop": false
   },
   {
     "appId": 1293860,
@@ -127516,8 +127462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A simple rogue like action game. Use WASD to move, use the mouse to control the player character's direction, use the left mouse button to attack and right mouse button to use skill. Also supports keyboard only mode, see details in the ingame guide.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373920/header.jpg?t=1597786237"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373920/header.jpg?t=1597786237",
+    "coop": false
   },
   {
     "appId": 1360790,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo for Skybreak. Learn the physics-driven flight model, run the practice drills, cruise the city in Free Roam, and fight AI drones in Team Deathmatch and Destroy the Base. Offline, no account needed. Online multiplayer is in the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082510/9f696fd7dbe52c9268640b99ca85c9bdc6f0b873/header.jpg?t=1792192433",
+    "coop": false
+  },
+  {
+    "appId": 2475550,
+    "name": "免费游戏 THE GAME FOR FREE",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This game is [FREE] of charge.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475550/2a196b3fa40da1c282ddc04deb3de92c9c3afdb3/header.jpg?t=1763130228",
+    "coop": false
+  },
+  {
+    "appId": 4022490,
+    "name": "Exit Dream",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A free first-person horror game about dream puzzles - unsettling, surreal and built on strange logic.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4022490/183541983119a28872fe7cc2422a5567b4faacf8/header.jpg?t=1796636174",
+    "coop": false
+  },
+  {
+    "appId": 3986990,
+    "name": "The land of Norverenda",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Ravy embarks on a heartfelt journey to Norveranda, a land only spoken of in legends. Guided by blessings and cherished memories, he must face trials, gather precious fragments of his past, and restore hope to his fading hometown.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3986990/61858f2dde4b31bdebe47292ddcfaaff9c44e7a7/header.jpg?t=1761016787",
+    "coop": false
+  },
+  {
+    "appId": 3956170,
+    "name": "ステータス確認探偵",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Check the suspect's status and solve the mystery! A status-checking mystery ADV in which a rookie detective takes on difficult cases that take place in a fantasy world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956170/45ed64960d9051fd2d57ad009ea686b5bf4532db/header.jpg?t=1763808821",
+    "coop": true
+  },
+  {
+    "appId": 3911920,
+    "name": "无限升级的战士传说",
+    "kind": "free",
+    "genre": "Action",
+    "description": "这是一款以武侠为背景的模拟放置游戏。 在经典的三英雄打宝基础上，增加了许多原创的玩法。 当前已实现的游戏职业包含战士和道士。 玩家初始化出生在安全地图“新手村”，点击游戏右上角的地图菜单，可以移动到危险地图 玩家在危险地图会自动战斗，击败怪物后获得人物经验和物品奖励 每次升级人物会增加一些基础属性，不同职业增加的属性不同 玩家可以消灭某些怪物，获得道具技能书，使用技能书可以学会技能，地图“秦皇陵”会大量产出技能书 大部分的危险地图,会有小概率出现精英怪物(boss),消灭他们会获得更好的奖励",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3911920/c45d180982a20d5c630e0cb12ea067da4ae8122a/header.jpg?t=1764360408",
+    "coop": false
+  },
+  {
+    "appId": 3957890,
+    "name": "an unplayable game?!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "a game about accessibility settings that's just a *bit* too hard for you to play effectively. 10-15 minutes in length with 30+ minutes of developer commentary!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957890/28aa780c9a3e06feda54ee7cb43d10263e8aa400/header.jpg?t=1789662845",
     "coop": false
   }
 ];
