@@ -81068,7 +81068,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In the real world, the Game of the Year is about who is more fun to play,while in the gaming world,the Game of the Year is about who can fight better.In order to compete for the title of Game of the Year,games transform into fighters and engage in combat.Duel of classic game protagonists,pvp/pve/eve",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859870/header.jpg?t=1796059868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859870/header.jpg?t=1796655993"
   },
   {
     "appId": 2610810,
@@ -81275,7 +81275,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "This is a free prologue of Forest Ranger Simulator. You have 45 minutes to explore, and have a glimpse of the story and game mechanics. Take care of forgotten nature's treasure. Build, craft, feed, clean, and manage your forest.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802660/header.jpg?t=1795463587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802660/header.jpg?t=1796600795"
   },
   {
     "appId": 2540630,
@@ -87810,15 +87810,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034700/9425bd7ead2bfcecd3d0edfd179c82eb61613f2f/header.jpg?t=1787016257"
-  },
-  {
-    "appId": 4956840,
-    "name": "AquaDesk Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "AquaDesk is a relaxing aquarium simulation that turns your desktop into a living home for tropical fish. Feed, care for, breed, and discover unique fish through genetics and unlock new features as your calm desktop aquarium grows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956840/f9dc0f5078d7abf607a6907cc952c4175bb56698/header.jpg?t=1786444107"
   },
   {
     "appId": 4894830,
@@ -95165,15 +95156,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952390/69d647120ac0e3927cdb6488bfa378caedc090b8/header.jpg?t=1792482371"
   },
   {
-    "appId": 4956010,
-    "name": "ZONE 47 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "ZONE 47 — атмосферный симулятор инспектора контрольно-пропускного пункта, действие которого разворачивается в карантинной зоне отчуждения. Проверяйте документы, обнаруживайте контрабанду, переживайте смертоносные выбросы и решайте, кого пропустить, а кого развернуть.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956010/66d10fde0edb8dc7000f8dbf01331e4ebfb6f36f/header.jpg?t=1784743718"
-  },
-  {
     "appId": 4432220,
     "name": "Conquerors: Domination Demo",
     "kind": "demo",
@@ -95721,15 +95703,6 @@ export const verifiedGames: Game[] = [
     "description": "Transit is a dark narrative adventure starring a sarcastic sock puppet in a world looping itself to death. Ride midnight trains through collapsing timelines, free traumatised souls, and search for your sister lost inside the loop.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938630/57509047a941215dfac333a84a079152581ea11a/header.jpg?t=1793787259"
-  },
-  {
-    "appId": 4956310,
-    "name": "Hammered Heroes Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956310/9f2f4b8b183220ca4489a3eeb29b36b4b2d27d65/header.jpg?t=1792119330"
   },
   {
     "appId": 4895920,
@@ -119686,8 +119659,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As a brave caveman, save the dinosaurs from extinction! Try to escape from meteorids, lava, sharp teeth and deep abysses together with your riding dinosaur.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384290/header.jpg?t=1631289189"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384290/header.jpg?t=1631289189",
+    "coop": true
   },
   {
     "appId": 1566610,
@@ -119812,8 +119785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A calming turn based puzzle game about out-manoeuvring your opponents ships by careful navigation and weapon placement. The weapons you choose, and where you place them on your boat are all part of the puzzle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384000/header.jpg?t=1788549761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384000/header.jpg?t=1788549761",
+    "coop": false
   },
   {
     "appId": 1590250,
@@ -123034,8 +123007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "How to Win is an anarchic adventure/gaming experiment where players decide the rules. Whatever you decide, that’s what happens next in our story. No matter what chaos it creates. Play through all 5 chapters of Season 1, then send us your ideas for Season 2!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386510/header.jpg?t=1633096409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386510/header.jpg?t=1633096409",
+    "coop": false
   },
   {
     "appId": 1140030,
@@ -123844,8 +123817,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Impulse, From Here&quot; is a 2D action game featuring unique aerial controls that allow you to blow yourself up in explosions as you progress! The stages are highly challenging and offer multiple routes, so there's replayability! Look at the way the cute girl gets beaten up badly!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385210/header.jpg?t=1667299031"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385210/header.jpg?t=1667299031",
+    "coop": false
   },
   {
     "appId": 1516760,
@@ -126022,8 +125995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Mutineer is a stealth oriented PvP game that takes place in the engine room of a massive warship. Take control of The Mutineer to sabotage the ship and blend in with a crowd of engineers. Another player controls The Overseer, attempting to kick the Mutineer off the ship before it's too late!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385670/header.jpg?t=1666992800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385670/header.jpg?t=1666992800",
+    "coop": true
   },
   {
     "appId": 1437680,
@@ -126409,8 +126382,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Guilt Free is a visual novel crossed with a point and click made to offer perspective on mental health and eating disorders. Navigate a couple's rocky relationship and encounter &quot;flaws&quot; or &quot;quirks&quot; that may actually be symptomatic behaviors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385950/header.jpg?t=1603821335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385950/header.jpg?t=1603821335",
+    "coop": false
   },
   {
     "appId": 1424900,
@@ -126922,8 +126895,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Every run in School of Magic is about building a new hack and slash character from scratch, but the level system is a deckbuilding card game. With each level, your spell pool grows and mutates into a unique skill tree, leading to outrageous broken builds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384550/c2caf81549dd3112be94b61b7857918ffa4a5b68/header.jpg?t=1762100331"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384550/c2caf81549dd3112be94b61b7857918ffa4a5b68/header.jpg?t=1762100331",
+    "coop": false
   },
   {
     "appId": 1392040,
@@ -127147,8 +127120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free-for-all (2-4 players) top-down shooter game available for free. An epic arena battleground featuring a unique blend of powerups and arena environments.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385690/header.jpg?t=1597996966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385690/header.jpg?t=1597996966",
+    "coop": true
   },
   {
     "appId": 1372910,
@@ -127210,8 +127183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jelly Brawl: Classic is a FREE sticky and destructive multiplayer party game where you gotta jiggle, flop, and pop your way to the top! Fight alone or against friends for freedom from a mad king across tons of stages, mini games, and modes as you wrestle to be the last jelly standing!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386040/header.jpg?t=1751419881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386040/header.jpg?t=1751419881",
+    "coop": true
   },
   {
     "appId": 1354370,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Midnight Flare is a multi episode point-and-click puzzle adventure. In this demo you explore a house in a town drowned in an eerie red glow, rummaging through objects, unlocking mechanisms, and dealing with strange characters. Can you solve the mystery of this strange house?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5325810/f02cca191941bac4cf2b094f70f33cf9403c6062/header.jpg?t=1792416767",
+    "coop": false
+  },
+  {
+    "appId": 4045860,
+    "name": "Zombie Hunter",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In an apocalyptic world full of dangers, the only thing you can trust is the weapon in your hand. Survival must be earned by yourself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045860/4b91f259dcac06f59fd97a4665bc3e5ae651c85d/header.jpg?t=1788524532",
+    "coop": false
+  },
+  {
+    "appId": 2918720,
+    "name": "Kana",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Start your Japanese learning journey by learning two of the writing systems in Japanese - Hiragana and Katakana!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918720/7da9e4874fdf92be70f4d56940688f325e9c8984/header.jpg?t=1760083816",
+    "coop": false
+  },
+  {
+    "appId": 3089640,
+    "name": "Bat Blitz",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Bat Blitz is a fast paced, top down shooter, roguelike where you have to kill bats to stay alive as long as possible.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089640/a39f3fd75f7d725206c288e663dd23d0c04c6edb/header.jpg?t=1783906763",
     "coop": false
   }
 ];
