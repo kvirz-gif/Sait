@@ -74219,7 +74219,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Not every hero saves the world. Descend into a frozen world of curses and forgotten memories Battle through deadly places, collect powerful weapons and helmets, recruit strange companions and uncover the truth buried beneath the snow and death",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132210/f0361c15ad384e59642fd5dcddeb45c0a77c3455/header.jpg?t=1790580617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132210/27c906c0fa79f2f6e2d683125ea8af8253aeab01/header.jpg?t=1796543565"
   },
   {
     "appId": 4733010,
@@ -74309,7 +74309,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build a squad of evolving cats in this free tactical roguelite deckbuilder demo. Share one hand across your team, combine cards and Cat Toys, and explore all three floors. Play manually or use Auto Play. Progress from Normal difficulty through Challenge 2.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/5989637cf2627254746a62055b5d6d7c0d6684c8/header.jpg?t=1795427008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/045fa91009c8f4e249b1cee8d5aa4eee9371f2d5/header.jpg?t=1796468946"
   },
   {
     "appId": 5187600,
@@ -74462,7 +74462,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "As CEO, build a ruthless corporate empire! Solve spatial factory puzzles, master complex supply chains, and manipulate dynamic markets to maximise profit. Mobilise local workforces, fund high-tech R&amp;D, and construct colossal megaprojects to satisfy your demanding Parent Company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193920/3d98a54f28bb0fbfc2f72cc859ed538750d3fd49/header.jpg?t=1795947884"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193920/3d98a54f28bb0fbfc2f72cc859ed538750d3fd49/header.jpg?t=1796380765"
   },
   {
     "appId": 4036120,
@@ -91502,15 +91502,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005220/a6a4d4eb5976033a0ecd3547580a8fd4cd295832/header.jpg?t=1786194442"
   },
   {
-    "appId": 4929440,
-    "name": "Flagfall Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929440/0332bec59fa52c49f267e46db5541db2f6dd94a1/header.jpg?t=1785509679"
-  },
-  {
     "appId": 4987520,
     "name": "Zombie Tag Demo",
     "kind": "demo",
@@ -95462,15 +95453,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959550/ff24071734f60fdba48bbe5d884e3bb1d463900d/header.jpg?t=1792517090"
   },
   {
-    "appId": 4928650,
-    "name": "Katana Killer Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In your hands is the ultimate weapon: a cyber katana. You are the world’s deadliest assassin. Your target is hiding inside a skyscraper crawling with enemies. Cut down everything in your path and reach your target.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928650/4b7a283eb048dda9e53debbc365309b9248d5ce4/header.jpg?t=1784610758"
-  },
-  {
     "appId": 4633460,
     "name": "Pizza Boy Demo",
     "kind": "demo",
@@ -96155,15 +96137,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891070/7d9a06b0142d174a7d61ae69217d89f26e0bac0f/header.jpg?t=1795025183"
   },
   {
-    "appId": 4929740,
-    "name": "Fire Bug Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Hold the sun in your hand in this fast-paced arcade game. Play as a magnifying glass and cook swarms of bugs before time runs out. Chain ignitions, defeat tier bosses, and spend your Sparks on upgrades tree to unlock explosive criticals, burn trails, and smoldering spore clouds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929740/2a0db0d043d9bc8febc2b0974520791cef78ee0a/header.jpg?t=1784168538"
-  },
-  {
     "appId": 4858290,
     "name": "WARPED Demo",
     "kind": "demo",
@@ -96450,15 +96423,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932960/c4e9369750b780f178a497af767a71bcede6d283/header.jpg?t=1784042517"
-  },
-  {
-    "appId": 4928950,
-    "name": "BudMageddon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow a cosmic cannabis empire in this chill pixel-art idle-clicker. Plant, grow, harvest, and automate the farm — then prestige across 10 alien sectors from Earth to Andromeda. Pure number-go-up bliss, with a green thumb. 🌱👽🚀",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928950/97484bba4d775cb18aff5d56f4d81e8d2d094625/header.jpg?t=1790071513"
   },
   {
     "appId": 4564780,
@@ -96846,15 +96810,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience the opening chapter of The Last Frame. Explore your late father's abandoned workshop, restore your first painting, and enter the first surreal memory. Solve the introductory VR puzzles and discover the beginning of the story before continuing in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908660/a63fe5a02931ba33f92a2395abd8036e580efa97/header.jpg?t=1783687621"
-  },
-  {
-    "appId": 4929060,
-    "name": "Compile & Defend Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A tower defense game where you don't click to shoot — you write code your towers run every tick, in Python, JavaScript, C++, C#, Rust, Zig or Lua. Prioritize threats with if, sweep swarms with for, and route air, armor and camo to the right tower. Better algorithms beat more towers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929060/66e2787e441a51691d7d7509840af2bd968ccc0b/header.jpg?t=1783685288"
   },
   {
     "appId": 4743410,
@@ -124285,8 +124240,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Cartridge Monsters is a VR Creature Collector. Capture and train over 65 unique monsters and navigate through four expansive dungeons, two in each town. Defeat formidable bosses and thwart the evil Django.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352560/header.jpg?t=1761329329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352560/header.jpg?t=1761329329",
+    "coop": false
   },
   {
     "appId": 1518090,
@@ -125284,8 +125239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ring of Fire: Prologue is the first case in a search-based detective noir puzzler with a mature narrative set in the hyper-stylized streets of New London. Scour police records. Antagonize your suspects. Comb through a disturbing crime scene. You'll stop at nothing to expose the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353950/header.jpg?t=1623787428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353950/header.jpg?t=1623787428",
+    "coop": false
   },
   {
     "appId": 1482830,
@@ -127570,8 +127525,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bound Forest is a survival action game where you play as Josh, a young kid stranded in the forest fighting for his survival. Fight the dangers of the forest with your trusty bow and arrow.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354370/header.jpg?t=1597686055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354370/header.jpg?t=1597686055",
+    "coop": false
   },
   {
     "appId": 1364150,
@@ -128056,8 +128011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Prologue version explores the origins of the Commander computer, explaining how a military-grade technology appeared in a small suburban house. Meet the characters from Commander 85 on your own birthday party, and receive a gift that will change your life forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356460/header.jpg?t=1728899219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356460/header.jpg?t=1728899219",
+    "coop": false
   },
   {
     "appId": 1320550,
@@ -128128,8 +128083,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Andromeda One Zombies is an First Person Shooter video game featuring zombies. The game take place in the far future where spatial exploration of galaxy is possible. A virus has spread and now zombies are rampant. The hero is in the military and try to bring order in the Andromeda galaxy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356160/header.jpg?t=1611293333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356160/header.jpg?t=1611293333",
+    "coop": false
   },
   {
     "appId": 1201760,
@@ -128173,8 +128128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《大话江湖》是一款大型网页游戏，延续经典的武侠风格，与回合制的战斗方式，公测以来一直深受广大游戏爱好者的喜爱，战斗方式简单，不需过多时间就可轻松完成各种任务！适合学生、白领、上班族等！只为带给大家最好的游戏体验！！ 大话江湖是一款能够让你沉浸在武林世界进行全新冒险玩法的角色扮演类网页游戏，充满血色的武林以及各种高难度挑战剧情让你真实演绎江湖侠客人生!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355820/header.jpg?t=1612704904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355820/header.jpg?t=1612704904",
+    "coop": true
   },
   {
     "appId": 1246680,
@@ -128272,8 +128227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It is said that the last frontier is space, but the crew of the Soviet Frigate, The Peresmeshnik, is about to discover that the sea still hides a terrifying secret. Waiting to be found.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353370/header.jpg?t=1594123166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353370/header.jpg?t=1594123166",
+    "coop": false
   },
   {
     "appId": 1354420,
@@ -128281,8 +128236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on an adventure that will take you to discover the story of Silver and his friends, each with their own skills and characteristics. A turn-based strategic combat in pure RPG style.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354420/header.jpg?t=1630170070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354420/header.jpg?t=1630170070",
+    "coop": false
   },
   {
     "appId": 1344950,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Noche tests out Shaylin's brain scanner in this short, 2-hour platforming spin-off of the EON book series.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3979420/ea64e1735f2c4318e96d45e148382a811d35c8c0/header.jpg?t=1762351356",
+    "coop": false
+  },
+  {
+    "appId": 4121330,
+    "name": "Flagfall",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Scout the battlefield, outmaneuver enemy forces, and capture their flag in a minimalist turn-based strategy game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4121330/5d8da29a8a281a2aba0f044b33d2e76d5e239dc4/header.jpg?t=1789502519",
+    "coop": true
+  },
+  {
+    "appId": 5351270,
+    "name": "DORM Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351270/fad3d1e72d640db845d5e00fc232400c76805d8f/header.jpg?t=1792207515",
+    "coop": false
+  },
+  {
+    "appId": 5403200,
+    "name": "FEED HIM Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403200/f7b12417636a9eab04ee67f104f58694c2372cee/header.jpg?t=1792711208",
+    "coop": false
+  },
+  {
+    "appId": 5410570,
+    "name": "UNDELIVERED Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A short demo for the upcoming game UNDELIVERED. An unfinished glimpse into the final game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410570/8c7aa8a848aac62692ff868c17a7475e44bea41c/header.jpg?t=1792205382",
+    "coop": false
+  },
+  {
+    "appId": 4770710,
+    "name": "Hail of Hexes Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770710/bd8fa7a80b4932c14d34c6a1bc436c6492a8a222/header.jpg?t=1792203722",
     "coop": false
   }
 ];
