@@ -63539,15 +63539,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933340/20873d89ee2b22e446d7639921cf833b26bf5ecf/header.jpg?t=1791466104"
   },
   {
-    "appId": 4933520,
-    "name": "Starforge Pirate Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Starforge Pirate is a fast-paced arcade roguelite in which you will battle cosmic enemies, forge wild weapons, manage heat, upgrade your ship, face deadly bosses, and chase the perfect run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933520/8f5223b8a534d850dfc4b3fa47d89f92bbcdc1e0/header.jpg?t=1792477785"
-  },
-  {
     "appId": 5235930,
     "name": "Pitfalls 64 Demo",
     "kind": "demo",
@@ -64761,15 +64752,6 @@ export const verifiedGames: Game[] = [
     "description": "Organize and restore a special collection of 3,248 TCG cards. Clean each card and reveal their true glory. Match and sort them to sixteen themed sets. Turn a room full of chaos back to a collector's gallery.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3799070/3fb7a3ee696eb59dd384a32ba6bd568bbb3b8206/header.jpg?t=1790057127"
-  },
-  {
-    "appId": 4934700,
-    "name": "FATE PACK Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo. Your skills are permanent, your weapons are not. An anime auto battler where every fight wears your gear down, so you repair, sell or fuse before it breaks. Play 15 stages, finish your first 3-piece set and test your build in async PvP against other players' teams.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934700/b797fe61ebdf22dbdcdad9f23e585efb521a484b/header.jpg?t=1795708287"
   },
   {
     "appId": 4848750,
@@ -87974,15 +87956,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5018060/b8242d5df7040b035305576b994aa7d1996ed6d1/header.jpg?t=1786002398"
   },
   {
-    "appId": 4933840,
-    "name": "Stream Toolkit - Streaming Tools & Chat Translation Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "A streaming toolbox built for content creators. Features real-time chat translation, translation subtitles, live polls, giveaways, goal bars, donation tools, timers, and more. Supports Steam Workshop themes and full CSS customization, with a dedicated OBS URL for every feature.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933840/cd1e9ece46f80603e34ce976bbfd75278d4a30e6/header.jpg?t=1785996316"
-  },
-  {
     "appId": 4952820,
     "name": "That pricing man 定价人 Demo",
     "kind": "demo",
@@ -95822,15 +95795,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919990/c24bde3d33432e65d95e5ec26a47ed8cbd71897d/header.jpg?t=1788479157"
   },
   {
-    "appId": 4934910,
-    "name": "Malleus Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelite carnival arcade where a simple game of strength becomes a fight for your soul. Face an eldritch Game Master, master his rigged Hi-Striker, strategize, bargain, and ring the bell—or lose your soul forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934910/ffd49b5288df089cde66a5d4c9d0ede4834014b6/header.jpg?t=1787904603"
-  },
-  {
     "appId": 4753440,
     "name": "The Phone Game Demo",
     "kind": "demo",
@@ -96486,15 +96450,6 @@ export const verifiedGames: Game[] = [
     "description": "Haunted Echoes is a raw psychological horror game experienced through a bodycam perspective. Explore abandoned, eerie locations, manage your limited flashlight, face terrifying anomalies hidden in the dark, and try to survive a nightmare where every single move is being recorded.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883850/fc7f5870609b35834577ccfe55d9e2034d0a3ac8/header.jpg?t=1794914703"
-  },
-  {
-    "appId": 4934450,
-    "name": "Project Corner Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Project Corner is a tactical multiplayer hide-and-seek shooter. Transform into random environment objects to blend in, or become a hunter to track down opponents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934450/a761e2cc4861efaec98c4ba13f043aafa02c4618/header.jpg?t=1783966415"
   },
   {
     "appId": 4938510,
@@ -111496,8 +111451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Compete with others to see who can build the most ruthless dungeon. Then swap dungeons and race to see who will make it out alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362040/header.jpg?t=1658521692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362040/header.jpg?t=1658521692",
+    "coop": true
   },
   {
     "appId": 1838030,
@@ -122530,8 +122485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "2090s America, torn apart by war and corporate greed. A lone traveller stands outside the gates of Cincinnati, greatest of the border cities. How far will you go to make it to the top? How far will you go to fulfil your mission?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361680/74ae6b2b86767321ec4238dc4bde152099f8ee33/header.jpg?t=1778631172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361680/74ae6b2b86767321ec4238dc4bde152099f8ee33/header.jpg?t=1778631172",
+    "coop": false
   },
   {
     "appId": 1594950,
@@ -124771,8 +124726,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bomber Dudes is a classic Bomberman inspired game where you can bomb zombies and your friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362830/header.jpg?t=1610730367"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362830/header.jpg?t=1610730367",
+    "coop": true
   },
   {
     "appId": 1455920,
@@ -126922,8 +126877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Grab some sandwiches, get on your bike and hit the streets! Paperperson is the first single from the upcoming game/ album split-release Teenage Blob; a colourful art-punk adventure towards the best night of your life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361240/header.jpg?t=1622272662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361240/header.jpg?t=1622272662",
+    "coop": false
   },
   {
     "appId": 1393270,
@@ -127030,8 +126985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Bursting with equipment, Gwenaelle is set to deliver a holy relic to Fort Trista. With each swing of her blade and snap of her bow, they dull and break. Mind each item well to survive this turn-based combat game with a tactical inventory management twist!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363170/header.jpg?t=1649945001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363170/header.jpg?t=1649945001",
+    "coop": false
   },
   {
     "appId": 891480,
@@ -127471,8 +127426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A medieval city under siege and a handful of civilians are all that keep the walls from falling. Mixing survival strategy and resource management, build your camp, craft supplies, and scavenge the occupied city to supply the last troops holding back the invaders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362420/header.jpg?t=1726631859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1362420/header.jpg?t=1726631859",
+    "coop": false
   },
   {
     "appId": 1380840,
@@ -127705,8 +127660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defeat the Robot Mafia in a dystopian Venice in this thrilling shooting game. Join Fio Bucceri, a former secret agent now turned into a bounty hunter seeking revenge of the Robot Mafia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361480/header.jpg?t=1715171043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361480/header.jpg?t=1715171043",
+    "coop": false
   },
   {
     "appId": 1371350,
@@ -127921,8 +127876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "be you 2 is an interactive visual novel. In this sequel to &quot;be you&quot;, you must raise a child by making story choices. There are multiple routes and endings based on your offspring's personality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361810/header.jpg?t=1595286770"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361810/header.jpg?t=1595286770",
+    "coop": false
   },
   {
     "appId": 1338780,
@@ -127975,8 +127930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A completely accurate Freemasonry temple. as well as an Ordo Templi Orientis Gnostic Mass working lodge when you purchase this title you can expect to be teleported to a virtual freemasonry lodge where you will be able to perform any ritual you may want in a safe place.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361470/header.jpg?t=1793207347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361470/header.jpg?t=1793207347",
+    "coop": true
   },
   {
     "appId": 1356460,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Loser Named Hana is a friendship-building visual novel. You respond to an ad advertising $100 a week to be the lonely college student, Hana, friend.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4055570/108666fd6a1b5080e641488560b696533602d626/header.jpg?t=1761929884",
+    "coop": false
+  },
+  {
+    "appId": 5411700,
+    "name": "The King Speaks Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411700/aa3bb43e730bf66331aee3b5a9472dc412af54fc/header.jpg?t=1792177602",
+    "coop": false
+  },
+  {
+    "appId": 5399990,
+    "name": "No Road Home Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399990/81bcc61fe44ac7d19886d14d71457f38ad8c57c9/header.jpg?t=1795178586",
+    "coop": false
+  },
+  {
+    "appId": 3734610,
+    "name": "Warriors of Thalyrion Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734610/b8db7f708fa19b697fbd6afe755735c695f9d57f/header.jpg?t=1792176729",
+    "coop": false
+  },
+  {
+    "appId": 5275050,
+    "name": "Iron Remnant Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275050/f14a8cf022e8968b8bccb681144ccd213c2c116c/header.jpg?t=1792421623",
+    "coop": false
+  },
+  {
+    "appId": 4403680,
+    "name": "The Witch's Spooky Mansion Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4403680/0fc160ce05987d15130842b80f008f5b22027f75/header.jpg?t=1792521347",
     "coop": false
   }
 ];
