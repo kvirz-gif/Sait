@@ -91898,15 +91898,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906480/6bf3e16ac017d1f977b0cdb7e96a70ac4f400fa0/header.jpg?t=1786017094"
   },
   {
-    "appId": 4954620,
-    "name": "Graveyard Shift: A Sage's Last Stand Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A dark pixel-art roguelike deckbuilder. You're the mortician the night the dead stop staying dead — turn every corpse into cards, forge them to Ascended rank, and survive 21 nights, three rule-breaking bosses, and one thing that was never meant to have a name.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954620/bb4a2b5d36f0de8c9ab8a69a51c94b6e72192af5/header.jpg?t=1792431490"
-  },
-  {
     "appId": 4945840,
     "name": "Shadow over Bishkek Demo",
     "kind": "demo",
@@ -95291,15 +95282,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633460/b418953fef65dd0007d41cdc3c6c80ced68f9193/header.jpg?t=1794872741"
   },
   {
-    "appId": 4955140,
-    "name": "Xeno Clip Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Top-down shooter roguelike. You are a Surveyor mapping a hostile planet: clear rooms, choose routes, and open Black Boxes for items that reshape your rifle—until clears become chain reactions. Aim + move + build.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955140/c2422f8891e105cc003574938b8d21b91762e2bd/header.jpg?t=1785697697"
-  },
-  {
     "appId": 4950800,
     "name": "Icon: Voidfall Demo",
     "kind": "demo",
@@ -95685,15 +95667,6 @@ export const verifiedGames: Game[] = [
     "description": "This demo is an early work-in-progress build of Dank Wizard Saga.Everything shown is still being developed and may change as the game continues to grow. I’ll be updating the demo regularly with fixes, improvements, new content, and bigger changes along the way.A major open-world overworld update is also coming soon.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931940/b1d32004202dfa8efcc9a10e0c5881127ecc74c7/header.jpg?t=1793194635"
-  },
-  {
-    "appId": 4955100,
-    "name": "Magic Shop Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run a magic shop in an open voxel world. Forage rare ingredients, brew potions at your cauldron, and sell them to a village of fantastical customers, then defend your shelves when the wilds come knocking. Cozy where you want it, dangerous the moment you push your luck.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955100/78c06c5378cde3e418b38081a6eb1858376c0d8d/header.jpg?t=1795404537"
   },
   {
     "appId": 4960160,
@@ -121531,8 +121504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Hell Architect is a hell colony sim. Build and manage your hell. Take care of the sinners with funny cartoon-style tortures, fill their needs, develop buildings, gather resources, grow your population. Prologue is a free standalone version of the game 'Hell Architect'.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382910/header.jpg?t=1627898226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382910/header.jpg?t=1627898226",
+    "coop": false
   },
   {
     "appId": 1637120,
@@ -124996,8 +124969,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Monolithic is a free to play real time strategy game about two warring pantheons of gods. Grow your cult of followers, claim new territories, fight against the enemy with divine abilities and lead your civilization to the end of the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382160/header.jpg?t=1611087748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382160/header.jpg?t=1611087748",
+    "coop": true
   },
   {
     "appId": 1454410,
@@ -125437,8 +125410,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An adventure that takes persistence and passion from not just Stefan (the protagonist), but also the player. Brace yourself as you are guided by Stefan's conscience to confront enemies, take countless leaps, and engage in progression of a storyline regarding the acceptance of oneself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382020/header.jpg?t=1754669242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382020/header.jpg?t=1754669242",
+    "coop": false
   },
   {
     "appId": 1373350,
@@ -126472,8 +126445,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Chernobyl, USSR, 1986. Three nuclear plant workers go on a daring mission to prevent a radioactive fallout that would affect half of Europe. Every moment is permanent, and all is at stake.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382200/header.jpg?t=1783424507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382200/header.jpg?t=1783424507",
+    "coop": false
   },
   {
     "appId": 1409370,
@@ -126508,8 +126481,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Time travel to the past as Detective Cobie Cromwell. Find clues and solve puzzles in this story rich, immersive, virtual reality escape room game. Game to be released in successive chapters, with four total planned.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382350/header.jpg?t=1601391227"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382350/header.jpg?t=1601391227",
+    "coop": false
   },
   {
     "appId": 1397940,
@@ -126616,8 +126589,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Rescue all animals from their enclosures without being caught by adults! But, you can’t do it alone. You and your friend will have to dress up as adults to get by in this zoo!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383290/header.jpg?t=1600836245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383290/header.jpg?t=1600836245",
+    "coop": true
   },
   {
     "appId": 1380430,
@@ -126751,8 +126724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Spring is the season of first meetings. Begin your new life in the city of Tokyo as Shindou Touki. Meet many colorful characters, forge romances, and live out your high-school days, in this interactive story with cutting-edge artwork and a moving soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1381590/009d6368211aee5b95369550ee91e2524c52bd3c/header.jpg?t=1780587275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1381590/009d6368211aee5b95369550ee91e2524c52bd3c/header.jpg?t=1780587275",
+    "coop": false
   },
   {
     "appId": 1394400,
@@ -126895,8 +126868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It is an innovative WEBGAME that can satisfy both casual and competitive players. It integrates some popular gameplay on the market. It can be said to learn from the best of others and create a game with its own characteristics. Turn-based card recruitment battle: Let players",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383670/header.jpg?t=1601984565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383670/header.jpg?t=1601984565",
+    "coop": true
   },
   {
     "appId": 1272340,
@@ -127129,8 +127102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "On another planet in the future, you set up shop in order to try to rake in money, but you aren't the only one who has the same idea.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380470/header.jpg?t=1598249730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380470/header.jpg?t=1598249730",
+    "coop": true
   },
   {
     "appId": 1373780,
@@ -127228,8 +127201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An alien spaceship crashes on a frozen planet,bringing the two similar planets together by common interests.Future disasters,friendships made,a tired and hot August...Can it all end well?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380840/header.jpg?t=1703453430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380840/header.jpg?t=1703453430",
+    "coop": false
   },
   {
     "appId": 1386040,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "WRESTLING MEETS ANCIENT GLORY! Unleash chaos in the Roman Colosseum as the crowd roars with every WHAM and SLAM!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3899640/27c19eef95ff72e455ee7c97443f06407abd0ac0/header.jpg?t=1761184767",
+    "coop": false
+  },
+  {
+    "appId": 5024030,
+    "name": "Where the Seeds Fall Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Blight has infected the land, forcing humanity to live upon the branches of the World Tree. After a chance encounter with a strange child, your world begins to fall apart. Navigate ruins, read the wind, and take a leap of faith into this thrilling action-adventure game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024030/66f0780fdaafb7743e3ada064763522633964c95/header.jpg?t=1792142490",
+    "coop": false
+  },
+  {
+    "appId": 5180520,
+    "name": "HELLXORCIST Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180520/fbb8304eac171ca110fbe2a318ac2cd66dd6b190/header.jpg?t=1792136725",
+    "coop": false
+  },
+  {
+    "appId": 5325810,
+    "name": "Midnight Flare Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Midnight Flare is a multi episode point-and-click puzzle adventure. In this demo you explore a house in a town drowned in an eerie red glow, rummaging through objects, unlocking mechanisms, and dealing with strange characters. Can you solve the mystery of this strange house?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5325810/f02cca191941bac4cf2b094f70f33cf9403c6062/header.jpg?t=1792416767",
     "coop": false
   }
 ];
