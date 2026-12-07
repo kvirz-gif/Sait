@@ -49197,8 +49197,8 @@ export const verifiedGames: Game[] = [
     "name": "SPLIT FPV: Drone Racing",
     "kind": "free",
     "genre": "Action",
-    "description": "SPLIT FPV is a detailed FPV drone control simulator with realistic flight physics and a drone customization system. Here you can learn to fly in a wide variety of flight modes and conditions. Explore the drone's design, experiment with the detailed customization system, and build your own drone.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1796042600",
+    "description": "SPLIT FPV is a dynamic game about FPV drones featuring high-quality flight physics and a drone customization system. Here, you can learn to fly in different flight modes. Explore the drone’s design, experiment with the detailed customization system, build your drone, give it a try, and win!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1796394465",
     "coop": false
   },
   {
@@ -73544,7 +73544,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A dwarf auto-battler roguelike. Recruit eight dwarves, give any class any weapon, stack class synergies, and pick your fight from three enemy cards. Free demo: thirty waves, a final boss, and the heroes you roll for carry over to the full game!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139530/273f3b80aa64080c3a5de46823e6118d6627f716/header.jpg?t=1794684208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139530/273f3b80aa64080c3a5de46823e6118d6627f716/header.jpg?t=1796580549"
   },
   {
     "appId": 4938450,
@@ -73598,7 +73598,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Three days behind the counter of a traditional Turkish tea house. Brew cay, grill toasties, run trays out to the shopkeepers on the street, and keep the okey corner from turning into a fight. Around half an hour, online co-op for 1-6 players, and the first day teaches you everything.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134620/9ca537420807af36017c8f98d0c4433684a8ba31/header.jpg?t=1793148532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134620/9ca537420807af36017c8f98d0c4433684a8ba31/header.jpg?t=1796505015"
   },
   {
     "appId": 5107400,
@@ -73733,7 +73733,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "SpaceBattleCats is a frantic space shooter where you fight off alien hordes by matching your weapon colors to your enemies. Pilot the CATNIC solo or in local co-op, manage real-time repairs, tackle wild minigames, and protect the feline mothership through the cosmos!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177760/61bc43d4a4adab38ae3f2cf7aad1ee1b53a76663/header.jpg?t=1796241306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177760/61bc43d4a4adab38ae3f2cf7aad1ee1b53a76663/header.jpg?t=1796418476"
   },
   {
     "appId": 5179760,
@@ -73886,7 +73886,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore and mine in procedural caves. Master using struts to delve deeper and support the ceiling before it falls. Build automation chains to process ores. Then manipulate lava and trigger Dormancy to crystallise new ore where lava once flowed. Same world. New cave. New dangers. The world remembers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063090/3efed093fc491aad24e460d0bcb16c91bbb8f4e1/header.jpg?t=1796121643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063090/3efed093fc491aad24e460d0bcb16c91bbb8f4e1/header.jpg?t=1796474568"
   },
   {
     "appId": 5086050,
@@ -73967,7 +73967,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You are Tuti: build your house (walls, door, roof), plant, cook with the hens, and face the Scarecrow King. Single-player demo — 18 quests, 1–3 h, the first valley. The full game has more islands and co-op: add it to your wishlist.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179180/3f5f94ac5cc4e14eea8f48d9c01b36169e5aa1b9/header.jpg?t=1796272345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179180/313d235f1dac2a49c3b1826023e938ae70ccedce/header.jpg?t=1796402355"
   },
   {
     "appId": 5206360,
@@ -87452,15 +87452,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938340/c6c227049b282d32cbfaa0f78d002ef1b72041e7/header.jpg?t=1786416216"
   },
   {
-    "appId": 4924530,
-    "name": "Manala: Equinox War (Demo)",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924530/7be849f175d32c6b83842fff1e41a3bd5d4711e0/header.jpg?t=1793712610"
-  },
-  {
     "appId": 4786310,
     "name": "Sin or Suffer Demo",
     "kind": "demo",
@@ -92429,15 +92420,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923570/83df5d585256c184eb2ebcde6a6e995826058366/header.jpg?t=1795790566"
   },
   {
-    "appId": 4926890,
-    "name": "SPLIT FPV: Drone Racing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "SPLIT FPV is a detailed FPV drone control simulator with realistic flight physics and a drone customization system. Here you can learn to fly in a wide variety of flight modes and conditions. Explore the drone's design, experiment with the detailed customization system, and build your own drone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926890/9e61103b21f2322085e7c8b55f6aa3c90a0d3db2/header.jpg?t=1784984241"
-  },
-  {
     "appId": 4992980,
     "name": "Shawarma Hell Demo",
     "kind": "demo",
@@ -96576,15 +96558,6 @@ export const verifiedGames: Game[] = [
     "description": "Project Corner is a tactical multiplayer hide-and-seek shooter. Transform into random environment objects to blend in, or become a hunter to track down opponents.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934450/a761e2cc4861efaec98c4ba13f043aafa02c4618/header.jpg?t=1783966415"
-  },
-  {
-    "appId": 4927260,
-    "name": "Deepforge Brawl Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deepforge Brawl is a dwarven arena roguelite where your weapons fire themselves — you just have to survive. Charge your beard, chug your ale, dash through goblin hordes. The free demo is your first five waves: all eight dwarves, the full Forge, your first boss. Your records carry into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927260/885b8eedf399ed386081e48e169ed262a93bfb11/header.jpg?t=1791217396"
   },
   {
     "appId": 4938510,
@@ -119956,8 +119929,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Space Revenge - Prologue is an action-exploration game. With a top down perspective, twin stick controls and a sci-fi mood to explore the enemy base full of dangers. Embark in this adventure and hunt down the responsible of your fathers dead. The only way is REVENGE!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347250/header.jpg?t=1734862086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347250/header.jpg?t=1734862086",
+    "coop": false
   },
   {
     "appId": 1554670,
@@ -122215,8 +122188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Create your own adventure with Kenji who wants to be a samurai and is trained for it. But beware, you might go out on your own way in this path, it is entirely up to your choices. Can someone else’s desire of revenge lead your purpose and choices? Or, does he decide that?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349830/header.jpg?t=1749672976"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349830/header.jpg?t=1749672976",
+    "coop": false
   },
   {
     "appId": 1215740,
@@ -123169,8 +123142,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play Smash Legends for free! Smash Legends is an exciting PVP action brawler where fairy tale Legends engage in a lively battle. Play solo or in a 3v3 team battle with your friends! Play now with Smashers from all over the world on Steam, iOS, and Android!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352080/1d0713a01f82b9876b9e44e4b3a7b4d0bd45ada4/header.jpg?t=1773643961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352080/1d0713a01f82b9876b9e44e4b3a7b4d0bd45ada4/header.jpg?t=1773643961",
+    "coop": true
   },
   {
     "appId": 1447470,
@@ -123520,8 +123493,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sentience is a multiplayer team hide and seek game set in a sci-fi dystopian world. Work together to take down the system or put a stop to the newly sentient resistance.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352540/header.jpg?t=1727976710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352540/header.jpg?t=1727976710",
+    "coop": true
   },
   {
     "appId": 1539590,
@@ -123736,8 +123709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Meow Pow is an energetic, high-speed sports-ish game. With easy-to-understand controls and fluid, physics-driven movement, players dart around the arena as cats, slapping everything in sight. 1 - 4 players local matches, players can go up against the AI, friends, or both. (ﾉ*ФωФ)ﾉ ●--- ヽ(ΦωΦヽ)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348680/header.jpg?t=1616437302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348680/header.jpg?t=1616437302",
+    "coop": true
   },
   {
     "appId": 1505750,
@@ -127516,8 +127489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience a new way to listen to your favourite music. Audio-reactive arcade game where you dodge pulsating shapes. The player spin around the center and dodges the neon shapes that move slower or faster depending on the audio.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1350080/0d9f2a54e8a724c3e198831810dea32aeeca8451/header.jpg?t=1773917421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1350080/0d9f2a54e8a724c3e198831810dea32aeeca8451/header.jpg?t=1773917421",
+    "coop": true
   },
   {
     "appId": 1385690,
@@ -128182,8 +128155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Help Ronald use his magic to defeat the crazy nanoos. There are 3 levels to choose from and you can collect as many coins as possible. A fun single-player as Ronald gains experience with every nanoo vanquished.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352530/header.jpg?t=1594741483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1352530/header.jpg?t=1594741483",
+    "coop": false
   },
   {
     "appId": 1263550,
@@ -128326,8 +128299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this small game you have to control your physical hands. Interact with objects the way you would do it in real life. Virtual hands react with objects according to the laws of physics. The game will offer you some puzzles and a free room. Sleight of virtual hands in your hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348270/header.jpg?t=1705000985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348270/header.jpg?t=1705000985",
+    "coop": false
   },
   {
     "appId": 1250610,
@@ -128398,8 +128371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A world... where the existence of ego has faded One day, the One of Insomnia received a powerful sleeping pill. She swallowed the pill in the bathtub... and fell into a coma, Can the One who has fallen into the spiritual world escape from coma? Can the ego grow after getting out?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348970/header.jpg?t=1593510402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348970/header.jpg?t=1593510402",
+    "coop": false
   },
   {
     "appId": 1346310,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "《方寸三国》是一款融合了征战模式的自走棋策略游戏。你将掌控三国时期的一方势力，组建属于你的强力队伍，攻城掠地，逐步实现天下一统的宏图伟业。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/0d871ffb0ea3d303df46856490ebadcf91139233/header.jpg?t=1792243019",
+    "coop": false
+  },
+  {
+    "appId": 3326310,
+    "name": "worlds easiest game",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "rage game using a mouse as a player",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326310/header.jpg?t=1762607338",
+    "coop": false
+  },
+  {
+    "appId": 4067530,
+    "name": "横断異道-The Crosswalk Anomaly",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Crosswalks you must not cross—unless something is wrong.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4067530/34798228ff833b14233030d26ea51f1dae507004/header.jpg?t=1781186614",
+    "coop": false
+  },
+  {
+    "appId": 3979420,
+    "name": "Epics of Noche, Brain Busted",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Noche tests out Shaylin's brain scanner in this short, 2-hour platforming spin-off of the EON book series.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3979420/ea64e1735f2c4318e96d45e148382a811d35c8c0/header.jpg?t=1762351356",
     "coop": false
   }
 ];
