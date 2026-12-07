@@ -87686,15 +87686,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991440/683170920332a95c877167741e8d08d6964e9261/header.jpg?t=1786804334"
   },
   {
-    "appId": 4950610,
-    "name": "Killdozer Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Destroy the town! Killdozer is an action roguelike where you bulldoze a town while surviving a police onslaught. Unlock items and upgrades along the way to build your Killdozer into the ultimate destruction machine. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950610/5ce9d7f9956a3c18a470e45ad798e86c488774ab/header.jpg?t=1788804731"
-  },
-  {
     "appId": 4780810,
     "name": "Shotgun Jumper Nano™ Demo",
     "kind": "demo",
@@ -92465,15 +92456,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4527000/3ce7071ef735cb6cd3df9beea367c212a4a6cba2/header.jpg?t=1784824545"
   },
   {
-    "appId": 4949230,
-    "name": "SmashCore Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "SmashCore is a short, physics based incremental game about smashing asteroids into dust with your gravity cursor and feeding it to the Core. Discover ancient technology and new ores in deep space and use your cash to buy upgrades in the huge skill tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949230/500681d6526c888d4de34654a0fd60d3c3933ddf/header.jpg?t=1785608108"
-  },
-  {
     "appId": 4955230,
     "name": "Clock-out Denied Demo",
     "kind": "demo",
@@ -95282,15 +95264,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810770/e3951a80b9a8581374e3f05aefa8f5badfbc56b6/header.jpg?t=1787579141"
   },
   {
-    "appId": 4949850,
-    "name": "Yakko Tako Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Yakko was a loyal servant turned into a kite and banished to the world of Tako. Hold to fly, tilt or steer to dodge birds, squids and shifting winds, and climb an endless hand-drawn sky. One-button arcade flying with gyro steering on Steam Deck. Easy to start, hard to put down.Even harder to master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949850/61fae3539969589acbba2dc3d6e10a8eb24977a5/header.jpg?t=1793284964"
-  },
-  {
     "appId": 4689100,
     "name": "Souq Boss Simulator Demo",
     "kind": "demo",
@@ -95433,15 +95406,6 @@ export const verifiedGames: Game[] = [
     "description": "Play the free demo of Dacan Express! Take charge of your first delivery depot, negotiate tense contracts with e-shops, and keep temperamental couriers from striking. Experience the chaotic logistics tycoon and add the full game to your Wishlist!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934250/00e4620f6d3ea00638b2e58ca2dc28641ebf4049/header.jpg?t=1792994230"
-  },
-  {
-    "appId": 4950170,
-    "name": "All Time High Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You wire home theaters for people richer than you. With $200 of grocery money you buy your first coin, a fund invites you into a private round where the ticket is everything you have, and your oldest friend offers you seven years of savings. This free demo is Act I. The full game is out now.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950170/dd8689e153bafd1d2d817ebed7f1d3c80553ad37/header.jpg?t=1796323799"
   },
   {
     "appId": 4191940,
@@ -96063,15 +96027,6 @@ export const verifiedGames: Game[] = [
     "description": "Duke Damian has been murdered! Collect clues, solve puzzles, and deduce the killer. Follow a growing trail of crimes and unravel the conspiracy tying them all together. Solve the first two cases in the free demo!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592030/d1d4716ee2cd61956dde4d46070ef0832e7b631e/header.jpg?t=1786928827"
-  },
-  {
-    "appId": 4949090,
-    "name": "Citadels - Shadow City Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Welcome to the Citadels: Shadow City DemoStep into the world of Citadels: Shadow City, a strategic turn-based card game of hidden roles, bluffing, and city-building set in a dark fantasy medieval world.In this demo, you'll get your first taste of the game's core mechanics:Build your city by constructing powerful districts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949090/6d488c78af6612aad136a8c9a3c32335d16cb6fd/header.jpg?t=1784867158"
   },
   {
     "appId": 4938710,
@@ -117859,8 +117814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this game, you can watch as 7 protagonists come to a crossroad, facing their own destiny. You will witness their own choices and the blood-splattering consequence they have on one another. There is no way out except to plunge them into the abyss...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377450/header.jpg?t=1780708896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377450/header.jpg?t=1780708896",
+    "coop": false
   },
   {
     "appId": 1743050,
@@ -122377,8 +122332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fierce emotions help fuel SoulWorkers to save the world from the devastated scene of a post-apocalyptic world. In a world where only dark devastation reigns – you are the only SoulWorker to come to the rescue.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377580/header.jpg?t=1746809881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377580/header.jpg?t=1746809881",
+    "coop": true
   },
   {
     "appId": 1586070,
@@ -123673,8 +123628,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "First Person Psychological Horror. Addicted to virtual ecstasy, trapped in digital hell. Navigate glitchy dreamscapes and a city that never sleeps. Every mission brings you closer to your next dose, but will you follow your protective AI, or the man behind a liberating new drug?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1379270/e73d210b7090cb5243eb507c7d54be40dec7453e/header.jpg?t=1769532954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1379270/e73d210b7090cb5243eb507c7d54be40dec7453e/header.jpg?t=1769532954",
+    "coop": false
   },
   {
     "appId": 1507910,
@@ -126616,8 +126571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Crash'em Derby is a crowd-play game designed around the classic destruction derby experience. Streamers share the gameplay with their followers, interacting through chat and video.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1379670/header.jpg?t=1792512495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1379670/header.jpg?t=1792512495",
+    "coop": true
   },
   {
     "appId": 1395180,
@@ -126670,8 +126625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pummel Paladins is a 1v1 brawler with a creative twist. Don't be mistaken, just because the knights lost their weapons doesn't mean they are going to stop their destined duel. Push, parry, utilize the environment and items to outplay your opponent in this retro, dungeon arena!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380430/header.jpg?t=1600462958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380430/header.jpg?t=1600462958",
+    "coop": true
   },
   {
     "appId": 839910,
@@ -126958,8 +126913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Five-Finger Gunslinger is a third-person online arena-battle game where players compete against their friends to become the most popular kid in the west.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377240/header.jpg?t=1622552879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377240/header.jpg?t=1622552879",
+    "coop": true
   },
   {
     "appId": 1390300,
@@ -127192,8 +127147,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiplayer. Versus. Co-op. Achievements. Stage-making. Swords. These are all words. And by random chance they also happen to describe all the major features of Sword Game, a free Action-Party game where up to 4 players can have a grand old time slashing and stabbing each other or CPUs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380150/header.jpg?t=1722938428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380150/header.jpg?t=1722938428",
+    "coop": true
   },
   {
     "appId": 1370250,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387600/5f7d36d17ab20577b9f8c43f648389593504c587/header.jpg?t=1793376465",
+    "coop": false
+  },
+  {
+    "appId": 4036110,
+    "name": "Mobile Murder Mystery",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Follow the story of the Unseen Narrator, whose repetitive life falls apart when their co-worker decides to quit on a whim.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4036110/af5323cdcded4293fc29b101a202f16477eaa99a/header.jpg?t=1786058757",
+    "coop": false
+  },
+  {
+    "appId": 3354320,
+    "name": "Game for Aliens",
+    "kind": "free",
+    "genre": "Action",
+    "description": "If you see it, shoot it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354320/242aaeca4729359808c291166c0e08b5ad451b43/header.jpg?t=1760667220",
+    "coop": false
+  },
+  {
+    "appId": 4016300,
+    "name": "Beer Machine",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Your father needs a beer, and it's your job to get it. He doesn't care what it takes, so do what you must. Be quick though - it's not so safe in the dark.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4016300/05e5c23cb4211916b2aeb9a5f0d8798cd8aacc35/header.jpg?t=1760553896",
+    "coop": false
+  },
+  {
+    "appId": 3688320,
+    "name": "Alphabet Hero(알파벳 용사)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An RPG Maker MV adventure game in which a warrior gathers alphabets to complete a magical sentence that can save a dead princess.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3688320/0c8fdd60f4339e3672e415f0ba919c61b2c29ec5/header.jpg?t=1764266790",
+    "coop": false
+  },
+  {
+    "appId": 3899640,
+    "name": "Roman Rumble",
+    "kind": "free",
+    "genre": "Action",
+    "description": "WRESTLING MEETS ANCIENT GLORY! Unleash chaos in the Roman Colosseum as the crowd roars with every WHAM and SLAM!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3899640/27c19eef95ff72e455ee7c97443f06407abd0ac0/header.jpg?t=1761184767",
     "coop": false
   }
 ];
