@@ -72418,7 +72418,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Recruit heroes, build your team, and face waves of monsters in the Alice: Defense demo. Try a portion of the full game's battles and experiment with your team composition. We're working hard to make the game more fun.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1795931154",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1796490300",
     "coop": false
   },
   {
@@ -82340,15 +82340,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661250/ece6268bc8296f260988c33cf263e29991c0c7b6/header.jpg?t=1787400047"
   },
   {
-    "appId": 4920730,
-    "name": "Orby vs Rects Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Break the Rects. Collect Recties. Upgrade. Repeat. Orby vs Rects is a retro-inspired shooter that captures the spirit of Arkanoid and Tetris classics, while delivering fast-paced bullet-hell action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920730/b9d632c6a9a484859ed405e78a8b8c6a0a9eb675/header.jpg?t=1787398732"
-  },
-  {
     "appId": 5028880,
     "name": "Thornwake: Forest Adventure Demo",
     "kind": "demo",
@@ -91358,15 +91349,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001670/35f9b14dcca36758c3ba4906de712a8323e541a9/header.jpg?t=1792463919"
   },
   {
-    "appId": 4919230,
-    "name": "Soulreign Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919230/416d99c569725e6ae8f07ab2b014b65faa75bba2/header.jpg?t=1792191433"
-  },
-  {
     "appId": 5004540,
     "name": "Vonkelveld Demo",
     "kind": "demo",
@@ -96792,15 +96774,6 @@ export const verifiedGames: Game[] = [
     "description": "Tread lightly or perish! In this pixel style Action RPG, slash and dodge through grueling foes as a dreary elven swordsman and a conniving feline assassin, discover hidden secrets in expansive environments, and survive in a world healing from war.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808070/057596dc81e54f125e91420bcd02321a77a7dd68/header.jpg?t=1784326252"
-  },
-  {
-    "appId": 4921090,
-    "name": "Zudon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921090/cdb38c5d81ed2088980e4916c7f920250a1420de/header.jpg?t=1783791737"
   },
   {
     "appId": 4073280,
@@ -112936,8 +112909,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Everyone can kill monsters, but have you tried to be friends with them? In this world, any monster can be tamed and made your ally. He will help both in PvP and PvE and grow with you! Choose a class and become the hero of this world in an absolutely free classic MMORPG!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342630/header.jpg?t=1742554246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342630/header.jpg?t=1742554246",
+    "coop": false
   },
   {
     "appId": 1970300,
@@ -115087,8 +115060,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive the zombie apocalypse by yourself or with your friends in this low poly post apocalyptic world. Survive, build your base and fight the zombies. But beware, you aren't the only one trying to survive. There are other survivors in proceduraly generated bases that will shoot you on sight!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340360/header.jpg?t=1774550933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340360/header.jpg?t=1774550933",
+    "coop": true
   },
   {
     "appId": 1856850,
@@ -119974,8 +119947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nightmare Zone is an indie horror game made by two people. Run away from your nightmares, explore all areas of the dream world and find 5 doors in a row to escape. Will you be able to wake up? Something is looking for you and if you get caught you'll have to restart.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341710/header.jpg?t=1745927632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341710/header.jpg?t=1745927632",
+    "coop": false
   },
   {
     "appId": 1543790,
@@ -127624,8 +127597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Carnage is a multiplayer vehicle creation/destruction-based game where players must try to dominate an arena with their personalised carnage vehicle. With an array of weapons to suite any playstyle, only your enemies can stop you now.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340410/header.jpg?t=1598612369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340410/header.jpg?t=1598612369",
+    "coop": true
   },
   {
     "appId": 1362420,
@@ -127732,8 +127705,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dinosaur Fossil Hunter is a story telling simulator where you play as a paleontologist, exploring different lands and searching for dinosaur fossils. The Prologue tells a story about a young Paleontology enthusiast and his passionate pursuit of success and self-determination.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339460/header.jpg?t=1728555534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339460/header.jpg?t=1728555534",
+    "coop": false
   },
   {
     "appId": 1340470,
@@ -127741,8 +127714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "W!LiB! Prologue allows you to try and live one day of Will's life in trying to save people on the legendary Suicide Bridge. Would you be able to find the right words? How many souls could you save in one day? And how would you feel if you're not good enough?..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340470/header.jpg?t=1601624955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340470/header.jpg?t=1601624955",
+    "coop": false
   },
   {
     "appId": 1373310,
@@ -128092,8 +128065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vous incarnerez un petit chat tout mignon ayant pour seul but de retrouver le sommeil ! Malgré sa faible condition physique, il n'est pas du genre très tendre avec ces abominables créatures le dérangeant sur ses lieux de repos préférés !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338780/header.jpg?t=1595062631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338780/header.jpg?t=1595062631",
+    "coop": false
   },
   {
     "appId": 1259180,
@@ -128281,8 +128254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this short first-person adventure game, you have to bring your friends over to the other mountain by using a tramway car. But beware! Each friend has their own agenda. You have to talk to them to decide which order they should be moved in. Based on a classic riddle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339580/header.jpg?t=1795349712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339580/header.jpg?t=1795349712",
+    "coop": false
   },
   {
     "appId": 1357710,
@@ -128416,8 +128389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiplayer free-to-play first-person shooter. Crazy weapons, battle strategy, dynamic gameplay. Win the battle for territory with your team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342340/header.jpg?t=1593777789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342340/header.jpg?t=1593777789",
+    "coop": true
   },
   {
     "appId": 1311250,
@@ -128497,8 +128470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gatewalkers is a cooperative action RPG game with survival elements, where players travel across different worlds in order to save their own. Explore procedurally generated worlds, face hostile inhabitants, face challenges like extreme weather conditions, toxic atmosphere, lack of water and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341330/header.jpg?t=1683829817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341330/header.jpg?t=1683829817",
+    "coop": true
   },
   {
     "appId": 1319430,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378080/92ad1179f2986266dfd34a53ea4a92244c9383ac/header.jpg?t=1792278829",
+    "coop": false
+  },
+  {
+    "appId": 3688330,
+    "name": "Fishing Time",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Fishing Time Is a chill fishing game where you collect rare fish. Every 2 hours, you can catch a fish, which is added to your Steam inventory. There are +140 different fish and 6 different rarity levels! Relax, cast your line, and complete your collection!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3688330/6b02b2e93a4d154855e884bd47a356482bed420c/header.jpg?t=1771695135",
+    "coop": false
+  },
+  {
+    "appId": 3646890,
+    "name": "すぽっとスポット！",
+    "kind": "free",
+    "genre": "Action",
+    "description": "身体をちぎってくっつけて、ゴールにスポッ！とハマるのが気持ちいいパズルアクションゲーム！ 移動するだけの簡単操作で、41ステージの大ボリュームが楽しめる！0ω0",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646890/a8349b1bb7f93314dc521dd40fefe5a55add573f/header.jpg?t=1763187309",
+    "coop": false
+  },
+  {
+    "appId": 4018430,
+    "name": "TEMPUS: A Wizard Awakes",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Lead the critters home as a retired Wizard, a caretaker of the world in this charming student project that takes you across floating islands and magical puzzles. Harness the energy of nature to fuel helpful spells. But beware, nature might fight back.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018430/f0a6b47332bdaa5f1299a2247dd6e016693ed995/header.jpg?t=1765810914",
     "coop": false
   }
 ];
