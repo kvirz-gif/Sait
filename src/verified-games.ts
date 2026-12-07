@@ -78686,15 +78686,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159320/95ed1080d4b6bfa2688279f4debc74c74a17f61b/header.jpg?t=1788154029"
   },
   {
-    "appId": 4980040,
-    "name": "Cube Sweeper: 3D Minesweeper Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Cube Sweeper: Minesweeper, carved into three dimensions. Unlimited Easy boards, sixteen Intermediate and Professional boards, daily boards on every tier, and the 25-chapter Learning Journey. Every board is solvable by logic alone, never a guess. Progress carries to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980040/d7d53035b1bbe2e042d15674682ce1aad2df91b9/header.jpg?t=1796514528"
-  },
-  {
     "appId": 5122730,
     "name": "The Demon Lord's Maid Cafe Demo",
     "kind": "demo",
@@ -86651,15 +86642,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070000/919495b577265abd49c17e0f3000bbedd7341177/header.jpg?t=1791456159"
   },
   {
-    "appId": 4980740,
-    "name": "Cyber Volleyball Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cyber Volleyball is a side-scrolling 2D volleyball game with realistic physics and character progression. Players serve, spike, block and dig under strict three-hit rules. It features over a dozen characters with unique AI skills, adventure mode, online multiplayer, and nine upgradeable attributes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980740/6b8b261ce1d9f5926a1b2c7d005980db87b68c7a/header.jpg?t=1786642658"
-  },
-  {
     "appId": 5065140,
     "name": "Robo Demo",
     "kind": "demo",
@@ -87035,7 +87017,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down naval roguelite where you aim by steering. Your cannons are on the sides of the ship, so you turn to fire. Build your ship gun by gun, sink enemy fleets, and beat a boss captain at the end of each of three seas.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059460/d284644d24221e4dd1735caa2ed9a5e55a69789a/header.jpg?t=1796043293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059460/d284644d24221e4dd1735caa2ed9a5e55a69789a/header.jpg?t=1796548733"
   },
   {
     "appId": 5007690,
@@ -87071,7 +87053,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "This is a demo of C.A.G.E. – a satirical first-person narrative adventure where your choices influence the story. Navigate through corporate gaslighting and environmental oddities to complete your tasks. Your empathy is a glitch, compliance is your currency.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879000/2b4cf0be4233536af3999e7a396e2dfaad1ebe18/header.jpg?t=1792430737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879000/d6a59bd9fbf9b37fa9967b08d302d3c37987b906/header.jpg?t=1796672428"
   },
   {
     "appId": 4996390,
@@ -91988,15 +91970,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938520/ba674aaada43068d67532ddd94be15ef9e373bca/header.jpg?t=1785778148"
   },
   {
-    "appId": 4979830,
-    "name": "Pongo! Paddle Pals! Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Pong... But it's a roguelite! The FREE demo: pick a class and a ball blessing, then paddle through Act 1 to its boss - stack chips, chase synergies, survive floor modifiers that warp the ball mid-rally. Plus bonus Targets mode. The full game unlocks all three acts. PONG! IT! UP!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979830/92c0e2fc8a66451f9cccca22413f5e62bb3b1b96/header.jpg?t=1785179609"
-  },
-  {
     "appId": 4992390,
     "name": "RiverDevil Demo",
     "kind": "demo",
@@ -92247,15 +92220,6 @@ export const verifiedGames: Game[] = [
     "description": "Sign My Petition is a beat-’em-up adventure about a mouse trying to save their tribe from extermination. Explore bizarre neighboring apartments, fight off strange enemies and bosses, and meet oddball characters along the way.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923030/5d3759e487f69086bf9f3898d9e0d4d9682fe448/header.jpg?t=1784837529"
-  },
-  {
-    "appId": 4980130,
-    "name": "Gloomsday Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo for Gloomsday, a dark roguelite action-platformer, ncludes the practice arena: all spells, all movement abilities, one of each enemy type, and the world-mana system. Cast by draining the air around you. Not included: dungeon runs, the boss, upgrades, story, and dialogue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980130/ba408b9307f9c636837842294230d92e3b7c1643/header.jpg?t=1792191475"
   },
   {
     "appId": 4780550,
@@ -123871,8 +123835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Golf Party! Up to 20 Players in all game modes! A true one of a kind Mini golf game that includes various game modes including the new one of a kind racer mode! We are also in development of other game modes that will eventually lead to the release of our Battle Royale!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417000/header.jpg?t=1686190298"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417000/header.jpg?t=1686190298",
+    "coop": true
   },
   {
     "appId": 862440,
@@ -124654,8 +124618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Paralyzed is a challenging precision platformer with a simple objective: reach the end of each level. The challenge is that you have no input on your movement, only the color of your cube. Match your color with whatever approaches or you'll quickly meet your end. Timing is key!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412500/header.jpg?t=1736474477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412500/header.jpg?t=1736474477",
+    "coop": false
   },
   {
     "appId": 1489830,
@@ -125140,8 +125104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience the thrill of the high-flying antics of the Crazy Ball as it bounces around the dysfunctional office. With unique and challenging gameplay that is easy to grasp, outrageous physics and plenty of fun content, this is one wacky office that you’d never want to leave!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416730/header.jpg?t=1611066797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416730/header.jpg?t=1611066797",
+    "coop": false
   },
   {
     "appId": 1461800,
@@ -125239,8 +125203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Watch videos together with your friends online!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414930/header.jpg?t=1630543896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414930/header.jpg?t=1630543896",
+    "coop": true
   },
   {
     "appId": 1458590,
@@ -125284,8 +125248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lynium is a rhythm game built for the way YOU play, with deeply configurable gameplay and a powerful skin editor. Combine melody and rhythm in Standard mode, create beatmaps, or climb the rankings. Find your next favorite beatmap with in-game previews and suggestions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1792573855"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1792573855",
+    "coop": true
   },
   {
     "appId": 1442150,
@@ -125464,8 +125428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your task is simple, exterminate all vermin. The sledge hammer you have been provided is capable of destroying almost all office appliances and furniture that may be uncooperative. Your time is running out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416130/header.jpg?t=1708109979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416130/header.jpg?t=1708109979",
+    "coop": false
   },
   {
     "appId": 835800,
@@ -125572,8 +125536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "The SpellForce 3: Versus Edition gives you the chance to enter the battlefields of Eo for free, letting you test your RTS skills against AI opponents or even other human players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416260/header.jpg?t=1725004634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416260/header.jpg?t=1725004634",
+    "coop": true
   },
   {
     "appId": 1121680,
@@ -126076,8 +126040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A platform game where you collect items to clear the stage, avoid or defeat enemies, pass through traps, and clear the stage with a system (operation) that uses the natural principle that creates a shadow when light does not pass through an object.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414320/header.jpg?t=1602169233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414320/header.jpg?t=1602169233",
+    "coop": false
   },
   {
     "appId": 663760,
@@ -126274,8 +126238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Buddi Bot is an isometric puzzle game where you must (re)train Buddi Bot, an advanced AI with neural network technology. With just a click, Buddi will complete tasks like washing dishes or cooking a steak, by learning COLORS and SHAPES. Are you prepared for the future? Play and find out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414090/header.jpg?t=1641921200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414090/header.jpg?t=1641921200",
+    "coop": false
   },
   {
     "appId": 1382350,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408000/de1d596ebb6160882ccd2616a8fee1ca86cb6561/header.jpg?t=1792053335",
+    "coop": false
+  },
+  {
+    "appId": 3852520,
+    "name": "Spread The Love",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A silly dating sim where your flavor decides your fate. Customize your profile, flirt with six lovably unique characters, and try to survive your first date!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3852520/0d9d6b07a854c08db9389077b0b9fe2a1ce3bbaf/header.jpg?t=1772399529",
+    "coop": false
+  },
+  {
+    "appId": 2983760,
+    "name": "Moon 2999",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Moon 2999 is a RPG game about Units &amp; resources management, single-player or co-op action missions game set in a lunar base and its nearby space environment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983760/ae10e23ca1ee716414d5311d2395302341a77d38/header.jpg?t=1761742979",
+    "coop": true
+  },
+  {
+    "appId": 2583940,
+    "name": "Battlesmiths: Blade and Forge",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Craft. Battle. Grow. Join thousands of players in the ultimate tactical RPG where every piece of gear is forged by you — and every fight tests your strategy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583940/590e341440e155c3a8ae3f58b73c40dccea78e0e/header.jpg?t=1760671817",
+    "coop": true
+  },
+  {
+    "appId": 2428410,
+    "name": "Light of Coco",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play as Coco - a feline star creature. Use Coco's gentle meows to nurture the environment and ask your butterfly companions to assist you. Beware of the creatures lurking in the shadows.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428410/c2da69f4c06cb0ba6598870a96ac7910dd59305a/header.jpg?t=1758507741",
     "coop": false
   }
 ];
