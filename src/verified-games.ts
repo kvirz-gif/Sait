@@ -81995,7 +81995,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Take over a small pilot line and grow it into an advanced-node wafer fab. Run a real process flow—deposition, lithography, etch, CMP, implant, metrology—and keep yield and deliveries on target. Free demo: five story missions plus Endless Fab in N28/N16, no time limit, progress saves.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072650/399790da8cefdc1b03ac8cf5ce937d6437e3b9e4/header.jpg?t=1796312105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072650/399790da8cefdc1b03ac8cf5ce937d6437e3b9e4/header.jpg?t=1796394963"
   },
   {
     "appId": 5127210,
@@ -91655,15 +91655,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720480/1e16f9e7f396a136c609952d51715f1e73ae30ed/header.jpg?t=1789559013"
   },
   {
-    "appId": 4959270,
-    "name": "Gore Grind Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959270/d29158ee7902c0b19bb6e90402a3d89bbe59d517/header.jpg?t=1795470274"
-  },
-  {
     "appId": 4907410,
     "name": "Malware Buster Demo",
     "kind": "demo",
@@ -91914,15 +91905,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Deep Within the Mist&quot; is a 2D narrative-driven RPG. In a distant past, a sudden “Calamity” nearly destroyed Earth. Thick mists erupted across the world. Gazing upon the desolate land, a determined girl named Ruo Xi steps into the mist, seeking a way to end the Calamity.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3923960/5bb65deca59fa67140c841a9857cfb2c7e30308c/header.jpg?t=1785415580"
-  },
-  {
-    "appId": 4959260,
-    "name": "INKUBO Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Eve, who suffers from sleep issues and nightmares, takes pills from Dr. Isaac that put her into REM sleep. She becomes trapped in a loop inside a distorted, other-dimensional version of her own home. She must find anomalies, make the right choices, and survive deadly entities to break the cycle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959260/20d3c0f410cb91e4b1641a4d3b20b224ae10a54c/header.jpg?t=1788253491"
   },
   {
     "appId": 4991200,
@@ -92211,15 +92193,6 @@ export const verifiedGames: Game[] = [
     "description": "The incremental city builder about forcing BIG numbers to go BIGGER! Gather, build, automate and expand your frozen kingdom. Assemble an army of workers and put them to work reigniting a fading star!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912500/1d7dd8f898cee2f6e956786aeab3388490213844/header.jpg?t=1794600106"
-  },
-  {
-    "appId": 4958840,
-    "name": "SOLITAIRE.EXE: A Roguelike on the Night Shift Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Remember Windows Solitaire? Try a free week of outrageous combos, plugins and performance reviews. Open ZONE.EXE for NERTZ RUSH and SPIT with Steam friends or bots. TRAINING.EXE limits the content, never your playtime. Your trial shift starts here.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958840/c728c7c6243cbacbad493113466930fa45bfb91c/header.jpg?t=1795689571"
   },
   {
     "appId": 4952010,
@@ -95478,15 +95451,6 @@ export const verifiedGames: Game[] = [
     "description": "Diary: White is a 2D psychological horror adventure game. Explore from a collapsing school to a gloomy house, and collect clues to solve mysteries. Hide from dark entities, survive terrifying hallucinations, and make a final life-or-death choice to determine your own fate.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881150/d1cbea70bb49b35b147d256ce366f1a61d54de4d/header.jpg?t=1786695559"
-  },
-  {
-    "appId": 4959330,
-    "name": "Train Station Tycoon Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A punctual train is never an accident. In this immersive management game, take control of a bustling railway station, solo or with your friends. Assign platforms, coordinate your teams, and handle real-time disruptions across 2 tracks to keep traffic flowing smoothly!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959330/a3dbede7a80160fc08d78aa4b7c0c7da3906f65f/header.jpg?t=1784921249"
   },
   {
     "appId": 4936350,
@@ -115028,15 +114992,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178350/c499370bccdef35fb60b61a147ae1399fc8aaa40/header.jpg?t=1793591738"
   },
   {
-    "appId": 4958180,
-    "name": "Duel: The Game Show Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958180/6b3a98868c572629605c53762f703765f428cf26/header.jpg?t=1791411518"
-  },
-  {
     "appId": 5215050,
     "name": "Cursed Fishing Simulator: No Fish Allowed DEMO",
     "kind": "demo",
@@ -118822,8 +118777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Digital Janitors is an action-packed desktop defense game where hackers have taken your employer’s network hostage, which means the player must go to each computer in the company, excise the virus, and beat the hacker threat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389850/header.jpg?t=1659443263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389850/header.jpg?t=1659443263",
+    "coop": false
   },
   {
     "appId": 1008030,
@@ -118921,8 +118876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A TALE OF 2 MONSTERHUNTING BROTHERS! No matter what kind of monster - No matter what kind of mystery - No matter what kind of classic rock song… Dan &amp; Gene will be on site! This is their business! The family business...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386940/header.jpg?t=1792569799"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386940/header.jpg?t=1792569799",
+    "coop": false
   },
   {
     "appId": 1773410,
@@ -124726,8 +124681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BOOM Bound is a fast-paced precision movement and pattern-dodging game inspired by classic RTS custom maps. Read the explosions, click your route, and survive 100+ handcrafted challenges solo or online with up to six players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1387910/header.jpg?t=1784471979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1387910/header.jpg?t=1784471979",
+    "coop": true
   },
   {
     "appId": 1486890,
@@ -125869,8 +125824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ghosty is a lighthearted top-down action-adventure RPG that features tons of puns, witty dialogue, charming story elements, and a pixelized art style. The game experiments with a splash of unique mechanics that are used both in and out of combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390060/header.jpg?t=1731466001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390060/header.jpg?t=1731466001",
+    "coop": false
   },
   {
     "appId": 1191550,
@@ -126607,8 +126562,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gordian Rooms: A Curious Heritage is a Victorian escape game, where you solve various puzzles in your late uncle’s mansion in the hope of obtaining his legacy. In the prologue you can play through the first level of the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386790/header.jpg?t=1728807684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386790/header.jpg?t=1728807684",
+    "coop": false
   },
   {
     "appId": 1361240,
@@ -126778,8 +126733,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arena-based hack-and-slash combat Fight off waves of enemies with the weight of your hammer and the grace of your sword. Spellbinding Visuals A hybrid of 3D and hand-painted art styles, animated to create a breathing, if not quite living, world between worlds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389260/header.jpg?t=1670244196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389260/header.jpg?t=1670244196",
+    "coop": false
   },
   {
     "appId": 1397140,
@@ -126868,8 +126823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stream Arenas is an interactive Twitch game where Chatiators go head to head with each other in a multitude of Arena's to be the last person standing! Multiple characters, attacks, ults, spells, and more!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390300/header.jpg?t=1623342151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390300/header.jpg?t=1623342151",
+    "coop": true
   },
   {
     "appId": 1390000,
@@ -126877,8 +126832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A dark jrpg with tough choices that change the story. You play as the last of the antadins, the protector of the queen of your colony. You have to traverse bleak, corrupted caverns, inhabitated by a myriad of different insects. Trying to protect your ward.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390000/header.jpg?t=1598967861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390000/header.jpg?t=1598967861",
+    "coop": false
   },
   {
     "appId": 1119590,
@@ -127030,8 +126985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dark Fracture is a psychological horror experience in which you explore an ever-changing world where reality and nightmares collide. Walk on the edge of madness in the shoes of a tormented soul as you descend into the darkest depths of the human psyche, and question everything you see.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389160/header.jpg?t=1729383474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389160/header.jpg?t=1729383474",
+    "coop": false
   },
   {
     "appId": 1178160,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bat Blitz is a fast paced, top down shooter, roguelike where you have to kill bats to stay alive as long as possible.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089640/a39f3fd75f7d725206c288e663dd23d0c04c6edb/header.jpg?t=1783906763",
+    "coop": false
+  },
+  {
+    "appId": 5014340,
+    "name": "Pocket Dinos Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014340/7331fed26eaeffa60c8f8cfbd7e114bb02db38ba/header.jpg?t=1792109320",
+    "coop": false
+  },
+  {
+    "appId": 5381440,
+    "name": "Highschool Heroes Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381440/b5083c080b24d7f3477b790e5dd6748976f6f13b/header.jpg?t=1792110451",
+    "coop": false
+  },
+  {
+    "appId": 4909950,
+    "name": "Chains of Eternis Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909950/4a344021191acbd771114a890dd36820a41fb0b7/header.jpg?t=1792107538",
+    "coop": false
+  },
+  {
+    "appId": 5118860,
+    "name": "Reveria: Act 1 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118860/6a3da6307736c07615c8bb3a497a9baf4e9b7ba1/header.jpg?t=1792105657",
+    "coop": false
+  },
+  {
+    "appId": 5405290,
+    "name": "Little Pagan Land Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405290/dc228932767e2a20a9c993292755d4b0793efe5e/header.jpg?t=1794220687",
     "coop": false
   }
 ];
