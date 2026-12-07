@@ -78659,15 +78659,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255140/4368a39fa77dfdbaa63e0cf8c5ef7229ee89ae6c/header.jpg?t=1787991240"
   },
   {
-    "appId": 4946910,
-    "name": "SuperReap Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Super Reap is a cozy active incremental harvesting game where you swing your scythe through wildly overgrown crops, sell resources for coins, unlock talents, skill cards, gear, and new harvesting methods, and transform a rundown farm into an efficient reaping paradise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946910/a9af2657492eb1665b78e27046e1dacb02885f71/header.jpg?t=1793319536"
-  },
-  {
     "appId": 4999090,
     "name": "Potted Pets Demo",
     "kind": "demo",
@@ -78728,7 +78719,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The free demo of Cube Sweeper: Minesweeper, carved into three dimensions. Unlimited Easy boards, sixteen Intermediate and Professional boards, daily boards on every tier, and the 25-chapter Learning Journey. Every board is solvable by logic alone, never a guess. Progress carries to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980040/d7d53035b1bbe2e042d15674682ce1aad2df91b9/header.jpg?t=1793918495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980040/d7d53035b1bbe2e042d15674682ce1aad2df91b9/header.jpg?t=1796514528"
   },
   {
     "appId": 5122730,
@@ -78800,7 +78791,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Set sail with your friends aboard a flying pirate ship! Explore mysterious islands, recover treasures, and survive the dangers of the skies in this co-op adventure where every expedition can quickly descend into chaos.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121770/c799852802bc0ed787b2d37e9e40291c56f0b0fe/header.jpg?t=1795962590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121770/c799852802bc0ed787b2d37e9e40291c56f0b0fe/header.jpg?t=1796564545"
   },
   {
     "appId": 5082260,
@@ -92177,15 +92168,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682930/ccd3fb19f0bb28cc51978ba4bb9cbee58ed5faa7/header.jpg?t=1794338560"
   },
   {
-    "appId": 4945870,
-    "name": "Pigmen's Challenge Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945870/0c97cfbbe42b23ed6a018302932c22e38dee7a1b/header.jpg?t=1792191455"
-  },
-  {
     "appId": 4946170,
     "name": "The Magician's son ولد الساحر Demo",
     "kind": "demo",
@@ -95237,15 +95219,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108770/4c4a250f76ebb8adfe06c13946885026d88fb919/header.jpg?t=1785191136"
   },
   {
-    "appId": 4946360,
-    "name": "Galactic Sentinels Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Galactic Sentinels Demo contains the full first level, 11 weapons, 3 drones type as opposed to 30 weapons and over 20 drone types in the full game. Only checkpoints 0 to 3 are available in the Stage Select mode, the Survival and Infinity modes are not available and the Boss Challenge is smaller.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946360/cf6bb6b73a9eeba71a0634bb971d91db2380f3d4/header.jpg?t=1785274513"
-  },
-  {
     "appId": 4852340,
     "name": "Keikaku Demo",
     "kind": "demo",
@@ -95507,15 +95480,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910890/cbe22275c9dbbb087005b7665ee44d9581378b3a/header.jpg?t=1786614500"
   },
   {
-    "appId": 4947040,
-    "name": "Smart Number Place Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of SmartNumberPlace. Play auto-generated puzzles on Normal difficulty, and try the new Arcade mode (Beta) too. Pick one of three personas and fight the clock with abilities, up to Stage 12.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947040/193951d2a2ae404c32db0da93e63720076f0a4ee/header.jpg?t=1795191640"
-  },
-  {
     "appId": 4868200,
     "name": "Memory Palace Demo",
     "kind": "demo",
@@ -95595,15 +95559,6 @@ export const verifiedGames: Game[] = [
     "description": "A punctual train is never an accident. In this immersive management game, take control of a bustling railway station, solo or with your friends. Assign platforms, coordinate your teams, and handle real-time disruptions across 2 tracks to keep traffic flowing smoothly!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959330/a3dbede7a80160fc08d78aa4b7c0c7da3906f65f/header.jpg?t=1784921249"
-  },
-  {
-    "appId": 4946820,
-    "name": "Super Gem Shatter Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try Super Gem Shatter for free! Arrange falling gems into Power Gems, build meter, and unleash elemental spells in this fast-paced roguelite puzzle battler.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946820/1d10a4589e07b97fe18e8ff39632e67cc72276fd/header.jpg?t=1795887213"
   },
   {
     "appId": 4936350,
@@ -96225,15 +96180,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912860/4cac0955fbee683e8bf16ed0483abd912ccfec9d/header.jpg?t=1784058134"
-  },
-  {
-    "appId": 4945900,
-    "name": "Zyntaris Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the free demo version of Zyntaris: fight thousands of enemies, collect weapons and magical tomes, switch camera views, and defeat the final boss on the first map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945900/b613bb7e3f398bfe7196095050a9a68e738b6b1e/header.jpg?t=1784057592"
   },
   {
     "appId": 4936420,
@@ -120595,8 +120541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Join the fun as adorable animals battle for athletic supremacy across a variety of fantastic arenas! Play against friends across multiple platforms over the Internet. In FurBall, you play on teams of up to 2 players on each side in noble competition, attempting to score goals for your team!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375070/header.jpg?t=1627653996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375070/header.jpg?t=1627653996",
+    "coop": true
   },
   {
     "appId": 1679530,
@@ -126652,8 +126598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "&quot;Realm of Alters&quot; is a turn-based strategy card game. A clear vision of card play orders and knowing which card to sacrifice to generate resources are the keys to victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376870/header.jpg?t=1602323547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376870/header.jpg?t=1602323547",
+    "coop": true
   },
   {
     "appId": 1408220,
@@ -126841,8 +126787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rushdown Revolt is a platform fighter featuring 12 dazzlingly unique characters and best-in-the-business rollback netcode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376070/header.jpg?t=1721020181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376070/header.jpg?t=1721020181",
+    "coop": true
   },
   {
     "appId": 1381590,
@@ -127111,8 +127057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Download the Friend Pass and play for free with a friend who owns the full Operation: Tango game. It takes two to save the world, but it only takes one to pay for it.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377150/header.jpg?t=1678138628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377150/header.jpg?t=1678138628",
+    "coop": true
   },
   {
     "appId": 1366060,
@@ -127201,8 +127147,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take control of Azael, a young magician who is now forced to survive against the Host's demons inside an artificially constructed reality. Experience a unique blend between a 3D dark fantasy environment and 2D hand-drawn horrors. Learn new spells and hone your reflexes to survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377060/header.jpg?t=1598366178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377060/header.jpg?t=1598366178",
+    "coop": false
   },
   {
     "appId": 1373110,
@@ -127390,8 +127336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Don't Look is a horror game where you are being hunted by things that can only move when you see them. With no explanation or recollection of where you came from your only objective is to survive and make it out of that hell and hopefully uncover some secrets on the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377140/header.jpg?t=1616161915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1377140/header.jpg?t=1616161915",
+    "coop": false
   },
   {
     "appId": 1376090,
@@ -127399,8 +127345,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A button-based top-down tower defense game that uses multiple mechanics for the player to enhance and defeat enemies with. There are 3 different towers the player unlocks by completing levels. Each one has a different purpose, range, damage, and rate of fire as the primary mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376090/header.jpg?t=1605160594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1376090/header.jpg?t=1605160594",
+    "coop": false
   },
   {
     "appId": 1277100,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "a game about accessibility settings that's just a *bit* too hard for you to play effectively. 10-15 minutes in length with 30+ minutes of developer commentary!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957890/28aa780c9a3e06feda54ee7cb43d10263e8aa400/header.jpg?t=1789662845",
+    "coop": false
+  },
+  {
+    "appId": 5339640,
+    "name": "时光镜 Demo",
+    "kind": "demo",
+    "genre": "Design & Illustration",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339640/72df64d76cebf71df0da9d117c113edd15bf637a/header.jpg?t=1792152418",
+    "coop": false
+  },
+  {
+    "appId": 5219590,
+    "name": "Guardian Demon Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Guardian Demo Demo",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219590/c5b88dcb9eb387e87a1bc9bae9e2e1190031bf94/header.jpg?t=1792229561",
+    "coop": false
+  },
+  {
+    "appId": 5303810,
+    "name": "The Blackwood Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303810/4097b31e9238316b144efc24d2750e5332656f3e/header.jpg?t=1792192584",
+    "coop": false
+  },
+  {
+    "appId": 5311130,
+    "name": "Barn Rush Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311130/8d8927b66d06f7ee4d645349d76e0873aaeb1d2f/header.jpg?t=1792867562",
+    "coop": false
+  },
+  {
+    "appId": 5057420,
+    "name": "Faintlight Traveler : Whisper Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "輕鬆休閒放置RPG。透過採集﹑戰鬥獲得素材來打造你的裝備，挑戰更強的魔物，創造自己的冒險故事。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057420/30b818fb39bb4cffbeb9def910272c4caa3d0cea/header.jpg?t=1792147812",
+    "coop": false
+  },
+  {
+    "appId": 5387600,
+    "name": "DATUM: Rescue One Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387600/5f7d36d17ab20577b9f8c43f648389593504c587/header.jpg?t=1793376465",
     "coop": false
   }
 ];
