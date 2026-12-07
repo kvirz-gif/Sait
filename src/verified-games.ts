@@ -59570,15 +59570,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244950/b51ebcb9cb0c6801aa6673d0a9e12e4e9bce1426/header.jpg?t=1790532486"
   },
   {
-    "appId": 4969660,
-    "name": "Devlog: A Post-Modern College Experience Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A Visual Novel and Dating Sim. Lead a chaotic development team through high-pressure deadlines and personal drama. Make choices to balance the demanding project, relationships, and ambitious goals, determining your team's ultimate success or failure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969660/e7f48f2f35bffbb558d77b6b10f8e1eaa0a952a5/header.jpg?t=1790530011"
-  },
-  {
     "appId": 5270430,
     "name": "Undersea Post Office Sim Demo",
     "kind": "demo",
@@ -90908,15 +90899,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523750/cc99d571d7551933c55ec8bbcfc2c53f6d350a70/header.jpg?t=1786336599"
   },
   {
-    "appId": 4970170,
-    "name": "Wild Hive Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your own bee hive in this cozy roguelite. Hatch worker bees, forage nectar and sell your honey on the stock market. The royal crown demands more honey every year! How long will your hive survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970170/3428bdba7131e94d4da2abcf8b1c606984b99719/header.jpg?t=1792764837"
-  },
-  {
     "appId": 4394460,
     "name": "Vagabones Demo",
     "kind": "demo",
@@ -116797,8 +116779,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "★Tactics &amp; Collocations 30+ Historical Campaigns: Normandy Landing, Operation Market Garden 2 Warfare Conflict Camps: Allies faction and ally Axis 30+ large battlefield maps are provide in this strategy games Omni-directional combat space: naval battle, air combat, land battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401170/header.jpg?t=1644314344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401170/header.jpg?t=1644314344",
+    "coop": false
   },
   {
     "appId": 1843980,
@@ -121720,8 +121702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Builder. Designer. Renovator. Unleash your creativity in over a dozen unique places, get the right equipment, prepare the space, use what you find. Have a crazy farm party, here we go!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1405810/header.jpg?t=1728512877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1405810/header.jpg?t=1728512877",
+    "coop": false
   },
   {
     "appId": 1622340,
@@ -125716,8 +125698,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short story-driven game about two inquisitors, Arun and Quila, investigating a murder. During the game you'll control both, each having their own set of skills you'll need to solve the mystery.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402400/875ccc7c427bb17773d4f381435f3a5171ebd8ca/header.jpg?t=1796292032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402400/875ccc7c427bb17773d4f381435f3a5171ebd8ca/header.jpg?t=1796292032",
+    "coop": false
   },
   {
     "appId": 1436870,
@@ -126211,8 +126193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Time is broken, and only the Union's finest Temporal Mechanic can save it. Once he clocks in to work, that is. In this deep space precision platformer's Prologue Episode, manipulate time to overcome deadly obstacles in a race against the clock to reach the Mayan Temple and Save the Date.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1400930/header.jpg?t=1601904083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1400930/header.jpg?t=1601904083",
+    "coop": false
   },
   {
     "appId": 1395230,
@@ -126355,8 +126337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "• Play a rotating set of free to play casual games from many forms of game-play • Listen to hours of high-quality game music across genres • Collect games via DLC purchases to build your customized arcade experience",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1400980/header.jpg?t=1647510097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1400980/header.jpg?t=1647510097",
+    "coop": false
   },
   {
     "appId": 1367780,
@@ -126418,8 +126400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BattleStick 2 is a humorous free-to-play physics-based 2D stickman Multiplayer Game where you fight other stickmen in an arena with loads of equipment to choose from! It's a direct successor to BattleStick!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402460/header.jpg?t=1747831118"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402460/header.jpg?t=1796655015",
+    "coop": true
   },
   {
     "appId": 1394090,
@@ -126526,8 +126508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "When I opened the ancient scroll, I came to the forgotten island. There are medieval figures and buildings on this island. Some people are merchants and some are villagers. First I want to drink water and eat some food, and then explore the island to find a way back to the real world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1405670/header.jpg?t=1689553748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1405670/header.jpg?t=1689553748",
+    "coop": false
   },
   {
     "appId": 1330290,
@@ -126652,8 +126634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Leons Identität (Leon's Identity) is a first-person adventure game which rigorously unfolds the drifting-off of a young man into the alt-right radical scene and his unexplained disappearance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401610/header.jpg?t=1675807267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401610/header.jpg?t=1675807267",
+    "coop": false
   },
   {
     "appId": 1389260,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A survival adventure where you build a raft and escape from a deserted island.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025280/0d23f44b60469d97cf850f62b4afd333c03ce458/header.jpg?t=1759493089",
+    "coop": false
+  },
+  {
+    "appId": 5151730,
+    "name": "Inferno Cafe Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A compact rom-com visual novel with roguelite elements — let yourself be devoured and forge bonds with the monster maids!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151730/ec62776adc5da7e63d7fd737b9a7c11f3780960b/header.jpg?t=1792076425",
+    "coop": false
+  },
+  {
+    "appId": 4962360,
+    "name": "The Park Keeper Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Voices of the Void meets Papers, Please! Become a national park ranger, screen visitors, and pretend everything is under control, no matter what happens in the woods.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962360/aafe8bf238e593d5290ab87af2b98d6cd470c70b/header.jpg?t=1792616856",
     "coop": false
   }
 ];
