@@ -68867,15 +68867,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088550/dcccb22d195a61cb0a2b142b38d34a6970229a34/header.jpg?t=1789462965"
   },
   {
-    "appId": 4914990,
-    "name": "Heroes of Retribution Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A rogue-like RPG set in a ruined world. Take on the role of a tank commander. Discover other heroes and factions. Upgrade your tank, acquire new skills, and find forgotten relics in this devastated world. Choose your side, get stronger and become humanity's savior.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914990/1e6ae6ad93727e5f9a2029a756dafa665782454c/header.jpg?t=1792191418"
-  },
-  {
     "appId": 5237450,
     "name": "Cats Out Demo",
     "kind": "demo",
@@ -78855,15 +78846,6 @@ export const verifiedGames: Game[] = [
     "description": "Do you believe in ghosts? The Baron and Baroness offer $1,000,000 to survive seven nights in their haunted estate. Watch the house, conserve resources, and reach 4 AM. Investigate ghosts, uncover their stories, and find evidence to put a killer behind bars. Survive HAUNTASY, and the money is yours.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082260/8088431c2cfc67a5f34453e260d0d957082ba6d0/header.jpg?t=1793314977"
-  },
-  {
-    "appId": 4918510,
-    "name": "Sudokiller Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Sudokiller Demo is a cozy mystery puzzle game where you place suspects on a sudoku-style grid to unmask a killer hiding in plain sight. Every guest leaves a clue pinning down where they stood at the time of the murder. Deduce your way through case after case in this cozy, cleverly deceptive mystery.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918510/f3e33cebda3eaa9f72409beceb67fe5ef8d27453/header.jpg?t=1790980526"
   },
   {
     "appId": 5124270,
@@ -96378,15 +96360,6 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to the Citadels: Shadow City DemoStep into the world of Citadels: Shadow City, a strategic turn-based card game of hidden roles, bluffing, and city-building set in a dark fantasy medieval world.In this demo, you'll get your first taste of the game's core mechanics:Build your city by constructing powerful districts.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949090/6d488c78af6612aad136a8c9a3c32335d16cb6fd/header.jpg?t=1784867158"
-  },
-  {
-    "appId": 4918520,
-    "name": "Complexia, A Ballet of Blades Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A manga-stylized, tactical, character action game, where you slash your sword in different directions to activate strings of customizable combos, taking down powerful enemies to save the world from a space cannon that is tearing the planet apart, with friends you make along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918520/1e52ef86a6816e3fadc81fab6d18b903f48aeed4/header.jpg?t=1784562461"
   },
   {
     "appId": 4938710,
@@ -124177,8 +124150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ynglet: Prologue presents the first levels of my new game Ynglet! You’ll jump between bubbles that float in the sky like you’re a space dolphin, as you melt into a highly reactive and dynamic soundtrack created by Ynglet’s custom (and needlessly complicated) music software!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336070/header.jpg?t=1791222708"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336070/header.jpg?t=1791222708",
+    "coop": false
   },
   {
     "appId": 1529410,
@@ -124393,8 +124366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A driving mix of rogue-like card deckbuilder and turn-based strategic combat. Join one of the three factions, craft a unique deck, set up a squad, use a variety of talents, trinkets, items, and a perk tree to wipe out the debauched angelic Protectors again and again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1334650/header.jpg?t=1731847615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1334650/header.jpg?t=1731847615",
+    "coop": false
   },
   {
     "appId": 1352560,
@@ -124582,8 +124555,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "We fused typing and strategy to provide you the best experience of a 1v1 typing game. Choose your race and lead your soldiers to break through the opponent fortress in the fingers of speed and wisdom!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337810/header.jpg?t=1612263612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337810/header.jpg?t=1612263612",
+    "coop": true
   },
   {
     "appId": 1081670,
@@ -127246,8 +127219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Only the most experienced programmers are able to enter the simulations and come out of them still alive. Survive using the powers at your disposal while collecting the corrupt data of your customers avoiding lasers, viruses and much more in this casual game set in the future and...much more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338360/header.jpg?t=1638473459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338360/header.jpg?t=1638473459",
+    "coop": false
   },
   {
     "appId": 1301720,
@@ -127642,8 +127615,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Everything Explosive Season 2! Experience action packed gameplay with explosive artillery. Explore a variety of modes including unique spins on Battle Royale, Capture the Flag, Bomb Blowup, and Castle Defense.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1334800/header.jpg?t=1705072811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1334800/header.jpg?t=1705072811",
+    "coop": true
   },
   {
     "appId": 1340410,
@@ -127723,8 +127696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An awe-inspiring open-world VR art experience exploring human behaviour, the individual and the collective. Immerse yourself among thousands of strangers. Watch from above as your movements influence the crowd in changing environments that are both wondrous and intimidating.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337820/header.jpg?t=1597359279"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337820/header.jpg?t=1597359279",
+    "coop": false
   },
   {
     "appId": 1377140,
@@ -128362,8 +128335,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Cable Game is a unique shooter-action-casual-rpg-adventure-survival-game, where player must plan underground cable routes and avoid angry landowners while doing so!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335350/header.jpg?t=1704200290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335350/header.jpg?t=1704200290",
+    "coop": true
   },
   {
     "appId": 946050,
@@ -128506,8 +128479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ginkgo is a single player 3D horror game inspired by East Asian horror. Armed with a magic needle that can sew parts of the world together, solve puzzles and outsmart monsters as you explore a surreal world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335030/header.jpg?t=1595265295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335030/header.jpg?t=1595265295",
+    "coop": false
   },
   {
     "appId": 839020,
@@ -128551,8 +128524,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Place, Forbidden is a first-person, lo-fi horror-puzzle game set in the Library of Ouroboros, a seemingly innocuous library that, rumor has it, contains knowledge not meant for the eyes of mortal man. We hope you enjoy your visit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333920/header.jpg?t=1684535776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333920/header.jpg?t=1684535776",
+    "coop": false
   },
   {
     "appId": 1052140,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A stealth adventure thriller where every shadow is your ally. Escape a maximum-security prison as a framed scientist in this story-driven third-person game of survival and revenge.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4106390/c115bcb9b9bc07807b3e804b98af9db19ec7cd22/header.jpg?t=1764366883",
+    "coop": false
+  },
+  {
+    "appId": 5079400,
+    "name": "Extraction Shop Simulator Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079400/fd11ba826152646803b391c8abf65601b58ec9b4/header.jpg?t=1792282665",
+    "coop": false
+  },
+  {
+    "appId": 4926370,
+    "name": "BONKER LADS Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "BONKER LADS is a sandbox chaos battle simulator where you can build armies, set up battles, and watch fighters and military vehicles clash.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926370/13a687fc62e8650938e2ea9e67c95e00ff27b773/header.jpg?t=1792280963",
+    "coop": false
+  },
+  {
+    "appId": 5378080,
+    "name": "Don't Rob My Dungeon Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378080/92ad1179f2986266dfd34a53ea4a92244c9383ac/header.jpg?t=1792278829",
     "coop": false
   }
 ];
