@@ -59246,15 +59246,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303630/e260856e3a58e7ad74f2a496e89b6511e8e99ae4/header.jpg?t=1790637830"
   },
   {
-    "appId": 4932530,
-    "name": "MoonDoku: Sudoku Nights Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy little Sudoku for quiet nights. Solve tonight’s puzzle with a cat by your side and earn a new star for your sky. Come back tomorrow for another, and watch your stars slowly come together as constellations. Or try 20 more puzzles, Easy to Expert, in every world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932530/defbcd57d4789e49dabb3bee85625d4b77cd7789/header.jpg?t=1794999413"
-  },
-  {
     "appId": 5102200,
     "name": "Talkie Budgie: Talks When Loved - Demo",
     "kind": "demo",
@@ -95624,15 +95615,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910890/cbe22275c9dbbb087005b7665ee44d9581378b3a/header.jpg?t=1786614500"
   },
   {
-    "appId": 4932100,
-    "name": "A Game About Shooting Ducks Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In this incremental game, you shoot ducks and earn money. Use your earnings to buy dogs and traps and hire hunters to help you hunt even more ducks. Progress through levels, battle powerful bosses, and work toward making the entire duck population extinct!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932100/c8f8d4009b7564b1cd9fe56e365da9e0a3a462ba/header.jpg?t=1784556407"
-  },
-  {
     "appId": 4947040,
     "name": "Smart Number Place Demo",
     "kind": "demo",
@@ -96198,15 +96180,6 @@ export const verifiedGames: Game[] = [
     "description": "Nui Goes to Town is a psychological horror game where you explore and interact with various animals - helping them with chores and discovering the dark secrets behind the world around you. You cut grass, dig holes, and stab....things.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883080/27772c3be1f4052450692e3a0a802721b07b5728/header.jpg?t=1784433546"
-  },
-  {
-    "appId": 4931240,
-    "name": "Resort Architect Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build and manage your dream resort from the ground up! Design beautiful guest rooms, welcome visitors, prepare delicious meals, and grow a small hotel into a thriving vacation paradise!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931240/cf60a932748a409f1c1b5c2c20dfeeefe7661a08/header.jpg?t=1794421267"
   },
   {
     "appId": 4865310,
@@ -126886,8 +126859,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Calturin and Clone is a 2D co-op action RPG where you can either play as a lone adventurer or with a fellow wizard. Mainly focused on difficult boss fights and other challenging encounters that are not combat, Calturin and Clone will test you and your friend's skills to the limit.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359110/header.jpg?t=1769783476"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359110/header.jpg?t=1769783476",
+    "coop": true
   },
   {
     "appId": 1383290,
@@ -127273,8 +127246,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are a small planet in the universe. With time, you're losing mass, therefore you have to eat smaller planets to survive. The rule is the bigger planets eat the smaller.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1360500/header.jpg?t=1765214837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1360500/header.jpg?t=1765214837",
+    "coop": true
   },
   {
     "appId": 1369400,
@@ -127552,8 +127525,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "“Keepers of the Trees” is a couch co-op puzzle platformer that gives you the power to control nature. Along with a friend, you will test your platforming mettle, work together to solve puzzles by growing special plants, and explore a lush, fantasy forest world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356800/header.jpg?t=1596811204"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356800/header.jpg?t=1596811204",
+    "coop": true
   },
   {
     "appId": 1337820,
@@ -127651,8 +127624,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Slip 'n Dip is a local multiplayer game where up to 4 penguins fight for survival on rapidly melting ice. Jump and slide around the ice to knock off your opponents before they can knock you off!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1360790/header.jpg?t=1773138657"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1360790/header.jpg?t=1773138657",
+    "coop": true
   },
   {
     "appId": 1261180,
@@ -127912,8 +127885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An experimental game that combines sandbox survival and tower defence. Expand your island from scratch and build it any way you want, also defend the enemies from destroying island's core.At last escape from this fake world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357890/header.jpg?t=1712802546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357890/header.jpg?t=1712802546",
+    "coop": false
   },
   {
     "appId": 1306180,
@@ -127975,8 +127948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Directional Isolation is a short VR game that allows you to experience space as a spaceship captain. You have no crew and no idea where to go. Thankfully, your ship has a personalized A.I onboard named C.A.I.S.N. Travel through the Ulrich asteroid fields with only curiosity leading the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358100/header.jpg?t=1598289035"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358100/header.jpg?t=1598289035",
+    "coop": false
   },
   {
     "appId": 492150,
@@ -128065,8 +128038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Place yourself into fantastic gardens to work your way through evolutionary transformations, starting as a non-human agent, though viral forms of life into human shape, to finally achieve the status of artificial intelligence. Set records in mini-games, fight enemies and communicate with characters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358050/header.jpg?t=1679315982"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358050/header.jpg?t=1679315982",
+    "coop": false
   },
   {
     "appId": 1359820,
@@ -128074,8 +128047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Place I Called Home is a short story, first person adventure game. Sophia Carter takes us back to discover the past she's trying to bury. Learn her story through diary pages, voice dialogue and the path ahead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359820/header.jpg?t=1725966409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359820/header.jpg?t=1725966409",
+    "coop": false
   },
   {
     "appId": 1356160,
@@ -128155,8 +128128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Excalibots is a 3D isometric hack-n-slash game, in which you play as Percy, the sword obsessed knight. Fight off hordes of enemies in order to collect quirky, powerful swords and defend the kingdom!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357710/header.jpg?t=1670243648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357710/header.jpg?t=1670243648",
+    "coop": false
   },
   {
     "appId": 1249150,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770710/bd8fa7a80b4932c14d34c6a1bc436c6492a8a222/header.jpg?t=1792203722",
+    "coop": false
+  },
+  {
+    "appId": 3923640,
+    "name": "霸世狂刀",
+    "kind": "free",
+    "genre": "Action",
+    "description": "《霸世狂刀》今日携雷霆之势震撼开服！这是一款颠覆传统、重塑热血的传奇巨作，无套路、无暗坑，只为还原最纯粹的PK快感！💥 刀光剑影中，谁将问鼎巅峰？即刻登录，开启你的霸世征途！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3923640/86992bd69988613f40edb6dfb43e340a1bda4da4/header.jpg?t=1789462966",
+    "coop": false
+  },
+  {
+    "appId": 4098670,
+    "name": "怪異ジャッジ・ドリーミー",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "とびきりファンシーな怪異調査ノベルゲーム短編集！ メカクレ青年ハマメが、夢のような不思議な世界へ！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098670/fd9117fa4115e27b73f936c9a005c5876de4c97d/header.jpg?t=1761930667",
+    "coop": false
+  },
+  {
+    "appId": 4055570,
+    "name": "Loser Named Hana",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Loser Named Hana is a friendship-building visual novel. You respond to an ad advertising $100 a week to be the lonely college student, Hana, friend.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4055570/108666fd6a1b5080e641488560b696533602d626/header.jpg?t=1761929884",
     "coop": false
   }
 ];
