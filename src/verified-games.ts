@@ -86372,15 +86372,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/4810d262492ad073fb2bc9cd77a84154bdb96b96/header.jpg?t=1794127104"
   },
   {
-    "appId": 4989390,
-    "name": "Breakfast Shop Legend Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run a Taiwanese breakfast shop in this fast-paced time-management sim! Fry egg crepes, deep-fry nuggets, and mix drinks by hand. Every round ends in a frantic Rush Hour. Serve 31 customer types, catch dine-and-dashers, survive health inspections, and grow a roadside stall into a legend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989390/7c45993bfd2fe41adbb4140151be97de8c468388/header.jpg?t=1786716736"
-  },
-  {
     "appId": 5071330,
     "name": "Perfect Route Demo",
     "kind": "demo",
@@ -90638,15 +90629,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/69be927bfe8d28027365cb5b6194140cdb855def/header.jpg?t=1795648817"
   },
   {
-    "appId": 4989490,
-    "name": "Silkroad Defenders: Hunter Manager Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Get ready for an adventure where you travel across lands to protect caravans. Assemble your team as the leader of the Hunters' Guild. Your party and tower compositions and your boost decisions will determine the destiny of Silk Road.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989490/b57e9107d0e8a3552b91e1f4a0f2e2c69ae3c0eb/header.jpg?t=1785862804"
-  },
-  {
     "appId": 5004240,
     "name": "3 Switch Problem Demo",
     "kind": "demo",
@@ -90933,24 +90915,6 @@ export const verifiedGames: Game[] = [
     "description": "Design, build, and sell your own smartphones in Handset HQ! Customize parts, colors, or draw unique shapes. Hire staff, manage R&amp;D and production, and balance costs and prices. Will you create a practical bestseller or a bizarre phone that turns heads?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853760/399dee808e5ae4f7b948c79382f09c06c4c7ccae/header.jpg?t=1792492970"
-  },
-  {
-    "appId": 4991190,
-    "name": "Guardian of soul tower Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Fight in real-time, build powerful elemental decks, and climb the Soul Tower in this dark fantasy roguelike deckbuilder. Every death leaves behind a Nemesis Phantom created from your own deck, waiting to challenge you in future runs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991190/c99c783a0c0ba4377daee135e56ad83be9659c7a/header.jpg?t=1785722381"
-  },
-  {
-    "appId": 4990640,
-    "name": "Capy of Gods Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A vertical-climbing action roguelike: scale a massive tower as a capybara while your weapons fire on their own, bullet-heaven style. Level up, shape your build, take on quests, and unlock weapons and characters. Every run generates a brand-new tower.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990640/80b23262acde80df34eec27d653b0a1503cdda14/header.jpg?t=1792904706"
   },
   {
     "appId": 4709390,
@@ -91736,15 +91700,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3923960/5bb65deca59fa67140c841a9857cfb2c7e30308c/header.jpg?t=1785415580"
   },
   {
-    "appId": 4991200,
-    "name": "The Offering Hour Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A strategy-action roguelike where time is your only currency, and your life. Summon monsters to fight cunning hero bosses, cast dark rites, cut deals: every action costs seconds, even opening your grimoire. Then sacrifice three monsters to become a demon and fight in person.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991200/8bf2e0a27bafd7af9fc8ff3d88dee107787a1fb8/header.jpg?t=1792263092"
-  },
-  {
     "appId": 4994870,
     "name": "Book Organizer  Demo",
     "kind": "demo",
@@ -91968,15 +91923,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight your way through the colosseum and ascend its ranks in Face The Gauntlet, a turn-based action RPG. Spend points to take actions, or save them for when you parry your opponent and interrupt their turn. Weigh your options carefully and strike fiercely as one of five unique classes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980640/12e78a25ed9b93e9af5bcfd9b0f5ea6db95dd009/header.jpg?t=1785117842"
-  },
-  {
-    "appId": 4990700,
-    "name": "Billionth Soul Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the opening act of Billionth Soul for free. Thaw humanity's first sleeper, draft cards onto the colony grid, and trade population against dwindling life support to reach Township: your first 100,000 souls. Early research tiers included. The billionth soul comes later. This is soul one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990700/ee1684135042bf9f16f798a48a725af38f7c634b/header.jpg?t=1786830256"
   },
   {
     "appId": 4903390,
@@ -116878,8 +116824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Want to assert your dominance with other robots? Why not try pushing them off a giant floating platform! RoboSquare is a quick action-packed PVP game, where you strive to become number one! Jump in and start throwing others around!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427760/header.jpg?t=1790195960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427760/header.jpg?t=1790195960",
+    "coop": true
   },
   {
     "appId": 1828630,
@@ -123178,8 +123124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Realm Engine is a system-agnostic Tabletop world builder that supports both building and running your choice of role-playing game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427700/header.jpg?t=1626460631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427700/header.jpg?t=1626460631",
+    "coop": true
   },
   {
     "appId": 1550660,
@@ -123394,8 +123340,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sid! Powerful souls were born here as beautiful women or boys. Then, they protect the Time and Space engine here. You can see a school fantasy that transcends time and space in a parallel world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426530/header.jpg?t=1625472250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426530/header.jpg?t=1625472250",
+    "coop": true
   },
   {
     "appId": 1028470,
@@ -124609,8 +124555,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the slow-motion bullet-hell of Blaston, you duck, dodge, and weave to evade incoming attacks while preparing your dazzling next combos in a flash of skill. You feel like Neo and leave each session with your heart racing in this super fun tactical workout. Most importantly... Never. Stay. Still.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427890/header.jpg?t=1681359966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427890/header.jpg?t=1681359966",
+    "coop": true
   },
   {
     "appId": 1484960,
@@ -124942,8 +124888,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From the Shadows is a cooperative puzzle platformer game where players have to work their way through a mysterious mansion by resolving puzzles that revolve around the mechanics of light and shadow.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427210/header.jpg?t=1620411177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427210/header.jpg?t=1620411177",
+    "coop": true
   },
   {
     "appId": 693210,
@@ -125275,8 +125221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beat Me! - Puppetonia Tournament is a 2-6 player online and local-multiplayer party game. Discover Puppetonia - the kingdom of puppets and join to puppets tournament.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427880/header.jpg?t=1782076167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427880/header.jpg?t=1782076167",
+    "coop": true
   },
   {
     "appId": 1457820,
@@ -125617,8 +125563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bloodland is an online multiplayer combat game, based around magic and spell-casting. Join a team, play as different roles, and customize your character's attributes lead your team to victory. Battle across different landscapes in online matchmaking.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427420/header.jpg?t=1605232749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427420/header.jpg?t=1605232749",
+    "coop": true
   },
   {
     "appId": 1431720,
@@ -125743,8 +125689,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Locked in a stalemate war scientist come up with a new plan. Rather then battle over places of land battle over places of when and disrupt the future.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427640/header.jpg?t=1620348131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427640/header.jpg?t=1620348131",
+    "coop": true
   },
   {
     "appId": 1369770,
@@ -125824,8 +125770,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;THE EPISODIC&quot; is Playable cinematic gameplay Trailer format for project “ The Episodic” of a lost astronaut in search of the mystery on forces controlled universe around him",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427150/header.jpg?t=1609345663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427150/header.jpg?t=1609345663",
+    "coop": false
   },
   {
     "appId": 1417340,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "High-class virtual museum where every piece of art is given the space and respect it deserves.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3915050/219acf0c923ced141617400e484509f270022ddf/header.jpg?t=1757701078",
+    "coop": false
+  },
+  {
+    "appId": 5329470,
+    "name": "Pawper: Desktop Pet Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329470/ecf4a1848335f53a2ddf140d0fb022bce6df5019/header.jpg?t=1791994805",
+    "coop": false
+  },
+  {
+    "appId": 5383580,
+    "name": "Fold'Em Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Join the table for a surreal high stakes poker card game experience. Discover creepy characters and survive each round with whatever you can. There is something sinister at play...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383580/18ad8668954f4e7dee90669787e7bbc6b47008c7/header.jpg?t=1791992279",
+    "coop": false
+  },
+  {
+    "appId": 5307980,
+    "name": "Gods Against the Invasion Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307980/cb9ae9bc93c52d35c1af277a0fb5cc349a99138b/header.jpg?t=1791995498",
+    "coop": false
+  },
+  {
+    "appId": 5375200,
+    "name": "WINNIE-THE-POOH: Honey Distortion Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "🧸 WINNIE-THE-POOH: Honey Distortion 🍯 is a mystery visual novel with point-and-click mechanics, inspired by A. A. Milne's stories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375200/2b40afd09c5f3f3b236c74f3a527759558d5bcc3/header.jpg?t=1793019957",
+    "coop": false
+  },
+  {
+    "appId": 5396990,
+    "name": "Hello Triangle Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396990/2d60ac9d311331d1115f6b7ca70b27f2592c5260/header.jpg?t=1796412441",
+    "coop": false
+  },
+  {
+    "appId": 4678010,
+    "name": "Space Suits Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Explore the galaxy. Unearth ancient technology. Recruit, train and command your crew – or maroon them on a nearby comet to save oxygen. Play as a lost spacefarer in this golden age sci-fi adventure - can you find your path home?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678010/8b6fba0e9b264af92911f8ddd9ddcd4b4866db7a/header.jpg?t=1792269852",
     "coop": false
   }
 ];
