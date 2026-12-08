@@ -87359,7 +87359,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Hand-drawn isometric Diablo style rogue like with Elden Ring style controls, and it's also a tower defense. Level up in run to try new skills and builds, level up between runs to increase your stats to begin each run stronger. Acquire loot and give old loot to your towers and mercenaries.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4519720/60f8d18ede6e6500bccbf28aea4afc9c89ce46c1/header.jpg?t=1786649777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4519720/60f8d18ede6e6500bccbf28aea4afc9c89ce46c1/header.jpg?t=1796578110"
   },
   {
     "appId": 4677900,
@@ -87485,7 +87485,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In this 2D sandbox set in a cold lab, explore, grow stronger, and form a squad to survive battles. Over time, raise an army, start a family, build a settlement, and craft to establish your own order.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011740/3574e6135a3ce6670cb667da016c75b1c9773395/header.jpg?t=1796244256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011740/3574e6135a3ce6670cb667da016c75b1c9773395/header.jpg?t=1796413178"
   },
   {
     "appId": 5040140,
@@ -87791,7 +87791,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The Cult of the Flesh sacrifices people every 10 years. The Flesh consumes the victim and their memories of the world, thereby discerning exactly what its followers must do to solve their problems. However, by becoming dependent on the Flesh, they lose their cognitive freedom forever.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892290/72d80623d7e149e788f9a2f15ddd5180eee89166/header.jpg?t=1786024968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892290/1df02ce9eb6402156136996ea026b58ddd2631d5/header.jpg?t=1796675736"
   },
   {
     "appId": 4378620,
@@ -90836,15 +90836,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006340/ed62607b2b309bfd36bf34e5bd765558bea73307/header.jpg?t=1794248575"
   },
   {
-    "appId": 4983620,
-    "name": "The Rouge Casino Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play Roulette Rouge through four antes in this standalone demo. Rig the wheel, beat Small, Big and Boss blinds, and shop for charms, omens, vouchers and packs. The full game adds seven more tables, eight-ante runs, higher stakes, challenges, variants and Endless mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983620/f9eb1c9c85a7d598c461347d7cedc801bfe14e36/header.jpg?t=1785781812"
-  },
-  {
     "appId": 4958020,
     "name": "The Last Admiral Demo",
     "kind": "demo",
@@ -91914,15 +91905,6 @@ export const verifiedGames: Game[] = [
     "description": "Idle Golf is a laid-back idle game where you upgrade your golfer, unlock powerful balls, and watch the money roll in as shots fly automatically down the range. Retire your runs to earn medals, unlock new gear, and push your earnings further with each swing.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886210/726ab1fd0aca316836057890a163c8e9e728932b/header.jpg?t=1785208427"
-  },
-  {
-    "appId": 4982130,
-    "name": "日本地図 都市パズル Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A massive geography puzzle with every prefecture, city, ward, town and village in Japan—over 1,700 areas, nearly 1,900 pieces! Learn towns nationwide through Puzzle, Quiz, Study, Silhouette, Mountains &amp; Rivers and Town Fortune mo des. Full controller support, with furigana &amp; read-aloud for all ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982130/6e65f77b447f02083feaf1515cb51e0e8603045b/header.jpg?t=1785204107"
   },
   {
     "appId": 4966800,
@@ -122701,8 +122683,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fractal Fury is the first online shooter with strategic dismemberment. Free to play for up to 16 players online or locally.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417490/header.jpg?t=1617527295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417490/header.jpg?t=1617527295",
+    "coop": true
   },
   {
     "appId": 1514620,
@@ -123934,8 +123916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "An unquenchable multiplayer strategy game where bugs clash over the sweet nectar of sugary beverages. From Beetle Brigade to Spidey Party, you will artfully master strengths and shortcomings to topple boba shops and coffee bars. The countertop mayhem has begun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1421410/header.jpg?t=1667192105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1421410/header.jpg?t=1667192105",
+    "coop": true
   },
   {
     "appId": 1506410,
@@ -124816,8 +124798,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "PLANET LEV-MATADERO is an immersive art experience. This oniric universe hosts animated sculptures with sound installations, as well as concerts and live audio-visual performances of artists from all around the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417130/header.jpg?t=1608150686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417130/header.jpg?t=1608150686",
+    "coop": false
   },
   {
     "appId": 1469310,
@@ -125239,8 +125221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tukoni: Prologue is a point-and-click puzzle adventure, based on a series of award-winning books by the Ukrainian artist Oksana Bula. Play as Tukoni, the forest spirits, as you meet unique characters, solve captivating puzzles, craft new items, and explore a magical world filled with kindness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419860/5ba05bbece8d1454b61e9628c341fece43e1c9de/header.jpg?t=1786967519"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419860/5ba05bbece8d1454b61e9628c341fece43e1c9de/header.jpg?t=1786967519",
+    "coop": false
   },
   {
     "appId": 1415010,
@@ -125275,8 +125257,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Daikaiju Daikessen: Versus is a free to play arcade-style brawler inspired by the likes of classic Neo Geo’s King of the Monsters. The game will be regularly updated with new characters from various indie creators, along with new stages and game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1420580/header.jpg?t=1614814216"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1420580/header.jpg?t=1614814216",
+    "coop": true
   },
   {
     "appId": 1440470,
@@ -125743,8 +125725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "1、经典街机捕鱼玩法，4人同台，真人竞技！ 2、画面全面升级，技能更绚丽，特效更震撼！ 3、海量免费金币每日可领，更有超多福利嘉年华活动限时上架！ 4、游戏玩法多样，千倍奖励，万炮倍率！每个场次玩法不重样； 5、特色炮台：子弹特效酷炫，捕鱼收益加倍。选择多多，让您实力与外表兼备！ 6、炮灵系统：炮台功能大升级，炸弹头额外增加超多收益！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417940/header.jpg?t=1603761847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417940/header.jpg?t=1603761847",
+    "coop": true
   },
   {
     "appId": 1437980,
@@ -125896,8 +125878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Werewolf is a role-playing and strategy game where you play a role that can be a villager, a werewolf, or a special role. Bluff, logic, and stealth will be your best weapons for surviving... or eliminating others.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417340/header.jpg?t=1782131278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417340/header.jpg?t=1782131278",
+    "coop": true
   },
   {
     "appId": 1236240,
@@ -126067,8 +126049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Adventure game with strategy and management elements in a medieval fantasy setting - drawing inspiration from classics such as Warcraft 3 and The Settlers. In this prologue, play through chapters 1, 2, and 3, where you learn to manage your resources as you build and battle to bring order to the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419100/header.jpg?t=1668505404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419100/header.jpg?t=1668505404",
+    "coop": false
   },
   {
     "appId": 1428610,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play as Coco - a feline star creature. Use Coco's gentle meows to nurture the environment and ask your butterfly companions to assist you. Beware of the creatures lurking in the shadows.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428410/c2da69f4c06cb0ba6598870a96ac7910dd59305a/header.jpg?t=1758507741",
+    "coop": false
+  },
+  {
+    "appId": 5394100,
+    "name": "Village Invaders Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A fast-paced roguelite card battler where you raid villages. Deploy your army, cast wild spells and build the perfect deck to crush every kingdom in your path.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394100/01657fe0f2aab4d8ce5d09f12efc08c75fb9fda0/header.jpg?t=1792192638",
+    "coop": false
+  },
+  {
+    "appId": 5408720,
+    "name": "That Mountain Needs to Fall Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408720/91970daa22a0e7f19f5631ae7623cd375a9b5d35/header.jpg?t=1793315098",
     "coop": false
   }
 ];
