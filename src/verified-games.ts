@@ -55349,15 +55349,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274230/f94e2d53cb06f5ec408929cf5a0cdc8aeb49db34/header.jpg?t=1791518758"
   },
   {
-    "appId": 5000760,
-    "name": "Castlevania: Belmont's Curse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience the beginning of Castlevania: Belmont's Curse in this demo! ・ Save data from the demo can be transferred to the full game. ・ Some content featured in the demo may differ from the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000760/d37c6e24d24cb1494b253eeed28750c906ad3386/header.jpg?t=1790827319"
-  },
-  {
     "appId": 5257710,
     "name": "ZERO KNOWLEDGE Demo",
     "kind": "demo",
@@ -64761,15 +64752,6 @@ export const verifiedGames: Game[] = [
     "description": "Pikapo is an incremental underwater exploration game. Dive into the abyssal depths and discover the creatures that inhabit them. Create chain reactions using waves to collect resources, purchase upgrades, and progress deeper.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191580/e6344c03b5590e0850f1c1d7c9016154dd9919fe/header.jpg?t=1792360258"
-  },
-  {
-    "appId": 5001160,
-    "name": "Akuro and Bahaku VS Pollution Monsters DEMO",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Brick-building auto-battle Roguelite. Pick a character, explore random labyrinths, collect Combat Bricks to boost stats and Legendary Bricks with special effects. Dozens of enemies, a corruption system, multiple endings, and exclusive Defeat CGs for every character-monster combo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001160/281c18de1415177a204d722d49262edebc2015b6/header.jpg?t=1789822806"
   },
   {
     "appId": 5254290,
@@ -86327,15 +86309,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059070/d2577c975174ab49d107b3ea037d5bdebda31f14/header.jpg?t=1789092598"
   },
   {
-    "appId": 5000260,
-    "name": "Last Ride Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Last Ride is a first-person paranormal investigation game. This demo includes the tutorial and one level. Explore an anomaly site, collect clues, identify the evil spirit, and capture it by following its rules.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000260/8977b96251066bc87f45c4a04002cd16db813bee/header.jpg?t=1787544503"
-  },
-  {
     "appId": 5045150,
     "name": "IF Enemy: SMACK! Demo",
     "kind": "demo",
@@ -91259,15 +91232,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799650/b8aada6a349efac6bba98ae50fbbeff35c54af34/header.jpg?t=1788049539"
   },
   {
-    "appId": 5000480,
-    "name": "Deadline Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Every line you draw stays on the page forever — and becomes solid ground. DEADLINE is a hand-inked precision puzzle-platformer about routing one elegant stroke, outsmarting the Red Pen, and never walling yourself in. The shortest line wins gold. The page remembers everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000480/f017aa1fde3c722de0426f34366511f60b2c1957/header.jpg?t=1788267444"
-  },
-  {
     "appId": 5001830,
     "name": "FIRE. HOLD. REPEAT. Demo",
     "kind": "demo",
@@ -91365,15 +91329,6 @@ export const verifiedGames: Game[] = [
     "description": "MalwareBuster is a survivor-like Roguelite game that delivers ultimate bullet-heaven satisfaction. Step into an infected virtual host as the ultimate antivirus program! Strengthen yourself, freely customize builds with diverse skills and items, and purge all malware in high-octane combat!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907410/d3e7b40defa0ac25c6981d48d3d7728a8b6bec65/header.jpg?t=1785395420"
-  },
-  {
-    "appId": 5000700,
-    "name": "Hatch'n'Wall Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000700/19b8109235af04525c1d700ee42eb75d97997499/header.jpg?t=1792229497"
   },
   {
     "appId": 4911320,
@@ -104962,8 +104917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A true test of your typing skills, Keyboard Kommander is a fast-paced zombie type’em up, and the story of a conspiracy theorist vindicated. Type through five brutal chapters of gameplay to learn the fate of humanity through the eyes of its would-be savior. Need to kill that zombie? Use your words!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448310/header.jpg?t=1733011913"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448310/header.jpg?t=1733011913",
+    "coop": false
   },
   {
     "appId": 2230080,
@@ -114196,8 +114151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Vaults is a turn-based RPG card game where you will engage with creatures and beings of other worlds, Explore powerful scrolls and weapons, find treasures, learn abilities, and upgrade your keepers to save the mysterious world of Alexandria!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444780/header.jpg?t=1667164414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444780/header.jpg?t=1667164414",
+    "coop": true
   },
   {
     "appId": 1892970,
@@ -122296,8 +122251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《全战天下》是一款全新的SLG战争策略游戏，游戏背景上我们抛开了单一历史时空的限制，将东西方文明中那些伟大的名字写到了游戏中，如果您热爱华夏文明，辅佐玄德公匡扶汉室，与嬴政白起一统六国，加入刘邦项羽的楚汉之争，携手成吉思汗征服亚欧将是您完美的选择，如果您喜欢日本战国，那就与三刀一流的宫本武藏，天下布武的织田信长一道征战沙场，您要是喜好欧美文明，我们推荐您选择圣女贞德，美杜莎、阿克琉斯来助您成就大业，经典英灵不胜枚举，阵容豪华堪称策略游戏的复仇者联盟。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1447470/header.jpg?t=1628854692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1447470/header.jpg?t=1628854692",
+    "coop": true
   },
   {
     "appId": 1476000,
@@ -123547,8 +123502,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a virtual reality space with a fantasy background, three basic classes (warrior, wizard, archer) raid giant boss monsters. MMORPG VR game content that allows you to perform special role missions with a special class called Ghost (Ghost) if you fall into spirit escape during battle with a boss.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448330/header.jpg?t=1621558336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448330/header.jpg?t=1621558336",
+    "coop": true
   },
   {
     "appId": 1522180,
@@ -124024,8 +123979,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience the excitement of being part of an elite hacking group in this challenging turn-based tactics game. Hack more than 50 servers by exploiting their bugs and making them crash. Live a thrilling hacking story based on chat logs from real hackers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446180/header.jpg?t=1681472304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446180/header.jpg?t=1681472304",
+    "coop": false
   },
   {
     "appId": 1410100,
@@ -124330,8 +124285,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Milk cows, pet goats, shear sheep, plant crops, and give your offerings to the gods in this relaxing, cute, adventure, story driven farming simulator set on a remote island. Don't wander off too far from your home. It's safer to stay in the comfort of your farm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446320/header.jpg?t=1672560302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446320/header.jpg?t=1672560302",
+    "coop": false
   },
   {
     "appId": 1476080,
@@ -125329,8 +125284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Thank you for your interest in Prism Media's 2nd educational content. A space where you can enjoy basic coding concepts only for you as a game! Nuri VR-Coding has both game and educational elements, so it's easy to play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448300/header.jpg?t=1604275804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448300/header.jpg?t=1604275804",
+    "coop": false
   },
   {
     "appId": 1443490,
@@ -125374,8 +125329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Roce's Journey is a game based on the Sokoban, with 20 different puzzles and 100 levels. Players need to understand the characteristics of each mechanism and interact to solve the puzzle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448290/header.jpg?t=1638875364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448290/header.jpg?t=1638875364",
+    "coop": false
   },
   {
     "appId": 1424890,
@@ -125455,8 +125410,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's a bleak sunny day in Stinker City and Warlock Bentspine and his corrupt mayor friend Burger Jeff are plotting new schemes to raise taxes on the paupers. Their diabolical scheming is soon interrupted however when a bomb goes off in a local news station. Looks like Crime Gang is at it once again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448940/header.jpg?t=1709634924"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448940/header.jpg?t=1709634924",
+    "coop": false
   },
   {
     "appId": 910190,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A collector simulator and clicker where you earn rare items just by staying in the game. Collect stylized company “stocks,” track their value, join seasonal updates, and profit!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3688790/bdf252090431eac44b73181de98733509122dff6/header.jpg?t=1780743401",
+    "coop": false
+  },
+  {
+    "appId": 4620120,
+    "name": "Last Ride",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Last Ride is a paranormal game of investigation and capture. As a new member of the agency, you explore the scenes of anomalous events and collect clues. From a spirit's story and its motive, you find a way to counter it, and in the end you contain it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4620120/8977b96251066bc87f45c4a04002cd16db813bee/header.jpg?t=1795054120",
+    "coop": false
+  },
+  {
+    "appId": 5297700,
+    "name": "Recruiting Against Rodents Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297700/d1c2f4711f771123481e2fdb706ed1fa243bcc5d/header.jpg?t=1791930930",
+    "coop": false
+  },
+  {
+    "appId": 5400100,
+    "name": "Idle Hoops Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400100/dd5ec1e54c6a4342fac4033f7340e0f63d60a835/header.jpg?t=1791927349",
+    "coop": false
+  },
+  {
+    "appId": 5315140,
+    "name": "UNDERSKIN Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5315140/573c5965d91b911c992baaf88aa3393c54f15567/header.jpg?t=1791925568",
+    "coop": false
+  },
+  {
+    "appId": 5399800,
+    "name": "Tiny Vessel Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399800/9d873a5731cf81402e28479dba83ebcf470808cb/header.jpg?t=1791925094",
     "coop": false
   }
 ];
