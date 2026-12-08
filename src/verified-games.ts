@@ -40652,15 +40652,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367780/656863fda06430ce794bc106421c48ae87e5beac/header.jpg?t=1795014842"
   },
   {
-    "appId": 4998960,
-    "name": "Imperionis Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Command a Roman centuria during the first 24 days of the campaign in Gaul. Make decisions, manage your camp, and fight three hex-based tactical battles manually or with real-time autobattle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998960/bed233b2f04099d7231ebf7267ed4ad3ee0be5ba/header.jpg?t=1792792629"
-  },
-  {
     "appId": 4549850,
     "name": "Deceptive Shadows Demo",
     "kind": "demo",
@@ -78605,15 +78596,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255140/4368a39fa77dfdbaa63e0cf8c5ef7229ee89ae6c/header.jpg?t=1787991240"
   },
   {
-    "appId": 4999090,
-    "name": "Potted Pets Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Potted Pets is a cozy farming and pet simulator, with an adorable cast of living plant pots. Spend time cultivating a personal garden while growing a personal relationship with your collection of “Potted Pets!” Sit down for a relaxing, customizable experience that brightens up your busy day!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999090/505175eadeaaa58a42793e467e2c2ffa9c1806d5/header.jpg?t=1792003370"
-  },
-  {
     "appId": 5011550,
     "name": "ASTRA LIMES: Belt Operations DEMO",
     "kind": "demo",
@@ -83240,15 +83222,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078480/52da204cf059ac6c2d2870756ded76bda4d00e6b/header.jpg?t=1795772431"
   },
   {
-    "appId": 4998790,
-    "name": "First Light Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The entire first act of FIRST LIGHT, free — 33 fully voiced levels of a story-rich arcade brick-breaker. A grandmother's river town, told whole, from the first Tuesday to the First Forgetting. Play calm. The bricks are somebody's wall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998790/eb29090cd7db9cdf95bb6d9905d70752de7f8e57/header.jpg?t=1787081242"
-  },
-  {
     "appId": 5097860,
     "name": "Bridgelands Demo",
     "kind": "demo",
@@ -87083,15 +87056,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014090/967f281616e1f7aa8d1a05407f624d9087eca943/header.jpg?t=1795869110"
   },
   {
-    "appId": 4998070,
-    "name": "Temporal Anomaly Bureau Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Inspect normal scenes, spot objects and actions that do not belong to the current era, professional workflow, or technology, then connect evidence and file your findings. This sci-fi puzzle demo includes 30 training cases and 30 timed challenges. Supports English and Simplified Chinese.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998070/b9c55fe9aaf04277f9b59e328bea874fec6f21d0/header.jpg?t=1786425534"
-  },
-  {
     "appId": 4888020,
     "name": "One More Pearl! Demo",
     "kind": "demo",
@@ -90539,15 +90503,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021590/ba5e2599a0c85268aa863105b51a0a9380206c75/header.jpg?t=1790370661"
   },
   {
-    "appId": 4998580,
-    "name": "Hollow Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Descend into a procedurally generated dungeon beneath the cursed town of Gravesend Hollow. Battle undead and demons, collect powerful randomized loot, and experience the opening chapter of this dark fantasy action RPG inspired by classic dungeon crawlers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998580/90e0d02d46f6f52d1e344c8a0a161f74fa566a2f/header.jpg?t=1785876605"
-  },
-  {
     "appId": 5026250,
     "name": "Siege Masters Demo",
     "kind": "demo",
@@ -90842,7 +90797,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try old school 5 on 5 Arcade hockey for free! Lay big hits, deke through the defense, and score top shelf! Pick from four teams, take Seattle through a ten game Franchise season and the draft, or play against your friends locally or online!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960870/9742823e75f5d3b9d17669b43e3bd722022531a9/header.jpg?t=1796134128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960870/9742823e75f5d3b9d17669b43e3bd722022531a9/header.jpg?t=1796539724"
   },
   {
     "appId": 5006000,
@@ -90923,7 +90878,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Old Money is an elegant business &amp; life simulation: start from almost nothing, build business empires, play the markets, amass real estate, found a dynasty and rise all the way into politics. A whole life – your decisions, right down to the legacy you pass on.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002810/7d502e3b2342fcb7253315e975709e8492c55584/header.jpg?t=1794846044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002810/1d41ed3975dd1cdcee8c3a273dc06b59fcab39f5/header.jpg?t=1796686078"
   },
   {
     "appId": 4911250,
@@ -90950,7 +90905,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Obsidia is a 2.5D action/adventure game 2.5D inspired by Zelda and Silent Hill in which you are a hazmat technician. Explore the city of Sibodia, fight against tainted entities and solve environmental puzzles to get out of a city which remembers your actions, leading to one of many endings.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/6726f1d25e56b009a69f0dfefff42fb7b0927271/header.jpg?t=1796154592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/6726f1d25e56b009a69f0dfefff42fb7b0927271/header.jpg?t=1796567934"
   },
   {
     "appId": 5014380,
@@ -91088,15 +91043,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016610/7195bfd8a39b04effafad02a8190b9b1cffa2466/header.jpg?t=1785528420"
   },
   {
-    "appId": 4997300,
-    "name": "Palisade Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Command territory directly in a real time strategy game. Try Palisade in a free solo campaign with three linked battles. Expand across the Nordic countries, land in Britain, and push along the Seine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997300/925a0451c632a1affe2e23645c12bee5a47c50ca/header.jpg?t=1794596677"
-  },
-  {
     "appId": 4974800,
     "name": "Space Cargo Simulator Demo",
     "kind": "demo",
@@ -91220,7 +91166,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Shoot, slash and slay the enemy hordes erupting from the jungle’s Membrane in this action survival roguelite. Hold the encircling trenches, fortify them, choose your build and rise from loinclothed-servant to unstoppable Amazon king.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981510/6f4e0f6b49fd65e4ffaacdceac78b62ce0a5d842/header.jpg?t=1792615335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981510/6f4e0f6b49fd65e4ffaacdceac78b62ce0a5d842/header.jpg?t=1796423586"
   },
   {
     "appId": 5008800,
@@ -91265,7 +91211,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Stick Wars: The Laneborn. A 2D stickman strategy game on three lanes. Minions and waves push on their own while you decide gold, deployments and upgrades. Allied champions, bosses that switch lanes, 3 campaign levels and online 1v1.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1795635699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1796553463"
   },
   {
     "appId": 4994390,
@@ -114691,8 +114637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Trap filled mazes with an ever growing difficulty await to test your skills. Please be advised that this mixture of maze-running and relaxing beats might still cause your controller to get stuck in your screen.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1443600/header.jpg?t=1706542839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1443600/header.jpg?t=1706542839",
+    "coop": false
   },
   {
     "appId": 1535210,
@@ -120064,8 +120010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pingers is an addictive 'one-more-round' score chaser which is perfect to play solo or with friends. Ping your way to victory and see just how far you can get!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1442410/header.jpg?t=1708439707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1442410/header.jpg?t=1708439707",
+    "coop": true
   },
   {
     "appId": 1617800,
@@ -122881,8 +122827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Just as you were about to lose all hope, you’ve found a job. It’s not exactly what you dreamed, but it pays the bills. You begin work and quickly learn the consequences of your actions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441740/header.jpg?t=1789334049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441740/header.jpg?t=1789334049",
+    "coop": false
   },
   {
     "appId": 1532170,
@@ -124753,8 +124699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the Great Library of Dreams, where chaos has just been unleashed! Play as The Agent in this fantasy 3D Metroidvania filled to the brim with surprising secrets, daring traversal, confounding puzzles and menacing monkeys. Rid the library of the creatures wreaking havoc and bring back order!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444750/header.jpg?t=1793895550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444750/header.jpg?t=1793895550",
+    "coop": false
   },
   {
     "appId": 1265300,
@@ -125041,8 +124987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get in your boots and out in the battlefield. It's 1944 and the heat of the war is more than ever. In this cross-platform WW-2 shooter you take control of axis or ally units in a fast paced combat. You can also play with your friends on foot, tanks or even planes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1442150/header.jpg?t=1609300309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1442150/header.jpg?t=1609300309",
+    "coop": true
   },
   {
     "appId": 1460440,
@@ -125185,8 +125131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's a nice dark day in Escondido, California and special agent Jack Banger and his superior Gilbert Simpson are planning their next operation. Their life of luxury is soon interrupted however when strange biomonster creatures start appearing all over the city...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440890/722cf9352da0d0f6479f8186bf34fada1a33868e/header.jpg?t=1746736306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440890/722cf9352da0d0f6479f8186bf34fada1a33868e/header.jpg?t=1746736306",
+    "coop": false
   },
   {
     "appId": 1454430,
@@ -125365,8 +125311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Solve hundreds of fun and challenging puzzles in this original turn-based puzzle game. Hide from your enemies or lure them into traps, press buttons to open up new paths or skip obstacles using the teleporter!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441570/header.jpg?t=1699777193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441570/header.jpg?t=1699777193",
+    "coop": false
   },
   {
     "appId": 1168250,
@@ -125392,8 +125338,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Siren Head: Awakening is a first-person horror game based on Trevor Henderson's artwork. You're stuck with your car in the middle of a dark forest with nothing but your flashlight. Seek escape by finding items necessary to survive while a terrifying monster lurks the shadows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1443490/header.jpg?t=1686673311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1443490/header.jpg?t=1686673311",
+    "coop": false
   },
   {
     "appId": 886220,
@@ -125482,8 +125428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is the prologue chapter of &quot;Enthrean Radiance : The First Strike&quot;, an upcoming 2D action-RPG that invokes the feeling of classic Japanese games. Help Millia and Razh to save the world of Enthrean from chaos!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440810/header.jpg?t=1603948143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440810/header.jpg?t=1603948143",
+    "coop": false
   },
   {
     "appId": 1395310,
@@ -125617,8 +125563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tree Trunk Brook is a tiny adventure game about hiking during the pandemic. Follow trail blazes, take photos, make friends, and find lost items. The visitor center is closed, but the trail is open. Social distancing is in effect, and masks are required.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441680/header.jpg?t=1726147493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1441680/header.jpg?t=1726147493",
+    "coop": false
   },
   {
     "appId": 1425790,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397880/2fb5502ad4a8541572b20c957f0f8e46ad06677e/header.jpg?t=1791965211",
+    "coop": false
+  },
+  {
+    "appId": 3935460,
+    "name": "学園迷宮 | School Corridor",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "あなたは肝試しで最近廃校になったばかりの学校に忍び込んだ。 しかし何かおかしい。廊下が無限に続くのだ。 異変を見つけて玄関までたどり着こう。 異変があれば右の通路へ 異変がなければ左の通路へ 玄関を目指して進んでいこう。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935460/80d390d0d18f08664d95da9bf8404ecda5afd9d0/header.jpg?t=1756368006",
+    "coop": false
+  },
+  {
+    "appId": 3942710,
+    "name": "Infinite Game Cartridge Collection",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Infinite Game Cartridge Collection is a dynamic collection showcasing a growing array of small games born from game jams, unreleased projects, demos, and experimental creations.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942710/4b26e9d92fb7c63aa11d4ad642127c019316cdef/header.jpg?t=1796322442",
+    "coop": false
+  },
+  {
+    "appId": 3942890,
+    "name": "Fantahouse",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Welcome to Fantahouse! Run through a magical house and overcome a variety of unique obstacles in this 3D platformer game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942890/87652447e5cc47b30ebd0d1ca11bae842f2e696d/header.jpg?t=1756368706",
+    "coop": false
+  },
+  {
+    "appId": 3943970,
+    "name": "1 in a Million | A game of odds",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Can you get the 1 in a million achievement on Steam?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3943970/63af3b50dda0e311177d86bc0985766a45a9b201/header.jpg?t=1756365923",
+    "coop": false
+  },
+  {
+    "appId": 3896710,
+    "name": "Sinbadexpress",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Sinbadexpress virtual universe is a virtual gaming platform that works in the marketplace logic that brings buyers and sellers together.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896710/39b8898610c0c3ec15d98af54f1613f2c5862b17/header.jpg?t=1756347267",
+    "coop": false
+  },
+  {
+    "appId": 3688790,
+    "name": "Stocks",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A collector simulator and clicker where you earn rare items just by staying in the game. Collect stylized company “stocks,” track their value, join seasonal updates, and profit!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3688790/bdf252090431eac44b73181de98733509122dff6/header.jpg?t=1780743401",
     "coop": false
   }
 ];
