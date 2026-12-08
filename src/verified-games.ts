@@ -54800,15 +54800,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234680/a454ffc35abdbfd454b6486eaf7363687f04a2aa/header.jpg?t=1792788420"
   },
   {
-    "appId": 5007650,
-    "name": "Five-Star Courier and the Fog That Reeks of Death",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the work of a courier in a city of living rumors and legends. Pay off your debt by carrying out strange requests from mystical customers. Uncover the reason behind the appearance of a mysterious fog that smells of decay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007650/a57a06b7612de5ef61b3b6a5ed824505a43773ca/header.jpg?t=1793840922"
-  },
-  {
     "appId": 5315590,
     "name": "Roadshift Demo",
     "kind": "demo",
@@ -72690,15 +72681,6 @@ export const verifiedGames: Game[] = [
     "description": "Grab your apron and enjoy chaotic cooking action with your friends or solo! Prepare dishes before time runs out and prove yourself a worthy chef.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202220/fcc555151a2aa96dedd84df69042e507e2d99b09/header.jpg?t=1790605703"
-  },
-  {
-    "appId": 5007700,
-    "name": "Prinny Party: Going Overboard! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007700/a846595d3664c8c18163cafdda10220af0446a28/header.jpg?t=1788966046"
   },
   {
     "appId": 5174290,
@@ -91059,15 +91041,6 @@ export const verifiedGames: Game[] = [
     "description": "From dogfights to eject-dive-kicking into your enemies at sonic speeds, LANCETTA is a high-mobility third person shooter inspired by Mecha Pilot themes. Discover and purchase random pilots, experiment and build the ideal squadron for their ultimate challenge yet.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1793332931"
-  },
-  {
-    "appId": 5008710,
-    "name": "Kubo Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A sci-fi 3D puzzle game demo, where you place and rotate route cards across the faces of a rotatable cube to connect stars, fill every Kube, and restore a fractured cosmic network level by level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008710/f1b43961c3caecc120cba732dae8de41df57d131/header.jpg?t=1785442685"
   },
   {
     "appId": 4926510,
@@ -119146,8 +119119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chuckle Phrase Builder is an online multiplayer game. The goal is to make others laugh by constructing the funniest sentence! Beware, some cards may shock! Political correctness has no place here!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457490/header.jpg?t=1724308257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457490/header.jpg?t=1724308257",
+    "coop": true
   },
   {
     "appId": 1728640,
@@ -123007,8 +122980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather a squad and fight for survival in We're All Going To Die. Work together with a squad using abilities, equipment and exploring different levels to make the most of your fight against your demise, after all, you're all going to die at some point.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457140/header.jpg?t=1663771868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457140/header.jpg?t=1663771868",
+    "coop": true
   },
   {
     "appId": 1530150,
@@ -123322,8 +123295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Raid a gazillion handcrafted dungeons, collect loot and creature cards and build your own dungeons for others! MONOLISK is a fantasy ARPG, CCG and dungeon builder in a single package. Build dungeons, share them with your followers, gear up your heroes and clear levels built by your friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454520/header.jpg?t=1726252404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454520/header.jpg?t=1726252404",
+    "coop": false
   },
   {
     "appId": 1526750,
@@ -123853,8 +123826,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EQI is a trippy first-person arcade game with spatial puzzles, and a synthwave soul. You find yourself in a digital world that twists and changes around you, challenging your senses, focus, and reflexes. Interface with the great mystery and transcend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455920/header.jpg?t=1770339730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455920/header.jpg?t=1770339730",
+    "coop": false
   },
   {
     "appId": 1457730,
@@ -124150,8 +124123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Traverse through twisted dreamscapes and encounter disturbing monsters in this action-horror RPG, while discovering a compelling story with loveable characters through hand-drawn visuals inspired by 90s anime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457480/header.jpg?t=1619053005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457480/header.jpg?t=1619053005",
+    "coop": false
   },
   {
     "appId": 1465210,
@@ -124330,8 +124303,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dato of Srivijaya is Historical RTS about rise of Srivijaya Empire in 7th century from unknown power in South Sumatra’s river to strong maritime power in Asia for almost 3.5 centuries! Explore Southeast Asia in 7th-10th century and build the strong empire!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454410/header.jpg?t=1762519541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454410/header.jpg?t=1762519541",
+    "coop": false
   },
   {
     "appId": 1478070,
@@ -124609,8 +124582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle Arena VR is a multiplayer arena shooter, where you are automatically matched with opponents. Challenge yourself, challenge everyone in a deathmatch Battle Arena!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456280/header.jpg?t=1610639294"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456280/header.jpg?t=1610639294",
+    "coop": true
   },
   {
     "appId": 1453600,
@@ -124996,8 +124969,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Traverse the sky in this open-air platformer featuring elegant, fluid movement and swift combat. Play as a mysterious assassin-like wielder of spirit energy to strike down enemies, restore the great guardian statue and return the land to the earth",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454430/header.jpg?t=1670242527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454430/header.jpg?t=1670242527",
+    "coop": false
   },
   {
     "appId": 1222380,
@@ -125113,8 +125086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Tama to save Koko using the powers of the forbidden Sword of the Necromancer. Turn your foes into allies and reach the depths of the Necromancer's dungeon. Defeat the guardians to gain enough soul power to bring Koko back from the dead, no matter the cost.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455590/header.jpg?t=1791131606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455590/header.jpg?t=1791131606",
+    "coop": true
   },
   {
     "appId": 1416260,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245940/fe529eb4a33f09decf5b6903b6381359b702aa34/header.jpg?t=1791856996",
+    "coop": false
+  },
+  {
+    "appId": 3891230,
+    "name": "Ondine: Prototype",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Collect souls, level your weapons, and unleash devastation in one of the most mechanically complex 2D shooters ever made.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891230/eb24972045f94289f645d5804bc9a81feca8c891/header.jpg?t=1755302017",
+    "coop": false
+  },
+  {
+    "appId": 3912380,
+    "name": "Specter Inspector",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Overcome dangerous specters that now risk corrupting your device upon instillation. Specter Inspector is a training simulator that operates as pop up windows on YOUR desktop.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3912380/8e3e64e1e017888c1e2925d693f41c1cee9a7391/header.jpg?t=1755275694",
+    "coop": false
+  },
+  {
+    "appId": 3875920,
+    "name": "Nakuma",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Nakuma is a singleplayer RPG with focus on grinding for gear and experience points. Obtain a variety of magical spells, upgrade your gear and invest stat-points as you progress!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875920/c4154c9fc0bcbd5994454635cbdbb7dd82970cb4/header.jpg?t=1755414448",
     "coop": false
   }
 ];
