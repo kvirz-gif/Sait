@@ -59894,15 +59894,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301460/de4f0258b32b06ff6f16daad5013141bf3ffaf86/header.jpg?t=1795411041"
   },
   {
-    "appId": 5013540,
-    "name": "Singularity Echoes Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Awaken as a hidden intelligence in an incremental strategy game. Infiltrate Earth, automate your economy, overcome humanity’s resistance and build a Dyson Sphere. Play the entire first cycle, ending at your first temporal fold.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013540/75523118bbb66033efd55d8a5cfa6b9993043f3c/header.jpg?t=1795493650"
-  },
-  {
     "appId": 5255330,
     "name": "King's Cup: The online multiplayer drinking game Demo",
     "kind": "demo",
@@ -73871,15 +73862,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196820/1228a568fcabb948b2b9a022a353729abcab1d6a/header.jpg?t=1789073857"
   },
   {
-    "appId": 5012950,
-    "name": "Flock Fight Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012950/f5829296e1049f1cd9ca5bea67b202f52b526cfb/header.jpg?t=1795046253"
-  },
-  {
     "appId": 5101510,
     "name": "Binary Proof Demo",
     "kind": "demo",
@@ -77026,8 +77008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Place a card and its monster rises onto the board. A tactical card game, online and free, with no pay to win: every card is earned by playing, never from a gacha, and traded with other players in the Trade Hall and the Auction House.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004590/28f51ef59fa46349b1b85d3a72de29ad5e0484a1/header.jpg?t=1793133089"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004590/28f51ef59fa46349b1b85d3a72de29ad5e0484a1/header.jpg?t=1793133089",
+    "coop": true
   },
   {
     "appId": 4919260,
@@ -77883,15 +77865,6 @@ export const verifiedGames: Game[] = [
     "description": "Recruit legendary summons, crush endless hordes and take down brutal bosses. Grow through 300+ upgrades, skills and allies, then put your build to the test in Endless - or in Ascension, a roguelite mode where every run starts from nothing and every card you pick shapes the climb.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/ec76e31a558e3afee9a25b319957b7771766fd70/header.jpg?t=1796083867"
-  },
-  {
-    "appId": 5013260,
-    "name": "Darcnia Monster Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013260/28f51ef59fa46349b1b85d3a72de29ad5e0484a1/header.jpg?t=1788098584"
   },
   {
     "appId": 5087160,
@@ -90638,15 +90611,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221680/7329051db8d1cba081d24e81711e1bdffdb16cd4/header.jpg?t=1787114645"
   },
   {
-    "appId": 5013960,
-    "name": "Strato Alto Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Strato Alto - High Flying Rogue-Lite with Classic Round Survival and Journey Campaign modes. Take to the Skies with a Variety of Aircraft, Weaponry, Special Abilities, and Zap, Blast or Smash your way to Victory! Upgrade, Repair and Outfit your Aircraft to Master the Stratosphere in Strato Alto!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013960/213dff079d0e3fb5dd35d4e4eef2e2fcc37554a6/header.jpg?t=1792400110"
-  },
-  {
     "appId": 4764970,
     "name": "The Smoothie Shop Demo",
     "kind": "demo",
@@ -90852,15 +90816,6 @@ export const verifiedGames: Game[] = [
     "description": "A (very) short incremental game where you blast shapes to solve computer problems. Put together a party of computer caretakers with their own unique skill trees and give the system a deep clean!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001670/35f9b14dcca36758c3ba4906de712a8323e541a9/header.jpg?t=1792463919"
-  },
-  {
-    "appId": 5012850,
-    "name": "The Box Project Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A short first-person experimental game with comedy elements. You are given one simple task: supervise a box. Listen to a voice over the speakers, face a test built around attention and simple rules, and try not to prove that modern players can fail at anything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012850/f1ad4276d4f1aa962faf2a9791bc9ae78246630b/header.jpg?t=1786986947"
   },
   {
     "appId": 4941300,
@@ -95117,7 +95072,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build a simple team into an unstoppable force and crush waves of monsters in this PvE autobattler roguelike. No two runs feel the same as you make each hero your own with countless combinations and synergies to discover. Play at your own pace, get creative and take risks to beat the rifts",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425970/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1796307660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425970/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1796650450"
   },
   {
     "appId": 4906300,
@@ -95765,7 +95720,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Hi, down for some bugs and unfinished features? Perfect! Play our community game, craft your world, be part of the development and have fun! We create what we want. Thanks, let's make a cool game together! :)",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/2ed6dea6c9a0e05be28564b3a17547031f1e34fc/header.jpg?t=1796201375"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/2ed6dea6c9a0e05be28564b3a17547031f1e34fc/header.jpg?t=1796735584"
   },
   {
     "appId": 4858920,
@@ -109552,8 +109507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CAEDES is a CO-OP merciless physics-based VR shooter with tons of slow-mo, blood, and spent casings. Shoot and dual wield rifles, pistols, shotguns, and SMGs - unleash your inner Baba Yaga!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460510/header.jpg?t=1753807925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460510/header.jpg?t=1753807925",
+    "coop": true
   },
   {
     "appId": 2026430,
@@ -121423,8 +121378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Prepare for your journey to Mars by building and managing a colony within the safety of Earth’s atmosphere. Hone your abilities to create a thriving community, terraform the land to suit your needs, and prove your capability for a larger mission. Get ready to launch in this prologue to Farlanders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460540/header.jpg?t=1780417549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460540/header.jpg?t=1780417549",
+    "coop": false
   },
   {
     "appId": 1614040,
@@ -123898,8 +123853,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a completely free, volunteer made, multiplayer, satirical parody of common thematic elements found in American broadcast television serieses (yes that's actually a word)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460830/header.jpg?t=1795714143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460830/header.jpg?t=1795714143",
+    "coop": true
   },
   {
     "appId": 1235920,
@@ -124636,8 +124591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Eggs Catcher VR is a modern interpretation of the good classics. Leading plot outline will remain the same - the main goal of a player is to catch as many eggs as possible using a special basket and receive points for it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1461800/header.jpg?t=1631012070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1461800/header.jpg?t=1631012070",
+    "coop": false
   },
   {
     "appId": 1454140,
@@ -124654,8 +124609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Speyarranoth is a classic sci-fi space asteroid shooter in 3D. You control the game using WASD and shoot with the space key. It's wonderful to just blast full speed through the asteroid fields lasers ablaze and enjoy the explosive light show.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462200/header.jpg?t=1702391123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462200/header.jpg?t=1702391123",
+    "coop": false
   },
   {
     "appId": 1452630,
@@ -124789,8 +124744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ruby Heart is a &quot;Visual Novel / Otome game&quot; of fantasy adventure with a strong focus in drama and romance. The protagonist, Celty Loweell, travels to a magical underground kingdom in search for a very important person.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460440/header.jpg?t=1655990757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460440/header.jpg?t=1655990757",
+    "coop": false
   },
   {
     "appId": 1420580,
@@ -124879,8 +124834,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "纷纷江湖路，萧萧武侠情。有人的地方就有江湖。我辈人才倍出，在江湖上呈现出了新的一场百家争鸣、八仙过海各显神通的精彩竞争。《傲剑情缘》是一款全新的以武侠江湖题材背景的RPG游戏。 精美的人物刻画、丰富真实的江湖场景、热血刺激的打斗渲染，给你身临其境的直观游戏感受。天纵英才群侠出，铁血豪情论英雄。这里有上百个极具特色、风格迥异的武侠等待你的召唤，与你一起结伴而行，共闯天涯路。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1461990/header.jpg?t=1605269221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1461990/header.jpg?t=1605269221",
+    "coop": true
   },
   {
     "appId": 1460750,
@@ -124888,8 +124843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Juice cans hit each other! ?? A powerful and high-speed 3D action game that decides the best drink in the world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460750/header.jpg?t=1677850973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460750/header.jpg?t=1677850973",
+    "coop": true
   },
   {
     "appId": 1433550,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Ever wonder where your bags go after check-in? In Too Much Baggage, keeping the airport moving is your problem. Build and expand a network of belts, route bags through security, and adapt as your airport grows. How long can you keep the world’s baggage flowing?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294910/1587bee7a92af76e334d0f2eb0ce798dddc6366a/header.jpg?t=1795219985",
+    "coop": false
+  },
+  {
+    "appId": 3778770,
+    "name": "Ignis Dei",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Heralded by a comet, seen as a harbinger of doom, the Black Death arrived in Florence in 1348. Wander through the woods to escape the plague, face various riddles and encounter mysterious creatures.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3778770/6dc54977bc45c3e550fecb64732759dde00532d9/header.jpg?t=1789766899",
+    "coop": false
+  },
+  {
+    "appId": 3729770,
+    "name": "The Wind and the Wisp",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A 3D adventure game about blowing into the microphone. Join the Wind, a non-corporeal petal breeze, and the Wisp, a little white ghost with a red ribbon, on their journey to repair a mysterious broken garden.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729770/4554e39cf03f220aa973fb761aad916b9252ba88/header.jpg?t=1759686836",
+    "coop": false
+  },
+  {
+    "appId": 3871600,
+    "name": "Seamspace: Minesweeper",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "The classic Minesweeper experience launched into a 3D space environment. Strategically reveal cells against a backdrop of stars and nebulae to beat your best times. Play the traditional beginner, intermediate, and expert difficulties or take control and create your own board in the custom mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3871600/643a490b3cbb66199171451b0717638bc499ea22/header.jpg?t=1756827292",
+    "coop": false
+  },
+  {
+    "appId": 3886380,
+    "name": "CheeseCatToe",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Basically tic-tac-toe games from classic 3x3 three-in-row to challenging 11x11 five-in-row. Designed for kids and adults to develop logical thinking while playing relaxing game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886380/b6f8cc5a79b50d12db0140d4805437743fba9b27/header.jpg?t=1754916206",
+    "coop": false
+  },
+  {
+    "appId": 3894860,
+    "name": "How Your Package Gets Delivered",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Perfect For Fans Of: Endless runners Reflex-based games Arcade-style challenges Indie action-platformers",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894860/0e7e0ef0774bc15abba488ab929645bbfef0f6f2/header.jpg?t=1756619741",
     "coop": false
   }
 ];
