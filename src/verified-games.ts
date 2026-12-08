@@ -82934,15 +82934,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021970/f4c5037d235eac6957f5d4417ade6a4500c367dd/header.jpg?t=1791478678"
   },
   {
-    "appId": 5010670,
-    "name": "Holiday Alliance Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the first three levels of Holiday Alliance free. Santa's armies are marching, and Rudy is the only one standing in their way. Place towers anywhere, deploy heroes to hold the line, and burn, freeze and shatter your way through the workshop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010670/140c788edc4ffcc4503b19de2c315ff9292ece26/header.jpg?t=1787145963"
-  },
-  {
     "appId": 5037480,
     "name": "Syr and The Stars' Revival Demo",
     "kind": "demo",
@@ -86462,15 +86453,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029230/94d5ff4507ae1c64533b21ff5c8e9111fd8ba774/header.jpg?t=1786646886"
   },
   {
-    "appId": 5011630,
-    "name": "Northfall Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Northfall is a god-forsaken place where every dawn brings a new fight for survival. Explore abandoned territories, gather invaluable resources, and expand your camp. Face the infected and prove you can survive in a world that forgives no mistakes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011630/a7d2d31f1d27b9fdb53d916e11441e309896cae0/header.jpg?t=1786646403"
-  },
-  {
     "appId": 5070000,
     "name": "The Divided Demo",
     "kind": "demo",
@@ -87450,15 +87432,6 @@ export const verifiedGames: Game[] = [
     "description": "You're a rookie FBI agent trapped in an endless loop inside a roadside diner. Spot anomalies, follow the rules, and survive the entity hunting you. Every mistake brings it closer, and every loop reveals something more terrifying. A psychological horror with a haunting VHS aesthetic.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964870/ffe3fca9189eaf44d24f8a8465bcf0c68e4b33ca/header.jpg?t=1793056566"
-  },
-  {
-    "appId": 5010830,
-    "name": "Questmonger Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You are the quest giver. Run a guild from behind the counter: hear the townsfolk's troubles, hire the right hero for the job, and gamble your gold on their gear. Heroes die. Rent is due. The Crown is watching.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010830/f9d920b2c98b3a9decce1c7a3a86d209e468daa2/header.jpg?t=1786141175"
   },
   {
     "appId": 4941880,
@@ -90906,15 +90879,6 @@ export const verifiedGames: Game[] = [
     "description": "What happened during the filming? Stan doesn't remember. Explore the decaying depths of an abandoned subway station, piece together a fragmented reality, and discover the horrifying truth behind his last film. Some memories are better left unmade.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991600/242f4e3e6e56e3a33c089999d7947dcf6c981c36/header.jpg?t=1793050361"
-  },
-  {
-    "appId": 5011240,
-    "name": "Necromancer Idle: The Endless Drain Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Defeat The Necromancer and free the world from his evil! An Idle/Incremental inspired by RPGs and Roguelites: die and rise again keeping your innate experience, automate your actions and grow stronger with every life. This demo includes the complete first chapter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011240/3821476bffd5fd06e86e5108400aa5dc64c6f057/header.jpg?t=1787352350"
   },
   {
     "appId": 5016610,
@@ -94847,7 +94811,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Yokai Idle is a relaxing idle RPG inspired by Japanese folklore. Collect over 50 Yokai, train skills, craft equipment with powerful modifiers, and create unique builds as you progress through the historical Ages of Japan and guide the island of Onigashima into a new era 🎎",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789320/3006e9fe338551fa8a67f2de47449c311aef5a32/header.jpg?t=1796369375"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789320/3006e9fe338551fa8a67f2de47449c311aef5a32/header.jpg?t=1796472864"
   },
   {
     "appId": 4881150,
@@ -109453,8 +109417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You start your struggle to survive in the Colosseum without knowing who you are and where slaughtering is just entertainment. In the middle of the Colosseum, all you can rely on is your weapons, shields and skills.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459660/header.jpg?t=1661212494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459660/header.jpg?t=1661212494",
+    "coop": true
   },
   {
     "appId": 1933450,
@@ -123088,8 +123052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Start your journey as Cyrus to find your sister, Ava in Spring. The first game of The Seasons Collection involves brilliant FPS gameplay with a beautiful story to remember. All you will have is a rifle, a shotgun and limitless enemies as you start discovering the mystery of the forest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459510/header.jpg?t=1622222145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459510/header.jpg?t=1622222145",
+    "coop": false
   },
   {
     "appId": 1527380,
@@ -123655,8 +123619,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Destroy the terrain with cute kitties and gather as many coins as you can! Play solo or in a local PvP!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460300/header.jpg?t=1611220759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1460300/header.jpg?t=1611220759",
+    "coop": true
   },
   {
     "appId": 1489850,
@@ -123835,8 +123799,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Farmer’s Life is a first simulator that will show you real, sometimes dark life on the farm. You will run Kazimir’s life - a bachelor and alcoholic. Help him to become an exemplary farmer, start a family, take care of the farm or watch him going down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457730/header.jpg?t=1795463692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457730/header.jpg?t=1796600480",
+    "coop": false
   },
   {
     "appId": 1507970,
@@ -124150,8 +124114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "VITATIO 3 brings a new take on the precision game genre, traverse your physics based ship through the asteroid belt in this infinite running score based avoidance game, upgrade your ship, unlock new paint jobs and customize your cockpit",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457920/header.jpg?t=1718970208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457920/header.jpg?t=1718970208",
+    "coop": true
   },
   {
     "appId": 1446320,
@@ -124393,8 +124357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Meridian 157: Prologue is the first in a series of point-and-click puzzle adventure games. Play as David Zander, a meteorologist who is investigating a mysterious weather signal on a remote island south of Alaska. Venture toward the remote island to discover the mystery behind the 157th meridian!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458900/header.jpg?t=1782620960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458900/header.jpg?t=1782620960",
+    "coop": false
   },
   {
     "appId": 528940,
@@ -124654,8 +124618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Yuligans: Christmas is Coming! is a couch co-op, choice driven game that puts you and your loved ones in the role of Santa’s Elves in the mad dash to prepare for Christmas Eve! Will this year’s sleigh ride go off without a hitch, or will it be another year without a Santa Claus?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457990/header.jpg?t=1700742041"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457990/header.jpg?t=1700742041",
+    "coop": true
   },
   {
     "appId": 1416730,
@@ -124771,8 +124735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tired of working alone? This time 4 lovely girls are here to assist you in your journey to become the best Anime Artist! Draw, Color, Collect art while unlocking tons of dresses and hair styles! Fully personalize your helpers and, this time, don't forget to make them fall in love!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458590/a7a1833e2a10e900b4d37c62233616895ecc2991/header.jpg?t=1795621087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458590/a7a1833e2a10e900b4d37c62233616895ecc2991/header.jpg?t=1795621087",
+    "coop": false
   },
   {
     "appId": 1150910,
@@ -124861,8 +124825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A retro space themed local multiplayer PvP game which prioritises skill over luck. Kill your friends, get better weapons, kill them more, repeat!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459560/header.jpg?t=1753957147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459560/header.jpg?t=1753957147",
+    "coop": true
   },
   {
     "appId": 1411360,
@@ -124906,8 +124870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cybergeist is being hunt by the cops unfairly, his alleged crime: be an android with the burst mode. Help him escape as long as you can in this cyberpunk-themed endless runner. Collect the burst spheres, activate the burst mode and destroy them all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457820/header.jpg?t=1726326387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457820/header.jpg?t=1726326387",
+    "coop": false
   },
   {
     "appId": 1461990,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Nakuma is a singleplayer RPG with focus on grinding for gear and experience points. Obtain a variety of magical spells, upgrade your gear and invest stat-points as you progress!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875920/c4154c9fc0bcbd5994454635cbdbb7dd82970cb4/header.jpg?t=1755414448",
+    "coop": false
+  },
+  {
+    "appId": 5381700,
+    "name": "Into The Sands Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381700/2123915bf9fd03e5f9ec48d2a0cb83779eb41580/header.jpg?t=1791840287",
+    "coop": false
+  },
+  {
+    "appId": 5336950,
+    "name": "Grid & Guilt Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A unique 7x7 grid-based turn-based puzzle roguelike! Defeating monsters spawns lava, and collecting items spawns spike traps on the next floor. Climb the tower of 'Guilt' with 4 unique classes where your own choices shape the dangerous terrain ahead!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336950/be6733dd30c1a84ef2f7ab25a64066e336bcdd4a/header.jpg?t=1791840131",
+    "coop": false
+  },
+  {
+    "appId": 4741090,
+    "name": "Hero's Guild Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741090/1f846d302fe25f2467e389393492227065d6908d/header.jpg?t=1796043825",
+    "coop": false
+  },
+  {
+    "appId": 5294910,
+    "name": "Too Much Baggage Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Ever wonder where your bags go after check-in? In Too Much Baggage, keeping the airport moving is your problem. Build and expand a network of belts, route bags through security, and adapt as your airport grows. How long can you keep the world’s baggage flowing?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294910/1587bee7a92af76e334d0f2eb0ce798dddc6366a/header.jpg?t=1795219985",
     "coop": false
   }
 ];
