@@ -91043,15 +91043,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4136920/3464572d10fe1307f71bac8ac587daa8a948ea43/header.jpg?t=1785570433"
   },
   {
-    "appId": 4992090,
-    "name": "Syncline Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Roll a line of cubes across the board until a cube touches every goal. Stand it on end to climb, break it against walls, and pick up the cubes you left behind. Inspired by Bloxorz and Cuboid. The free demo has the whole tutorial and a pack of hand-picked levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992090/fccd97fd3e3f1714d1ba7f3b9696c47869d91fa8/header.jpg?t=1795453561"
-  },
-  {
     "appId": 4992360,
     "name": "Awakeness: Yalda Night Demo",
     "kind": "demo",
@@ -91547,15 +91538,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946630/98f78ca04f6eb02012028cea3168baf520566d2d/header.jpg?t=1786466957"
   },
   {
-    "appId": 4991740,
-    "name": "Combo Break Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Combo Break fuses the hypnotic pull of a peg-bouncer with roguelite deckbuilding. Load your board with special pegs, chain their effects into screen-filling combos, and watch the payouts explode. One more ball. One bigger combo. One perfect board.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991740/bfd8d6f3ad6b1749d6fbb4ccbb36bccdb652dc44/header.jpg?t=1785353375"
-  },
-  {
     "appId": 4923230,
     "name": "Thorner Demo",
     "kind": "demo",
@@ -91860,15 +91842,6 @@ export const verifiedGames: Game[] = [
     "description": "Cybernetically enhance small vulnerable animals in a pixel art hardcore roguelite platformer, where every jump, every mutation, and every mistake can decide their freedom… or their extinction.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938520/ba674aaada43068d67532ddd94be15ef9e373bca/header.jpg?t=1785778148"
-  },
-  {
-    "appId": 4992390,
-    "name": "RiverDevil Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the first five floors of River Devil’s Story Tower. Read opponents, bluff, fold, raise, call, and go all-in while managing chips against demons and bosses. The Fate Wheel brings rewards, penalties and rule changes. No shops or rest stops. Fictional chips only; no real-money gambling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992390/397954369858b18b787e81344aceedf1d7f54280/header.jpg?t=1785172241"
   },
   {
     "appId": 4682930,
@@ -121729,8 +121702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wanna find out what a prison riot looks like? Check a free stand-alone prologue for Prison Simulator. A story that is not available in the full game! Be warned: Police baton might not be enough to bring order to the prison halls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431610/header.jpg?t=1777486692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431610/header.jpg?t=1777486692",
+    "coop": false
   },
   {
     "appId": 1580970,
@@ -124366,8 +124339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Into the Pyramid is the new multiplayer game from Aisukaze Studio, be part of the team trying to scape from the pyramid or sabotage the mission for your own interests.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433070/header.jpg?t=1609504646"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433070/header.jpg?t=1609504646",
+    "coop": true
   },
   {
     "appId": 1463350,
@@ -125176,8 +125149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Music-based aerial combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431550/header.jpg?t=1707918591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431550/header.jpg?t=1707918591",
+    "coop": true
   },
   {
     "appId": 1459560,
@@ -125203,8 +125176,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "RollerBaller is a racer against the clock. Stay on the path or suffer the consequences and get back to your last checkpoint! Rather infuriating title, it will boil your blood and should only be played by the most patient.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431100/header.jpg?t=1714469551"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431100/header.jpg?t=1714469551",
+    "coop": true
   },
   {
     "appId": 1452830,
@@ -125257,8 +125230,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ever dreamt of being a space potato? Now’s your chance! This is the prelude for Space Gladiators, a 2D hand-drawn roguelite platformer following a bunch of captives fighting their way out of a planet prison. Defeat hordes of aliens in the gladiatorial arenas and earn your freedom!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433550/header.jpg?t=1635236559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433550/header.jpg?t=1635236559",
+    "coop": false
   },
   {
     "appId": 675690,
@@ -125356,8 +125329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Boost your creativity with Coloring Book for Adults! Choose from a wide range of coloring pages within the app and experience coloring many different characters, patterns, and objects. Lose yourself in colors, forget about time and duties, say goodbye to stress!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431240/header.jpg?t=1727344705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431240/header.jpg?t=1727344705",
+    "coop": false
   },
   {
     "appId": 1364800,
@@ -125572,8 +125545,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Try this year’s must-play indie smash-hit for free, with Evergate Ki’s Awakening. Take on seven unique levels in this haunting precision puzzle-platformer, set in a stunning hand-drawn vision of the Afterlife, with an original score recorded by a live orchestra.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431720/header.jpg?t=1792071005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1431720/header.jpg?t=1792071005",
+    "coop": false
   },
   {
     "appId": 1440810,
@@ -125743,8 +125716,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Human belief has the power to change reality. For millennia, alien races have been visiting Earth, gaining supernatural abilities and fantastic wealth by exploiting this remarkable power. But humans are advancing, and many aliens now find themselves leaving Earth with nothing but debts and regrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428440/header.jpg?t=1612119288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428440/header.jpg?t=1612119288",
+    "coop": false
   },
   {
     "appId": 1438710,
@@ -125959,8 +125932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Animal Rescuer: Prologue is a free standalone version of the game Animal Rescuer, featuring the initial part of the story. Our hero is helping lovely animals through exploring an epic world with faster gameplay and increased quest and combat intensity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428610/header.jpg?t=1658935778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428610/header.jpg?t=1658935778",
+    "coop": false
   },
   {
     "appId": 1406930,
@@ -125986,8 +125959,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Raji: An Ancient Epic is an action-adventure game set in ancient India. A young girl named Raji has been chosen by the gods to stand against the demonic invasion. She must use the powers granted to her by the gods to rescue her brother as she battles to face the demon lord Mahabalasura.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1429740/header.jpg?t=1728281323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1429740/header.jpg?t=1728281323",
+    "coop": false
   },
   {
     "appId": 1426330,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Explore the galaxy. Unearth ancient technology. Recruit, train and command your crew – or maroon them on a nearby comet to save oxygen. Play as a lost spacefarer in this golden age sci-fi adventure - can you find your path home?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678010/8b6fba0e9b264af92911f8ddd9ddcd4b4866db7a/header.jpg?t=1792269852",
+    "coop": false
+  },
+  {
+    "appId": 3059230,
+    "name": "Ragdoll Rumble",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Ragdoll Rumble is a chaotic party game where toy wizards unleash wild spells in explosive spellcasting battles. Cast crazy abilities, outsmart your opponents, and prove you are the dominant doll!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059230/header.jpg?t=1757122648",
+    "coop": true
+  },
+  {
+    "appId": 3909500,
+    "name": "Gravitrix",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Gravitrix is an extreme-pogo-sticking 3D sports-platformer dressed in a comic-book art style meant for misfits and rebels looking to unleash their inner pogo spirit in a chaotic, high-flying world full of stunts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3909500/828ab49065f9a003bc06d197fa3043fd196047e5/header.jpg?t=1757106286",
+    "coop": false
+  },
+  {
+    "appId": 3789280,
+    "name": "taking my Dark Knight Girlfriend to the corner store",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A beautiful Dark Knightess from another world enlisted me in her quest to slay a rogue wizard, and now we're dating! But what if she finds out I have no idea who the Gray Wizard is?!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3789280/0283fd91d6c81a3c591002c3f4928e0351575670/header.jpg?t=1779836411",
     "coop": false
   }
 ];
