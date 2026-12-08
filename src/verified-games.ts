@@ -21077,15 +21077,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185650/db86b2cfec1a69609b9de8dba4ac24bdfaf5a37e/header.jpg?t=1792932690"
   },
   {
-    "appId": 4986370,
-    "name": "Chat Derby Desktop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A one-minute typing race that sits small on your desktop. Race friends on the same local network (LAN) or AI runners. This free demo has 3 skins and the 1-minute mode. Internet multiplayer is only in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986370/f0a3c1aed411c02748164a0bd2b07792ab52a508/header.jpg?t=1793765090"
-  },
-  {
     "appId": 4993170,
     "name": "Mischief House Demo",
     "kind": "demo",
@@ -71185,8 +71176,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A dark, third-person, open-world exploration game set in a sci-fi environment. Dodge dangers, jumping fork monsters and fork-jump-scares. Master parkour and teleportation to discover secret areas and Forks, delving into the mystery of the Fork obsession and aiming to become the ultimate giga cyborg.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425010/header.jpg?t=1743965021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425010/header.jpg?t=1743965021",
+    "coop": false
   },
   {
     "appId": 2971510,
@@ -75136,8 +75127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Warchief is a brand new kind of Action RTS. Choose your hero, recruit and customize your armies, explore the jungle, and seize strategic objectives to become the ultimate Warchief. Ready to dominate the battlefield?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424420/header.jpg?t=1750902646"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424420/header.jpg?t=1750902646",
+    "coop": true
   },
   {
     "appId": 3015460,
@@ -78846,15 +78837,6 @@ export const verifiedGames: Game[] = [
     "description": "OUTPOSTERS is a 1-4 player co-op zombie shooter with a rogue-lite core. Hold the line against escalating waves, then push into the dead city to scavenge weapons and upgrades before the next assault lands. This demo is the first eight waves - solo or online with friends.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117500/8a45526217ea3282fc73406f6782b874f70637e8/header.jpg?t=1796079832"
-  },
-  {
-    "appId": 4985150,
-    "name": "Symbiosis: Criticality Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Start with one core and a click. Break it, grab the bits, and build a station of drones, beams and arcs that runs itself. Push the reactor until it goes critical, then watch everything you built light up the screen. Free demo for Steam Next Fest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985150/3a268737aa7032349a885173fc0ee776c247d443/header.jpg?t=1792588100"
   },
   {
     "appId": 5096000,
@@ -82608,15 +82590,6 @@ export const verifiedGames: Game[] = [
     "description": "Defeat all Daemon Guardians through the Doors of the Daemon Server. Your only job is to choose the best Doors. Use inventory management and risk taking choices to enhance your buffs and prevent a Weak late game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110570/508f7cb794d72a55cfefcc9f6352e86916956982/header.jpg?t=1787967698"
-  },
-  {
-    "appId": 4986310,
-    "name": "Blastlane Racers Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Explosive arcade combat racing. Fight your way through the 6-race demo championship, unleash powerful weapons, and upgrade your car between races. Race solo or challenge your friends in chaotic 4-player split-screen.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986310/f6bcbfbdb9954e5f91810f299460c58d05c78880/header.jpg?t=1793984267"
   },
   {
     "appId": 4592670,
@@ -91286,15 +91259,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005220/a6a4d4eb5976033a0ecd3547580a8fd4cd295832/header.jpg?t=1786194442"
   },
   {
-    "appId": 4987520,
-    "name": "Zombie Tag Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987520/a8f38c14e9c3d5855c27fb9909db46d35948fcd9/header.jpg?t=1785507954"
-  },
-  {
     "appId": 4880520,
     "name": "International Trading League Demo",
     "kind": "demo",
@@ -91626,15 +91590,6 @@ export const verifiedGames: Game[] = [
     "description": "Combo Break fuses the hypnotic pull of a peg-bouncer with roguelite deckbuilding. Load your board with special pegs, chain their effects into screen-filling combos, and watch the payouts explode. One more ball. One bigger combo. One perfect board.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991740/bfd8d6f3ad6b1749d6fbb4ccbb36bccdb652dc44/header.jpg?t=1785353375"
-  },
-  {
-    "appId": 4987070,
-    "name": "EggOS: Incremental Game Dev Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The bank wants a million dollars or your house. Boot up EggOS, a playable fake desktop, and make games to pay it back: coding, dart-throwing, slot machines, mini-games, and a deep prestige tree. Beat the bank, then do it all again, faster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987070/8432f0441afeb36cd0c778b3ba702da32f55861f/header.jpg?t=1785351674"
   },
   {
     "appId": 4923230,
@@ -118192,8 +118147,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A spirit trapped in the mirror, a girl restrained by her elder sister, a younger sister suffering from serious illness.The second wave of NOeSIS and a story of troubled girls and boys.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1423370/header.jpg?t=1653380493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1423370/header.jpg?t=1653380493",
+    "coop": false
   },
   {
     "appId": 919010,
@@ -118516,8 +118471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Last Soul is a 2d pixel art action platformer with a compelling story about a future where mankind has lost its will. Explore and fight your way through a variety of levels, and take on awesome boss enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425580/header.jpg?t=1660719076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425580/header.jpg?t=1660719076",
+    "coop": false
   },
   {
     "appId": 1619220,
@@ -123286,8 +123241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Castlehold is an innovative competitive strategy game, featuring the new Active Resource Control (ARC) System. Build your Army, lead your troops into Battle and see how you stack up against your opponent in fast-paced, strategic combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425410/header.jpg?t=1614781552"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425410/header.jpg?t=1614781552",
+    "coop": true
   },
   {
     "appId": 1081070,
@@ -125491,8 +125446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chess'Extra is a new free chess game with a 10x10 board and 2 new pieces: Priest and Assassin. Additional game modes &quot;Traps&quot;, &quot;Reinforcements&quot;, &quot;Fog of war&quot; and &quot;Random positions&quot; are available. Basic Chess available.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424050/header.jpg?t=1759048771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424050/header.jpg?t=1759048771",
+    "coop": true
   },
   {
     "appId": 1146730,
@@ -125635,8 +125590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "天裂妖魔出，众神平息乱。《天仙变》是一款以仙侠题材为背景的经典回合制手游。精美丰富的仙境场景刻画，刺激绚丽的战斗画面，让你身临其境感受神魔斗法的刺激和精彩。经典著名的人物齐聚，一同陪伴你征战仙途，想想就热血沸腾。更有拉风强悍的神仙宠代步，扶摇直上九万里！各路妖神鬼怪层出不穷，为祸苍生，等你征服。快来和我一起斩妖除魔吧！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424890/header.jpg?t=1604026215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424890/header.jpg?t=1604026215",
+    "coop": true
   },
   {
     "appId": 1390060,
@@ -125824,8 +125779,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《刺沙》是一款还原传奇单职业特色的游戏。游戏中主角色战士，带领宠物征战玛法大陆。野外地图BOSS，副本BOSS，各种精英BOSS等你去挑战。野外战斗，激情PK，炫酷觉醒，各种玩法带你领略传奇不一样的体验！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425790/header.jpg?t=1603454457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425790/header.jpg?t=1603454457",
+    "coop": true
   },
   {
     "appId": 970450,
@@ -126094,8 +126049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Put your platforming skills to the test in Mega Veg Man! Travel world by world through this action platformer and save the land of veggies from the reign of a greater evil. Soar through the air on trampolines, bonk enemies, and avoid launching yourself into hazards in this chaotic world of food.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426330/header.jpg?t=1783362238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426330/header.jpg?t=1783362238",
+    "coop": false
   },
   {
     "appId": 1400930,
@@ -126166,8 +126121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take a 5 minute break to de-stress with this high-intensity, ultra simple, retro arcade shooter! Take down airplanes. Dig tunnels. Hide and seek shelter. Try and beat the highscore. That's all. Afterwards, you will go back to your life with renewed energy of body and mind.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424900/header.jpg?t=1725813846"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424900/header.jpg?t=1725813846",
+    "coop": true
   },
   {
     "appId": 1398440,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408720/91970daa22a0e7f19f5631ae7623cd375a9b5d35/header.jpg?t=1793315098",
+    "coop": false
+  },
+  {
+    "appId": 3990870,
+    "name": "Replace the Lamp: The Last Shift",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Every light you replace makes the house a little brighter. But something inside prefers to live in the dark. And now, it knows you’re here.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990870/16128d1678c4df69aaebb0f840811424fb83b605/header.jpg?t=1793214577",
+    "coop": false
+  },
+  {
+    "appId": 3757560,
+    "name": "恋与未歇之雨",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "故事发生在一个“相信就是真实”的世界。失去了部分记忆的男主——阳，遇见了声称是他青梅竹马兼女友的少女——小雨。他们就此开启了一段寻回两人记忆的旅程，并在这途中还原了阳失忆的真相。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3757560/7faf27f05b7df1bee6d599714863da6518c697be/header.jpg?t=1769929681",
+    "coop": false
+  },
+  {
+    "appId": 3969130,
+    "name": "3am on Fish Island",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Walk the streets of Fish Island and collect food. Become sober. Stay alert. There are ghosts. Made with the Godot Engine.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3969130/8a909d68c3de4e3685730717665217bc35924bef/header.jpg?t=1757792649",
+    "coop": false
+  },
+  {
+    "appId": 3700140,
+    "name": "PIG",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In a final bid to cheat death, you challenge The Alleyman to a high-stakes dice game where every roll could be your last. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3700140/1ed94c455d4a77325adabff4acc2ac5cd800951f/header.jpg?t=1757702037",
+    "coop": false
+  },
+  {
+    "appId": 3915050,
+    "name": "Catch Sunlight Museum",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "High-class virtual museum where every piece of art is given the space and respect it deserves.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3915050/219acf0c923ced141617400e484509f270022ddf/header.jpg?t=1757701078",
     "coop": false
   }
 ];
