@@ -45485,15 +45485,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193160/9e167ba0a9702fab1dcb8987d43a88dcf1e925cb/header.jpg?t=1791399383"
   },
   {
-    "appId": 5029700,
-    "name": "Velocity - Midnight Run Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029700/d5717db55fa5cd63eab49aa6eff210f65d7dfd0f/header.jpg?t=1792277596"
-  },
-  {
     "appId": 5191060,
     "name": "Stack Out Demo",
     "kind": "demo",
@@ -82034,15 +82025,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661250/ece6268bc8296f260988c33cf263e29991c0c7b6/header.jpg?t=1787400047"
   },
   {
-    "appId": 5028880,
-    "name": "Thornwake: Forest Adventure Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A hand-drawn 16-bit action platformer. Run, climb and vine-swing through 40 levels of autumn woods, sunken swamps and frozen peaks, mixing sword-and-shield melee with four elemental spells to cleanse a corrupted forest and rescue the Keeper it took.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5028880/04ac83f4a4c8328e0090147f98d092c35758ef8d/header.jpg?t=1787397562"
-  },
-  {
     "appId": 4905590,
     "name": "Insomnia Club Demo",
     "kind": "demo",
@@ -82311,15 +82293,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience the geometric chaos of Circulo for free. Survive increasingly intense waves, collect resources, upgrade your character and experience persistent progression in this limited version of the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052"
-  },
-  {
-    "appId": 5029930,
-    "name": "Football Manager: Auto Chess Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A football management game mixed with collection career play. You manage a themed club, schedule training, recruitment and league fixtures, then drag coach cards to command near-realtime matches as you climb from lower leagues to bigger stages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029930/5894c7a364d24aaefc19679ffea8a44c868b714b/header.jpg?t=1793676418"
   },
   {
     "appId": 5093420,
@@ -86291,15 +86264,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027790/f3fd6bbdef037aaa0ef60017dc2b022fc7171287/header.jpg?t=1786648422"
   },
   {
-    "appId": 5029230,
-    "name": "Hackzshi -Hack and Brick Breaker-",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "It looks ordinary, but it’s crazy! Destroy everything with a bouncing iron ball! Use a variety of items to keep destroying an endless stream of blocks, zombies, UFOs, and even sushi! Aim for a high score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029230/94d5ff4507ae1c64533b21ff5c8e9111fd8ba774/header.jpg?t=1786646886"
-  },
-  {
     "appId": 5070000,
     "name": "The Divided Demo",
     "kind": "demo",
@@ -90150,15 +90114,6 @@ export const verifiedGames: Game[] = [
     "description": "Slay bosses and climb the demonic skyscraper in this stress-free incremental RPG. Gather loot, unleash powerful active skills, and upgrade your knight to achieve ultimate power. Can you reach the Penthouse and defeat the Devil?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910480/5861c9c039567ca67677bbda18465e97d1f624f9/header.jpg?t=1785896001"
-  },
-  {
-    "appId": 5028920,
-    "name": "Dawnhold Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dawnhold is a top-down action base-defense game where you gather resources, build up your defenses, and survive relentless enemy waves. Strike back by assaulting enemy strongholds and defeating powerful bosses in a fight to protect the Sunstone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5028920/82a2315237635809f4dc627f0b0019ac34a69507/header.jpg?t=1786758896"
   },
   {
     "appId": 5032620,
@@ -100913,7 +100868,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Take on the role of a one-man renovation team tasked with restoring various sports facilities to their former glory. Many of them have been destroyed as a result of time or lack of care. Don't let them go into complete oblivion - roll up your sleeves and breathe new life into them!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907350/header.jpg?t=1795464165"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907350/header.jpg?t=1796597635"
   },
   {
     "appId": 2328910,
@@ -120127,8 +120082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discover a sublime open world on your snowmobile! Drive among the frozen environment of Snøfall øyer to discover beautiful vistas, time trials and quests that permanently change the open world in Til Nord; a free snowmobile driving game for PC.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490860/header.jpg?t=1626297594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490860/header.jpg?t=1626297594",
+    "coop": false
   },
   {
     "appId": 1641730,
@@ -121882,8 +121837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free to play 2D online shooter game! The game features &quot; building&quot;. There are three different modes: Ranked Match, Bot Match, and Custom Match, for 1-4 players! Characters can be customized by changing their skin or painting.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489130/header.jpg?t=1617897290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489130/header.jpg?t=1617897290",
+    "coop": true
   },
   {
     "appId": 1584280,
@@ -121999,8 +121954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Superstar Racing is a popular arcade-style MMO racing game. Superstar Racing Features – Invite other players and create your own Racing Team! – Create your own personal driver and take it to the track. – Race with players around the world and become your own racing superstar!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488380/header.jpg?t=1764281610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488380/header.jpg?t=1764281610",
+    "coop": true
   },
   {
     "appId": 1567550,
@@ -123358,8 +123313,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dispersio 2 is a retro-style metroidvania. As you progress through the game, you will gain new abilities, such as dashing, wall-jumping and more. There's even a hard mode for hardcore players. Can you beat the game with only 1 HP?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489850/header.jpg?t=1762787038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489850/header.jpg?t=1762787038",
+    "coop": false
   },
   {
     "appId": 1509830,
@@ -123394,8 +123349,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "In partnership with the Natural History Museum of Los Angeles County, USC students harnessed emerging technology to create immersive experiences to illustrate how the climate crisis is affecting habitats across the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488050/header.jpg?t=1611078207"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488050/header.jpg?t=1611078207",
+    "coop": false
   },
   {
     "appId": 1501480,
@@ -123781,8 +123736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Mini Slide is a demo of Slide Animal Race; Play together with your friends in this couch multiplayer racing game with cute sliding animals. Dive and jump to avoid obstacles, use bonuses and master the sliding mechanics on the crazy tracks to outrun the horde!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486890/header.jpg?t=1726395531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486890/header.jpg?t=1726395531",
+    "coop": true
   },
   {
     "appId": 1412470,
@@ -123880,8 +123835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bouboum is a multiplayer bomber-hamster strategy game! Engage against other hamsters and various animals in explosive battles. Clear your way and your enemies in maze-like levels and be the last one to stay alive!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489830/header.jpg?t=1608220120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489830/header.jpg?t=1608220120",
+    "coop": true
   },
   {
     "appId": 1489840,
@@ -123889,8 +123844,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fortoresse is a 2D team-based pvp warfare game in the simplest but most efficient fashion! Shoot and conjure blocks at your advantage to lead your team to victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489840/header.jpg?t=1608220113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489840/header.jpg?t=1608220113",
+    "coop": true
   },
   {
     "appId": 1485280,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393500/ecefab9269646d604dfe4339498318ea47693c67/header.jpg?t=1792192637",
+    "coop": false
+  },
+  {
+    "appId": 3776910,
+    "name": "DDD - Drone Drop Dash",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A memory-based drone delivery game where every route counts. Rise to the top pilot.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3776910/100eeeb9a56075328ad53c3f93fe0affaf3bda8a/header.jpg?t=1753083719",
+    "coop": false
+  },
+  {
+    "appId": 3790770,
+    "name": "Panzer Kliker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Idle tank-building clicker game with retro pixel-art style. Assemble parts, recruit crew, and upgrade your war machine to climb the ranks - even while you're away!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3790770/d75a9701970f7854a9bacd0766a6417ab17b00d8/header.jpg?t=1764095111",
+    "coop": false
+  },
+  {
+    "appId": 3633840,
+    "name": "浊令",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "《浊令》 是一款第一人称文字冒险游戏，融合视觉小说元素。玩家将沉浸于探索“宙与埃”世界观的互动故事，通过选择驱动叙事发展，解锁多样的剧情分支。体验引人入胜的对话、收集精美CG与成就，感受独特的情感旅程。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3633840/82d2f031131998ffe599eaa8a04343300fddbe6f/header.jpg?t=1752912013",
+    "coop": false
+  },
+  {
+    "appId": 3181830,
+    "name": "Trapped",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Don't be TRAPPED by your life.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3181830/header.jpg?t=1752933655",
+    "coop": false
+  },
+  {
+    "appId": 3554600,
+    "name": "Life of a Dispatch English Teacher in Japan",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A visual novel about living through a sudden and chaotic job loss, and making tough choices about your future. Based on the real-life experiences of foreign teachers living in Japan.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554600/48fa9057b6314ee56bf23584285a7e855d2d91c2/header.jpg?t=1787549296",
     "coop": false
   }
 ];
