@@ -81512,15 +81512,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964770/e6f6dfa54f0e3f1a6538b00123b88e4dfca6ea86/header.jpg?t=1787644919"
   },
   {
-    "appId": 5022600,
-    "name": "Bloodthrone: Eternal Reign Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "An immortal vampire lord's night begins. Hunt a living village where every victim is a choice — drain them for blood, or raise them as a soldier in your army. Manage your coven, endure the hunters' wrath, and reign across five ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022600/0f3568d6a584264e3259d5db497150f24c99c914/header.jpg?t=1787641242"
-  },
-  {
     "appId": 5057590,
     "name": "Oar'some Adventures Demo",
     "kind": "demo",
@@ -83040,15 +83031,6 @@ export const verifiedGames: Game[] = [
     "description": "The Last Alley — at the end, below all others — is littered with bowling pins. A disembodied grin invites you to play. Stack your deck of pins: explosive, gold, multiplier, and more. Chain their effects to level hundreds of pins per frame. This demo runs the alley's first ten frames.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103320/b282a9f24a890dc6d735b84e4a3666b4e4d3c312/header.jpg?t=1787098942"
-  },
-  {
-    "appId": 5022760,
-    "name": "Davy bones Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Davy Bones is a strategic roguelike Yacht Dice game. Players roll dice for points and gold, purchasing relics and consumables to create synergies. As you progress, you must adapt to challenging bosses whose unique mechanics nullify specific dice faces or scoring categories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022760/af558836773748033eeb04ebe6a0292eb43cac5b/header.jpg?t=1790040818"
   },
   {
     "appId": 5051170,
@@ -86120,15 +86102,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052530/bc635b812de7ac992c5e298e7c01223e37277473/header.jpg?t=1794312708"
   },
   {
-    "appId": 5022490,
-    "name": "Babitonga Puzzle Attack Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022490/1b5af0fd9e9bc11f5014486afd6520c4148e3d42/header.jpg?t=1792191492"
-  },
-  {
     "appId": 4944990,
     "name": "GAARL! - Gabe's Action Arcade RogueLike DEMO",
     "kind": "demo",
@@ -86505,15 +86478,6 @@ export const verifiedGames: Game[] = [
     "description": "Four of Puzzle Cottage's sixteen daily logic puzzles, free and complete: Weave, Bloom, Forage and Bramble. Plus Chalk, a hot-seat game for two on one keyboard. A fresh board every day, three difficulties, a streak to keep. Your progress carries into the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067720/940c128d12b821120d3e135462953d2bd3b2599d/header.jpg?t=1789058251"
-  },
-  {
-    "appId": 5023320,
-    "name": "Warpack Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a fantasy war-band, pack each unit's backpack, and feed your champions to make them monsters. An async-PvP auto-battler: every opponent is a real player's saved army. Five factions, shaped items, commander skills. Forge a new build every run, then climb the ranked ladder.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023320/a43ee49f76d095db649b36bb1f3ecb5f0825d401/header.jpg?t=1795372604"
   },
   {
     "appId": 5017160,
@@ -98780,7 +98744,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lay tracks through the fog of the White Alkali Flats in this tower defense roguelite. Your turrets ride the rails, defending the extraction rig from every side. The floating city of Skyspine runs on the Source Fluid you extract there.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/0da84f7fc99fddfdeb0ab6becc4e67878d8ffa59/header_alt_assets_0.jpg?t=1796390690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/0da84f7fc99fddfdeb0ab6becc4e67878d8ffa59/header_alt_assets_0.jpg?t=1796699966"
   },
   {
     "appId": 4605790,
@@ -99068,7 +99032,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Shipolis is a cozy minimalist city builder and resource management game. Sail and explore archipelagos with your ship. Build cities and expand in several regions. Manage production lines and automate with trading routes. Will you build great wonders and uncover all the mysteries of this world?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626250/79a6dcc54ff84355038b875ccd777c678e94b876/header.jpg?t=1787445415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626250/79a6dcc54ff84355038b875ccd777c678e94b876/header.jpg?t=1796412795"
   },
   {
     "appId": 4831870,
@@ -99113,7 +99077,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Uncover secrets in this dark academia-inspired 2D point-and-click adventure. Solve puzzles, explore atmospheric locations, and engage in immersive mini-games as you piece together the mystery of a hidden library filled with forbidden Soviet-era books",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692930/b234adbffd6aa9270d5616b19b966d65d196585e/header.jpg?t=1782486170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692930/b234adbffd6aa9270d5616b19b966d65d196585e/header.jpg?t=1796598964"
   },
   {
     "appId": 4847250,
@@ -114745,8 +114709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Craft explosive combos of units and powers to use in head-to-head auto battler combat against friends, other players or challenging AI. Outplay your opponent with strategic maneuvers and watch the battle unfold on a tabletop arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480960/header.jpg?t=1770451287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480960/header.jpg?t=1770451287",
+    "coop": true
   },
   {
     "appId": 1824380,
@@ -117409,8 +117373,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 2D Puzzle/Platformer about escaping a cult. Pay close attention to your surroundings to spot deadly traps and solve puzzles. Face the Higher Ups to get their keys, and open new areas of the stronghold, all in the hopes of finding an exit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480910/header.jpg?t=1654865483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480910/header.jpg?t=1654865483",
+    "coop": false
   },
   {
     "appId": 1101030,
@@ -118750,8 +118714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tomb Rumble is a pixel art MMO platformer, where adventurers compete to retreive ancient treasures in lost temples, cursed ruins and more. Push other players into deadly traps to be the first to escape !... or be the one to fall in a lava pit.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478050/header.jpg?t=1631827885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478050/header.jpg?t=1631827885",
+    "coop": true
   },
   {
     "appId": 1719100,
@@ -122179,8 +122143,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fire and Water what is that an online game made up of players ?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477870/header.jpg?t=1617118949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477870/header.jpg?t=1617118949",
+    "coop": true
   },
   {
     "appId": 1541830,
@@ -122620,8 +122584,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You're now a monkey*, the room is full of stuff*, collect the stuff in the cardboard box while running away from the possessed monkey. EASY! Don't get caught!And if you're the one possessed, catch every monkey and explode them into the Bananaverse*.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480930/header.jpg?t=1618950656"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480930/header.jpg?t=1618950656",
+    "coop": true
   },
   {
     "appId": 1531790,
@@ -123367,8 +123331,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;The day I put that uniform on, I saw myself in the mirror for the first time. And I dared to think, maybe, just maybe...&quot; A free VN about standing up to the world to be yourself. Part of the NOISZ series, and prequel to NOISZ STΔRLIVHT.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479030/header.jpg?t=1633894934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479030/header.jpg?t=1633894934",
+    "coop": false
   },
   {
     "appId": 1492160,
@@ -124114,8 +124078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play the first mission of Fights in Tight Spaces for free! A stylish blend of deck-building, turn-based tactics, and thrilling fight sequences in action-movie settings. Learn to balance your hand, momentum, and positioning to overcome the odds to defeat your adversaries. Full game OUT NOW.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478070/header.jpg?t=1734364954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478070/header.jpg?t=1734364954",
+    "coop": false
   },
   {
     "appId": 1476330,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Test Zero is a roguelite, cyberpunk, shooter-platformer. You will explore this test chamber. Fight other test subjects, gather resources and go on.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788010/20ec8508104891310fe6e9583fa0d8fbf27e937a/header.jpg?t=1753941911",
+    "coop": false
+  },
+  {
+    "appId": 5169460,
+    "name": "Cloudbusters Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169460/8cf7369d295986f21462eb02cba2eeb68a72f530/header.jpg?t=1791742283",
+    "coop": false
+  },
+  {
+    "appId": 5376470,
+    "name": "ハムスタイピング！ Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376470/42513df4773344dba571d083aaccb8a9ce55ee03/header.jpg?t=1791741052",
+    "coop": false
+  },
+  {
+    "appId": 5311150,
+    "name": "UMBRATIO - THE ODDS ARE FIXED Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311150/f0b653271792999881483bf534e2453cc47a47fb/header.jpg?t=1791735914",
+    "coop": false
+  },
+  {
+    "appId": 5373130,
+    "name": "My Little Kitchen Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Run a cozy little kitchen as Mallow, a sheep chef. Prepare customer orders step by step: collect ingredients, wash, chop, cook, and pack each meal for delivery before time runs out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373130/cf7f20bbc799378330f4dd2339ae3db6ac95e8e5/header.jpg?t=1793298565",
     "coop": false
   }
 ];
