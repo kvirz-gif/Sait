@@ -65096,15 +65096,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169480/f6171b72af0e8bcfe0f09877ddec2713e089fa7f/header.jpg?t=1793275695"
   },
   {
-    "appId": 5026400,
-    "name": "Maiden Covenant: The Infernal Citadel Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A solo rogue-lite combining deckbuilding and board tactics. Build a deck and play cards governed by movement and combat rules. Seize Magic Ore, manage resources, and face relentless foes. Lead allies across four territories, challenge the Infernal Citadel, and restore order to a shattered world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026400/a01ae5832043312d65e257f8fe7c03c23558e25c/header.jpg?t=1795050157"
-  },
-  {
     "appId": 5115960,
     "name": "Save Ruika! — Looping with a Losing Heroine Demo",
     "kind": "demo",
@@ -82484,15 +82475,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967590/9d381d21ed96bdcfccc420eeb68bd08ca1a1a83e/header.jpg?t=1791373844"
   },
   {
-    "appId": 5026650,
-    "name": "Deck Breaker - A Roguelike Deckbuilder Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Play the free demo of Deck Breaker, a roguelike deckbuilder where the cards you FOIL travel from quest to quest, forever. Build absurd combos from 200+ cards and 35 heroes that each warp the rules—then carry your favorite discoveries into the next adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026650/1e7dd49252df1050cfbbabf61de37da8dc12367e/header.jpg?t=1791308401"
-  },
-  {
     "appId": 5011940,
     "name": "Ball-Aqua Demo",
     "kind": "demo",
@@ -87371,15 +87353,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657220/8f888af18f79cc803f98b4801e09149a627ba4a3/header.jpg?t=1786028668"
   },
   {
-    "appId": 5027130,
-    "name": "Naughty Nurse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Naughty Nurse is a survival horror game. Medical bills are coming due, and the cost of healthcare has risen. Run through several haunted locations to collect the bills, but be careful. A murderous nurse will try to stop you from escaping, giving you a wide variety of effects.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027130/d899fc1b6bf42d5cd4d51b1643236253eec244eb/header.jpg?t=1792191494"
-  },
-  {
     "appId": 5022420,
     "name": "Chakab Demo",
     "kind": "demo",
@@ -90186,24 +90159,6 @@ export const verifiedGames: Game[] = [
     "description": "Dawnhold is a top-down action base-defense game where you gather resources, build up your defenses, and survive relentless enemy waves. Strike back by assaulting enemy strongholds and defeating powerful bosses in a fight to protect the Sunstone.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5028920/82a2315237635809f4dc627f0b0019ac34a69507/header.jpg?t=1786758896"
-  },
-  {
-    "appId": 5026120,
-    "name": "LEVEL TEST Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Level Test is an action roguelike game with free‑build customization. Players can freely choose their weapons and skills, then select branching paths and upgrades to challenge random bosses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026120/64adbc26344f86be3e8c3195e1d79076403dbde8/header.jpg?t=1785885036"
-  },
-  {
-    "appId": 5026250,
-    "name": "Siege Masters Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Build. Summon. Dominate. In Siege Masters, defense is only half the battle. Facing off against three rivals, you must balance fortifying your base with assaulting enemy lines. Every wall you place shapes the fate of the monsters, and every monster you send out determines your fate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026250/db8c6a4e250710dc155245d06e32c629cd655196/header.jpg?t=1786046204"
   },
   {
     "appId": 5032620,
@@ -122575,8 +122530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Evil Inside is a first-person psychological horror game. After the death of his mother and the arrest of his father for it, Mark decides to contact her using the Spiritual board. But it fades away, and here is when all begins... Mark will face his greatest fears to discover the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485870/header.jpg?t=1730374798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485870/header.jpg?t=1730374798",
+    "coop": false
   },
   {
     "appId": 1552250,
@@ -122845,8 +122800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "梅西爾天體是由18世紀法國天文學家查爾斯．梅西爾所編的《星雲星團表》中列出的 110 個天體。梅西爾本身是個彗星搜索者，他集結這個天體目錄是為了把天上形似彗星而不是彗星的天體記下，以方便他尋找真正的彗星時不會被這些天體混淆。VR 體驗旨在展現梅西爾天體的魅力和宇宙的奧妙，結合天文知識創造一個合理又充滿趣味的體驗。利用虛擬現實的沉浸感和適當的互動增添體驗的代入感，讓參觀訪客有置身於宇宙天際，一睹梅西爾星雲星團的壯麗景色。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486330/header.jpg?t=1613102140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486330/header.jpg?t=1613102140",
+    "coop": false
   },
   {
     "appId": 1528920,
@@ -123169,8 +123124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Live Inc. is an online 2vs2 heist game where two opposing players play in a cat and mouse scenario and their team members play as overseers of the map. Teams can use unique mechanics to interact with the map and must work together to outsmart their opponent.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486620/header.jpg?t=1611932485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486620/header.jpg?t=1611932485",
+    "coop": true
   },
   {
     "appId": 1337810,
@@ -123295,8 +123250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "** 10 Chemistry and 1 Physics VR Modules – Available for $7.99 Each! ** Learn STEM through gamified experiences in VR! Co-created with award-winning science teachers, tested with students in classroom and at home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485370/header.jpg?t=1742076909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485370/header.jpg?t=1742076909",
+    "coop": false
   },
   {
     "appId": 1479030,
@@ -123322,8 +123277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zardy's Maze is an extremely challenging horror game where you must enter a corn maze in the dead of night. Your goal? Cut down the giant plants that have started to grow there. Equipped with a flashlight and an axe, you must brave the unknown... And avoid what lurks in the darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484800/header.jpg?t=1721234747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484800/header.jpg?t=1721234747",
+    "coop": false
   },
   {
     "appId": 1307270,
@@ -123466,8 +123421,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In Frame of Mind, you are placed in a world where logic is escaping you. Each area of the game defies reason, requiring you to think outside the box in order to solve the illogical and escape madness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485250/header.jpg?t=1771873965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485250/header.jpg?t=1771873965",
+    "coop": false
   },
   {
     "appId": 1410870,
@@ -123943,8 +123898,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "There was a forest front of a girl who awake from a dream. The girl couldn’t remember anything and she didn’t know where to go. She wandered in forest to get out of there, and she met strange family. The family's destination was a house that spirits who had a grudge lived.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485280/header.jpg?t=1709554394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485280/header.jpg?t=1709554394",
+    "coop": false
   },
   {
     "appId": 1483980,
@@ -123952,8 +123907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Phi is a meditative action adventure game. The player controls Phi, a snake, navigating through a dark, lonely world in search of lost souls to bring to their final resting place. The game places strong emphasis on the movement of Phi.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483980/header.jpg?t=1670244989"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483980/header.jpg?t=1670244989",
+    "coop": false
   },
   {
     "appId": 1452770,
@@ -123979,8 +123934,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A story about a guy, a girl he met, and their adventure. Freelance IT specialist Semyon meet a girl from Dagestan on the Internet. However, their relationship quickly grow over the regular chatting - he decides to help her run away from home. That is how their amazing adventure begins.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484960/header.jpg?t=1760900531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484960/header.jpg?t=1760900531",
+    "coop": false
   },
   {
     "appId": 1486750,
@@ -123988,8 +123943,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《传奇世界之仗剑天涯H5》荣耀版资料片燃爆来袭，不再是广告，多倍升级万倍伤害天天攻沙，流水线挂机刷怪，高画质更流畅，酷炫拽技能免费抽，极炫外观任意搭，震撼视觉狂战氛围，快来觉醒传世魂，轻狂热血续青春！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486750/header.jpg?t=1608030759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486750/header.jpg?t=1608030759",
+    "coop": true
   },
   {
     "appId": 1353950,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Help Cloudi and friends conjure colorfully chaotic magic in this cozy collection of infinitely-replayable puzzle games!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084840/header.jpg?t=1757526023",
+    "coop": false
+  },
+  {
+    "appId": 5345840,
+    "name": "Beneath Europa Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dive into the eerie depths of Europa to find extraterrestrial life. Are you ready to take the next step?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345840/a75db0cb95b632bf3f22a28e9232edbb7f11deb0/header.jpg?t=1791672894",
+    "coop": false
+  },
+  {
+    "appId": 5381140,
+    "name": "PANEMA Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Roll, Score and Bend Luck. A dice-builder roguelike of cartridges, challenges and Yahtzee.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381140/f6a0fad3ae0defcbfb5faed7d41114be20721f66/header.jpg?t=1793822338",
+    "coop": false
+  },
+  {
+    "appId": 5206240,
+    "name": "Kyle Coral Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206240/3744b792834642668a578644d90a988efe3e2f10/header.jpg?t=1796415974",
+    "coop": false
+  },
+  {
+    "appId": 3981270,
+    "name": "Sunny Orchard Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Run your own sunny fruit orchard! 🍇 Grow, harvest, and package fresh produce, complete orders for friendly customers, and upgrade your farm with new crops, tools, and decorations. Collect all cute premium fruit stickers to show your customers the quality and care of your fancy produce.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981270/3b4354a3eee46ae52a070ecec6dfdc681e448169/header.jpg?t=1794489401",
+    "coop": false
+  },
+  {
+    "appId": 5393500,
+    "name": "Pinpongle Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393500/ecefab9269646d604dfe4339498318ea47693c67/header.jpg?t=1792192637",
     "coop": false
   }
 ];
