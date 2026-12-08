@@ -59651,15 +59651,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5240200/86f8f599dbbcea2237270a160420871816c2521d/header.jpg?t=1790476329"
   },
   {
-    "appId": 5015370,
-    "name": "Hexa-Gone Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Want to try out Hexa-Gone for free? This demo will help show you the mechanics through a limited selection of modes so you can experiment as much as you want before you decide to purchase.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015370/57afbcceb13019bfffd64665824e5107287909cb/header.jpg?t=1790467040"
-  },
-  {
     "appId": 5272560,
     "name": "Frontier Prospection: Trouble on Asteroid 47 Demo",
     "kind": "demo",
@@ -86057,15 +86048,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075900/45a6fb35d1ee58df265501c957f35d98686974f0/header.jpg?t=1795376991"
   },
   {
-    "appId": 5014880,
-    "name": "Iron Assault Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the first three missions of Iron Assault for free. Run, jump, and fight through hostile industrial zones, collect weapon upgrades, and defeat powerful bosses in offline single-player combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014880/60544a08ec209170730de2ceb30917b483f79749/header.jpg?t=1786848763"
-  },
-  {
     "appId": 5064000,
     "name": "Twenty One Points Demo",
     "kind": "demo",
@@ -86543,15 +86525,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070010/7eccd8a1af8c59f9e6a090f0ab02d63cc6e35283/header.jpg?t=1786596310"
   },
   {
-    "appId": 5014990,
-    "name": "MOGUMOGU! POOP BATTLE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "This is the free demo version! Control a 🥕, gather 🐰, and feed them to 🐺 with your teammate! Eaten 🐰 turn into 💩 and get SHOOT at the enemy! 2v2 online battle for up to 4 players. Play solo or with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014990/4820dc1407b454a28c4e6f0fb7d87f7f43b60458/header.jpg?t=1792421241"
-  },
-  {
     "appId": 5057460,
     "name": "PachiRogue Demo",
     "kind": "demo",
@@ -86649,15 +86622,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Haven't seen you in forever.&quot; A narrative-driven RPG about the heart. In a peaceful world where all conflict has come to an end, is there still a chance to make up for the words left unspoken?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007800/285cebe46b34095e1660db4306a8899e4e6f02c1/header.jpg?t=1792416946"
-  },
-  {
-    "appId": 5014860,
-    "name": "Dungeon Monster Master Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An action RPG set in an infinitely expanding open-world, randomly generated world where you collect monsters and enjoy boss rush battles Collect monsters to complete your encyclopedia and build your own farm while raising them",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014860/778d66bb1bf822c7421a03188dc8d872bac96d56/header.jpg?t=1794397780"
   },
   {
     "appId": 4693200,
@@ -87225,15 +87189,6 @@ export const verifiedGames: Game[] = [
     "description": "A puzzle-driven pinball escape room. Customize your table with new parts that unlock inventive combos and mechanics, then use them to solve puzzles, uncover secrets, and find your way out.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966010/8801d833bd451e6fc456d0f51f3db869b77cbdcf/header.jpg?t=1786264233"
-  },
-  {
-    "appId": 5014430,
-    "name": "Sunday League Manager: Horse and Spoon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A Sunday League football management sim. Take a pub team of plumbers, postmen and knackered veterans from car-park pitches to regional glory — then lose the kit budget at poker. Try the demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014430/a7ddecd76d12f6daa9593ccec5984047c1ccc1bc/header.jpg?t=1796213309"
   },
   {
     "appId": 5016780,
@@ -90753,15 +90708,6 @@ export const verifiedGames: Game[] = [
     "description": "An ARPG monster caretaker. Fight along the Mons you meet in your adventure to recover the bond between humans and Mons. Take care of your Mons in your farm, improving their combat and farm skills while ensuring their happiness.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014380/7d42e74071b51021a209c5169ecea335ee19ef0c/header.jpg?t=1792423501"
-  },
-  {
-    "appId": 5015340,
-    "name": "Sudoku Atlas Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Sudoku Atlas. 28 handpicked puzzles from a gentle 4×4 up to a monumental 25×25, plus a new daily 9×9 that never runs out. Everything else is the complete app: no ads, no accounts, no internet. Unlock the full version once and own every puzzle forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015340/ca4c14c9f9fdace5592aed2db9ad33bc25e732f2/header.jpg?t=1785594962"
   },
   {
     "appId": 4698080,
@@ -121405,8 +121351,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Cameras and heads are rolling in this noir inspired RPGmaker horror game. Save the spectral starlets trapped in the deadly director's mansion, and escape without joining them in their fate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462430/header.jpg?t=1731516295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462430/header.jpg?t=1731516295",
+    "coop": false
   },
   {
     "appId": 1605580,
@@ -121432,8 +121378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Want to race without the constraints of the ground? Then Neon Wings is your game! Neon Wings: Air Race is an adrenaline-filled, fast-paced air racing game with a lot of single and multiplayer fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462760/header.jpg?t=1704426932"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462760/header.jpg?t=1704426932",
+    "coop": true
   },
   {
     "appId": 1601670,
@@ -122431,8 +122377,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The original, uncompleted version of Vectorio. Claim resources, unlock new buildings, and expand your defenses as you fight back against enemy forces in the classic edition of Vectorio! Play for free now.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462470/header.jpg?t=1727826097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462470/header.jpg?t=1727826097",
+    "coop": true
   },
   {
     "appId": 1567370,
@@ -122548,8 +122494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "At the bottom of a massive underground dump, a sentient pile of sludge is born. After finding a discarded book that shows photographs of the surface, they decide to make the journey upward to see the outside world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463530/header.jpg?t=1615791637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463530/header.jpg?t=1615791637",
+    "coop": false
   },
   {
     "appId": 1506820,
@@ -123151,8 +123097,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Maj must traverse a fantastical landscape and overcoming mighty foes, in order to rescue her younger brother from the clutches of an evil dragon. &quot;Slay the Dragon!&quot; is an isometric hack and slash game inspired by old school adventure games and the Swedish countryside.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463890/header.jpg?t=1626538604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463890/header.jpg?t=1626538604",
+    "coop": false
   },
   {
     "appId": 1523150,
@@ -123718,8 +123664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing, hexagon based, puzzle game. An exciting new twist on a classic game without the element of guesswork! Use your critical thinking and our stimulating game mechanics to progress through hundreds of levels!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463920/a49081241f6c58850d39407c42664f751ffd73b2/header_alt_assets_3.jpg?t=1796216025"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463920/a49081241f6c58850d39407c42664f751ffd73b2/header_alt_assets_3.jpg?t=1796216025",
+    "coop": false
   },
   {
     "appId": 1502260,
@@ -123970,8 +123916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "WordTactics is a single-player strategic word puzzle game. You place letter tiles in a grid, then select adjacent letters to form words and score points. WordTactics is more strategic than most word puzzle games because it requires players to think critically to obtain the highest scores.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463350/header.jpg?t=1747247591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463350/header.jpg?t=1747247591",
+    "coop": false
   },
   {
     "appId": 1493810,
@@ -124438,8 +124384,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You can do what ever you want in this game.Such as learn some KongFu and kill the wanted bad guy.Help some old woman do her house work for money.Or even marry a pretty woman or handsome guy.This is an open KongFu world!Just do as yourself .Enjoy it!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463510/header.jpg?t=1684894791"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1463510/header.jpg?t=1684894791",
+    "coop": true
   },
   {
     "appId": 1444750,
@@ -124519,8 +124465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "What will your legacy be? Work hard to please royalty and guarantee a bright future for yourself and your family. Mead Crafter is a lively casual game that serves match-three fun with a twist!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1464400/header.jpg?t=1686194141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1464400/header.jpg?t=1686194141",
+    "coop": false
   },
   {
     "appId": 1466290,
@@ -124672,8 +124618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dots! is a cozy little farm that grows just above your taskbar. Sweep your cursor through the wheat or leave the harvest to your helpers. Build a windmill, bake for the locals, and keep an eye on the chickens. Especially the ones you’ve tied balloons to.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462860/5d7d5033b38ae64e4471217ffa3e9b878ce3d327/header.jpg?t=1795333048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462860/5d7d5033b38ae64e4471217ffa3e9b878ce3d327/header.jpg?t=1795333048",
+    "coop": false
   },
   {
     "appId": 1414930,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Perfect For Fans Of: Endless runners Reflex-based games Arcade-style challenges Indie action-platformers",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894860/0e7e0ef0774bc15abba488ab929645bbfef0f6f2/header.jpg?t=1756619741",
+    "coop": false
+  },
+  {
+    "appId": 5363230,
+    "name": "Rolling Front Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363230/ea1ebdd5ff11f8d0cee8cbacc75314ad32c9556b/header.jpg?t=1791821175",
+    "coop": false
+  },
+  {
+    "appId": 5371280,
+    "name": "Crimson Frontier: Youth Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371280/b8b812f969d1536231e5dcb271126ffeea88d6e1/header.jpg?t=1792670800",
+    "coop": false
+  },
+  {
+    "appId": 4530290,
+    "name": "The Christmas Bakeshop Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530290/ac5cf9b9030a7ac72e6c7d1110b90875d9d749a6/header.jpg?t=1791821135",
+    "coop": false
+  },
+  {
+    "appId": 4461550,
+    "name": "Spice & Grill Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Welcome to Spice &amp; Grill, a cozy restaurant that lives at the bottom of your screen. Build and decorate your own dining space, set up the best kitchen, and train the best chefs to serve customers all year round.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461550/213d4c150c96b33d2715e68fbfbcb5f78c3c3448/header.jpg?t=1791821227",
+    "coop": false
+  },
+  {
+    "appId": 5342230,
+    "name": "罐头成长计划 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "一款养成游戏，在游戏中，你将扮演妈妈，收养一只来自孤儿院的小罐头生物，前往罐头小镇抚养它，通过各种方式的培养来引导小罐成长为不同性格和职业，形成不同的人际关系 　　9名有感情线路的角色，游戏内包含钓鱼，换装，喂食，打工，战斗，抽卡机，五子棋，阵营选择，npc小任务等游玩方式 ·养成游戏 ·自由选择多结局",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342230/72a71790ee8da7f1f6638b28f4efdccc8f5914d4/header.jpg?t=1791819703",
+    "coop": false
+  },
+  {
+    "appId": 2579040,
+    "name": "Inpulse Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A precision platformer where you rocket-jump with music notes to move. 100+ demo levels, a level editor, slow motion, and savetates all included. Designed by members of the Kaizo community and built to teach you to win: Master all 7 note types to be come a kaizo master.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579040/e3f2bcf21655b88df0ffb1e33568e6b20217af3f/header.jpg?t=1792793948",
     "coop": false
   }
 ];
