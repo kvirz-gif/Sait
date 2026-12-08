@@ -82646,15 +82646,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065900/af34d8fe1cad62fb9cee3a9c0f4863bb708ba69b/header.jpg?t=1795918339"
   },
   {
-    "appId": 5034520,
-    "name": "Captive 3000 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Wake from cryosleep on a dying space station prison and guide a remote droid to your own rescue. A lightning-fast, real-time, grid-based dungeon crawler with traditional sprite design. Explore and fight through 50+ hours of handcrafted star bases, then infinite seeded missions. Free demo available.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034520/40c74380c1d9c662ca695e108d6dc4fc767f0b91/header.jpg?t=1792662336"
-  },
-  {
     "appId": 5091300,
     "name": "Slice of Fortune Demo",
     "kind": "demo",
@@ -113701,8 +113692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "pemsa is an unofficial cart runner for the famous PICO-8 fantasy console. We've included some classic games developed for this console with permission from the authors, including Celeste, Slipways &amp; Hug Arena.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494910/header.jpg?t=1650527026"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494910/header.jpg?t=1650527026",
+    "coop": false
   },
   {
     "appId": 1944750,
@@ -117544,8 +117535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "『Let's aim! Professional e- shogi player!』The basic rule of shogi, &quot;Move pieces alternately&quot; has been blown away!The official title of the Japan Esports UnionShogi eSports「Real-time Battle Shogi」is now available on Steam!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1499540/header.jpg?t=1635844376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1499540/header.jpg?t=1635844376",
+    "coop": true
   },
   {
     "appId": 1792070,
@@ -120145,8 +120136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A charming management game set in an old Victorian Threatre. You are put in charge of a troupe of actors, it's your job to make sure your actors and the stage are ready to put on a perfect show! Train your actors, resolve their conflicts, dress up your troupe and set the stage for the final play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497110/header.jpg?t=1624980181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497110/header.jpg?t=1624980181",
+    "coop": false
   },
   {
     "appId": 1179110,
@@ -120181,8 +120172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Cubo ao topo&quot; is a strategy game played in the Twitch channel chat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494530/header.jpg?t=1702667535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494530/header.jpg?t=1702667535",
+    "coop": true
   },
   {
     "appId": 1623240,
@@ -120919,8 +120910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Build and play the deadliest levels together in Happy Funtime Labs and discover what your plushies are really made of.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498450/header.jpg?t=1726436837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498450/header.jpg?t=1726436837",
+    "coop": true
   },
   {
     "appId": 1571880,
@@ -123088,8 +123079,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience the struggle which a homeless man goes through in a humorous manner. Primitive elements of contemporary life that we take for granted, such as staying warm, well-nourished, and hygienic, will become an issue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494440/header.jpg?t=1795370261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494440/header.jpg?t=1795370261",
+    "coop": false
   },
   {
     "appId": 1509010,
@@ -123160,8 +123151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Nostalgici Anonimi is a short visual novel set in a dystopian program to heal from feeling emotions. Choose your path, interact with the android therapist and the teenagers recovering from the nostalgia disease. Discover a card game to unveil your emotions and find hidden clues to find the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494390/header.jpg?t=1729691983"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494390/header.jpg?t=1729691983",
+    "coop": false
   },
   {
     "appId": 1502620,
@@ -123691,8 +123682,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Francis's best friend and canine companion, Chewbarka, is missing! Join her on a hilarious animated (FREE) adventure as she searches the quirky neighborhoods of Sillyfun Valley to find her dear doggie. Along the way she will meet eccentric inhabitants, solves puzzles, and even find romance!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493810/header.jpg?t=1609453021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493810/header.jpg?t=1609453021",
+    "coop": false
   },
   {
     "appId": 1502790,
@@ -134852,6 +134843,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Code the perfect crime — even with Vibe Coding.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313450/7e60b93575ba418cf42fae3c7e450d0f2fd13f47/header.jpg?t=1794313720",
+    "coop": false
+  },
+  {
+    "appId": 1754480,
+    "name": "Everlife",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Everlife is a fast-paced maze game where you use mystical abilities to collect stars from several unique environments and escape them without being killed.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1754480/header.jpg?t=1752647832",
     "coop": false
   }
 ];
