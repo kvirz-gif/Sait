@@ -49220,15 +49220,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203650/c2e06b41f47971c04e5fca0b1a97f4a4c1c982ee/header.jpg?t=1796010944"
   },
   {
-    "appId": 5024050,
-    "name": "Duo Control Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Two players, one character. One of you moves (Keyboard), the other aims and shoots (Mouse). Let's see if you and your friend are really as good a team as you think you are.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024050/a4a0cbdd1ccf308cdeacb568fe1af7ae218bf2e4/header.jpg?t=1792512891"
-  },
-  {
     "appId": 5247830,
     "name": "Square Force Demo",
     "kind": "demo",
@@ -82349,15 +82340,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093420/18019843ea6221ba1e5b00780b86290d8d535907/header.jpg?t=1796636713"
   },
   {
-    "appId": 5024620,
-    "name": "Critical Ward Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Critical Ward is a reverse horde-survival roguelite where you save the crowd instead of killing it. Treat patients, build absurd combos, survive hospital chaos, and master three wildly different characters in this free demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024620/26f506f4761070b24b8964f31bf1ec17c3c4d441/header.jpg?t=1795845538"
-  },
-  {
     "appId": 4919650,
     "name": "Synemancy",
     "kind": "demo",
@@ -83274,15 +83256,6 @@ export const verifiedGames: Game[] = [
     "description": "Get a taste of Rhythm Game Studio, a micro game editor designed specifically for creating your own rhythm games! With an easy-to-use block coding interface and robust rhythm-specific features, you can design and share your tiny rhythmic creations.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087970/56c15e6d8d3ac51b3d336f5187841d2bff71f408/header.jpg?t=1786988465"
-  },
-  {
-    "appId": 5025340,
-    "name": "Path to Power Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Path to Power Demo is a political turn-based strategy with visual novel elements. Take one of four government offices, manage resources, legislation and the press, and survive eight quarters in 1992–1993 Kazakhstan.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025340/99b9dbd5e3f3572367bace5c24100086a0f90282/header.jpg?t=1786987273"
   },
   {
     "appId": 5043310,
@@ -99554,7 +99527,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/9fc72349fe5fcb07a0cd0b6a7aace3bced19cc8b/header.jpg?t=1791107524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/9fc72349fe5fcb07a0cd0b6a7aace3bced19cc8b/header.jpg?t=1796459659"
   },
   {
     "appId": 4856740,
@@ -99563,7 +99536,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "A roguelite strategy game where you keep the books for the criminal underworld. Take contracts from cartels and sanctioned regimes, route money through 20+ jurisdictions, play the market of sanctioned coins. And don't poke Interpol.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856740/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1792323680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856740/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1796477336"
   },
   {
     "appId": 4840600,
@@ -110047,8 +110020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle Research is an addictive, resource management, incremental game with both idle and active playstyles. Research and craft colorful Flasks and Tubes to earn as much Energy as possible! Big numbers guaranteed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482860/header.jpg?t=1682041197"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482860/header.jpg?t=1682041197",
+    "coop": false
   },
   {
     "appId": 1064600,
@@ -120397,8 +120370,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An endless Tower Defense game of epic Monsters vs evil War Machines. Unlock and upgrade tons of unique elemental Monsters (Water, Air, Earth, and Fire) to defend your home from an infinite swarm of robots. Strategize the most effective placement of Monsters to synergize their elemental abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482910/header.jpg?t=1674372653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482910/header.jpg?t=1674372653",
+    "coop": false
   },
   {
     "appId": 1659490,
@@ -121243,8 +121216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Seena VR [Beta]: The game features a Deserted map, characters, weapons, and game modes.Feel the VR Experience, Grab your weapon, wear your Armor, and prepare for war.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483430/header.jpg?t=1621386911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483430/header.jpg?t=1621386911",
+    "coop": true
   },
   {
     "appId": 1462430,
@@ -121306,8 +121279,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Come with Me is a two-player cooperative game set in a puzzle filled magical world. Solve puzzles together by using your special abilities and collect memories to uncover the mystery of the world around you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482840/header.jpg?t=1731021143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482840/header.jpg?t=1731021143",
+    "coop": true
   },
   {
     "appId": 1596130,
@@ -122107,8 +122080,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Loopomotive is a short casual train survival game where you drive a train stuck in a loop that never stops! You can accelerate or slow down the train, but never stop it. Avoid accidents to complete levels!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483890/header.jpg?t=1617216507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483890/header.jpg?t=1617216507",
+    "coop": false
   },
   {
     "appId": 1493800,
@@ -122674,8 +122647,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Multiplayer jigsaw puzzles with voice chat! Play with original art puzzles on your own or while you laugh, learn, and love with fellow Earthlings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483130/header.jpg?t=1796416695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483130/header.jpg?t=1796416695",
+    "coop": true
   },
   {
     "appId": 1329240,
@@ -124033,8 +124006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In our festive Christmas micro-game we definitely didn't consider calling &quot;Santa Game Solid&quot;, help Santa complete his Santa training ahead of the Christmas period by delivering presents without getting caught!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482830/header.jpg?t=1693868013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482830/header.jpg?t=1693868013",
+    "coop": false
   },
   {
     "appId": 1481580,
@@ -124042,8 +124015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Milkyway Funland is a collection of stunning, exciting, and fun VR games and experiences. The game takes you to the galaxy’s best amusement park in the 31st century. In this space station, everyone can try and experience incredible and impossible things from the past, present, and future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481580/header.jpg?t=1615975064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481580/header.jpg?t=1615975064",
+    "coop": false
   },
   {
     "appId": 1092040,
@@ -124132,8 +124105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Behind every great fortune, lies a great crime! Sell drugs, attack with your gang, gamble your CrimeCoins away and hope, that you get that rare item, finally. Free-to-play. Offline Progression. No Microtransactions except 2 optional DLCs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/header.jpg?t=1790355718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/header.jpg?t=1790355718",
+    "coop": false
   },
   {
     "appId": 1417130,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Run a cozy little kitchen as Mallow, a sheep chef. Prepare customer orders step by step: collect ingredients, wash, chop, cook, and pack each meal for delivery before time runs out.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373130/cf7f20bbc799378330f4dd2339ae3db6ac95e8e5/header.jpg?t=1793298565",
+    "coop": false
+  },
+  {
+    "appId": 3805050,
+    "name": "MOONMAN: THE GAME",
+    "kind": "free",
+    "genre": "Action",
+    "description": "MOON MAN: THE GAME is a 2d platformer shooter. In this game you will find many different worlds and weapons to use. The game is inspired by a certain someone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3805050/de410001a06d9fb9be1b66484dc9a4045f5556e2/header.jpg?t=1779372460",
+    "coop": false
+  },
+  {
+    "appId": 3613940,
+    "name": "Spaceship Man 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "It's time to go fight in space. Good thing I can't die.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613940/9110f3373816935e1a7b38066b34111ee064116c/header.jpg?t=1753682290",
+    "coop": false
+  },
+  {
+    "appId": 3084840,
+    "name": "Cloudtop Chaos",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Help Cloudi and friends conjure colorfully chaotic magic in this cozy collection of infinitely-replayable puzzle games!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084840/header.jpg?t=1757526023",
     "coop": false
   }
 ];
