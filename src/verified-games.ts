@@ -77462,15 +77462,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128950/30b7e8ae08e255fc86ab358422f98ceb674cddd1/header.jpg?t=1788257237"
   },
   {
-    "appId": 5020820,
-    "name": "Idle Pixel Battle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Idle Pixel Battle is a fantasy idle auto battler focused on loot, upgrades, and constant progression. Build a team of heroes and watch them fight automatically through waves of monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020820/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796140795"
-  },
-  {
     "appId": 5144680,
     "name": "Books for Bad Neighbors Demo",
     "kind": "demo",
@@ -83319,15 +83310,6 @@ export const verifiedGames: Game[] = [
     "description": "Path to Power Demo is a political turn-based strategy with visual novel elements. Take one of four government offices, manage resources, legislation and the press, and survive eight quarters in 1992–1993 Kazakhstan.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025340/99b9dbd5e3f3572367bace5c24100086a0f90282/header.jpg?t=1786987273"
-  },
-  {
-    "appId": 5020440,
-    "name": "Return to Planet Zoveka Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A physics-driven 2D incremental space-mining sim. Help a family herd cosmic dust, automate production, unlock research, and turn a single inherited station into a vast operation. Enjoy a relaxing, colourful journey to heal Zoveka.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020440/65aaa089223bbc47c42e7a79a74eb0a081b9d467/header.jpg?t=1788168902"
   },
   {
     "appId": 5043310,
@@ -110569,8 +110551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SUN WARRIORS is a frantic, hardcore, cooperative, twin stick shooter. The Moon Goddess, Aysel, is invading our world with a horde of creatures from the dark. As a son of the Sun God Naol, use the power of light to blast all enemies and stop the corruption that is invading our land.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1470860/header.jpg?t=1657796326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1470860/header.jpg?t=1657796326",
+    "coop": true
   },
   {
     "appId": 2016510,
@@ -117418,8 +117400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "We had FPS Professionals send us direct emails with extremely positive reviews claiming Synergy as a incredible Arena Shooter saying, &quot;This game is better than Halo: Infinite, Apex Legends, Battlefield 2042, Overwatch, and pretty much everything else out there! We look forward to the full release&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468960/header.jpg?t=1654925703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468960/header.jpg?t=1654925703",
+    "coop": false
   },
   {
     "appId": 1803060,
@@ -121918,8 +121900,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Portal Defect is a Top-Down Roguelite set in the Future and you are an agent sent to the past to alter it. But something goes wrong!....Will you be able to escape time and space and return home? or will you die trying?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468800/header.jpg?t=1643584131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468800/header.jpg?t=1643584131",
+    "coop": false
   },
   {
     "appId": 1577450,
@@ -123061,8 +123043,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bog Lord is a casual turn-based strategy game about commanding monstrous units and conquering terrain. Outsmart your friends in short local multiplayer matches and claim victory in the struggle between the chaotic bog and deathly fowl.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1474440/header.jpg?t=1612527397"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1474440/header.jpg?t=1612527397",
+    "coop": true
   },
   {
     "appId": 1463890,
@@ -123484,8 +123466,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Paint on any surfaces with numerous tools in Creative Space — a free sandbox version of SuchArt: Genius Artist Simulator. Create masterpieces, complete commissions, and decorate your studio in the most advanced artist sim!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469280/header.jpg?t=1709235889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469280/header.jpg?t=1709235889",
+    "coop": false
   },
   {
     "appId": 1460300,
@@ -123727,8 +123709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ROG Citadel XV is a single-player, free to play FPS, combined with cutting-edge ROG product display. Dive into the new chapter to experience the story and challenges in this flying fortress.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472250/header.jpg?t=1654164427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472250/header.jpg?t=1654164427",
+    "coop": false
   },
   {
     "appId": 1399180,
@@ -124222,8 +124204,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "东方神话修真题材 领略小说般的世界 完美还原网民心中的修真世界，脚踏飞剑飞天遁地，奇幻秘境一一探索。王者争霸，仙宗历练，独具匠心的玩法让你流连忘返。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469310/header.jpg?t=1607596248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469310/header.jpg?t=1607596248",
+    "coop": true
   },
   {
     "appId": 1458900,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to Kimochii Classroom! A slice-of-life visual novel with stunning visuals, a beautiful soundtrack, and an immersive story. Who will you meet first?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376020/cba90230f3f4f75af7ef20ec9f8c51f1f5b04db5/header.jpg?t=1757840606",
+    "coop": false
+  },
+  {
+    "appId": 4809070,
+    "name": "Idle Pixel Battle",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Build your hero party in a fantasy idle auto battler packed with loot and progression. Collect powerful artifacts, unlock more than 200 upgrades, automate your runs, and take on new challenges.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796216566",
+    "coop": false
+  },
+  {
+    "appId": 5322930,
+    "name": "RE:COPY Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322930/a8fd13f018ff849c482f0265e463794a037e60de/header.jpg?t=1793144004",
     "coop": false
   }
 ];
