@@ -35990,15 +35990,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306900/343e2e8c2f22d4174472c4748ca769816155a8f3/header.jpg?t=1791947016"
   },
   {
-    "appId": 5005110,
-    "name": "1999 TOKOYO Building Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "1999. The protagonist, a boy named Akira, finds himself lost in the TOKOYO Building—an indoor amusement park filled with secrets and eerie rumors. There, he begins living and working alongside its peculiar staff, but... did you know? People disappear in the TOKOYO Building.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005110/b6cc300848c6d5186272fb10361dca827fb864a2/header.jpg?t=1794309447"
-  },
-  {
     "appId": 5397310,
     "name": "打検士 -DAKENSHI- Demo",
     "kind": "demo",
@@ -87245,15 +87236,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044890/960cdd98a2576551548c0c0f00ace282affb7f22/header.jpg?t=1792315068"
   },
   {
-    "appId": 5004010,
-    "name": "Tactorius Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "64 squares. 20 piece types. Over 150 spells. Tactorius is the wild west of chess. Summon meteors, mind control enemy pieces, and rip the timeline in half! Build the skill tree and fight the first two towers of the gauntlet. Opening theory won't save you here.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004010/4d60e40d8d189f22d0d7ae8d6f3bd7809eac0fa1/header.jpg?t=1790989980"
-  },
-  {
     "appId": 4983910,
     "name": "Ouro Demo",
     "kind": "demo",
@@ -90431,15 +90413,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910480/5861c9c039567ca67677bbda18465e97d1f624f9/header.jpg?t=1785896001"
   },
   {
-    "appId": 5005090,
-    "name": "Cats & Rhythmical Restaurant Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy cat restaurant that lives on your desktop and comes alive to whatever you're listening to. While sound plays, your cats head out for fish, cook, and serve hungry guests; when it's quiet, they get bored and doze off. Recruit cats, dress them up, and grow your seaside diner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005090/1b3225ce6d923c54b39215f69193253af7b75af3/header.jpg?t=1795255633"
-  },
-  {
     "appId": 5028920,
     "name": "Dawnhold Demo",
     "kind": "demo",
@@ -90501,15 +90474,6 @@ export const verifiedGames: Game[] = [
     "description": "※ feed the shrines [▰▰▰▱▱] ※ BLIGHTFALL is a fast-moving 1–4 player first-person roguelike horde shooter. Hold the zone, dash-reap the wounded, stack loot into broken builds, breach the rift, and kill what answers. Loop the realms. Time feeds the horde. Every loop raises the threat.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/69be927bfe8d28027365cb5b6194140cdb855def/header.jpg?t=1795648817"
-  },
-  {
-    "appId": 5004240,
-    "name": "3 Switch Problem Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A casual, 3D, observation and puzzle game. In this demo, flip switches and observe results to answer which switch is controlling an apparatus as you complete the first challenge of the 3-Switch Problem Puzzle Park. Talk to other kids who are also starting their way through the park.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004240/42920c31dbd4632f0c34e2aee32f22624f47fed7/header.jpg?t=1789514825"
   },
   {
     "appId": 4984000,
@@ -90935,15 +90899,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001670/35f9b14dcca36758c3ba4906de712a8323e541a9/header.jpg?t=1792463919"
   },
   {
-    "appId": 5004540,
-    "name": "Vonkelveld Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Shape a living world in Vonkelveld's free two-act demo. Tend the First Valley, follow individual souls, then face a featured Long Winter with seven divine powers. People choose for themselves, the Chronicle remembers, and your save can continue in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004540/7142c271095bfc09cbb9f82f37d8f267fef4ab3d/header.jpg?t=1792191485"
-  },
-  {
     "appId": 5012850,
     "name": "The Box Project Demo",
     "kind": "demo",
@@ -91052,15 +91007,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4620470/2424bf75fecd5f41555a8ad3c268acbb6944a8aa/header.jpg?t=1785574845"
   },
   {
-    "appId": 5005220,
-    "name": "Duelgrounds Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005220/a6a4d4eb5976033a0ecd3547580a8fd4cd295832/header.jpg?t=1786194442"
-  },
-  {
     "appId": 4880520,
     "name": "International Trading League Demo",
     "kind": "demo",
@@ -91077,15 +91023,6 @@ export const verifiedGames: Game[] = [
     "description": "Soul Cake explores diverse romantic themes including LGBTQ+ narratives and female-dominant dynamics, with prominent femdom storytelling woven throughout its branching routes. Is a multi-route romantic exploration AVG title built around visual novel storytelling and exploratory item collection.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911000/02d625986acaa541d32fd7613c1da18a00d6e8e8/header.jpg?t=1792993401"
-  },
-  {
-    "appId": 5005490,
-    "name": "Wild Crazy 8s Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Crazy Eights roguelike. Every 8 is wild: call the suit, keep the chain alive, and cash out monster combos. Build decks that bend the rules, stack House Rules that multiply each other, and break the casino one floor at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005490/be43ca0c8dc28b7d513be415a9ab327671f8f639/header.jpg?t=1790785040"
   },
   {
     "appId": 4664520,
@@ -91401,15 +91338,6 @@ export const verifiedGames: Game[] = [
     "description": "The dating simulator is alive and wants you... to date monsters! Your choices determine if they are kind or horrifying. Can you survive every encounter and discover something meaningful?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4857520/07db39125a1278abb3d8074d8a448c9e7b16f721/header.jpg?t=1794836379"
-  },
-  {
-    "appId": 5004680,
-    "name": "Feed The Vessel Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A Short Active Incremental game where you grow clones in vats, feed them to the entity, butcher and burn them for meat, blood, and ichor, upgrade your ship's stations, push the engine into overdrive, and reach the other side.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004680/9972d03bd214a9c17bc9cde3ad03e589dd1cbe3c/header.jpg?t=1795021549"
   },
   {
     "appId": 4991000,
@@ -123376,8 +123304,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project Hive is a third-person shooter game in which you play as Alexei, a survivor stranded in the destroyed mining facility Hive on the planet Proxima. His quest will lead him through the dark secrets of Talium Industries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454100/header.jpg?t=1751124691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454100/header.jpg?t=1751124691",
+    "coop": false
   },
   {
     "appId": 1527670,
@@ -123610,8 +123538,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Access the proven benefits of meditation from your very first try. Tap into meditation’s infinite gifts through a virtual reality experience of unparalleled quality with immersive pure Icelandic nature scenes, carefully curated music and the highest quality guided meditations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453870/header.jpg?t=1611566903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453870/header.jpg?t=1611566903",
+    "coop": false
   },
   {
     "appId": 1464650,
@@ -124321,8 +124249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A retro style simple platforming adventure! A small cute cat must save their world from an ancient Nanobot Virus. Explore a beautiful pixel art land as you try and find the source of this destruction.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452770/header.jpg?t=1742731491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452770/header.jpg?t=1742731491",
+    "coop": false
   },
   {
     "appId": 1427890,
@@ -124690,8 +124618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Night Reverie: Prologue is the first act of a Puzzle/Adventure game in which a child must solve the mystery behind the distortion of his house. Explore puzzle-filled environments and discover strange creatures as you reach the truth behind of what looks like a bizarre nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453600/header.jpg?t=1726255837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453600/header.jpg?t=1726255837",
+    "coop": false
   },
   {
     "appId": 1464400,
@@ -124780,8 +124708,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Juego en tercera persona para niños y padres. Es un pequeño mundo abierto donde los niños pueden aprender a emprender en pequeños negocios como la venta de limonadas, pasteles y también aprender sobre finanzas, con entretenidas misiones e importantes moralejas para la vida.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454140/header.jpg?t=1672534564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454140/header.jpg?t=1672534564",
+    "coop": false
   },
   {
     "appId": 1462200,
@@ -124798,8 +124726,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Ducks are after your toast! Setup various water guns in this fun tower defense game to shoo away the ducks so they don't steal your precious toast. You choose how many flocks of ducks come for your toast each wave, the greater the risk the greater the reward!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452630/header.jpg?t=1634148137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452630/header.jpg?t=1634148137",
+    "coop": false
   },
   {
     "appId": 658480,
@@ -124816,8 +124744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Tiny Toy Tanks you are in control of a small blue tank. Your Goal is to destroy all the opposing tanks in 40+ hand crafted levels. Opposing tanks have different AI with different strengths and weaknesses. Moreover, every level has many other mechanics like TNT, Magnets and more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452850/header.jpg?t=1627988529"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452850/header.jpg?t=1627988529",
+    "coop": false
   },
   {
     "appId": 1450000,
@@ -124987,8 +124915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Disc Space is a multiplayer Ultimate Frisbee game with up to 10 players online. Play with your friends or find new ones. Unlimited fun is guaranteed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452830/header.jpg?t=1605297532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452830/header.jpg?t=1605297532",
+    "coop": true
   },
   {
     "appId": 1427880,
@@ -125104,8 +125032,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Orlando the Fireman is a really simple game where you play as the title character trying to save as many lives you can from burning buildings. A game about real-world heroes with a style inspired by our favorite 80s character.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452860/header.jpg?t=1726326411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452860/header.jpg?t=1726326411",
+    "coop": false
   },
   {
     "appId": 1204740,
@@ -125230,8 +125158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The classic Snake game meets Jankenpon (rock, paper, scissors)! A relaxing casual game where you eat fruits and watch their symbols: if you are rock, eating paper makes you grow three times as much as usual.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452300/header.jpg?t=1796061361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1452300/header.jpg?t=1796061361",
+    "coop": false
   },
   {
     "appId": 1441570,
@@ -134852,6 +134780,78 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Non-Euclidean snake where you can go forever deeper and deeper into the void... ...and if you're good enough, into the daily leaderboards",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184250/8c9a2d02882099fc771b2c281ac85b6457312570/header.jpg?t=1755867237",
+    "coop": false
+  },
+  {
+    "appId": 5396690,
+    "name": "System Status: SuperCritical Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396690/24db14773e4a305004324bb7e4f0fe9860251d7d/header.jpg?t=1791901301",
+    "coop": false
+  },
+  {
+    "appId": 5341420,
+    "name": "Flow Treehouse Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341420/bcf36a5056ca0668e1d891dd59693b6f6f090dfb/header.jpg?t=1792273003",
+    "coop": false
+  },
+  {
+    "appId": 4582210,
+    "name": "Dungeon Drawlers Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Dungeon Drawlers is a turn-based puzzle game where every step could be your last. Carefully plan your path and defeat your enemies in the fewest turns possible. Combine the skills of your 2 characters on this journey where each room is a unique puzzle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582210/7fdfd0bacf631630376165722b40e91a787bc64f/header.jpg?t=1791894726",
+    "coop": false
+  },
+  {
+    "appId": 5380020,
+    "name": "Memorology Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380020/635b7fd8fd387778df9ab8b76a5b5aeb3c8c06f5/header.jpg?t=1792407198",
+    "coop": false
+  },
+  {
+    "appId": 5233880,
+    "name": "餘燼之軍 EmbersOfWar Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233880/317a59feddb149951bbbb27849c1a64a9eef2f48/header.jpg?t=1791962072",
+    "coop": false
+  },
+  {
+    "appId": 5342660,
+    "name": "Mazehold Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342660/92fa15b66d7f9a7bf79b6fa2490c4bc1872df029/header.jpg?t=1791879132",
+    "coop": false
+  },
+  {
+    "appId": 5137300,
+    "name": "BUZZ or DIE Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The rules are simple. Dive into your opponent's mindscape and search for secrets. Turn those secrets into content and make a short video. Gain the most Likes from the audience to win.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137300/3034ce94f029bf23474a252435476bcac9ef5959/header.jpg?t=1791859831",
+    "coop": false
+  },
+  {
+    "appId": 5245940,
+    "name": "Frost’s Descent Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245940/fe529eb4a33f09decf5b6903b6381359b702aa34/header.jpg?t=1791856996",
     "coop": false
   }
 ];
