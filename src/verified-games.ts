@@ -82061,15 +82061,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027720/93156a842653c5e7e4ba9da17db0f06b0e01f63a/header.jpg?t=1794651595"
   },
   {
-    "appId": 5017860,
-    "name": "Shadow Monarch´s Rise Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Shadow Monarch’s Rise is a soullite action RPG with fast, skill-based combat, many many quests, hidden treasures, epic bosses, and character progression. A Skilltree with epic Powers to unlock! Future updates will include more Skills, areas &amp; Bosses etc.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017860/86df0a124f215dac11ed3b6c1ecb421907c3d20c/header.jpg?t=1787403403"
-  },
-  {
     "appId": 5064320,
     "name": "Brave Vegetable: Kitchen Escape Demo",
     "kind": "demo",
@@ -87479,15 +87470,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027130/d899fc1b6bf42d5cd4d51b1643236253eec244eb/header.jpg?t=1792191494"
   },
   {
-    "appId": 5017420,
-    "name": "Beekeeper Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Beekeeper Simulator puts you in the shoes of a dedicated beekeeper, where you'll care for buzzing hives, harvest a variety of honey types, and expand your operations to build a thriving beekeeping empire. Nurture your bees, optimize your apiary, and turn your passion into profit!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017420/e3216eeabd57d283c577db2737080cf20cb5bfb2/header.jpg?t=1792430165"
-  },
-  {
     "appId": 5022420,
     "name": "Chakab Demo",
     "kind": "demo",
@@ -87540,15 +87522,6 @@ export const verifiedGames: Game[] = [
     "description": "Frogs Aren't Fresh is a cozy, logic puzzle game, where you complete increasingly complex laundry orders! Take your time, and figure out the placement order to make sure everyone gets their clothes the way they like them.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960490/a6f8e8d934e426172b003a562cb73046ac8215c5/header.jpg?t=1790674885"
-  },
-  {
-    "appId": 5018060,
-    "name": "Medieval Fantasy Blacksmith Shop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A simple and enjoyable blacksmithing game set in a fantastical medieval shop. Manage your materials, forge swords, and try to pay your weekly rent and survive by selling the right weapons to the adventurers who come to your shop!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5018060/b8242d5df7040b035305576b994aa7d1996ed6d1/header.jpg?t=1786002398"
   },
   {
     "appId": 4952820,
@@ -108931,8 +108904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ravenweald is a tactical turn-based RPG with roguelike elements. Battle through a forest filled with deadly monsters while unlocking and upgrading powerful abilities to help you survive. The deeper you go, the greater the challenge — and the more you learn the land’s secrets...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466100/header.jpg?t=1662619621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466100/header.jpg?t=1662619621",
+    "coop": false
   },
   {
     "appId": 1740630,
@@ -111802,8 +111775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "HangOutGame is a game about climbing. Sometimes it may be difficult because of different obstacles. You can use a rope with hook, a blaster and your agility. Your task is getting to the finish in each world. You can do it by yourself or unite with a friend.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466950/header.jpg?t=1656326461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466950/header.jpg?t=1656326461",
+    "coop": true
   },
   {
     "appId": 1306570,
@@ -114673,8 +114646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A racing game with cubes on constantly changing tracks to mess with your friends in the fairest way possible",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468160/header.jpg?t=1646853060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1468160/header.jpg?t=1646853060",
+    "coop": true
   },
   {
     "appId": 1817250,
@@ -117625,8 +117598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bulkhead is a dark, gritty third-person tower-defence game. Playing as the Soldier, build towers, wield your frost cannon, and protect the last thing you have left from hordes of iron-clad monstrosities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467670/header.jpg?t=1636682970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467670/header.jpg?t=1636682970",
+    "coop": false
   },
   {
     "appId": 1423370,
@@ -120055,8 +120028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Fantasy MOBA game that focuses on champions summoned from other worlds to fight in the Isekai Wars. Take control of powerful champions, and fight for freedom or domination!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467410/header.jpg?t=1682525964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467410/header.jpg?t=1682525964",
+    "coop": true
   },
   {
     "appId": 1545710,
@@ -123385,8 +123358,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Planet Cracker is a 2D shooting game features physics engine and 3D environment. You must protect a space station from space debris trying to surpass the line of defence. Destroy all debris, and accomplish the most important mission: SURVIVE!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1464650/header.jpg?t=1621144266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1464650/header.jpg?t=1621144266",
+    "coop": false
   },
   {
     "appId": 1494390,
@@ -123853,8 +123826,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Two Die is a turn-based, tactical, roguelike RPG where every action is determined by the roll of two six sided dice. Battle enemies to upgrade your character and discover what hides in your lost memories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466260/header.jpg?t=1723560242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466260/header.jpg?t=1723560242",
+    "coop": false
   },
   {
     "appId": 1394270,
@@ -123997,8 +123970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Gravulse, an innovative space curvature laboratory that is trying to &quot;flip&quot; the laws of physics, literally. Here you have to go through many test levels using various new technologies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465210/header.jpg?t=1781091535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465210/header.jpg?t=1781091535",
+    "coop": false
   },
   {
     "appId": 731250,
@@ -124375,8 +124348,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump into it with *NEW* EPIC SCUFFED BHOP SIMULATOR 2023 POG CHAMP, a new parkour game which has spicy memes, graphics, and physics engine! Play with up to 10 friends in multiplayer and by yourself in single player!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465860/header.jpg?t=1710939465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465860/header.jpg?t=1710939465",
+    "coop": true
   },
   {
     "appId": 1463510,
@@ -124474,8 +124447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a protest organiser, coordinating the crowd outside your window. When the police move in on your position you have to decide whether to tell the protestors to hold the line or pull back.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466290/header.jpg?t=1606311078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466290/header.jpg?t=1606311078",
+    "coop": false
   },
   {
     "appId": 1451740,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A precision platformer where you rocket-jump with music notes to move. 100+ demo levels, a level editor, slow motion, and savetates all included. Designed by members of the Kaizo community and built to teach you to win: Master all 7 note types to be come a kaizo master.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579040/e3f2bcf21655b88df0ffb1e33568e6b20217af3f/header.jpg?t=1792793948",
+    "coop": false
+  },
+  {
+    "appId": 3323470,
+    "name": "Wanderness",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Capture stunning moments with your trusty camera and immerse yourself in a soothing, zen-inspired world that calms your mind and eases anxiety.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323470/header.jpg?t=1778003248",
+    "coop": false
+  },
+  {
+    "appId": 3876460,
+    "name": "Sign Off",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Money, Ammo, Power-ups!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3876460/43083bb698caf0165e04b7ae5051844da02ee4bd/header.jpg?t=1759995110",
+    "coop": false
+  },
+  {
+    "appId": 3376020,
+    "name": "Kimochii Classroom",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to Kimochii Classroom! A slice-of-life visual novel with stunning visuals, a beautiful soundtrack, and an immersive story. Who will you meet first?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376020/cba90230f3f4f75af7ef20ec9f8c51f1f5b04db5/header.jpg?t=1757840606",
     "coop": false
   }
 ];
