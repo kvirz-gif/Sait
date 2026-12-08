@@ -69128,15 +69128,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111690/4454938e11b094e06105ef1a85ce2c48aa17fb28/header.jpg?t=1791869023"
   },
   {
-    "appId": 5021910,
-    "name": "Hextracer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021910/0737e68b937f61491a7d29c21a387a724370a6ea/header.jpg?t=1794684041"
-  },
-  {
     "appId": 5217230,
     "name": "Generic Fighter Maybe Demo",
     "kind": "demo",
@@ -90269,15 +90260,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026120/64adbc26344f86be3e8c3195e1d79076403dbde8/header.jpg?t=1785885036"
   },
   {
-    "appId": 5021590,
-    "name": "BAENANA Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "BAENANA is a fast top‑down bullet‑hell arena shooter where fruit heroes blast waves of corrupted veggies. Equip up to 2 weapons and 4 powerups, auto‑firing by default, and collect coins and gems to build powerful roguelike setups and survive chaotic action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021590/ba5e2599a0c85268aa863105b51a0a9380206c75/header.jpg?t=1790370661"
-  },
-  {
     "appId": 5026250,
     "name": "Siege Masters Demo",
     "kind": "demo",
@@ -98348,7 +98330,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "AstroWar is a fast 2D multiplayer space arena shooter. Create quick lobbies, customize your ship, add bots, dodge meteorites, grab power-ups, and fight through chaotic battles across a wide starfield.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703550/24f37f775f5a52068b1aa353a04b25b4b0dbd0da/header.jpg?t=1792242885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703550/24f37f775f5a52068b1aa353a04b25b4b0dbd0da/header.jpg?t=1796495860"
   },
   {
     "appId": 1979510,
@@ -98429,7 +98411,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "UnderForged is a chaotic co-op crafting game where you play as a team of fantasy blacksmiths. Mine, smelt, and forge raw iron into legendary equipment. Expand your workshop, upgrade your tools, and most importantly fulfil your contracts. Inspired by PlateUp! and OverCooked with a Rogue-Like Twist!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949460/1ffd95574250bf7f499f3e5a4124f3ee9408884e/header.jpg?t=1796207218"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949460/1ffd95574250bf7f499f3e5a4124f3ee9408884e/header.jpg?t=1796739034"
   },
   {
     "appId": 4807880,
@@ -106105,8 +106087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive and defend your home or don't it really doesn't matter. What matters is sending those things back to where they came from. Use weapon upgrades, friends or whatever to do this just get it done.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/ab6bf80c88ac3aea548112afa8f2eb140cec1474/header.jpg?t=1754750403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/ab6bf80c88ac3aea548112afa8f2eb140cec1474/header.jpg?t=1754750403",
+    "coop": true
   },
   {
     "appId": 1983120,
@@ -117256,8 +117238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Revisitor is a first person puzzle-platformer game set in a futuristic virtual space. Use two different types of teleportation to both navigate and solve a series of increasingly challenging missions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475440/header.jpg?t=1637371844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475440/header.jpg?t=1637371844",
+    "coop": false
   },
   {
     "appId": 1801630,
@@ -120361,8 +120343,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run Prop, Run! is a 12-player prop hunt hide &amp; seek game with platforming, skills, and crazy game rules! Join the hunters army to seek props, or disguise as random objects to deceive the others!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475400/header.jpg?t=1758830078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475400/header.jpg?t=1758830078",
+    "coop": true
   },
   {
     "appId": 1494530,
@@ -121954,8 +121936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wreak the Havoc is a 2D duel base game with quick and casual matches, where the player needs to carry a reactor to the enemy base and wreak it! This game was developed initially as a graduation project by game design students from Fatec São Caetano.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476000/header.jpg?t=1618263985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476000/header.jpg?t=1618263985",
+    "coop": true
   },
   {
     "appId": 1545820,
@@ -122818,8 +122800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In S.U.M. you'll put your Quick-Math skills to test! Fight very Uncool Monsters using Addition, Subtraction, Multiplication &amp; Division. Level up and progress in the Campaign(s), or show your prowess in Endless Mode with Leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476430/header.jpg?t=1739387662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476430/header.jpg?t=1739387662",
+    "coop": false
   },
   {
     "appId": 1544570,
@@ -123988,8 +123970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Bruce, the world's most talented indoor gardener, in this 2D pixel-art puzzle game. Through now 30+ fast-paced levels, you will travel to different locations and eras in order to water, light, and tend to plants with the high-tech magic of a watering can and a reflective mirror.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476080/header.jpg?t=1681076053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476080/header.jpg?t=1681076053",
+    "coop": false
   },
   {
     "appId": 1412500,
@@ -124141,8 +124123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "一款电脑、安卓、苹果iOS三端互通的武侠回合制网络游戏。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476330/header.jpg?t=1645688099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476330/header.jpg?t=1645688099",
+    "coop": true
   },
   {
     "appId": 1492930,
@@ -124159,8 +124141,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TheDawn is a third-person shooting game about the journey of Maya, the superpowers who can manipulate time, and Max, the hacker who helps her. Will they be able to save mankind and face a new dawn?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475380/header.jpg?t=1610068224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475380/header.jpg?t=1610068224",
+    "coop": false
   },
   {
     "appId": 1477570,
@@ -124168,8 +124150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gunspell 2 is an RPG Match 3 fighting game with a strong focus on realtime PvP battles. The game features multiple opportunities to collect and combine spells, guns and powers to win in a battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477570/header.jpg?t=1669897056"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477570/header.jpg?t=1669897056",
+    "coop": true
   },
   {
     "appId": 1125650,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322930/a8fd13f018ff849c482f0265e463794a037e60de/header.jpg?t=1793144004",
+    "coop": false
+  },
+  {
+    "appId": 3669330,
+    "name": "My Desktop Sister",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "My Desktop Sister is a computer desktop companion. Experience the love and kindness from My Desktop Sister.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669330/ee49bad592a211d2fa12bfdd7a683316a33a04da/header.jpg?t=1756981973",
+    "coop": false
+  },
+  {
+    "appId": 3788010,
+    "name": "Test Zero",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Test Zero is a roguelite, cyberpunk, shooter-platformer. You will explore this test chamber. Fight other test subjects, gather resources and go on.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788010/20ec8508104891310fe6e9583fa0d8fbf27e937a/header.jpg?t=1753941911",
     "coop": false
   }
 ];
