@@ -81602,15 +81602,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022600/0f3568d6a584264e3259d5db497150f24c99c914/header.jpg?t=1787641242"
   },
   {
-    "appId": 5002740,
-    "name": "Corsair Fleet Tides of Plunder Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "⚓ Start with one ship, plunder the seven seas! Corsair Fleet: Tides of Plunder blends idle progression, crew deck-building and roguelike naval combat in a cozy pixel-art pirate RPG. Send your ships on voyages — your fleet keeps sailing and loot keeps piling up even while you're away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002740/42839dd6a4e1802228bf703a37f5b39bf05dc137/header.jpg?t=1796205923"
-  },
-  {
     "appId": 5057590,
     "name": "Oar'some Adventures Demo",
     "kind": "demo",
@@ -90845,15 +90836,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875980/228e58e42900a6fefa802843bd3591636bb301fe/header.jpg?t=1785629379"
   },
   {
-    "appId": 5002810,
-    "name": "Old Money – Build Your Dynasty Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Old Money is an elegant business &amp; life simulation: start from almost nothing, build business empires, play the markets, amass real estate, found a dynasty and rise all the way into politics. A whole life – your decisions, right down to the legacy you pass on.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002810/1d41ed3975dd1cdcee8c3a273dc06b59fcab39f5/header.jpg?t=1796686078"
-  },
-  {
     "appId": 4911250,
     "name": "(Spell+Fract) * Demo",
     "kind": "demo",
@@ -90987,15 +90969,6 @@ export const verifiedGames: Game[] = [
     "description": "What happened during the filming? Stan doesn't remember. Explore the decaying depths of an abandoned subway station, piece together a fragmented reality, and discover the horrifying truth behind his last film. Some memories are better left unmade.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991600/242f4e3e6e56e3a33c089999d7947dcf6c981c36/header.jpg?t=1793050361"
-  },
-  {
-    "appId": 5002850,
-    "name": "Steel Crawlers Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002850/97985e56a2918334f8e2eaa84bcc9ea9c2ea8dfe/header.jpg?t=1785530107"
   },
   {
     "appId": 5011240,
@@ -118507,8 +118480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A card game with a non-linear storyline and exciting battles! You are going to plunge into the fantasy world of magical creatures and dragons, descend into the depths of the dungeons for valuable resources and build an indestructible Kingdom!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451230/header.jpg?t=1661155362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451230/header.jpg?t=1661155362",
+    "coop": false
   },
   {
     "appId": 1683860,
@@ -121837,8 +121810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Control your samurai by manipulating the timeline. Be diligent with each movement you make. When ready, press play and watch the scene unfold. If you've thought-out your movements carefully, you will be the last samurai standing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451540/header.jpg?t=1620070076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451540/header.jpg?t=1620070076",
+    "coop": false
   },
   {
     "appId": 1535660,
@@ -122521,8 +122494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In each game, two teams need to fight against each other.When one team’s health declines to zero. They will not die, the gunner and the pilot will be detached.At that moment the pilot needs to find the gunner and re-attach and return to battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451840/header.jpg?t=1657024476"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451840/header.jpg?t=1657024476",
+    "coop": true
   },
   {
     "appId": 1518190,
@@ -122890,8 +122863,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Transform your virtual tabletop RPG experience in Game Master Engine’s lush 3D multiplayer RPG simulator. Whether you're a seasoned game master or just starting out, GME makes it easy to explore, create, and run custom games, all while bringing your players together for unforgettable adventures.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451680/header.jpg?t=1769478411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451680/header.jpg?t=1769478411",
+    "coop": true
   },
   {
     "appId": 1524810,
@@ -123808,8 +123781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sunset Drive 1986 is a solo developer game with 80s retro style arcade driving game and an endless highway. You can either have a relaxing experience and enjoy the chill music, or you can upgrade your cars to break speed records while completing missions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451870/header.jpg?t=1630694837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451870/header.jpg?t=1630694837",
+    "coop": false
   },
   {
     "appId": 1508640,
@@ -124672,8 +124645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The 3D Platformer with attitude is out now, but you can play the Trials edition to get a feel for it! Check out the demo and compete in new challenge levels each week! Jump, spin and punch your way across these trials to become #1 in the leaderboards!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451650/header.jpg?t=1636027784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451650/header.jpg?t=1636027784",
+    "coop": false
   },
   {
     "appId": 1314480,
@@ -124744,8 +124717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Prologue to Children of Silentown, a dark adventure game that tells the story of Lucy, a young girl growing up in a village deep into a forest inhabited by monsters. People disappearing is nothing uncommon in the village, but this time, Lucy is old enough to investigate on her own. Or so she thinks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451740/header.jpg?t=1720187928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451740/header.jpg?t=1720187928",
+    "coop": false
   },
   {
     "appId": 1189060,
@@ -124852,8 +124825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Safe Squares is a chess-based puzzle game designed to hone your tactical skills. Each puzzle features enemy pieces on a board; your goal is to spot the unguarded square. Great for novice players and experts alike. Choose your difficulty level and sharpen your game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450000/header.jpg?t=1701435464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450000/header.jpg?t=1701435464",
+    "coop": false
   },
   {
     "appId": 1382020,
@@ -125176,8 +125149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight, explore the stars, trade, and lead your fleet across the galaxySpace Commander: War and Trade is an ultimate single player space-sim featuring spectacular graphics, intuitive combat and deep mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449750/header.jpg?t=1762247093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449750/header.jpg?t=1762247093",
+    "coop": false
   },
   {
     "appId": 1434000,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399800/9d873a5731cf81402e28479dba83ebcf470808cb/header.jpg?t=1791925094",
+    "coop": false
+  },
+  {
+    "appId": 3871630,
+    "name": "Shotgun Science",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play as a test subject for a shotgun focused research company, while the tests keep coming the AI that overviews the testing seems to be getting aggressive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3871630/882ac2a5cc221e31e7274cebe4a2a7f15dbac5d1/header.jpg?t=1767220721",
+    "coop": false
+  },
+  {
+    "appId": 3902610,
+    "name": "OctoCraps",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "OctoCraps — the craps you never asked for! Roll eight-sided dice, place your bets, and try your luck in this fast, unpredictable twist on a casino classic.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902610/ad65a5b6a79ff46416d62c66ffd29bf5c49bd332/header.jpg?t=1755874033",
+    "coop": false
+  },
+  {
+    "appId": 3184250,
+    "name": "Deep Snake",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Non-Euclidean snake where you can go forever deeper and deeper into the void... ...and if you're good enough, into the daily leaderboards",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184250/8c9a2d02882099fc771b2c281ac85b6457312570/header.jpg?t=1755867237",
     "coop": false
   }
 ];
