@@ -72503,15 +72503,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080980/a5d6e690c467f6d4e611266fe1cb7cb501983e69/header.jpg?t=1789151833"
   },
   {
-    "appId": 5032370,
-    "name": "Impact Zero Project Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "SURVIVE. ADAPT. AVOID IMPACT.Impact Zero is a fast-paced 3D obstacle survival game where coordination, timing, and momentum are the difference between winning and losing.Take control of a cube and navigate increasingly challenging environments filled with moving obstacles, lasers, shifting platforms, difficult jumps, and unpredictable...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032370/9fcc0890065c67ac52c5da4736848e97bb6173d2/header.jpg?t=1788989117"
-  },
-  {
     "appId": 5147800,
     "name": "ChessWorlds: Grandmaker Demo",
     "kind": "demo",
@@ -90114,15 +90105,6 @@ export const verifiedGames: Game[] = [
     "description": "Slay bosses and climb the demonic skyscraper in this stress-free incremental RPG. Gather loot, unleash powerful active skills, and upgrade your knight to achieve ultimate power. Can you reach the Penthouse and defeat the Devil?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910480/5861c9c039567ca67677bbda18465e97d1f624f9/header.jpg?t=1785896001"
-  },
-  {
-    "appId": 5032620,
-    "name": "Apocalipsis Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of Apocalipsis Survivor. The first 4 complete worlds with their 12 stages, Survival and Waves modes, 3 characters and 10 weapons with evolutions. Hold off ever denser hordes, until the infected start shooting back.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032620/c6d97d478cf794b58ffd40c00404c02acd36c742/header.jpg?t=1787409605"
   },
   {
     "appId": 5002940,
@@ -119425,8 +119407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Moonshot is a stealth puzzle platformer that puts you in the role of a spy of a fictional country in the 'moon race' era. In competition with the USA and the Soviet Union, you will have to use espionage and sabotage to make sure that your nation will be the first on the moon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492610/header.jpg?t=1728211330"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492610/header.jpg?t=1728211330",
+    "coop": false
   },
   {
     "appId": 1645920,
@@ -119713,8 +119695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shut your teeth is an absurdist mystery visual novel inspired by Thai culture, folklore and traditions. The complex plot full of dark atmosphere, vivid characters and psychological tension will keep you guessing until the very end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492980/header.jpg?t=1664093271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492980/header.jpg?t=1664093271",
+    "coop": false
   },
   {
     "appId": 1644200,
@@ -121999,8 +121981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "When the harshness of the sea meets the cruelties of war, a challenge for perseverance makes itself known. And it is like none other. Welcome to Aircraft Carrier Survival, a strategy set in the merciless reality of World War II, where your prowess as a commander decides the fate of a naval behemoth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493800/header.jpg?t=1729533341"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493800/header.jpg?t=1729533341",
+    "coop": false
   },
   {
     "appId": 1386510,
@@ -122809,8 +122791,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have a problem with joggers. They think they own the whole park. They talk about motivation, or reaching their goals. But in this action-packed throwback to early 80s console games, you'll show them. You'll stop them yourself...in the most effective way you know.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492450/header.jpg?t=1728959787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492450/header.jpg?t=1728959787",
+    "coop": false
   },
   {
     "appId": 1385210,
@@ -122971,8 +122953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《三国志奇侠传》是一款收集养成类的开放式角色扮演游戏,玩家扮演一个身世坎坷的小道士在乱世中寻找失散的妹妹。 在此过程中小道士不断探索世界,经历种种或熟悉或陌生的事件，看到了很多潜藏在历史脉络之下的隐情，他试图通过自己的不同选择推动着历史车轮向不同的方向滚动。 然而经历了红尘中的喜怒哀乐，悲欢离合，会尽了天下英雄，却还是无法憾动天道，迷雾之中仿佛有一只大手在操控着一切，小道士心中惘然。 迷失了自己心中的“道”，成道成魔便在你一念之间！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492860/header.jpg?t=1612334480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492860/header.jpg?t=1612334480",
+    "coop": false
   },
   {
     "appId": 1500380,
@@ -123223,8 +123205,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Doll Explorer Prologue&quot; you can play a free thinking puzzle game where you choose commands such as &quot;move forward&quot; or &quot;attack&quot; to traverse a dungeon!　In search of dungeon treasures, the adventures of apprentice witch Tia and her magical life form Doll begin!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492160/header.jpg?t=1667006453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492160/header.jpg?t=1667006453",
+    "coop": false
   },
   {
     "appId": 1484800,
@@ -123529,8 +123511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Andromeda 2 Zombies is an First Person Shooter video game featuring zombies. The game take place in the far future where spatial exploration of galaxy is possible. A virus has spread and now zombies are rampant. The hero is in the military and try to bring order in the Andromeda galaxy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491910/header.jpg?t=1611378912"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491910/header.jpg?t=1611378912",
+    "coop": false
   },
   {
     "appId": 1472250,
@@ -123619,8 +123601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The first chapter of a hand-drawn 2D point-and-click adventure, Unfolded : Camellia Tales. Follow the journey of Herman, a boy who lived through the most tragic times in the history of Jeju Island, Korea. Explore the beautiful wilderness and experience the coming-of-age story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492000/header.jpg?t=1610333974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492000/header.jpg?t=1610333974",
+    "coop": false
   },
   {
     "appId": 1410830,
@@ -123682,8 +123664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The free prologue to GunBlocks: crash-land on a hostile planet, drop tetrominos to reshape the terrain, shoot your way past not-so-friendly locals and meet H.A.P.P.Y., your over-eager ship AI. Free to play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492720/0a2e5fed849cfa0222c7d8783cccd62f5a973860/header.jpg?t=1795455602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492720/0a2e5fed849cfa0222c7d8783cccd62f5a973860/header.jpg?t=1795455602",
+    "coop": false
   },
   {
     "appId": 1433070,
@@ -123979,8 +123961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "IMUGI is a point and click isometric puzzle game. Players can utilize mechanics such as box pushing, water flooding, and lightning strikes to make it past the trials laid out by the spirits of the mountain. Make it past the trial and ascend from Imugi to Dragon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492930/header.jpg?t=1609968416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492930/header.jpg?t=1609968416",
+    "coop": false
   },
   {
     "appId": 1475380,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A visual novel about living through a sudden and chaotic job loss, and making tough choices about your future. Based on the real-life experiences of foreign teachers living in Japan.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554600/48fa9057b6314ee56bf23584285a7e855d2d91c2/header.jpg?t=1787549296",
+    "coop": false
+  },
+  {
+    "appId": 5302330,
+    "name": "千裤万袜demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302330/a15acfedb803ead130fd90f27b035d881b51a162/header.jpg?t=1792163326",
+    "coop": false
+  },
+  {
+    "appId": 5313450,
+    "name": "Programmable Theft Action VI Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Code the perfect crime — even with Vibe Coding.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313450/7e60b93575ba418cf42fae3c7e450d0f2fd13f47/header.jpg?t=1794313720",
     "coop": false
   }
 ];
