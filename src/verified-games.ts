@@ -58634,15 +58634,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301650/b15eedf445ab0ab07fd78c9c8a70d1d3d738f687/header.jpg?t=1795706393"
   },
   {
-    "appId": 5044650,
-    "name": "8 Hours Till Dawn Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "In 8 Hours till dawn you and up to five friends draw 8 cards each round and decide how to Pre-program your Movements and Actions with those 8 cards. Find weapons, buy items, barricade windows, shoot the undead, manage your ammo, Navigate the woods, search the mall and most of all, survive the night",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044650/638cdfc6c2ecee2e5e8f8c3428c6af05755b13d8/header.jpg?t=1790733850"
-  },
-  {
     "appId": 5210610,
     "name": "Capital Criminal Demo",
     "kind": "demo",
@@ -78164,15 +78155,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682220/b6185edaba04791fbbce5480d71723fa4e34db32/header.jpg?t=1791076358"
   },
   {
-    "appId": 5045240,
-    "name": "Panic Pub Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run a pub with up to 4 friends. Serve drinks, cook food, and upgrade your bar — but keep your customers happy, or they might turn into bears and beat you up. As your pub grows, so does the chaos, with more customers, new cocktails, dishes, and tougher nights!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045240/0a40b3088f21cace46dd44881015194d82f3d525/header.jpg?t=1796351722"
-  },
-  {
     "appId": 5087910,
     "name": "Your Everyday Organ Janitor Demo",
     "kind": "demo",
@@ -83132,15 +83114,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087970/56c15e6d8d3ac51b3d336f5187841d2bff71f408/header.jpg?t=1786988465"
   },
   {
-    "appId": 5043310,
-    "name": "Scared Numbers Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "They have survival instincts. They have anxiety. They are terrified of your cursor. Hunt them down, exploit their herd mentality, and feed them into the shredder. It's mission-critical math in a world where nothing matters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043310/c924c59fabe00b028d762d4195895ab912d0a2ee/header.jpg?t=1786982562"
-  },
-  {
     "appId": 5053600,
     "name": "Campfire Battles Demo",
     "kind": "demo",
@@ -86757,15 +86730,6 @@ export const verifiedGames: Game[] = [
     "description": "Play as a powerful mage shaping an army of mythical creatures in this semi-idle incremental game. Destroy enemies and gather resources by casting spells or simply watch your army at work. Explore, upgrade, craft, and customize your forces to fit your strategy.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5028020/caf0424a612c1769d603d24d7fa94bbb761c21d8/header.jpg?t=1791322278"
-  },
-  {
-    "appId": 5043050,
-    "name": "Short Fuse! Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "SHORT FUSEGather your convoy and hit the road through forests, canyons, mountain passes, sandstorms, and blizzards. Routes are extremely challenging, and the cargo is highly explosive. A true test for your vehicle - and for your friendship.DELIVER THE CARGO INTACTEach run has a goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043050/2f02c1d7f0c4bf164791c3ecd4b6ac5aceec1719/header.jpg?t=1786376022"
   },
   {
     "appId": 4938340,
@@ -93523,8 +93487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rise up and play with up to three friends in this ever-evolving cooperative multiplayer, roguelite shooter. Explore multiple biomes, mini games, find hidden chests, and defeat numerous enemies and bosses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515640/7a7c60d170079552ba817de4b42f87caad63cce9/header.jpg?t=1784832798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515640/7a7c60d170079552ba817de4b42f87caad63cce9/header.jpg?t=1784832798",
+    "coop": true
   },
   {
     "appId": 2497430,
@@ -97105,8 +97069,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up with friends or get online and find blocks to build the highest and prettiest tower before the other team! Beware though, some blocks are... specials!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514880/header.jpg?t=1780646147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514880/header.jpg?t=1780646147",
+    "coop": true
   },
   {
     "appId": 2413310,
@@ -105772,7 +105736,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive and defend your home or don't it really doesn't matter. What matters is sending those things back to where they came from. Use weapon upgrades, friends or whatever to do this just get it done.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/ab6bf80c88ac3aea548112afa8f2eb140cec1474/header.jpg?t=1754750403",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/def0d9e5a8fa26cd059355f496e1cd9f39baf68e/header.jpg?t=1796787516",
     "coop": true
   },
   {
@@ -111847,8 +111811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Roguelike刷宝对战游戏",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1513250/header.jpg?t=1660345624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1513250/header.jpg?t=1660345624",
+    "coop": true
   },
   {
     "appId": 1910130,
@@ -117922,8 +117886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The kingdom of Rotonis is under attack and it's up to you to defend the kingdom. Level up your character and unlock powerful abilities to defeat your foes on the battlefield. Help the locals by completing quests and bring peace back to the kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514100/header.jpg?t=1644191383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514100/header.jpg?t=1644191383",
+    "coop": false
   },
   {
     "appId": 1763230,
@@ -121756,8 +121720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Follow Asha’s journey as she jumps, dances, and attempts to escape from not only her home, but also her mind. Join her in discovering new things about herself and the delightfully colorful world around her. Wander and wonder through Quiet Thoughts, a narrative driven challenging platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514620/header.jpg?t=1625573427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514620/header.jpg?t=1625573427",
+    "coop": false
   },
   {
     "appId": 1217550,
@@ -121936,8 +121900,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "No.L85 is an exploration shooting game in which only one person participates in the whole process and obtains materials to survive in the thin air area.If you can tolerate loneliness, explore.It takes patience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515830/header.jpg?t=1717560413"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515830/header.jpg?t=1717560413",
+    "coop": false
   },
   {
     "appId": 1543970,
@@ -122134,8 +122098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Battle Ball is a goofy online multiplayer game. Play with your team in a 3 v 3 game of loose-rules dodgeball meets twin-stick shooter. Play with your friends or knock them out by teaming up with random players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514660/header.jpg?t=1620603622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1514660/header.jpg?t=1620603622",
+    "coop": true
   },
   {
     "appId": 1441740,
@@ -122629,8 +122593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is an RPG style big escape game. Players can come to the competitive map from the landing module of the space station at any time. They can snatch supplies, ambush survival, gold rush disputes, hunt boss, build their own base, and make dynamic alternation of day and night",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1512530/header.jpg?t=1727751013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1512530/header.jpg?t=1727751013",
+    "coop": true
   },
   {
     "appId": 1511410,
@@ -123088,8 +123052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Warriors of Titus is a first-person MOBA (Mutliplayer Online Battle Arena)for VR. Finally you can be immersed in a MOBA as you battle to reclaim Titus.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1513740/header.jpg?t=1620996007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1513740/header.jpg?t=1620996007",
+    "coop": true
   },
   {
     "appId": 1503440,
@@ -123106,8 +123070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Andromeda is a hybrid between a Space 4X and an MMO. An online universe sandbox with 2 galaxies full of planets to colonize. Build structures like Mines to generate resources to build ships and engage in fleet battles with NPCs and other players, or just sit and chat with the friendly community.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511650/80912330425a11c6c8c8d800590a1672ea527b34/header.jpg?t=1781650401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511650/80912330425a11c6c8c8d800590a1672ea527b34/header.jpg?t=1781650401",
+    "coop": true
   },
   {
     "appId": 1204990,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329030/393bb36a36ba909dcdc9416c37f1a6e94472c7db/header.jpg?t=1791569657",
+    "coop": false
+  },
+  {
+    "appId": 3685060,
+    "name": "SpeedCoins",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Collect all the coins before time runs out! Dodge traps, defeat enemies, and master each world with your skills.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3685060/b7170da881addce7520ad1528c27375e88ef49e0/header.jpg?t=1763430232",
+    "coop": false
+  },
+  {
+    "appId": 3650620,
+    "name": "Barn Quest",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Barn Quest – Merge, restore &amp; wrangle horses (oh and one extremely bossy cat) in this cozy farm adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3650620/62f5af53c0324b9091963bb49240230a70ac4691/header.jpg?t=1755527397",
+    "coop": false
+  },
+  {
+    "appId": 3563260,
+    "name": "Bee careful!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A defiant Bee puzzle where you will have to control different groups of bees by remote control to collect pollen, avoid obstacles and be able to take them to the honeycomb.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3563260/ae04c90d52c74fde456c1f34bd7be6752064bd41/header.jpg?t=1751380360",
+    "coop": false
+  },
+  {
+    "appId": 3783540,
+    "name": "Voden's Job",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Play cards that draw cards, that draw more cards, that earn you DNA to evolve your specimen.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3783540/7feb422d07ac1e0e2cc24ccec55c6150e3f7e342/header.jpg?t=1751354238",
     "coop": false
   }
 ];
