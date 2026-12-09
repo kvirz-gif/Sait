@@ -59201,15 +59201,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083380/8dbdd157113bd268f145cf52e5f2693c70f295f2/header.jpg?t=1792603402"
   },
   {
-    "appId": 5041390,
-    "name": "No Witnesses Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "No Witnesses is a 2-16 player party game. Play online or with your friends. Somebody in this lobby is a Killer. Nobody saw it happen. Killers hide in the crowd, Bystanders scramble to survive and a Detective works the forensics - while buffs and debuffs drag every round into chaos. Trust no one.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041390/b390bb7ccbc348888e6f03ecf9370d49a1694f05/header.jpg?t=1790710161"
-  },
-  {
     "appId": 5222430,
     "name": "Everfall: Rewind Demo",
     "kind": "demo",
@@ -82250,15 +82241,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090510/c99b5bc47d424966e2c42ed057ebdeea82bcf277/header.jpg?t=1787305407"
   },
   {
-    "appId": 5041340,
-    "name": "Long Rescue Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041340/38cb365ee7d36961e657c751c0e42fbc14ebab85/header.jpg?t=1787304382"
-  },
-  {
     "appId": 5121800,
     "name": "Circulo Demo",
     "kind": "demo",
@@ -83049,15 +83031,6 @@ export const verifiedGames: Game[] = [
     "description": "Self Simulated is a fast-paced precision platformer about a robotic copy of yourself, waking up with no memory of a severe accident. Dash, dodge, and double jump through 100+ handcrafted levels, reboot instantly on every fail, and uncover the truth behind your past.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983980/45444541b979583b82c1f98df7a0b42639216448/header.jpg?t=1793376169"
-  },
-  {
-    "appId": 5041490,
-    "name": "Project AsteroidZ Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A fast, retro-inspired arcade space shooter built on classic Asteroids roots. Blast waves of rocks, mines, drones, and alien fleets, chain combos for huge scores, and survive escalating boss fights — with full controller support.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041490/1ca09d39ba91de06102ad4b403ce9406c119add5/header.jpg?t=1787069330"
   },
   {
     "appId": 5058700,
@@ -86568,15 +86541,6 @@ export const verifiedGames: Game[] = [
     "description": "Zombie Cropse is a cozy gothic idle management game where you plant zombie seeds to grow zombies, automate your graveyard, and raid the living. Build your horde, conquer a branching campaign, and ascend to begin again with permanent power.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037880/4a00efc6a2e14820b8fb90ba89e74ec7e7f73fd1/header.jpg?t=1786462963"
-  },
-  {
-    "appId": 5040410,
-    "name": "TEXAS DOMINOES Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play classic All Fives dominoes with a Texas twist. Score in multiples of five, control the Spinner, draw from the Boneyard, or block the game.  Play against friends or solo. Relive your best rounds with game replays, stats, and badges.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040410/1bf9588e14cf8f373c732a6cabc4558d48159ffd/header.jpg?t=1791142083"
   },
   {
     "appId": 2756430,
@@ -104566,8 +104530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A deliciously addictive core of finger-blistering shooting action, surrounded by delectable morsels of galactic exploration, spacecraft customization, and community competitions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510460/header.jpg?t=1792350095"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510460/header.jpg?t=1792350095",
+    "coop": true
   },
   {
     "appId": 2225030,
@@ -105143,7 +105107,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A new lead turns up old doubts about an 'Unsolved Case'. A trap, or a copycat killer? In this co-op puzzle game prequel to the award-winning Cryptic Killer series, put on your detective badges as you collaborate and communicate to crack the codes, solve the riddles, and catch the Cryptic Killer.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084050/header.jpg?t=1782471876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084050/header.jpg?t=1796656580"
   },
   {
     "appId": 2171920,
@@ -115303,8 +115267,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A deceptively simple, post-apocalyptic style card game that you can play both online and offline!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509780/header.jpg?t=1730993727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509780/header.jpg?t=1730993727",
+    "coop": true
   },
   {
     "appId": 1851620,
@@ -118786,8 +118750,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Ann, an art student finds herself trapped in the school when she accidentally broke one of the school's rules. With the help of the school's security guard, help Ann navigate her way out and uncover the secrets of the school before she becomes a permanent resident of the school.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511270/header.jpg?t=1667040658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511270/header.jpg?t=1667040658",
+    "coop": false
   },
   {
     "appId": 1716720,
@@ -120262,8 +120226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Warage is a classic RTS that will take you to a magical fantasy world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508960/header.jpg?t=1623842110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508960/header.jpg?t=1623842110",
+    "coop": true
   },
   {
     "appId": 1642690,
@@ -122674,8 +122638,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you interested in gardening? painting? how about a mix of both? In Grass Cutters Academy you cut grass for money, spend that money on paint powered auto mowers that get faster, stronger and more efficient with each blade of grass cut",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511410/header.jpg?t=1615742665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511410/header.jpg?t=1615742665",
+    "coop": false
   },
   {
     "appId": 1492450,
@@ -122863,8 +122827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Multiplayer experience in modern art gallery and different theme parks with spectacular art in them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511330/header.jpg?t=1616820976"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511330/header.jpg?t=1616820976",
+    "coop": true
   },
   {
     "appId": 1526330,
@@ -122989,8 +122953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you ready to tour the solar system with Sami and Codi? Will you be able to reach the end and bring the ship safely to Earth? Delve into this interplanetary journey in the hands of our protagonists and get the highest score.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509010/header.jpg?t=1638201142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509010/header.jpg?t=1638201142",
+    "coop": false
   },
   {
     "appId": 1140740,
@@ -123196,8 +123160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's date night in the dystopian future. You're going out with Mel, a half-melon person with psychic powers. They seem a little weird, but at least they're cute. Choose where to go, what to do, and what to say in this highly interactive, romance visual novel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509830/header.jpg?t=1611191748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509830/header.jpg?t=1611191748",
+    "coop": false
   },
   {
     "appId": 1451870,
@@ -123286,8 +123250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An eerie horror game set in a weird hotel plagued with bizarre beings and interesting characters. The game utilizes a never-used before environment alongside brand new horror mechanics, one of a kind graphics/art style, and an unnerving story with rich lore to create a unique experience for players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509850/header.jpg?t=1775158147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509850/header.jpg?t=1775158147",
+    "coop": false
   },
   {
     "appId": 1101420,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Echoes of Times is a narrative-driven adventure game about memory, time, and human connection. Explore a fragmented world filled with mysterious NPCs, complete interactive tasks, and unlock multiple story paths and emotional endings shaped by your choices.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823000/7014619694c2ba9f5a84562b30de01f81a5a1ac1/header.jpg?t=1752059189",
+    "coop": false
+  },
+  {
+    "appId": 5111570,
+    "name": "ARCHIVE ZERO Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111570/e9afd6cfbb70ff0092258b31e371f0c66ce4777c/header.jpg?t=1791571264",
+    "coop": false
+  },
+  {
+    "appId": 5237950,
+    "name": "Bloom Inc Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Bloom Inc is a cozy incremental gardening game. Harvest plants, unlock skills and abilities. Explore different maps and grow your own plants in the background.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237950/cdf1e5bceadfae4d72adf809b695e717003d2ba3/header.jpg?t=1791570297",
+    "coop": false
+  },
+  {
+    "appId": 4840710,
+    "name": "Ghostie Town Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Welcome to Ghostie Town, a cozy game about restoring a forgotten town. You’re a small ghost on a big mission: fix fences, water plants, sweep streets, and help ghostie residents settle in as the town comes back to life. A heartwarming, story-rich, repair game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840710/e9dc113a7c1d5638cc8594d21d1cf40ca207366f/header.jpg?t=1791569817",
+    "coop": false
+  },
+  {
+    "appId": 5329030,
+    "name": "Exchange Alley Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329030/393bb36a36ba909dcdc9416c37f1a6e94472c7db/header.jpg?t=1791569657",
     "coop": false
   }
 ];
