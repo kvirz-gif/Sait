@@ -73619,15 +73619,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101590/ab80c8e037a18e7d1f07d7321af49479226c15a6/header.jpg?t=1788569965"
   },
   {
-    "appId": 5063090,
-    "name": "Mithril Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Explore and mine in procedural caves. Master using struts to delve deeper and support the ceiling before it falls. Build automation chains to process ores. Then manipulate lava and trigger Dormancy to crystallise new ore where lava once flowed. Same world. New cave. New dangers. The world remembers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063090/3efed093fc491aad24e460d0bcb16c91bbb8f4e1/header.jpg?t=1796474568"
-  },
-  {
     "appId": 5086050,
     "name": "Go! Super Awesome Monkey! Demo",
     "kind": "demo",
@@ -82484,15 +82475,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510030/c9d818bd41686b0e0176b9986e0bc93d6c195c1d/header.jpg?t=1787184093"
   },
   {
-    "appId": 5060300,
-    "name": "Weed Inc. Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play the complete Green Rush scenario from Weed Inc. Build a cannabis strain from fragments, introduce it to legal markets, and spread it country by country. Turn Consumers into Addicts while managing Side Effects and an escalating Global Response.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060300/6865254e11fb4f67da02fd2274705b7c55140365/header.jpg?t=1787182267"
-  },
-  {
     "appId": 5065900,
     "name": "Train Trek Demo",
     "kind": "demo",
@@ -86307,15 +86289,6 @@ export const verifiedGames: Game[] = [
     "description": "Create a beautiful quilt one patch at a time. Solve handcrafted puzzles inspired by picross, minesweeper, and jigsaw puzzles, and uncover the hidden rules of the world through logic and experimentation.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859600/59ca8ea5a7325a1b7588c8d85768917f2b11a406/header.jpg?t=1786515404"
-  },
-  {
-    "appId": 5061810,
-    "name": "Last Lawn Standing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Choose from garden gnomes with different stat bonuses and defend your shrines against the forces of evil. Spend the day upgrading your towers and weapons and placing flower towers to shape the path of the hordes that arrive at night. How many nights can you survive? Every run is unique.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061810/7edd287f4369b2ef4967dfde8daad7fe4679c8a1/header.jpg?t=1791410765"
   },
   {
     "appId": 5007690,
@@ -109912,8 +109885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Talking Kiteboards is a first-of-its-kind racing game. Set amongst magical rivers and oceans, the kiteboards come to life. Their own unique personalities shine through and their individual skill sets help you to win races. Up to 12 players can compete in a race.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1540680/header.jpg?t=1658218510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1540680/header.jpg?t=1658218510",
+    "coop": true
   },
   {
     "appId": 1723390,
@@ -110218,7 +110191,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A competitive falling-block puzzle game with online PvP, tactical line clearing, boosters, stone blocks, lightning symbols, and fast 1v1 matches.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430500/332f4497a8e4c62dec55c6bb4dfe831a51519815/header.jpg?t=1794921878",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430500/332f4497a8e4c62dec55c6bb4dfe831a51519815/header.jpg?t=1796481270",
     "coop": true
   },
   {
@@ -110263,7 +110236,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Grab your pickaxe, descend into the depths, and become the master of wealth! 45 pickaxes, 270 skills, bosses, the Abyss, the Arena, weather events and blessings. Your mine keeps working even while you're away.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg?t=1796205315",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg?t=1796415950",
     "coop": false
   },
   {
@@ -110435,7 +110408,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Decorate your dream frutiger home in this cozy co-op frutiger aero house decorating game. Pick a home layout, add from a wide range of frutiger-themed decor and hang out with your friends!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558980/361e40f3ffb8bae7f06b95af6fe172243acdf0bb/header.jpg?t=1784182160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558980/361e40f3ffb8bae7f06b95af6fe172243acdf0bb/header.jpg?t=1796719753"
   },
   {
     "appId": 4789930,
@@ -110507,7 +110480,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Steampunk pixel-art precision platformer where you toggle platforms on and off using colored crystals. With only one active at a time, each grants a different movement ability, changing how you move and how the level works, blending high-skill platforming with spatial puzzles.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666190/3e4b4c3d76936415f6896b50b536e5c9e0b3daf5/header.jpg?t=1780599648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666190/3e4b4c3d76936415f6896b50b536e5c9e0b3daf5/header.jpg?t=1796511618"
   },
   {
     "appId": 4799950,
@@ -110516,7 +110489,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Team up with up to 4 players in this anime-inspired Action RPG! Battle monsters, conquer 100 procedurally generated floors, hunt legendary loot, master powerful abilities, summon monster companions, and compete in seasonal leaderboards. Your adventure awaits!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799950/1dbac1febc0a764acb39b39aa08d7c1f5a63ba60/header.jpg?t=1795096354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799950/1dbac1febc0a764acb39b39aa08d7c1f5a63ba60/header.jpg?t=1796797122"
   },
   {
     "appId": 4749730,
@@ -110651,7 +110624,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Gardens of Lutonia is a contemplative druidic sandbox. Terra-farm a world with your harp-staff and your cat, freeze plants mid-growth to compose living patterns, or build your own dungeon-gardens in the Map Editor. No combat. Just vibes. 🌿",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770370/749b449db306c30b4ce3c468c739ddd733879954/header.jpg?t=1795962392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770370/749b449db306c30b4ce3c468c739ddd733879954/header.jpg?t=1796684946"
   },
   {
     "appId": 4745280,
@@ -110831,7 +110804,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Hellsino is a poker roguelike-deckbuilder, where you gamble on your 54-card deck as your Life. Play poker-hands on a grid against gambling demons, break Hell's rules with forbidden Cheat Cards, and decide which parts of yourself you can afford to lose in order to execute your Grand plan.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803770/4be52656d95870f3da7fba3581a6cf51ac901d52/header.jpg?t=1796318836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803770/4be52656d95870f3da7fba3581a6cf51ac901d52/header.jpg?t=1796758045"
   },
   {
     "appId": 4693180,
@@ -115600,8 +115573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A highly punishing 3D precision platformer about a goat bouncing up a beautiful mountain to save its scared baby goat. Can you handle the challenge and endure all obstacles that you will face on your way up the mountain?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541220/header.jpg?t=1641813291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541220/header.jpg?t=1641813291",
+    "coop": false
   },
   {
     "appId": 1835440,
@@ -117301,8 +117274,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Prepare your mind and skills for a challenging and addictive motorbike racing game. Collect every emerald - or the one challenging diamond - in each track and then head for the black hole. Discover the fastest route through 70 epic tracks. AstroBike is the ultimate trial of skill + strategy + speed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539600/header.jpg?t=1642174929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539600/header.jpg?t=1642174929",
+    "coop": false
   },
   {
     "appId": 1733460,
@@ -118363,8 +118336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Winning Love by Daylight is a Visual Novel that puts you directly amongst the action as a High School student who slowly uncovers the secret that several of their classmates are actually magical girl super heroes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539780/header.jpg?t=1726261606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539780/header.jpg?t=1726261606",
+    "coop": false
   },
   {
     "appId": 1507630,
@@ -119812,8 +119785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Destroy the enemy's king with your laser by moving and rotating mirrors and by strategically using the special abilities some pieces possess (Electricity, Portals etc.)! Play Multiplayer or Singleplayer (AI).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1542490/header.jpg?t=1636932281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1542490/header.jpg?t=1636932281",
+    "coop": true
   },
   {
     "appId": 1475400,
@@ -121315,8 +121288,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Kakele Online is a 2D MMORPG! It is a cross platform top-down multiplayer open world nostalgic, modern and classic 2D pixel art real time role playing game. Play on Mobile and PC! Player driven economy with fair monetization! Play for FREE!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541020/e6148b747770b871f96f936de4429a05ec72d55e/header.jpg?t=1776550950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541020/e6148b747770b871f96f936de4429a05ec72d55e/header.jpg?t=1776550950",
+    "coop": true
   },
   {
     "appId": 646240,
@@ -121666,8 +121639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Biphase is a 2D platform jumping game with exploration and puzzles as its core. In the game, the player plays a role who has bipolar disorder, trying to discover and break through the self in the abstract red and black world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541830/1641c93da44249f1333bde008277dcdaf60e10bf/header.jpg?t=1769704724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541830/1641c93da44249f1333bde008277dcdaf60e10bf/header.jpg?t=1769704724",
+    "coop": false
   },
   {
     "appId": 1451840,
@@ -121756,8 +121729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast off through space, dodge asteroids, and beat bosses!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539590/header.jpg?t=1622554066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1539590/header.jpg?t=1622554066",
+    "coop": true
   },
   {
     "appId": 1558970,
@@ -122035,8 +122008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Wyvern is a real-time, top-down 2D, graphical, massively multiplayer RPG. The game has thousands of maps and playable areas, hundreds of skills, spells and monsters, and all the features you would expect from a big fun RPG: Guilds, crafting, level editing, community features and more!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541710/header.jpg?t=1615277022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1541710/header.jpg?t=1615277022",
+    "coop": true
   },
   {
     "appId": 1451680,
@@ -134853,5 +134826,32 @@ export const verifiedGames: Game[] = [
     "description": "A companion app necessary for playing the The Dark Quarter board game from Lucky Duck Games. The Dark Quarter is a cooperative adventure game that tells a rich, adult, dynamic story, mixing an app with physical components.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734520/e96bd2701e39ca42d25ab0479e7c0a80ba6b558f/header.jpg?t=1772626718",
     "coop": true
+  },
+  {
+    "appId": 5300150,
+    "name": "Delverun Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300150/0a6e5f105656f18c6238c4f0782bde3c53dd04b1/header.jpg?t=1791499639",
+    "coop": false
+  },
+  {
+    "appId": 5330110,
+    "name": "Zaehbet, Draad Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330110/7e1b12abae2466c0ca5b97e3f1ab70ec9a3932f8/header.jpg?t=1792954209",
+    "coop": false
+  },
+  {
+    "appId": 5337820,
+    "name": "Tiny Airline Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337820/873ffb73741458b62b42f33dbc21ee17cd2090c6/header.jpg?t=1791498620",
+    "coop": false
   }
 ];
