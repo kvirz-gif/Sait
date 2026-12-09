@@ -68354,15 +68354,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5141970/629f1763d99c0f8724e892e7e8e7f8455ddd99be/header.jpg?t=1791967618"
   },
   {
-    "appId": 5078930,
-    "name": "Space Squadron Command Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A Demo of the tactical, dice-based space combat game inspired by tabletop wargames: Space Squadron Command. Plot your maneuvers, activate your squadrons, and fight using an array of ship-to-ship weapons as you build a persistent roster of ships and pilots across a galaxy-spanning campaign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078930/4480a54b4d586adb2680b28dc6e904c07cf9e0da/header.jpg?t=1795982244"
-  },
-  {
     "appId": 5203280,
     "name": "NEKOHERO Demo",
     "kind": "demo",
@@ -82491,15 +82482,6 @@ export const verifiedGames: Game[] = [
     "description": "Run a cyberpunk grocery store and pawn shop in a neon-soaked city. Buy, sell, negotiate deals, investigate mysterious items, and piece together customer stories through the items they bring, the secrets they hide, and the risks you choose to take.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836940/6de7fd2e531a6a0e7de7c7f4b592d49f6f9f60f2/header.jpg?t=1793899864"
-  },
-  {
-    "appId": 5077330,
-    "name": "電工らぶ -ゼロから始める電気工事士- Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "第二種電気工事士試験の学習ビジュアルノベル『電工らぶ』の無料体験版です。事故で命を落とした主人公が、資格取得を志す高校生としてやり直す物語のプロローグから、5人のヒロインとの出会いまでを収録。読み進めるだけで電気の基礎が身につく構成を、約1時間でお試しいただけます。製品版では5人それぞれのルート、公式過去問1000問と選択肢別解説、CBT模擬試験、暗記カード428枚をお楽しみいただけます。セーブデータの引き継ぎはございません。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077330/a252f2ff8b2aca3b638927b5c5550c9ff3e06ad8/header.jpg?t=1787126947"
   },
   {
     "appId": 5073220,
@@ -111523,8 +111505,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "From the makers of the award-winning Star Realms Deckbuilding Game ®, Hero Realms combines the fun of deckbuilding games with the interactivity of trading card game-style combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569700/header.jpg?t=1721256037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569700/header.jpg?t=1721256037",
+    "coop": true
   },
   {
     "appId": 1988810,
@@ -115880,7 +115862,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A co-op tactical RPG set on the eve of the year 1000. Lead a free company of mercenaries across a doom-haunted medieval world. Take the contracts, win the fights, and decide what your company becomes before the millennium turns.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189490/b5014dd1767131bf5c059e5b8d865ea6e4bc3e2d/header.jpg?t=1795529449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189490/4636435c88d33b0185bf20cc4b698a9a6d991088/header.jpg?t=1796569570"
   },
   {
     "appId": 5338690,
@@ -115889,7 +115871,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo of Chicks vs Ducks, a parkour party game for 2–10 players. Hunt in Runner Hunt, race in Checkpoint Madness, push rivals into the lava in Battle Royale and steal eggs in Egg Heist. Play with friends, or alone with bots.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338690/e7316904f22a8a5ca8bad91e13e1904ed13c6cac/header.jpg?t=1796303980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338690/e7316904f22a8a5ca8bad91e13e1904ed13c6cac/header.jpg?t=1796489186"
   },
   {
     "appId": 5077740,
@@ -115898,7 +115880,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Waronomy is a turn-based fantasy strategy conquest wargame set in a medieval magic world, where strategy is everything: raise armies, empower heroes, forge elite stacks, and annihilate rival warlords until every castle on the map is yours.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077740/12c62b72ab52d481866a30e61d310df8dc9f8a20/header.jpg?t=1792771325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077740/12c62b72ab52d481866a30e61d310df8dc9f8a20/header.jpg?t=1796679089"
   },
   {
     "appId": 5167810,
@@ -115943,7 +115925,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "SUPERPANEL is a hardcore tactical shooter with high lethality for solo players or groups of friends. Customize your gear and squads, take on dangerous missions through urban labyrinths, and fight your way to the heart of Megaslavia. Enemies are both humans and monsters.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3876140/54930780c98f3313bb4b10e03e11e3cb1c9f059e/header.jpg?t=1796128921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3876140/54930780c98f3313bb4b10e03e11e3cb1c9f059e/header.jpg?t=1796833670"
   },
   {
     "appId": 5247270,
@@ -116293,8 +116275,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "High definition furry anime characters in a non-stop action shooter with team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569720/header.jpg?t=1638279076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569720/header.jpg?t=1638279076",
+    "coop": true
   },
   {
     "appId": 1686520,
@@ -117616,8 +117598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Clan of death is a multiplayer traitor game, designed for having a lot of fun with your friends. A group of vikings has to complete some quests in a undead infested fjord. One of the vikings is a shape shifted cultist that rules over the undead and wants to sabotage the vikings quest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570420/header.jpg?t=1679963607"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570420/header.jpg?t=1679963607",
+    "coop": true
   },
   {
     "appId": 1740120,
@@ -119065,8 +119047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this cyberpunk 2D point-and-click adventure game, play as Grey, an amateur detective. Unravel the mystery by searching for clues, solving puzzles, talking to the mask-wearing residents of New Corium, and, if you have time, maybe go on a date!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570960/header.jpg?t=1747087004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570960/header.jpg?t=1747087004",
+    "coop": false
   },
   {
     "appId": 1492980,
@@ -119263,8 +119245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is *NEW* SCUFFED EPIC VISUAL NOVEL, which is a story set in the world of *NEW* SCUFFED EPIC BHOP SIMULATOR (#4 Best Selling free game of Steam November 2020), play as a character of your choice, as you run into some new, and familiar faces along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568650/header.jpg?t=1648736185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568650/header.jpg?t=1648736185",
+    "coop": false
   },
   {
     "appId": 958670,
@@ -120253,8 +120235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A multiplayer medieval sandbox open world game with original music by real people.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568730/header.jpg?t=1658758152"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568730/header.jpg?t=1658758152",
+    "coop": true
   },
   {
     "appId": 1595350,
@@ -120442,8 +120424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Royal Revolt 2 is an asynchronous PvP Reverse Tower Defense game full of medieval magic and action-laden battles.Can you set up your defenses so other Kings and Queens can't crash your castle gates? We're throwing down the gauntlet. Will you pick it up?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571190/header.jpg?t=1794958425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571190/header.jpg?t=1794958425",
+    "coop": true
   },
   {
     "appId": 1622690,
@@ -120613,8 +120595,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Eos is a first-person, 3D puzzle game in which you take control of a little girl who ventures into a tower. Confronted with a voice who seems to know an awful lot about her, he puts forth a series of trials to teach her about the past she never knew.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571180/header.jpg?t=1670243586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571180/header.jpg?t=1670243586",
+    "coop": false
   },
   {
     "appId": 1586970,
@@ -120793,8 +120775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Frauki's Adventure is a challenging melee-combat platformer set in a large, interconnected world. Dodge, slash, stomp, and outplay a variety of intelligent and deadly Alien Robots. Discover shortcuts and find hidden upgrades. Challenging sword-fights and a sprawling, bizarre world await!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570850/header.jpg?t=1751148922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570850/header.jpg?t=1751148922",
+    "coop": false
   },
   {
     "appId": 1605960,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364270/b5e9838f1111033f5d36868f90c9e23b8b349feb/header.jpg?t=1791475548",
+    "coop": false
+  },
+  {
+    "appId": 3711060,
+    "name": "Tails of the North",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Explore northern lands and it's inhabitants as a young cat. Begin unraveling the mystery of a spirit's disappearance.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3711060/9738299bfbd539ebbb315338177c36fa63908348/header.jpg?t=1748257553",
+    "coop": false
+  },
+  {
+    "appId": 3703510,
+    "name": "FickleFlame",
+    "kind": "free",
+    "genre": "Action",
+    "description": "We invite you to experience our immersive, story-driven Platformer about a candle trying to save it's candle world. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703510/041fc6313ce0b335574880aaa6338be64d2ea99c/header.jpg?t=1748164270",
     "coop": false
   }
 ];
