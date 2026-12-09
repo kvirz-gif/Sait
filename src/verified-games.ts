@@ -2322,7 +2322,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Disney Speedstorm! Drift into the ultimate hero-based combat racing game, set on high-speed circuits inspired by Disney and Pixar worlds. Master each character’s unique skills and claim victory in this thrilling arcade racing experience from the creators of the Asphalt series!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1537830/header.jpg?t=1792585222",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1537830/header.jpg?t=1796759570",
     "coop": true
   },
   {
@@ -77480,15 +77480,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165960/e3445e9cfb503acbf8b9779fae5965629517d613/header.jpg?t=1792855610"
   },
   {
-    "appId": 5058210,
-    "name": "New Trivia Unlocked! Demo ",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A multiplayer trivia party game with Steam Workshop support! Featuring hundreds of quirky, mind-bending, and bizarre questions—from everyday facts to counterintuitive trivia and pure luck challenges. Play online with your friends to find out who the true &quot;know-it-all&quot; is!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5058210/dfbad6aea870f52ba2a437f5f11150aa2266a29f/header.jpg?t=1791883053"
-  },
-  {
     "appId": 4888070,
     "name": "Frontactics: Demo",
     "kind": "demo",
@@ -86237,15 +86228,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013970/360cd9ca967f759bb4332398b939b12325ff95e3/header.jpg?t=1786512190"
   },
   {
-    "appId": 5058770,
-    "name": "海边的忘川亭 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Lethe Bar by the sea is a pixel-art afterlife sitcom. Play as AQi, a new Meng Po. Listen to ghost stories and brew custom soup using bizarre ingredients. Serve the perfect bowl to grant satisfaction or instant amnesia, sending souls on their way to reincarnation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5058770/e95fc85b4f62165c91f43dde04305d88a169baa1/header.jpg?t=1786511200"
-  },
-  {
     "appId": 5063540,
     "name": "Toll: The Ferryman's Ledger Demo",
     "kind": "demo",
@@ -86334,15 +86316,6 @@ export const verifiedGames: Game[] = [
     "description": "Choose from garden gnomes with different stat bonuses and defend your shrines against the forces of evil. Spend the day upgrading your towers and weapons and placing flower towers to shape the path of the hordes that arrive at night. How many nights can you survive? Every run is unique.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061810/7edd287f4369b2ef4967dfde8daad7fe4679c8a1/header.jpg?t=1791410765"
-  },
-  {
-    "appId": 5059460,
-    "name": "Pirate Twist Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A top-down naval roguelite where you aim by steering. Your cannons are on the sides of the ship, so you turn to fire. Build your ship gun by gun, sink enemy fleets, and beat a boss captain at the end of each of three seas.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059460/d284644d24221e4dd1735caa2ed9a5e55a69789a/header.jpg?t=1796548733"
   },
   {
     "appId": 5007690,
@@ -96304,8 +96277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rushmore is a third-person, hero-focused, shooter/hack-n-slash hybrid. You play as the four Presidents of Mount Rushmore sucked into the future to face off against alien hordes with weapons and abilities inspired by American history.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534950/header.jpg?t=1686326901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534950/header.jpg?t=1686326901",
+    "coop": false
   },
   {
     "appId": 1575680,
@@ -111172,8 +111145,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A collection of chat-interactive games and toys that you can use to engage with your audience. Includes &quot;Plinker&quot; a multi-player skill game that turns messages in your chat to tokens that 'plink' and bounce down a peg board. Land a plinky in the bucket to score a point!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535420/header.jpg?t=1656639496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535420/header.jpg?t=1656639496",
+    "coop": false
   },
   {
     "appId": 1744270,
@@ -113782,8 +113755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nadir is a roguelike deck-builder with a twist: the cost to play a card is an enemy reaction you can predict. Craft your own cards to slay powerful demons. Gather resources, expand your city, grow in power and conquer the underworld.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535210/header.jpg?t=1668683329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535210/header.jpg?t=1668683329",
+    "coop": false
   },
   {
     "appId": 1726020,
@@ -114592,8 +114565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Equinoxe is a contemplative &amp; narrative game with puzzle phases taking place in two mirrored worlds. Discover a quest for self-acceptance and restore the fragile balance of your world by using its main source of energy: water.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536520/header.jpg?t=1701074564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536520/header.jpg?t=1701074564",
+    "coop": false
   },
   {
     "appId": 1849510,
@@ -115240,8 +115213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "UAL is a FPS game. You can engage in either 1V1, play with or against a friend, or 2V2 duel. UAL relies on e-sport mechanics with Best of 5 Set system (1 Set is a best of 3 games) and mini game for each round.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538670/header.jpg?t=1642816018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538670/header.jpg?t=1642816018",
+    "coop": true
   },
   {
     "appId": 1815340,
@@ -121000,8 +120973,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Visit Berlin 1927 and explore the VR-reconstruction of the famous theatre. Three storytellers, Walter, Fritzi and Otto, invite you to share their anticipation of the opening night – behind the scenes and on stage. Our digital theatre opens new perspectives; cultural heritage comes alive virtually.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535360/header.jpg?t=1620120462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535360/header.jpg?t=1620120462",
+    "coop": false
   },
   {
     "appId": 1591200,
@@ -121027,8 +121000,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a game about running a potion shop and saving time! Alekki has been accused of creating a potion that caused areas of time to merge together. Help her uncover the truth by defeating powerful Echoes of time in different Time-Warped areas.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535660/header.jpg?t=1791292765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535660/header.jpg?t=1791292765",
+    "coop": false
   },
   {
     "appId": 1591360,
@@ -121846,8 +121819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "41 Hours is a first-person shooter dramatic game that follows the narrative of Ethan, a workaholic scientist in search of his long-lost wife. This is a one-hour prologue of the incredible, action-packed journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536830/header.jpg?t=1649862749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536830/header.jpg?t=1649862749",
+    "coop": false
   },
   {
     "appId": 1547070,
@@ -134853,5 +134826,32 @@ export const verifiedGames: Game[] = [
     "description": "一款位于屏幕一角的休闲闲置挖掘游戏。 当你最好的朋友挖掘物品、收集宝藏并解锁新的生物群系和服装时，尽情工作（或摸鱼）吧。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4805010/87b426341cb175b722cb64397126fb17ed70d6fb/header.jpg?t=1791509833",
     "coop": false
+  },
+  {
+    "appId": 3739370,
+    "name": "They Came for More Pasta",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;When aliens order pasta, only one guy can deliver justice!&quot; You're a food delivery guy in this short, comical graphic adventure, determined to stop the monopoly on Italian cousine imposed by an alien invasion.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3739370/30b3c66123a0e846d1a0b0562f8f5b941c8971a7/header.jpg?t=1773259349",
+    "coop": false
+  },
+  {
+    "appId": 3772540,
+    "name": "Nocturnal",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Explore a dark labyrinth in this top-down survival horror. Solve puzzles, evade traps, manage scarce resources, and uncover the gruesome story of a cannibalistic killer. Stealth and strategy are key to surviving this tense, atmospheric experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3772540/df57da5c4c7ab75dc1ab862acf1b0ba5e9caf246/header.jpg?t=1750066862",
+    "coop": false
+  },
+  {
+    "appId": 3734520,
+    "name": "The Dark Quarter",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A companion app necessary for playing the The Dark Quarter board game from Lucky Duck Games. The Dark Quarter is a cooperative adventure game that tells a rich, adult, dynamic story, mixing an app with physical components.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734520/e96bd2701e39ca42d25ab0479e7c0a80ba6b558f/header.jpg?t=1772626718",
+    "coop": true
   }
 ];
