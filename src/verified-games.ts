@@ -69362,15 +69362,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145030/abe087a57f3789469325ef3eebabe17f2218f25e/header.jpg?t=1789263556"
   },
   {
-    "appId": 5047040,
-    "name": "Strike Wings Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A free demo of Strike Wings, inspired by the space shooters of the DOS era. Choose from seven ships, fly 17 battles and begin a voiced story campaign. Learn the ropes in Flight School, take on a 1v1 duel or team up in local split-screen co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047040/3823b9c9f210d835d39fac8af5a164852e9c5ec4/header.jpg?t=1793631517"
-  },
-  {
     "appId": 5184840,
     "name": "Dao Without End Demo",
     "kind": "demo",
@@ -72782,15 +72773,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180340/c98339f5227b211544bd6a7cb7c29e8ac94e81b6/header.jpg?t=1791864445"
   },
   {
-    "appId": 5048130,
-    "name": "Shuttle Hearts - Academy Smash (Demo)",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5048130/86c0ef977ebf4fc420b9ba7464437e92678815da/header.jpg?t=1788919278"
-  },
-  {
     "appId": 5189360,
     "name": "水迎え星 Where Stella Meets Water Demo",
     "kind": "demo",
@@ -73203,15 +73185,6 @@ export const verifiedGames: Game[] = [
     "description": "A bullet hell where the enemy is silence and your weapon is the jam you write. The music rests muted the music and left the notes to turn wild; capture their energy and apply it to your beat. Then use it to attack the silence and bring back the beat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193710/12d99505d821def6d657496005d723d8eda88834/header.jpg?t=1792169231"
-  },
-  {
-    "appId": 5049050,
-    "name": "Castle Crew Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In a vast magical castle, everything has ended up out of place! Sort books, scrolls, runes, and potions, find where each item belongs, and watch as room after room transforms from total chaos into a satisfyingly organized space - on your own or with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049050/8739a19e358dd0ea3906e26411d702111d0c1a59/header.jpg?t=1792421540"
   },
   {
     "appId": 5114360,
@@ -78306,15 +78279,6 @@ export const verifiedGames: Game[] = [
     "description": "Harness the power of magical discs to overcome obstacles, solve puzzles, and achieve greatness in this top-down Disc Golf adventure. Master your timing, level up your skills, and play through two unique courses as you help Cary, a talking bag, on the start of his quest to save Paradisc Island!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128670/4ef8cc08261846794bb9d4500cf51a06c6d4a24c/header.jpg?t=1787932728"
-  },
-  {
-    "appId": 5049060,
-    "name": "Make Her Real Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Finn brings Mor a body pillow to keep him company in prison... okay, the girl on it talks, but would you tell her to stop if you were him? This is the free demo of Make Her Real, the 13th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049060/d87d45439fdbb37bee978da1bd267ac2d95b26c4/header.jpg?t=1796290971"
   },
   {
     "appId": 5093230,
@@ -106223,7 +106187,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388960/f8a196d577668b709a3320706b6827a949e52614/header.jpg?t=1796048183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388960/5ee7fe8e9ffa436d99a0d19080a8f83a09e50846/header.jpg?t=1796623671"
   },
   {
     "appId": 5241850,
@@ -120055,8 +120019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Védelem: The Golden Horde is a medieval Real Time Strategy and Survival game set in the 13th century. Build, expand and defend your lands against the deadliest Mongolian invasion ever witnessed. They will seek to destroy your walls and salt your earth. Will you survive the Golden Horde?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517150/header.jpg?t=1625515495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517150/header.jpg?t=1625515495",
+    "coop": false
   },
   {
     "appId": 1657170,
@@ -120721,8 +120685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relive the Capcom classics! Get 1943 -The Battle of Midway- and game logo wallpapers free with your download!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515950/header.jpg?t=1739493755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515950/header.jpg?t=1739493755",
+    "coop": true
   },
   {
     "appId": 1584040,
@@ -121855,8 +121819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Evil Mansion is a first-person 3D Werewolf game with real-time voice chat. The game has a variety of occupations (such as security, doctors, detectives).and the vote system is not for vote out player, but for mark the position of the player with the most votes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518190/header.jpg?t=1627026382"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518190/header.jpg?t=1627026382",
+    "coop": true
   },
   {
     "appId": 1563710,
@@ -122404,8 +122368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Waking up in the midst of a stormy night, a tabby cat named Biscuit finds his mom nowhere in sight. Search for her through the eyes of Biscuit, while discovering his past as a research subject in a heartfelt story full of horror and adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1520110/header.jpg?t=1616648467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1520110/header.jpg?t=1616648467",
+    "coop": false
   },
   {
     "appId": 1528860,
@@ -122629,8 +122593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are tasked with helping a colony ship full of space-faring cats deal with a mysterious disease outbreak! Will you act fast and stop the spread of this disease or will it spread unchecked and ravage your Cat Colony.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1516760/header.jpg?t=1615992910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1516760/header.jpg?t=1615992910",
+    "coop": false
   },
   {
     "appId": 661130,
@@ -122719,8 +122683,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Freelancer Life Simulator: Prologue - a free game that contains events before Freelancer Life Simulator. In this story, you play as the uncle of the protagonist. You will find out why uncle left the city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518090/header.jpg?t=1612467082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518090/header.jpg?t=1612467082",
+    "coop": false
   },
   {
     "appId": 1454100,
@@ -122809,8 +122773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "The Mars Mission offers real companies and work processes for career orientation! Explore different professions and work processes and find your dream job! You can currently choose between 10 professions and simulate their work processes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517390/header.jpg?t=1742895222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517390/header.jpg?t=1742895222",
+    "coop": false
   },
   {
     "appId": 1515990,
@@ -122818,8 +122782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a legendary quest from the 80s, invented by the Oliver Twins, about a yolkfolk living in trees. The main character, Dizzy, constantly rescues relatives who get into trouble. And now he found himself on a strange island after his family was kidnapped by the Hunter...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515990/header.jpg?t=1793687798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515990/header.jpg?t=1793687798",
+    "coop": false
   },
   {
     "appId": 1448330,
@@ -122935,8 +122899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Miska's Cave is a unique action-centric side scroller with strategic components and animated with pixel art. If you love completing challenging games that require varying strategies, this game is for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517830/header.jpg?t=1666984319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517830/header.jpg?t=1666984319",
+    "coop": false
   },
   {
     "appId": 1421410,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Play cards that draw cards, that draw more cards, that earn you DNA to evolve your specimen.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3783540/7feb422d07ac1e0e2cc24ccec55c6150e3f7e342/header.jpg?t=1751354238",
+    "coop": false
+  },
+  {
+    "appId": 5244920,
+    "name": "Tide and Crown Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244920/1a80ceeddfc87ad63e6ff7ec56bf14d7c02c7585/header.jpg?t=1791558405",
+    "coop": false
+  },
+  {
+    "appId": 5314480,
+    "name": "IdleOS Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314480/94ff6961b0e2efc580e9e6bb4b82839541bbfeef/header.jpg?t=1791556461",
+    "coop": false
+  },
+  {
+    "appId": 5331010,
+    "name": "Today I... Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Try balancing your life, work, gender dysphoria, relationships, and a growingly time-consuming activist involvement in a queer association..",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331010/c5ec86f4c3ed0bfdd25f554b51e66a5b3fce1546/header.jpg?t=1793005546",
+    "coop": false
+  },
+  {
+    "appId": 5377820,
+    "name": "Lead Foot Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377820/154d845767e1038373b75ab516b96b9df0947047/header.jpg?t=1796418054",
     "coop": false
   }
 ];
