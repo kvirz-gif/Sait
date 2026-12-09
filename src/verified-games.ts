@@ -59939,15 +59939,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274140/cc8aa4a8b2811a162f230acd58b3c07259cd3e22/header.jpg?t=1790357131"
   },
   {
-    "appId": 5063560,
-    "name": "Skyblocker Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Stack your tower as high and as fast as you can in Skyblocker, an infinitely fun and replayable physics-based 3D puzzle game. Battle the elements (and gravity) as you build up to 50 stories high in the first of Skyblocker's six beautifu level!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063560/972c0152747f08da1f6d45d90fe4832080b424b9/header.jpg?t=1790356303"
-  },
-  {
     "appId": 5089750,
     "name": "Fables of the Kingdom Remastered Demo",
     "kind": "demo",
@@ -73790,15 +73781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192040/7e890ca66519580ca756a711c554d05b99659fe1/header.jpg?t=1788539334"
   },
   {
-    "appId": 5064570,
-    "name": "Snot Pop! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the free demo of Snot Pop! Trap, pop, and splat your way through the upper levels of the slime-choked sewers in this '90s-style vertical pixel platformer. Master your snot bubbles, outmanoeuvre the first wave of vile Mouldlings, chain your clears, and prepare for the full rescue mission!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064570/1ce57c559c01ccb6b9f0a761e1f6915308daa335/header.jpg?t=1793705550"
-  },
-  {
     "appId": 5119850,
     "name": "The Plunge Of Sludge Demo",
     "kind": "demo",
@@ -85679,15 +85661,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075900/45a6fb35d1ee58df265501c957f35d98686974f0/header.jpg?t=1795376991"
   },
   {
-    "appId": 5064000,
-    "name": "Twenty One Points Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Twenty One Point Demo is a blackjack roguelike: spend Mana on Awaken and Artifact skills to reshape hands, deck order, and fights. Play Standard Mode and Roguelike with shop, Forge, events, and Boss. Demo: Xuanfeng Ke on Easy only—wishlist the full game for all classes and harder modes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064000/92ad2bdd2d84ba6582cc1c23459523952d6be3d1/header.jpg?t=1786820567"
-  },
-  {
     "appId": 5082860,
     "name": "Insurance Worker Game Demo",
     "kind": "demo",
@@ -85866,15 +85839,6 @@ export const verifiedGames: Game[] = [
     "description": "Dig deep, collect buried treasures, return to the surface, trade with charming friends, unlock upgrades, and keep going deeper as you search for a way home in this cozy digging adventure as Little Bean Glandoid!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872480/4e5200bd04632afa1e105d3ea5cc37af24623226/header.jpg?t=1786695742"
-  },
-  {
-    "appId": 5064700,
-    "name": "Query Noir Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A noir detective game where every clue is hidden in data. Play a night-shift technician who cracks murder cases by asking the city's databases the right questions. No typing, no syntax: build every query from readable blocks, and watch the real SQL write itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064700/e8a6c1587e608b585a095a1c07fb9b62df89ce82/header.jpg?t=1786688024"
   },
   {
     "appId": 5003230,
@@ -105799,8 +105763,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Real-time tank RPG+SLG game. It recreates the classic tanks of World War II and restores the shocking war scenes with fantasy World War II plots. Command your futuristic tanks across history and rekindle your war spirit with the will of iron and blood.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543270/header.jpg?t=1665988053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543270/header.jpg?t=1665988053",
+    "coop": true
   },
   {
     "appId": 1918930,
@@ -111623,7 +111587,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Qwilight is the most feature‑rich free BMS/BMSON player, offering diverse game modes, broad hardware support, rich online features, and easy accessibility. Community‑driven challenges and profile titles expand through the official Discord.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910130/82026fb9c9f6edc36dd5f09ed84106206f174df5/header.jpg?t=1796361337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910130/82026fb9c9f6edc36dd5f09ed84106206f174df5/header.jpg?t=1796569923"
   },
   {
     "appId": 1991570,
@@ -115744,8 +115708,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play with friends against endless waves of man eater sharks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546930/header.jpg?t=1729776588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546930/header.jpg?t=1729776588",
+    "coop": true
   },
   {
     "appId": 1740100,
@@ -118120,8 +118084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Last Friend: Prodog is a paws on experience of the first act! So join Alpha and T. Juan on a dynamic adventure that has you battling hordes of baddies and bosses on their mission to save all the Doggos!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543790/header.jpg?t=1633543891"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543790/header.jpg?t=1633543891",
+    "coop": false
   },
   {
     "appId": 949450,
@@ -119452,8 +119416,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Snowpainters is an arcade racing game where you play as speedy color-changing penguins. Play alone or with friends, change between colors, race on colorful paint trails, and bring color to a snowy environment!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545710/header.jpg?t=1709308057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545710/header.jpg?t=1709308057",
+    "coop": true
   },
   {
     "appId": 1678090,
@@ -120307,8 +120271,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Racing against time, a guy wanders around a graveyard on the middle of nowhere, searching for something that may break a deadly curse. Among murders and secrets, only darkness is certain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546950/header.jpg?t=1622511962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546950/header.jpg?t=1622511962",
+    "coop": false
   },
   {
     "appId": 1629320,
@@ -121396,8 +121360,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pixel Art Coloring Book easily removes your stress! A huge range of colorful pixel art images in this coloring book is for ALL AGES! Relax while coloring awesome pixel art coloring pages. Start color by number today &amp; feel better. It’s simple. It’s good. It’s fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545820/header.jpg?t=1727343764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545820/header.jpg?t=1727343764",
+    "coop": false
   },
   {
     "appId": 1259240,
@@ -121423,8 +121387,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An all new way to create and play tabletop games in beautiful animated 3D maps!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543590/header.jpg?t=1783264005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543590/header.jpg?t=1783264005",
+    "coop": true
   },
   {
     "appId": 1555950,
@@ -121711,8 +121675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A 2D narrative-focused strategic RPG with visual novel elements. You play as Willow Wisp, a campfire spirit who guides a group of amateur adventurers in harnessing the warm magic of self love to fend off the Frost that surrounds them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543970/header.jpg?t=1616742053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543970/header.jpg?t=1616742053",
+    "coop": false
   },
   {
     "appId": 1352540,
@@ -122143,8 +122107,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "GATE is a text-based furry homo romance game developed by NVL maker, in which the player will play the role of the protagonist to &quot;break the system&quot; as an opportunity to establish a relationship with the furries and find a way to achieve peace between races.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543330/header.jpg?t=1614759337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1543330/header.jpg?t=1614759337",
+    "coop": false
   },
   {
     "appId": 1522660,
@@ -122260,8 +122224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Druid apprentice Jase isn’t quite ready for his final exams tomorrow, so he does what any self-respecting student would do: break into the dean’s office for something to give him a little boost. An adventure game with sarcastic British humor and classic, hand-drawn art.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544570/header.jpg?t=1729328190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544570/header.jpg?t=1729328190",
+    "coop": false
   },
   {
     "appId": 1426530,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337820/873ffb73741458b62b42f33dbc21ee17cd2090c6/header.jpg?t=1791498620",
+    "coop": false
+  },
+  {
+    "appId": 3422310,
+    "name": "Eternal Circus: Dancing with Missiles",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Become a nimble mech and defeat bosses while dodging a barrage of missiles in this top-down 3D dodge'm-up inspired by mecha anime and Itano Circus!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422310/031856ae3a448824e0ff7d0e10bd795cdcda3a29/header.jpg?t=1749573297",
+    "coop": false
+  },
+  {
+    "appId": 3674920,
+    "name": "Markus's Miasma",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore a fog-choked, twisted version of UCSC in this 2D puzzle horror game, where cryptic clues and buried memories reveal the disturbing truth behind one man's obsession...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3674920/90022007ad394ac23f1c51e931e3fdc00776c746/header.jpg?t=1749531299",
+    "coop": false
+  },
+  {
+    "appId": 3475180,
+    "name": "PolyCore",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Certainly not another rage platformer.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3475180/73cdc3083eaefc05f0e06c00a0511ba5eef3f64e/header.jpg?t=1755139117",
+    "coop": false
+  },
+  {
+    "appId": 3678160,
+    "name": "Dual Shadows",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The city of Pulsanh is left in the dark after its power source escapes. Navigate the city, confront the Absent, and stop the beasts from causing more chaos.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678160/c2576f094c0d7c3594e3f82e8cefed949718a82d/header.jpg?t=1752011486",
     "coop": false
   }
 ];
