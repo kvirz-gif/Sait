@@ -7366,8 +7366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A turn-based board game: beavers versus moles. Create or join an online lobby, play on the same PC, or face off against the AI. An easy-to-learn strategy game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017520/cd58cf37f2b2ff86f486d97b43eb4b31831536ac/header.jpg?t=1793364722"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017520/cd58cf37f2b2ff86f486d97b43eb4b31831536ac/header.jpg?t=1793364722",
+    "coop": true
   },
   {
     "appId": 2415710,
@@ -81710,15 +81710,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919690/79c512a15f823211fe4181af13a5dd4c26dccd9d/header.jpg?t=1791030482"
   },
   {
-    "appId": 5036180,
-    "name": "FURKUP Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036180/cf4172d2029374c69441392fc2091a27c8060344/header.jpg?t=1787579834"
-  },
-  {
     "appId": 5072650,
     "name": "Fab.exe Demo",
     "kind": "demo",
@@ -82689,15 +82680,6 @@ export const verifiedGames: Game[] = [
     "description": "Slime Jump is a 2D precision platformer game where you explore a world full of hazards and can collect optional gems. There are 7 areas to traverse, two difficulties, cosmetics, and achievements. A grappling hook and blaster gun are needed for later parts. Can you rescue and reunite with your lover?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231410/0557ac0e30da670f0c1f13e400b9e065d91597c3/header.jpg?t=1793553626"
-  },
-  {
-    "appId": 5037380,
-    "name": "Void Descent Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Jump in and try Void Descent for free! This survivorlike auto-shooter features quick, action-packed sessions. Slow down time to navigate dense swarms, experiment with millions of weapon combinations, and defeat the final boss encounter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037380/a1fc7824f93a40acc69f4295eba06b277a2aee2f/header.jpg?t=1787156602"
   },
   {
     "appId": 5039920,
@@ -86147,15 +86129,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977020/8df53bcb9492e77c1b2265be0d4e72b9ac73bac6/header.jpg?t=1786677646"
   },
   {
-    "appId": 5035870,
-    "name": "Forturia: Trade Route Pioneers Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This trial version allows you to play the small and medium maps in the standard versus mode with a 6-month time limit. It supports local play between human players and the computer. More content, including campaigns, LAN matches, and online matches, is available in the full version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035870/6374656acd60cd8381002fe57582870e2fe6c110/header.jpg?t=1792413241"
-  },
-  {
     "appId": 4698490,
     "name": "Litmustest Demo",
     "kind": "demo",
@@ -86163,15 +86136,6 @@ export const verifiedGames: Game[] = [
     "description": "Classic Survival Horror / Horror Search Action. Search every room, manage your inventory, solve puzzles and fight dangers spawning from the depths of the facility. Fixed camera angles and Tank Controls. This demo includes the opening 30 minutes of the game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4698490/5c402ba6ea808825e51a048cecd90cea78d219ab/header.jpg?t=1796160489"
-  },
-  {
-    "appId": 5036890,
-    "name": "FlashTrainer Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "FlashTrainer is a standalone utility designed to build FPS anti-flash muscle memory and reactions. By overlaying a transparent, top-most window on your screen, it simulates incoming flashbang throws and detonations. Currently supports most mainstream FPS games running in borderless or windowed mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036890/d576259870dd3b4d68aeedebd8e6fdc4228e2091/header.jpg?t=1786759428"
   },
   {
     "appId": 5076140,
@@ -86822,15 +86786,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041420/5c00254aeee62aa55344880457d8fbb22941d213/header.jpg?t=1787948816"
   },
   {
-    "appId": 5036530,
-    "name": "Goblinfall: Defend Da Fort Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Goblinfall: Defend Da Fort is a chaotic love letter to couch co-op games. Team up to protect the goblin fort from endless pig invasions! Manage ammo, extinguish fires, swap crystal upgrades, and survive the panic in a fantasy world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036530/6faf696aaf70cc3b10472c02faaa951d828dc0af/header.jpg?t=1793914429"
-  },
-  {
     "appId": 4936310,
     "name": "INFINITE CHUMP Demo Disk",
     "kind": "demo",
@@ -87126,15 +87081,6 @@ export const verifiedGames: Game[] = [
     "description": "Eliminate opponents for resources, summon a plethora of defenders to fend off massive waves of invaders across different regions in this action packed, lane based tower defense game. Interact with your defenders, exploit the weakspots of enemies, and turn the tide of the battle.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016870/18eccd6ed74dc346ed9ba59ed29452f50d34e7d7/header.jpg?t=1787319498"
-  },
-  {
-    "appId": 5035810,
-    "name": "Castores vs Topos Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035810/a51f48e8bc8c3732bcddaab831272feda04217e4/header.jpg?t=1787698269"
   },
   {
     "appId": 5005710,
@@ -103271,7 +103217,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Build your dream garage from scratch! Customize everything from lifts to engines with deep tuning options. Design unique wide-body beasts, dominate drift duels or track days, and showcase your style in global meets. Your garage, your rules, your racing legacy starts now!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816310/372e9ce3415cd8741b8968a08abe991d074a76a2/header.jpg?t=1791287474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816310/372e9ce3415cd8741b8968a08abe991d074a76a2/header.jpg?t=1796424395"
   },
   {
     "appId": 4833690,
@@ -103505,7 +103451,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play the first stretch of Moorhaven: Cozy Canal Life for free. Moor up at Willowbank and Berry Grove, make your narrowboat a home, carry the post, fish, forage and meet the neighbours and one very needy cat. Your save carries on in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/68bb2698c6c0c1713c694e2931766279affe8f6e/header.jpg?t=1795793198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/68bb2698c6c0c1713c694e2931766279affe8f6e/header.jpg?t=1796655954"
   },
   {
     "appId": 4646490,
@@ -120667,8 +120613,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A group of young adults, gifted with elemental powers by the anomaly, are forced to go to battle with these unknown forces. Sooner than later, they come to find out that they're a lot more connected to the unfolding chaos than it seems...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1503480/header.jpg?t=1782162444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1503480/header.jpg?t=1782162444",
+    "coop": false
   },
   {
     "appId": 1546950,
@@ -122242,8 +122188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Test your mettle by fighting your way through waves of increasingly difficult enemies. Cast spells, earn loot, and upgrade your character to see how far into the dungeon can you delve.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502760/header.jpg?t=1615833531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502760/header.jpg?t=1615833531",
+    "coop": false
   },
   {
     "appId": 1463530,
@@ -122692,8 +122638,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Prove your pool party prowess in this family-friendly battle royale! Grab your tube and water sprayers to push your friends into oil spots to knock them out. But keep your eyes peeled not to push yourself into danger as well.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501900/header.jpg?t=1613784315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501900/header.jpg?t=1613784315",
+    "coop": true
   },
   {
     "appId": 1534610,
@@ -122953,8 +122899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Night In Riverager is a free horror short set in the monochrome world of My Beautiful Paper Smile. It tells the tale of a strange hunter in an even stranger land, on a quest to find medicine for his ailing mother. Strange and powerful forces are stirring. Can he resist them?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1500380/header.jpg?t=1612284584"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1500380/header.jpg?t=1612284584",
+    "coop": false
   },
   {
     "appId": 1511330,
@@ -123160,8 +123106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Security guy vs AI is a short top-down shooter game with a mysterious story. Reveal the truth about what happened at your workplace and stop the Evil Artificial Intelligence from spreading out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502620/header.jpg?t=1614749405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502620/header.jpg?t=1614749405",
+    "coop": false
   },
   {
     "appId": 1328490,
@@ -123232,8 +123178,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A free to play medieval fantasy MMORPG. Early Access | Solo Indie | Versatile Character Creation | Tutorial Quests | Harvesting and Crafting | Skills and Spells | Player Building | Procedurally Generated Random Adventures | Daily Gifts",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1503440/bc61b8e148931451bf59af8d474b5a4d579fbe30/header.jpg?t=1779795626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1503440/bc61b8e148931451bf59af8d474b5a4d579fbe30/header.jpg?t=1779795626",
+    "coop": false
   },
   {
     "appId": 1511650,
@@ -123331,8 +123277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Hachi Hachi Mystery is a interactive Visual Novelf taking place at university. It's your first year as a university student and you're going to discover this new life! ...Well, that's how it should have happened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501480/header.jpg?t=1611167638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501480/header.jpg?t=1611167638",
+    "coop": false
   },
   {
     "appId": 1370130,
@@ -123430,8 +123376,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Figment 2: Creed Valley is an action-adventure game set in the human mind. Join Dusty, The Mind’s courage, as you make your way through puzzles, musical boss fights and unique environments. Get a taste of this surreal and whimsical adventure in the prologue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502260/header.jpg?t=1667821557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502260/header.jpg?t=1667821557",
+    "coop": false
   },
   {
     "appId": 1362830,
@@ -123529,8 +123475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "tanxy is a game where you can program. In tanxy you can write a JavaScript program to control any Unit on your behalf. Manual control is also possible. Your goal is to destroy all enemy Units and to keep yours.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501470/header.jpg?t=1795033292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501470/header.jpg?t=1795033292",
+    "coop": false
   },
   {
     "appId": 1083600,
@@ -123691,8 +123637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Beretta become the best witch ever in this 2D action platformer shoot 'em up! She's going on an adventure to beat up monsters, talk to cute NPCs, and discover the dark history of Luninsula all while making lifelong friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502790/header.jpg?t=1657761582"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1502790/header.jpg?t=1657761582",
+    "coop": false
   },
   {
     "appId": 1387910,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Everlife is a fast-paced maze game where you use mystical abilities to collect stars from several unique environments and escape them without being killed.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1754480/header.jpg?t=1752647832",
+    "coop": false
+  },
+  {
+    "appId": 5296800,
+    "name": "STARPHAGE: Galactic Plague Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296800/6988807e44bf41f8b375e6bda50a32b5a3a6bb5d/header.jpg?t=1791844690",
+    "coop": false
+  },
+  {
+    "appId": 5080580,
+    "name": "Raiding Season Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080580/eddb356e2151faa1207164c4c15bd03b09c4a230/header.jpg?t=1792082396",
+    "coop": false
+  },
+  {
+    "appId": 5304750,
+    "name": "Thunder Arrow: Arcade Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Pilot the HX-21 “Thunder Arrow” prototype and relive the intensity of 1980s arcades in a modern tribute to classics like After Burner and Thunder Blade.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304750/63bae1875be3af3c7b6f7606f010438f0be11f41/header.jpg?t=1791590718",
+    "coop": false
+  },
+  {
+    "appId": 5343770,
+    "name": "PawTop Cats Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343770/126036e98a0d253724f9c12bf94d87b12643d196/header.jpg?t=1791588081",
+    "coop": false
+  },
+  {
+    "appId": 5197640,
+    "name": "Hanafuda Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197640/eb610f66051f27bc4f3a4d1e90a5b2c1ac1406e9/header.jpg?t=1791587873",
+    "coop": false
+  },
+  {
+    "appId": 5273060,
+    "name": "Catadel: Slot Defense Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Spin the slots, match 3 or more identical symbols to earn gold, defend the castle, and pay the royal tax.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273060/18dd0e2b72a394184f841a026927ed8d6ed671c8/header.jpg?t=1796249451",
     "coop": false
   }
 ];
