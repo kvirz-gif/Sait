@@ -82889,15 +82889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097870/9cf0ccd42fe49e5666ce21c839963302c4655620/header.jpg?t=1787299169"
   },
   {
-    "appId": 5056340,
-    "name": "Stormforge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Brave magical storms where tornadoes hunt you in this open-world survival crafting game for 1 to 8 players. Outrun the tornadoes or ride their winds, sail to new islands, defeat bosses to unlock classes, and build a home that can weather the next chaos storm.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056340/7086a6ba4454bf0fe392dc4d8f04344a9700f81d/header.jpg?t=1796159378"
-  },
-  {
     "appId": 5097210,
     "name": "Beep Below Demo",
     "kind": "demo",
@@ -85796,15 +85787,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082310/62f9b1bbb0e783bc1efffafc8644713fe4aac775/header.jpg?t=1792552968"
   },
   {
-    "appId": 5056430,
-    "name": "Shrike Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Pickpocket rival birds to build a deck. A turn-based roguelike deckbuilder about a tiny bird's grim migration north through a wretched medieval kingdom. Steal abilities, chart your migratory route, survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056430/fc31c216dcfe6e8ed49050cb97ddef3c71088b24/header.jpg?t=1795104118"
-  },
-  {
     "appId": 5018900,
     "name": "Crave New World Demo",
     "kind": "demo",
@@ -86426,15 +86408,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756430/5a41dc4ce44e7e68e569a2fedf8efa2b1bf6f9c0/header.jpg?t=1787038018"
   },
   {
-    "appId": 5056450,
-    "name": "Can It! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Connect cans before they pile up! &quot;Can It!&quot; is a cute, colorful game where you piece together a variety of cans to survive. Reaction time and strategy are key to getting the highest score possible. Outpace the cans before time runs out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056450/d631994db24b89efa22cd0775976329fe9095d34/header.jpg?t=1786450327"
-  },
-  {
     "appId": 5021330,
     "name": "Little Knight's Last Night Demo",
     "kind": "demo",
@@ -86559,15 +86532,6 @@ export const verifiedGames: Game[] = [
     "description": "The complete 2.12 build of DELVERS, free and uncapped. Recruit a roster of hero classes, gear them from a hoard of rolled loot and named legendaries, grow a zodiac skill tree, and send a party of four into the depths to fight on their own. Haul the gold back, reach further. No timer.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984880/80d378728376facb6d5feb00963193283cc77742/header.jpg?t=1793387864"
-  },
-  {
-    "appId": 5056480,
-    "name": "Climb, Cube, Climb! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Climb, Cube, Climb! is a hybrid rage game and precision platformer where the primary obstacle standing in your way is gravity. Employ a diverse set of movement skills to ascend to the top, but be wary: falling is a guarantee.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056480/1ea1731998e301b936a10b217a5363a87e4605b3/header.jpg?t=1793191642"
   },
   {
     "appId": 5041420,
@@ -109147,7 +109111,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play Single-and-Multiplayer social deduction game in which role-based play rewards those who rely on strategy and their creative instincts. Also features full cross-play, cross-progression, and a story-rich experience. Supports up to 8 players with any combination of humans and AI.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174380/header.jpg?t=1742080395",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174380/header.jpg?t=1796693891",
     "coop": true
   },
   {
@@ -111325,8 +111289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Follow the story of Amimi Imai, an 18 year old student who's recent move from home has left her succumbed to a new high school and new life. The Sound of Fireworks: The Haiku is a single path/ending visual novel about love, acceptance, and a good ol' awkward budding teenage friendship.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534630/header.jpg?t=1682291908"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534630/header.jpg?t=1682291908",
+    "coop": false
   },
   {
     "appId": 1649480,
@@ -115375,8 +115339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play alone or with your friends a gladiators game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531650/fb555fea889070386da5313a64ba443ebe29ed25/header.jpg?t=1788707164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531650/fb555fea889070386da5313a64ba443ebe29ed25/header.jpg?t=1788707164",
+    "coop": true
   },
   {
     "appId": 1846370,
@@ -116752,8 +116716,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The 2020 Trail is an Oregon Trail parody game which takes you on a trip through the chaotic year of 2020. Keep your resources stocked, your mood high, and make the right decisions to avoid catching the 'rona.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533600/header.jpg?t=1649304472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533600/header.jpg?t=1649304472",
+    "coop": false
   },
   {
     "appId": 1801060,
@@ -117076,8 +117040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Curatours provides up close, personal access to cultural exhibitions within the safety and convenience of your own virtual space. Designed from the ground up to be as accessible to as many audiences as possible, unlocking real-world content that may have previously been out of reach.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532110/header.jpg?t=1742314712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532110/header.jpg?t=1742314712",
+    "coop": false
   },
   {
     "appId": 1725660,
@@ -122008,8 +121972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "𝘚𝘵𝘢𝘺 𝘲𝘶𝘪𝘦𝘵. 𝘚𝘵𝘢𝘺 𝘩𝘪𝘥𝘥𝘦𝘯. 𝘞𝘢𝘵𝘤𝘩 𝘺𝘰𝘶𝘳 𝘴𝘵𝘦𝘱𝘴. 𝘐𝘧 𝘺𝘰𝘶 𝘥𝘰𝘯'𝘵, 𝘙𝘶𝘯. Play as Abigail in her quest to find her grandmother in a cursed forest. Use your spellcasting abilities to hide from various dangers. Will you survive the night?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532170/header.jpg?t=1698691035"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532170/header.jpg?t=1698691035",
+    "coop": false
   },
   {
     "appId": 1532180,
@@ -122017,8 +121981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Evo\\Wave is a 3D platformer featuring LAI-6, an A.I. with a goal to restore the world following the passage of MagnaVex who brought the world back to a retro era. Repair the Evo\\Core to progress through the different graphic periods of the video game history!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532180/header.jpg?t=1698691011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532180/header.jpg?t=1698691011",
+    "coop": false
   },
   {
     "appId": 1348680,
@@ -122170,8 +122134,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Silent Earth is a short sci-fi text adventure about finding one’s place despite an uncertain future. Explore an off-world mining colony ship, navigate multi-linear character relationships, and steer the story toward one of five endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531790/header.jpg?t=1614954694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531790/header.jpg?t=1614954694",
+    "coop": false
   },
   {
     "appId": 1485870,
@@ -122404,8 +122368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "这是一款真正的多人在线沙盒修真世界。如果你已经对枯燥无味的挂机修真感觉到疲惫，这款游戏会适合你。 炼丹炼器符阵，灵兽培育，你甚至可以布阵改变灵气浓度，而其他人也会受益。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533940/header.jpg?t=1613312005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533940/header.jpg?t=1613312005",
+    "coop": true
   },
   {
     "appId": 1501900,
@@ -122422,8 +122386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your friend is blocked! Eliminate the zombies - Open all the doors - Help your friend.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534610/header.jpg?t=1617022605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534610/header.jpg?t=1617022605",
+    "coop": true
   },
   {
     "appId": 1459510,
@@ -122476,8 +122440,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wield your weapons and face the wrath of colossal creatures. Fight your way through a barrage of projectiles, fireballs and gargantuan teeth and claws as you stumble into the terrifying stages where the VR Guardians dwell. Are you up for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534900/header.jpg?t=1617015619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1534900/header.jpg?t=1617015619",
+    "coop": false
   },
   {
     "appId": 1512530,
@@ -133424,15 +133388,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5057420,
-    "name": "Faintlight Traveler : Whisper Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "輕鬆休閒放置RPG。透過採集﹑戰鬥獲得素材來打造你的裝備，挑戰更強的魔物，創造自己的冒險故事。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057420/30b818fb39bb4cffbeb9def910272c4caa3d0cea/header.jpg?t=1792147812",
-    "coop": false
-  },
-  {
     "appId": 5387600,
     "name": "DATUM: Rescue One Demo",
     "kind": "demo",
@@ -133583,15 +133538,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405290/dc228932767e2a20a9c993292755d4b0793efe5e/header.jpg?t=1794220687",
-    "coop": false
-  },
-  {
-    "appId": 5056650,
-    "name": "Scale-A-Building Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A game about scaling a building",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056650/631568ce5ab23dec6dbf3dc8b002ab0948e1088f/header.jpg?t=1792089789",
     "coop": false
   },
   {
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A free narrative experiment in accessible gaming.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784690/3060d1d62cb057b9735aaf5bf29ab21132cc8b61/header.jpg?t=1765835743",
+    "coop": false
+  },
+  {
+    "appId": 5336530,
+    "name": "The Lostwood Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336530/753a4e8bd21bc101cd1d1763ec88f29fbc4c64a4/header.jpg?t=1791821790",
+    "coop": false
+  },
+  {
+    "appId": 5139280,
+    "name": "MEANWHILE IN SECTOR 80 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139280/539ef87d30c3b7ef53e3f4948a7b7cbefbf46d6e/header.jpg?t=1792425471",
+    "coop": false
+  },
+  {
+    "appId": 5341100,
+    "name": "STAR CIPHER Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341100/7900ba3376e275c37627beb5810043c1cfffb76b/header.jpg?t=1791520470",
+    "coop": false
+  },
+  {
+    "appId": 5368250,
+    "name": "Fortune Tree Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368250/9f59f57e76149ae213f5354bbbcd52efa8012e9e/header.jpg?t=1791511593",
+    "coop": false
+  },
+  {
+    "appId": 5344540,
+    "name": "Mechanical Salvage Works  Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A light, bite-sized incremental game where you zap runaway machines, salvage parts, fulfill orders, and customize your machines!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344540/37233258ca1fbbc5c82b84c642e4c9380ed02976/header.jpg?t=1791510198",
+    "coop": false
+  },
+  {
+    "appId": 4805010,
+    "name": "What The Dog Doing? The Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "一款位于屏幕一角的休闲闲置挖掘游戏。 当你最好的朋友挖掘物品、收集宝藏并解锁新的生物群系和服装时，尽情工作（或摸鱼）吧。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4805010/87b426341cb175b722cb64397126fb17ed70d6fb/header.jpg?t=1791509833",
     "coop": false
   }
 ];
