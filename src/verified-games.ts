@@ -78605,15 +78605,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4635970/cc89ccd96effc9ed95ced7e05cdb3df1d8a3cc72/header.jpg?t=1795712315"
   },
   {
-    "appId": 5039250,
-    "name": "Spell Unbound Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Spell Unbound, a pixel-art roguelite where your only spell is the circle you draw. Bind your way down the whole descent, five acts and five bosses, and find the way into a secret area.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039250/25ca9972e315abe03bb5d8c4261937839c4aa877/header.jpg?t=1792420515"
-  },
-  {
     "appId": 4964930,
     "name": "Megabait Demo",
     "kind": "demo",
@@ -83141,15 +83132,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050800/f2003d3d4dbfe23f225cdcbd3706ee5e45d0d055/header.jpg?t=1786998647"
   },
   {
-    "appId": 5038220,
-    "name": "Frank 'n' Stein's Body Shop Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Run a bizarre shop from the basement of an old castle. Process strange and unsettling orders and survive escalating chaos in Frank 'n' Stein's Body Shop. Keep your shelves stocked, your customers happy, and try not to let the chaos get the better of you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038220/6f5ea6aab5b6ce847ec279d3476864f85ef4c5f2/header.jpg?t=1791417637"
-  },
-  {
     "appId": 5054390,
     "name": "Roscarian Defender Demo",
     "kind": "demo",
@@ -85778,15 +85760,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002100/cdb35503a389d6d31e1cc9acab484985b01cf5ed/header.jpg?t=1786814169"
   },
   {
-    "appId": 5038880,
-    "name": "Banana Kingdom: Bite",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038880/3822f17801de14c55fc4e089ab79d0a2266c55eb/header.jpg?t=1792191497"
-  },
-  {
     "appId": 5047420,
     "name": "Sange Demo",
     "kind": "demo",
@@ -86246,15 +86219,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739140/d9bfb813ed9d81d8b8fdd327d0a3e6fdd56f0d91/header.jpg?t=1792437048"
   },
   {
-    "appId": 5038070,
-    "name": "Sangoku Bump Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try a Three Kingdoms roguelite auto-battler. Recruit and upgrade generals, build synergies with cards and equipment, and arrange your formation for automatic clashes. Includes a complete 10-stage solo run. Optional asynchronous PvP beta requires a free test code from our Discord.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038070/376b16928ee30f84fea99afb8dc3e4c700a31a3a/header.jpg?t=1795420839"
-  },
-  {
     "appId": 5032150,
     "name": "Diaper Wars Demo",
     "kind": "demo",
@@ -86505,15 +86469,6 @@ export const verifiedGames: Game[] = [
     "description": "Solve puzzles, uncover riddles, and hunt crows and ravens through layered scenes of mystery. Reveal the hidden truth in a world where every shadow tells a story. Learn about the fabulous corvus.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866980/17c6e59333480f4c7de0cb6815ef04eacf97c010/header.jpg?t=1786669791"
-  },
-  {
-    "appId": 5039140,
-    "name": "Tetrogue Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tetrogue is a roguelike where the Tetris board IS the fight. Line clears deal damage, tetromino shape and gem-augmented pieces drive your combos, and relics reshape every run. This demo covers the complete first stage and a taste of Metaprogression.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039140/3df733026e945f6c3793b515a340f73d99823dd5/header.jpg?t=1791291298"
   },
   {
     "appId": 5025510,
@@ -97006,8 +96961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grab a drink, invite your friends and ready your deck! Cards &amp; Tankards is the first social collectible card game available for both PC and VR.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506850/52bca4b3242d62405fd25153ebfaa386247935eb/header.jpg?t=1782881074"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506850/52bca4b3242d62405fd25153ebfaa386247935eb/header.jpg?t=1782881074",
+    "coop": true
   },
   {
     "appId": 2321770,
@@ -118660,8 +118615,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A breathtaking sci-fi visual novel! Since the Z gas appeared in the atmosphere, it is no longer possible to breath outside the Dome. You play as Carl Thanavan, a young scientist determined to uncover the origin of the catastrophe. Which path will you choose?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507630/header.jpg?t=1630998408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507630/header.jpg?t=1630998408",
+    "coop": false
   },
   {
     "appId": 1729790,
@@ -122206,8 +122161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "&quot;Kiki &amp; Ana - The Child&quot; is a cute story experience. Focused on story, art, and music. Must avoid hazards which some people find difficult. Takes about an hour to complete. WARNING: flashing lights, light gore.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506820/header.jpg?t=1795467229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506820/header.jpg?t=1795467229",
+    "coop": false
   },
   {
     "appId": 1514660,
@@ -122260,8 +122215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Zip past polygon asteroids and escape evil chasing robots while keeping your ship fueled with glowing gems! Watch out for space mines and collect power ups to keep going as far as you can go!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1505750/header.jpg?t=1679068788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1505750/header.jpg?t=1679068788",
+    "coop": false
   },
   {
     "appId": 1529860,
@@ -122350,8 +122305,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "From our hearts to all the children around the world - Coloring Book for Kids, a new coloring app specially designed for our little ones. Spend some creative time with your children and surround them with beautiful coloring sheets! Enlighten their young souls with colors! Enjoy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507410/header.jpg?t=1727345056"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507410/header.jpg?t=1727345056",
+    "coop": false
   },
   {
     "appId": 958850,
@@ -122503,8 +122458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Can you survive 10 days or more in the wilderness? Find food, water, fight wild animals, and craft tools and constructions, sow different plants, and explore the map! Note: this is not a full game, it is just the demo of the Unity Asset store asset with the same!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507910/header.jpg?t=1618179802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507910/header.jpg?t=1618179802",
+    "coop": false
   },
   {
     "appId": 1064340,
@@ -123070,8 +123025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this project you can become an astronaut on the first moon base in human history. You can drive a rover, do some jobs with drilling devices, figure out how solar panels work and walk on the moon surface.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506410/header.jpg?t=1612187938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1506410/header.jpg?t=1612187938",
+    "coop": false
   },
   {
     "appId": 1453870,
@@ -123259,8 +123214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Puzzle based first-person horror game set on escaping an isolated castle from a powerful red-dressed witch. Features sound-oriented stealth mechanics and physics-based puzzles to escape her bloody clutches.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508640/header.jpg?t=1611129834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508640/header.jpg?t=1611129834",
+    "coop": false
   },
   {
     "appId": 1488050,
@@ -123412,8 +123367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Word game is literally a game of words. Player controls &quot;I&quot; to find clues between lines, delete words to change the meaning of sentences, or shift words to rewrite facts. “I” must be wise and brave enough complete the mission of words. May the best &quot;I” win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507970/header.jpg?t=1734721449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507970/header.jpg?t=1734721449",
+    "coop": false
   },
   {
     "appId": 1446180,
@@ -123439,8 +123394,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A classic-style hardcore dynamic shooter which takes place in a science underground center.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508030/header.jpg?t=1765945684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1508030/header.jpg?t=1765945684",
+    "coop": true
   },
   {
     "appId": 1491910,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Spin the slots, match 3 or more identical symbols to earn gold, defend the castle, and pay the royal tax.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273060/18dd0e2b72a394184f841a026927ed8d6ed671c8/header.jpg?t=1796249451",
+    "coop": false
+  },
+  {
+    "appId": 3749460,
+    "name": "Rat`s Lair",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Horror game that combines elements of sandbox, horror, stealth, puzzle and a small open world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749460/389603a9ef243527f6b35a88693a89e871c93f09/header.jpg?t=1767806278",
+    "coop": false
+  },
+  {
+    "appId": 3822500,
+    "name": "One/Iro",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Dylan has lost everything and now wants to forget everything, help him in this little journey. One/Iro is a 3D first person puzzle game, explore the rooms to find letters and parts of the dream machine so you can discover the truth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3822500/5d7685f3f00ef3e621aea4684dd1b55dff91e1cd/header.jpg?t=1794439759",
+    "coop": false
+  },
+  {
+    "appId": 3652980,
+    "name": "Dilemma: The Game",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In this 2D, Point and Click, choose-your-own-adventure experience. You will pick a way to respond to dilemmas .Answer non-sensical thought questions and unearth what happens from your choices.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652980/0aee7f43b4b8fb5338ec998a673b530e9b4af511/header.jpg?t=1752079774",
+    "coop": false
+  },
+  {
+    "appId": 3812260,
+    "name": "メダルのなる木",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Enjoy the medal pusher game on your desktop! For those of you who are busy, the Kamo characters will help carry the medals! Use the medals you've collected to earn even more!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812260/692c0e60f12baa159bc7ac74fff54b9961c489c7/header.jpg?t=1752073717",
+    "coop": false
+  },
+  {
+    "appId": 3823000,
+    "name": "Echoes of Time",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Echoes of Times is a narrative-driven adventure game about memory, time, and human connection. Explore a fragmented world filled with mysterious NPCs, complete interactive tasks, and unlock multiple story paths and emotional endings shaped by your choices.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823000/7014619694c2ba9f5a84562b30de01f81a5a1ac1/header.jpg?t=1752059189",
     "coop": false
   }
 ];
