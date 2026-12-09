@@ -55907,15 +55907,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809430/8e075193fd5c1104d204153ddbb04e19bd43c0c8/header.jpg?t=1794147185"
   },
   {
-    "appId": 5073280,
-    "name": "Subterfuge Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A week-long multiplayer game of strategy, diplomacy, and betrayal. Schedule moves for hours in the future, forge fragile alliances, and time the perfect backstab as events unfold in real time. Coming to Steam Early Access with mobile cross-play and a player pool running since 2015.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073280/df84bb2aa161e527b5f0c9ad7cb4f28e7a979c0f/header.jpg?t=1792191510"
-  },
-  {
     "appId": 3419790,
     "name": "Newton",
     "kind": "free",
@@ -77300,15 +77291,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108530/1e9cf3637bd46e68ba265d44975294933da0e853/header.jpg?t=1792427981"
   },
   {
-    "appId": 5074050,
-    "name": "The Seventh Day at the Tsubaki House - Whoever You Accuse Is Guilty Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The demo of a Japanese mystery adventure. One case, written for the demo alone, playable start to finish. Thirteen places, ten free actions, evidence in three columns: motive, opportunity, proof. Name someone; one of three endings follows. The culprit never changes; the four truths stay untold.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5074050/4a931b2d33141da957793280c4123cf805be8ebf/header.jpg?t=1791782179"
-  },
-  {
     "appId": 3241890,
     "name": "Blades of Mirage Demo",
     "kind": "demo",
@@ -81494,15 +81476,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919690/79c512a15f823211fe4181af13a5dd4c26dccd9d/header.jpg?t=1791030482"
   },
   {
-    "appId": 5072650,
-    "name": "Fab.exe Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Take over a small pilot line and grow it into an advanced-node wafer fab. Run a real process flow—deposition, lithography, etch, CMP, implant, metrology—and keep yield and deliveries on target. Free demo: five story missions plus Endless Fab in N28/N16, no time limit, progress saves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072650/399790da8cefdc1b03ac8cf5ce937d6437e3b9e4/header.jpg?t=1796394963"
-  },
-  {
     "appId": 5127210,
     "name": "Turbo Era Boss Demo",
     "kind": "demo",
@@ -82779,15 +82752,6 @@ export const verifiedGames: Game[] = [
     "description": "Meng Dou Luo is a hand-drawn 2D run-and-gun platformer for solo or local co-op play. Fight, explore, and collect butterflies, coins, and notes to trade with unusual NPCs for extra lives, rewards, and healing. The demo includes the first stage and a bonus challenge.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5058700/1fccf585e9a5d00639e3b21978512b1bde0f2f9e/header.jpg?t=1787011699"
-  },
-  {
-    "appId": 5073530,
-    "name": "SubSurvival: SSN-13 \"Grendel\" Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A deep, detailed combat submarine simulator with a lo-fi aesthetic. Manage crew, nuclear reactor, radio, sonar, radar and power all while remaining undetected and completing the mission.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073530/94559f87cb8ce08fb46dd3f1b7f136576c87b101/header.jpg?t=1787008729"
   },
   {
     "appId": 5016020,
@@ -117940,8 +117904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Love Colors is the relaxing paint by numbers pixel art game. Choose from over 150 stylish paintings from lovable themes and become the Picasso of the pixel. Playable solo and up to 4-player couch co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561060/header.jpg?t=1661256923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561060/header.jpg?t=1661256923",
+    "coop": true
   },
   {
     "appId": 1341710,
@@ -118750,8 +118714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "My home was destroyed by a fire, and only my mother and I survived. Why me? After leaving his control-freak mother, Kelvin made a few friends and seemed to have a new answer to this question. However, his friends sometimes hide something from him.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561910/header.jpg?t=1628498809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561910/header.jpg?t=1628498809",
+    "coop": false
   },
   {
     "appId": 1290260,
@@ -118822,8 +118786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Doggone Hungry is a delicious game about eating food, getting fat, and being a dog. Your favorite toy, Quackerjack, is always getting stolen, and superior dog logic has determined that you must get fat to save him!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563490/header.jpg?t=1719010222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563490/header.jpg?t=1719010222",
+    "coop": false
   },
   {
     "appId": 1630880,
@@ -119083,8 +119047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Work is boring if you are the only employee in your department with no cases ever. But when work appears, life immediately rises upside down! Forever. Immerse yourself in a dramatic yet charming world of evidence-gathering, deduction and dramatic events on the reverse side of our world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560590/header.jpg?t=1648746828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560590/header.jpg?t=1648746828",
+    "coop": false
   },
   {
     "appId": 1322830,
@@ -120118,8 +120082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "StarStruck is a fast-paced side-scrolling platformer with a uniquely bizarre aesthetic. The game features 12 weird worlds, each with a 36 second timer to complete, but don’t expect a quick and easy experience. Making it through the game will require master-level platformer play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561390/header.jpg?t=1622558413"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561390/header.jpg?t=1622558413",
+    "coop": false
   },
   {
     "appId": 1630000,
@@ -120190,8 +120154,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Leyline Knights is an elemental action roguelike about fighting to reach the top of the Great Tree in search of magic. Wield arcane magic &amp; swift swordsmanship to fight for your ailed sibling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560260/header.jpg?t=1622212548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560260/header.jpg?t=1622212548",
+    "coop": false
   },
   {
     "appId": 1274360,
@@ -120892,8 +120856,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mystery! Intrigue! Adventure! Explore the great destinations of the world as you stalk a master thief to the far corners of the globe. Huckleberry Fields Forever is a unique blend of precision platforming, procedurally generated content, and open-world adventure.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560480/df5b31e0e5efd507a91cba151e339df6d091c06b/header_alt_assets_0.jpg?t=1794092063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560480/df5b31e0e5efd507a91cba151e339df6d091c06b/header_alt_assets_0.jpg?t=1794092063",
+    "coop": true
   },
   {
     "appId": 5220200,
@@ -121414,8 +121378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Little Moneybags is a business simulator for money lovers. It's super simple to play yet hard to master. Now, you can experience an adventure journey from moneyless to a super billionaire. Just start your business, maintain it for a while and let the cash flow to your pocket.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560540/header.jpg?t=1617266854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560540/header.jpg?t=1617266854",
+    "coop": false
   },
   {
     "appId": 1566570,
@@ -121504,8 +121468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Tower defense is a Tower defense game containing HQ, Tower, and 3 building that generates resources. In order to build a building, you must have enough resources. Each building can generate different resources. You must protect the HQ from the Enemy",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563710/header.jpg?t=1617090851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563710/header.jpg?t=1617090851",
+    "coop": false
   },
   {
     "appId": 1257550,
@@ -121666,8 +121630,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The best adventures happen as you dream: Jump from between high ledges and buildings to explore the world above the clouds! Single and Two-player local Coop.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559810/header.jpg?t=1616081580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559810/header.jpg?t=1616081580",
+    "coop": true
   },
   {
     "appId": 1559450,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You are a magpie with one wing, a missing flock, and an unhealthy obsession with a fallen star. Steal shiny trinkets, cause chaos, and stick your beak where it doesn’t belong.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813640/e0d0beab7b4f0b9df63c47bb460f4e5a6bda7774/header.jpg?t=1791482875",
+    "coop": false
+  },
+  {
+    "appId": 3534460,
+    "name": "The Path of Blades",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A brutal, arcade-style dungeon crawler with modernized combat, Souls-like intensity, and retro-inspired visuals.Classic Dungeon Crawling Reimagined Arcade Souls-Like Gameplay",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534460/header.jpg?t=1748641412",
+    "coop": false
+  },
+  {
+    "appId": 3542390,
+    "name": "Prisonela MD",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Get ready for platforming incarceration insanity in this new Megadrive game, Prisonela MD. These levels may be short, but fun!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542390/header.jpg?t=1748626142",
+    "coop": false
+  },
+  {
+    "appId": 3395500,
+    "name": "Yap Wizards Tower Defence",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Dynamic tower defence with an ever-scaling battlefield and unexpected twists!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3395500/68534c257e7d8e8423904413314538051bb9f9c4/header.jpg?t=1748623895",
+    "coop": false
+  },
+  {
+    "appId": 1609130,
+    "name": "WORLD EATER",
+    "kind": "free",
+    "genre": "Action",
+    "description": "WORLD EATER is a bossfight game about an underpaid astronaut fighting a giant worm in space. Fight your way through varying planets and defeat the colossal worm!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609130/header.jpg?t=1748623286",
     "coop": false
   }
 ];
