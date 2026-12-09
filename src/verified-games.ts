@@ -26063,15 +26063,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284890/d06d581ac7d28a90b295d4f4af85d4e8696b2051/header.jpg?t=1793293882"
   },
   {
-    "appId": 5052740,
-    "name": "Mole & Ore Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Become a stylish Mole armed with a three-claw grappling hook and dig your way to fortune! Snatch valuable ores, earn gold, unlock powerful upgrades, expand your mining automation, and build the ultimate underground mining empire in this satisfying incremental adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052740/86ed108666be2e98570a74cf1df5adb33e3b832e/header.jpg?t=1795850496"
-  },
-  {
     "appId": 5319370,
     "name": "Re:Re:Re:Respawn Demo",
     "kind": "demo",
@@ -44916,15 +44907,6 @@ export const verifiedGames: Game[] = [
     "description": "Lynayly is a cooperative, roguelike deck builder set in the mystical realm of Tovycri where four players build their own decks while exploring a new land built exclusively for real-time cooperative play. Team up and set forth on your journey to defeat the Gludites and save the world of Gichiman!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761680/03d37a466e779e055fa37e7b4d325856e9fee5b7/header.jpg?t=1791466311"
-  },
-  {
-    "appId": 5052870,
-    "name": "Supercar Collection Together Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Run your own diecast store alone or with up to 3 friends! Unbox surprise car packs, build your collection, race against customers, trade cards online, and grow your business together in this 1-4 player online co-op simulator.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052870/32b3a09136d0df34420a2a61d67f6e4957251523/header.jpg?t=1791423689"
   },
   {
     "appId": 5378040,
@@ -86660,15 +86642,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981730/6b625c3228fbfa8da8849c36c0383b8eaaa85dc6/header.jpg?t=1792393770"
   },
   {
-    "appId": 5053350,
-    "name": "KNELL Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The parish is dead, and the bell must be kept. A grim folk-horror survivors-like: hold a plague-dead churchyard from the first toll to matins, with eight violent rites drawn from grave-craft and a night that changes as worse things answer the bell.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053350/216a4ff00751edcee237091682e8ec3d0c5b2f07/header.jpg?t=1792762912"
-  },
-  {
     "appId": 5028020,
     "name": "Void Eaters Demo",
     "kind": "demo",
@@ -117463,8 +117436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fear Surrounds is a horror-tinged take on the werewolf-style social subterfuge genre, where two evil spirits hide within a group of players and attempt to sabotage and murder them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526490/header.jpg?t=1710252380"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526490/header.jpg?t=1710252380",
+    "coop": true
   },
   {
     "appId": 1769280,
@@ -122008,8 +121981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Goofy Ragdolls and Physics Simulated duels that will challenge your tactics. Customise &amp; Upgrade your Gladiator, dismember opponents in the arena and climb the Leaderboard. All for free!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527910/header.jpg?t=1670421080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527910/header.jpg?t=1670421080",
+    "coop": true
   },
   {
     "appId": 1502760,
@@ -122359,8 +122332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Legend of Karl is a 2.5D hack and slash platformer. You'll master various weapons while exploring the deep diabolical world. A quest struggling between Good and Evil, fight for Justice and what you Believe!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528860/header.jpg?t=1623402597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528860/header.jpg?t=1623402597",
+    "coop": false
   },
   {
     "appId": 1520810,
@@ -122494,8 +122467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This FPS bullet screen shooting game combines gravity reversal effects, allowing players to control a character that can change gravity to overcome challenges.The game offers four modes. Please note that this is my first game and may have bugs and design flaws. Apologies for any inconvenience caused",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527380/header.jpg?t=1785667010"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527380/header.jpg?t=1785667010",
+    "coop": false
   },
   {
     "appId": 1486330,
@@ -122512,8 +122485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Andromeda Zombies Colonies is an First Person Shooter video game featuring zombies. You awaken near a station on a red planet but an experiment turn wrong and now, hostile aliens have invaded the colonies, and they target you. You must survive using the weapons at your disposal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528920/header.jpg?t=1613017640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528920/header.jpg?t=1613017640",
+    "coop": false
   },
   {
     "appId": 1528570,
@@ -122521,8 +122494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An online 4 player Battle Royale FPS, where each player has an AI teammate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528570/header.jpg?t=1613920174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1528570/header.jpg?t=1613920174",
+    "coop": true
   },
   {
     "appId": 1534900,
@@ -122683,8 +122656,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prepare for &quot;Hell in Video Game Form&quot; in this brutal, tough as nails, retro, platforming-adventure game! Save your starving tribe by collecting riches within a spike filled dungeon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527670/header.jpg?t=1667458645"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527670/header.jpg?t=1667458645",
+    "coop": false
   },
   {
     "appId": 1454520,
@@ -122701,8 +122674,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The story follows a phone call between Noah and his wife, Sarah as they recall pivotal moments in their relationship. Peer into Noah's memories and relive the couple's happiest moments through choice based dialogue, a unique art-style, and an original soundtrack in this fully voice acted experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526750/header.jpg?t=1778094539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526750/header.jpg?t=1778094539",
+    "coop": false
   },
   {
     "appId": 1525540,
@@ -122746,8 +122719,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "After being away at college, you meet up with two of your friends at a local movie theatre. What starts out as a simple reunion, quickly unravels to be a gruesome murder mystery with your friend as the victim. It is now your mission to find out who did it, and how in this visual novel style game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526330/header.jpg?t=1705331149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1526330/header.jpg?t=1705331149",
+    "coop": false
   },
   {
     "appId": 1517390,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Unable to sleep, you navigate a quiet condo complex. There's no rush - just you, the building, its inhabitants, and the stories they hold.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3739210/9d2281e6bb5a01e205bda74eab8b94be2e475bf8/header.jpg?t=1785535959",
+    "coop": false
+  },
+  {
+    "appId": 5145640,
+    "name": "Battle Bot Tactics Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145640/43f564520682005e6a606d218b3d41a3f634437e/header.jpg?t=1794401839",
+    "coop": false
+  },
+  {
+    "appId": 5320230,
+    "name": "Saintess Anno Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320230/ba0d634081860a8dd1236f49457a1055b049d0af/header.jpg?t=1792612675",
+    "coop": false
+  },
+  {
+    "appId": 4998960,
+    "name": "Imperionis Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Command a Roman centuria during the first 24 days of the campaign in Gaul. Make decisions, manage your camp, and fight three hex-based tactical battles manually or with real-time autobattle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998960/bed233b2f04099d7231ebf7267ed4ad3ee0be5ba/header.jpg?t=1792792629",
     "coop": false
   }
 ];
