@@ -26090,15 +26090,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062580/a22bd3de46849153762ba2247cb280ba30d1d75a/header.jpg?t=1792422017"
   },
   {
-    "appId": 5069930,
-    "name": "Circuit Brakers Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Circuit Brakers is a kart racing game about robots, physics and a lot of customisation. Build a robot, choose your items, and race with up to 8 players across a variety of bizarre tracks! With mechanics that are easy to learn but hard to master, can you become the champion robot racer?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069930/e844ec81fbac23c68cf99f1c4dc911cc6b5bfdb9/header.jpg?t=1792422011"
-  },
-  {
     "appId": 5321840,
     "name": "Whimpact! Demo",
     "kind": "demo",
@@ -72323,15 +72314,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095050/b7852a48b2e59b050cab6b6a16a81624da72d60a/header.jpg?t=1789113752"
   },
   {
-    "appId": 5069300,
-    "name": "Aviator Beta Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your first airline in this turn-based strategy demo. Learn in Flight School, then connect 31 cities from a New York base in a five-year scenario (1955–1959). Buy aircraft, plan routes and outsmart rival airlines. Save locally and return for another strategy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069300/463f29bca96f873b154e481a8a90504e2a72c474/header.jpg?t=1794499811"
-  },
-  {
     "appId": 5072550,
     "name": "Ghost in the SQL Data Demo",
     "kind": "demo",
@@ -82214,15 +82196,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072480/5f12c0e89de507bfc21cc1815a6a3ebe0542ccf6/header.jpg?t=1790712383"
   },
   {
-    "appId": 5069870,
-    "name": "Avalon Jewels 3 Collector's Edition Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Play the free demo of this fantasy Match-3 adventure! Experience the opening chapter across 17 handcrafted levels, battle the Shadow King's minions, master magical powers, and choose between Relaxed or Puzzle Mode as you begin your journey through Avalon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069870/fdf0369d3a9fb33b33a0cb7234c5143d2dc99f26/header.jpg?t=1787250104"
-  },
-  {
     "appId": 4803800,
     "name": "Clicky Keys Demo",
     "kind": "demo",
@@ -82779,15 +82752,6 @@ export const verifiedGames: Game[] = [
     "description": "Turn a peaceful island into a giant ecosystem in IDLAND! Gather resources, automate production, and expand your territory block by block in this relaxing incremental builder. No stress, no rush progress at your own pace and create the ultimate map.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5098210/ecf940e41784a1a0b687bdeaa265541e606d34bc/header.jpg?t=1790778642"
-  },
-  {
-    "appId": 5068080,
-    "name": "Monty's Idle Mine Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A relaxing idle desktop companion game about a little cozy miner living at the bottom of your screen. Watch Monty mine, upgrade his skills and minerals to yield more coins, find or purchase his 142 little treasures, and decorate his tiny world. All while you work, study, or just relax!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5068080/0299f8eb9b993fa6e1a2efd0170298a630f6fd78/header.jpg?t=1791548136"
   },
   {
     "appId": 5099400,
@@ -88528,8 +88492,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Free Hardcore PvP Fantasy Card Game with progression and reward systems made for competitive card game players. Play as one of 11 heroes with no card restrictions. Use energy augments that complement your playstyle, express your skill with new mechanics and no RNG cards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1553390/header.jpg?t=1796310849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1553390/header.jpg?t=1796310849",
+    "coop": true
   },
   {
     "appId": 2655840,
@@ -91345,8 +91309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Expedition Agartha is a high-stakes first person slasher. Loot ancient treasures, conquer mythological enemies, and extract to safety - alone or up to groups of three. Gear up and launch your expedition in the first and only medieval extraction looter available on Steam!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552620/header.jpg?t=1785195387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552620/header.jpg?t=1785195387",
+    "coop": true
   },
   {
     "appId": 2581590,
@@ -101002,8 +100966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zhiel's Mystery follows Chief Detective Jacob Snydor and his path to rescue the mayor of Zhiel's from the infamous criminal, Edmund Newton. In his path, Newton has established intricate rooms full of puzzles and obstacles for Snydor to complete to rescue the mayor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552510/header.jpg?t=1677067745"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552510/header.jpg?t=1677067745",
+    "coop": false
   },
   {
     "appId": 2208530,
@@ -118084,8 +118048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a quest for redemption in the breathtaking realm of old Earth, where battles for glory never cease. Soulhunters is a high-octane dueling simulation that pits you against fierce opponents in a variety of arenas. Join the fight and become the ultimate champion of Astora today!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554670/header.jpg?t=1681541059"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554670/header.jpg?t=1681541059",
+    "coop": true
   },
   {
     "appId": 1741140,
@@ -120046,8 +120010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dreams and Nightmares Public Beta, A CGDC Community game, is a purely free multiplayer Action RPG where 4 modern-day friends share in the dreams and visions found in the Book of Daniel developed by highly motivated volunteers in their spare time over 9 months.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554530/header.jpg?t=1705171029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554530/header.jpg?t=1705171029",
+    "coop": true
   },
   {
     "appId": 1600320,
@@ -120919,8 +120883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A small, lonely boy on a hopeful quest navigates through a dark and dreary motel. Dive into its mysterious, eerie atmosphere and find your way through the motel's strange puzzles, as it becomes increasingly clear that reality is not as it seems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552460/header.jpg?t=1619832505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552460/header.jpg?t=1619832505",
+    "coop": false
   },
   {
     "appId": 1584300,
@@ -121468,8 +121432,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Etienne, Hanae, Adélaïde, Lena, Marco, Tatiana, Jean-Christophe… Pendant l’espace d’une semaine, en suivant le temps d’une ville, découvrez leur vie. Tous et toutes ont leurs joies et leurs peines. Partagerez-vous leur conception de l’existence ?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554500/header.jpg?t=1617355772"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554500/header.jpg?t=1617355772",
+    "coop": false
   },
   {
     "appId": 1488380,
@@ -121729,8 +121693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scorestreaks, Weapons, Progression System, All for free! A First-Person shooter oriented towards fast-paced gameplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1553420/header.jpg?t=1634893231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1553420/header.jpg?t=1634893231",
+    "coop": true
   },
   {
     "appId": 1531300,
@@ -122017,8 +121981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Three of Cards is a movie-like noir card action game. The magician has a horrible relationship with insurance company A. Help the magician to take revenge on the key characters who have plunged him into hell, and shed light on his path. Because the process will be very dark and terrible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552250/header.jpg?t=1711987131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552250/header.jpg?t=1711987131",
+    "coop": false
   },
   {
     "appId": 1316870,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364200/51fac8e7691f5f1832d2a025d720581b11d6e1b5/header.jpg?t=1791485104",
+    "coop": false
+  },
+  {
+    "appId": 3671550,
+    "name": "Painted Echoes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Painted Echoes is a relaxing puzzle game where you absorb and shoot colors to repaint mismatched rooms.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3671550/743480c99738e585940eae4f042c94dc6fe95db4/header.jpg?t=1749165123",
+    "coop": false
+  },
+  {
+    "appId": 3734980,
+    "name": "A Simple job",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "💼 A simple task: Don’t press the red button. Sounds easy? 😏 Featuring an annoying voice, absurd endings, and too many achievements. Free. Pointless. Glorious. 🤡🔴",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734980/f229a975d433357df1b194a1e4076872b6b44b3e/header.jpg?t=1777993010",
+    "coop": false
+  },
+  {
+    "appId": 3453440,
+    "name": "Reap",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "One swing. One cut. One endless harvest.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453440/5fb3f3b53c45e1e6c7d72bc7833d7f88294a10ce/header.jpg?t=1749588206",
+    "coop": false
+  },
+  {
+    "appId": 3704970,
+    "name": "The Mountain And The Moron",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The Mountain and The Moron is a 3D Rage Platformer about a Uncle who is down on his luck, and watches a podcast telling him to &quot;Climb a mountain to become Enlightened&quot;.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3704970/477890f92e9d0f578beb7ffc4520450494fae16f/header.jpg?t=1759187634",
     "coop": false
   }
 ];
