@@ -31346,15 +31346,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274980/d92711f6b64a9c3499f9c3c87894d16752da5b03/header.jpg?t=1792155519"
   },
   {
-    "appId": 5075780,
-    "name": "M!RACLE home_page Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Roo and Wellington quit college to get famous, and their latest video got eighteen views... how much would you let a stranger “fix” after five years of that? This is the free demo of M!RACLE home_page, the 17th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075780/38b2a60b17fc7f427ed2693c5abb364ce1329e6a/header.jpg?t=1796290987"
-  },
-  {
     "appId": 5304940,
     "name": "A Simple job 2 Demo",
     "kind": "demo",
@@ -40569,15 +40560,6 @@ export const verifiedGames: Game[] = [
     "description": "Resurrect a fallen sky, one constellation at a time. Axiom of Stars is a calm, luminous logic puzzle game: 2048 puzzles across multiple constellations, each a new way to think, and new mechanics to figure out.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384560/2988edccf5e3474dd8647f34c0f966d3669e1966/header.jpg?t=1794926628"
-  },
-  {
-    "appId": 5075760,
-    "name": "Mortality... Please Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Kyte finally sits with Penelope in history class and calls a building by its old name... huh, the tutor’s only ever seen that name in letters. This is the free demo of Mortality... Please, the 16th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075760/15c2ee7c5afcb22f6c7ac6c0dd694905345c07a3/header.jpg?t=1796290986"
   },
   {
     "appId": 4978570,
@@ -54267,15 +54249,6 @@ export const verifiedGames: Game[] = [
     "description": "After storms and disease leave only nine people aboard a ship bound for the New World, food and water are running low, and illness has taken part of your memory. Get to know the eight remaining crew members again, face conflict and dwindling supplies, and survive the voyage.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144080/209eadc70b5bc5fdcdf27442b2a1b0d6b3c06aee/header.jpg?t=1794498527"
-  },
-  {
-    "appId": 5075740,
-    "name": "Murmuring of Moth Mouth Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Yuna’s behind on rent and she really needs to make this interview... the road’s empty, so why does her satnav keep adding minutes? This is the free demo of Murmuring of Moth Mouth, the 15th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075740/acc5c28f5b45058615993e0b8006f3b2040bdcc6/header.jpg?t=1796290972"
   },
   {
     "appId": 5316640,
@@ -69513,15 +69486,6 @@ export const verifiedGames: Game[] = [
     "description": "In Oathbreak Dungeons, you descend—alone or with up to three friends, locally or online—into a procedural abyss that never repeats itself. In every room, reality-warping cards alter your capabilities. Survive the chaos. Or become part of it.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d7ad4b2f8459305b233de656cda92aaf7bca0653/header.jpg?t=1789192462"
-  },
-  {
-    "appId": 5074930,
-    "name": "Mother;Above Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Vik’s checked his missing mother’s work record for years and it still just says “transferred Above”... what if he gets up there and she meant to leave him? This is the free demo of Mother;Above, the 14th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5074930/addb70f14ee5130a444839a9a535603ecdcef8ec/header.jpg?t=1796290972"
   },
   {
     "appId": 5206680,
@@ -85515,15 +85479,6 @@ export const verifiedGames: Game[] = [
     "description": "Penumbra is a shadow-manipulating rogue-lite shooter. Step into the shadows for double damage. Navigate procedurally generated maps, create your own dark zones, and exploit the shadows of your enemies. A strategic &quot;shadow-shooter&quot; where positioning changes everything!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079960/5586db611201a0139f56b46e4152175ef93c0b4a/header.jpg?t=1787991247"
-  },
-  {
-    "appId": 5075900,
-    "name": "We're Gonna Need More Fireballs Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "The fire branch is open. Everything else is behind glass. Three maps, four towers, twenty-six thousand bugs — and the last tunnel sends twenty thousand of them at once. Learn to burn. Rot, frost and storm are waiting in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075900/45a6fb35d1ee58df265501c957f35d98686974f0/header.jpg?t=1795376991"
   },
   {
     "appId": 5082860,
@@ -111280,8 +111235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Smithworks is a first-person 3D cooperative multiplayer game where players play as fledgling blacksmiths. It is a humorous and chaotic experience where players will need to communicate effectively in order to craft these weapons quickly before the customers get angry.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568540/header.jpg?t=1679933668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568540/header.jpg?t=1679933668",
+    "coop": true
   },
   {
     "appId": 1860150,
@@ -114701,7 +114656,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "In Line Strike game, you get the role of the commander of a small army. All you need to do is select the type of troops and install it on the battlefield. The game does not require a quick reaction and microcontrol, only knowledge of the stats of your units and tactical ingenuity.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1708629605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1796742703"
   },
   {
     "appId": 1304510,
@@ -116419,8 +116374,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Star Pilot is all about Multiplayer Space Combat. You start with a Fighter and a Personal Space Station plus enough credits and items to fight in 3 different Arenas with 3 Modes. Star Pilot is Free; Win XPs and extra credits and unlock new Ships, Ranks and Ammos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1564520/header.jpg?t=1647537317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1564520/header.jpg?t=1647537317",
+    "coop": true
   },
   {
     "appId": 1706390,
@@ -117544,8 +117499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dreams Of Adventure brings you in a world of medival fantasy where you chose how to play and impact the world around you. Will you help a person in need? Want them to pay you for help? Perhaps... you end their life and take the bellongings...? The choice is yours!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1564840/header.jpg?t=1784966307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1564840/header.jpg?t=1784966307",
+    "coop": false
   },
   {
     "appId": 1624780,
@@ -118075,8 +118030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Sand Dunes is an action game with shooter and bullet hell elements in which you will fight to save the remains of your people. The ancient Gods have been corrupt and they must rest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566610/header.jpg?t=1636587318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566610/header.jpg?t=1636587318",
+    "coop": false
   },
   {
     "appId": 1694290,
@@ -119821,8 +119776,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Help Fluff labs conquer the world (of the snack industry) by mixing chemicals. In this first person logic puzzle game you need to figure out what colours to mix, seperate and react to finish each level. In each level you race against time to satisfy corporate to advance to the next stage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1565850/header.jpg?t=1623497602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1565850/header.jpg?t=1623497602",
+    "coop": false
   },
   {
     "appId": 1610820,
@@ -120478,8 +120433,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Atlantica Europe is a free-to-play (F2P) massive multiplayer online role-playing game (MMORPG), with a tactical combat system. Venture out in to the world of Atlantis where you'll find otherworldly monsters, amazing gear, and even more battle-hardened adventurers like yourself.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563940/header.jpg?t=1734321826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1563940/header.jpg?t=1734321826",
+    "coop": true
   },
   {
     "appId": 1571190,
@@ -121369,8 +121324,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ProtoStone is a card game with local split-screen multiplayer (Offline), 4 different classes and over 150 different cards to collect.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567550/header.jpg?t=1617283840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567550/header.jpg?t=1617283840",
+    "coop": true
   },
   {
     "appId": 1560540,
@@ -121387,8 +121342,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This shareware floppy classic transports you to an alternate early 1990s, where the first person genre began not as a 3D adaptation of the side scrolling and top down shooters that came before, but rather as an adaptation of the 80s beat 'em up/hack n' slash classics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566570/header.jpg?t=1679720530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1566570/header.jpg?t=1679720530",
+    "coop": false
   },
   {
     "appId": 1483890,
@@ -121576,8 +121531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Wanna know about yourself better? Apply for a free lQ test provided by a Nobei Prize-winning doctor! The world's best experts will visit your house. You just need to solve a simple quiz.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567370/header.jpg?t=1777434792"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567370/header.jpg?t=1777434792",
+    "coop": false
   },
   {
     "appId": 1557100,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "WORLD EATER is a bossfight game about an underpaid astronaut fighting a giant worm in space. Fight your way through varying planets and defeat the colossal worm!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609130/header.jpg?t=1748623286",
+    "coop": false
+  },
+  {
+    "appId": 4922270,
+    "name": "Noah & The Cosmic Cleanup Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922270/4eb002a87fbf49c242029093c7a201e8d3ce6d24/header.jpg?t=1791475767",
+    "coop": false
+  },
+  {
+    "appId": 5309230,
+    "name": "Pre-Warp Age Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309230/1f0acdec26afaa08e413b4a7ae533ac965aef7b5/header.jpg?t=1791475727",
+    "coop": false
+  },
+  {
+    "appId": 5090460,
+    "name": "FIND KITTENS 12: Pirates Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090460/b106f5ef1c72e77b778298ce03a57c42daa5ccd9/header.jpg?t=1791475690",
+    "coop": false
+  },
+  {
+    "appId": 5092650,
+    "name": "唐宫诗与谋 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5092650/00c72862644b0404801e9d2d0a03ce95d9babefb/header.jpg?t=1791475553",
+    "coop": false
+  },
+  {
+    "appId": 5364270,
+    "name": "Spin Top Idle Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364270/b5e9838f1111033f5d36868f90c9e23b8b349feb/header.jpg?t=1791475548",
     "coop": false
   }
 ];
