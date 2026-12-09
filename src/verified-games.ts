@@ -78578,15 +78578,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096000/0f8d158cb89e94da0fe917bb08c700e16d22d6db/header.jpg?t=1792000861"
   },
   {
-    "appId": 5053620,
-    "name": "Stay with me Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the opening chapter of Stay With Me. Explore a house consumed by grief, solve disturbing puzzles, care for an elderly woman with dementia, and uncover the first terrifying secrets waiting inside.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053620/cd6aeb5f78be3f84a46c28e86d5b1de566dee6ae/header.jpg?t=1793033654"
-  },
-  {
     "appId": 5081840,
     "name": "Digital Hunger Demo",
     "kind": "demo",
@@ -82248,15 +82239,6 @@ export const verifiedGames: Game[] = [
     "description": "Kittycat Couture is a cozy sandbox dress-up game about making outfits for cats. Style island residents, discover new designers, and fill your closet in this cozy game about appreciating fashion!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1787779340"
-  },
-  {
-    "appId": 5056040,
-    "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Restore order to The Hearth &amp; Barrel in the Shelves And Sorcery demo! Organize over 1,000 scattered fantasy items at your own pace, unlock Sorceries and Enchantments, and experience the magical tools and satisfying organization of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056040/3177abb9859b2bb42033a3c3ce7afd14f30bfb71/header.jpg?t=1787258139"
   },
   {
     "appId": 4999540,
@@ -85947,15 +85929,6 @@ export const verifiedGames: Game[] = [
     "description": "The Anomalous Backrooms is a psychological observation horror game set in various portions of the backrooms. Study each room, decide whether something has changed, and choose the correct exit. Get eight right to escape. Make one wrong choice, and the loop resets.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003230/c2d2fb731235a404d98a61f80fa5ae32e03d8906/header.jpg?t=1786687364"
-  },
-  {
-    "appId": 5054020,
-    "name": "Feedmaster Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Feedmaster is a strategy game about recommendations. Study users’ interests and emotions, turn creators, ads, and ideas into posts they’ll like, then combine users, tags, and traits to meet rising weekly goals and convert clicks. Where users—and the world—end up is something to worry about later.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054020/cab3c8db6104b6ff2483c33d19913fefdfcfb778/header.jpg?t=1794318010"
   },
   {
     "appId": 5067330,
@@ -104647,8 +104620,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Original Auto Chess",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530300/header.jpg?t=1796344864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530300/header.jpg?t=1796344864",
+    "coop": true
   },
   {
     "appId": 2163450,
@@ -115429,8 +115402,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Paper Glider is a construction-paper-styled game in which you control a gliding paper triangle through a series of 70 colorful levels. The controls are simple but difficult to master, leading to a challenging and rewarding gameplay experience. Learn to master your momentum to complete all 7 worlds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531190/header.jpg?t=1648217973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531190/header.jpg?t=1648217973",
+    "coop": false
   },
   {
     "appId": 1627280,
@@ -120586,8 +120559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kaigrad - is a non-linear visual novel in the genre of dark fantasy. The action takes place in a world where Light comes only from people, animals and all living things. The darkness is near. You have to find out what happened here, who is to blame for this and try to fix it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530760/header.jpg?t=1623810742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530760/header.jpg?t=1623810742",
+    "coop": false
   },
   {
     "appId": 1586890,
@@ -121873,8 +121846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Triumph over friends in this chaotic arcade battle royale game for up to 8 players. Jump online, grab a sword, load your bazooka, and be the last knight standing in this free-to-play version of Knight Squad 2.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529560/header.jpg?t=1618327388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529560/header.jpg?t=1618327388",
+    "coop": true
   },
   {
     "appId": 1462470,
@@ -121936,8 +121909,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on an epic journey in this hardcore Multiplayer RPG! As a Galactic Cadet, you and your Combat Squad of friends must brave hostile worlds in search of valuable loot and resources. Craft powerful gear, slay otherworldly creatures, and save the galaxy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531300/header.jpg?t=1616151213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531300/header.jpg?t=1616151213",
+    "coop": false
   },
   {
     "appId": 1559810,
@@ -121963,8 +121936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sixth extinction is a dark, narrative-driven experience about extinction and discovering the true nature of yourself. Can you outwit the obstacles in your way, uncover the truth and begin a change?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531070/header.jpg?t=1688174388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531070/header.jpg?t=1688174388",
+    "coop": false
   },
   {
     "appId": 370770,
@@ -122071,8 +122044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ulna Online is a free multiplayer electronic game (MMORPG) developed by Moscano. It started to be created in 2017. In it, players can develop the skills of their characters, search for treasures.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529860/header.jpg?t=1787664845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529860/header.jpg?t=1787664845",
+    "coop": true
   },
   {
     "appId": 1529470,
@@ -122080,8 +122053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "As an Ethereal Estate agent, your job is to make a mess out of a mansion and its helpless inhabitants. Never before has a ghost unleashed such devastating chaos... until now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529470/header.jpg?t=1698691008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529470/header.jpg?t=1698691008",
+    "coop": true
   },
   {
     "appId": 659840,
@@ -122359,8 +122332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Worn Thin is totally, definitely, absolutely not a rage game. You play as a medical pill, on a 3-D platforming quest to heal someone. Travel through a 100% totally accurate representation of the human body, in hopes to reach your goal!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530150/header.jpg?t=1644993267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530150/header.jpg?t=1644993267",
+    "coop": false
   },
   {
     "appId": 1476430,
@@ -122413,8 +122386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The puzzles in this special Valentine Edition are all about love. Choose from a great amount of romantic puzzles in HD-quality and adjust the way you would like to play to your own preference. You get to decide for yourself how many pieces your puzzle may contain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529410/header.jpg?t=1675412730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529410/header.jpg?t=1675412730",
+    "coop": false
   },
   {
     "appId": 1521690,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Command a Roman centuria during the first 24 days of the campaign in Gaul. Make decisions, manage your camp, and fight three hex-based tactical battles manually or with real-time autobattle.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998960/bed233b2f04099d7231ebf7267ed4ad3ee0be5ba/header.jpg?t=1792792629",
+    "coop": false
+  },
+  {
+    "appId": 2469550,
+    "name": "Mortanis Prisoners Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Mortanis Prisoners Prologue is a first part of the full game: Mortanis Prisoners.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2469550/57aa264782fa63bf3f9d973fa0aba00921571948/header.jpg?t=1750387851",
+    "coop": false
+  },
+  {
+    "appId": 3781190,
+    "name": "Enrobssyba",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Enrobssyba is a dark fantasy roguelite that thrusts you into a shadowed, ever-changing dungeon, teeming with enemies, upgrades, and untold power.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3781190/c0a81beddd5952eba0730e20606ebc6fe4db908c/header.jpg?t=1757430623",
+    "coop": false
+  },
+  {
+    "appId": 3784690,
+    "name": "Calm the Storm",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A free narrative experiment in accessible gaming.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784690/3060d1d62cb057b9735aaf5bf29ab21132cc8b61/header.jpg?t=1765835743",
     "coop": false
   }
 ];
