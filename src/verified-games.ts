@@ -35630,15 +35630,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279440/9260cdbc443465e25ba1ba03b1a7c8f7e3676c4e/header.jpg?t=1792405097"
   },
   {
-    "appId": 5066900,
-    "name": "Server-Admin Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Build your datacenter empire from scratch. Buy hardware, manage contracts, hire staff and outsmart rivals. Face random events, hack the competition and survive the market. Moddable. Multiplayer. No two runs alike.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066900/c4633d119175d95f2a19702031b85d5633b5cd39/header.jpg?t=1791994063"
-  },
-  {
     "appId": 5378560,
     "name": "Yandere Apocalypse Demo",
     "kind": "demo",
@@ -64097,15 +64088,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146370/ff20a9be55a4aa321ba6894dfcd39877c71a0950/header.jpg?t=1792678298"
   },
   {
-    "appId": 5066600,
-    "name": "Plum Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Plum is a 3d cozy platforming and collectathon game where you will have to roll and bounce through the valley in search for home. On your way, meet different ghost plums each which a story to share. This game is a colorful stylized short adventure (about 1h) made to chill or speedrunning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066600/389b1c5c237104e6d91e4332c65c13466abcd552/header.jpg?t=1790000796"
-  },
-  {
     "appId": 5089070,
     "name": "Trouble in Potion High Demo",
     "kind": "demo",
@@ -73376,15 +73358,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206180/d8f8f1dd571d0f6d455031c69641194e15181d71/header.jpg?t=1788694636"
   },
   {
-    "appId": 5067140,
-    "name": "Tasty Chef Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Tasty Chef is a cozy restaurant management and cooking game where you build and expand unique restaurants, design menus, order ingredients, prepare dishes step by step, hire helpful staff, and serve customers alone or with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067140/6b9a5aacc9303f8bac2255b7acef8780a568a1e5/header.jpg?t=1790846667"
-  },
-  {
     "appId": 5116710,
     "name": "Blue Dimension: Save the Game Demo",
     "kind": "demo",
@@ -82457,15 +82430,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510030/c9d818bd41686b0e0176b9986e0bc93d6c195c1d/header.jpg?t=1787184093"
   },
   {
-    "appId": 5065900,
-    "name": "Train Trek Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Tower defense on rails. Wake the last war-train in a steampunk world that needs you: build your armored consist car by car, bristle it with turrets, and harvest fuel on the move as you hold the line across a vibrant frontier. Capture towns, upgrade your train, and follow a lone survivor onward.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065900/af34d8fe1cad62fb9cee3a9c0f4863bb708ba69b/header.jpg?t=1795918339"
-  },
-  {
     "appId": 5091300,
     "name": "Slice of Fortune Demo",
     "kind": "demo",
@@ -86037,15 +86001,6 @@ export const verifiedGames: Game[] = [
     "description": "Step into the shoes of an electronics technician and repair damaged devices: receivers, phones, speakers, and more. Solder, diagnose, replace components, earn money, and grow your workshop!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787060/dab097f4a758042879548bc53e06832fa06300db/header.jpg?t=1792491203"
-  },
-  {
-    "appId": 5066300,
-    "name": "Go Next! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Grow exponentially stronger as you survive hordes of monsters across 9 different worlds. Gather resources, level up, build your skill tree, and parkour your way out of chaos!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066300/fd2ef71b9537f3fff25f47e9ec5ea92ae290b7b8/header.jpg?t=1792604144"
   },
   {
     "appId": 5070010,
@@ -99724,8 +99679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jamie's Toy Box is a VR playroom simulator heavily inspired by toys and child-like imagination. Interact with all the fun toys and mystery buttons at your disposal or build your dream structure. But do not be fooled, this is more than just a simple room. Let your imagination run free!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1550280/header.jpg?t=1795966482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1550280/header.jpg?t=1795966482",
+    "coop": false
   },
   {
     "appId": 2107170,
@@ -112774,8 +112729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Factions, countries and empires that have truly existed in the real history await you. The only difference is that it is in your hand to rewrite their history. Become the ruler of any country you want and lead your nation from small village to the way to be the magnificent empire!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551220/header.jpg?t=1651759882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551220/header.jpg?t=1651759882",
+    "coop": true
   },
   {
     "appId": 1928800,
@@ -120226,8 +120181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You wake up in your cell, but this time the door is open and strange creatures will chase you across amazing worlds. You have to look for objects and tools scattered in the labyrinth that can be used to finally stop this threat. Only then you can come back to the peace of your cell.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547370/header.jpg?t=1723046339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547370/header.jpg?t=1723046339",
+    "coop": false
   },
   {
     "appId": 1315240,
@@ -120883,8 +120838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's 1999 and your friend sends you a floppy disk, titled &quot;RemBo&quot;. It turns out to be the installer for an old BBS service, filled with both strangers and a familiar face. How are you going to use it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1549200/header.jpg?t=1690890883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1549200/header.jpg?t=1690890883",
+    "coop": false
   },
   {
     "appId": 1436210,
@@ -121441,8 +121396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Race On Ice 2021 Pro is an ice racing game where you can drive the drivers of the year 2021 . The goal is very simple, you take a driver and try to win the race. But be careful because depending on the driver you take, it will be more difficult to win the race.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551910/header.jpg?t=1660924103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551910/header.jpg?t=1660924103",
+    "coop": false
   },
   {
     "appId": 1294720,
@@ -121765,8 +121720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Wow Dance is a revolutionary VR APP that utilizes million-dollar professional spatial video capture technology to recreate dynamic 3D human figures in 1:1 scale. This app allows you to observe beautiful girls in 360 degrees without any dead angles, as if they are standing right in front of you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547070/header.jpg?t=1725957290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547070/header.jpg?t=1725957290",
+    "coop": false
   },
   {
     "appId": 1553420,
@@ -121963,8 +121918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Farlight Commanders: Prologue is the first mission of an upcoming cooperative sci-fi shoot'em up. Play with friends up to 4. Drive a spaceship where each player has an unique role.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1548860/header.jpg?t=1630521994"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1548860/header.jpg?t=1630521994",
+    "coop": true
   },
   {
     "appId": 1541710,
@@ -122026,8 +121981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A world consumed by a dark forest - filled with strange creatures, strange cultures and even stranger people - and two wannabe intellectuals desperately trying to make sense of it all. This book was their best attempt.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1550660/header.jpg?t=1614967017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1550660/header.jpg?t=1614967017",
+    "coop": false
   },
   {
     "appId": 1480930,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The city of Pulsanh is left in the dark after its power source escapes. Navigate the city, confront the Absent, and stop the beasts from causing more chaos.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678160/c2576f094c0d7c3594e3f82e8cefed949718a82d/header.jpg?t=1752011486",
+    "coop": false
+  },
+  {
+    "appId": 5345350,
+    "name": "Dusted Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345350/7aea3f6f942d1599039e5d05015d955e23e21536/header.jpg?t=1796724995",
+    "coop": false
+  },
+  {
+    "appId": 5346080,
+    "name": "Let It Melt Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346080/2cdfe0a0ffe97708fd2fd6064b583547dd9df6ff/header.jpg?t=1791485916",
+    "coop": false
+  },
+  {
+    "appId": 5383600,
+    "name": "Chaos Trigger Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383600/4fac335d56fa473400632260e5a75a50b99b9c8e/header.jpg?t=1791485546",
+    "coop": false
+  },
+  {
+    "appId": 5377590,
+    "name": "Monsters Can Cook Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377590/1e489f49aeeff15803e5178a74cdcfcfb970f7c4/header.jpg?t=1791485325",
+    "coop": false
+  },
+  {
+    "appId": 5364200,
+    "name": "YoYo Blade Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364200/51fac8e7691f5f1832d2a025d720581b11d6e1b5/header.jpg?t=1791485104",
     "coop": false
   }
 ];
