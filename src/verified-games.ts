@@ -69551,15 +69551,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199190/8d73c4c381d365a0b7ecaad25339c35e8e7aa4b6/header.jpg?t=1791490166"
   },
   {
-    "appId": 5070940,
-    "name": "Dice Tiny Town Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy dice town builder with a brainy tetromino twist. Three dice decide the shape, building, and nature you fit into your little sketchbook town — the warm yet brain-teasing joy of tetromino placement. Use stars to fine-tune the dice, and satisfy the fussy visitors and animals in town.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070940/289188eccf21fc0ae051c12aa045d8b5897dad59/header.jpg?t=1794336434"
-  },
-  {
     "appId": 3110570,
     "name": "迷途梦境 Lost Dream Chronicle demo",
     "kind": "demo",
@@ -74159,15 +74150,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157130/55b03cf81dbba0a4b1cf2404aef57a213fe5f50a/header.jpg?t=1788417858"
   },
   {
-    "appId": 5072060,
-    "name": "Temple 13 - Time Collapse Demo",
-    "kind": "demo",
-    "genre": "Free To Play",
-    "description": "A first-person game where you explore a mysterious ancient temple and search for anomalies. Carefully observe your surroundings, spot changes, and determine what has changed. As you progress, the anomalies become increasingly dangerous, leading you deeper into a mysterious labyrinth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072060/6172fa1d826e4e951dc760af3addca8451820f1c/header.jpg?t=1788415073"
-  },
-  {
     "appId": 5174160,
     "name": "Backlot: Hollywood Studio Tycoon Demo",
     "kind": "demo",
@@ -77010,15 +76992,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075240/7a4ec0c23d2f4496c35831e5cce97916a0006375/header.jpg?t=1793053535"
-  },
-  {
-    "appId": 5072200,
-    "name": "Sakura Shiren Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Hold out against endless waves of anime yokai with up to 7 friends. Draft run-changing blossom buffs between waves, spend petals on weapons and upgrades, and face 25 hand-drawn bosses that scale to your squad. Demo stops at wave 20",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072200/c0f93d0cbcc022e16f3da9be70600467f7ac302d/header.jpg?t=1788611470"
   },
   {
     "appId": 5155280,
@@ -85715,15 +85688,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/4810d262492ad073fb2bc9cd77a84154bdb96b96/header.jpg?t=1794127104"
   },
   {
-    "appId": 5071330,
-    "name": "Perfect Route Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Perfect Route is a billiards puzzle game centered on route planning. Plan the direction and path of each shot, make use of various special mechanisms, overcome carefully designed challenges, and find the Perfect Route through each level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071330/cc6e64fe62438b41abe2ba6526f57bf58df1fa89/header.jpg?t=1793672033"
-  },
-  {
     "appId": 5059070,
     "name": "Sanitecty Demo",
     "kind": "demo",
@@ -85812,15 +85776,6 @@ export const verifiedGames: Game[] = [
     "description": "Bomber Angel Bombriel – FOREVER THE KINGS – is a top-down free-scrolling bomb-placement action/shooter that shares the same lineage as classic masterpieces like RoboWarrior (NES). It’s a fresh new game dressed in pastel, cute visuals—nostalgic in spirit, yet with noticeably improved controls.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076140/553a81ec0d63d1c031f6cb2ba69def12dcf7de8b/header.jpg?t=1789380760"
-  },
-  {
-    "appId": 5072110,
-    "name": "Soccer Club Story Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Build a football club from nothing. Start in the seventh division, recruit and develop players, shape your tactics, and watch every match play out in a charming voxel 3D stadium. Turn a small club into champions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072110/262508afe9b500cb3503b482c4b03441c805f023/header.jpg?t=1792467625"
   },
   {
     "appId": 2609190,
@@ -113495,7 +113450,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Break is a novel team-based MOBA. Choose your position, master unique abilities, and compete in fast-paced multiplayer showdowns.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358780/7e9048d63fd5a18ce87c733d247263c1d8f0cc23/header.jpg?t=1792683345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358780/7e9048d63fd5a18ce87c733d247263c1d8f0cc23/header.jpg?t=1796452960"
   },
   {
     "appId": 5313420,
@@ -116770,8 +116725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Qubie is an in-development platformer game designed to bring happiness and joy to all. Squash enemies, collect coins, and avoid various traps to progress through the levels. Oh and try to keep your cool!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559340/header.jpg?t=1764793239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559340/header.jpg?t=1764793239",
+    "coop": false
   },
   {
     "appId": 1805210,
@@ -117031,8 +116986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Who is a hero? Is this the one who gets up in the morning for an adventure? Or the one who fights for the good and prosperity? In general, you will need to decide which of you will be the hero and for what you will fight!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559460/header.jpg?t=1635889016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559460/header.jpg?t=1635889016",
+    "coop": false
   },
   {
     "appId": 1777800,
@@ -121315,8 +121270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Typo is puzzle-driven sidescrolling adventure. Find your way through a mysterious testing lab, type and spawn what you need to survive in this love letter to the puzzle-platformer, solving tens of unique puzzles in a hand-crafted world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555950/header.jpg?t=1712578800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555950/header.jpg?t=1712578800",
+    "coop": false
   },
   {
     "appId": 1489130,
@@ -121621,8 +121576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Cummerbund Bandersnatch in this quintessentially British point &amp; click comedy adventure as he explores the darker side of Victorian England, oblivious to its perils. Manipulate time, talk to a host of dubious characters and solve puzzles to get Bandersnatch out of a fix before it's too late.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1558970/header.jpg?t=1791462542"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1558970/header.jpg?t=1791462542",
+    "coop": false
   },
   {
     "appId": 1556860,
@@ -121630,8 +121585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Role Player is an Interactive movie game, you have to choose options and decide the fate of the main character. Our hero loves to play RPG games on the topic of technological disasters and post-Apocalypse, but he wants more entourage and adrenaline! Let's see how he`ll like it",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556860/header.jpg?t=1616600564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556860/header.jpg?t=1616600564",
+    "coop": false
   },
   {
     "appId": 1529560,
@@ -121666,8 +121621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Out Of The Shelter is a multiplayer session shooter with quest elements. You must first of all get out of the big bunker using one of the methods. Act quickly before you get ahead of you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557100/header.jpg?t=1627391170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557100/header.jpg?t=1627391170",
+    "coop": true
   },
   {
     "appId": 1536830,
@@ -121720,8 +121675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Veneficium is a cute and magical 3D platformer in which you help Alice uncover the faith of her coven. Alice has to use her magic to interact with different objects within a vast and magical world to overcome puzzles and obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559450/header.jpg?t=1616061658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559450/header.jpg?t=1616061658",
+    "coop": false
   },
   {
     "appId": 1531070,
@@ -121864,8 +121819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "OMFG: One Million Fatal Guns kicks back into action in this fast-paced, over-the-top, roguelike, first person shooter. Shoot your way through a robot-hijacked space station, collecting more and more powerful guns as you go. There are over 30 million differently named guns at your disposal!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555710/header.jpg?t=1670242092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555710/header.jpg?t=1670242092",
+    "coop": false
   },
   {
     "appId": 1558440,
@@ -121873,8 +121828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "二人で協力する脱出ゲーム。 エージェントとハッカーに分かれ、ギミックを解除しながら脱出を目指す。 一人じゃ出来ない、二人だからこそ体験できる新感のオンライン協力の覚脱出ゲーム。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1558440/header.jpg?t=1716183868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1558440/header.jpg?t=1716183868",
+    "coop": true
   },
   {
     "appId": 1548860,
@@ -122017,8 +121972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a time traveling wizard who's being chased by a timeless entity known only as the Void. Learn to harness your time traveling abilities as you carefully maneuver through treacherous environments from both the past and the future in Time Jumper - Time Traveling Precision Platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555640/header.jpg?t=1614773850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1555640/header.jpg?t=1614773850",
+    "coop": false
   },
   {
     "appId": 1543330,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The Mountain and The Moron is a 3D Rage Platformer about a Uncle who is down on his luck, and watches a podcast telling him to &quot;Climb a mountain to become Enlightened&quot;.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3704970/477890f92e9d0f578beb7ffc4520450494fae16f/header.jpg?t=1759187634",
+    "coop": false
+  },
+  {
+    "appId": 5367370,
+    "name": "The Final Exhibit Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Explore a mysterious museum, restore corrupted works of art, and uncover the truth behind the presence lurking within.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367370/f9ab5d9cbe468a5d730ff4425e4979af70a323d7/header.jpg?t=1791747465",
+    "coop": false
+  },
+  {
+    "appId": 5230170,
+    "name": "Sort the Tapes! Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Sort the Tapes! Demo — уютная игра о сортировке VHS-кассет в американском видеопрокате начала 2000-х. Изучай обложки, ищи подсказки на видеомагнитофоне, принимай возвраты от клиентов и наведи порядок, прежде чем Рэй отправится в отпуск!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230170/32bb0e77079a4bd5be56c75049680937755f5f1c/header.jpg?t=1792496982",
+    "coop": false
+  },
+  {
+    "appId": 5339840,
+    "name": "Aegis Vanguard Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339840/263524e1b6791e72310425a853975ecf135fc939/header.jpg?t=1791478650",
+    "coop": false
+  },
+  {
+    "appId": 5322380,
+    "name": "On the Green: Endless Golf Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322380/68b3709e6c77ab3fb20de9d00f9d155a98ca476f/header.jpg?t=1795959605",
+    "coop": false
+  },
+  {
+    "appId": 4813640,
+    "name": "Bad Magpie Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are a magpie with one wing, a missing flock, and an unhealthy obsession with a fallen star. Steal shiny trinkets, cause chaos, and stick your beak where it doesn’t belong.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813640/e0d0beab7b4f0b9df63c47bb460f4e5a6bda7774/header.jpg?t=1791482875",
     "coop": false
   }
 ];
