@@ -861,10 +861,10 @@ export const verifiedGames: Game[] = [
     "appId": 1625450,
     "name": "Muck",
     "kind": "free",
-    "genre": "Выживание · Кооператив",
-    "description": "Собирайте ресурсы и переживайте волны монстров.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625450/header.jpg?t=1625163481"
+    "genre": "Action",
+    "description": "Muck is a survival-roguelike. Collect resources, find items &amp; build a base to survive for as long as you can.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625450/header.jpg?t=1625163481",
+    "coop": true
   },
   {
     "appId": 1568590,
@@ -35720,15 +35720,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214640/d5f3cb5d31f92397eaaf1f5800d277d7906d0569/header.jpg?t=1792064653"
   },
   {
-    "appId": 5107610,
-    "name": "Joker's Last Call Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A dark casino roguelike based on One Card, a fast and aggressive Korean card game rarely seen outside Korea. Stack attacks, counter two rivals, build rule-bending relic combinations, and reverse a deadly chain with a single Joker.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107610/32f1432fa96ee932b74dcbd2d2751044202a24ec/header.jpg?t=1791982388"
-  },
-  {
     "appId": 5372510,
     "name": "Photoncytosis Demo",
     "kind": "demo",
@@ -54564,15 +54555,6 @@ export const verifiedGames: Game[] = [
     "description": "Redline Horde is a high-octane vehicular action roguelike. Drive, drift, and survive against relentless swarms of enemy cars. Upgrade your weapons, collect XP gems, and build the ultimate combat machine in this intense bullet heaven on wheels. Can you outrun the horde?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322730/fe0158b963c289c26a2a6cd662e87fb3d7dfd09d/header.jpg?t=1791113314"
-  },
-  {
-    "appId": 5107760,
-    "name": "Baskets and Blooms Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow what you sell and sell what you grow in this cozy, pressure-free third-person farmer's market simulator. Choose your agricultural identity, nurture your farm at your own pace, play road-trip minigames, and serve customers face-to-face as your small business blooms!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107760/d0cc1a4808c33dd29f9c200c9c22f728f84c8483/header.jpg?t=1790896986"
   },
   {
     "appId": 5211900,
@@ -76965,15 +76947,6 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to DwarVein, a world where you, a trusty dwarf venture forth into inhabited caves on the search for valuable Gems. Careful though, there are creatures lurking in the dark abyss. They have stolen your trusted companions and hid them within the caves! Will you achieve the highest score!?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149370/f59c36de68cd33e405039cf903c9c52ba49e6973/header.jpg?t=1788270501"
-  },
-  {
-    "appId": 5107470,
-    "name": "Bumper Bout Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Competitive PvP pinball! Defend your drain while scoring points to send more trouble at your opponent. Play Local Versus or battle the CPU across two stages with Nova and Redjack in this free Bumper Bout demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107470/55e1ef24eda39408e03acb5a6534e716b19768ad/header.jpg?t=1788267540"
   },
   {
     "appId": 5176980,
@@ -114691,8 +114664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hey, so you're the chosen one? Welcome to your new home, your village! Build it up, develop it, take care of the needs of its inhabitants and fight the evil that haunts your village. But the most important thing is, can you solve the mystery of the village?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627280/header.jpg?t=1725808676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627280/header.jpg?t=1725808676",
+    "coop": false
   },
   {
     "appId": 1775110,
@@ -117274,8 +117247,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mageo is a Free Network Adventure With Leaderboards",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1628010/header.jpg?t=1633332409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1628010/header.jpg?t=1633332409",
+    "coop": true
   },
   {
     "appId": 1755130,
@@ -118570,8 +118543,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A prequel to 2236 A.D. which features a nonsensical story between man and AI that seems heartwarming but may actually be heartwarming. In other words, it's a visual novel about how Masuko is cute.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627520/1ac42bf6d1c88606ca2201399fc35a78e20156de/header.jpg?t=1759445231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627520/1ac42bf6d1c88606ca2201399fc35a78e20156de/header.jpg?t=1759445231",
+    "coop": false
   },
   {
     "appId": 1684510,
@@ -119263,8 +119236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Designed for the rehabilitation training of the elderly and people with disabilities, this VR game provides a simulated learning environment for players to develop their motor, cognitive and life skills as well as express through artmaking within the playful experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624980/header.jpg?t=1624101353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624980/header.jpg?t=1624101353",
+    "coop": false
   },
   {
     "appId": 1652780,
@@ -119290,8 +119263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Last Stand is a 3D first person survival shooter game made in Unreal Engine. The player's objective is to acquire artifacts while defeating robots who have invaded earth to prevent the end of the world. The game features 5 unique levels created by the crew at nonPareil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627410/header.jpg?t=1624028222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627410/header.jpg?t=1624028222",
+    "coop": false
   },
   {
     "appId": 1656860,
@@ -119389,8 +119362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build realistic puzzles with thousands of pieces solo or online with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627610/header.jpg?t=1686492286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627610/header.jpg?t=1686492286",
+    "coop": true
   },
   {
     "appId": 1525900,
@@ -119470,8 +119443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue of Universe for Sale, a sci-fi narrative experience about human relationships and self-acceptance, follow the stories of the nameless Master, a mysterious cultist and Lila the universes vendor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627820/header.jpg?t=1779911247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627820/header.jpg?t=1779911247",
+    "coop": false
   },
   {
     "appId": 1554530,
@@ -119569,8 +119542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trap your friends, dodge spinning blades, and become a vengeful ghost in this fast-paced local multiplayer party brawler! Fully customizable chaos for up to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625610/header.jpg?t=1750167266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625610/header.jpg?t=1750167266",
+    "coop": true
   },
   {
     "appId": 1575160,
@@ -119749,8 +119722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Everyone is born with an appearance of some sort, but you simply don't seem to know what you are... It's time for a sweet adventure, one taking place in a civilization obsessed with a star in the sky... Run, jump, and cast your rays to uncover the puzzles and mysteries of this world...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1626370/header.jpg?t=1756477612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1626370/header.jpg?t=1756477612",
+    "coop": false
   },
   {
     "appId": 1614010,
@@ -126257,7 +126230,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Run, jump, and shoot lasers in this difficult and aesthetic action precision platformer. Built for fast play but not required, you will enjoy hand built levels with an immense variety of challenges. Customize your colors and realize your initiative. ESCAPE.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282110/header.jpg?t=1685391470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282110/header.jpg?t=1796672158"
   },
   {
     "appId": 304690,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A cyberpunk-themed band management simulation game where you recruit musicians, plan tours, release albums, and lead your band to the top of Music City's entertainment industry.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3597840/a53cd81a5431e7e4c4312864cb6f80022a359ad3/header.jpg?t=1751473096",
+    "coop": false
+  },
+  {
+    "appId": 4971960,
+    "name": "Deadroll Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Roll dice to build poker hands, stack powerful combos, and beat crooked dealers in a dark casino roguelike.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4971960/0b09ebd9582f1cbc1d8cb81f3255a18194a462cd/header.jpg?t=1792480722",
+    "coop": false
+  },
+  {
+    "appId": 5178850,
+    "name": "Nightshift; Nowhere Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178850/01fc060b8375e6d353dec5c7fc902dafd696a100/header.jpg?t=1792927836",
+    "coop": false
+  },
+  {
+    "appId": 5230040,
+    "name": "Coastal Cargo Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230040/0160ec829b16b4cdd2f7efb172bf3ccd40bc3aaa/header.jpg?t=1791437524",
     "coop": false
   }
 ];
