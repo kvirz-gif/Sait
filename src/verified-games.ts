@@ -45512,15 +45512,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239640/67cee86bc08eff86928bfe0b99295a6b2a6ec454/header.jpg?t=1791395214"
   },
   {
-    "appId": 5086540,
-    "name": "Sea Land Air: Four Nations War Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try secret deployment, hidden ranks and flag capture in three board-game modes against normal AI, plus the tutorial. The full game adds six-player 3v3 with drawn identities and private guesses, multiplayer, hard AI and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086540/51d8915e7395d4bea1263bd57dca13fcdd082722/header.jpg?t=1795281827"
-  },
-  {
     "appId": 5303110,
     "name": "Let Me Die Demo",
     "kind": "demo",
@@ -72593,15 +72584,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1788931287"
   },
   {
-    "appId": 5086280,
-    "name": "Boomsday Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086280/301a521b580ec29370b52d5018e4fe2c7dfb95ab/header.jpg?t=1788927680"
-  },
-  {
     "appId": 5113160,
     "name": "万象回廊：元素 Wanxiang Corridor: Elements Demo",
     "kind": "demo",
@@ -77543,15 +77525,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/ec76e31a558e3afee9a25b319957b7771766fd70/header.jpg?t=1796083867"
   },
   {
-    "appId": 5087160,
-    "name": "BLINDFOLD: Sound Chase Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "《BLINDFOLD: Sound Chase》 is an asymmetric online tag game where one blindfolded seeker faces off against several runners. An invisible seeker and runners who are in danger if they make a sound. A simple game of tag turns into a tense psychological battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087160/c8eda494fe93daffd31791c15003257c659db505/header.jpg?t=1792366869"
-  },
-  {
     "appId": 5001850,
     "name": "All Those Dungeons In Alva's Head Demo",
     "kind": "demo",
@@ -81600,15 +81573,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015160/dff19c74c54ee54281c3f353e9f9b5462b880a20/header.jpg?t=1787428716"
-  },
-  {
-    "appId": 5087340,
-    "name": "Hide Your Cash From Broke Roommates Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Hide Your Cash From Broke Roommates Your roommate is broke. Hide your cash so they can't see where, then find your broke roommate's last cash. Most cash wins. A 1–4 player party game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087340/0c9ad1304078b4d7adc906299b215bde8d322689/header.jpg?t=1795345916"
   },
   {
     "appId": 4689220,
@@ -118138,8 +118102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Anarchy: Wolf's Law – Action, fun, and total control! Capture territories, grow your business, and spread chaos throughout the world of Anarchy. Strengthen your grip on the regions, develop and establish production, crushing all those who stand in your way. A dynamic shooter with elements of RPG, survival, and management.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592680/header.jpg?t=1745030125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592680/header.jpg?t=1745030125",
+    "coop": false
   },
   {
     "appId": 1647780,
@@ -118156,8 +118120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A preview for Epiphany City- a creative puzzle game where you use magical picture frames to manipulate the world. Follow Lily, a girl who's lost all hope, as she imagines new objects &amp; reframes old ones to fulfill a sacred prophecy. Turn paintings to real life, change time, &amp; save the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593730/header.jpg?t=1653973710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593730/header.jpg?t=1653973710",
+    "coop": false
   },
   {
     "appId": 1511270,
@@ -118615,8 +118579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Creatures of Aether is a free-to-play card battler set in the Rivals of Aether universe. Play PvP ladder matches or PvE dungeons as you construct a deck with powerful elemental abilities.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593750/header.jpg?t=1685482641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593750/header.jpg?t=1685482641",
+    "coop": true
   },
   {
     "appId": 1563490,
@@ -119047,8 +119011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When your grandfather passes away and you inherit his café, it's a tall task for anyone. But with the help of 4 talented catboys, Cafe Kin'uan is ready for business in NEKOPARA - Catboys Paradise!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593310/header.jpg?t=1677886480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593310/header.jpg?t=1677886480",
+    "coop": false
   },
   {
     "appId": 1662670,
@@ -119596,8 +119560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Asymmetric multiplayer meets atmospheric horror",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592180/header.jpg?t=1623958970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592180/header.jpg?t=1623958970",
+    "coop": true
   },
   {
     "appId": 1639650,
@@ -119704,8 +119668,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A companion app for the Destinies board game from Lucky Duck Games. Destinies is a competitive, story-driven, game of adventure and exploration, mixing an app and a board game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593930/header.jpg?t=1772626484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593930/header.jpg?t=1772626484",
+    "coop": true
   },
   {
     "appId": 1610320,
@@ -119740,8 +119704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The meditative journey game about a tram driver. He is a sincere but humble dreamer who loves his job. And he also knows how to show love and sensitivity, like reading other people's desires. But what to do about it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592610/header.jpg?t=1623138669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592610/header.jpg?t=1623138669",
+    "coop": false
   },
   {
     "appId": 1631120,
@@ -120595,8 +120559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience conventional and automated drilling, SAGD, mining, processing, natural gas and liquids pipelines. Get up close and see the careers and leading-edge technologies that are transforming the Canadian energy industry.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591200/header.jpg?t=1620079641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591200/header.jpg?t=1620079641",
+    "coop": false
   },
   {
     "appId": 1451540,
@@ -120622,8 +120586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An adventure with the most unlikeliest of heroes. Gather support from unexpected places as you journey through an expansive, episodic story, full of cheesy humor, quirky characters, monologuing villains and TROPES. Many, many tropes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591360/header.jpg?t=1680730925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591360/header.jpg?t=1680730925",
+    "coop": false
   },
   {
     "appId": 1591340,
@@ -120631,8 +120595,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Night Blade is a Multiplayer, Fast-Paced Arena Fight game. Players(2-8) fight in various game modes to win in a cyberpunk arena. Every win will increase the rank of player. Higher ranks, higher rewards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591340/header.jpg?t=1781009292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591340/header.jpg?t=1781009292",
+    "coop": true
   },
   {
     "appId": 1552460,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919020/e9a1d5adf54eaebd9e5571ccc56c3a9058e43bf2/header.jpg?t=1791471848",
+    "coop": false
+  },
+  {
+    "appId": 3675500,
+    "name": "Snake 贪吃蛇",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The classic and pure Snake game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3675500/d26d54f676c5a465281841ca822f61aea5b56e07/header.jpg?t=1746488437",
+    "coop": false
+  },
+  {
+    "appId": 3156530,
+    "name": "Express Car Wash Simulator: Legacy Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Foam, wash, and relax! Experience the calming, bubble-filled joy of car washing while building your business.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156530/128e94e60ee404bf81652ec9a3e8e9f4211d6e69/header.jpg?t=1767837964",
+    "coop": false
+  },
+  {
+    "appId": 1734700,
+    "name": "Kriss' Journey",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A science-fantasy retro-flavoured textual adventure running in your terminal",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1734700/0946d76be141170c8375265cbd3c82991e7e4767/header.jpg?t=1748596933",
+    "coop": false
+  },
+  {
+    "appId": 3647000,
+    "name": "Judgement Angel",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "하늘의 명령에 따라 인간 세계로 내려온 천사. 오늘, 이 몰락한 도시에서 세 차례의 심판이 이뤄질 예정입니다. 당신이 믿는 ‘정의’가 끝까지 이뤄질 수 있기를.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647000/d9c0c0cd581023518eac25e7793b2c70387f22da/header.jpg?t=1746483191",
     "coop": false
   }
 ];
