@@ -50363,15 +50363,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314360/f06e52b62a6fe24b839e223e1e72bcdedf9354b0/header.jpg?t=1792514891"
   },
   {
-    "appId": 5100000,
-    "name": "Couchpit Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Couchpit takes the hassle out of couch PC gaming. Open Big Picture or any fullscreen game and it handles the chores: audio, power plan, notifications, background apps. Your gamepad drives Windows, and non-Xbox pads work in Xbox-only games. When you quit, everything goes back to normal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100000/24f72ee528e391a69892258b957e95e25a04e53f/header.jpg?t=1791212990"
-  },
-  {
     "appId": 5218420,
     "name": "TOBARI and the Vampire Alchemist Demo",
     "kind": "demo",
@@ -67940,15 +67931,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158670/f2c7131a34968ea99c03be6ffe4f701e7e62a903/header.jpg?t=1789642371"
   },
   {
-    "appId": 5100290,
-    "name": "Livin' the Cream: Ice Cream Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run your own ice cream shop in the Livin' the Cream demo! Serve customers, make Soft Serve and Scoop Ice Cream in three flavors, serve with different types of cones, and customize your shop with different floors, walls, counters, and tables.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100290/d7d24b959385c21eeae993b51fea0a03cc2365ad/header.jpg?t=1792064705"
-  },
-  {
     "appId": 5236450,
     "name": "PLATFORM 13 Demo",
     "kind": "demo",
@@ -77426,15 +77408,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/84e3a1adf0f3df25674a2717403bfdfc22a836aa/header.jpg?t=1792432178"
   },
   {
-    "appId": 5100800,
-    "name": "Tiny Knight and the Corrupted Crystal Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Your master got pulled into a crystal, so go get him back. A simple, chunky survivor roguelite where your knight swings on his own and you decide what he swings with. Blend fire, frost and lightning into every hit and fight through five biomes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100800/34568f12a57137195019d3eb0b641134605d6454/header.jpg?t=1792348490"
-  },
-  {
     "appId": 5128230,
     "name": "Summoner's Legacy Demo",
     "kind": "demo",
@@ -81645,15 +81618,6 @@ export const verifiedGames: Game[] = [
     "description": "A surreal multiplayer fishing game where you catch strange creatures hidden across fragmented dimensions.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829510/d2808ce04bbe2b3d9146962e028b35354196b8ab/header.jpg?t=1787328595"
-  },
-  {
-    "appId": 5099740,
-    "name": "Wuwei Cultivation Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A minimalist idle cultivation RPG. Train through nine realms, explore wilds and forbidden lands, defeat bosses for breakthrough pills, master eight disciplines, collect gear, and reincarnate to improve your aptitudes. Features auto-battles, offline progress, and local saves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099740/ef4fcc326489976186c961f7058a7ec51688d14a/header.jpg?t=1787325947"
   },
   {
     "appId": 5057610,
@@ -103018,8 +102982,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SmallZ is a third person zombie survival game. Form a team or go solo to survive from many threats such as zombies, boss zombies and other players. Build fortifications on different buildings or build your own base from scratch. There are plenty of build parts available for you to craft!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612520/header.jpg?t=1718374659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612520/header.jpg?t=1718374659",
+    "coop": true
   },
   {
     "appId": 1799370,
@@ -112684,8 +112648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A scarred kingdom, a mourning god and an unfulfilled promise made with the past. Uzu and Zuhaar, two continents ravaged by a cosmic event are the setting of The Scorchfarer. The story follows Mikaela and Yukiharu, a Terramagi team tasked with healing their world and unraveling its secrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617580/header.jpg?t=1745945864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617580/header.jpg?t=1745945864",
+    "coop": false
   },
   {
     "appId": 1340360,
@@ -113584,8 +113548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One PC. Two players. Two perspectives of view. And many puzzles that can be solved only by working together. Defeat the rebellious robots and find out what happened at the nuclear plant in Two against the Legion. Play online with Steam Remote Play!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612900/header.jpg?t=1795475898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612900/header.jpg?t=1795475898",
+    "coop": true
   },
   {
     "appId": 638850,
@@ -118534,8 +118498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are Kin, a slumbering imp awakened by a less-than-stellar Arcanist who wants to fix the damaged world. Use new powers granted to you by new allies to recruit monsters and travel through time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617800/header.jpg?t=1709886416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617800/header.jpg?t=1709886416",
+    "coop": false
   },
   {
     "appId": 1683890,
@@ -119173,8 +119137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Tavern Master is all about managing your medieval tavern. You start with a very small room, couple of benches and tables and build your way up to a huge successful tavern with a kitchen, rooms for guests, group of loyal staff and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614730/header.jpg?t=1677701867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614730/header.jpg?t=1677701867",
+    "coop": false
   },
   {
     "appId": 1654440,
@@ -119839,8 +119803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This goal of the game is a 3-D platforming to race on selection of maps in order to compete for the fastest time and play with others online. The game has a simple objective and was made to be enjoyed with friends or alone if you wanted to see if you could get the fastest time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614010/header.jpg?t=1622178315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614010/header.jpg?t=1622178315",
+    "coop": false
   },
   {
     "appId": 1349830,
@@ -120073,8 +120037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "ArmaCulture is an indie factory-builder RPG set in the midst of a bitter, industrialized war between two nations in a fictional world similar to our own. The game combines illustrated character art with stylized pixel art to create a unique and dark historic atmosphere.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617190/header.jpg?t=1728957142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617190/header.jpg?t=1728957142",
+    "coop": false
   },
   {
     "appId": 1598360,
@@ -120154,8 +120118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You wake up on a floating island with no idea how you got there. Find ways to reach new and strange islands and meet other survivors all while uncovering the story of how you all got there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614040/header.jpg?t=1775158133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614040/header.jpg?t=1775158133",
+    "coop": false
   },
   {
     "appId": 1483430,
@@ -124528,7 +124492,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combining survival horror and static wave shooting, Propagation VR will get your adrenaline pumping as you try to survive a zombie apocalypse. Armed only with your guns and your fists, fight off terrifying zombies and other multi-species mutants. Will you get out alive?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363430/header.jpg?t=1754038854",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363430/header.jpg?t=1796833826",
     "coop": false
   },
   {
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318480/b7537a7932f78e332712b8dd782e08822788838c/header.jpg?t=1791456576",
+    "coop": false
+  },
+  {
+    "appId": 3414730,
+    "name": "Cube Lab",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Portal &amp; Lock: A 2D Puzzle Platformer with Spatial Mastery",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3414730/f2f6fb37c45975a96302ce62be93113dd90cd7d8/header.jpg?t=1745222002",
+    "coop": false
+  },
+  {
+    "appId": 3638540,
+    "name": "あれぐろもるとをはこぶゲーム",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A casual action game starring the Vtuber Allegro Molto and Lead the cat. Balance speed and care as you carry her safely to the live streaming room!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3638540/6fb81c4dd4025553cd945a99a5ee89e1a46124db/header.jpg?t=1746102394",
+    "coop": false
+  },
+  {
+    "appId": 3452610,
+    "name": "奇趣博物馆",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "《奇趣博物馆》是一款以博物馆经营为主题的休闲治愈游戏。玩家将扮演博物馆馆长，在可爱的精灵帮助下进行文物收集、修复以及展览，从而慢慢找回世界丢失的色彩。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3452610/c8dfcb9aa10076903b3d2648c3de9f9abf6af1d0/header.jpg?t=1745198695",
+    "coop": false
+  },
+  {
+    "appId": 3558350,
+    "name": "Higher Than Mush",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A stimulating, yet deeply chill, psychedelic action roguelite platformer. Master your reflexes, collect dopamine, and chase Nirvana... or overdose trying.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558350/8ee54aa4fe4a0ad47899d73ab36bcfe3e8f46b2d/header.jpg?t=1746763934",
     "coop": false
   }
 ];
