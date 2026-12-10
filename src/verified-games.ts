@@ -656,7 +656,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pick your favorite character, team up and fight to be the last ones standing in the new 24-player Battle Royale free to play game &quot;MY HERO ULTRA RUMBLE&quot;!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607250/609881717ea2123b86cc44909a60ebbc790e7c39/header.jpg?t=1795658399",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607250/609881717ea2123b86cc44909a60ebbc790e7c39/header.jpg?t=1796872820",
     "coop": true
   },
   {
@@ -36170,15 +36170,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381410/674ecd16b5eda00792d114d3d39632e85857d4f0/header.jpg?t=1795371298"
   },
   {
-    "appId": 5096820,
-    "name": "Tailor Hotel Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Tailor Hotel is a management simulation game where you build and run your very own one-of-a-kind hotel.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096820/da8d64ef089d44ca0c55571342f6567585a41446/header.jpg?t=1791910456"
-  },
-  {
     "appId": 5363990,
     "name": "Reapers' Tide Demo",
     "kind": "demo",
@@ -67949,15 +67940,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242600/5a53585cc5ed0be42204749c9d3f1c3d1b5e96e0/header.jpg?t=1789643346"
   },
   {
-    "appId": 5096730,
-    "name": "Shared RC Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You drive left. They drive right. Straight? Only if you're both on the same page. Shared RC splits control of one car between two players — team up (or don't) across brutal, physics-based courses where every wrong move is somebody else's fault too.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096730/fceb885946e1da8046458cf7237e594e6b97d473/header.jpg?t=1789903300"
-  },
-  {
     "appId": 5158670,
     "name": "Boundary Cage Demo",
     "kind": "demo",
@@ -69567,15 +69549,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227260/90a45b78e85e7ec25c0a3e64e3afe83ba533e0ee/header.jpg?t=1789125262"
-  },
-  {
-    "appId": 5096430,
-    "name": "Helion Conflict Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Helion Conflict - and during Steam Next Fest it's the full game, with nothing locked. Capture shipyards, split fleets by exact percentage, turn them in mid-flight. Up to eight online. Minutes, not hours.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096430/96dc042f458e25121a3858e1aee80681f1136b6f/header.jpg?t=1795190889"
   },
   {
     "appId": 5084420,
@@ -73257,15 +73230,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187020/5fcd9fc8f461147941baf5031896190c331bdfcd/header.jpg?t=1795691564"
-  },
-  {
-    "appId": 5096210,
-    "name": "Timber! Idle Village Builder Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Swing your axe, drop the trees, and watch a village rise from the stumps. Assign villagers to nine trades, unlock a 54-node talent tree, and carry your settlement through five ages — from a primitive camp to a medieval kingdom with a crown of its own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096210/1a9adf9d005e902f404959bd2572a4131aa0c7ee/header.jpg?t=1796205752"
   },
   {
     "appId": 5051260,
@@ -77199,15 +77163,6 @@ export const verifiedGames: Game[] = [
     "description": "Gravefire Tavern is a dark-fantasy roguelite backpack auto-battler. Recruit adventurers, arrange formations, and create builds through item shape, placement, and adjacency. Brave shifting expeditions where every victory, wound, death, and legacy shapes your tavern and the party that follows.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147650/26395ce575ed8db19a0e92e78c527078c767dd40/header.jpg?t=1792326447"
-  },
-  {
-    "appId": 5097330,
-    "name": "Rules for Thee Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A paperwork game about judging the dead. Read the file, question the soul at the glass, check them against the record, and stamp ASCEND, DESCEND, HOLD or REFER. New rules arrive mid-shift. Enquiries cost time you do not have. Nobody is graded on kindness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097330/59c56f58bd59020959541573e78566e9d121ae1d/header.jpg?t=1795669457"
   },
   {
     "appId": 4980880,
@@ -103441,8 +103396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Couch-Play Platform fighter with Traditional fighting game aspects that focuses on using your stage against your opponent, with each character taking advantage of the stages in unique and different ways",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608310/header.jpg?t=1739055586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608310/header.jpg?t=1739055586",
+    "coop": true
   },
   {
     "appId": 2228830,
@@ -116788,8 +116743,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Harold is sent to a school for people with no friends. The teachers observe and then pair them up, making them roommates. What will happen when Harold ends up sharing a room with a girl?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607980/header.jpg?t=1634746103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607980/header.jpg?t=1634746103",
+    "coop": false
   },
   {
     "appId": 1778850,
@@ -117922,8 +117877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Venturing into the exciting work of Lollygag Labs, a game developing corporation looking to breach the barriers of what can be achieved with gaming, then things take a dark turn...get ready to jump into the crazy world of ENEMIES!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609300/header.jpg?t=1733956614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609300/header.jpg?t=1733956614",
+    "coop": false
   },
   {
     "appId": 1718070,
@@ -119560,8 +119515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A dark fantasy tale where death is not the end but the path to the truth. Two magi trapped in a collapsing tower must unravel a deadly mystery. Each death reveals another piece of the puzzle that is their shared past and forbidden love. For fans of House in Fata Morgana and literary dark fantasy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610320/header.jpg?t=1764703219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610320/header.jpg?t=1764703219",
+    "coop": false
   },
   {
     "appId": 1382910,
@@ -119821,8 +119776,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to You are Kaiju. A rampage vr game where you the player will destroy cities to get a good score. Be careful though. There are tanks that will try to lower your score. Have fun by breathing fire and firing plasma beams from your hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610070/header.jpg?t=1622384004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610070/header.jpg?t=1622384004",
+    "coop": false
   },
   {
     "appId": 1650320,
@@ -120001,8 +119956,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It's a difficult retro RPG game. No maps, no directions. Explore the dungeons as a team of four, moving freely through the maze and deftly dealing with various enemies. Fight the old gods in the eastern Tiantang city .",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607100/header.jpg?t=1628035621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607100/header.jpg?t=1628035621",
+    "coop": false
   },
   {
     "appId": 1515950,
@@ -120064,8 +120019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take contracts from sinister megacorporations in this isometric stealth action shooter with RPG elements. Choose your approach: hack defenses, take down the guards, or blow a new entrance with explosives. Use your credits to buy weapons, cyberlimbs, hack software, and ninja gear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609390/header.jpg?t=1621831833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609390/header.jpg?t=1621831833",
+    "coop": false
   },
   {
     "appId": 1187920,
@@ -120397,8 +120352,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Tony the baby Tyrannosaurus and rex shop like never before. Tricera-top the scoreboard as you styrac up dino-mite combos! Veloci-rip through 3 unique exhibits! Stego around and ptero down all sorts of displays and cause a giganto mess! Ankylosaurus!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607620/header.jpg?t=1620158541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607620/header.jpg?t=1620158541",
+    "coop": false
   },
   {
     "appId": 1549200,
@@ -123106,7 +123061,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Behind every great fortune, lies a great crime! Sell drugs, attack with your gang, gamble your CrimeCoins away and hope, that you get that rare item, finally. Free-to-play. Offline Progression. No Microtransactions except 2 optional DLCs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/header.jpg?t=1790355718",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/84ab94e51a9a64e9657f820483e7894fdabefe3e/header.jpg?t=1796902856",
     "coop": false
   },
   {
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Labor, choices, and the one person you can't afford to lose — a deep-sea visual novel brought to life with Live2D.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119670/1c4220d9a1678a5a46d16f41a0aafd050c3a011a/header.jpg?t=1791459134",
+    "coop": false
+  },
+  {
+    "appId": 3673360,
+    "name": "wizbuilder!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Build your very own wizard and then learn their story!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673360/09a4389c3aec01e7f2b592492e7efd4db8cd65e0/header.jpg?t=1745603684",
+    "coop": false
+  },
+  {
+    "appId": 3001970,
+    "name": "Coloring Game 5",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Coloring Game 5 - coloring by numbers. Is a bright representative of anti-stress games.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001970/header.jpg?t=1786101863",
+    "coop": false
+  },
+  {
+    "appId": 3560730,
+    "name": "MORTALITY DECOMP. KILLERS",
+    "kind": "free",
+    "genre": "Action",
+    "description": "When a parasite reawakens detective Clive from death, he is recruited into a secret taskforce to stop those that killed him from weaponizing this newfound immortality.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560730/8f7dd43238feebcbc9781cbba1e5bc297ee9de97/header.jpg?t=1766108082",
+    "coop": false
+  },
+  {
+    "appId": 3422120,
+    "name": "Incelthread",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A visual novel about a bunny girl, her boyfriend and a rabbit named Tonya",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422120/1ddd930b0218ae2d39bf0233109c20c1f2cad206/header.jpg?t=1790690818",
+    "coop": false
+  },
+  {
+    "appId": 3649160,
+    "name": "Dishventory",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Wash piling dirty dishes in this strategic card game! Figure out cool dish combinations and discover new dishes with their own abilities.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3649160/d97a2427009584403e08536c10063a3e5194aa86/header.jpg?t=1792584620",
     "coop": false
   }
 ];
