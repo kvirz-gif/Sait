@@ -1496,8 +1496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable, choice-heavy story where you grow from childhood to adulthood.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622130/e2a2321a5224638c1e385c04d37847054d432865/header.jpg?t=1795830887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622130/e2a2321a5224638c1e385c04d37847054d432865/header.jpg?t=1796410876",
+    "coop": false
   },
   {
     "appId": 766570,
@@ -15025,8 +15025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build champion-led strategies and terrorize in a free-to-play TCG where secret predictions dominate fast simultaneous-turn based battles. Explore a Roguelike Campaign, PVP Duels, or challenge friends in multiplayer Court. Craft any card you want and trade with friends just like you would at home.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622400/48b8ba60d8bf8ca2a7e43358a9595c7e1352b718/header.jpg?t=1796162811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622400/48b8ba60d8bf8ca2a7e43358a9595c7e1352b718/header.jpg?t=1796162811",
+    "coop": true
   },
   {
     "appId": 4464550,
@@ -36249,15 +36249,6 @@ export const verifiedGames: Game[] = [
     "description": "Embark on a thrilling adventure in this roguelite colony-sim strategy game. Command your Landship in tactical battles, care for a crew composed of all sorts of characters, shape your home, manage resources, and lead expeditions into the March. Discover what lies at its heart... and in yours.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3732880/d4a0c3289ae527a3f4819c7904466841b15eea7b/header.jpg?t=1793013274"
-  },
-  {
-    "appId": 5103160,
-    "name": "Wizard of Maths Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Conquer your maths anxiety and build numerical confidence through fun and challenging quests! Wizard of Maths is a JRPG-inspired, research-backed arithmetic adventure that helps you unlock your inner “human calculator,” whether you’re a child learning the basics or an adult sharpening your skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103160/e07fb0b1a5bf7532cc9e86c1f6bfe6dbcce2bc74/header.jpg?t=1791899626"
   },
   {
     "appId": 5332460,
@@ -116113,8 +116104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Miskatonic is a fantastical VR shooter game. The game will transport the player visually, as well as through their senses, while also navigating a meaningful narrative of the magical world of Miskatonic University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618910/header.jpg?t=1682525244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618910/header.jpg?t=1682525244",
+    "coop": false
   },
   {
     "appId": 944750,
@@ -116761,8 +116752,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lively and funny, warm and healing, the most hilarious and tearful MMORPG!&quot;Master~ I need you!&quot; A hilarious MMORPG that doesn't ask you to save the world.[Download now] to get rare sprite cards!&quot;",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619220/header.jpg?t=1770948905"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619220/header.jpg?t=1770948905",
+    "coop": true
   },
   {
     "appId": 1779840,
@@ -117238,8 +117229,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A sci-fi flying person vs. robot battle game. This is the Flyland Wars Trainer. A robotic enemy seems to vastly outmatch your necessarily hand-thrown weapons. But you can fly! You can think! You are creative! Sometimes it hardly seems fair...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622080/header.jpg?t=1641483966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622080/header.jpg?t=1641483966",
+    "coop": false
   },
   {
     "appId": 1747210,
@@ -119371,8 +119362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Zombie Strike is a strategy RPG with AFK gameplay and various elements. Survivors can recruit heroes, transform zombies, build a mighty team to defend their home! This game has high intelligence AI automatic play. Let's say goodbye to manual operation, free your hands!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618310/header.jpg?t=1641454477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618310/header.jpg?t=1641454477",
+    "coop": true
   },
   {
     "appId": 1576950,
@@ -119848,8 +119839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beat 'Em Down is a First Person Shooter rhythm game where you shoot and play to the rhythm of the music. Select your song and upgrade your weapon through challenges by killing enemies. Are you ready? Beat them down!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622340/header.jpg?t=1623076032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622340/header.jpg?t=1623076032",
+    "coop": false
   },
   {
     "appId": 1034040,
@@ -119884,8 +119875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Anatidae is a precision platform game about a little duck with amazing skills. Your objective is catch the max golden eggs that you can! Do you have what it takes to go through all the challenges?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618450/header.jpg?t=1704634833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1618450/header.jpg?t=1704634833",
+    "coop": false
   },
   {
     "appId": 1568730,
@@ -120010,8 +120001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《Master of refraction》is a puzzle game for children that combines &quot;leisure&quot; and &quot;fun&quot;. Players can use props to adjust the angle of the turret and the mirror to light up the stars, so as to pass to the next level. This work was originally a mobile game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622420/header.jpg?t=1621605744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622420/header.jpg?t=1621605744",
+    "coop": false
   },
   {
     "appId": 1604690,
@@ -120244,8 +120235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "HELIX is a single player platform action game. Use your special skill of changing gravity and go on a platform adventure of a lifetime. Go fast as you can by upgrading your character and try not to die by dangerous spikes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620800/header.jpg?t=1702620898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620800/header.jpg?t=1702620898",
+    "coop": false
   },
   {
     "appId": 1571180,
@@ -134852,6 +134843,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A stimulating, yet deeply chill, psychedelic action roguelite platformer. Master your reflexes, collect dopamine, and chase Nirvana... or overdose trying.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558350/8ee54aa4fe4a0ad47899d73ab36bcfe3e8f46b2d/header.jpg?t=1746763934",
+    "coop": false
+  },
+  {
+    "appId": 4952810,
+    "name": "GRINDWORM Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952810/bde89a7019fbba2c08cbaed060f19cd53d99edc4/header.jpg?t=1791447096",
     "coop": false
   }
 ];
