@@ -85373,15 +85373,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619270/9686c541ccf09b109b61d77bb89e6bfd7887a627/header.jpg?t=1786801942"
   },
   {
-    "appId": 5081920,
-    "name": "Mutant Tide Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081920/f32ed4f1e435cad14b7658ab090959a1a0f1c8a9/header.jpg?t=1786792624"
-  },
-  {
     "appId": 4826980,
     "name": "Lightspire: Cards Demo",
     "kind": "demo",
@@ -85490,15 +85481,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015530/7ad50b19c92f2c41efdf1626d7d9ece64442f05d/header.jpg?t=1791778576"
   },
   {
-    "appId": 5081890,
-    "name": "Untitled Shop Game Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "The demo version contains 16 missions, two songs per playlist, a limited amount of goods and decorations, 12 NPCs, and the area for decoration is limited. To change the language to English, go to the third, green tab (&quot;Ustawienia&quot;)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081890/2ca324104142882f1168528ede504e7087eeefd1/header.jpg?t=1794312882"
-  },
-  {
     "appId": 5072880,
     "name": "Pip Sellfish Demo",
     "kind": "demo",
@@ -85506,15 +85488,6 @@ export const verifiedGames: Game[] = [
     "description": "Draw a circle, reel up whatever is inside, and stock the fish shop on the beach. Your starfish cashiers sell your catch while you are still out fishing. Reinvest every coin into bigger circles, longer trips and a busier shop. This demo covers the first three fishing spots.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072880/7567667c2eccb6fcc1dda1d36c5dea0a5b3b6206/header.jpg?t=1793251125"
-  },
-  {
-    "appId": 5082310,
-    "name": "Miners, Moos & Miracles Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Miners, Moos &amp; Miracles is built from the ground up as an incremental idle game, wrapped in a nostalgic retro-styled shell. Manage a small homestead (gold, barley, milk, eggs, and more), then hop between a handful of themed mini-games tied together by the same world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082310/62f9b1bbb0e783bc1efffafc8644713fe4aac775/header.jpg?t=1792552968"
   },
   {
     "appId": 5018900,
@@ -92308,8 +92281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An accessible point and click adventure that joins Clara as she brings to life three short tales told by her nurturing grandfather. Explore storybook illustrations, become friends with cute creatures found in odd situations, and help solve their problems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581680/header.jpg?t=1775921906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581680/header.jpg?t=1775921906",
+    "coop": false
   },
   {
     "appId": 2477230,
@@ -97105,8 +97078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A slice-of-life adventure game set in fictional 90s rural India. Explore ancient palace ruins, set up your garden, cook Indian food, run errands for quirky characters, and learn about your history by making art.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582600/header.jpg?t=1748663795"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582600/header.jpg?t=1748663795",
+    "coop": false
   },
   {
     "appId": 2316340,
@@ -111649,8 +111622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Magic of Three - is a hybrid between a puzzle platformer and a Match 3 game. Make careful use of precious gems to activate your golem's special abilities. Match stones of the same color to clear the path and reach the exit, and take delight in the challenging and clever level design.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581890/header.jpg?t=1737034885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581890/header.jpg?t=1737034885",
+    "coop": false
   },
   {
     "appId": 1939570,
@@ -116923,8 +116896,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fast Finger Rule is a minimalistic battle planet duel simulator. To make precise shots you just need to click on your planet at right time. Game has 10+ planet shield types and 15+ planets of 3 different tiers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582210/header.jpg?t=1787223144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582210/header.jpg?t=1787223144",
+    "coop": true
   },
   {
     "appId": 1778310,
@@ -118264,8 +118237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Point &amp; Click Puzzle Adventure, exploring the Treasure of Barracuda, a real brick built puzzle box. Solve the riddle using your old grandfathers amulet and find the treasures within! Fully buildable and functional in real life as well!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583630/header.jpg?t=1629962681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583630/header.jpg?t=1629962681",
+    "coop": false
   },
   {
     "appId": 1684330,
@@ -119965,8 +119938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Story about a developer who stayed till late night at the office. But something strange is happening. Is he tired? Is he going mad? Help Joe to finish his work and solve the mysteries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578540/header.jpg?t=1768831751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578540/header.jpg?t=1768831751",
+    "coop": false
   },
   {
     "appId": 1547370,
@@ -120379,8 +120352,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the beginnings of the Samorost series in the space gnome’s original bite-sized adventure, formerly released in 2003. Now with remastered sounds, enhanced graphics, and new music by Floex.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580970/1263f6c450efc757e982f0f19e3a31406af761eb/header.jpg?t=1791539921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580970/1263f6c450efc757e982f0f19e3a31406af761eb/header.jpg?t=1791539921",
+    "coop": false
   },
   {
     "appId": 1563940,
@@ -121036,8 +121009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Retro Machina is a single-player action and exploration game set in a retro-futuristic universe. Experience the journey of a little robot as they solve intricate puzzles and begin unraveling the mysteries of a world long forgotten.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582850/header.jpg?t=1727716285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582850/header.jpg?t=1727716285",
+    "coop": false
   },
   {
     "appId": 1468800,
@@ -121171,8 +121144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "L.S.D. is a first person experience set during a hallucinogen trip.In the prologue of this dream-like, surreal experience, you will explore mysterious open worlds, find weapons and fight against dangerous enemies.Will you be able to break the loop and get back to reality?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581220/header.jpg?t=1629288726"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581220/header.jpg?t=1629288726",
+    "coop": false
   },
   {
     "appId": 1140620,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Guide Tamzyn, the dryad warrioress —deadly and beautiful— and Sioul, the wizard —tenacious and powerful— to explore together forgotten cities of mysterious beauty and dungeons filled with dangerous monsters. Dark fantasy, magic, and true love!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634870/383a4df998d58028cc1ad217f61f8566053f506c/header.jpg?t=1787905390",
+    "coop": false
+  },
+  {
+    "appId": 5343260,
+    "name": "MALAM: School Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343260/00f271baa496bccccafdcfdf231ece544ec5e0b4/header.jpg?t=1791474964",
+    "coop": false
+  },
+  {
+    "appId": 5368080,
+    "name": "Re+pray Signals: Echoes Still Wait Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368080/23a70553c2af49b1e8174f1ea790a9af69072847/header.jpg?t=1791491415",
+    "coop": false
+  },
+  {
+    "appId": 5164510,
+    "name": "Stick Crisis Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Demo of a game in development (beta). Content, balance and presentation may change before release.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164510/83ba657931eb199471971a6caf62d55ba6cd1ef3/header.jpg?t=1792420320",
     "coop": false
   }
 ];
