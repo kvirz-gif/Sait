@@ -59111,15 +59111,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296770/54cafc3b42bc5817603aeedf45f87f6a2591f0b0/header.jpg?t=1792958477"
   },
   {
-    "appId": 5083380,
-    "name": "Xenobiome Command Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Build a colony on a fungal alien world and keep it alive. Explore the fog, expand across the map, exploit the land, and exterminate the alien packs before they reach your people. Xenobiome Command goes hard - from planetfall to last stand.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083380/8dbdd157113bd268f145cf52e5f2693c70f295f2/header.jpg?t=1792603402"
-  },
-  {
     "appId": 5222430,
     "name": "Everfall: Rewind Demo",
     "kind": "demo",
@@ -78128,15 +78119,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4877360/a3e37e6edc01f33019d644096c65cc0042cba6c3/header.jpg?t=1787925636"
   },
   {
-    "appId": 5083550,
-    "name": "ホワイトノウェイ（Stay on the white lines） Lite",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "One day after school, a boy walks home along a white line. His curfew is 5:00 p.m. The white line is filled with treasures that spark his imagination, turning the walk home into an adventure. Become that boy and journey through Hakusen, the childhood sanctuary where imagination comes to life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083550/7df57c4bf5e65ddf2c040661c1af6e1c25a3eb28/header.jpg?t=1787925012"
-  },
-  {
     "appId": 5086130,
     "name": "Endless Invader Demo",
     "kind": "demo",
@@ -81717,15 +81699,6 @@ export const verifiedGames: Game[] = [
     "description": "Insomnia Club is a dark, grounded emotional visual novel about early-adult confusion, social issues, intimacy, and self-identity. You play as a long-term insomniac employee whose life gradually slips out of control as reality tightens around you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905590/cab28591db847c987ad409a8801d7a153d12c512/header.jpg?t=1787394632"
-  },
-  {
-    "appId": 5084080,
-    "name": "Lineup, Dark Lord! : Auto Battler Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084080/91bef391e65ca735dbc945bb40fbdfee818e60fb/header.jpg?t=1787932587"
   },
   {
     "appId": 4834960,
@@ -85398,15 +85371,6 @@ export const verifiedGames: Game[] = [
     "description": "In this turn-based RPG, you play as the mercenary Raya, completing missions with cunning, force, or diplomacy. Benevolent choices may come at a hidden cost, while ruthless ones could end up saving humanity.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814170/23e84ffb65e850c2a3af3a036ae6721dedfeff4e/header.jpg?t=1792341778"
-  },
-  {
-    "appId": 5083340,
-    "name": "PIGMENT LAB Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Chase colors with paint, not sliders. Scoop red, yellow, blue, black and white by eye, stir them together, and see how close you land — the color difference is your score. This free demo includes all six Atelier Basics studies and the Scoop Challenge, with no play limit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083340/9fa700e9128196e6f7d52fe94263a86abeff664f/header.jpg?t=1795940362"
   },
   {
     "appId": 4307310,
@@ -119929,8 +119893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DIRECT SHOT is a new free online shooter. Where every player can show himself and his abilities in session matches using a large selection of modern weapons, with regularly held tournaments from developers, in which absolutely everyone can participate",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585660/header.jpg?t=1624541723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585660/header.jpg?t=1624541723",
+    "coop": true
   },
   {
     "appId": 1578540,
@@ -120163,8 +120127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Venture into ancient ruins in pursuit of an ancient power in order to stop the ones who kidnapped you and save the world from further corruption. Out of your element and surrounded by danger, who knows what you might find hidden in Azcarth, be it magic, friends, or even part of your own history.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586890/header.jpg?t=1621990853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586890/header.jpg?t=1621990853",
+    "coop": false
   },
   {
     "appId": 1618450,
@@ -120217,8 +120181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astonia Resurgence is an isometric 2.5D MMORPG set in a Medieval world with swords and magic. Be a Warrior, specializing in melee combat, or a Mage, specializing in casting spells. If you are able to beat the Gatekeeper himself, you may become a Seyan'Du, gaining all abilities of Warriors and Mages.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584040/header.jpg?t=1764340103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584040/header.jpg?t=1764340103",
+    "coop": true
   },
   {
     "appId": 1498450,
@@ -120505,8 +120469,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Live/Wire is a competitive multiplayer arena FPS with a sci-fi edge. Players face off in intense 4v4 matches, wielding an arsenal of electricity-powered guns, and a recharging plug that doubles as a grappling hook. Swing around the city, call down the thunder, and then bolt before the cops show up.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585360/header.jpg?t=1621004428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585360/header.jpg?t=1621004428",
+    "coop": true
   },
   {
     "appId": 1361680,
@@ -120550,8 +120514,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as the Install Wizard in an exciting retro twin-stick shooter/dungeon crawler in which you use your digital sorcery to zip around and fight within corrupted programs to take back your computer from the hands of an evil virus!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586970/header.jpg?t=1621081601"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586970/header.jpg?t=1621081601",
+    "coop": false
   },
   {
     "appId": 1575960,
@@ -120577,8 +120541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Wild Runs is a 2D platformer enhanced with 3D graphics and stylised production, the game consists of 9 levels consecutively getting harder and harder to prove your mettle beat level 9 and prove you are the Wild Runner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586070/header.jpg?t=1620833845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586070/header.jpg?t=1620833845",
+    "coop": false
   },
   {
     "appId": 1584420,
@@ -120586,8 +120550,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an epic first person simulation game where the player defends his mail truck, while delivering letters to the local Russian population. The player must upgrade his gear, survive radiation sickness, and fight wave after wave to fulfill his duty!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584420/header.jpg?t=1669781418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584420/header.jpg?t=1669781418",
+    "coop": false
   },
   {
     "appId": 1607620,
@@ -120694,8 +120658,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "MyFloppy is a virtual pet revolution that invites gamers to step into the wacky online world of Floppy- the world’s most beloved floppy disk! Design your Floppy avatar, customize your room, battle, rob and visit other Floppys online!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584300/header.jpg?t=1655161056"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584300/header.jpg?t=1655161056",
+    "coop": true
   },
   {
     "appId": 1408100,
@@ -120964,8 +120928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jay's Walkin' is the quintessential jaywalking experience! Feel the extreme thrills of breaking the world's most sacred law as you swerve through traffic ridden streets and evade corrupt law-bringers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585500/header.jpg?t=1664853901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585500/header.jpg?t=1664853901",
+    "coop": false
   },
   {
     "appId": 1541020,
@@ -121135,8 +121099,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pilot a hulking mech and protect Triton from robot hordes. With the help of your team, vanquish the robot overlord! Experience super-fast FPS mecha action in this short but challenging single-player game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584280/header.jpg?t=1640819323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584280/header.jpg?t=1640819323",
+    "coop": false
   },
   {
     "appId": 1581220,
@@ -134853,5 +134817,41 @@ export const verifiedGames: Game[] = [
     "description": "Demo of a game in development (beta). Content, balance and presentation may change before release.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164510/83ba657931eb199471971a6caf62d55ba6cd1ef3/header.jpg?t=1792420320",
     "coop": false
+  },
+  {
+    "appId": 3306050,
+    "name": "Potion Problems",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Potion Problems is a multiplayer party game, combining social deduction and magic. Navigate Pigeonpoint's College for Potion Making as a troublemaker or an apprentice. Collect ingredients, make potions, avoid being turned into a frog, and vote out troublemakers to complete your degree!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306050/b287669743b2ec094b129a0f4e8dc10cda3e58e7/header.jpg?t=1747173885",
+    "coop": true
+  },
+  {
+    "appId": 3312200,
+    "name": "Ad Astra Infinita: The New Evolution",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Fight some battles, gain some levels, rock out to some chunky riffs, and experiment with combining overpowered abilities in a world bent on creating a supreme killing machine.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312200/header.jpg?t=1764720920",
+    "coop": false
+  },
+  {
+    "appId": 3681140,
+    "name": "Operation: Surface Takeover",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A pixelated 2.5D RTS meets tower defense as you battle mutated ants in a short campaign. Build walls, place turrets, and hold the line to reclaim Earth's surface in this tactical fight for survival where placement of everything matters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681140/016c4b49a7192d729ca90eef9aceb444ce3a7b7c/header.jpg?t=1747156538",
+    "coop": false
+  },
+  {
+    "appId": 3440100,
+    "name": "fluXis",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A community-driven rhythm game with a focus on creativity and expression.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3440100/header.jpg?t=1766307719",
+    "coop": true
   }
 ];
