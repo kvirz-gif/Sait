@@ -100480,8 +100480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Commemorating 30 years of the Uncharted Waters seriesSail through the vast oceans, massive worlds and contentsOpen world exploration RPG Uncharted Waters Origin",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574360/0cf2f241a9bc9925ad8f5bc02d1fe64bb8f5577f/header.jpg?t=1786431715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574360/0cf2f241a9bc9925ad8f5bc02d1fe64bb8f5577f/header.jpg?t=1786431715",
+    "coop": true
   },
   {
     "appId": 2294990,
@@ -103630,8 +103630,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Malfunction II is a journey that'll feature vast exploration and difficult obstacles to overcome. You've awakened on an inescapable planet crawling with the Plague and your objective is to uncover the mysteries behind this dilemma and to finally put an end to the Plague- once and for all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572320/header.jpg?t=1695794538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572320/header.jpg?t=1695794538",
+    "coop": false
   },
   {
     "appId": 2242890,
@@ -107383,8 +107383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A PvP indie pixel-art monster battler with a unique approach to turn-based combat. Choose your moves 3 turns ahead... and create a &quot;Plan B&quot; for if things go wrong! Will you wield your contingency plans to create ambiguous multi-layered strategies, or to fortify a brute-force offense?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573770/header.jpg?t=1664580539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573770/header.jpg?t=1664580539",
+    "coop": true
   },
   {
     "appId": 2152050,
@@ -115195,8 +115195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic 2D jump'n'run sidescroller featuring Tux the penguin. Run and jump through multiple worlds, fighting off enemies by jumping on them, bumping them from below or tossing objects at them, grabbing power-ups and other stuff on the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572920/header.jpg?t=1789861968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572920/header.jpg?t=1789861968",
+    "coop": false
   },
   {
     "appId": 1589770,
@@ -116267,7 +116267,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Become the mayor and build the city of your dreams! In this game, anything is possible. Whatever you can imagine in a city-building and development simulator, you can do. Start from the very beginning and unlock new possibilities for developing your city in Global City!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731270/2744d562b3a68884f79f38c80879502fb59a27b6/header.jpg?t=1790070309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731270/2744d562b3a68884f79f38c80879502fb59a27b6/header.jpg?t=1796628547"
   },
   {
     "appId": 1569720,
@@ -120289,8 +120289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Destroy arena vermin, level up, choose your class path, get loot, and slay other players. Destroy the bosses of the arena without being slain, and perhaps your ascent into arena God-hood will be recorded into legend!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571880/header.jpg?t=1696602072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571880/header.jpg?t=1696602072",
+    "coop": true
   },
   {
     "appId": 1611710,
@@ -121243,8 +121243,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join a friend in this free-to-play online multiplayer PvP game with insane 2D physics. Select from several unique game modes, such as Free-for-all, Racing mode, and Target mode. Note: both players must have a Steam account to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573080/header.jpg?t=1617575379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573080/header.jpg?t=1617575379",
+    "coop": true
   },
   {
     "appId": 1417490,
@@ -121279,8 +121279,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A realistic lionfish hunting game that saves reef fish from the invasive lionfish. The life like motion, sound and visuals gives you the feeling of being underwater and hunting the lionfish. Scuba your way around 3 dive sites and explore what its like to save the reefs! Go on Lionfish Reef Patrol...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572180/header.jpg?t=1617370715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1572180/header.jpg?t=1617370715",
+    "coop": false
   },
   {
     "appId": 1554500,
