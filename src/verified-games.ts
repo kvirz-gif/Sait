@@ -31130,15 +31130,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247360/5fd99ec63f6d5784825672d8a9ca7821cab0e7e7/header.jpg?t=1792438056"
   },
   {
-    "appId": 5085220,
-    "name": "THAT BOMB GAME Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A dangerous bomb game up to 12 players where you'll have to type words fast to save yourself from exploding. Use power-up cards to control the game, only the last player standing wins.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085220/1b4aa3b13a67cc5372322ee7bcd2169c03590003/header.jpg?t=1792170066"
-  },
-  {
     "appId": 5328070,
     "name": "Beat A Boo! Demo",
     "kind": "demo",
@@ -82975,8 +82966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "[Special Force Legion of Monsters] is an innovative 3rd-person battle-royale shooter from Dragonfly GF Co., Ltd. You must hunt cruel monsters, root valuable items to get stronger, and protect yourself from relentless enemy players to become the last survivor in this unpredictable field.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588540/header.jpg?t=1709882493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588540/header.jpg?t=1709882493",
+    "coop": true
   },
   {
     "appId": 2497110,
@@ -114394,8 +114385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spacelines from the Far Out: Flight School is all about getting you prepared to take on the task of running your own Spaceline before launch! Join up to 3 other people to take on the challenges and demands as you ferry people to their destination.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588400/header.jpg?t=1726516381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588400/header.jpg?t=1726516381",
+    "coop": true
   },
   {
     "appId": 1862020,
@@ -115123,8 +115114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Engine Evolution is a multiplayer racing game that uses principles similar to those of the World of Tanks. With each PvP race against 11 other players, you gain experience and credits, which you can use to buy various upgrades or unlock the next motorbike.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1589770/header.jpg?t=1727903669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1589770/header.jpg?t=1727903669",
+    "coop": true
   },
   {
     "appId": 1160770,
@@ -115447,8 +115438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bro Falls is an asymmetric massively multiplayer party game with chaotic elements, trap activations and big Falls. Up-to 60 online players in a showdown party and only one who can get the victory. Play as Brokkoli to activate the traps or avoid them as a juicy food and win the rounds.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590320/header.jpg?t=1668699401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590320/header.jpg?t=1668699401",
+    "coop": true
   },
   {
     "appId": 1844860,
@@ -118057,8 +118048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Junkpunk Arena is an arena combat game in which the player controls robots that they designed from various pieces of junk. The gameplay consists entirely of online competitive multiplayer in which the player's robots are pitted against each other.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590250/header.jpg?t=1630383019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590250/header.jpg?t=1630383019",
+    "coop": true
   },
   {
     "appId": 1701090,
@@ -118615,8 +118606,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the future. In the world where cars are flying. Pickup helmet, fasten your seat belts and fly as fast as you can. Race on different planets. Earn as much stars as you can in each level. Beat other players and become most popular flying car driver. Take your car, it is free-to-play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1589370/header.jpg?t=1647289893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1589370/header.jpg?t=1647289893",
+    "coop": false
   },
   {
     "appId": 1593750,
@@ -120964,8 +120955,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have been dispatched for a 911 call. From the moment you step inside the apartment, you realize something is really wrong with the place. You are gonna make Him the last dosage. He needs his medicine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590360/header.jpg?t=1775158131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590360/header.jpg?t=1775158131",
+    "coop": false
   },
   {
     "appId": 1582850,
@@ -121009,8 +121000,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Endless Furry Ping-Pong! The 7th installment of the &quot;Endless Furry&quot; Series! This game is a simple recreation of the classic Pong game, but with a furry twist!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590030/header.jpg?t=1755742701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590030/header.jpg?t=1755742701",
+    "coop": true
   },
   {
     "appId": 1352080,
@@ -134853,5 +134844,14 @@ export const verifiedGames: Game[] = [
     "description": "A community-driven rhythm game with a focus on creativity and expression.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3440100/header.jpg?t=1766307719",
     "coop": true
+  },
+  {
+    "appId": 4919020,
+    "name": "Archa Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919020/e9a1d5adf54eaebd9e5571ccc56c3a9058e43bf2/header.jpg?t=1791471848",
+    "coop": false
   }
 ];
