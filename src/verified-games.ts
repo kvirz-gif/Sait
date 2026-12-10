@@ -60281,15 +60281,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052020/e7678f8263a61ff10130393f8c8f7aec4ca8d7fa/header.jpg?t=1792260243"
   },
   {
-    "appId": 5090390,
-    "name": "ThouSandSand Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A SameGame-style puzzle on a 32×32 board of 1,024 sand-colored tiles. Clear connected tiles of one color and the tiles above tumble down like real sand. Clear again during the wobble to extend a chain. The demo runs until the board has been refilled five times.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090390/77e5ef868b6015f323a75f547d4501e470f7965e/header.jpg?t=1790278205"
-  },
-  {
     "appId": 5220880,
     "name": "Lucky Dog Rise Demo",
     "kind": "demo",
@@ -81251,15 +81242,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055030/989f3a377e4820d9f919d92c2717cf4efd85d1b4/header.jpg?t=1790794392"
   },
   {
-    "appId": 5090580,
-    "name": "The Dream Of Winning The Lottery Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Find clues to lucky numbers through prophetic dreams and various events, then buy lottery tickets each week. Keep challenging yourself to win the jackpot and fulfill your dream in this 2D point-and-click lottery simulation game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090580/ca0125850e1df29f40e0738a59184efdb1b714a5/header.jpg?t=1788191653"
-  },
-  {
     "appId": 5117820,
     "name": "Pluffy Nightmare Demo",
     "kind": "demo",
@@ -81492,15 +81474,6 @@ export const verifiedGames: Game[] = [
     "description": "Break away from traditional 2D Tetris. Control axis-based blocks in a 10×10×10 cubic space, clear lines by filling full rows or columns, and experience the all-new thrill of 3D block elimination.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716020/b0a81901085bf599887a608e030e9d9fa5108a30/header.jpg?t=1787461320"
-  },
-  {
-    "appId": 5091620,
-    "name": "Flip & Conquer Multiplayer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "One coin settles every battle, and you decide the odds. Conquer real maps of the world turn by turn, or march armies in real time. Up to 16 players online, nine historical wars and a branching campaign.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5091620/067bb985b6ec032669cbf6ce41136fa676acd9ad/header.jpg?t=1794568007"
   },
   {
     "appId": 5031660,
@@ -81863,15 +81836,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592220/b99465a5d4294c70e1c54e737659674c456321f8/header.jpg?t=1794400109"
   },
   {
-    "appId": 5090510,
-    "name": "Bringers of Darkness Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fight for the forces of darkness in this free demo of Bringers of Darkness. Play as the Succubus, master 6 unique abilities, and battle through the armies of light in Pinewood Village.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090510/c99b5bc47d424966e2c42ed057ebdeea82bcf277/header.jpg?t=1787305407"
-  },
-  {
     "appId": 5121800,
     "name": "Circulo Demo",
     "kind": "demo",
@@ -82194,15 +82158,6 @@ export const verifiedGames: Game[] = [
     "description": "SCP: Overrun is a tower defense game where you secure a shelter while being overrun by hordes of dangerous SCPs. While things may seem hopeless at first, there is always a certain strategy or hidden mechanic that may be enough to save yourself.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510030/c9d818bd41686b0e0176b9986e0bc93d6c195c1d/header.jpg?t=1787184093"
-  },
-  {
-    "appId": 5091300,
-    "name": "Slice of Fortune Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Slice, squeeze, and sell in this juicy incremental game. Upgrade your blade to make it bigger and sharper than ever, slice every fruit in existence, and sell their juice through the Pachinko shop to grow richer and unlock powerful upgrades through the Skill Tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5091300/f5af48a0ec5ffc27ba013554a5859ced2a14456d/header.jpg?t=1792261934"
   },
   {
     "appId": 5013240,
@@ -112387,8 +112342,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Society’s Paradigms is an action-packed social commentary based on the innovative combination of Rogue-lite and RPG elements. Explore a randomly generated world to obtain new skills and abilities. Experiment and combine passive and active skills to achieve insane combos and satisfying combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601700/header.jpg?t=1680358203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601700/header.jpg?t=1680358203",
+    "coop": false
   },
   {
     "appId": 1913960,
@@ -112594,8 +112549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Psycho Bathroom is a boss rush game with a dark comedic storyline about outcasts, hopes and friendships. Your job as a toothbrush is to fight toilet plumes and protect your master. Along the way, you'll upgrade your gear, meet new buddies and learn the absurd world through your master's story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601340/header.jpg?t=1794602328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601340/header.jpg?t=1794602328",
+    "coop": false
   },
   {
     "appId": 1947300,
@@ -115748,15 +115703,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167810/4539d22285b824e1cd7d49efb220e8752f647f0b/header.jpg?t=1793608472"
   },
   {
-    "appId": 5090100,
-    "name": "Northgard Battlegrounds Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A city-building auto-battler set in the Viking world of Northgard, where every building you place shapes your clan’s fate. Develop your village, claim the Gods’ blessings, and send your warband to battle against rival players! Every move counts, only one clan will stand.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090100/df8d555e95d9adf68100db9649b030ef72044d0d/header.jpg?t=1796131831"
-  },
-  {
     "appId": 5319270,
     "name": "Unglamorous Demo",
     "kind": "demo",
@@ -116851,8 +116797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SPACE TEK, Command, Construct, Collect!Space Tek is an exciting free to play online starship combat game. Players build their dream ships out of a range of unique blocks, and tailor their ships. Then put the ships to the test alongside or against players and Ai in a multitude of gamemodes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604610/header.jpg?t=1643144860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604610/header.jpg?t=1643144860",
+    "coop": true
   },
   {
     "appId": 1115400,
@@ -117661,8 +117607,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "If On A Winter's Night, Four Travelers is a narrative-driven point-and-click adventure with horror elements that explores the stories of four characters in a masked ball taking place aboard a train in the late 1920s.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603980/header.jpg?t=1773048465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603980/header.jpg?t=1773048465",
+    "coop": false
   },
   {
     "appId": 1706710,
@@ -119227,8 +119173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The #1 free aim trainer - now on Steam and SteelSeries GG. Join 13+ millions of FPS/TPS players improving flicks, tracking &amp; reaction speed with pro drills, analytics &amp; leaderboards. Dominate in Valorant, CS2, Apex &amp; more. Play free and start hitting every shot. #AimToConquer",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600530/header.jpg?t=1755858350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600530/header.jpg?t=1755858350",
+    "coop": false
   },
   {
     "appId": 1174450,
@@ -119722,8 +119668,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Future! In the wake of a cataclysm! You are the prey in a world full of hunters. Run, overpower them and free the violent streets in this intensively fast-paced cyber adventure. Be the last stand in an infinite run gameplay by starting with a simple blade and evolve to unlock more advanced weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600320/header.jpg?t=1664190968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600320/header.jpg?t=1664190968",
+    "coop": false
   },
   {
     "appId": 1634190,
@@ -119758,8 +119704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Out drive your friends in fast, arcade-style vehicle combat, using power-ups, killstreaks, and the environment to smash your foes! Battle across a miniature world, avoiding dangers and earning the gods favour to level up and unlock a wide range of customisables to help you stand out from the crowd.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603990/header.jpg?t=1622735374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603990/header.jpg?t=1622735374",
+    "coop": true
   },
   {
     "appId": 1288430,
@@ -120154,8 +120100,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cyberplug is a 2D platformer, where you control an electric being capable of moving at high speed and use electricity to advance through enemies and destroy a corporation that rules the cyberpunk themed city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603170/header.jpg?t=1621865961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1603170/header.jpg?t=1621865961",
+    "coop": false
   },
   {
     "appId": 1609390,
@@ -120361,8 +120307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a Magnetic force operation system 3D action game. By changing the objects on the stage and their own poles, we will capture various stages using the repulsive force and attractive force of the magnetic force.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601670/header.jpg?t=1639974181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601670/header.jpg?t=1639974181",
+    "coop": false
   },
   {
     "appId": 1606580,
@@ -120523,8 +120469,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A paranormal stealth-action and tactics game about a young Korean girl who was killed in a military conflict and returned from the dead with the ability to turn into a ghost and possess living creatures to exact her revenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604350/header.jpg?t=1727716400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604350/header.jpg?t=1727716400",
+    "coop": false
   },
   {
     "appId": 1535360,
@@ -134852,6 +134798,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306420/ff44413eaee005b5b4c0bde5e1ee8b0a8423aaff/header.jpg?t=1791464436",
+    "coop": false
+  },
+  {
+    "appId": 3342050,
+    "name": "#7-J5Z: The Driftwood Experiment",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A simple and short cozy game where you play as an unusual robot, exploring an underwater cave system.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342050/header.jpg?t=1748040638",
+    "coop": false
+  },
+  {
+    "appId": 3649920,
+    "name": "Me resbala!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fast and stylish puzzle game. Slide through 100+ levels, solve them your way or in Ninja Mode with just one move... and aim for the perfect score. Ready to slip?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3649920/29be610224ebada4d771bd04d7e1d4e6dc49b112/header.jpg?t=1746015819",
+    "coop": false
+  },
+  {
+    "appId": 2448980,
+    "name": "Ticy Adventure Club : Queen of the Spring",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "本作是一款RPG恐怖解谜游戏。在游戏中，玩家将扮演一群以解决灵异事件为课外实践活动的学生，在提西城里调查有关“春日女王”的事件。随着调查的深入，一场巨大的阴谋正徐徐展开……",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448980/header.jpg?t=1790366966",
+    "coop": false
+  },
+  {
+    "appId": 3639550,
+    "name": "Tankazooka",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A single-player, 2D platformer game playing as a broken tank that rocket jumps over obstacles and environments.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3639550/512157fd236d5d5994bf0b53104f494b000a0595/header.jpg?t=1746002504",
+    "coop": false
+  },
+  {
+    "appId": 3604090,
+    "name": "Mang Ojek: Driving Test",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Ojek Online Simulation Game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3604090/af5bbec43987b45910d5a987672bafc3841dcc29/header.jpg?t=1752853596",
+    "coop": false
+  },
+  {
+    "appId": 3652660,
+    "name": "Maline",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A visual novel about a devil girl's interdimension-Hell journey in the name of Kindness... Do you believe?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652660/a952184582d6434062ee3b8e4261056449967c97/header.jpg?t=1747163916",
     "coop": false
   }
 ];
