@@ -77723,15 +77723,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975560/8610751b6f526f038321b92ffe23ccab78a7d5f0/header.jpg?t=1792743400"
   },
   {
-    "appId": 5093120,
-    "name": "Harvest Story Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Merge ingredients on a tiny 4×4 platform, cook up dishes, and sell your way to survival. The landlord shows up every week like clockwork, and rent only gets steeper—so merging isn't enough, you need a plan. Hire robots to automate production, unlock a tech tree to expand your farm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093120/4237dbb2b5e4b2f604492ae8a6d8e117ff40ab5d/header.jpg?t=1787975496"
-  },
-  {
     "appId": 5118310,
     "name": "Requiem For Ocean&Continent Demo",
     "kind": "demo",
@@ -81503,15 +81494,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129570/e12a029206fe1011489d1d3357d8cbdceb7e321f/header.jpg?t=1795618050"
   },
   {
-    "appId": 5092880,
-    "name": "Lucky Hell Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A dice game scored on Yahtzee hands. Roll, hold what's worth keeping, roll the rest again. Clear the target score and you move down a stage, and a shop opens in between. Free demo, the first 12 stages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5092880/ae9ce1cd898183e41b188d2ccba729f4a5bfb6d7/header.jpg?t=1793087067"
-  },
-  {
     "appId": 5119480,
     "name": "Guttering Light Demo",
     "kind": "demo",
@@ -81845,15 +81827,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052"
   },
   {
-    "appId": 5093420,
-    "name": "Tiny Village Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is an incremental game where you collect resources with your mouse, use those resources to unlock new buildings, and develop your village. Enhance your gathering abilities, unlock various buildings one by one, and turn your small village into a thriving community!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093420/18019843ea6221ba1e5b00780b86290d8d535907/header.jpg?t=1796636713"
-  },
-  {
     "appId": 4919650,
     "name": "Synemancy",
     "kind": "demo",
@@ -82050,15 +82023,6 @@ export const verifiedGames: Game[] = [
     "description": "Combine cards into powerful spells in this roguelite deckbuilder. Build your strategy around four elements, read enemy intentions in turn-based battles, and grow stronger between runs as Ray climbs the Tower of Starlight to find her missing mother.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1795336332"
-  },
-  {
-    "appId": 5093880,
-    "name": "Leadville Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093880/51aac670850faaeac26081aa4a7c082b7dd6e711/header.jpg?t=1787216347"
   },
   {
     "appId": 5114830,
@@ -82419,15 +82383,6 @@ export const verifiedGames: Game[] = [
     "description": "Deckbuilder Tower Defense meets rogue-lite RTS strategy. Lead your army, crush waves of enemies, and unlock powerful upgrades and passive spells. Combine deckbuilding strategy with tactical army management in this relentless bullet heaven.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760000/8ebb65a55ae00294b9d3e881a0068ecfc1c8c89f/header.jpg?t=1788550728"
-  },
-  {
-    "appId": 5093130,
-    "name": "Jousting Around Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Joust friends or random foes online in a horse-back driven rogue-like. Master both your sword and shield, each arm controlled independently.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093130/439a3aea951c4356390883da8a1994163466c0de/header.jpg?t=1787101123"
   },
   {
     "appId": 5103320,
@@ -112126,8 +112081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Roots of Tomorrow is a free-to-play sustainable farming manager/simulator. Expand your farm, take care of your animals, upgrade your buildings, invest in research, and explore the solutions offered by agroecology!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605430/header.jpg?t=1678964890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605430/header.jpg?t=1678964890",
+    "coop": false
   },
   {
     "appId": 1978090,
@@ -116941,8 +116896,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ruka is a cartoon puzzle game where you play as a clumsy girl who is quite oblivious to the outside world. Maneuver through your Grandfather's manor and survive the mysteries there and find him. But be warned, not everything is as it seems!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605690/header.jpg?t=1635554311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605690/header.jpg?t=1635554311",
+    "coop": false
   },
   {
     "appId": 1698960,
@@ -117364,8 +117319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spaceship is a small-scale technical demo showcasing high-end rendering of the Unity Game Engine. It presents a 5 minute long sequence of narrative first-person game play, You can also download the open-source project and open it using Unity Editor to learn how it was made.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605230/header.jpg?t=1635173599"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605230/header.jpg?t=1635173599",
+    "coop": false
   },
   {
     "appId": 1622080,
@@ -119920,8 +119875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Probability Race is a futuristic racing game. You must use logic, math, probability and luck to win the championship. Play a great variety of minigames and compete in turn based races every day. Unlock abilities and race your way to victory in this platform/stragegy/turnbased game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604730/header.jpg?t=1736340669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604730/header.jpg?t=1736340669",
+    "coop": false
   },
   {
     "appId": 1626370,
@@ -120154,8 +120109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The last Blossom it's a short game scene, based on tabletop roleplaying games. It presents some story, and it's up to you to choose how it will go. Dice rolls and their consequences, tough negotiations, turn-based combat, adventurous atmosphere, and, of course, some dancing lights!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604690/header.jpg?t=1621545016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604690/header.jpg?t=1621545016",
+    "coop": false
   },
   {
     "appId": 1605290,
@@ -120163,8 +120118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The team of artists has just received an invitation to the Intergalactic Painting Tournament! Choose from 1000+ artworks and PAINT BY NUMBERS to bring them to life! Colorful pixel art adventures are coming!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605290/header.jpg?t=1745917799"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605290/header.jpg?t=1745917799",
+    "coop": false
   },
   {
     "appId": 1617190,
@@ -120280,8 +120235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hungry for some fruit! Jump into missions and hunt for fruits running for their lives. Use your trusty bow and magic-wand-with-fork and capture them before they have the chance to escape. Travel to different environments and discover what fruit that resides in these unfamiliar and rough landscapes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605580/header.jpg?t=1633041454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605580/header.jpg?t=1633041454",
+    "coop": false
   },
   {
     "appId": 1622680,
@@ -120316,8 +120271,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SCORCH is a noir-inspired stealth, first-person shooter. Takedown thugs as you try to break away from your former life. Stalk the shadows, gather evidence, and get out of town. SCORCH is first and foremost a stealth game before it is a shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1606580/header.jpg?t=1658370398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1606580/header.jpg?t=1658370398",
+    "coop": false
   },
   {
     "appId": 1482840,
@@ -120577,8 +120532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ZS Online is a top-down 2D shooting multiplayer game that you can enjoy in 10 to 16 minutes. Pick up items, combine them, and survive the longest among other players in a large city where zombies appear at night! As the days go by, the sort of zombies increases, and poisonous gas hits the city...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605960/header.jpg?t=1620701070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605960/header.jpg?t=1620701070",
+    "coop": true
   },
   {
     "appId": 1560480,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A visual novel about a devil girl's interdimension-Hell journey in the name of Kindness... Do you believe?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652660/a952184582d6434062ee3b8e4261056449967c97/header.jpg?t=1747163916",
+    "coop": false
+  },
+  {
+    "appId": 5318940,
+    "name": "increTower Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318940/74e3d430a25f9eefa7a0215a338d9dfbbf5f8354/header.jpg?t=1794157264",
+    "coop": false
+  },
+  {
+    "appId": 5094070,
+    "name": "Cup of Tales Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094070/7624af382067b479e11952985636a4238bb9bd64/header.jpg?t=1791460223",
+    "coop": false
+  },
+  {
+    "appId": 5242830,
+    "name": "Silberheim Evolving Card Game Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Your First Step into SilberheimThe demo offers your first playable glimpse of Silberheim Evolving Card Game. Master its first lessons to prepare for release, and explore Silberheim through the hand-painted artwork and lore of its cards.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242830/c9b386261e8826a08e28735a702307892fca00d1/header.jpg?t=1796853451",
+    "coop": true
+  },
+  {
+    "appId": 5313290,
+    "name": "Remains on the bus Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Every passenger could be a shapeshifter. You are a bus driver who must let ordinary passengers board while identifying and kicking out shapeshifters hiding among them.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313290/7b8b54ed4e7d0434aec5b73df3647cf5768d9c4d/header.jpg?t=1791529187",
+    "coop": false
+  },
+  {
+    "appId": 5119670,
+    "name": "Abyssal Moonlight-Chapter1 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Labor, choices, and the one person you can't afford to lose — a deep-sea visual novel brought to life with Live2D.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119670/1c4220d9a1678a5a46d16f41a0aafd050c3a011a/header.jpg?t=1791459134",
     "coop": false
   }
 ];
