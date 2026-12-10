@@ -77768,15 +77768,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060160/fd3ca9e73a52ed0b51903a9c0cf9520cf4d880d4/header.jpg?t=1796146710"
   },
   {
-    "appId": 5081040,
-    "name": "CyberJoker Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "CyberJoker is a cyberpunk roguelike card game. In this free Demo, play as a resistance leader, use Tech Cards to build poker hands (flushes, straights, etc.), and defeat the first robot ruler. Includes ~10 Tech Cards, 1 random Boss, target score 500+, ~15-20 min playtime. Try now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081040/18daec66a4992aeaa9eb90947debd052b7254847/header.jpg?t=1790619780"
-  },
-  {
     "appId": 5135470,
     "name": "Last Shuttle Demo",
     "kind": "demo",
@@ -82286,15 +82277,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076380/2c8b0dff723b0c9908c3cf0fb7f33cab51765014/header.jpg?t=1787578304"
   },
   {
-    "appId": 5080880,
-    "name": "Director of Management: Football Club Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Choose your place in football. Play as a First Team Manager, Club Director, Club Owner, or Federation Executive in a living football world spanning 890+ territories, 60,000+ clubs, and more than 2,000,000 players and staff. Manage the team. Build the club. Own the institution. Govern the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080880/c9579afa920ab9e2c6abd1e28c840c1e3797f3d2/header.jpg?t=1788241310"
-  },
-  {
     "appId": 4510030,
     "name": "SCP: Overrun Demo",
     "kind": "demo",
@@ -82903,8 +82885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pixel Fixel is a soothing game where players match tiles of various colors to form satisfying gradients. Arrange chaos into beautiful mosaics of colors! Complete levels on your own, triumph over daily puzzles or invite a friend to a friendly competition...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578290/a75fc8f8ed9ef9edd96f02cbd5b1d0f622dca177/header.jpg?t=1763121964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578290/a75fc8f8ed9ef9edd96f02cbd5b1d0f622dca177/header.jpg?t=1763121964",
+    "coop": true
   },
   {
     "appId": 2803230,
@@ -95998,8 +95980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BlasterBeat is the award-winning PvP rhythm-shooter. Master shooting to a unique variety of tracks in dynamic and innovative gameplay in arenas that shine on the beat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575680/header.jpg?t=1790283427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575680/header.jpg?t=1790283427",
+    "coop": true
   },
   {
     "appId": 1909850,
@@ -116815,8 +116797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Fatal Core is a 100% free, community-driven Trading Card Game. Assume the role of one of 6 Lead Characters and battle in a dystopian future full of strange magic and alien technology! Fatal Core features many unusual mechanics, including simultaneous play, open hands, player market, and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578050/header.jpg?t=1636190500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578050/header.jpg?t=1636190500",
+    "coop": true
   },
   {
     "appId": 1648900,
@@ -117112,8 +117094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Play Tafl Champions, an ancient form of chess dating all the way back to the Vikings! Capture the defender's king while they guide him to escape the battlefield and to freedom. Challenge your enemies, customise your shield, play on multiple platforms and become the ultimate Tafl Champion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577150/header.jpg?t=1783928196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577150/header.jpg?t=1783928196",
+    "coop": true
   },
   {
     "appId": 1774130,
@@ -118320,15 +118302,6 @@ export const verifiedGames: Game[] = [
     "description": "Create chimeras by combining the HEAD, BODY, and LIMBS of test subjects, then challenge judges with different evaluation criteria. The demo lets you experience the core gameplay using a selection of test subjects and judges.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250990/039034c1c8cd5e6453108b6a4f53f9df9a4a3a9b/header.jpg?t=1791091631"
-  },
-  {
-    "appId": 5081330,
-    "name": "SIDExLINES Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "SIDExLINES is a blackjack roguelike deckbuilder where you'll utilize synergistic side bets and playing card combos to beat increasing wager requirements and run-ending pit bosses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081330/51e183046b9a67d219fc2d7357483f38cd84afb6/header.jpg?t=1791146507"
   },
   {
     "appId": 3239760,
@@ -119722,8 +119695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This ancient land is full of blood and rancidity. The devils hunt humans and convert them into demon. Watching the devastating tragedy, survivors formed a team to hunt demons and save other survivors. From then on, the heroes started an endless fighting with devils...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1576950/header.jpg?t=1624527800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1576950/header.jpg?t=1624527800",
+    "coop": true
   },
   {
     "appId": 1508960,
@@ -119965,8 +119938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Beat the AI, or your friend in this massively puzzling game in the cubes",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575160/header.jpg?t=1667239360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575160/header.jpg?t=1667239360",
+    "coop": true
   },
   {
     "appId": 1636350,
@@ -120613,8 +120586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Exaggerated Epoch of Edward O'Hare is an action-adventure story game set in an imaginary toy world! Players will traverse the toy-filled landscape and story while combating enemies along the way. TEEEO takes players on an odyssey that will usher nostalgia and excitement for all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575960/header.jpg?t=1620932641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575960/header.jpg?t=1620932641",
+    "coop": false
   },
   {
     "appId": 1377580,
@@ -120766,8 +120739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ahri and Bear is a 3D puzzle adventure game, where players will take control of Ahri the cat and Bear the dog who embark on an emotional journey together to find their true home. Use Ahri and Bear's unique abilities to navigate through the daunting human world so they can find their way back home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575060/header.jpg?t=1619761853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1575060/header.jpg?t=1619761853",
+    "coop": false
   },
   {
     "appId": 1570850,
@@ -121081,8 +121054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Created by students from the University of Utah's EAE program, Catzooka Studios presents: Nyaa-kuza!! Nyaa-kuza!! is a narrative based fighting game where you play as an ex-yakuza cat, traveling through the outskirts of Japan in order to save your catnapped wife!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577450/header.jpg?t=1618985651"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577450/header.jpg?t=1618985651",
+    "coop": false
   },
   {
     "appId": 374280,
@@ -121153,8 +121126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Diorama Tower Defense: Tiny Kingdom (Prologue) is a cute tower defense game with currently three different dioramas, as well as three difficulty levels. The objective is to stop the enchanted creatures from reaching the king of Tiny Kingdom, since he is allergic to those creatures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574720/header.jpg?t=1617990968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574720/header.jpg?t=1617990968",
+    "coop": false
   },
   {
     "appId": 1543590,
@@ -134216,15 +134189,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5080580,
-    "name": "Raiding Season Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080580/eddb356e2151faa1207164c4c15bd03b09c4a230/header.jpg?t=1792082396",
-    "coop": false
-  },
-  {
     "appId": 5304750,
     "name": "Thunder Arrow: Arcade Demo",
     "kind": "demo",
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "We invite you to experience our immersive, story-driven Platformer about a candle trying to save it's candle world. ",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703510/041fc6313ce0b335574880aaa6338be64d2ea99c/header.jpg?t=1748164270",
+    "coop": false
+  },
+  {
+    "appId": 3603080,
+    "name": "NIJICA",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "【非公式】このゲームはにじさんじをテーマにした同人カードゲームです。 にじさんじライバーを登場させてカードバトルをすることができます。 フレンドとオンライン対戦をすることなども可能です",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3603080/0a09965a5d786694fae435cf06aa0c4a5a7b71e4/header.jpg?t=1747669910",
+    "coop": true
+  },
+  {
+    "appId": 3570280,
+    "name": "Upfall",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Upfall is a game about bouncing, dodging, and near death experiences. Burst bubbles to progress upwards, but be careful to dodge the hazards in the depths. How far will your upfall be? A free game for the in betweens.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3570280/5bef1dbca3e2827b4328c9389637d798fe82d3f2/header.jpg?t=1747660164",
+    "coop": false
+  },
+  {
+    "appId": 3701320,
+    "name": "The Last Guild",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A classic RPG full of combat and regions to explore, focused on collecting resources to create magical items and defeating monsters. You are the last defense of this kingdom, hire adventurers to help you on your journey.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3701320/d44f03105d2150229d6bf8de3ede1a995d6b4dfb/header.jpg?t=1787917208",
+    "coop": false
+  },
+  {
+    "appId": 3634870,
+    "name": "Caverns And Dryads",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Guide Tamzyn, the dryad warrioress —deadly and beautiful— and Sioul, the wizard —tenacious and powerful— to explore together forgotten cities of mysterious beauty and dungeons filled with dangerous monsters. Dark fantasy, magic, and true love!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634870/383a4df998d58028cc1ad217f61f8566053f506c/header.jpg?t=1787905390",
     "coop": false
   }
 ];
