@@ -67760,15 +67760,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185080/de6de6d3f79731eef21a2ba52ef0711cd0225947/header.jpg?t=1790901254"
   },
   {
-    "appId": 5088630,
-    "name": "INTUS Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Rent an apartment to finish your work and survive a night that grows increasingly strange. A first-person psychological horror game where routine, silence, and paranoia turn an ordinary place into somewhere impossible to leave.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088630/ce8eace218c77285a84ec3746223b41cc59610fe/header.jpg?t=1789661692"
-  },
-  {
     "appId": 5249560,
     "name": "Roshamblitz Demo",
     "kind": "demo",
@@ -72843,15 +72834,6 @@ export const verifiedGames: Game[] = [
     "description": "Order up! DONUT PANIC is an anomaly horror game with a cooking sim twist. Take customer orders. Prepare and serve up delicious donuts. But when the hallucinations appear, run for your life. Your panic room is there for a reason...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4400230/51b50b43e9d08962ed8a0aea1e1ee2726dab457b/header.jpg?t=1791345744"
-  },
-  {
-    "appId": 5089460,
-    "name": "Disco Ball Simulator 2000 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You owe 1 million $ and all you have is a disco ball! A hectic but satisfying incremental swiping game about creating the perfect party night with light effects. Juggle cooldowns, upgrade equipment, earn $$$ and most importantly: Make numbers go up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089460/6feb118298c495b0904cedf45ab489a9bff80f29/header.jpg?t=1792675950"
   },
   {
     "appId": 5203190,
@@ -112594,8 +112576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mauled is a Free-To-Play indie TPS by a solo developer. Fight relentless hordes alone or in online Co-op across varied maps. Collect tiered weapons, trigger tactical traps, and upgrade your character's stats as the difficulty rises round after round. Survival is your only goal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599410/28a0013547b53d22b9e06feb56997ab43380b299/header.jpg?t=1771332776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599410/28a0013547b53d22b9e06feb56997ab43380b299/header.jpg?t=1771332776",
+    "coop": true
   },
   {
     "appId": 1956740,
@@ -117940,8 +117922,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready to face Yokais of all shapes and sizes! A challenging platformer Roguelike that brings you up close to all Eastern legends as you go through procedurally generated levels!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598180/header.jpg?t=1769096998"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598180/header.jpg?t=1769096998",
+    "coop": true
   },
   {
     "appId": 1539780,
@@ -119479,8 +119461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are no longer the eater; you are the eaten. Play as toppings trying to survive on a pizza from the hungry Jaw biting its way to you and the ants pushing you to your delicious death. Customize the pizza, pick a mode and your topping, then hop in this hysterical party or solo game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598560/header.jpg?t=1775158144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598560/header.jpg?t=1775158144",
+    "coop": true
   },
   {
     "appId": 1482910,
@@ -119812,8 +119794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Mainframe Defenders: Meltdown - Prologue is a free version of the turn-based tactical game Mainframe Defenders with a focus on interesting items and customization. Combine upgrades and collected loot to protect the Stargazer complex.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1789421589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1789421589",
+    "coop": false
   },
   {
     "appId": 1625610,
@@ -119929,8 +119911,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Frog Fighters is a light-hearted, fast-paced, third-person-shooter where you become a frog on a lily pad with an ability to shoot other flying frogs with different types of laser-leafs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1596950/header.jpg?t=1635638817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1596950/header.jpg?t=1635638817",
+    "coop": true
   },
   {
     "appId": 1610070,
@@ -120109,8 +120091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kamu's Offering is a challenging sidescroller platformer with the uniqueness of controlling two entities, the priest that can jump, move, throw and catch, and Kamu's essence that's thrown by the priest and bounces throght the scenery. You have to combine the two to platform your way through Africa!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1595350/header.jpg?t=1621946525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1595350/header.jpg?t=1621946525",
+    "coop": false
   },
   {
     "appId": 1607100,
@@ -120253,8 +120235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A girl had done the unthinkable, taken her own life. You travel through the key moments of her life that have lead her to take her own life. But only after she travels through all these important moments of her life again does she realize she had made a huge mistake.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598360/header.jpg?t=1667054676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1598360/header.jpg?t=1667054676",
+    "coop": false
   },
   {
     "appId": 1431610,
@@ -120406,8 +120388,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Explore the Manchester-Liverpool district as Angel, a former soldier with missing memories about her shrouded past. Battle homunculi gone mad during the chaos of a rising rebellion to uncover the secrets hidden deep within the mainframe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1596130/header.jpg?t=1621091984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1596130/header.jpg?t=1621091984",
+    "coop": false
   },
   {
     "appId": 1610870,
@@ -120442,8 +120424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Overgrown is a fast paced resource management game in which you have to keep a multitude of houseplants alive. Move and water your plants to keep them healthy while avoiding obstacles such as cats and swarms of bugs! Keep your plants in these overgrown houses happy and healthy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594950/header.jpg?t=1620996061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594950/header.jpg?t=1620996061",
+    "coop": false
   },
   {
     "appId": 1620800,
@@ -120677,7 +120659,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight through floors, build a deck from 146 cards, and take on 6 bosses in Le Shampoo War II, a roguelike deck builder. Beat the final portals gauntlet and the terror at the end to discover what controls the universe.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077960/8a26c45f41ea8f9b4694129a40569387e7102959/header.jpg?t=1790863890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077960/8a26c45f41ea8f9b4694129a40569387e7102959/header.jpg?t=1796859784"
   },
   {
     "appId": 3020100,
@@ -120695,7 +120677,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Explore a mysterious island, find adorable dogs, and collect as many as you can! Soon you'll have a whole pack following you around… and that's when things start getting really silly.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093980/d0839e5a8e8f9dc640099b5c96a5475ce62b9818/header.jpg?t=1796176533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093980/d0839e5a8e8f9dc640099b5c96a5475ce62b9818/header.jpg?t=1796695985"
   },
   {
     "appId": 5324720,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "하늘의 명령에 따라 인간 세계로 내려온 천사. 오늘, 이 몰락한 도시에서 세 차례의 심판이 이뤄질 예정입니다. 당신이 믿는 ‘정의’가 끝까지 이뤄질 수 있기를.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3647000/d9c0c0cd581023518eac25e7793b2c70387f22da/header.jpg?t=1746483191",
+    "coop": false
+  },
+  {
+    "appId": 5252720,
+    "name": "GRIMLINE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252720/9939a608c11eaf6d7b37fd457817ab8a7ecb27e0/header.jpg?t=1792727292",
+    "coop": false
+  },
+  {
+    "appId": 5306420,
+    "name": "BlackHole Collapse Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306420/ff44413eaee005b5b4c0bde5e1ee8b0a8423aaff/header.jpg?t=1791464436",
     "coop": false
   }
 ];
