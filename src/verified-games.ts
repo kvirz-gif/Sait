@@ -3418,8 +3418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MIR4 is a free-to-play open world K-fantasy MMORPG that can be cross-played on both PC and mobile devices. MIR4 is full of action and features numerous large scale clan PVP battles. Join now and become a legend.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623660/header.jpg?t=1720200587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623660/header.jpg?t=1720200587",
+    "coop": true
   },
   {
     "appId": 1468260,
@@ -68984,15 +68984,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053300/d9519801be161908e18950319a005d25cf5ecb37/header.jpg?t=1796130504"
   },
   {
-    "appId": 5105600,
-    "name": "sollervir Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo of Sollervir, a loop-defense game of random summons and on-field unit fusion. Play chapters 1-3: grow nine basic units, master physical, magic, and pierce matchups, and battle through wild events. The full game adds 20 chapters, Endless Mode, and 171 achievements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105600/ede940610bd7bdb808cfba54a18faddba396475b/header.jpg?t=1789348887"
-  },
-  {
     "appId": 5020210,
     "name": "Wirehawk Demo",
     "kind": "demo",
@@ -76706,15 +76697,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060270/f2119f5ad1e5a7d2a64107f23b3f24844651d844/header.jpg?t=1788348783"
   },
   {
-    "appId": 5106640,
-    "name": "Adverse Action Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A machine refused four thousand applications last night and will not say why. The law says a person must. Read the file, find the reason the record can actually support, cite it, and sign your name to it. This demonstration copy carries Act I: six shifts at Desk 9.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106640/0e9df126a3486052890fc823381d4bb6e908d74e/header.jpg?t=1788320308"
-  },
-  {
     "appId": 5156310,
     "name": "Color Factory Demo",
     "kind": "demo",
@@ -81062,15 +81044,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2837660/32b596fdf48d3ea42e6f84e99ee22bb2959194ab/header.jpg?t=1790097137"
   },
   {
-    "appId": 5104970,
-    "name": "Paper Flags Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5104970/c001d0542b52fca9f6a12875352c93afa78ec01c/header.jpg?t=1787613597"
-  },
-  {
     "appId": 5056500,
     "name": "Spada Demo",
     "kind": "demo",
@@ -81762,15 +81735,6 @@ export const verifiedGames: Game[] = [
     "description": "Navigate the dark corridors of a doomed space mining ship in this atmospheric sci-fi survival horror game. Search for resources, solve deck-wide puzzles, and manage your survival against persistent, lethal threats.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5098460/470911a7beb34bdc3d3a500d4e4b44bd9157e5c0/header.jpg?t=1787275058"
-  },
-  {
-    "appId": 5105700,
-    "name": "宿の掟 / Rules of the Inn Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You know the rules. You still can't be sure if what you just saw was wrongness or your nerves. Take a room at an inn on the border of the afterlife and judge what slips in each night, obeying one rule more than the last. The demo runs to the third night. Past it, the rules alone will not save you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105700/c8be95cb0343fd45f32a25d0a5ebc93cc5c89d6c/header.jpg?t=1793409599"
   },
   {
     "appId": 5018820,
@@ -115096,8 +115060,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Superstar Streetz is a multiplayer action-packed racing game. Race to success in 2 minute races, and outcompete your opponents with a range of destructive and fancy weapons across different race tracks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623620/header.jpg?t=1764281639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623620/header.jpg?t=1764281639",
+    "coop": true
   },
   {
     "appId": 1779720,
@@ -117148,8 +117112,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EVERY enemy is a potential new best friend! The town of Morilet has been swept up in a Territory War and it's up to Jonn and Mary to save it! Fight each boss, gain them as an ally, and fight your way through each level. Build a strong group that can take down the final boss, Noel Weisburg.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624780/header.jpg?t=1669990864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624780/header.jpg?t=1669990864",
+    "coop": false
   },
   {
     "appId": 1698290,
@@ -119065,8 +119029,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Discover a space strategy game filled with conquest, betrayal and subterfuge. Build alliances, make enemies and fight your way to victory and galactic domination. Will you conquer the galaxy?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623930/header.jpg?t=1795294677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623930/header.jpg?t=1795294677",
+    "coop": true
   },
   {
     "appId": 1490860,
@@ -119200,8 +119164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Darkness closes in fast on the town of Macungie, Pennsylvania. Explore the depths of the Realmverse and put a stop to the Superior's demonic forces. The Maguntsche Demon is on the hunt. Will you be able to stop this entity once and for all? Or will it find new victims to take in your place?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623240/header.jpg?t=1737336630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623240/header.jpg?t=1737336630",
+    "coop": false
   },
   {
     "appId": 1640540,
@@ -119983,8 +119947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You're a Combat Exorcist tasked with ridding a school of its evil. Armed with your Holy Gun and a Ghostometer, you must locate and exorcise the shadowy spirit terrorizing this school before you get overtaken by its dark evil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624760/header.jpg?t=1621711511"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624760/header.jpg?t=1621711511",
+    "coop": false
   },
   {
     "appId": 1222830,
@@ -120082,8 +120046,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Appetite for Detestation is a reverse-horror action platformer where you take the role of a monster awoken from a stone statue. Embark on a bloodthirsty rampage through randomly generated selection of a fictional Victorian era city locations into the Church to satiate your hunger with holy blood.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622690/header.jpg?t=1621423104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622690/header.jpg?t=1621423104",
+    "coop": false
   },
   {
     "appId": 1622660,
@@ -120091,8 +120055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a world far in the future and in a galaxy far away, evil robots have arrived on a peaceful ice planet trying to turn all local animals into cold soulless machines. Your mission is to find all captured animals from the facility and escape together before it's too late.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622660/header.jpg?t=1621423040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622660/header.jpg?t=1621423040",
+    "coop": false
   },
   {
     "appId": 1460540,
@@ -120145,8 +120109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Enter an ancient spirit world as a lost spirit and meet a dragon who needs your help. Explore three different, peaceful areas and collect runestones while moving forward with your rope. Look for the way towards the top of the mountain. Only you can save the forest and the soul of the dragon’s owner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622680/header.jpg?t=1621245854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622680/header.jpg?t=1621245854",
+    "coop": false
   },
   {
     "appId": 1462760,
@@ -125896,7 +125860,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on an adventure that will take you to discover the story of Silver and his friends, each with their own skills and characteristics. A turn-based strategic combat in pure RPG style.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354420/header.jpg?t=1630170070",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354420/header.jpg?t=1796849519",
     "coop": false
   },
   {
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952810/bde89a7019fbba2c08cbaed060f19cd53d99edc4/header.jpg?t=1791447096",
+    "coop": false
+  },
+  {
+    "appId": 3545940,
+    "name": "Kollywood: The Game",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Kollywood: The Game is a stop motion video, comedy game with quick-time event fight scenes inspired by Tamil Cinema.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3545940/948d63f9dccb45a04b07614c9b3b880613988e07/header.jpg?t=1745112302",
+    "coop": false
+  },
+  {
+    "appId": 3543210,
+    "name": "repian",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "On the same day as ever, I saw your death.And back to the past.with award-winning cassette tapes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543210/header.jpg?t=1745747753",
+    "coop": false
+  },
+  {
+    "appId": 3598600,
+    "name": "Tomochi",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Tomochi is a difficult game about fighting and collecting creatures. Be prepared for a challenge!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3598600/a410329bdc00565e82bc63aee244796d4a1753cd/header.jpg?t=1753803878",
+    "coop": false
+  },
+  {
+    "appId": 3597840,
+    "name": "赛博拼好团！",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A cyberpunk-themed band management simulation game where you recruit musicians, plan tours, release albums, and lead your band to the top of Music City's entertainment industry.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3597840/a53cd81a5431e7e4c4312864cb6f80022a359ad3/header.jpg?t=1751473096",
     "coop": false
   }
 ];
