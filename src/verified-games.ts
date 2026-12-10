@@ -60128,15 +60128,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159340/0ebceb4844f240d0d11a94acde0b0bcb3a2777d1/header.jpg?t=1793785906"
   },
   {
-    "appId": 5099100,
-    "name": "Cat Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cat Survivor is a &quot;Minefield Auto-Battle&quot; where the mines you would normally avoid become your weapons. Read the numbers, place your flags, and trigger mines at the right moment. Chain reactions will reshape the battlefield. Don't rely on strength. Outsmart your enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099100/c105386c6f563cccb96dd6130ff9d187fce56716/header.jpg?t=1793590062"
-  },
-  {
     "appId": 5257240,
     "name": "AutomaticBox Demo",
     "kind": "demo",
@@ -95584,8 +95575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hunt your target &amp; become a strong PVP sniper in this Epic 3D sniper FPS game.Pure Sniper is an exciting and realistic sniper shooting game with a massive campaign mode that can be played offline and a realtime multiplayer PvP combat mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612020/header.jpg?t=1686751462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612020/header.jpg?t=1686751462",
+    "coop": true
   },
   {
     "appId": 2168760,
@@ -112540,8 +112531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play the Prologue chapter of Vanaris Tactics. Lead a group of refugees looking for freedom outside the walls of Vanaris, and experience the first three battles and story of Vanaris Tactics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610350/header.jpg?t=1723620637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610350/header.jpg?t=1723620637",
+    "coop": false
   },
   {
     "appId": 1949180,
@@ -112801,8 +112792,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Genesis Project is an attempt to replicate Sburb from the popular webcomic Homestuck, made by Andrew Hussie.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610900/header.jpg?t=1775307205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610900/header.jpg?t=1775307205",
+    "coop": true
   },
   {
     "appId": 1909040,
@@ -118309,8 +118300,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "To play the Descent: Legends of the Dark board game, one player must download the free Descent: Legends of the Dark app on a compatible device. This companion app determines the setup of each quest, tracks your party’s inventory, skills, progress, and resolves combat while telling a narrative story.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611070/header.jpg?t=1736803128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611070/header.jpg?t=1736803128",
+    "coop": true
   },
   {
     "appId": 1687090,
@@ -119029,8 +119020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Player will play the role as the Pet Trainer, who can capture the wild Pets in the field and advance them to higher stats. The Upgrade system in this game is called “Evolve”, which will help the pets to learn new skills and obtain stronger BP!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611550/header.jpg?t=1626007232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611550/header.jpg?t=1626007232",
+    "coop": true
   },
   {
     "appId": 1632770,
@@ -119470,8 +119461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Secrets of Soil is an interactive journey that explores the hidden world of soil and its role in combating climate change. Your journey will take you to a microscopic world, witnessing the essential life forms that live there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610820/header.jpg?t=1666266206"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610820/header.jpg?t=1666266206",
+    "coop": false
   },
   {
     "appId": 1627610,
@@ -119812,8 +119803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Acheron’s Souls is a turn-based strategy game, which contains board game elements and in which several players fight to be the last to survive in the arena. Stream the game and play with 8 friends even if they don't have the game in their library!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611650/header.jpg?t=1710146636"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611650/header.jpg?t=1710146636",
+    "coop": true
   },
   {
     "appId": 1634940,
@@ -119875,8 +119866,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Timo's Adventures is a nervous and demanding 2D musical runner. You will have to be sharp. Especially to avoid the traps of Divinity. 3 rows, 3 lives, it sounds simple, it is not. A dive into a hand-drawn universe. We dance there, we die there ... Come and make a highscore in music!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612160/header.jpg?t=1753863582"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612160/header.jpg?t=1753863582",
+    "coop": false
   },
   {
     "appId": 1405810,
@@ -120001,8 +119992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Another bad dream? Another bad memory? Fight against your past, defeat hundreds of robots sent by GEA, the artificial intelligence that stole everything from you and condemn you to your present. Welcome to Geadows, a third person shooter roguelike. Do you accept the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611710/header.jpg?t=1621853689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611710/header.jpg?t=1621853689",
+    "coop": false
   },
   {
     "appId": 1603170,
@@ -120253,8 +120244,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Buy chairs. Sit down. Accumulate Sit Points through the all-new Sit Point System. Spend your Sit Points on new chairs! The possibilities are endless. Chair Simulator has all your favorite chairs, from Eames, Starcke, Bertoli, Corbusier, Thonet, Emeco, Panton, Jensen, Breuer, Van Der Rohe and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610870/header.jpg?t=1679515874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610870/header.jpg?t=1679515874",
+    "coop": false
   },
   {
     "appId": 1585360,
@@ -123143,7 +123134,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Bring your own avatar file and wear it in minutes, no Unity needed. A free social game where VR and desktop players hang out, fight bots, take daily dares and explore worlds built on the Steam Workshop. Meet everyone Saturdays at 3 PM Pacific.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1796236208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1796850037"
   },
   {
     "appId": 5043180,
@@ -123152,7 +123143,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Design, simulate, ride and render your own realistic roller coasters in a 3D theme-park editor, on your own or online with up to 8 friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1796247616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1796484756"
   },
   {
     "appId": 4825990,
@@ -134852,6 +134843,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Wash piling dirty dishes in this strategic card game! Figure out cool dish combinations and discover new dishes with their own abilities.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3649160/d97a2427009584403e08536c10063a3e5194aa86/header.jpg?t=1792584620",
+    "coop": false
+  },
+  {
+    "appId": 5318480,
+    "name": "KRENDEL Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318480/b7537a7932f78e332712b8dd782e08822788838c/header.jpg?t=1791456576",
     "coop": false
   }
 ];
