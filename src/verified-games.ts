@@ -39887,15 +39887,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389510/b9e3eacacdf1224b2cd157ea60f41a0055817d8e/header.jpg?t=1793977570"
   },
   {
-    "appId": 5123720,
-    "name": "Endless Dark Loot Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Endless Dark Loot is a dark-fantasy card-style RPG all about the thrill of the loot. Dive into dungeon after dungeon, fight hordes of demons, and grab tons of gear and skills along the way. Every run is a fresh adventure — and every drop could flip your whole strategy on its head.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123720/93f15e4e495b40aba7450c1c1c2492556acb69bc/header.jpg?t=1791628018"
-  },
-  {
     "appId": 5126690,
     "name": "Three Lambs Demo",
     "kind": "demo",
@@ -53023,8 +53014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Brace yourself for an action-packed shooter experience in Mini Royale! Battle as green army toy soldiers in a massive kids' bedroom, fighting for survival in modes like Battle Royale, Deathmatch, and more—where only the strongest players or teams claim victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657090/header.jpg?t=1748336130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657090/header.jpg?t=1748336130",
+    "coop": true
   },
   {
     "appId": 3560380,
@@ -73797,15 +73788,6 @@ export const verifiedGames: Game[] = [
     "description": "Glitch Hunter: L-Virus Outbreak is a roguelike deckbuilder set inside a corrupted simulation. The mysterious L-Virus has infected the game world, breaking its data and turning everything into distorted low-poly fragments. Monsters, environments, and even the rules of reality have been rewritten.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758160/89d6dd17e7027a36e8cf2625c337bc0203b7779c/header.jpg?t=1788438790"
-  },
-  {
-    "appId": 5125940,
-    "name": "Swarm Harvest Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Congratulations, you're hired! Blast bugs, deploy defensive towers, and command a pack of powerful attack drones to carve through endless alien swarms. Evolve into an unstoppable bug-blasting machine with absurdly overpowered builds to generate massive profits and make the corporation proud.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125940/580aa8ccdfd9448aefeddfd0f57e902ef5cdf4d0/header.jpg?t=1793010487"
   },
   {
     "appId": 5193920,
@@ -107176,8 +107158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "We have retired online multiplayer support for Ultimechs and transitioned the game to a single-player-only experience. Thank you to everyone who has competed in the arena with us over the years.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657780/header.jpg?t=1792516592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657780/header.jpg?t=1792516592",
+    "coop": true
   },
   {
     "appId": 1048370,
@@ -115429,8 +115411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Raise and train a troupe of cuddly virtual life creatures that live on a Space Station. Because they have neural network brains, Norns can be taught right from wrong, but because they also have their own, individual personalities, they may not always do what you want.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659050/header.jpg?t=1721031581"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659050/header.jpg?t=1721031581",
+    "coop": false
   },
   {
     "appId": 1816880,
@@ -117994,8 +117976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A gorgeous 3rd person casual adventure game centred around a dying soldier wondering through the elysian field witnessing the final moments of those already gone before leaving his own final mark. Uncover memories and a final conversation before laying to rest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657290/header.jpg?t=1733453161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657290/header.jpg?t=1733453161",
+    "coop": false
   },
   {
     "appId": 1640920,
@@ -118444,8 +118426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a game that has signed an official license contract with a professional sports league hosted by the Professional Billiard Association (PBA).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657880/header.jpg?t=1745637521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657880/header.jpg?t=1745637521",
+    "coop": true
   },
   {
     "appId": 1012430,
@@ -118480,8 +118462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "'Shaped Touches' is a simulation game of our future public spaces. Every 60 seconds, the game restarts in the same spaces with new sensory perceptions, experiencing the same place in new ways. This game was installed as part of the 17th International Architecture Exhibition - La Biennale di Venezia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1656900/header.jpg?t=1626420639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1656900/header.jpg?t=1626420639",
+    "coop": false
   },
   {
     "appId": 1654120,
@@ -118534,8 +118516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take command of a team of three elite Airmen! Each of them pilots a warplane equipped with the most powerful experimental weapons to date. Shoot down enemies using machine guns, missiles, energy cannons and… a laser beam? Venture into enemy territory and wreak havoc in this rail shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658080/header.jpg?t=1684059907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658080/header.jpg?t=1684059907",
+    "coop": false
   },
   {
     "appId": 1467410,
@@ -118570,8 +118552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this third person stealth game set in a post-apocalyptic world dominated by an artificial intelligence, you will take on the role of May in her quest to save her brother. Avoid the robots, explore the town and find its secrets!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659400/header.jpg?t=1626264094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659400/header.jpg?t=1626264094",
+    "coop": false
   },
   {
     "appId": 1649030,
@@ -118966,8 +118948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Suspicious Downpour is a very short single-player comedy horror experience about getting stuck in a storm while out camping. Sit in your tent with your trusty flashlight in the calm rain and just relax. Just be warned If you look for trouble you might find it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657170/header.jpg?t=1628663595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657170/header.jpg?t=1628663595",
+    "coop": false
   },
   {
     "appId": 1598560,
@@ -118993,8 +118975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a world full of demons and the undead, a man searches for his lost wife. Resources are limited. Death is instant and waiting in the darkness. You will be running, jumping, climbing and searching in this 2D or 2.5D puzzle platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659490/header.jpg?t=1678981310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659490/header.jpg?t=1678981310",
+    "coop": false
   },
   {
     "appId": 1653360,
@@ -132142,7 +132124,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "《方寸三国》是一款融合了征战模式的自走棋策略游戏。你将掌控三国时期的一方势力，组建属于你的强力队伍，攻城掠地，逐步实现天下一统的宏图伟业。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/0d871ffb0ea3d303df46856490ebadcf91139233/header.jpg?t=1792243019",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/84f12861dc5a0f4593f22eb4999c7cae87f5d091/header.jpg?t=1796985438",
     "coop": false
   },
   {
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Newton Coin This is a clicker game. In the game, you need to click on the Coin. You'll get a random Newton - themed gold coin every three hours. With effort and luck, you can continuously expand your gold coin collection!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569590/b0bf22499844a59e65af3ba1d132e6e62bf43fe3/header.jpg?t=1777136564",
+    "coop": false
+  },
+  {
+    "appId": 5290970,
+    "name": "Battle Gaze Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Join the legendary warrior Battal in the official Battle Gaze Demo! Master fluid 2D hack-and-slash combat, unleash devastating sword and bow combos, and conquer challenging bosses in this action-packed prologue.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290970/c6f7679e84f26886bc4a8a5bbf9027907ca4548e/header.jpg?t=1792583088",
+    "coop": false
+  },
+  {
+    "appId": 5198940,
+    "name": "Shadow Sovereign Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198940/4a28620fcdbfe619fbd79eb5a1f7654dd0ff9727/header.jpg?t=1791406256",
     "coop": false
   }
 ];
