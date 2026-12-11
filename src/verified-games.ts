@@ -3304,7 +3304,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Death awaits you in Dark Deception, a story-driven first-person horror maze game. There's nowhere to hide &amp; nowhere to catch your breath. Run or die - it's your choice. Trapped in a realm of nightmarish mazes with a mysterious woman, your only hope of survival is to find a way to escape.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332950/header.jpg?t=1693784243",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332950/header.jpg?t=1796902386",
     "coop": false
   },
   {
@@ -3313,7 +3313,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Caliber is a team-based online shooter focused on special forces units from all over the world. More than 70 operators with unique abilities and weapons as well as various game modes and maps are waiting for you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/c5ca8e2794436388f94f6abc8f338f0cb404ca9b/header.jpg?t=1793093442",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/496d7351b9c6a4400e9e4f0f7e75f70d24cdaf33/header_alt_assets_4.jpg?t=1796298367",
     "coop": true
   },
   {
@@ -3331,7 +3331,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in the WAKFU universe with this free to play MMORPG. Select your class, travel the world, meet adventurers to challenge powerful monsters in epic turn-based battles.Participate in the kingdom’s economy and politics and create your own legend!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/215080/bd8164e1400b4f0f2951f3b134fb39114578455a/header_alt_assets_3.jpg?t=1795699837",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/215080/c5666cee846cb072f15ec481f0659dc74b795411/header.jpg?t=1795699837",
     "coop": true
   },
   {
@@ -3349,7 +3349,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The world’s smallest idle monster-collecting RPG. Hatch special monsters from eggs and trade with players around the world. Battles play out automatically, so don’t stop until you’ve built the strongest squad!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1796323592"
   },
   {
     "appId": 2203070,
@@ -3376,7 +3376,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Avakin Life is an endless social world waiting for you. Live your dream life, from unique and customizable avatars to stylish fashion outfits and personalized dream homes. Hang out with friends, join parties, and embark on adventures in a world where you are in control of everything.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165680/header.jpg?t=1782917490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165680/header.jpg?t=1796321156"
   },
   {
     "appId": 1948800,
@@ -3393,7 +3393,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A desktop idle RPG where monsters battle on their own while you work or study! Recruit a colorful cast of monsters, build your own squad, and reclaim the Dungeon Cores stolen by humans.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135440/d3fcdb6ee90fdb554d3c573f849e5c4a93334d10/header_alt_assets_1.jpg?t=1795393417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135440/7b9d76b4d75c0c8ba2941c6b91c3c1e1338a3e90/header.jpg?t=1797007749"
   },
   {
     "appId": 4212480,
@@ -3829,7 +3829,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Blue Protocol: Star Resonance expands the Blue Protocol universe with a vibrant MMORPG experience. Create your own hero, team up for strategic raids, or simply relax and have fun with friends fishing, crafting, and endless exploration. Adventure awaits!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681810/3a3427c763656ab0662f669470b178643e71ce21/header.jpg?t=1792404110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681810/3a3427c763656ab0662f669470b178643e71ce21/header.jpg?t=1796815100"
   },
   {
     "appId": 736590,
@@ -3936,7 +3936,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "▣ Stylish Sci-Fi Action RPG ▣ ■ Switch combat suits and classes in real time. ■ Master parries, perfect dodges, and powerful combos. ■ Battle massive enemies across vast battlefields with other Guardians.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366290/7654a692888012127be2c1713f1686f3e68398b2/header.jpg?t=1795407684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366290/136ef556fb08468b867ed0d81179630ed016db11/header.jpg?t=1796813649"
   },
   {
     "appId": 1949740,
@@ -4201,8 +4201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fantasy RPG that weaves a sprawling tale with quirky characters and cinematic effects. Its gorgeous, fast-paced battles feature pixel art characters sweeping though 3D playspaces.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687670/91b0acb3933c33c296db2b458c7876eafa3f8ced/header_alt_assets_20.jpg?t=1794987450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687670/header.jpg?t=1794987450",
+    "coop": true
   },
   {
     "appId": 2064870,
@@ -73079,15 +73079,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184360/4e5ff0aa4ec4916aa143097f35e503a10eac395a/header.jpg?t=1794600200"
   },
   {
-    "appId": 5146350,
-    "name": "Infinite Loop: Incremental Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A purely minimalist, text-based idle incremental game! Focused on time management and strategic planning, carefully prioritize your action queue under strict time limits. Death is inevitable, but every loop makes you stronger. Build your automation routines and break the infinite loop!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146350/7904b6b353e655800236ef5a4712876417a5a86d/header.jpg?t=1795174918"
-  },
-  {
     "appId": 5084500,
     "name": "K-God Robot Hunters Demo",
     "kind": "demo",
@@ -76526,15 +76517,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175070/8f14f32770cb8a6c14beaafd2d2aea792aab2e4a/header.jpg?t=1788293526"
   },
   {
-    "appId": 5145240,
-    "name": "Broken Rift: Dominion Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play the opening campaign missions of Broken Rift: Dominion, with colony building, fleet combat, ground assaults and AI diplomacy.Play in Your LanguageInterface and game text are available in English, French, German, Spanish, Brazilian Portuguese, Italian, Japanese, Indonesian, Hungarian, Russian and Ukrainian.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145240/d32aca6a1f0e15bafa12137abbe22ac84cbeb467/header.jpg?t=1792624775"
-  },
-  {
     "appId": 5165060,
     "name": "Beltrunner Demo",
     "kind": "demo",
@@ -76902,15 +76884,6 @@ export const verifiedGames: Game[] = [
     "description": "Work the night shift at a haunted library, alone or with up to three friends. Help strange patrons, finish your duties, and survive what waits between the shelves. This free demo includes the first four nights of OVERDUE.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148500/d65790c09eb0b6f67b5e05a7b1f0003d9e44f65e/header.jpg?t=1796235978"
-  },
-  {
-    "appId": 5145970,
-    "name": "En Garde Gambit Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A turn-based tactical roguelite where you and your enemies plan predictively for simultaneous resolution. Every move and attack resolve at once. Outwit enemies in various maps, with various skills/upgrades, in Singleplayer, co-op, and PvP.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145970/62331241704a61d8d10ca99e3e2b1041afe61282/header.jpg?t=1788215995"
   },
   {
     "appId": 5159970,
@@ -107653,8 +107626,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "OneBit Adventure is a casual turn-based roguelike where you adventure as far as possible to level up and battle against rogue monsters. Your primary goal in OneBit Adventure is to survive and loot. Choose from a variety of classes and build the ultimate class.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688320/26bd638c267584d12568fa36603d0d6e4e5b4dab/header.jpg?t=1783894419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688320/26bd638c267584d12568fa36603d0d6e4e5b4dab/header.jpg?t=1783894419",
+    "coop": false
   },
   {
     "appId": 2086580,
@@ -107761,8 +107734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "── In the summer of the world that has ended, the girl travels aimlessly. &quot;natsuno-kanata - beyond the summer&quot; is a text adventure game that depicts girls traveling in apocalypse. Through talking to the girls, we get to know them and approach the mysteries of the world ──",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684660/header.jpg?t=1718881577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684660/header.jpg?t=1718881577",
+    "coop": false
   },
   {
     "appId": 1916920,
@@ -114853,8 +114826,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ARENA OF KINGS is a fast-paced team arena brawler. Experience MMORPG-style combat without the grind. Create a hero from 10 unique classes. Level up, learn new spells, and collect epic loot. Casual, Ranked, and Tournament game modes. PLAY FOR FREE!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686820/header.jpg?t=1640702754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686820/header.jpg?t=1640702754",
+    "coop": true
   },
   {
     "appId": 5082290,
@@ -115384,8 +115357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "QuestNotes is an MMOTRPG (Massively Multiplayer Online Table Talk RPG). As a player, you can not only explore the fantasy world of swords and sorcery. As a master, you can become a storyteller and create scenarios and sessions. Up to four players can form a party and adventure together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686520/header.jpg?t=1790089537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686520/header.jpg?t=1790089537",
+    "coop": true
   },
   {
     "appId": 1663910,
@@ -117679,8 +117652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's another nice dark day in Escondido, California and special agent Jack Banger goes from out of the frying pan and into the fire. The disgusting biomonster creatures are continuing to terrorize the city and there's only so much time before the plague spreads across the nation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686620/3dcee7a4afbdaec28f0ac9085c867528deebdf30/header.jpg?t=1746812261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686620/3dcee7a4afbdaec28f0ac9085c867528deebdf30/header.jpg?t=1746812261",
+    "coop": false
   },
   {
     "appId": 1611070,
@@ -117697,8 +117670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "- BETA VERSION - Lostria is an online turn-based tactical game in a fantasy universe. Players build teams and compete among themself in tactical battles to become the best strategist in the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687090/header.jpg?t=1630927640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687090/header.jpg?t=1630927640",
+    "coop": true
   },
   {
     "appId": 1254120,
@@ -117949,8 +117922,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Betrayer: Curse of the Spine - Prologue is an Action-Adventure Metroidvania. This is just a taste of the full game which will feature decision making, crafting, fast-paced combat, multiple endings, intricate storytelling, an open world to explore, and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686050/header.jpg?t=1668477759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686050/header.jpg?t=1668477759",
+    "coop": false
   },
   {
     "appId": 1680560,
@@ -118057,8 +118030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A visual novel about love, full of odd humor, dark humor, meta humor and hopefully, heart. Join Nastya Byool as she goes on a dark, surreal adventure that will change her life forever. This kinetic novel will take you about 40 minutes, making it a good way to pass the time if you're short on it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688400/header.jpg?t=1665318747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688400/header.jpg?t=1665318747",
+    "coop": false
   },
   {
     "appId": 1560590,
@@ -118093,8 +118066,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Become friends or foes with the three most notorious criminals at your school as you help them transform into pop idols and compete in a nearby contest! A short, quick game with six possible endings!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686810/header.jpg?t=1626940417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686810/header.jpg?t=1626940417",
+    "coop": false
   },
   {
     "appId": 1684230,
@@ -133505,15 +133478,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5145640,
-    "name": "Battle Bot Tactics Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145640/43f564520682005e6a606d218b3d41a3f634437e/header.jpg?t=1794401839",
-    "coop": false
-  },
-  {
     "appId": 5320230,
     "name": "Saintess Anno Demo",
     "kind": "demo",
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The free demo of HEATSINK, a first-person roguelite where standing still gets you killed. Two sectors of the Descent, up to THE HAMMERMAN, plus two FLIGHT courses.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277170/e703f182abb98c407bf397fb1134805b7d0fd987/header.jpg?t=1793814577",
+    "coop": false
+  },
+  {
+    "appId": 3497350,
+    "name": "Gladiator Rumble",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Where your audience transforms into fierce gladiators, ready to fight for glory in the ultimate Twitch-integrated battle simulator.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3497350/header.jpg?t=1740318086",
+    "coop": false
+  },
+  {
+    "appId": 3461750,
+    "name": "Where's my kitty",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Do you like playing hide and seek with cats? Come and find them.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3461750/header.jpg?t=1740396553",
+    "coop": false
+  },
+  {
+    "appId": 3360230,
+    "name": "Dookie Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Dookie Clicker is an idle game where your #1 goal is #2.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3360230/header.jpg?t=1739996229",
+    "coop": false
+  },
+  {
+    "appId": 3485400,
+    "name": "19th-century Printing Press Experience VR",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A hands-on educational experience that guides you through the process of printing on a 19th-century printing press.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485400/header.jpg?t=1739963180",
     "coop": false
   }
 ];
