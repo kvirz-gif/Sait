@@ -45071,15 +45071,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244610/16fda54ed2ccb243f4f908ad9a5474ed035464ed/header.jpg?t=1794782859"
   },
   {
-    "appId": 5131710,
-    "name": "Void Skirmisher Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of VOID SKIRMISHER, an arcade co-op shooter for up to 8 players: jump the warp gate, hold off endless waves of hostile fleets far past any front line and drop in or out whenever you like. 40 levels, five bosses – and your progress carries over.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131710/adad76267b6380cd6a7239b7217da5602bfd8b4b/header.jpg?t=1793190524"
-  },
-  {
     "appId": 5370470,
     "name": "THE NUGGET Demo",
     "kind": "demo",
@@ -63359,15 +63350,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271660/ae82ffab27555329d9ea10048bb22460ab4a3b49/header.jpg?t=1792420878"
   },
   {
-    "appId": 5130570,
-    "name": "Insurance Agent Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A third-person career and life simulator where you work as an insurance agent, complete missions, handle office responsibilities, make decisions, interact with people, explore different locations, and experience life beyond the office.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130570/fdf9973b8bd5679c9c4580a424677d008d2ec356/header.jpg?t=1794551891"
-  },
-  {
     "appId": 5232420,
     "name": "フロアーⅩⅢの心象～S Demo",
     "kind": "demo",
@@ -76724,15 +76706,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085210/472689db3b3f3d0cb0449e8e462fd990c60f60c8/header.jpg?t=1792421958"
   },
   {
-    "appId": 5131050,
-    "name": "TOWERTOWER Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Stack. Mislead. Wipe them out. A punishing tower defense about building a fortress out of stacked blocks. Every tower is a weapon, a wall, and a piece of terrain that leads enemies astray. Let 50 through and it is over.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131050/faf674f78acd46f6bc1a2464707110363391fc0b/header.jpg?t=1788579760"
-  },
-  {
     "appId": 5141200,
     "name": "Beep Beep Until You're Rich! Demo",
     "kind": "demo",
@@ -77334,15 +77307,6 @@ export const verifiedGames: Game[] = [
     "description": "This demo covers the first guild mission across 5 difficulties + 1 beginner mode, about 25% of the full game. A turn-based combat game blending match-elimination, roguelike, and tower defense. Choose an adventurer, clear blocks to attack, collect gems, build your style, and survive each mission.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109040/b866e3d675f237688992af3071188c29d081172b/header.jpg?t=1793161016"
-  },
-  {
-    "appId": 5131550,
-    "name": "Confidence Man Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Promise impossible returns. Pay yesterday's investors with today's money. In this 1920s deckbuilding roguelike, every month you choose: raise the rate and grow the lie, or take the case and run. The scheme always collapses — the only question is whether you're still holding it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131550/9d498a4936042786dec6d51403dc61ca9dd10d6d/header.jpg?t=1791099278"
   },
   {
     "appId": 4509310,
@@ -92425,8 +92389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "MMO Real-time strategy star game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668710/header.jpg?t=1781598023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668710/header.jpg?t=1781598023",
+    "coop": true
   },
   {
     "appId": 2339980,
@@ -103171,8 +103135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A heavily anime-inspired deck builder. You play as one of the participants in the Tournament Ark, a combat tournament held on an interdimensional boat. Pick the right moves, choose the correct passive abilities for your build and combine the right cards to become the champion!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666520/header.jpg?t=1732843658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666520/header.jpg?t=1732843658",
+    "coop": false
   },
   {
     "appId": 2197490,
@@ -113998,8 +113962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You and your friends play as four brave engineer pandas in their new improvised role : defender of the Great Wall of China. A game in local coop, can be played by four person. Follow the plans and organise to make your ammunition to repel your countless enemies !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668150/header.jpg?t=1695483634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668150/header.jpg?t=1695483634",
+    "coop": true
   },
   {
     "appId": 1791820,
@@ -114646,8 +114610,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "‘Tales of Raetrethra - Legends of the Past’ is the story of an amnesiac man who awakens in an unfamiliar world. Follow his adventures in discovering this rich and mysterious new world, the diverse people he meets, his efforts to remember the past, and his struggles to save the future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666830/header.jpg?t=1641553788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666830/header.jpg?t=1641553788",
+    "coop": false
   },
   {
     "appId": 1816080,
@@ -117949,8 +117913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Snowboarding is a 3D action skiing game. You can enjoy snowboarding just at home with it. There are two types of tracks for skiers to choose, which have different difficulty. Come here and have fantastic snowboarding experience!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668670/header.jpg?t=1643385706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668670/header.jpg?t=1643385706",
+    "coop": false
   },
   {
     "appId": 1668640,
@@ -117958,8 +117922,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rival professional wrestlers Red and Blue die in the ring and reawaken in Wrestle Hell, a pro-wrestling themed purgatory run by the devil herself: Wrestle Satan. The duo must prove their ability to work together in Active-Time-Battle matches on their quest to become champions of the Rings of Hell.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668640/header.jpg?t=1628199687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668640/header.jpg?t=1628199687",
+    "coop": true
   },
   {
     "appId": 1412190,
@@ -118165,8 +118129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Blackhaven is a first-person narrative game that follows Kendra Turner, a college intern at Blackhaven Hall, a historic mansion burned during the American Revolution. Working alone on a holiday, Kendra uncovers a trail of secrets and misdeeds that spans centuries and may determine her future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668610/header.jpg?t=1660512462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668610/header.jpg?t=1660512462",
+    "coop": false
   },
   {
     "appId": 1661800,
@@ -118417,8 +118381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The demon summoned to embark the second apocalypse is only a child, and a woman who has lost it all resolves to save her. A half-hour long narrative game with survival gameplay elements and two endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667490/header.jpg?t=1791383898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667490/header.jpg?t=1791383898",
+    "coop": false
   },
   {
     "appId": 1593310,
@@ -118543,8 +118507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "fight against waves of enemies to bring down the major forest entities !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666030/header.jpg?t=1717333605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1666030/header.jpg?t=1717333605",
+    "coop": true
   },
   {
     "appId": 1673740,
@@ -118633,8 +118597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Forgotten Journey is a puzzle oriented platformer, where the player will follow a linear path jumping, climbing and solving puzzles with the help of an AI companion that will follow her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667730/header.jpg?t=1684842694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667730/header.jpg?t=1684842694",
+    "coop": false
   },
   {
     "appId": 1662920,
@@ -134347,7 +134311,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318940/74e3d430a25f9eefa7a0215a338d9dfbbf5f8354/header.jpg?t=1794157264",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318940/74e3d430a25f9eefa7a0215a338d9dfbbf5f8354/header.jpg?t=1796975734",
     "coop": false
   },
   {
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349480/1a8a54af73433604d55b48f0ff73f546ffd6b7d9/header.jpg?t=1791396630",
+    "coop": false
+  },
+  {
+    "appId": 3506840,
+    "name": "Faceless",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Faceless is a fast-paced action-adventure game with tight combat, platforming, and strategic customization. Dodge traps, battle mechanical foes, and equip mystical masks to alter your abilities. With easy-to-learn mechanics and fluid movement, it delivers an intense yet accessible experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506840/457f45a1c28b946fab3db526e97c26c15802e3a0/header.jpg?t=1741427006",
+    "coop": false
+  },
+  {
+    "appId": 3245030,
+    "name": "RPG Quiz",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "It's a quiz game with RPG/Roguelike aspects. Enemies can blind, stun and even confuse you using your own tactics against you! You will be answering randomly selected questions, defeating each foe and learning class skills along the way!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245030/header.jpg?t=1748363704",
+    "coop": false
+  },
+  {
+    "appId": 3463030,
+    "name": "Death to the Universe: ACT I",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This game is for people who enjoy classic 3D Platformers, but also have an interest in indie games that combine storytelling, character design and gameplay. Death comes with abilities to challenge any obstacles. Shoot a hookshot to swing across gaps, or wield his scythe to shred any opposition.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463030/header.jpg?t=1741359969",
+    "coop": false
+  },
+  {
+    "appId": 3471280,
+    "name": "Liquor Store Simulator: Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Play the free prologue of Liquor Store Simulator. Purchase goods, equipment, and manage your store. Who knows, maybe you’ll be the one to turn a small shop into a real alcohol empire.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471280/6f789e3296f79ade1bf9c814f868612d254b3b43/header.jpg?t=1784956727",
     "coop": false
   }
 ];
