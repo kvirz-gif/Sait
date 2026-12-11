@@ -25982,15 +25982,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348880/5816e09c75b868719026d83f7d65d15bae2669c3/header.jpg?t=1792494346"
   },
   {
-    "appId": 5121280,
-    "name": "TIDE OR HIDE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121280/7a01da1c7ece7bc7727aa0b1c8fa99927c5883ea/header.jpg?t=1792897217"
-  },
-  {
     "appId": 5313540,
     "name": "CASE: Animatronics Redux Demo",
     "kind": "demo",
@@ -58117,8 +58108,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Nemesis - FDT, build your team of 4 heroes from 7 unique classes and set off to climb an infinite tower where the fights intensify on each floor. No story, no ending: the goal is simple, go as far as possible to get the best score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653160/header.jpg?t=1736147130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653160/header.jpg?t=1736147130",
+    "coop": false
   },
   {
     "appId": 1552950,
@@ -72404,15 +72395,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120730/53953742749041104eb10e68345f2f8d4a716887/header.jpg?t=1794769911"
   },
   {
-    "appId": 5121400,
-    "name": "Minefield: Rupture Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "It's Minesweeper, but SO MUCH more. Irregular maps, geometries that change every match, and mines that move when you least expect it. Keep a cool head, create your strategy, and find out how far your logic holds up before the minefield surprises you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121400/07fd0fafe2494a85aaa423764cab63a05a4b09ca/header.jpg?t=1788941983"
-  },
-  {
     "appId": 5180020,
     "name": "Apocalyptic Firepower Demo",
     "kind": "demo",
@@ -77262,15 +77244,6 @@ export const verifiedGames: Game[] = [
     "description": "Game name: Mo Wu Tian Gong Demo, the game belongs to the Chinese style soul fighting game, and is a mixed type game with survival architecture game. This is a trial version, and the model pixels will be lower than the genuine version.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4343680/3c6165fa3cc4706affc46a621094d44b2b9c96ac/header.jpg?t=1789030824"
-  },
-  {
-    "appId": 5120990,
-    "name": "Lawn Order Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120990/75aa1a8edd7a695f210b03486c82af4a8d4012f8/header.jpg?t=1792192459"
   },
   {
     "appId": 5045870,
@@ -110434,8 +110407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Three lost souls find themselves stuck as figurines in a toy maker’s shop. They must use their new found bodies, a bear, a tiger, and a monkey, to escape the circus themed toy shop and return to their previous selves. Can they work together to find a way out?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649480/header.jpg?t=1678980859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649480/header.jpg?t=1678980859",
+    "coop": false
   },
   {
     "appId": 1908870,
@@ -116266,8 +116239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "All seems calm. The multitude of towering trees sway in the breeze... But something feels wrong. Something is watching you, something omniscient. The feeling that you may not be alone grows ever-stronger... It's coming... find the tapes...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1648900/header.jpg?t=1726064361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1648900/header.jpg?t=1726064361",
+    "coop": false
   },
   {
     "appId": 1737150,
@@ -117031,8 +117004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Coronation, an online medieval sandbox with player-built settlements, dungeons &amp; economy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649920/header.jpg?t=1763174486"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649920/header.jpg?t=1763174486",
+    "coop": true
   },
   {
     "appId": 1570420,
@@ -118462,8 +118435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FISTICUBES! THE ULTIMATE ONE-BUTTON BOXING BASHER! Fisticubes is a goofy physics-based one-button boxing party game where up to 4 players compete to destroy each other! Avoid anvils &amp; bombs, eat vegetables and use springs to turn the tide of the fight!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1651360/header.jpg?t=1679933021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1651360/header.jpg?t=1679933021",
+    "coop": true
   },
   {
     "appId": 1696820,
@@ -118651,8 +118624,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Digital Expo Center is an innovative virtual platform which is designed for various interesting exhibitions for everyone and everywhere",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649030/header.jpg?t=1751066262"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649030/header.jpg?t=1751066262",
+    "coop": true
   },
   {
     "appId": 1662680,
@@ -119020,8 +118993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Deep Lake: Prologue&quot; visual novel In the neo-Gothic genre, with a psychological story. Our hero's name is Sali. Sali is a former forensic photographer for the crime department. The accident that happened to him reveals in him a mysterious gift that can lead him to a terrible death.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649290/header.jpg?t=1640471262"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649290/header.jpg?t=1640471262",
+    "coop": false
   },
   {
     "appId": 1517150,
@@ -119074,8 +119047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hyper Frenzy is a free arena-styled singleplayer 2D space shooter using top-down perspective. Fight in different modes against bots, collect various items and use one of the plenty weapons to defeat your opponents. Create your own maps and gametypes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653360/db19ea722ea1a2c9818ceaa74db2dc79995d2c65/header.jpg?t=1778226923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653360/db19ea722ea1a2c9818ceaa74db2dc79995d2c65/header.jpg?t=1778226923",
+    "coop": false
   },
   {
     "appId": 1624980,
@@ -119092,8 +119065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spectral Ascension is a fast paced battle royale taking place in the spirit realm. Take part in 4 short rounds of non-stop brawling. Gain points through eliminating your foes and be the last one standing. Use those points to upgrade your abilities and further your rampage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1652780/header.jpg?t=1624063587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1652780/header.jpg?t=1624063587",
+    "coop": true
   },
   {
     "appId": 1643490,
@@ -119515,8 +119488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Minotaur Maze is a simple action puzzle game about navigating a maze and avoiding a monster. Somewhere out there lurking, The Minotaur is honing in on your location and hunting you down! With each new level, the difficulty increases because the maze gets larger and the Minotaur gets faster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1650320/header.jpg?t=1755788275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1650320/header.jpg?t=1755788275",
+    "coop": false
   },
   {
     "appId": 1560260,
@@ -130396,7 +130369,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "**Cultivation: Alchemy Simulator** blends Chinese fantasy, incremental growth, management, and light roguelite elements. Grow spiritual herbs, refine pills, recover lost formulas, cultivate techniques, befriend fellow cultivators, and ascend toward immortality.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1796368981",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1796800967",
     "coop": false
   },
   {
@@ -130405,7 +130378,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The first two hunting grounds of Trophy Rex. Stalk 12 dinosaur species in a misty fern valley and a frozen forest at dusk with a .243, a .45-70 lever-action, a flintlock musket and a .38 revolver. Place the shot, read what it hit, and bring the trophy home.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430520/2d29adf9458a345e097a900f55ee2777c4977a91/header.jpg?t=1796418133",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430520/2d29adf9458a345e097a900f55ee2777c4977a91/header.jpg?t=1796579369",
     "coop": false
   },
   {
@@ -130918,7 +130891,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play the 5 levels of Chapter 1, &quot;Mist Gorge&quot;, for free: hold off the first swarms, the bombers and the Bell Jellyfish, and keep the dome intact. The full game has 25 levels in 5 chapters, plus Endless and Challenge modes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427250/daeeabdda743a1dfbbfafe593b72dcb60f0c4788/header.jpg?t=1793096544",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427250/e3b3aad2a3fe926d008dfbc169a9a4583708a03b/header.jpg?t=1796924024",
     "coop": false
   },
   {
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Crashed on a desolate but mysterious planet you find yourself eye to eye with an ancient civilisation. Explore the planet, find powerful upgrades, and fulfill your destiny.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384890/header.jpg?t=1748894723",
+    "coop": false
+  },
+  {
+    "appId": 4954190,
+    "name": "Clearance Defence Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Hold the shop for the first three nights of Clearance Defence. The gnomes come for the clearance aisle after dark, and you build a maze of make-do towers out of whatever's on the shelves to keep them off it until morning. Clear a night and its Endless Mode opens, so you can find out how long you can keep the place standing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954190/7695ddac56ebac6ade8b44be495ebfe6c716b0db/header.jpg?t=1791412310",
+    "coop": false
+  },
+  {
+    "appId": 4995270,
+    "name": "WorldLattice Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995270/31c00ab0b4e341e5618d2314acd3601c978f15fa/header.jpg?t=1791411678",
+    "coop": false
+  },
+  {
+    "appId": 5057520,
+    "name": "Arcane Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057520/71d311d99e78d355a616277158c351a32269cdff/header.jpg?t=1795094866",
     "coop": false
   }
 ];
