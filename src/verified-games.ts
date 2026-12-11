@@ -2076,7 +2076,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle or play whenever and wherever you want. Customize the looking of your favorite Angels. Automatically accumulate resources all the time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1796458257",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1796968910",
     "coop": true
   },
   {
@@ -2104,7 +2104,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Join this free-to-play PvP online naval shooter with fast-paced combat, easy-to-learn gameplay, intuitive controls, and cross-platform play on Steam, console, and mobile. Choose from 600+ warships and 150+ Commanders, and master tactics on diverse maps. Play now and become a legend!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/48675a6f32cdbf29272468a53cebb50f87ee74ef/header.jpg?t=1795187483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/f24fed2493978ceedae780a4d3923ab95774ad43/header.jpg?t=1796842906"
   },
   {
     "appId": 3028330,
@@ -2113,7 +2113,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Now entering REDSEC, the ultimate free-to-play FPS destination built on Battlefield’s iconic DNA. Featuring Battle Royale, Rapid Royale, &amp; the power of Portal.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028330/7f156ef258b0b34011363f8da61b7e2a714232c7/header.jpg?t=1794834048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028330/7f156ef258b0b34011363f8da61b7e2a714232c7/header.jpg?t=1796745565"
   },
   {
     "appId": 1367080,
@@ -2183,7 +2183,7 @@ export const verifiedGames: Game[] = [
     "genre": "Sports",
     "description": "Take your rivalries to the next level in MLB 9 Innings Rivals 26!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1788749061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1796277229"
   },
   {
     "appId": 1180320,
@@ -2191,7 +2191,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "《三国杀》是一款拥有沉浸体验感的以三国时代为背景的线上卡牌游戏。玩家可扮演三国时期人物，根据随机抽中的隐藏身份（主公、反贼、忠臣、内奸），通过使用独特的人物技能，合理打出各种类型的手牌，运筹帷幄、智取搏杀，获得自己所属身份的胜利！ 《三国杀》将三国历史与桌面游戏结合在一起。以桌面游戏独有的方式向玩家展示了一个个鲜活的三国人物，一段段精彩的三国故事。以身份、势力或阵营等为线索，以卡牌为形式，合纵连横，经过一轮一轮的谋略和动作获得最终的胜利。三国杀集合历史、文学、美术等元素于一身，在中国广受欢迎。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180320/b1356c6d2d8ea3c5fc51da495730d3e912cccc49/header_alt_assets_21.jpg?t=1795663235",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180320/755fc1e2930bfe710310b1c3729be56e2b093ff6/header.jpg?t=1795663235",
     "coop": true
   },
   {
@@ -2200,7 +2200,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Claim your title as Shogun, Highland King, Northern Tsar or Desert Sultan and join this genre-redefining strategy game where you will wage constant war for real territorial conquest! Fortify your castle, fuel a massive army, and enter the ultimate fight for realm domination!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702320/header.jpg?t=1791359421",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702320/header.jpg?t=1796430900",
     "coop": true
   },
   {
@@ -2270,7 +2270,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Warface is a tactical team-based shooter featuring four classes, 14 PvP modes, and engaging PvE missions. Join millions of players, build and customize your arsenal from over 300 weapons, and claim victory with your team. Fight hard!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/d25747cf41744a14af42062a4414856c2b7b3879/header_alt_assets_6.jpg?t=1796220407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/d25747cf41744a14af42062a4414856c2b7b3879/header_alt_assets_6.jpg?t=1796987069"
   },
   {
     "appId": 2923300,
@@ -2287,7 +2287,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Pinball FX is digital pinball evolved. Get the highest score on tables inspired by the biggest brands in entertainment. New tables arrive frequently!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/95a4add587fac74ba92f63151591ab6a1e2da5f6/header.jpg?t=1793088839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/95a4add587fac74ba92f63151591ab6a1e2da5f6/header.jpg?t=1796918569"
   },
   {
     "appId": 886250,
@@ -2340,7 +2340,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on amazing adventures, build lasting friendships or even find romance in this unique social game, where a welcoming community with thousands of devoted players await! Whoever you are, or whatever your heart’s desire, come express it in Mabinogi and start living your fantasy life!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212200/30d7974c2f1fe7813f774ee3edadbbbb2140896d/header_alt_assets_21.jpg?t=1793835430",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212200/b56631ff75c1816bd38bc12d05660a1f9e408ccf/header.jpg?t=1796860878",
     "coop": true
   },
   {
@@ -2350,7 +2350,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A tiny idle RPG that lives next to your taskbar. Build a party of heroes, send them off to fight and get back to work. There's loot waiting when you come back. Twelve times a day, everyone takes on a giant Colossus together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195600/d9b21185c59c4a8395c46ec892c2186721b361d6/header_alt_assets_0.jpg?t=1795443993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195600/46a7e932499272c331584e439bb050d4735f347d/header.jpg?t=1795443993"
   },
   {
     "appId": 5504190,
@@ -2358,7 +2358,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turn massive asteroids into absolutely nothing! Mine, break, and dismantle procedurally generated space rocks from 100% to 0%. Collect valuable resources, upgrade your mining ship, deploy drones, and automate your operation in this satisfying space-mining incremental.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504190/b3a7ddca30b20c638597db3109658a36d2a64f69/header.jpg?t=1795966467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504190/b3a7ddca30b20c638597db3109658a36d2a64f69/header.jpg?t=1796941340"
   },
   {
     "appId": 784950,
@@ -2403,7 +2403,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "GOALS is a fast, responsive football game built for pure skill, real competition, and a global community. Gameplay first, free to play, crossplay and unique players. No excuses - just football.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753000/e82c01d4d194e5652239f884cc023008b6168b50/header.jpg?t=1794316176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753000/fcf6189d8220eb23dc5db0d19a1dc0c70e018f3b/header.jpg?t=1796838506"
   },
   {
     "appId": 1292630,
@@ -2430,7 +2430,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "HERO'S LAND is an MMO PVPVE game where survival isn't just a goal—it's a necessity. Monsters and enemies are out to get you, making every encounter a potential ambush. Fight for glory, and welcome to a world where strategy and courage are your greatest assets.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349820/header.jpg?t=1785121493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349820/afc649ea9765886479dd4c0a51a55c978599272a/header.jpg?t=1796374382"
   },
   {
     "appId": 251670,
@@ -2438,7 +2438,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Battle Nations is back! Build your empire and lead your armies to victory! Choose from traditional troops and vehicles or unleash exotic forces like mammoths, velociraptors, sandworms, and futuristic plasma units!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251670/5dc3068f258e6b9a91d3c6b61ad1df2bc6a50d60/header.jpg?t=1795657502",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251670/5dc3068f258e6b9a91d3c6b61ad1df2bc6a50d60/header.jpg?t=1796300401",
     "coop": true
   },
   {
@@ -2543,7 +2543,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "'FMV Queen' Wang Han's First K-FMV! At your new job as a security guard in a women's only residence, feelings blossom between you and the charming residents, but strange events also haunt you from your first day. What mystery awaits you and the five ladies of Serena Villa?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893870/b2d27a8cb20b31721ac67518a677e673a7fd8498/header.jpg?t=1795481547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893870/b2d27a8cb20b31721ac67518a677e673a7fd8498/header.jpg?t=1796608744"
   },
   {
     "appId": 5066740,
@@ -2576,7 +2576,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Have a human MEATGRINDER with Obi the freelance hitman! Fulfill contracts all over the planet, open a beer, turn off your brain: it's time to kill and solve the financial problems of Obi and her peculiar family!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240730/header.jpg?t=1795432113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240730/header.jpg?t=1796814312"
   },
   {
     "appId": 3101730,
@@ -22018,8 +22018,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Royal Wars: Farm TD is a tower-defense game with strategy, luck, resourcemanagement and quick-thinking mechanics. Protect your base with Towersto defeat enemies in your path before they destroy it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679470/534e72794603888e5b6b90d89056f02542ecb3f6/header.jpg?t=1785349314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679470/534e72794603888e5b6b90d89056f02542ecb3f6/header.jpg?t=1785349314",
+    "coop": false
   },
   {
     "appId": 4467640,
@@ -55430,15 +55430,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320380/e3831e2ccd9ad99f522829743ca2e39bc3e5b6ca/header.jpg?t=1793822850"
   },
   {
-    "appId": 5140790,
-    "name": "Medieval Squad Tactics Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A turn based strategy game where your army is controlled by your heroes. Play with unique mechanics to overcome your enemy. A single move can be the difference between a squad winning or getting wiped out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140790/990057614bcd530c2ddf6820b1cdd7fd1daccfa8/header.jpg?t=1793484077"
-  },
-  {
     "appId": 5333890,
     "name": "RAT LUCK Demo",
     "kind": "demo",
@@ -72629,15 +72620,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157990/a6562d9c760cb7341b13fd1b7f70a79a6b47087d/header.jpg?t=1788941183"
   },
   {
-    "appId": 5139920,
-    "name": "1.44MB RESCUE Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Write Python-style code to program a repair patcher and rescue a corrupting 1.44MB floppy. Start with four commands; each file you restore unlocks loops, variables, functions and lists, until the rescue runs itself. The whole game fits on one floppy. The free demo runs until the soundtrack returns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139920/1c1afadde505e8b04608b0708340d05c66746bfb/header.jpg?t=1796406663"
-  },
-  {
     "appId": 4627080,
     "name": "The Last Mothership Demo",
     "kind": "demo",
@@ -72888,15 +72870,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138400/f03a0934a1ccd24ea255c060c348da60c4799847/header.jpg?t=1788723984"
-  },
-  {
-    "appId": 5140410,
-    "name": "Fame & Fear: Dungeon Architect Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A fantasy management sandbox where adventurers pay to risk their necks. Build rooms, set traps, hire monsters and run inns. Balance fame, fear and profit: someone has to survive to spread the word.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140410/05204680d4d3eea2314c1df5c0ad8206a025f9f3/header.jpg?t=1792607204"
   },
   {
     "appId": 5134620,
@@ -114313,8 +114286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build your dream lineup, manage a baseball team, sign contracts and live the exciting life of a baseball manager!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680650/header.jpg?t=1727269674"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680650/header.jpg?t=1727269674",
+    "coop": true
   },
   {
     "appId": 1853840,
@@ -115825,8 +115798,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Set sail in the open seas and plunder solo, PvE or PvP. Trade goods for ship upgrades or equipments to hunt the Kraken, all in the same Server. Dominate by yourself or with maties. Arrrr for free!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681160/header.jpg?t=1676454592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681160/header.jpg?t=1676454592",
+    "coop": true
   },
   {
     "appId": 1800730,
@@ -116365,8 +116338,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a young shaman on your travels that arrives in a mysterious village. It's autumn. Pumpkins are ready for harvest - and so are the souls of the villagers! This is the prologue of ZpellCatz, an ARPG with a dark campaign, exciting boss fights, hundreds of epic items and - of course - cats.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679590/header.jpg?t=1726419170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679590/header.jpg?t=1726419170",
+    "coop": true
   },
   {
     "appId": 1705730,
@@ -116968,8 +116941,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An SNES style action\\puzzle RPG. Help two friends caught as a queen tries to save her brother but curses him instead. Dramatic story, loveable characters, strategic action battles, amusing puzzles and a fantasy\\sci-fi world to explore.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681900/header.jpg?t=1743814092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681900/header.jpg?t=1743814092",
+    "coop": false
   },
   {
     "appId": 1603980,
@@ -117949,8 +117922,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "SYDE Rugby League Simulator is a simulator that runs entirely inside the windows command console. Simulate customizable Rugby League seasons with randomly generated teams &amp; players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679530/header.jpg?t=1627653757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679530/header.jpg?t=1627653757",
+    "coop": false
   },
   {
     "appId": 1694530,
@@ -118030,8 +118003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot, smash and explode your enemies in this space shooter inspired by the golden age of arcade games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680560/header.jpg?t=1701987092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680560/header.jpg?t=1701987092",
+    "coop": true
   },
   {
     "appId": 1668610,
@@ -118057,8 +118030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A virtual gallery filled with art, inspired by games published by Raw Fury. Games are art. In our mind this is a fact. Games, along with movies, books, music, artwork… they are an artform. They can touch people. To change minds and hearts. It´s our charge to not only view them so but treat them so.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682520/header.jpg?t=1709553188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682520/header.jpg?t=1709553188",
+    "coop": false
   },
   {
     "appId": 1669870,
@@ -118075,8 +118048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play multiplayer side-scrolling shooter, where you use weapons and items in endless PvE modes, against your friends in PvP modes, or in a quick game of soccer using the unique game mechanics!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682790/header.jpg?t=1695843294"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682790/header.jpg?t=1695843294",
+    "coop": true
   },
   {
     "appId": 883680,
@@ -118228,8 +118201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a suspenseful visual novel style game, Players will play a 20th century police in Shanghai, China, Discover the hidden story and truth behind the murder through exploration and investigation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679340/header.jpg?t=1626764423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1679340/header.jpg?t=1626764423",
+    "coop": false
   },
   {
     "appId": 1657880,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344160/6ec6c3fe3acd6006cef8102c1c0d12397f403f99/header.jpg?t=1791387583",
+    "coop": false
+  },
+  {
+    "appId": 3488800,
+    "name": "Juggling",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "It's a game where you just keep clicking. Click to see the girl juggling.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488800/header.jpg?t=1740696302",
+    "coop": false
+  },
+  {
+    "appId": 3347520,
+    "name": "Mining",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Mining is a click game where you can click on the mining pile! In Banana, you can click on the heap to mine ore! Occasionally, you may drop a mineral. Come and play with us!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347520/header.jpg?t=1740576766",
+    "coop": false
+  },
+  {
+    "appId": 3464350,
+    "name": "DUNGEON OF LOVE: Catch Monsters",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Capture monsters, discover their human form, and fall in love with a unique cast of girls while exploring dangerous dungeons. Love has never been this adventurous!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464350/header.jpg?t=1779083157",
     "coop": false
   }
 ];
