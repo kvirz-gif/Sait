@@ -50813,15 +50813,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274150/d584b25cc185ea2fa1e49f63919bb4f22de5f033/header.jpg?t=1792717522"
   },
   {
-    "appId": 5129270,
-    "name": "Zone Idle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Zone Idle demo opens the first two maps of the Zone, Cordon and Factory, with the hideout, traders, quests, CORTEX automation and operatives that unlock as you level. Red Forest, Labs and Mirage are visible but locked, and prestige is not available in the demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129270/e6bda2474942de5533351e0d735d26672308d00d/header.jpg?t=1791075686"
-  },
-  {
     "appId": 5343740,
     "name": "Gravefever Demo",
     "kind": "demo",
@@ -59100,15 +59091,6 @@ export const verifiedGames: Game[] = [
     "description": "Perplexicube is a challenging isometric puzzler where you must work together with your past and future selves. You'll have to think ahead as you create loops backwards in time to set your futures selves up for success.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210090/48137f4174e2f92d8ea21589ae85b11f6ba902d6/header.jpg?t=1790607812"
-  },
-  {
-    "appId": 5129130,
-    "name": "Colony on the Run Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Start as a single bacterium, multiply into a colony, and race through the human body! Escape white blood cells, evolve, adapt to each organ, and survive the massive antibiotic wave after three minutes in this roguelite action-strategy game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129130/ee4b6a9b4780374018d9451e043541bfbc8d5b6a/header.jpg?t=1795843061"
   },
   {
     "appId": 5237160,
@@ -76974,15 +76956,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Only Love Opening Chests&quot; is an incremental casual game, player will use a wide variety of weapons to destroy uniquely styled treasure chests, experiencing the rhythm shifting from slow beginnings to intense excitement, as well as the sense of accomplishment from growing stronger step by step",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070870/d50e57a98baacc050ef0cf9503c229abe8adab9c/header.jpg?t=1788235870"
-  },
-  {
-    "appId": 5129080,
-    "name": "Captain VKing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Blast, hunt, mine, craft, survive. Gear up for Captain Vking, a 2D survival crafting space shooter where every defeated enemy is a resource. As a cosmic bounty hunter, obliterate endless swarms of enemies, mine the debris, and craft powerful tools to survive the unforgiving void.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129080/2c21605d983c8058d20ef24dafa1c4fd98a14869/header.jpg?t=1793725720"
   },
   {
     "appId": 4956880,
@@ -111388,8 +111361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Monuments Flipper: Prologue is just part of the amazing adventure that awaits you in the full version of the Monuments Flipper. Restore Aqueduct and Old Village and bring them to their former glory. BECOME A MONUMENT RENOVATOR!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664360/header.jpg?t=1743590331"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664360/header.jpg?t=1743590331",
+    "coop": false
   },
   {
     "appId": 1931980,
@@ -115519,8 +115492,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "SnowTunes Island is a musical platforming adventure where the soundtrack doubles as your life-bar. As a Snowman, use momentum and ice to cross the island and catch the thief who stole your CD collection!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663260/header.jpg?t=1638366424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663260/header.jpg?t=1638366424",
+    "coop": false
   },
   {
     "appId": 1808810,
@@ -115609,8 +115582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Egypt ! With your friends, play as gods in training and complete magical recipes for your classes ! Have fun : cheat, cast spells… But be careful, Râ your teacher will gladly scold you if you get caught !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663910/header.jpg?t=1638195668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663910/header.jpg?t=1638195668",
+    "coop": true
   },
   {
     "appId": 1706060,
@@ -115654,8 +115627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Customize your fight bot with a huge variety of parts and brawl against other robots and bosses. Fight in unique levels, some of which feature dynamic events that can change the course of the match.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664100/header.jpg?t=1674753174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664100/header.jpg?t=1674753174",
+    "coop": false
   },
   {
     "appId": 1729260,
@@ -116788,8 +116761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Visit the largest ship graveyard in the world. A dozen kilometers of beach filled with wrecks. Hundreds of ships wrecked on the coast. Thousands of tons of steel. Choose the most valuable ship for you and start the adventure. Play as one of the workers during the most dangerous work in the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664350/header.jpg?t=1758638777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1664350/header.jpg?t=1758638777",
+    "coop": false
   },
   {
     "appId": 1564840,
@@ -118048,8 +118021,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is the prologue chapter of our upcoming game ColorBlend FX: Desaturation. Help Splatians blend the stolen colors back to the world and foil the plans of the Evil! Squash juicy slimes, get slimed, solve puzzles, find secrets &amp; survive the death while figuring out the evil plans of the Lord.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663930/header.jpg?t=1728070795"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663930/header.jpg?t=1728070795",
+    "coop": false
   },
   {
     "appId": 1253880,
@@ -118462,8 +118435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this frenetic third person shooter you will play as a Guardian in his mission to return the heart of Nerthus to its sacred place, in order to restore the balance of the world and make the corruption vanish. Enjoy the adventure in local coop mode as well.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662670/header.jpg?t=1684060522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662670/header.jpg?t=1684060522",
+    "coop": true
   },
   {
     "appId": 1662220,
@@ -118534,8 +118507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Uros is a 2.5D metroidvania-style action platformer. Enter the nightmares, upgrade your skills, fight against creepy creatures and face the evil god of nightmares in your mission to restore stability to the dream world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662680/header.jpg?t=1626195954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662680/header.jpg?t=1626195954",
+    "coop": false
   },
   {
     "appId": 1638140,
@@ -118606,8 +118579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "I Am – a story of awakenings is a story-driven first-person action game. Game play features puzzles, stealth, dialogue, physics, grenade dodging, payback, and lots and lots of explosions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665180/header.jpg?t=1742668246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665180/header.jpg?t=1742668246",
+    "coop": false
   },
   {
     "appId": 1675140,
@@ -118669,8 +118642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Friend ReQuest - A Playable Teaser is a short character study focusing on a girl named Amity, living in a small rural American town.This Character Study is a prologue chapter for a future game in development. Kickstarter 2022.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662920/header.jpg?t=1626551011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662920/header.jpg?t=1626551011",
+    "coop": false
   },
   {
     "appId": 1634210,
@@ -133303,7 +133276,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build your hero party in a fantasy idle auto battler packed with loot and progression. Collect powerful artifacts, unlock more than 200 upgrades, automate your runs, and take on new challenges.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796216566",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796749305",
     "coop": false
   },
   {
@@ -133501,7 +133474,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Code the perfect crime — even with Vibe Coding.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313450/7e60b93575ba418cf42fae3c7e450d0f2fd13f47/header.jpg?t=1794313720",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313450/7e60b93575ba418cf42fae3c7e450d0f2fd13f47/header.jpg?t=1796917151",
     "coop": false
   },
   {
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An indie waiting game that is going to test your patience and focus. Become the most successful button guardian on Steam with Steam Leaderboard",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539870/header.jpg?t=1741790385",
+    "coop": false
+  },
+  {
+    "appId": 5343910,
+    "name": "Fork the Rich Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Billionaires should not exist. It's time to Fork the Rich!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343910/49338b9ef80e5ac8ae9448c132bd9ff5b7598764/header.jpg?t=1795665801",
+    "coop": false
+  },
+  {
+    "appId": 5278670,
+    "name": "JUST SHOVEL IT! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A free demo of a cozy Christmas game about shoveling snow: two zones of the yard, a shovel, a snow vacuum and a furnace. Just enough to find out whether this gets its hooks into you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278670/420c81198cf0c344179e6239efc3ad356c9785c2/header.jpg?t=1793122216",
+    "coop": false
+  },
+  {
+    "appId": 5349480,
+    "name": "Maybe... I'll go to the beach Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349480/1a8a54af73433604d55b48f0ff73f546ffd6b7d9/header.jpg?t=1791396630",
     "coop": false
   }
 ];
