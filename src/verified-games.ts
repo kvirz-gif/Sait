@@ -40094,15 +40094,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872960/6da0c16e32f0fbcaa60767dfe6d556b0ab45b7d5/header.jpg?t=1792444896"
   },
   {
-    "appId": 5115000,
-    "name": "Hello Kitty Island Adventure: Friends Pass",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Join a friend in Hello Kitty Island Adventure for free! Restore a mysterious island, solve ancient puzzles, cook delicious dishes, customize yourself and your cabins, and so much more. Or play on your own in a special demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115000/83aed2b22a1d89946305c29a8205aef7bb3911c9/header.jpg?t=1791583248"
-  },
-  {
     "appId": 5327310,
     "name": "BATHYSPHERE Demo",
     "kind": "demo",
@@ -72728,15 +72719,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203190/9749053c08082256139502bc90b1de9fa8973241/header.jpg?t=1788875274"
   },
   {
-    "appId": 5114960,
-    "name": "Rude Supermarket Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Running the store is your job. Listening to the customers is your punishment. Rude Supermarket Simulator is a first-person supermarket management game for 1–4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114960/a65ad8d8f05c7344084b4aa06445d543a04b69bf/header.jpg?t=1788873404"
-  },
-  {
     "appId": 5119870,
     "name": "TBF: Task Bar Fishing Demo",
     "kind": "demo",
@@ -77606,15 +77588,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163230/f77a099059a47de4c11aa50fe968b9bf934b166b/header.jpg?t=1787962352"
   },
   {
-    "appId": 5115640,
-    "name": "Dark Thoughts Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "We figured out how to stop those intrusive dark thoughts we all have to deal with. First, pick a damaged hero to fight for you. Then, guide them to victory. Heal them, help them evolve. Once proficient, you're ready to take on the heavy hitting causes of trauma and vanquish them forever!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115640/63d56d437511c6b9a3a4c96f9c5fec8a64d1a07e/header.jpg?t=1787959178"
-  },
-  {
     "appId": 5148900,
     "name": "Everything Hates Me Demo",
     "kind": "demo",
@@ -81089,15 +81062,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094430/1d425d8f3ffca9224dda8384f1cdd2ae3792dd06/header.jpg?t=1787634647"
   },
   {
-    "appId": 5114650,
-    "name": "Benders In Space Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mine the belts, colonize distant worlds, and choose your allies as three rival factions fight over a fractured frontier, then prestige through five starships and lead a joint fleet against the invading Dominion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114650/9d78d4f1be79c9585060178a1a04a5ba12176934/header.jpg?t=1792553280"
-  },
-  {
     "appId": 5079010,
     "name": "Twin-stick Japanese Demo",
     "kind": "demo",
@@ -81447,15 +81411,6 @@ export const verifiedGames: Game[] = [
     "description": "Lia calls Mado, asks her to find Ken, and the line goes dead... wait, why would Lia need to know if Ken remembers her? This is the free demo of Mado Marks, the 12th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832300/1e6be5c12c36a671adc7bfcc382126ab23da5abe/header.jpg?t=1796290944"
-  },
-  {
-    "appId": 5114550,
-    "name": "Procession Engine Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo of Procession Engine. Not another turn-based deckbuilder: a real-time tug of war where your cards shape a whole army. Play the Bloomwardens through all of Act 1 and push two lanes until a stronghold falls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114550/48ffb2a11863d5136da48d6a15b7cdf7af0d0af1/header.jpg?t=1795424666"
   },
   {
     "appId": 5030780,
@@ -103549,8 +103504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Pentest is a first-person puzzle game. You play as a pentestor in charge of the security audit of the space station Achero 410. You will have to use your gear and skills to detect all the flaws and complete your mission.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638670/header.jpg?t=1671179015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638670/header.jpg?t=1671179015",
+    "coop": false
   },
   {
     "appId": 2233040,
@@ -105178,8 +105133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "C&amp;C is a Roguelite Shooter with a Dark theme. Inhabit Cloaker, a caster who grieves for vengeance and whose sole purpose is to resurrect his son as you engulf celestial beings in flames of anguish. Embrace powerups and spells as you pave your path through traps filled caverns and abysses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637950/header.jpg?t=1767812232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637950/header.jpg?t=1767812232",
+    "coop": false
   },
   {
     "appId": 2127820,
@@ -116428,8 +116383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combine the intense, skill-shot PVP of Magicka or Battlerite with some wacky 2-legged-fish and you've got yourself Fishards! The unique spell combining mechanic creates a brand new type of PvP​ ​arena​ experience that you have to try with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637140/header.jpg?t=1673028336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637140/header.jpg?t=1673028336",
+    "coop": true
   },
   {
     "appId": 1559460,
@@ -118237,8 +118192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GoBlaster is a retro bullet-hell game where you can always beat your personal best. Blast through enemies while dodging their overwhelming attacks in a fast-paced and addictive setting. Make your way to the final boss, and just try to survive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638930/header.jpg?t=1792963450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638930/header.jpg?t=1792963450",
+    "coop": false
   },
   {
     "appId": 1589370,
@@ -118777,8 +118732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Reverie Knights Tactics: Prologue takes you on a journey to a hand-drawn fantasy world, where you guide your heroes through the first hour of the upcoming tactical RPG. The Prologue introduces you to the game’s story and includes three battles, as well as item crafting and character customization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638140/header.jpg?t=1789563669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638140/header.jpg?t=1789563669",
+    "coop": false
   },
   {
     "appId": 1568650,
@@ -119101,8 +119056,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DESOLATIUM: PROLOGUE is a first-person point &amp; click Graphic Adventure based on Lovecraft Mythos. Live this horror story where you will have to visit mysterious locations, face lovecraftian creatures, find clues and combine objects to solve puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640540/header.jpg?t=1751535740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640540/header.jpg?t=1751535740",
+    "coop": false
   },
   {
     "appId": 1026100,
@@ -119245,8 +119200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mirlo's home has been destroyed, all the forest Beasts are being kidnapped and exploited for their energy. Join her to save her home and her forest friends in a hack &amp; slash adventure. Use Mirlo's attack to push and defeat enemies, jump to avoid hazards, and save all the Beasts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639650/header.jpg?t=1684842737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639650/header.jpg?t=1684842737",
+    "coop": false
   },
   {
     "appId": 1618310,
@@ -119434,8 +119389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cuboid Bouncer is a 3D Side-Scroller video game that includes 12 levels with different challenges on each level. The player is called Cuboid (a cube like character) that must jump or bounce its way through the different obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639190/header.jpg?t=1622797924"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639190/header.jpg?t=1622797924",
+    "coop": false
   },
   {
     "appId": 1641990,
@@ -119470,8 +119425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this short comedy visual novel, you're an unpopular transfer student who begins a new life at a Japanese high school. You quickly get drafted into the school's most secret after-school club... but could it be that the seemingly innocent members of the Murder Club are hiding a dark secret?!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639890/header.jpg?t=1726933897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639890/header.jpg?t=1726933897",
+    "coop": false
   },
   {
     "appId": 1639580,
@@ -119479,8 +119434,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You return to the family farm to find it in disrepair. Maybe you have what it takes to bring it back to its former glory? Who knows who you'll meet on you're way? An old friend? That special someone? Anything is possible in Summerset.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639580/header.jpg?t=1624777777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1639580/header.jpg?t=1624777777",
+    "coop": false
   },
   {
     "appId": 1597790,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "This is a logic puzzle blending Sudoku with murder mystery deduction. Place suspects using row-and-column rules on illustrated crime scenes, then read spatial clues and room boundaries to deduce who was left alone with the victim. Pure logic, no guessing.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230880/13863919c4af4bc9323c2cf007ce1e5a574128dc/header.jpg?t=1795593298",
+    "coop": false
+  },
+  {
+    "appId": 2508970,
+    "name": "Misled Madness",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Side-scroller platformer where you avoid hazards and race to the finish line for the fastest leaderboard times.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508970/header.jpg?t=1781501359",
+    "coop": false
+  },
+  {
+    "appId": 3580130,
+    "name": "Deal With The Devil: Chapter 1 - Journey to Tuonela",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Point-and-click adventure featuring eerie scenes",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3580130/db0fc526cfa479599e68338f9ef49f814522277c/header.jpg?t=1750483573",
+    "coop": false
+  },
+  {
+    "appId": 2968070,
+    "name": "Cardian",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "CARDIAN is the prototype of a fast-paced micro dungeon crawler, set in a colorful tabletop world of adventuring animals.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968070/header.jpg?t=1762171131",
+    "coop": false
+  },
+  {
+    "appId": 3505250,
+    "name": "Skilander",
+    "kind": "free",
+    "genre": "Racing",
+    "description": "An immersive power fantasy simulator with tactical ski'ing and dying elements.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505250/header.jpg?t=1743350000",
+    "coop": false
+  },
+  {
+    "appId": 3470430,
+    "name": "Dere Quartet",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A funny story about four cute girls. Join their class and have a good time with this relaxing game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470430/header.jpg?t=1743346808",
     "coop": false
   }
 ];
