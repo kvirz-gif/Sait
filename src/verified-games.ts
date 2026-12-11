@@ -31972,8 +31972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Sur Le Fil is a free educational game: math, geometry with compass and set square, handwriting recognized by a neural network, electric circuits on a real electronics simulator, robot programming, the history of science. A 3D campus full of humor, with ProfFil and Kelhann. No ads.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645050/header.jpg?t=1791303128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645050/header.jpg?t=1791303128",
+    "coop": false
   },
   {
     "appId": 3486280,
@@ -72512,15 +72512,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156670/255700004d87a803da0a8059151341482b3790a1/header.jpg?t=1792560926"
   },
   {
-    "appId": 5119110,
-    "name": "Super Piotr Deluxe Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dive into the complete gameplay loop of Super Piotr Deluxe: Explore the first level theme, master procedural runs, and unleash six different weapons against enemy hordes precision platforming meets neon bullet-heaven chaos!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119110/b05cc6a250f9d310d8b224a335d5d0ee3a01f3cf/header.jpg?t=1794710223"
-  },
-  {
     "appId": 5189220,
     "name": "Lattice Defense Demo",
     "kind": "demo",
@@ -73473,15 +73464,6 @@ export const verifiedGames: Game[] = [
     "description": "Inherit your grandfather’s neglected ranch and turn it into a thriving farming empire. Raise animals, grow crops, produce valuable goods and build your dream ranch. Explore the countryside, fish, hunt, complete quests, and work your way towards becoming a millionaire.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192040/7e890ca66519580ca756a711c554d05b99659fe1/header.jpg?t=1788539334"
-  },
-  {
-    "appId": 5119850,
-    "name": "The Plunge Of Sludge Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Plunge Of Sludge is a 2D bullet hell roguelite where you collect trinkets, weapons, and hats from a pool of over 500+ items to conquer a dungeon and defeat THE KEEPER. You will fail and perish, but every attempt will be different and more chaotic than the last. Will you take the plunge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119850/c05a8e2e22687249d59c3069514e1c2d29f15006/header.jpg?t=1788537876"
   },
   {
     "appId": 5156830,
@@ -77525,15 +77507,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135470/3b9b83ad0ab05d746b5a0314c243bfff720bb48f/header.jpg?t=1787978662"
   },
   {
-    "appId": 5119750,
-    "name": "Mr. Sauerkraut Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Set in the Alps during mid-October, Mr. Sauerkraut™ is a retro 2D precision platformer. Armed with your trusty Cabbage Cannon and parachute, battle bizarre enemies, uncover secrets, complete quests, and race the clock up the Steam leaderboards to save your village... one cabbage at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119750/998471d5e70fcc50e11ece71463b12d355e1d597/header.jpg?t=1792192457"
-  },
-  {
     "appId": 4975560,
     "name": "Potventure Demo",
     "kind": "demo",
@@ -81240,15 +81213,6 @@ export const verifiedGames: Game[] = [
     "description": "Monitor retro CCTV footage, spot anomalies, and report them before it is too late in this Thai psychological horror observation game. Uncover the chilling truth behind a psychiatric patient's hallucinations, where trauma blurs into the supernatural.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129570/e12a029206fe1011489d1d3357d8cbdceb7e321f/header.jpg?t=1795618050"
-  },
-  {
-    "appId": 5119480,
-    "name": "Guttering Light Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelike deckbuilder in a vault that is running out of light. Descend four depths as one of four heroes, building a deck from cards, stones and draughts as you go. Your torch is a resource — let it gutter and experience greater pain. The lords of the vault stand between you and victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119480/0d768f2ec6d1fbcea23ea788f335c56d3ee7d1cd/header.jpg?t=1787434036"
   },
   {
     "appId": 5015160,
@@ -111370,8 +111334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Race over completely randomised tracks through space! With two different Game Modes to choose from, countless ways to customise your Golem and even a Path Creator, you'll never - Rumble Run - out of ways to play! Host a party and invite your friends! Are you the Superior Rumble Runner?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646880/header.jpg?t=1759749179"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646880/header.jpg?t=1759749179",
+    "coop": true
   },
   {
     "appId": 1843350,
@@ -111604,8 +111568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Be Funny Now is a competitive party game that pits you against the world! Write and draw your funniest answers to an ever-growing list of hundreds of questions - and then judge your peers’ work! Play with friends in private lobbies, or get started immediately in a public lobby for 2-8 player action.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644990/header.jpg?t=1756312180"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644990/header.jpg?t=1756312180",
+    "coop": true
   },
   {
     "appId": 1950250,
@@ -113089,8 +113053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Endustry is a game about building, exploring and surviving. Build machines and conveyor belts to collect resources. Try to survive with or without enemy waves depending on which game mode you play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646280/header.jpg?t=1740079171"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646280/header.jpg?t=1740079171",
+    "coop": false
   },
   {
     "appId": 1901300,
@@ -114313,8 +114277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An endless Tower Defense game of epic heroes vs evil zombies. Unlock and upgrade countless Heroes, artifacts, and technologies to defend against the infinite zombie swarms. Strategize the most effective placement of Heroes to synergize their skills and abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647440/header.jpg?t=1643084651"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647440/header.jpg?t=1643084651",
+    "coop": false
   },
   {
     "appId": 1738740,
@@ -117229,8 +117193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are high value political prisoner on Ningakki XXVII. But something happened. If you can find a weapon, you can fight the robots left behind. If you can find a drop pod, then you can escape. Or you can die here alone, maybe taking all of them with you when you do.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647990/header.jpg?t=1760890177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647990/header.jpg?t=1760890177",
+    "coop": false
   },
   {
     "appId": 1743120,
@@ -117715,8 +117679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the charming Stories of Mara, an episodic slice of life tale about a diverse cast of characters. Get to know your neighbours and bond with them, but… Could you make them stick together to help each other?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647780/header.jpg?t=1726136611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647780/header.jpg?t=1726136611",
+    "coop": false
   },
   {
     "appId": 1593730,
@@ -118246,8 +118210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle with tanks in local multiplayer combat. Destroy your oppenets to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645920/header.jpg?t=1720551039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645920/header.jpg?t=1720551039",
+    "coop": true
   },
   {
     "appId": 1375070,
@@ -118534,8 +118498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "First person puzzle. Solve riddles by closing your eyes or blinking them. While your eyes are closed, time freezes and gravity has no power over you. There is a funny voice acting and non-trivial tasks included.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644200/header.jpg?t=1681324993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644200/header.jpg?t=1681324993",
+    "coop": false
   },
   {
     "appId": 1679340,
@@ -119047,8 +119011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Infees is a singleplayer voxel game. At the moment it has only one playable mode where you have to kill zombies and survive as long as possible, there are many weapons, and upgrades at your disposal to make this task easier!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645770/header.jpg?t=1700682834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645770/header.jpg?t=1700682834",
+    "coop": false
   },
   {
     "appId": 1649290,
@@ -129991,7 +129955,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 3D anime companion that lives on your desktop and keeps you company while you work, study or browse. Your companion idles, moves around the screen and reacts on its own, with a personality and memory that grow with you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654100/9e7e3e1a2bf1180af0dfda56f75088ab546b8fb3/header.jpg?t=1796352990",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654100/9e7e3e1a2bf1180af0dfda56f75088ab546b8fb3/header.jpg?t=1796942192",
     "coop": false
   },
   {
@@ -130279,7 +130243,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bandit the game is an old-school open-world RPG inspired by classics like Gothic, featuring unique quests, character progression, intense combat and exploration, with optional tower defense, city building and gang management.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133780/46ae78de4d29b3a8d9d4e26cae35a463f1461243/header.jpg?t=1794770700",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133780/929156e04f9894e1c81db8f3f27e928c260e042d/header.jpg?t=1796931122",
     "coop": false
   },
   {
@@ -134567,15 +134531,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5119670,
-    "name": "Abyssal Moonlight-Chapter1 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Labor, choices, and the one person you can't afford to lose — a deep-sea visual novel brought to life with Live2D.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119670/1c4220d9a1678a5a46d16f41a0aafd050c3a011a/header.jpg?t=1791459134",
-    "coop": false
-  },
-  {
     "appId": 3673360,
     "name": "wizbuilder!",
     "kind": "free",
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357990/a2e3c20d7d0f8e6c5c19938f235e87844436f3ae/header.jpg?t=1791419077",
+    "coop": false
+  },
+  {
+    "appId": 5034420,
+    "name": "Abyssal Moonlight-Chapter1",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "No light. No names. Only numbers. In the lowest city of the deep, a boy raises forbidden jellyfish to buy his friend's dream — and every choice can end the story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034420/1c4220d9a1678a5a46d16f41a0aafd050c3a011a/header.jpg?t=1793755832",
+    "coop": false
+  },
+  {
+    "appId": 2134320,
+    "name": "ENA: Dream BBQ",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Experience surreal environments and inexplicable characters as ENA in a new wild world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134320/header.jpg?t=1755357900",
+    "coop": false
+  },
+  {
+    "appId": 2892880,
+    "name": "修仙小屋",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "这是一款文字挂机类修仙聊天小游戏，主打的就是上班摸鱼聊天挂机修仙。（注：这是一个多人在线的文字网游，非单机游戏!）",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892880/header.jpg?t=1743036562",
+    "coop": false
+  },
+  {
+    "appId": 3054410,
+    "name": "Bushside Rangers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Bushside Rangers is a first-person survival horror game that forces you to use your wits as you navigate through the dark, dreary depths of an abandoned nature park.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054410/bc1ea7c6d3a9fbd8ae39b7f6ce8b4e6fafb5df10/header.jpg?t=1796375145",
+    "coop": false
+  },
+  {
+    "appId": 3384890,
+    "name": "Ascent DX",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Crashed on a desolate but mysterious planet you find yourself eye to eye with an ancient civilisation. Explore the planet, find powerful upgrades, and fulfill your destiny.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384890/header.jpg?t=1748894723",
     "coop": false
   }
 ];
