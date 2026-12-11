@@ -567,7 +567,7 @@ export const verifiedGames: Game[] = [
     "genre": "Психологический хоррор",
     "description": "Исследуйте опасный комплекс и принимайте решения.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957140/8cee1712c6173245e3714ac304d1ceffc5309436/header.jpg?t=1796031028"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957140/8cee1712c6173245e3714ac304d1ceffc5309436/header.jpg?t=1796793954"
   },
   {
     "appId": 5557290,
@@ -585,7 +585,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The day the outbreak hit, your salaryman was finally free of work. Keep the game beside your taskbar: he explores the fallen city and scavenges gear and supplies. Mix weapons, attachments and talents into your own build, upgrade your hideout, and team up online with friends to explore together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553870/84e9fe914d906dc3e6287c1b1ec68c5a6d151902/header.jpg?t=1795691116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553870/84e9fe914d906dc3e6287c1b1ec68c5a6d151902/header.jpg?t=1796450640"
   },
   {
     "appId": 5344800,
@@ -612,7 +612,7 @@ export const verifiedGames: Game[] = [
     "genre": "Симулятор · Стратегия",
     "description": "Проверьте свои навыки в симуляторе рынка.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1795706311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1796978560"
   },
   {
     "appId": 3126370,
@@ -621,7 +621,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Градостроительство",
     "description": "Постройте поселение в демоверсии стратегии.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1796219429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1796744608"
   },
   {
     "appId": 216150,
@@ -629,7 +629,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join over 260 million players worldwide in MapleStory, the world’s biggest 2D MMORPG adventure! Play now for free.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/ccb02aa28f3e7f1436887d1a9f75876dda94eef1/header_alt_assets_23.jpg?t=1795633849",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/a06685b416c4ac44844b95f58dcbf2afebe8dcb4/header.jpg?t=1796950813",
     "coop": true
   },
   {
@@ -638,7 +638,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play with life and discover the possibilities. Unleash your imagination and create a world of Sims that’s wholly unique. Explore and customize every detail from Sims to homes–and much more.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1793293287",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
     "coop": false
   },
   {
@@ -737,7 +737,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into the Musical World of My Singing Monsters! Breed them, feed them, listen to them sing! Breed &amp; collect a menagerie of Monsters, each a living instrument! Build your paradise across 35+ Islands, customize your world, and enjoy endless music! There's never a dull moment in the Monster World!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419170/6071b052c9b0e2787aa24c7af98f6f94ce2d3c30/header.jpg?t=1795014451",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419170/bc3dd0c5c73e9d7aabcc969d2145af7a4f2bede0/header_alt_assets_61.jpg?t=1796828788",
     "coop": true
   },
   {
@@ -764,7 +764,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Robots is an online third-person 6v6 PvP shooter—we’re talking dozens of combat robots, hundreds of weapons combinations, and heated clan battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/0d291b863576b43b588ab30a49d9991aea694ed8/header.jpg?t=1790758165",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/acbef6f1eb00a8b589dba0c9752f582991608846/header.jpg?t=1796990741",
     "coop": true
   },
   {
@@ -773,7 +773,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Tanks is a tactical action game with very different gameplay depending on the vehicle type and role. Aside from regular PvP, there are competitive and clan-based modes, special PvE and PvPvE events, and much more. Whether you play to dominate or just enjoy the ride, you'll fit right in.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796832693",
     "coop": true
   },
   {
@@ -782,7 +782,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crossout Remastered - the postapocalyptic MMO action game where you can create a unique design for an armoured vehicle from dozens of parts and then drive it into multiplayer battles raging on land and in the skies alike.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386180/bb6ed52294d8461622661e69785db1005fda02d3/header.jpg?t=1796021957",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386180/bb6ed52294d8461622661e69785db1005fda02d3/header.jpg?t=1796916160",
     "coop": true
   },
   {
@@ -827,7 +827,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Over 20 years of legendary space battles! Explore a massive living universe of danger and opportunity in a challenging and highly rewarding space adventure. Fight, trade, build, and connect with a universe driven and shaped directly by players.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/c5570fc37eaed386bd40cc6f2c06d704f2fdccd7/header_alt_assets_21.jpg?t=1794836994",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
     "coop": true
   },
   {
@@ -836,7 +836,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons &amp; Dragons fantasy roleplaying game. Epic stories, action combat and classic roleplaying await those heroes courageous enough to enter the fantastic world of Neverwinter!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg?t=1794934895",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg?t=1796254322",
     "coop": true
   },
   {
@@ -917,7 +917,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the coziest way to kill your friends. Super Animal Royale is a 64-player, top-down 2D battle royale where adorably murderous animals fight tooth, claw, and machine gun. Then, relax in Super Animal World with fishing, hamsterball races, and story quests before the next fight to the death.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/17701fe1f209bcbb2489a46b167998bb4253a59e/header_alt_assets_23.jpg?t=1793221475",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/56bd5baa509441fb10735b4489ba43ce12f71e3c/header_alt_assets_24.jpg?t=1796752112",
     "coop": true
   },
   {
@@ -954,7 +954,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия",
     "description": "Проверьте тактические решения в демоверсии.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867020/480a7fce7c2b374602f25e3280a496631b2ae376/header.jpg?t=1782493356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867020/480a7fce7c2b374602f25e3280a496631b2ae376/header.jpg?t=1796526550"
   },
   {
     "appId": 5081050,
@@ -1062,7 +1062,7 @@ export const verifiedGames: Game[] = [
     "genre": "Головоломка · Стратегия",
     "description": "Решайте головоломки и исследуйте потерянные миры.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516710/5739de285ba873f2fb1b44dfd078056d6e61d5c1/header.jpg?t=1794322058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516710/5739de285ba873f2fb1b44dfd078056d6e61d5c1/header.jpg?t=1796735234"
   },
   {
     "appId": 5576640,
@@ -8644,8 +8644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Move fast and shoot fast in Cyberfrags '69. Double jump, wall-run, and blast your way to victory in intense PvP and Co-Op, or play as Cyber-Frank as he slaughters the Cyber-Nazis invading his home!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674270/header.jpg?t=1791402226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674270/header.jpg?t=1791402226",
+    "coop": true
   },
   {
     "appId": 5301420,
@@ -20283,15 +20283,6 @@ export const verifiedGames: Game[] = [
     "description": "Fly your island, fish, craft, build cannons and unleash debuffs on bot rivals in 15-minute matches. Offline singleplayer only, Easy / Normal / Hard AI. Three ways to score: crystal charge, bonus zone and missions.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458330/8dd518675afb328bd54f13a0b356b02f52bff8ff/header.jpg?t=1793192361"
-  },
-  {
-    "appId": 5134890,
-    "name": "Lunar Mining Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Lunar Mining for free! Mine ores, upgrade your gear through the Forge and Skills tree, and push through the Surface biome up to level 15, all the way to your first boss fight against the Lunar Worm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134890/5bb4a560a32ae32686aa1bad2e5d28374e7b7ec3/header.jpg?t=1792881155"
   },
   {
     "appId": 5427270,
@@ -35286,15 +35277,6 @@ export const verifiedGames: Game[] = [
     "description": "A dark fantasy action RPG with three playable heroines. Hunt for random loot, enhance your gear, and build your magic. Use optional auto-hunting in the field, then take manual control for boss fights. Explore the opening region in this level-20 demo.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394920/68b59e73fd10b1c104aea05ff7b8d649c26ea651/header.jpg?t=1793363065"
-  },
-  {
-    "appId": 5136050,
-    "name": "DeepCorp Rescue Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the first 9 missions of DeepCorp Rescue. Master arcade rocket flight, rescue trapped personnel, manage fuel, avoid hazards, and land safely. Wishlist or buy the full game on Steam to continue the rescue operation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136050/310d4d6ab990c6b2baa50948e5a8a0050d6b0321/header.jpg?t=1792036737"
   },
   {
     "appId": 5236480,
@@ -73682,15 +73664,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151570/d1a8be8fadecbb68b6973372108f1cc0586f765a/header.jpg?t=1788446960"
   },
   {
-    "appId": 5135230,
-    "name": "Sea Beast Odyssey Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An incremental action game set across the seas. Lead a party of 5 Heroes, upgrade your heroes and mounts, unlock 16 powerful skills, and build your skill tree as you fight through 35 levels of sea monsters. Defeat giant bosses and tame them as mounts for your next adven",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135230/f653c7b856f8a7c6eb5003c66e8d9af318c00f69/header.jpg?t=1791897605"
-  },
-  {
     "appId": 5161460,
     "name": "Carom Crashers Demo",
     "kind": "demo",
@@ -77343,15 +77316,6 @@ export const verifiedGames: Game[] = [
     "description": "The surface is gone. 11,581 survivors are crammed into an unfinished 10,000-capacity shelter. Experience the first 5 weeks of Concrete Coffin in this free demo—balance 6 core resources, make critical choices, and keep the shelter from collapsing.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060160/fd3ca9e73a52ed0b51903a9c0cf9520cf4d880d4/header.jpg?t=1796146710"
-  },
-  {
-    "appId": 5135470,
-    "name": "Last Shuttle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135470/3b9b83ad0ab05d746b5a0314c243bfff720bb48f/header.jpg?t=1787978662"
   },
   {
     "appId": 4975560,
@@ -84064,8 +84028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Kingdom of Atham: Crown of the Champions - Embark on a medieval fantasy survival odyssey. Reclaim the stolen Crown, battle dark forces, and explore diverse lands. Uncover secrets, wield magic, and craft your destiny. Will you become the true champion of Atham?&quot;",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676380/header.jpg?t=1745283093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676380/header.jpg?t=1745283093",
+    "coop": true
   },
   {
     "appId": 305900,
@@ -100768,8 +100732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this moving and whimsical adventure game, explore Asfalia, a magical world threatened by a volcano. Join Charlie as you meet amazing characters, solve fun puzzles, and collect beautiful stickers along the way! A captivating story-driven game suitable for all ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675040/0f9dfbdf2e7adec9b9ab001614f3a4d167b14134/header.jpg?t=1762175590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675040/0f9dfbdf2e7adec9b9ab001614f3a4d167b14134/header.jpg?t=1762175590",
+    "coop": false
   },
   {
     "appId": 1113880,
@@ -107968,8 +107932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast paced online multiplayer car racing game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674320/header.jpg?t=1682526129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674320/header.jpg?t=1682526129",
+    "coop": true
   },
   {
     "appId": 2102880,
@@ -110974,8 +110938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Turbeton is a competitive multiplayer game in which two players go head-to-head, waging a strategic fight for control of the Afterlife.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675530/header.jpg?t=1653585021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675530/header.jpg?t=1653585021",
+    "coop": true
   },
   {
     "appId": 1825480,
@@ -114205,8 +114169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "《仙侠世界2》是以次世代引擎开发的正统仙侠类题材MMORPG，捏脸、副本、攻城等玩法一应俱全。游戏开放全场景自由飞行，所有野外和城市场景均可飞行。凭借高清的引擎表现，实现了全方位“飞行赏景”。游戏主要玩法依托于家族展开，玩家可自行建立家族参与争霸，也可与伙伴一起体验小团队战斗的乐趣。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674340/header.jpg?t=1734665951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674340/header.jpg?t=1734665951",
+    "coop": true
   },
   {
     "appId": 483850,
@@ -114826,8 +114790,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The people of this planet flourished for years with no trouble. But, an unknown entity called the Shaxis would wreak havoc on their once peaceful world. Play as Holt and uncover the story of the war and what the future holds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675600/header.jpg?t=1691178557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675600/header.jpg?t=1691178557",
+    "coop": false
   },
   {
     "appId": 1851380,
@@ -116077,8 +116041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Hit the green with your friends at over 3 holes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674670/header.jpg?t=1756365192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674670/header.jpg?t=1756365192",
+    "coop": true
   },
   {
     "appId": 1793060,
@@ -118498,8 +118462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kensei is a branching narrative RPG where you can influence events as a Samurai, a Ronin, or a Monk. Set in 1612 Japan, the game features a historical fiction based storyline which ends with the most famous duel of all time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675430/header.jpg?t=1626113309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675430/header.jpg?t=1626113309",
+    "coop": false
   },
   {
     "appId": 1676700,
@@ -118525,8 +118489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You've only precious moments before time collapses onto itself to save your family. Warp, jump and rewind through time and space - and pray that whatever lives between it doesn't notice you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675140/header.jpg?t=1626066089"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675140/header.jpg?t=1626066089",
+    "coop": false
   },
   {
     "appId": 612230,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304600/7cc7ae2590c2c6625ade9aa01a4542380deb6e75/header.jpg?t=1793404087",
+    "coop": false
+  },
+  {
+    "appId": 1927170,
+    "name": "Dirt Bike Mini Racer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "It will test your nerves and take you to the extremes offroad dirt bike racing capabilities",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927170/header.jpg?t=1795585877",
+    "coop": false
+  },
+  {
+    "appId": 3526260,
+    "name": "Kinetic Canvas",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A simple, beautiful, meditative artistic experience. Create stunning waves of animated light patterns with a simple click of the mouse.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3526260/header.jpg?t=1795216508",
+    "coop": false
+  },
+  {
+    "appId": 3127290,
+    "name": "Tiny Duck Hunt 3D",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Next generation arcade game in a cute cartoon 3D world. Sweet graphics, nice gameplay, unique control system focused on handheld and joypad gaming.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127290/d431f67124af23f380932db2de030e886045bd07/header.jpg?t=1777559129",
+    "coop": false
+  },
+  {
+    "appId": 3501470,
+    "name": "What happened on the Moon?",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Built by Professor Ward, you are an autonomous Moon Rover on a mission to investigate mysterious activity on the lunar surface...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3501470/header.jpg?t=1794656869",
     "coop": false
   }
 ];
