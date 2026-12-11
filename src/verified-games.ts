@@ -72467,15 +72467,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1788931287"
   },
   {
-    "appId": 5113160,
-    "name": "万象回廊：元素 Wanxiang Corridor: Elements Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Wanxiang Corridor: Elements is a 2D roguelike action shooter. Wield a bow through procedurally generated corridors, switching between Water and Ice to trigger Freeze and stun your foes. Clear rooms, pick randomized buffs, forge your build across five stages. Pixel art, a fresh run every time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113160/5c5e63d1d0bd7046020ff14a6883ff20e2db9b7c/header.jpg?t=1788922527"
-  },
-  {
     "appId": 5180340,
     "name": "Little Cat Goes Fishing Demo",
     "kind": "demo",
@@ -77813,15 +77804,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071600/a750efa9783c63a092ea55936c2d32c57786ef4a/header.jpg?t=1787936465"
   },
   {
-    "appId": 5113960,
-    "name": "Chains Of Clues Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "One complete case, from the scene to the verdict. Robbery and homicide at Lázuli Jewellers: the night manager shot with a 9 mm round and a safe opened using his own code. 15 pieces of evidence, 6 cameras, 7 suspects. Find the perpetrator yourself: nobody will confirm it for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113960/3324192b2364960947a7f926d5f3c53d6ef6be0c/header.jpg?t=1787935673"
-  },
-  {
     "appId": 5037610,
     "name": "TinyChip Workstation Demo",
     "kind": "demo",
@@ -81033,15 +81015,6 @@ export const verifiedGames: Game[] = [
     "description": "Hide a rubber duck in plain sight, then hunt down everyone else’s in this chaotic online party game for up to 8 players. Paint it, resize it, fool your friends and pray the reveal camera is kind.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088500/104e7c63b94a05b0a6d8550b35d8d32d9f59bd1a/header.jpg?t=1787604294"
-  },
-  {
-    "appId": 5112470,
-    "name": "DinoSWORD Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Who will win the fight, a T-REX with a BROADSWORD or a PTERODACTYL with a KATANA? Find out as you choose from an ample roster of prehistoric combatants, including species like Spinosaurus, Brontosaurus, Stegosaurus, Triceratops and many more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112470/eda09e17d41b95ad05133c1692fa1edc596bfe71/header.jpg?t=1787601614"
   },
   {
     "appId": 4603460,
@@ -115897,8 +115870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "An interactive game show has surfaced on the web and you're the STAR OF THE SHOW! Investigate and even compete in the show! Be prepared, this show is life and death. Star Of The Show is a home invasion psychological horror game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636490/header.jpg?t=1656164991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636490/header.jpg?t=1656164991",
+    "coop": false
   },
   {
     "appId": 1654190,
@@ -117679,8 +117652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A revolutionary open world MMORPG with world PvP events &amp; lots of dungeons to explore. Customize your character &amp; enter the world of Sylvenus. Go on quests, find treasure, &amp; party with friends. The sky is the limit.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635770/header.jpg?t=1671065980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635770/header.jpg?t=1671065980",
+    "coop": true
   },
   {
     "appId": 1457490,
@@ -118381,8 +118354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a world full of darkness you have to find your way home. Solve puzzles and find keys and clues to reach the next level. Defend yourself against evil creatures with your trusty lantern. But keep in mind to fuel it up once in a while!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632960/header.jpg?t=1657888692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632960/header.jpg?t=1657888692",
+    "coop": false
   },
   {
     "appId": 1693750,
@@ -118939,8 +118912,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Every puzzle you solve restores a lost memory. Rebuild the seven memory-rooms of the Archive's first Archivist in a voice-narrated story campaign — then race your rival ghost through timed trials and Grand Prix championships. Free to play, in VR or on your desktop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634210/6767fee5abce3bf30c2b161e06a2c3eae9a3cf98/header.jpg?t=1784505533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634210/6767fee5abce3bf30c2b161e06a2c3eae9a3cf98/header.jpg?t=1784505533",
+    "coop": false
   },
   {
     "appId": 1600530,
@@ -118966,8 +118939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prove yourself in different levels in the fight against zombies - the best: your community helps you. Your community can support you via stream in the fight against the undead monsters with ammunition or new weapons. At the same time, they can also put a horde of new zombies in front of you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634830/header.jpg?t=1727882380"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634830/header.jpg?t=1727882380",
+    "coop": false
   },
   {
     "appId": 1660430,
@@ -119362,8 +119335,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It is just simple T-T-T on 3D cube.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1633490/header.jpg?t=1670606163"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1633490/header.jpg?t=1670606163",
+    "coop": true
   },
   {
     "appId": 1593930,
@@ -119398,8 +119371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "ALL IS FAIR IN HYDE &amp; SEEK. BETRAY, OUTWIT, AND DEVOUR YOUR FELLOW GUESTS TO SECURE YOUR FREEDOM! You have one goal: collect gems from around the manor. But be careful - rumor has it that when night falls, the manor's guests will turn into monsters!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637120/header.jpg?t=1670244089"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637120/header.jpg?t=1670244089",
+    "coop": true
   },
   {
     "appId": 1592610,
@@ -119452,8 +119425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After an eternity of toiling away at meaningless divine punishment, Sisyphus has finally snapped. Join Sisyphus in his quest for revenge as he weaponizes the very rock chaining him down to steamroll and swing his way to the top of Mount Olympus, while breaking a few laws of physics along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634190/header.jpg?t=1622813226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634190/header.jpg?t=1622813226",
+    "coop": false
   },
   {
     "appId": 1639190,
@@ -119542,8 +119515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Nemesis: Mysterious Journey III Prologue you will take part in an adventure that will introduce you to the story of Nemesis: Mysterious Journey III. Take on the role of Amia and begin your holiday adventure on the planet Regilus!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636350/header.jpg?t=1764149011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636350/header.jpg?t=1764149011",
+    "coop": false
   },
   {
     "appId": 1585660,
@@ -119686,8 +119659,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Start your journey in a dark fantasy world. Prepare to face challenging enemies with Swords, Bows and powerful Magics. Choose your path! Fight, Craft, Explore and find out the dark secret of The Altered Lands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634940/header.jpg?t=1704768624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634940/header.jpg?t=1704768624",
+    "coop": false
   },
   {
     "appId": 1604730,
@@ -127786,7 +127759,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "A wordless hidden-object puzzle game set inside living medieval paintings. Find what the villagers need, carry it across the scene and set their troubles right, and each one you mend brings the picture into full colour. No timers, no way to fail, and the Fool to help or sometimes get in your way.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499250/fb3721e661adb6e9bc53a941757ac14a548c23fe/header.jpg?t=1796236662",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499250/fb3721e661adb6e9bc53a941757ac14a548c23fe/header.jpg?t=1796918186",
     "coop": false
   },
   {
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "You receive a dinner invite from an awkward new neighbor and things go great.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543000/header.jpg?t=1743805283",
+    "coop": false
+  },
+  {
+    "appId": 5334770,
+    "name": "Temple Of The Machine God Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334770/dfae32e2869dcd08cc3521c1dbdb4450a733442c/header.jpg?t=1792507548",
+    "coop": false
+  },
+  {
+    "appId": 5245660,
+    "name": "EEL KNOW:Perfect Pitch　DEMO",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Boing! Watch the pitch pop up! An addictive pitch quiz game you won't be able to put down! Use the length of the garden eels as your clue to guess the correct pitch. Enjoy a relaxing pitch training experience you can play in just a few minutes, together with your cute, stretching eel friends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245660/b5287cb8a634332ac6b12f6da8df80297d5cac35/header.jpg?t=1792471149",
+    "coop": false
+  },
+  {
+    "appId": 5230880,
+    "name": "Whodunit Sudoku Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "This is a logic puzzle blending Sudoku with murder mystery deduction. Place suspects using row-and-column rules on illustrated crime scenes, then read spatial clues and room boundaries to deduce who was left alone with the victim. Pure logic, no guessing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230880/13863919c4af4bc9323c2cf007ce1e5a574128dc/header.jpg?t=1795593298",
     "coop": false
   }
 ];
