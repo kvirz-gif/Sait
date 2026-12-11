@@ -2648,7 +2648,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Simulation",
     "description": "Explore and mine fully destructible worlds. Automate increasingly complex production chains. Delve deep to uncover an ancient civilization’s powerful secrets and learn to love the sand in this factory game where every pixel is a valuable resource.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3490390/985a3a20945ec9c8e3e898e16cdaffe99d00e884/header.jpg?t=1795529387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3490390/985a3a20945ec9c8e3e898e16cdaffe99d00e884/header.jpg?t=1796735769"
   },
   {
     "appId": 3500550,
@@ -2672,7 +2672,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG",
     "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122250/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1796123107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122250/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1796993079"
   },
   {
     "appId": 2093150,
@@ -2746,7 +2746,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You are a pawn in an endless but not always fair chess world. Enslave your enemies and turn them into slaves. Build your own army. On the path to glory you will face alcoholism, alligators and ludomania. Test your luck in OVERCHESS.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/cb9162e696ad3053aa36fbecea6f69b25cd60eb5/header.jpg?t=1795789360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/cb9162e696ad3053aa36fbecea6f69b25cd60eb5/header.jpg?t=1796993897"
   },
   {
     "appId": 4694840,
@@ -2826,7 +2826,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Set in the world of Cultist Simulator, haunt mortals and escape divine punishment in this unique relationship and resource management game. Strike Faustian pacts, manipulate mortals, and forsake your immortal life. Developed by Common Logic via Weather Factory's Sixth History License.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664400/931109651a02ff12539534af94bbb6a9f43049b5/header.jpg?t=1778516578"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664400/931109651a02ff12539534af94bbb6a9f43049b5/header.jpg?t=1796761422"
   },
   {
     "appId": 4257770,
@@ -2890,7 +2890,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Cards of Prophecy combines Tower Defense, Deckbuilding, and Roguelike elements, with huge inspiration from Trading Card Games. Build an ever evolving deck to summon monsters and use powerful spells. Fuse, defend, open card packs, create new strategies. Repeat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4273900/72a0566ef04c48781639ba3278a5725ff915c708/header.jpg?t=1791390591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4273900/72a0566ef04c48781639ba3278a5725ff915c708/header.jpg?t=1796680054"
   },
   {
     "appId": 4274660,
@@ -2967,7 +2967,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Golf, but make it illegal. Defy your club membership ban &amp; wreak havoc at courses across the city with your friends. Hide from security, defend yourself with a customisable arsenal, and take your games to the most outrageous places. Who said a tower crane wasn't the perfect place for a hole-in-one?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4184150/01cb0fad24a2302dee104d3bd74c8e1f46c57513/header_alt_assets_0.jpg?t=1793730152"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4184150/10e3b195c6b425565e15257499527adf4619f97a/header.jpg?t=1793730152"
   },
   {
     "appId": 4300600,
@@ -3132,7 +3132,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A rhythm game where you can play any song thanks to our advanced music analysis system, or create and share custom levels with players around the world. Play as Akemi, a unique samurai girl, and slash through waves of Zombeats to the beat of the music you love.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308700/0dfc73198b540c30dcd5d67213528d27aaac8038/header.jpg?t=1796080445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308700/0dfc73198b540c30dcd5d67213528d27aaac8038/header.jpg?t=1796485945"
   },
   {
     "appId": 5309920,
@@ -3148,7 +3148,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Jimin dreams of finally having her first birthday party, but what begins as a childhood wish unravels into social pressure, fragile friendships, family expectations, and consequences that hit closer than you’d like. Join Jimin in this coming of age story where every choice carries weight.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542970/83dbdcf1a1541da13d45157c9edc1ea3fc0b8461/header.jpg?t=1792736945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542970/83dbdcf1a1541da13d45157c9edc1ea3fc0b8461/header.jpg?t=1796352761"
   },
   {
     "appId": 5510870,
@@ -3156,7 +3156,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "A classic 2D point-and-click adventure in glorious low resolution! Puzzle yourself through a world full of ghosts, monsters and pixelated mischief to rescue Gigi's grandmother from the realm of the dead. A heartwarming story about growing up, death, and how the two are connected…",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510870/7608371abf4ac6571ba21f337388c3dea5d939a5/header.jpg?t=1793808670"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510870/7608371abf4ac6571ba21f337388c3dea5d939a5/header.jpg?t=1796934817"
   },
   {
     "appId": 5323160,
@@ -3270,7 +3270,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive 20 waves in this wuxia action roguelite. Master 153 martial arts, collect 247 items, and face 55 enemy types from 8 factions. Combine Outer, Inner, and Movement Arts, then snowball your build with Resonance, Stored Power, Combos, and training bonuses to become a martial arts master.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957110/e82ff33bfe95cdc876bd2c9c24fb2d420fb5d69a/header.jpg?t=1793025424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957110/e82ff33bfe95cdc876bd2c9c24fb2d420fb5d69a/header.jpg?t=1796735569"
   },
   {
     "appId": 1712830,
@@ -25199,15 +25199,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310460/3203cf67c9eca7ee78ea384fb6a53f2095da3b57/header.jpg?t=1793041270"
   },
   {
-    "appId": 5143470,
-    "name": "LINE WARLORD Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "LINE WARLORD is a real-time lane-defense roguelite where your troops march down the line to break the enemy stronghold. Spend rations on every summon, promote and awaken your units, stack relics, and push the line through three chapters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143470/439a71db0d9d22e9facebff13551497ccc3b2a07/header.jpg?t=1795017286"
-  },
-  {
     "appId": 5417690,
     "name": "Quiet Time Demo",
     "kind": "demo",
@@ -29652,15 +29643,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950650/ce0140d1f0d311f06463036699c5ff403f9ca8f7/header.jpg?t=1792378890"
-  },
-  {
-    "appId": 5143010,
-    "name": "CyberMerit Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "Free demo: the real Xiaoman, minus her voice. Pet, drag, farm merit through ten realms, notes, fortunes, Gomoku — all here. Chat stays locked, no AI. In the full game, link your own model and she talks, banters, and learns you. Like her? Wishlist the full version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143010/264e48d6af9dd73dc08be3e88fa02def9f2a6cb2/header.jpg?t=1792377832"
   },
   {
     "appId": 5274180,
@@ -44115,15 +44097,6 @@ export const verifiedGames: Game[] = [
     "description": "Escape a space nightmare as the sole survivor of an alien infestation. Search for clues and solve puzzles as you avoid deadly encounters with zombies, mutants, robots and unseen alien pathogens. Find a cure and a way home in this retro point and click adventure!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310060/4e047090fffab237fb6bca868eb6908f2def41d1/header.jpg?t=1791464483"
-  },
-  {
-    "appId": 5142290,
-    "name": "Salt of the Earth Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a medieval manor in this demo of Salt of the Earth. Lay roads, work fields, feed households, and prepare for winter and raiders. Play one manor for up to an hour, or until you earn A Proper Market Town, the third charter honour.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142290/54289c30cffe5d1b6abd9edb6ad39e6c323cf474/header.jpg?t=1795136698"
   },
   {
     "appId": 4588080,
@@ -73385,15 +73358,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693240/561a26f45465d00b8ad8d30d8cf848d235c128f2/header.jpg?t=1793444263"
   },
   {
-    "appId": 5143710,
-    "name": "REOGUNA Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is the demo version of &quot;REOGUNA.&quot; You can try out the tutorial, the early stages, and a portion of the level editor. Stage completion data can be carried over to the full version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143710/f059faf538fde57709208d6b8035d52778c67ecb/header.jpg?t=1791796738"
-  },
-  {
     "appId": 4345880,
     "name": "ShootAndJump Demo",
     "kind": "demo",
@@ -74839,8 +74803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Piffsy is a Social MMO developed by a small indie team in their spare time! It provides a completely Free-to-Play experience, where you can explore, play, build, socialize &amp; much much more in a brand new massively multiplayer open world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682990/header.jpg?t=1719495477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682990/header.jpg?t=1719495477",
+    "coop": false
   },
   {
     "appId": 2830700,
@@ -77685,15 +77649,6 @@ export const verifiedGames: Game[] = [
     "description": "A taste of a relaxing slime terrarium, with some match-3 puzzles when you're ready for them. A small neon world built to sit alongside whatever else you have going on, whether you're working or relaxing.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067430/6cfffc62ca5a7f5461ef64c612b8e6fc049f1b38/header.jpg?t=1793210178"
-  },
-  {
-    "appId": 5143380,
-    "name": "Rogue Links Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Drive the ball. Fight your way to it. Rogue Links is a top-down golfing action Roguelite where every shot is a tradeoff: longer drives save strokes but unleash more monsters. Climb the leaderboards across a Campaign with multiple Difficulty levels and Onslaught mode included in the Demo!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143380/b75c4e667250f54aef278df1b32856fc0ee74d04/header.jpg?t=1792457311"
   },
   {
     "appId": 5086820,
@@ -95440,8 +95395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "With nowhere else to run, you are forced to construct a safezone for yourself and other potential survivors from the Victorian wasteland. Explore, rank up, find materials, and gather an arsenal to stand a chance against an unforgiving world. Earn money in special game modes to strengthen your odds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683400/header.jpg?t=1792816796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683400/header.jpg?t=1792816796",
+    "coop": false
   },
   {
     "appId": 2219690,
@@ -95638,8 +95593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Strategic Mind: Spirit of Liberty is a history-driven turn-based strategy set in WW2. Lead the scarce Finnish forces through the Winter War, Continuation War, and Lapland War. Save your country’s very existence from the Red Menace. Niet Molotoff!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683420/header.jpg?t=1776794701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683420/header.jpg?t=1776794701",
+    "coop": false
   },
   {
     "appId": 2223230,
@@ -108022,8 +107977,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Open World, Multiplayer VR Pirate Game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684010/484fb0dbe342690d05c1baf15605f0d68c5abfcc/header.jpg?t=1793737243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684010/484fb0dbe342690d05c1baf15605f0d68c5abfcc/header.jpg?t=1793737243",
+    "coop": true
   },
   {
     "appId": 1903510,
@@ -113539,8 +113494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "From the sunken depths of a quiet lake, your heart pulls you to the surface; a doll awaits your ghostly form on the shore. Who are you? Why are you here? Discover the sleepy town of Tikhiyavoda, its community, and most of all, yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684440/header.jpg?t=1704245918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684440/header.jpg?t=1704245918",
+    "coop": false
   },
   {
     "appId": 1817670,
@@ -116527,8 +116482,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2-Player Networked Horror Co-Op game. Explore the deepest recesses of your mind to put yourself back together. Work together to defend yourself from its denizens.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683860/header.jpg?t=1698299949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683860/header.jpg?t=1698299949",
+    "coop": true
   },
   {
     "appId": 1765060,
@@ -117436,8 +117391,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You will have to visit the patient's apartment, find out about the agent's disappearance and submit a report to VGL Corporation. The task is easy, but after you enter the apartment, the picture will change and only the goal will remain - to survive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684330/header.jpg?t=1767876815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684330/header.jpg?t=1767876815",
+    "coop": false
   },
   {
     "appId": 1370600,
@@ -117976,8 +117931,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In RETROLD you can play many games inspired by old arcades from 70`s, 80`s and even 90`s. (NEW GRAPHICS, NEW SONGS, NEW MECHANICS, OLD GAMES) :D",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683890/header.jpg?t=1675825834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683890/header.jpg?t=1675825834",
+    "coop": true
   },
   {
     "appId": 1641580,
@@ -118093,8 +118048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play the first 30 minutes of a dystopian isometric adventure, following a lonely office worker as he attempts to return home in the face of impossible odds. Experience a remarkable journey expertly brought to life with gorgeous visuals, crafted and tailored by VFX experts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684510/header.jpg?t=1792072221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684510/header.jpg?t=1792072221",
+    "coop": false
   },
   {
     "appId": 1688400,
@@ -118147,8 +118102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Arcaduis is an Atari 2600 Retro games simulation game in a retro cartoon atmosphere.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684230/header.jpg?t=1626925454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684230/header.jpg?t=1626925454",
+    "coop": true
   },
   {
     "appId": 1651360,
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Capture monsters, discover their human form, and fall in love with a unique cast of girls while exploring dangerous dungeons. Love has never been this adventurous!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464350/header.jpg?t=1779083157",
+    "coop": false
+  },
+  {
+    "appId": 5289910,
+    "name": "Hazard Levels Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Enter unstable rifts, survive otherworldly creatures, and grab bizarre ingredients to fuel a secret brewery hidden beneath a British pub. Hazard Levels is a 1–4 player physics-driven co-op survival horror where the deeper you go, the stranger it gets. Just make it back before last orders.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289910/f6bd73b9c0484a07299e0a392fc7ff96da84d25c/header.jpg?t=1796057058",
+    "coop": false
+  },
+  {
+    "appId": 5211510,
+    "name": "Whitopia Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211510/7550617e7e724c4072552af93e4127d1241bcee8/header.jpg?t=1791381558",
+    "coop": false
+  },
+  {
+    "appId": 5113370,
+    "name": "Scherbenmark: The Old Mine Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113370/18c5bfb4799350935b13306463dd3b4df30e3ddb/header.jpg?t=1791450651",
+    "coop": false
+  },
+  {
+    "appId": 5359070,
+    "name": "Stock Escape Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Try the first two years of Stock Escape for free!Start with a modest wallet and trade your way up in a fast-paced stock market full of shady characters, wild news and big decisions. Buy and sell shares in 50 fictional companies across 20 sectors, follow hot tips (or ignore them), crack open fortune cookies, and react to breaking...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359070/b63545debc266ba6fd1dda4adc58f54ce74a89cb/header.jpg?t=1791381427",
+    "coop": false
+  },
+  {
+    "appId": 5277170,
+    "name": "HEATSINK Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The free demo of HEATSINK, a first-person roguelite where standing still gets you killed. Two sectors of the Descent, up to THE HAMMERMAN, plus two FLIGHT courses.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277170/e703f182abb98c407bf397fb1134805b7d0fd987/header.jpg?t=1793814577",
     "coop": false
   }
 ];
