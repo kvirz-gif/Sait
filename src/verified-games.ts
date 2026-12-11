@@ -68192,15 +68192,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829600/06ee8cc8cbb2c2edf716d475c4bf02c2dcaaa81d/header.jpg?t=1789563759"
   },
   {
-    "appId": 5111340,
-    "name": "Journey-of-Resurgence Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "In this open-world exploration game, you enter a mysterious post-apocalyptic world. With your companions, you’ll explore strange factions, collect, modify, ally with, or battle them, and uncover the hidden secrets of the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111340/1383d14363de0ea72449f8805b8136448b2c4345/header.jpg?t=1792377270"
-  },
-  {
     "appId": 5186100,
     "name": "2D Factory Demo",
     "kind": "demo",
@@ -77640,15 +77631,6 @@ export const verifiedGames: Game[] = [
     "description": "A deceptively simple troll platformer where everything wants you dead. Survive 25 handcrafted demo levels packed with traps, fake-outs, and unfair surprises. The full game features 255 levels, with plans to expand to 500+.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148900/414f2282c8f2c3f1fbd62cb1fa85400e47adeb68/header.jpg?t=1787958453"
-  },
-  {
-    "appId": 5110160,
-    "name": "Star Claw Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A claw-machine roguelite where you fling a cat's stretchy paw to grab treasure. Bounce off bumpers and reach each room's cash target before time runs out. Combine powerful upgrades, battle bosses, and unlock new cats and decorations between runs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110160/48396d975a0c20663d276ab82f3c9dd9bf4864a3/header.jpg?t=1796130861"
   },
   {
     "appId": 5161500,
@@ -112072,8 +112054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Little Time is a first-person interactive story. You play as a young but determined detective investigating a man's disappearance. You will travel to a variety of locations and pick up clues while experiencing the story, dialogue, and atmospheric visuals.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1628650/header.jpg?t=1651971694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1628650/header.jpg?t=1651971694",
+    "coop": false
   },
   {
     "appId": 1781590,
@@ -113593,8 +113575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Witness the rise of piracy in this prologue to Buccaneers!, a classic pirate RPG. Command and customise a powerful warship on PC or in VR and take part in tense naval and land battles that will put your swashbuckling skills to the test.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631240/header.jpg?t=1723656085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631240/header.jpg?t=1723656085",
+    "coop": false
   },
   {
     "appId": 1698080,
@@ -116833,8 +116815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A side-scrolling adventure game that seamlessly blends RPG mechanics and puzzle solving, all set in a mysterious world rooted in Norse mythology. Inspired by King's Field, Tower of the Sorcerer, and DROD RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631780/header.jpg?t=1728337250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631780/header.jpg?t=1728337250",
+    "coop": false
   },
   {
     "appId": 1763330,
@@ -118165,8 +118147,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "4Prot is an interactive prototyping laboratory that allows you to create virtual spaces for students and professionals to creatively build different types of prototypes. The free version of 4Prot allows you to save 2 projects with 100 blocks each.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632020/header.jpg?t=1739972593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632020/header.jpg?t=1739972593",
+    "coop": true
   },
   {
     "appId": 1704820,
@@ -118318,8 +118300,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sweeping the Ruins is a 3rd person action adventure game where 2 players must cooperate together to defeat a powerful monster. There are no swords or guns - players must strategize and use traps and the environment to ensure their victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630880/header.jpg?t=1627837639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630880/header.jpg?t=1627837639",
+    "coop": true
   },
   {
     "appId": 1663930,
@@ -118921,8 +118903,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Star Apprentice: Magical Murder Mystery is a danmaku-detective game that combines point-and-click style deduction with high octane bullet hell gameplay. Find evidence, interrogate suspects, and refute contradictions to solve the case!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632770/header.jpg?t=1778530935"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632770/header.jpg?t=1778530935",
+    "coop": false
   },
   {
     "appId": 1655840,
@@ -119335,8 +119317,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arena FPS &amp; RPG set in a world where stats and respawns are a way of life, and guns are used for just about everything.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632030/header.jpg?t=1649347729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1632030/header.jpg?t=1649347729",
+    "coop": true
   },
   {
     "appId": 1565850,
@@ -119434,8 +119416,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "1 Player, Sci-Fi, Arcade, Space Dog Fighter, Instant Action, 3D, Vehicle Combat. Click and play. All ships available without needing to unlock. Control Remapping, Sensitivity Settings, Game Settings. Complete Controller Support. Gun Selection. Achievements and Leaderboards. 43 Ships to pick from.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631120/header.jpg?t=1734801383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631120/header.jpg?t=1734801383",
+    "coop": false
   },
   {
     "appId": 1627820,
@@ -119614,8 +119596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You can play whatever you want from Youtube! This game will be quite difficult. When you choose a video, you can adjust custom difficulty. You can adjust note difficulty, note frequency and note speed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630000/header.jpg?t=1735995490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1630000/header.jpg?t=1735995490",
+    "coop": false
   },
   {
     "appId": 1503480,
@@ -119641,8 +119623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Audrey is a young woman returning to her childhood home. Upon arriving, however, she begins to notice strange happenings around the house. Is this a dream or reality? Whatever it is, it seems so oddly… familiar. Explore with Audrey as she tries to work out the mysteries of her missing memories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629320/header.jpg?t=1720809500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629320/header.jpg?t=1720809500",
+    "coop": false
   },
   {
     "appId": 1596950,
@@ -134852,6 +134834,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230040/0160ec829b16b4cdd2f7efb172bf3ccd40bc3aaa/header.jpg?t=1791437524",
+    "coop": false
+  },
+  {
+    "appId": 3362870,
+    "name": "SIMPWALK",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A very short, 2D side-scroller collect-a-thon game that lets you play as the cute HOLORO mascots!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3362870/header.jpg?t=1743907699",
+    "coop": false
+  },
+  {
+    "appId": 3543000,
+    "name": "Discussion Over Dinner",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "You receive a dinner invite from an awkward new neighbor and things go great.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543000/header.jpg?t=1743805283",
     "coop": false
   }
 ];
