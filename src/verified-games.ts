@@ -3864,8 +3864,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Create and manage your own airline. Create both passenger and cargo routes all over the world while you upgrade and expand your fleet of airplanes and airports. Airline Manager is among the most realistic of its genre - so prove yourself and beat your friends and other real life managers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641650/header.jpg?t=1792999978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641650/header.jpg?t=1792999978",
+    "coop": true
   },
   {
     "appId": 4437450,
@@ -77399,15 +77399,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/99da0017b7dc97fb2146d7d1384e2da21860a5fb/header.jpg?t=1792597628"
   },
   {
-    "appId": 5116640,
-    "name": "Night Spasm Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116640/5c5a142d4b01dfeeabe880a8cd63b47a2cd7e32c/header.jpg?t=1788019748"
-  },
-  {
     "appId": 5070230,
     "name": "Video Game Store Simulator Demo",
     "kind": "demo",
@@ -78090,15 +78081,6 @@ export const verifiedGames: Game[] = [
     "description": "Tayke Me With You is a visual novel about high school seniors and their struggles with each other and the world around them. You play as Gene, a sheltered, socially naive human from the city as he acclimates to living in a rural town filled with dinosaurs, finding friends (and love) along the way.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973510/0d4821bada8e7febaaf954fe215782fa84447bd7/header.jpg?t=1787780271"
-  },
-  {
-    "appId": 5117500,
-    "name": "Outposters Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "OUTPOSTERS is a 1-4 player co-op zombie shooter with a rogue-lite core. Hold the line against escalating waves, then push into the dead city to scavenge weapons and upgrades before the next assault lands. This demo is the first eight waves - solo or online with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117500/8a45526217ea3282fc73406f6782b874f70637e8/header.jpg?t=1796079832"
   },
   {
     "appId": 5096000,
@@ -81033,15 +81015,6 @@ export const verifiedGames: Game[] = [
     "description": "Soul Surge is a stylized 3D third-person action roguelite. Fight your way through 3 Domains with challenging boss fights, crazy build opportunities, ARPG styled progression and Bullethell elements. Join Ryn on her Inner Journey and fight the Corruption!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997520/eeeddf0f1512a117d62e70e538df49293baefcec/header.jpg?t=1791657812"
-  },
-  {
-    "appId": 5118560,
-    "name": "Crack That Smile Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A punchy, low-effort incremental game where you hover over frozen ice to shatter it and free adorable emojis. Upgrade your freezing-crushing power, break harder ice, feel invincible, and rescue every emoji collection in this short, packed game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118560/280a0cdeccec8730d01f67a118af186efb6ce471/header.jpg?t=1787594276"
   },
   {
     "appId": 5067760,
@@ -114979,8 +114952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A co-op rhythm action game taking the rhythm elements of combat and pulling them into a thematic world. Play with your friends as characters that represent Melody, Bass, Harmony, and Percussion. Fight your way through your city and complete missions to build different musical weapons!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643590/header.jpg?t=1641324659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643590/header.jpg?t=1641324659",
+    "coop": true
   },
   {
     "appId": 1847970,
@@ -116491,8 +116464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Tukki &amp; Champ a chameleon rides a toucan and they compete for food in an asymmetrical local 2-player matchup. Fly strategically as Tukki or aim precisely as Champ to grab more food than your opponent, in a game where you and your adversary move as one.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640880/header.jpg?t=1666984142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640880/header.jpg?t=1666984142",
+    "coop": true
   },
   {
     "appId": 1604610,
@@ -118138,8 +118111,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Loneliest Artist Revamp will take you on a journey with Charlie as she struggles to control her anxiety due to new changes in her life. Play through special puzzles and mini games to help Charlie accept the change happening around her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640920/header.jpg?t=1692829274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1640920/header.jpg?t=1692829274",
+    "coop": false
   },
   {
     "appId": 1561910,
@@ -118354,8 +118327,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Assignment 42 is a strategic, puzzle-based experience set in a maze of superstructure interiors. Progress by programming a machine to handle fried electrics and fires while you, with the guidance of your partner operator, evacuate every civilian and investigate who is behind the disaster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641580/header.jpg?t=1637072136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641580/header.jpg?t=1637072136",
+    "coop": false
   },
   {
     "appId": 1686050,
@@ -118930,8 +118903,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crazy Foods is a massively multiplayer online battle arena game with upcoming crazy modes where foods are going crazy eliminating each other until one winner or team will get the fork throne! Cute shooter with updated new &quot;FOODBALL&quot; - football match mode! :)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641730/header.jpg?t=1627651981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641730/header.jpg?t=1627651981",
+    "coop": true
   },
   {
     "appId": 1124940,
@@ -118993,8 +118966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Between a group of bandits and a team of sheriffs, it's war. Everyone wants to reign over the area ...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643040/header.jpg?t=1638222949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643040/header.jpg?t=1638222949",
+    "coop": true
   },
   {
     "appId": 1497110,
@@ -119164,8 +119137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zagu Espionage is a single player, 2D side-scrolling action-adventure game where the player takes on the role of the main character, Zagu, a spy from the Tracha colony, who is traveling to seven different regions to defeat the Rogan empire.​",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643490/header.jpg?t=1624028263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643490/header.jpg?t=1624028263",
+    "coop": false
   },
   {
     "appId": 1627410,
@@ -119236,8 +119209,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "DREAMWORLD is a puzzle platform game. The player must overcome obstacles to advance and reach his goal: the heart of the tornado. In the levels of the wanderers, it will be necessary to solve puzzles by assembling items and placing them in the right place.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642690/header.jpg?t=1666012810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642690/header.jpg?t=1666012810",
+    "coop": false
   },
   {
     "appId": 1632030,
@@ -119398,8 +119371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Build a powerful army of cards from your favourite faction in the Warhammer 40,000 universe and battle other players in fast-paced, turn based online combat! In the grim darkness of the far future there is only war!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641990/header.jpg?t=1747913623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641990/header.jpg?t=1747913623",
+    "coop": true
   },
   {
     "appId": 1603990,
@@ -129604,7 +129577,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Karl BOOM is a fast-paced Bomberman-style action game with interactive maps and a coop survival mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099470/header.jpg?t=1672583840",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099470/header.jpg?t=1796757659",
     "coop": true
   },
   {
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A funny story about four cute girls. Join their class and have a good time with this relaxing game!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470430/header.jpg?t=1743346808",
+    "coop": false
+  },
+  {
+    "appId": 5165160,
+    "name": "Unharvest Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Drain the life from everything around you in this reverse-farming incremental game. Infect all that grows, upgrade your plagues, and wither the world until nothing living remains.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165160/1cef0a990452c3fbd445b28f0239ef0354125389/header.jpg?t=1796897710",
+    "coop": false
+  },
+  {
+    "appId": 5360380,
+    "name": "Princess TCG Card Run Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360380/8130485bd00fe0dd00991ffd54ff1738d60bcb8a/header.jpg?t=1791419711",
+    "coop": false
+  },
+  {
+    "appId": 5357990,
+    "name": "Abyssalis Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357990/a2e3c20d7d0f8e6c5c19938f235e87844436f3ae/header.jpg?t=1791419077",
     "coop": false
   }
 ];
