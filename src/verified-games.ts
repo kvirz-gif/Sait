@@ -45,7 +45,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A survivors-like where you build towers. Suit up in ridiculous outfits, gun down cute zombie hordes, drop turrets in their path, and stack absurd relic-and-tower synergies. Pick your route across a branching map to the Horde King, solo or online co-op. Die, and your Last Wish carries you back.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085980/eac06e65771158688c047c927f921e56a43b6e0f/header.jpg?t=1795632193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085980/eac06e65771158688c047c927f921e56a43b6e0f/header.jpg?t=1796578226"
   },
   {
     "appId": 5523210,
@@ -63,7 +63,7 @@ export const verifiedGames: Game[] = [
     "genre": "Головоломка · Платформер",
     "description": "Решайте пространственные головоломки, комбинируя способности персонажей.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658790/c5e318ba808d71b280d576ced1d0b3908d7e0e25/header.jpg?t=1795764090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658790/c5e318ba808d71b280d576ced1d0b3908d7e0e25/header.jpg?t=1796961226"
   },
   {
     "appId": 4442860,
@@ -108,7 +108,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Выживание",
     "description": "Защищайте деревню, развивайте ферму и переживайте атаки монстров.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/fbfa623e4e3fdd313bd8dd2044f081c1b235ac6f/header.jpg?t=1794000413"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/f31b0c88007231dfa44be23fdbc714dd4fd7936c/header.jpg?t=1796655925"
   },
   {
     "appId": 4126500,
@@ -135,7 +135,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Dig the garden down to 15 meters, smash stones, find ore and catch 7 kinds of worms. The full game has 24 layers, a mine with a mine cart, an old ship, quests and strange finds. Solo or with friends — CO-OP MULTIPLAYER. Free.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569890/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1796064250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569890/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1796417141"
   },
   {
     "appId": 5559950,
@@ -198,7 +198,7 @@ export const verifiedGames: Game[] = [
     "genre": "Экшен · Командный шутер",
     "description": "Командные сражения с героями вселенной Marvel.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header_alt_assets_11.jpg?t=1796112012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207"
   },
   {
     "appId": 1172470,
@@ -215,7 +215,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Awaken as an unstoppable warrior and battle alongside your friends in this story-driven free-to-play online action game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
     "coop": true
   },
   {
@@ -233,7 +233,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evolution of gameplay, features, and heroes, Dota 2 has taken on a life of its own.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
     "coop": true
   },
   {
@@ -251,7 +251,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1795528802",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
     "coop": true
   },
   {
@@ -261,7 +261,7 @@ export const verifiedGames: Game[] = [
     "genre": "Выживание · Открытый мир",
     "description": "Выживайте в странном постапокалиптическом мире.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1795070830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1796977272"
   },
   {
     "appId": 2141910,
@@ -288,7 +288,7 @@ export const verifiedGames: Game[] = [
     "genre": "Тактическая RPG",
     "description": "Соберите команду и отправляйтесь в мрачное приключение.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1793975559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596"
   },
   {
     "appId": 1449850,
@@ -306,7 +306,7 @@ export const verifiedGames: Game[] = [
     "genre": "Шутер · Разрушения",
     "description": "Командные сражения на аренах с разрушаемым окружением.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1794480042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659"
   },
   {
     "appId": 578080,
@@ -314,7 +314,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where every turn could be your last.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1792718193",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
     "coop": true
   },
   {
@@ -323,7 +323,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in thrilling naval battles and assemble an armada of over 800 ships from the first half of the 20th century — from stealthy destroyers to gigantic battleships. Change the look of your ship, choose upgrades to suit your play style, and go into battle with other players!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ff9ff26d35b84845cf97e2d1a8b6d3f7353811e0/header.jpg?t=1796222967",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ff9ff26d35b84845cf97e2d1a8b6d3f7353811e0/header.jpg?t=1796842849",
     "coop": true
   },
   {
@@ -333,7 +333,7 @@ export const verifiedGames: Game[] = [
     "genre": "Командный шутер",
     "description": "Командный геройский шутер с уникальными персонажами.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1796928729"
   },
   {
     "appId": 1284210,
@@ -360,7 +360,7 @@ export const verifiedGames: Game[] = [
     "genre": "Тактический шутер",
     "description": "Масштабные тактические операции и командные бои.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1796177710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/a74c1a427d87ea2bc4ae1988ae7ba2a29cc2bfe8/header_alt_assets_15.jpg?t=1796177710"
   },
   {
     "appId": 9900,
@@ -368,7 +368,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "In Star Trek Online, the Star Trek universe appears for the first time on a truly massive scale. Players take the captain's chair as they command their own starship and crew. Explore strange new worlds, seek out new life and new civilizations, and boldly go where no one has gone before.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9900/52958e0d6ccd1f2397074b1d866513b5c5f49e79/header.jpg?t=1790701552",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9900/52958e0d6ccd1f2397074b1d866513b5c5f49e79/header.jpg?t=1796254379",
     "coop": true
   },
   {
@@ -377,7 +377,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Aimlabs is the aim trainer of choice for over 50 Million players, from beginners to esports pros. Our unique aim analysis optimizes your gameplay, targets your weaknesses &amp; builds key skills for any FPS game! Time to warm up with our unlimited scenarios &amp; rank up in-game!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796087739",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117",
     "coop": true
   },
   {
@@ -395,7 +395,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation, Xbox, Nintendo Switch, iOS, Android &amp; Steam! Frequent updates. Over sixty Legends.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/f6dd1b0a6a2b6e161604b36788276b18d36909cf/header.jpg?t=1795011072",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_14.jpg?t=1796849878",
     "coop": true
   },
   {
@@ -3890,8 +3890,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Honkai Impact 3rd - Ultimate anime action made real! HD cel-shading, infinite combos, explosive feedback... Experience next-gen real-time action! An original tale told across media, immersive stage events, star-studded voice cast... Become part of the legend!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671200/header.jpg?t=1792642194"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671200/header.jpg?t=1792642194",
+    "coop": true
   },
   {
     "appId": 2783360,
@@ -40139,15 +40139,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388050/4f2b5055fe966e22b069c4c3acf04e993c95d532/header.jpg?t=1795200582"
   },
   {
-    "appId": 5133450,
-    "name": "Hakurokuゲームコレクション Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Hakuroku’s board games are now playable digitally! The demo version serves as a Friend Pass, allowing players to join multiplayer games when invited by someone who owns the full version. Please note that some parts of the screen are still in beta and may differ from the final version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5133450/4eaa57a1d2ac2cfecb1faa009fbb9874bdead413/header.jpg?t=1793490391"
-  },
-  {
     "appId": 5319920,
     "name": "Mobile Phone Seller Demo",
     "kind": "demo",
@@ -47200,8 +47191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight and train with powerful Jutsu to rise through the ranks of your village in a ninja open-world MMORPG. Join over a hundred thousand players worldwide. Play now for free!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674010/d96c3376e1f2559c6d78f518a7c9fb0dcc91fb5d/header.jpg?t=1792344756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674010/d96c3376e1f2559c6d78f518a7c9fb0dcc91fb5d/header.jpg?t=1792344756",
+    "coop": true
   },
   {
     "appId": 2364430,
@@ -80455,8 +80446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Assemble a team of 8 characters, choose your victory goals, and join the battlefield to access the Energy Rock's power. Far from traditional TCGs, Echo of Ayllu is a magnificent, original, and explosive card game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670240/header.jpg?t=1793930118"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670240/header.jpg?t=1793930118",
+    "coop": true
   },
   {
     "appId": 2517850,
@@ -80781,15 +80772,6 @@ export const verifiedGames: Game[] = [
     "description": "Canvas City is a turn-based tactics RPG where movement is core to the strategy. Grind rails, launch off ramps, and use every part of the map to your advantage as you outsmart rival crews and take back the city.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4603460/e66e8556f6619f880251a37db89090a4190e1396/header.jpg?t=1794961209"
-  },
-  {
-    "appId": 5134220,
-    "name": "The Last Spire 2 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Defend the Last Spire in this strategic spell-building incremental. Unlock powerful spells, evolve them, discover game-changing mutations, and exploit elemental weaknesses to survive endless waves of monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134220/c4ec9efd71d9330cba9cf8476a0504793255ef05/header.jpg?t=1787600810"
   },
   {
     "appId": 5055030,
@@ -103792,8 +103774,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You can prepare delicious and richly decorated donuts in your donut shop by purchasing the ingredients written in the recipe. During the game, you buy new furniture in your store and provide the best comfort to your customers. Don't forget to pay the bills! Jump in your car and enjoy the fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672280/header.jpg?t=1793669295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672280/header.jpg?t=1793669295",
+    "coop": false
   },
   {
     "appId": 2202510,
@@ -113161,8 +113143,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Torins Towers is a free-to-play, action - strategy game with fast matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673670/header.jpg?t=1701091176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673670/header.jpg?t=1701091176",
+    "coop": true
   },
   {
     "appId": 1881350,
@@ -114376,8 +114358,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team game for 4-10 people in which there is a killer and crewmate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671330/0cbe3dd18ecab878bb1fc6cb40e640562b7b14a1/header.jpg?t=1773082622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671330/0cbe3dd18ecab878bb1fc6cb40e640562b7b14a1/header.jpg?t=1773082622",
+    "coop": true
   },
   {
     "appId": 1846040,
@@ -115627,8 +115609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Roguelite TD: all towers &amp; enemies start the same, but you have 1 choice per wave affecting BOTH and stacking up for dramatic variance. Gradually salvage and make some choices permanent to build deeper strategies. Also a unique mazing challenge where wires and towers must be linked to a power source",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672920/header.jpg?t=1671576639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672920/header.jpg?t=1671576639",
+    "coop": false
   },
   {
     "appId": 1802460,
@@ -116698,8 +116680,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is an independent game of adventure, exploration and puzzle solving. The game tells that the little girl Lily came to the Dinosaur Island through a dream and found that she had become a loving mother dragon mother, embarking on an adventure to find her three babies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669930/header.jpg?t=1633664243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669930/header.jpg?t=1633664243",
+    "coop": false
   },
   {
     "appId": 1755920,
@@ -117701,15 +117683,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243660/cec2874d07e487862c793d65b8946950377f76b0/header.jpg?t=1792192531"
   },
   {
-    "appId": 5134540,
-    "name": "Gnomes Vs Knights Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Gnomes Vs Knights is a chaotic multiplayer heist game where gnomes steal treasure from a castle while knights hunt, capture, and jail them. Work together, get greedy, break friends out, and escape with as much loot as you can!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134540/cb3cd175fb986558698a5dfbb91ae722090364ec/header.jpg?t=1792420565"
-  },
-  {
     "appId": 5092600,
     "name": "TROUBLE SHOOTERS Demo",
     "kind": "demo",
@@ -118156,8 +118129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "最真实骰子系统，使用物理引擎通过扔出三个方向的力量，计算重力，弹性，摩擦力得到骰子结果。 丰富合理的卡片系统，合理使用卡片往往是逆转的关键。 游戏玩法丰富。支持混战模式，组队模式，世界地图，中国地图。自建房间支持2,3,4,6人，初始资金可自定义。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669870/header.jpg?t=1650024218"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669870/header.jpg?t=1650024218",
+    "coop": true
   },
   {
     "appId": 1682790,
@@ -118516,8 +118489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Destined to Die is a task managing game about depression, containing over 200+ pieces of physical and digital art. What's the point in life, if all paths lead to death. Choose your actions, and learn how to live. All paths lead to death, but how long can you live?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673740/header.jpg?t=1631729882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673740/header.jpg?t=1631729882",
+    "coop": false
   },
   {
     "appId": 1675430,
@@ -134852,6 +134825,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the free prologue of Liquor Store Simulator. Purchase goods, equipment, and manage your store. Who knows, maybe you’ll be the one to turn a small shop into a real alcohol empire.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471280/6f789e3296f79ade1bf9c814f868612d254b3b43/header.jpg?t=1784956727",
+    "coop": false
+  },
+  {
+    "appId": 4999000,
+    "name": "Gnomes Vs Knights",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Gnomes vs Knights is a chaotic multiplayer heist game. Sneaky gnomes complete tasks and steal treasure while powerful knights hunt them down, haul them to jail, and try to stop their escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999000/8c03af6965b049a5f273ff03ea2a65db5ab8e3ac/header.jpg?t=1795787512",
+    "coop": true
+  },
+  {
+    "appId": 5198180,
+    "name": "Life Death Exit Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A first-person adventure through a surreal environment that was built to punish people for entertainment. Outsmart traps, press buttons, evade spikes, and choose Life, Death or Exit.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198180/ffc8f57872aab9c69cb21ac686e6158eed6cecd8/header.jpg?t=1791392575",
+    "coop": false
+  },
+  {
+    "appId": 5304600,
+    "name": "Desecrated Deck Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304600/7cc7ae2590c2c6625ade9aa01a4542380deb6e75/header.jpg?t=1793404087",
     "coop": false
   }
 ];
