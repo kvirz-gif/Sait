@@ -66919,8 +66919,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;A MIRROR PUZZLE&quot; is a puzzle game. Players will play as a water droplet spirit, through the use of various magic mirrors to control the symmetrical growth of plants or the position of certain scene elements change, overcome numerous difficulties, and finally reach the destination",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655420/header.jpg?t=1726765539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655420/header.jpg?t=1726765539",
+    "coop": false
   },
   {
     "appId": 840420,
@@ -69558,15 +69558,6 @@ export const verifiedGames: Game[] = [
     "description": "The best-feeling match-3 game in the universe. Line up three gems and let them vanish with a twinkle. Fill the HEAT gauge and the ultimate combo time begins. Clear the LEVEL, pick an upgrade card, and grow permanently stronger for the long journey ahead.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220070/508c8a3f7477f31ae8b72d7fca2d7c51e8115471/header.jpg?t=1794263928"
-  },
-  {
-    "appId": 5122030,
-    "name": "Carnival Stand Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grill it. Load it. Hand it over. Carnival Stand Simulator drops you behind the counter of a midway hot dog stand where the line never really ends. Serve fast, sell out, and build the busiest pitch at the carnival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122030/0bf567271e2d20bc227cf5b1f634690474b7f01d/header.jpg?t=1795404554"
   },
   {
     "appId": 5167340,
@@ -75046,8 +75037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Imperius is an easy-to-learn, hard-to-master space RTS. Command devastating ships of the Imperius Navy and prove your loyalty by destroying everything in your path, no matter the cost.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653880/header.jpg?t=1746203219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653880/header.jpg?t=1746203219",
+    "coop": true
   },
   {
     "appId": 2118520,
@@ -77615,15 +77606,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106990/a071bd366bd1131e8f00cdfc6cb4b7aff59437a1/header.jpg?t=1795121008"
   },
   {
-    "appId": 5121700,
-    "name": "Build & Bail Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121700/e56cfa6a6203d0c30916e8c828695f2d0b3577c5/header.jpg?t=1787940446"
-  },
-  {
     "appId": 5077440,
     "name": "Hauntworks Demo",
     "kind": "demo",
@@ -77748,15 +77730,6 @@ export const verifiedGames: Game[] = [
     "description": "Roguelike deckbuilder where you run an Adventurers’ Guild. Combine heroes, weapons, and items into teams, fulfill quirky commissions, deal with difficult clients, and build the most powerful guild in the realm.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080200/8c1d76662f7a48e81b9fd13ba9ba05411fa458be/header.jpg?t=1792308041"
-  },
-  {
-    "appId": 5122380,
-    "name": "Nothing to See Here Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build and paint your own 3D objects as camouflage to hide in plain sight. Play the complete game experience with all features and full multiplayer for free through the demo!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122380/030a0490ecc72c5acecef34b9c6cec2cebd5701f/header.jpg?t=1787929064"
   },
   {
     "appId": 5132950,
@@ -78054,15 +78027,6 @@ export const verifiedGames: Game[] = [
     "description": "Marbled Memories is a psychological horror game based on true events.  Play as Derek, a young man severely mistreated and neglected by his mother.  This game contains a story, puzzles, dark humor, many objects to interact with, collectibles, along with a few startling moments.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127080/842bad7480d0cda61912265c9a5f30e5e6e355cb/header.jpg?t=1790606160"
-  },
-  {
-    "appId": 5122050,
-    "name": "Diabolic Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The game takes place in a dark pixelated fantasy world. Destroy hordes of monsters that have overrun this once-prosperous land. Throughout 10 levels, you'll encounter various enemies, each requiring a unique approach.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122050/e00fceb05a78ef48dbbdb3143ae31db39da144c9/header.jpg?t=1787764403"
   },
   {
     "appId": 5068090,
@@ -81483,15 +81447,6 @@ export const verifiedGames: Game[] = [
     "description": "3D multi-track rhythm action with space-time bending mechanics that reward your style as much as your precision. Hit notes and switch tracks to add instruments to the mix. Become a remix machine, enter the flow state and uniquely approach each song of a highly replayable, genre-defying soundtrack.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592220/b99465a5d4294c70e1c54e737659674c456321f8/header.jpg?t=1794400109"
-  },
-  {
-    "appId": 5121800,
-    "name": "Circulo Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience the geometric chaos of Circulo for free. Survive increasingly intense waves, collect resources, upgrade your character and experience persistent progression in this limited version of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052"
   },
   {
     "appId": 4919650,
@@ -108625,8 +108580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Farm Defense pits you against waves of increasingly difficult enemies in a Tower Defense environment. Mitigate the random elements to defend the farm. Conquer all 40 waves to live and fight another day.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654970/header.jpg?t=1661371784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654970/header.jpg?t=1661371784",
+    "coop": true
   },
   {
     "appId": 2090170,
@@ -112000,8 +111955,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Magi: Mind Game takes the essential elements of a fighting game and turns it into an easy to learn difficult to master turn based strategy game. Focus on manipulating and predicting to outsmart your opponent. No need to memorize combos and difficult controls.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653850/header.jpg?t=1651635738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653850/header.jpg?t=1651635738",
+    "coop": true
   },
   {
     "appId": 1923170,
@@ -115600,8 +115555,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Beautiful Multiplayer Jigsaw Puzzle game where you can design the room you play in!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653970/header.jpg?t=1785742544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1653970/header.jpg?t=1785742544",
+    "coop": true
   },
   {
     "appId": 1774390,
@@ -115744,8 +115699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Spin City&quot; is a simulator of an elite casino full of secrets, where you can fully plunge in the world of excitement and try your luck, enjoying the elegant neon design. Make risky bets, feel free to spin the roulette wheel and win in real time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654190/header.jpg?t=1782520910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654190/header.jpg?t=1782520910",
+    "coop": false
   },
   {
     "appId": 1664100,
@@ -118534,8 +118489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "这是一款3D仙侠国风MMOARPG游戏，来挑选天刀、画师、剑仙中的一个职业，扮演TA来顿悟绝世道法，自由搭配技能，体验仙侠的魅力！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654120/header.jpg?t=1629424847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654120/header.jpg?t=1629424847",
+    "coop": true
   },
   {
     "appId": 1667490,
@@ -118750,8 +118705,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Multiplayer Speedboat Battle Arena where you fight to be the last boat standing using a range on weapons on the map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655840/header.jpg?t=1625792466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655840/header.jpg?t=1625792466",
+    "coop": true
   },
   {
     "appId": 1667730,
@@ -118894,8 +118849,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the first events taking place in Rise of Humanity – a game that uniquely fuses turn-based strategy &amp; deck-building. Build decks for each hero, collect, upgrade &amp; merge powerful cards, and plan your strategy wisely to save humankind from the machines!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654440/header.jpg?t=1634920174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654440/header.jpg?t=1634920174",
+    "coop": false
   },
   {
     "appId": 1643040,
@@ -119092,8 +119047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Enter the Arena with your myths for turn-based fast-paced tactical PVP Fights!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1656860/header.jpg?t=1624262466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1656860/header.jpg?t=1624262466",
+    "coop": true
   },
   {
     "appId": 1592180,
@@ -131476,7 +131431,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "TRAUMATA Demo - just a Clicker, no more! Click, click &amp; click! ...and one more click! ...Or is it? The full game drops the casual facade and hits you with pure, unadulterated action on steroids!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1792428641",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1796709758",
     "coop": false
   },
   {
@@ -134852,6 +134807,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057520/71d311d99e78d355a616277158c351a32269cdff/header.jpg?t=1795094866",
+    "coop": false
+  },
+  {
+    "appId": 3408060,
+    "name": "Palm Cracker",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Delve into a gripping world of puzzles, true ciphers on an old PalmPilot system. Will you uncover the Crypt Killer’s confession and bring him to justice, or will he escape the law?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408060/header.jpg?t=1778570313",
+    "coop": false
+  },
+  {
+    "appId": 3425310,
+    "name": "Rocket Hit",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Explore every star system, orbit numerous stars, maneuver to various planets, and survive asteroids the longest aboard countless miniaturized rockets in Rocket Hit.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425310/header.jpg?t=1742652009",
+    "coop": false
+  },
+  {
+    "appId": 3236060,
+    "name": "Creepy Crawling",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Horror FPS where you'll be dealing with crawling monsters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3236060/9c2bc1e518159e8de4aa39ee9617275980ee05f0/header.jpg?t=1776127496",
+    "coop": false
+  },
+  {
+    "appId": 3542820,
+    "name": "Athena's Circus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dodge tomatoes, smack pipes, bounce around, and brave the highwire in this FREE compilation of my newgrounds games!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542820/header.jpg?t=1749269049",
+    "coop": false
+  },
+  {
+    "appId": 3569590,
+    "name": "Newton Coin Web3",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Newton Coin This is a clicker game. In the game, you need to click on the Coin. You'll get a random Newton - themed gold coin every three hours. With effort and luck, you can continuously expand your gold coin collection!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569590/b0bf22499844a59e65af3ba1d132e6e62bf43fe3/header.jpg?t=1777136564",
     "coop": false
   }
 ];
