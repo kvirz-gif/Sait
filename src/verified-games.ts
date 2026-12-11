@@ -35477,15 +35477,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374290/529b9aacc42b17cfda365dea826f79aee8fedda2/header.jpg?t=1795512949"
   },
   {
-    "appId": 5126500,
-    "name": "Benny's Backrooms Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A co-op horror where you and your friends (if applicable) explore a seemingly infinite expanse of eerie creature-infested liminal spaces, armed only with a glorified vacuum and specialized equipment to help you locate and extract a rare substance in the name of science.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126500/b9888defd35f0840cf90d26532d73e83213e5b11/header.jpg?t=1792983338"
-  },
-  {
     "appId": 5408460,
     "name": "Anatomy of a Dream Demo",
     "kind": "demo",
@@ -63008,15 +62999,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280570/6b54038c8deadc6ef86343bc051deaa8e7cd904b/header.jpg?t=1792192558"
   },
   {
-    "appId": 5127700,
-    "name": "WORKS: Motorsport Factory Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a racing factory from your garage. Scavenge, buy or design parts, repair cars and climb the ranks of motorsport. Tight finances and worn parts force tough choices: repair, upgrade or pay off debts to keep your team alive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127700/fbeae6072b2700f617fb48ca1b2d5e519af17433/header.jpg?t=1792691353"
-  },
-  {
     "appId": 5274830,
     "name": "Goblin Colony Demo",
     "kind": "demo",
@@ -68955,15 +68937,6 @@ export const verifiedGames: Game[] = [
     "description": "THE CURRENT DEMOThe Steam demo takes place in The Withered Garden, a small world divided into five distinct regions, each with its own landscape, vegetation, discoveries, and character.It is an early look at the heart of Yorick: Worlds in Bloom: recycle what has died, discover what was forgotten, and find joy in bringing life back to the...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204340/176f8282b07304197077a679a530f9d69efc5663/header.jpg?t=1790276542"
-  },
-  {
-    "appId": 5127410,
-    "name": "Deepvein Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Descend into a finite underground world, mine valuable ore, manage tool durability and backpack space, then climb back to the surface. Complete contracts, upgrade your gear, uncover crafting finds, map tunnels, and deploy field devices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127410/c61c03a223506aa374e343973506aa48e209996a/header.jpg?t=1789899912"
   },
   {
     "appId": 5034050,
@@ -80961,15 +80934,6 @@ export const verifiedGames: Game[] = [
     "description": "A unique turn-based game featuring Auspicious Cloud Cards. Wield the power of the Five Elements to unleash skills and vanquish foes. Unlock a vast roster of character skills, collect Cultivation Orbs, and devise your own one-of-a-kind tactics to conquer every opponent.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919690/79c512a15f823211fe4181af13a5dd4c26dccd9d/header.jpg?t=1791030482"
-  },
-  {
-    "appId": 5127210,
-    "name": "Turbo Era Boss Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Lead an existing team or create your own in this 1980s motorsport management demo. Play one complete race weekend from qualifying to the chequered flag. Turbo Era Boss is in Early Access, so the full game may include features not available in the demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127210/000653db0875582a827753580021b96c59b953f2/header.jpg?t=1792192463"
   },
   {
     "appId": 4981400,
@@ -108220,8 +108184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BATTLE STEED:GUNMA is a team battle TPS game implemented with giant robots. Join as a mercenary and win with your team in the battle that takes place in a competition between military companies from each countries to acquire new resources discovered on the space planets in the near future.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661020/header.jpg?t=1662450583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661020/header.jpg?t=1662450583",
+    "coop": true
   },
   {
     "appId": 1684010,
@@ -114997,8 +114961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Paper Enchantress - это романтическое приключение полное магии, судьбоносных решений и прекрасных принцев. Что откроется за таинственной дверью?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659950/header.jpg?t=1640086088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659950/header.jpg?t=1640086088",
+    "coop": false
   },
   {
     "appId": 1693430,
@@ -115942,8 +115906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Car Detailing Simulator, you get a chance to renew any car and restore its splendor at the request of demanding customers! A nice and well-groomed vehicle can be the pride of every human being! Clean, polish and marvel at your creations in this highly realistic game where every little detail counts!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661270/header.jpg?t=1743590317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661270/header.jpg?t=1743590317",
+    "coop": false
   },
   {
     "appId": 1480910,
@@ -116212,8 +116176,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Animal Shelter Prologue, your main target is to make your four-legged friends happy. Pet them, hand out treats, play with toys - and they will pay you back with great trust. Get to know the animals well enough to find them the best home! Don't wait any longer, open your animal shelter now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661260/header.jpg?t=1743590309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661260/header.jpg?t=1743590309",
+    "coop": false
   },
   {
     "appId": 1740730,
@@ -118237,8 +118201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Dash Dash Delivery, a simulation where you play as a delivery person in a nearby mall. Have fun delivering items, exploring, purchasing items, customizing your character, enjoying delicious mall food items, as well as the upbeat atmosphere. Can you find all the easter eggs?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661800/header.jpg?t=1627312593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661800/header.jpg?t=1627312593",
+    "coop": false
   },
   {
     "appId": 1682520,
@@ -118453,8 +118417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dap: Prologue is a short dive into the eerie world of Dap, the upcoming horror-action-adventure about protecting a pack of fragile creatures against the creeping corruption tainting the woods and its inhabitants. Lead, scavenge, and fight, in a race for survival against otherwordly horrors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661880/header.jpg?t=1627618046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661880/header.jpg?t=1627618046",
+    "coop": false
   },
   {
     "appId": 1656900,
@@ -118507,8 +118471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an interactive team play game. We could escape from the dragon. But unable to walk away from the suffering friends, we finally decided to return to the dungeon to save them all. Deep in the darkest shadows of the dungeon, we must put our powers together to rescue our friends…",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662220/header.jpg?t=1626335593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1662220/header.jpg?t=1626335593",
+    "coop": true
   },
   {
     "appId": 1658080,
@@ -118750,8 +118714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Wolf's Den is a suspenseful first person experience through a dark atmospheric mountain. Explore a mysterious train tunnel on your way to escape from a tragic accident that destroyed you and your partner's lab and uncover the truth behind the mysteries that surround you. Enter The Wolf's Den!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660430/header.jpg?t=1792971409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660430/header.jpg?t=1792971409",
+    "coop": false
   },
   {
     "appId": 1623930,
@@ -118795,8 +118759,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Party like it's 1985! You're the host of the wildest party of the century and have to plan and execute a succesful event. Get to know all the crazy characters and discover what they will do once the party started.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660500/header.jpg?t=1651525018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660500/header.jpg?t=1651525018",
+    "coop": false
   },
   {
     "appId": 1660910,
@@ -118804,8 +118768,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A top-down shooter with tanks that have various assorted abilities, with support for multiplayer and a level editor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660910/header.jpg?t=1735446581"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660910/header.jpg?t=1735446581",
+    "coop": true
   },
   {
     "appId": 1398410,
@@ -134852,6 +134816,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198940/4a28620fcdbfe619fbd79eb5a1f7654dd0ff9727/header.jpg?t=1791406256",
+    "coop": false
+  },
+  {
+    "appId": 3023230,
+    "name": "Nicu Ștefan Cristian's Mongol",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Mongol is a weird RPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023230/b375ab91eda99118420e7744f1c73e213e23adb1/header.jpg?t=1783097736",
+    "coop": false
+  },
+  {
+    "appId": 3523810,
+    "name": "Dark Jump: Endless Ascent",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this fast-paced platforming challenge, precision and skill are key. Master 10 unique characters, traverse dynamic worlds, and overcome relentless enemies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523810/header.jpg?t=1742881534",
+    "coop": false
+  },
+  {
+    "appId": 3145750,
+    "name": "Across Icaria",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A boy called Ica decide to visit sea.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3145750/header.jpg?t=1741798358",
+    "coop": false
+  },
+  {
+    "appId": 3539870,
+    "name": "I Got Hired To Guard The Button That Destroys The Earth",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An indie waiting game that is going to test your patience and focus. Become the most successful button guardian on Steam with Steam Leaderboard",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539870/header.jpg?t=1741790385",
     "coop": false
   }
 ];
