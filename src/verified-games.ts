@@ -4041,7 +4041,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Collect Marvel characters and upgrade your unstoppable squad in this epic Super Hero Puzzle RPG! Fight on the tactical Match-3 board where every move is crucial, and master head-to-head PvP tournaments alongside high-stakes events all year round!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234330/f756b12234c112de461cf740c034429821880df9/header.jpg?t=1791194991",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234330/e18d8dc9583dd5797efbc6bf3ac7712487c8b1dd/header_alt_assets_11.jpg?t=1796814999",
     "coop": true
   },
   {
@@ -4105,7 +4105,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "World of Tanks: HEAT is the first ever hero-driven tank action game. Choose your Agent, personalize your tank, and combine skill and strategy to dominate the battlefield.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/ebc855a218b28d4ff5ddebc2766f0ad2427f11c9/header_alt_assets_5.jpg?t=1796210573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/ebc855a218b28d4ff5ddebc2766f0ad2427f11c9/header_alt_assets_5.jpg?t=1796736502"
   },
   {
     "appId": 563560,
@@ -4184,7 +4184,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "FrontWars is a free-to-play multiplayer strategy game where hundreds of players battle for global domination! Build alliances, command armies, grow your economy, and unleash nuclear strikes to wipe your rivals off the map. No pay-to-win: only the strongest will rule the world.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4002270/34957e02ecd353aff49ada5493af32df645cc942/header.jpg?t=1792839379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4002270/34957e02ecd353aff49ada5493af32df645cc942/header.jpg?t=1796866282"
   },
   {
     "appId": 3809440,
@@ -4211,7 +4211,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Deceit 2 is an online social deduction horror game. Inspire fear as the Infected, investigate as the Innocent, or create mayhem as the Cursed. Trapped with friends and strangers: who can you trust to help you escape?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064870/84f4194079103d0274f490508dabaf6a969d8dc2/header.jpg?t=1795174139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064870/84f4194079103d0274f490508dabaf6a969d8dc2/header.jpg?t=1796900593"
   },
   {
     "appId": 1129190,
@@ -4299,7 +4299,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Outplay rivals in a fast PvP card game where both players move at once. Adapt your strategy and battle for three of 100+ rotating locations. Build decks with reimagined legends like Robin Hood and Mulan. Every competitive card is free. Rip packs for rare, limited-edition variants to trade on Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4429430/bf6af505939c39d6d4539c8fc6b0cdb061b1f623/header.jpg?t=1795770429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4429430/bf6af505939c39d6d4539c8fc6b0cdb061b1f623/header.jpg?t=1796598027"
   },
   {
     "appId": 3103840,
@@ -4333,7 +4333,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "One cucumber. One space bar. Every three hours of in-game activity earns you one cucumber item. Jump, collect and craft. Drop designs and recipes change regularly. Once a design leaves the drop pool, it never drops again. Free to play, with optional cosmetic shop items.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/bf4429234fa2896922416fa2b0c18860abd0eb7f/header.jpg?t=1796012179"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/bf4429234fa2896922416fa2b0c18860abd0eb7f/header.jpg?t=1796322152"
   },
   {
     "appId": 1478220,
@@ -4350,7 +4350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A mixture of incremental/idle and roleplaying game set in fantasy world filled with monsters and things to explore, where battling is constant, almost everything can be upgraded, and with wide array of various prestige mechanics to always keep things interesting and moving forward!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1690710/f25d5cfc3a50861d34e6add90ed077f6d12bfa2d/header_alt_assets_2.jpg?t=1789096772"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1690710/f25d5cfc3a50861d34e6add90ed077f6d12bfa2d/header_alt_assets_2.jpg?t=1789096772",
+    "coop": false
   },
   {
     "appId": 2989820,
@@ -4626,7 +4627,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Simulation",
     "description": "Join Dalia, the Nature Witch, on a heartwarming journey to restore her hometown. Tidy spaces, design magical rooms, solve gentle puzzles, and soothe magical creatures affected by mysterious corruption bringing warmth and peace back to the town. 🌸",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3641540/7c041b32357fab741ffdea10a591b6c8d106ab48/header.jpg?t=1781867372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3641540/7c041b32357fab741ffdea10a591b6c8d106ab48/header.jpg?t=1796727423"
   },
   {
     "appId": 3643590,
@@ -4634,7 +4635,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Grey blocks of flat, Militia and tanks on the streets, the desire for a better tomorrow and your drunk buddy on the bench. Martial Law: Our Spring Demo is a demo version of Martial Law: Our Spring and will be updated as the game develops.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3643590/7f2724d9c817a91ad5b196d29c8a775474e706ba/header.jpg?t=1792528487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3643590/7f2724d9c817a91ad5b196d29c8a775474e706ba/header.jpg?t=1796901660"
   },
   {
     "appId": 3647930,
@@ -4674,7 +4675,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Take on the roles of expendable volunteers sent to a forsaken facility on a remote Japanese island. Recover lost data, scavenge for resources, manage your inventory, and endure unspeakable cosmic horrors. In this top-down extraction survival horror, every expedition is a journey back from madness.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3626070/2bbaeb41f5044ca6dd7a5af75a0c0e10f96e4ae6/header.jpg?t=1788987044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3626070/2bbaeb41f5044ca6dd7a5af75a0c0e10f96e4ae6/header.jpg?t=1796990945"
   },
   {
     "appId": 3628930,
@@ -68264,15 +68265,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4442650/487d68c72f20a36fedcb4167ed1907d25a133e83/header.jpg?t=1789490888"
   },
   {
-    "appId": 5146950,
-    "name": "히루가오(ひるがお) Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "demo. A mystery psychological thriller visual novel set in 2000. Follow a serial murder case through many eyes, including the woman, the man, and the detective. With live-action backgrounds and silhouetted characters, every choice branches the story, and one wrong move means game over.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146950/dea58c7082861c37f2e42773cfac74dd614ed07a/header.jpg?t=1790529958"
-  },
-  {
     "appId": 5239390,
     "name": "Rope Ninja Demo",
     "kind": "demo",
@@ -76787,15 +76779,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241890/963500ee2901c439eb0d350e6e656a82e900f62a/header.jpg?t=1788251440"
   },
   {
-    "appId": 5147650,
-    "name": "Gravefire Tavern Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Gravefire Tavern is a dark-fantasy roguelite backpack auto-battler. Recruit adventurers, arrange formations, and create builds through item shape, placement, and adjacency. Brave shifting expeditions where every victory, wound, death, and legacy shapes your tavern and the party that follows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147650/26395ce575ed8db19a0e92e78c527078c767dd40/header.jpg?t=1792326447"
-  },
-  {
     "appId": 4980880,
     "name": " Avian Deity Demo",
     "kind": "demo",
@@ -77100,15 +77083,6 @@ export const verifiedGames: Game[] = [
     "description": "Your burger was stolen. Now everyone pays. Dash through fast-paced retro-inspired levels, chain kills to survive, unlock new weapons and upgrades, battle dangerous mafia enemies, and fight your way to the final boss in this adrenaline-fueled FPS.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085860/fb3009555157727843dc36f552124e699fac9886/header.jpg?t=1792253538"
-  },
-  {
-    "appId": 5147470,
-    "name": "Over The Gnome! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Become a giant gnome-crushing boulder. Chase the treasure gnomes, brave the desert sand vortexes, grow and improve until you crush them all. Prestige, and unlock permanent talents to become unstoppable.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147470/379f8a083de57855fc99a8ec87e484f772a4100d/header.jpg?t=1795884324"
   },
   {
     "appId": 5120060,
@@ -113152,8 +113126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "UC SIM is a free software that runs on Windows. This game is for those who want to move Unity-chan, those who want Unity-chan to dance, those who want to make videos of Unity-chan, those who want to make 360 ° VR videos of Unity-chan, etc.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693420/header.jpg?t=1646017847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693420/header.jpg?t=1646017847",
+    "coop": false
   },
   {
     "appId": 1900650,
@@ -113485,8 +113459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Eight peculiar students, a pair of highly-trained assassins, extraterrestrials plotting a full-scale invasion of Earth, a secret society on the verge of toppling the US presidency and a Doomsday cult gearing to wipe California off the map.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689730/header.jpg?t=1665581143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689730/header.jpg?t=1665581143",
+    "coop": false
   },
   {
     "appId": 1237890,
@@ -114727,8 +114701,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dungeon Overseer is a colony simulator with a focus on base building and resource management. Become the Overseer by building a unique dungeon layout, constructing your lair, upgrading and expanding, questing, crafting, researching, recruiting, defending your base, and raiding.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693430/header.jpg?t=1640192930"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693430/header.jpg?t=1640192930",
+    "coop": false
   },
   {
     "appId": 1821800,
@@ -116590,8 +116564,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Doppel, the adorable shapeshifting blob, and battle your way through the Monster Wilds to become the ultimate Monster! Fight all kinds of unique enemies and explore a number of strikingly designed levels. DISCLAIMER: THIS IS A STUDENT GAME.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1691510/header.jpg?t=1633628319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1691510/header.jpg?t=1633628319",
+    "coop": false
   },
   {
     "appId": 1757430,
@@ -116716,8 +116690,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An edutainment jRPG experience, spanning from ancient Greece to the 12th century European Renaissance, brimming with historically-accurate characters and events, experienced through two realms: of spirits, thoughts and emotions, and the material world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689280/header.jpg?t=1727432184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689280/header.jpg?t=1727432184",
+    "coop": false
   },
   {
     "appId": 1628010,
@@ -116761,8 +116735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A short game and tech demo created with Unreal Engine 5. The player is a small firefly that collects orbs of light scattered around the market. Experience a meticulously rendered world from a micro view point!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1691400/header.jpg?t=1765790193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1691400/header.jpg?t=1765790193",
+    "coop": false
   },
   {
     "appId": 1727090,
@@ -117283,8 +117257,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "13: Origin is a web of clues that you must follow and not miss, as in most room escape/puzzle games. As you untie each knotted loop, you will realize how long and endless the thread you hold on to the end is.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689680/header.jpg?t=1683321422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689680/header.jpg?t=1683321422",
+    "coop": false
   },
   {
     "appId": 1717050,
@@ -117814,8 +117788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A military styled action tower-defense game filled with nukes, missiles and tanks. Improve your building, canons and tanks. Purchase stronger ammunition and survive the next wave. Highly replayable, tough and addictive. The fun never ends",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688460/header.jpg?t=1627661597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1688460/header.jpg?t=1627661597",
+    "coop": false
   },
   {
     "appId": 1492610,
@@ -118003,8 +117977,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Create a custom character, and be whoever you want to be! Enjoy traversing strange worlds, and mastering action command combat as you fight strange and odd and weird enemies and bosses! Remember, this is your adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689550/header.jpg?t=1728172777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689550/header.jpg?t=1728172777",
+    "coop": false
   },
   {
     "appId": 1627520,
@@ -134852,6 +134826,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A hands-on educational experience that guides you through the process of printing on a 19th-century printing press.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485400/header.jpg?t=1739963180",
+    "coop": false
+  },
+  {
+    "appId": 5303870,
+    "name": "Mai Pillow Smash Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Mai can't sleep. Her thoughts pile up as fragments on the board. Match them, chain combos and clear the board before it fills up. Play with mouse, touch or pen.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303870/200d7346ed2b839e070215e75a03d06118894cf9/header.jpg?t=1791452847",
+    "coop": false
+  },
+  {
+    "appId": 4922450,
+    "name": "Impurity Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922450/36cfb30e5caa591bb33997003aa8a32345af59e9/header.jpg?t=1791375002",
+    "coop": false
+  },
+  {
+    "appId": 5253300,
+    "name": "DIGITRE:SUM 10/20 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253300/4bb7b37a32343d41f53abd846cb2c8fb060589a7/header.jpg?t=1792759737",
     "coop": false
   }
 ];
