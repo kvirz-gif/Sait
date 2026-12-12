@@ -10484,7 +10484,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Free demo. Mojo invites his ex and an old friend to hear his new EP. Their kindness is real... until the room starts rewriting every sign of rejection. A short psychological horror visual novel about love, reassurance, and the cost of demanding certainty.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428350/6b8b98da3288f3488607f8bca0e2a77ed06a1d96/header.jpg?t=1796291014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428350/6b8b98da3288f3488607f8bca0e2a77ed06a1d96/header.jpg?t=1796712475"
   },
   {
     "appId": 4084350,
@@ -10807,7 +10807,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Learn Japanese through a cozy study-abroad simulation. Attend guided classes, practice with interactive activities, and complete homework to earn money. Explore Shibuya, recharge at cafés and ramen shops, and build a daily routine around learning something new.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492750/351476dcc3151703c4769912aa82a8dfdbdc6b04/header.jpg?t=1795203946",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492750/351476dcc3151703c4769912aa82a8dfdbdc6b04/header.jpg?t=1796655423",
     "coop": true
   },
   {
@@ -10961,7 +10961,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Humanity has fallen under alien control. Every mind but yours is under their influence. Alone and immune, you must gather resources, build robots, and fortify your base against ever-larger nighttime assaults. Grow strong enough to strike back at the purple fortress looming over Neo Roma.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901850/ec19c90ea04af18bc4ed132bd6d170bb61fa70db/header.jpg?t=1794864107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901850/ec19c90ea04af18bc4ed132bd6d170bb61fa70db/header.jpg?t=1797029411"
   },
   {
     "appId": 5075110,
@@ -11051,7 +11051,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the first three tables of the summer free: the toy town on the playroom rug, the train set in the attic and the kitchen table. Learn every order in BOOT CAMP, then set out your green plastic army against your big brother's tan one - and watch the houses come down.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518550/9e935243bdd88da0798d01f51b3274deca72ca89/header.jpg?t=1794165412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518550/9e935243bdd88da0798d01f51b3274deca72ca89/header.jpg?t=1796563245"
   },
   {
     "appId": 5490490,
@@ -30717,15 +30717,6 @@ export const verifiedGames: Game[] = [
     "description": "Play the opening of PALE WHISPERS. Wake at the edge of the Veil as a ghost with forty days left, fight the Shades in the dark Wastes, find your first Soul Shards, and reach the town where lost souls wait. Your choices begin here.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361110/070eaee8174fbbfbe809b847bbc7dccbab177cfd/header.jpg?t=1792224636"
-  },
-  {
-    "appId": 5162650,
-    "name": "LifeStock Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "You are a god. Mortal lives are stocks. A godlike life-trading strategy game. Draft mortal lives, trade their futures, manipulate fate and wage war against rival gods in a living medieval village.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162650/3051579860de0f4d1ca86172ac70b00b3e7abc7a/header.jpg?t=1792599718"
   },
   {
     "appId": 5087010,
@@ -63659,15 +63650,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208570/3058df7f7ed899655377a99b12b0dd7e532fadd6/header.jpg?t=1795466564"
   },
   {
-    "appId": 5162810,
-    "name": "Worm Capitalist Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Worm Capitalist is an incremental game about raising hungry worms, watching them devour everything pixel by pixel, and turning their poop into profit. Feed them, expand your colony, unlock upgrades, boost production, automate the process, and keep growing until the whole world is on the menu.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162810/f2a4bdf94463cd3b8f2e40384113c3dc7140edce/header.jpg?t=1796054297"
-  },
-  {
     "appId": 5157480,
     "name": "Word Link Demo",
     "kind": "demo",
@@ -71955,15 +71937,6 @@ export const verifiedGames: Game[] = [
     "description": "Battle robots to escape the alien mother ship. Every level is randomly generated. You can only carry a few weapons, so choose them wisely. Use combinations of weapons to defeat the boss robots. Good luck, don't die!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182670/eede8dae27447327e68921a1f1c00da319c0ea98/header.jpg?t=1793907217"
-  },
-  {
-    "appId": 5162500,
-    "name": "Meridian Strike Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Command a mercenary mech company in a turn-based tactical RPG. Plan every move on a hex battlefield, manage heat and localized damage, develop your pilots, repair battered machines, and experience the opening operation of Meridian Strike.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162500/c102263d19eaf7ae2fdad228dc0937776026b17a/header.jpg?t=1792650597"
   },
   {
     "appId": 5097650,
@@ -91744,8 +91717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astro Battlers TD is Lane Defense game where you can build your gameplay by using Skill Cards. Movable kid, trap upgrades, endless mode, meta progression, ultimate abilities and more! Hop in and let's save the planet!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1728980/header.jpg?t=1692735205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1728980/header.jpg?t=1692735205",
+    "coop": false
   },
   {
     "appId": 2230990,
@@ -91816,8 +91789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Ghoul League&quot; is a doomsday treasure brush shooting game. Any corpse ghost seen in the game can be caught against humans. &quot;Two person game is the future&quot;. The game also supports multi person mode. You can break through customs and brush suits with your partners!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727020/header.jpg?t=1690283808"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727020/header.jpg?t=1690283808",
+    "coop": true
   },
   {
     "appId": 2419180,
@@ -102247,8 +102220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the battle to save earth from aliens and robots. Choose to play on the side of humans or aliens in battle. 1. Play alongside up to 50 online players 2. Choose various levels 3. Play in various modes such a s capture the king, rush, team deathmatch, conquest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727550/header.jpg?t=1673553615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727550/header.jpg?t=1673553615",
+    "coop": true
   },
   {
     "appId": 2255300,
@@ -104047,8 +104020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A new survival Third Person Shooter, exploration game about landing on a planet to get resources for a surviving human colony but when trying to leave the planet an unexpected energy source starts to attack you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729290/header.jpg?t=1688494457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729290/header.jpg?t=1688494457",
+    "coop": false
   },
   {
     "appId": 2178170,
@@ -112813,8 +112786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PaintballX is an online mutliplayer FPS paintball game! Battle your friends in a casual paintball FPS!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729420/header.jpg?t=1679529977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729420/header.jpg?t=1679529977",
+    "coop": true
   },
   {
     "appId": 1840150,
@@ -115180,8 +115153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EOS 27 is a 2D, strategic action-platformer in which you overtake your enemies through both careful planning and tight fighting. Carefully design an arena tailored to your enemy, then put it to the test in an epic, fast-paced fight for the sake of humankind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729260/header.jpg?t=1637818713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729260/header.jpg?t=1637818713",
+    "coop": false
   },
   {
     "appId": 1564520,
@@ -116530,8 +116503,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "RX Racing 2021 Pro is an arcade rallycross game where you can drive the drivers of the year 2021 in different categories. The goal is very simple, you take a driver and try to win the race. But be careful because depending on the driver you take, it will be more difficult to win the race.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727090/header.jpg?t=1660924040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727090/header.jpg?t=1660924040",
+    "coop": false
   },
   {
     "appId": 1714760,
@@ -116611,8 +116584,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "With the iB Cricket Companion app, everyone can watch iB Cricket live matches and those playing iB Cricket in standalone Quest2/Quest headsets can access local PvP right from their desktop. Bowl to your friends and compete with them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727040/header.jpg?t=1722009876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727040/header.jpg?t=1722009876",
+    "coop": true
   },
   {
     "appId": 1251090,
@@ -116926,8 +116899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Confused, you wake up sucked into an empty classroom. You have to try to escape from school by solving puzzles and discovering secrets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729790/header.jpg?t=1651141362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729790/header.jpg?t=1651141362",
+    "coop": true
   },
   {
     "appId": 1635770,
@@ -116953,8 +116926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Plan and build a deck of cards to represent your government, then use the structure you created to mobilize the military and unite warring star systems under the guiding light of your political ideology.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1728640/header.jpg?t=1630926891"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1728640/header.jpg?t=1630926891",
+    "coop": false
   },
   {
     "appId": 1384000,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335430/26bb8d80d8ae9215aff09a154e63ee84c23a435b/header.jpg?t=1791311589",
+    "coop": false
+  },
+  {
+    "appId": 3145350,
+    "name": "Cats and Seek: Toge Land",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "👋 Hi folks! In this fifth series, we will explore Toge Land and greet the cats there 😃 😻 Let's play hide and seek with the cats in Toge Land! ❤️     Can you find them all? ❤️",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3145350/header.jpg?t=1796478185",
+    "coop": false
+  },
+  {
+    "appId": 2992650,
+    "name": "Hyperchannel",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This is a free shooting game. The game has very simple operations and beautiful graphics. Great for killing time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992650/header.jpg?t=1737101274",
+    "coop": false
+  },
+  {
+    "appId": 3356800,
+    "name": "Wonderland",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Wonderland is a top-down turn-based strategy game that requires real-time action, where you'll play as a little girl to learn her inner story and discover the secrets of Wonderland.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3356800/header.jpg?t=1737079245",
     "coop": false
   }
 ];
