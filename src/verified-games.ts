@@ -12626,7 +12626,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Heroes go on adventures. You make sure they have swords, potions, and supplies. Command workers RTS-style to gather, haul, and process resources. Upgrade from hand-carrying to carts, and grow a production and trade network that keeps the adventurers' guild running.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080040/b510c679c341cc2f47b90329edf30dbdabfbfdde/header.jpg?t=1796322855"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080040/b510c679c341cc2f47b90329edf30dbdabfbfdde/header.jpg?t=1796408604"
   },
   {
     "appId": 5520130,
@@ -12761,7 +12761,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of Immune Commander. You are a dendritic cell: rally neutrophils, charge into bacteria, carry antigen to the lymph node and craft antibodies. Play the tutorial and one full life run of this roguelike blend of RTS and tower defense built on real immunology.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486680/ff3c9ef7942f8948a7918d0603bd71c21545b7a7/header.jpg?t=1795661784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486680/acdd7d1ab51ba402b50addbd1312d0bcd10425cc/header.jpg?t=1796742839"
   },
   {
     "appId": 5291320,
@@ -12842,7 +12842,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "The free demo of a cozy first person organizing game, with the whole 1920s print shop open. Thieves turned over every case: explore both floors, read the lead to tell one typeface from another, put up to 1,000 sorts back where they live, then set and print posters by hand on the press.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425150/5707a1fb62846c0e367c15fa4257d8354e4cfc56/header.jpg?t=1793639767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425150/5707a1fb62846c0e367c15fa4257d8354e4cfc56/header.jpg?t=1796387338"
   },
   {
     "appId": 5504660,
@@ -12922,7 +12922,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593530/da1c4e3eb452298b6bdba12ff9c668b3c3f27977/header.jpg?t=1796011329",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593530/a3239ff0a4d939c6299f726ea5af140ec6f10a74/header.jpg?t=1796471799",
     "coop": true
   },
   {
@@ -12959,7 +12959,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A document inspection sim in a fantasy republic gripped by reform. Check papers from humans, elves, orcs, trolls, and beastfolk against rules that change every day. Follow the law, or your conscience? Every issuance has a cost.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/6b8b4bfcd33ce7c38c5494bc00a40fd65dbf9083/header.jpg?t=1795506371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/c46faecdc8aa4c84a7f2d60ad0ff8eb8cbb4988e/header.jpg?t=1797052593"
   },
   {
     "appId": 5184470,
@@ -12986,7 +12986,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Grimlane is a tower defense game with cards. Build and upgrade towers, fight waves of monsters, and develop your economy. Use cards from your deck to construct buildings, activate abilities, and strengthen your defense.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496350/ede6cef652e6e7463ae53c464249253ebaab6c9b/header.jpg?t=1794322367"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496350/ede6cef652e6e7463ae53c464249253ebaab6c9b/header.jpg?t=1797006153"
   },
   {
     "appId": 5423990,
@@ -13004,7 +13004,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Raise the dead and write the rules they fight by. In MORTISCRIPT, a gothic auto battler, you program your undead army with simple logic blocks, watch every instruction play out, find out why the plan broke, and fix it, until the kingdom that betrayed you falls.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429640/04cf14655b9e738881514a252fee756895c8f80c/header.jpg?t=1794679304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429640/04cf14655b9e738881514a252fee756895c8f80c/header.jpg?t=1796469990"
   },
   {
     "appId": 5154960,
@@ -13022,7 +13022,7 @@ export const verifiedGames: Game[] = [
     "genre": "Education",
     "description": "Free demo of FPS Performance Lab. Take an aim test in the 3D arena, see your score and the one habit that costs you the most hits, play one round of each exercise and record up to 5 CS2 matches. Not an FPS booster.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492700/7adab6de3fe0141a4457b5cf71c83583b2a2f48e/header.jpg?t=1796280653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492700/aaaf3ac2f563fecbae65eaaa2c3899e064de7c6b/header.jpg?t=1796769386"
   },
   {
     "appId": 5483270,
@@ -13094,7 +13094,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In this Seoul noir mystery, a fox-spirit investigator starts her D-10 countdown to becoming human as the prime suspect in a murder. Play the free first episode as Baek Yeoul. Compare testimony with evidence, choose whom to trust, and keep your hunger in check.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453080/3c55ef9b36933ae514284854c0e206fdfc4b9aad/header.jpg?t=1796307339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453080/3c55ef9b36933ae514284854c0e206fdfc4b9aad/header.jpg?t=1796488617"
   },
   {
     "appId": 5483510,
@@ -13103,7 +13103,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "SqueeGee is a cozy window cleaning game where you ride a gondola up towering skyscrapers and make every pane sparkle. Spray, squeegee and scrape away the grime, upgrade your gear, unlock abilities and robot helpers, and spot sightings from the top in a no pressure, no rush world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483510/7cc0025c4c6b0ed1f44b7e4d9c1d6d1f3fc18029/header.jpg?t=1793697381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483510/2e84d91fe3814d4c2b66f7a0d324488a33986951/header.jpg?t=1796809500"
   },
   {
     "appId": 5485260,
@@ -49943,15 +49943,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4320500/28000e99f347d1d4eb24ec759fd46b2f89ec8e4b/header.jpg?t=1792443527"
   },
   {
-    "appId": 5168190,
-    "name": "Ballzy: PvP Block Puzzle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build routes, solve the first 10 Puzzle levels, and read your rival in hidden-block battles. Play 5 Classic games and 3 Battle matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168190/a5ae85d625fe318958352b538f7b3cda7acf4987/header.jpg?t=1791242585"
-  },
-  {
     "appId": 5331920,
     "name": "Climb It Up Demo",
     "kind": "demo",
@@ -50454,15 +50445,6 @@ export const verifiedGames: Game[] = [
     "description": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4336940/ab63d2f1c84cbdfa4b3cf330e1c0ee075e8b2b32/header.jpg?t=1795530769"
-  },
-  {
-    "appId": 5169490,
-    "name": "Form Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Experience the opening chapter of FORM. Explore the RÆLOS desktop, feed and observe your digital entity, earn resources through quests and minigames, and witness its first three growth phases from SEED to PULSE.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169490/5dfff98b62e0472311edc19c771fe28413ee10eb/header.jpg?t=1791191059"
   },
   {
     "appId": 5290170,
@@ -98773,8 +98755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Damn Ropes is this one hard game nobody wants to play because it's too difficult a challenge but you play it anyway. Use your rope to swing from platform to platform. Perform impressive maneuvers, beat diverse challenges and speedrun your way through each level. Or just finish the levels at least.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739800/header.jpg?t=1762956466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739800/header.jpg?t=1762956466",
+    "coop": false
   },
   {
     "appId": 2331780,
@@ -106846,8 +106828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tengin Music Engine is a psychedelic rhythm shooter that uses AI to adapt to any song. Designed to induce a trance-like state and get you totally in the zone, this free FPS is perfect for training your aim, exploring new music, or simply vibing out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740630/header.jpg?t=1702956019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740630/header.jpg?t=1702956019",
+    "coop": false
   },
   {
     "appId": 1222210,
@@ -112219,8 +112201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Help Chessie Chicken cross the Chessboards in this fun and unique learning tool for the popular game of Chess. Improve your Chessboard awareness by avoiding squares that can be attacked by a piece on the board.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739420/header.jpg?t=1778503834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739420/header.jpg?t=1778503834",
+    "coop": false
   },
   {
     "appId": 1893050,
@@ -114271,8 +114253,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A casual healing rpg that takes players on a journey around the house from the perspective of a young girl, what does she do when she's home alone? What strange things will you come across in the process, and while exploring, perhaps... What other strange secrets might you discover?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740100/5b39c9ff3251328377b11b766a456ca37368eb27/header.jpg?t=1787751769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740100/5b39c9ff3251328377b11b766a456ca37368eb27/header.jpg?t=1787751769",
+    "coop": false
   },
   {
     "appId": 1427760,
@@ -115639,8 +115621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is your last day as a worker for a pet feeding service, and depending on how the day goes, your life. Prepare the final meal for a client's odd pet that lives in an abandoned pool all while trying to make it out safely and avoid mistakes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740730/header.jpg?t=1775158128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740730/header.jpg?t=1775158128",
+    "coop": false
   },
   {
     "appId": 1637140,
@@ -115702,8 +115684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Eldyn is a dark, medieval hack and slash MMO where you conquer territory from other players to gain Valor, unlocking new abilities and powers along the way. Team up with friends for a massively coop experience or fight it out against other players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740540/header.jpg?t=1635787647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740540/header.jpg?t=1635787647",
+    "coop": true
   },
   {
     "appId": 1582210,
@@ -116377,8 +116359,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A classic game of checkers to play with your friends. Turn-based and themed after an alien invasion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740120/header.jpg?t=1633072332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740120/header.jpg?t=1633072332",
+    "coop": true
   },
   {
     "appId": 1740320,
@@ -116386,8 +116368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A top-down point and click dungeon-slaughterhouse where you slay goblins, break stuff and collect gold for score. explore a lived-in dungeon with heavy metal to keep you playing for anywhere between fifteen minutes to an hour at a time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740320/header.jpg?t=1656705619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740320/header.jpg?t=1656705619",
+    "coop": true
   },
   {
     "appId": 1750410,
@@ -116647,8 +116629,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combines FPS &amp; TPS. It puts players against some of them. And the winning team gets points and coins. There are 3 game modes. There are many weapons to pick up.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740140/header.jpg?t=1661935032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1740140/header.jpg?t=1661935032",
+    "coop": true
   },
   {
     "appId": 1368480,
@@ -116683,8 +116665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "War Wind is a real-time strategy game that allows you to view an epic battle through the eyes of four unique races, each with its own strengths and weaknesses. The game features 28 ready-to-play scenarios and a story of such compelling depth you won't believe it's just a game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1741140/header.jpg?t=1728494111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1741140/header.jpg?t=1728494111",
+    "coop": false
   },
   {
     "appId": 1723740,
@@ -134856,5 +134838,23 @@ export const verifiedGames: Game[] = [
     "description": "Starcade FACTIONS is a turn-based strategy game that puts you in command of epic, fast-paced ship battles, perfect for quick bursts of action.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389480/3e045ea5787f8b3c2c7092357ed950d13b2d35cb/header.jpg?t=1788997100",
     "coop": true
+  },
+  {
+    "appId": 5134120,
+    "name": "Caveman vs Everything Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134120/73539046a0603a49b44392bfa3ae08eb48d93189/header.jpg?t=1791281849",
+    "coop": false
+  },
+  {
+    "appId": 5346550,
+    "name": "Remnants of the forsaken Past : Submerged Fantasy Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346550/57493f5a636b98d5c9b033c316b50e4ac6c4653f/header.jpg?t=1792749121",
+    "coop": false
   }
 ];
