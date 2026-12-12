@@ -18431,7 +18431,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Online voxel sandbox where you can build anything imaginable. Forget simple cubes – sculpt slopes, curves, and structures of any size with many realistic materials. Your imagination is the only limit!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707120/7cee767f9577db45bf2991faebd86d0707f7b1e6/header.jpg?t=1795872047"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707120/7cee767f9577db45bf2991faebd86d0707f7b1e6/header.jpg?t=1797063635"
   },
   {
     "appId": 3263400,
@@ -18539,7 +18539,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy pixel pasture &amp; typing deskpet living at the edge of your screen! Pixel academic chicks sync with your real keystrokes &amp; mouse, ignite combo fire VFX, act out hilarious shift-handover skits, bonk a wooden fish, collect 40 relics &amp; hatch 40 eggs—100% local privacy, Steam-free autostart.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145110/27bff2905b31fb1ba65c51eb969e98a1c4949035/header.jpg?t=1796401586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145110/27bff2905b31fb1ba65c51eb969e98a1c4949035/header.jpg?t=1797054762"
   },
   {
     "appId": 4706510,
@@ -18692,7 +18692,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore unique &amp; immersive booths from your favorite games. Watch exclusive trailers, compete in mini-games, and connect with players, creators &amp; developers from around the world. All inside a living, free multiplayer experience.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356840/bd5749a25a866efe2652aac705f3fd8d057a4a0a/header.jpg?t=1794487826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356840/bd5749a25a866efe2652aac705f3fd8d057a4a0a/header.jpg?t=1796662208"
   },
   {
     "appId": 4701700,
@@ -18818,7 +18818,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Command a moving frontline in this real-time strategy wargame. Build your economy, cut supply lines, and fight across land and sea. Lead a persistent campaign army, tackle historical missions, battle online, and choose from distinct battlefield art packs.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043620/0e468a8543ad8f4710d7d54cc2834a29858cb944/header.jpg?t=1795333241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043620/0e468a8543ad8f4710d7d54cc2834a29858cb944/header.jpg?t=1796547477"
   },
   {
     "appId": 5010870,
@@ -18827,7 +18827,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A dark fantasy idle RPG where every skill matters. Mine, fish, chop, forge, and fight your way from a grim frontier village to a tear in reality itself, even when you're not playing.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010870/a86da6375bcc1de983c40bf1097e295ffa996e6f/header.jpg?t=1795366079"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010870/a86da6375bcc1de983c40bf1097e295ffa996e6f/header.jpg?t=1796514498"
   },
   {
     "appId": 5248030,
@@ -18836,7 +18836,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A multiplayer idle RPG. Queue gathering, crafting, and combat — your character keeps going on the server. Standard and Hardcore are separate paths; five classes fight on autopilot.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248030/6914630a75a3f7d6f83c3079fe4071a74ceb2171/header.jpg?t=1796414247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248030/6914630a75a3f7d6f83c3079fe4071a74ceb2171/header.jpg?t=1796735232"
   },
   {
     "appId": 5111020,
@@ -18845,7 +18845,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The world beyond the gate is rolled fresh for every soul — ring after ring of wilds, delves, and buried gold, each one deadlier than the last. Take a contract, read the map, bring a shovel. Bring friends: everyone gets their own loot, and nobody fights over a chest.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111020/d720dae7125bf21c86095dd17be54f6418e5c7e1/header.jpg?t=1795891165"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111020/d720dae7125bf21c86095dd17be54f6418e5c7e1/header.jpg?t=1797099926"
   },
   {
     "appId": 5631060,
@@ -19025,7 +19025,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The world's first turn-based battle royale. Attack, defend or gamble at the Well – then team up, lie and scheme to be the last one standing. Trade in the Market, fight Hades, and play cross-platform with your friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913070/1a2355527c579992f22fd88b3fd7ea469f8ec8fd/header.jpg?t=1795209235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913070/f66153c02ed19115e107cdb3bc35f1f87cc016d9/header.jpg?t=1796915729"
   },
   {
     "appId": 5579890,
@@ -19043,7 +19043,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "How well do you really know your friends? Answer questions about each other, then survive 30+ chaotic co-op challenges. An online party game for 1–8 players that will make or break friendships.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561740/441d57b2e80d7c090eecb889719efb993c0f2ffe/header.jpg?t=1795197625"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561740/441d57b2e80d7c090eecb889719efb993c0f2ffe/header.jpg?t=1796501657"
   },
   {
     "appId": 5481190,
@@ -31266,15 +31266,6 @@ export const verifiedGames: Game[] = [
     "description": "Forge your legacy as both merchant and hero. Explore Zoldar, battle monsters for rare materials, and craft epic gear. Team up with friends to build a thriving shop in the village markets or arm yourselves to conquer the dangerous depths of the wild.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665220/783c479014c6e39fce3145ca55d5508b8d1469cf/header.jpg?t=1794892332"
-  },
-  {
-    "appId": 5184230,
-    "name": "Empty House Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Online co-op survival horror for up to 4 players. Mimic zombies and walk boldly through the horde. Search abandoned houses for vaccines and bring them back to the base. Stay alert: different zombies threaten your journey. Gear up, work together, and meet your quota.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184230/7c5bcd5b9e1477012391dcece7961631f980f6ad/header.jpg?t=1793740049"
   },
   {
     "appId": 4565950,
@@ -56806,8 +56797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump around platforms, swim underwater, fight and dodge enemies, and collect power ups and coins in this love story driven platform game. It feels like a nostalgic classic without being a clone of one, yet the visuals and movement is modern, responsive and slick.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768090/header.jpg?t=1752344244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768090/header.jpg?t=1752344244",
+    "coop": false
   },
   {
     "appId": 3384220,
@@ -67439,15 +67430,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/eb24c7bcba7a783c299bedc2463b910c32991755/header.jpg?t=1796260481"
   },
   {
-    "appId": 5184670,
-    "name": "Clive Barker's Hellraiser: Revival Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience a new chapter in the legendary horror series like never before. This demo contains a taste of Clive Barker’s Hellraiser: Revival, where you meet the main characters of the story, delve into the Labyrinth and face off against the Scarlet Church for the first time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184670/ce0e52918fca48078fddcb5683877e0da09d7486/header.jpg?t=1792654276"
-  },
-  {
     "appId": 5060230,
     "name": "Fat Chance Demo",
     "kind": "demo",
@@ -68067,15 +68049,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Wuxing: Elemental Array Poker, a feng-shui roguelike deckbuilder where poker hands are placed onto a 3×3 altar and the Five Elements chain between cells. Play the first two seasons, wake the beasts, and take on the Azure Dragon and the Vermilion Bird.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054980/f40c82c2472d621fa9494681383a7b74cb2d2fdc/header.jpg?t=1790737629"
-  },
-  {
-    "appId": 5184010,
-    "name": "Multiplayer Animals Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A turn-based PVP strategy game. Eliminate all enemy animals before they eliminate yours. Fire bazookas, launch airstrikes, destroy (and construct) terrain, or knock your enemies off the map entirely with a well-placed swing of a baseball bat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184010/bca87235ac4b26f04ff5953084e933d61211aa7d/header.jpg?t=1792617320"
   },
   {
     "appId": 5220230,
@@ -72666,15 +72639,6 @@ export const verifiedGames: Game[] = [
     "description": "Play as a street food vendor at a night market, grilling and selling skewers. Earn enough to buy a fried rice cart and expand your business. Save more to open your own bubble tea shop. The game focuses on the experience of running a food business, with management as a secondary element.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858560/d0b792d9d3ac53bbc57357a97b19799f8ba26d3d/header.jpg?t=1788687273"
-  },
-  {
-    "appId": 5184360,
-    "name": "Shape Raid Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184360/4e5ff0aa4ec4916aa143097f35e503a10eac395a/header.jpg?t=1794600200"
   },
   {
     "appId": 5084500,
@@ -103480,8 +103444,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sidescrolling beat 'em up with an epic story. You are Yarán, an assassin with powerful skills of a mage and a warrior combined. Attack from the shadows, cast powerful spells, and destroy your enemies with powerful combo attacks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767250/header.jpg?t=1781186391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767250/header.jpg?t=1781186391",
+    "coop": false
   },
   {
     "appId": 2174620,
@@ -109573,8 +109537,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dune Strider is an Adventure-Strategy Game in which you, the player, take command of a merchant controlling a Sand-Barge in a desert and use it to travel and explore the land around you. The road to settlements to sell your goods is filled with dangers and opportunities. Can you handle it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768590/header.jpg?t=1656340274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768590/header.jpg?t=1656340274",
+    "coop": false
   },
   {
     "appId": 1962560,
@@ -109618,8 +109582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bewildered is a single player combat-adventure game, where you cooperate with a ferocious monster as you expel the deadly corruption and restore your sacred island. Learn to trust and assist each other while facing obstacles and fears, through a vibrant, but dangerous world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768540/header.jpg?t=1668693694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768540/header.jpg?t=1668693694",
+    "coop": false
   },
   {
     "appId": 2018030,
@@ -109663,8 +109627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The invasion has started and the secret military research facility has fallen leaving only chaos. As the only survivor, you must fight your way through the military base against a horde of frantic aliens. A.R.D. is a FREE single-player first-person shooter made by students from Breda University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768550/header.jpg?t=1687024760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768550/header.jpg?t=1687024760",
+    "coop": false
   },
   {
     "appId": 1037460,
@@ -113497,8 +113461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It's a story-based escape puzzle game. Gretel headed to Madame Winslow's Mansion on an errand by her parents. Following her parents' note, Gretel will stay at Madame Winslow's Mansion for three days to help her with her work. Help Gretel solve the mystery of the villa and escape safely.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767320/header.jpg?t=1767106962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767320/header.jpg?t=1767106962",
+    "coop": false
   },
   {
     "appId": 1862230,
@@ -114226,8 +114190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the deep depths of this randomly generated mine! This dungeon crawler features over 100+ diverse monsters to fight and hundreds of treasures to collect as you help the Guilds discover the secrets of the mine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1770810/header.jpg?t=1639781357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1770810/header.jpg?t=1639781357",
+    "coop": false
   },
   {
     "appId": 1686820,
@@ -114622,8 +114586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Visit to Friends is a collection of four dioramas, each with their own themes, characters, and puzzles to solve. Catch chickens, put in a day's work, and explore your own subconscious through heterodox methods. All this and more is in store when you take A Visit to Friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766550/header.jpg?t=1645201302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766550/header.jpg?t=1645201302",
+    "coop": false
   },
   {
     "appId": 1774560,
@@ -115549,8 +115513,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast Off with LTO Arcade! LTO Arcade puts you straight into the action! From our fast-paced arena mode inspired by the classic &quot;Asteroids&quot; game, to the intellectual struggle of &quot;Minesweeper&quot; - LTO Arcade is the perfect fall-back for any quick gaming urge!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769280/header.jpg?t=1653173640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769280/header.jpg?t=1653173640",
+    "coop": false
   },
   {
     "appId": 1742510,
@@ -115801,8 +115765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;You got caught on the fishing line!&quot; A goldfish wandering along the river was caught on a fishing line! You'll have to be a goldfish and help go home! But goldfish are still hung on the fishing line. Resisting the manpower of the fishing line, let's pass through various topography and go home!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767180/header.jpg?t=1705961419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1767180/header.jpg?t=1705961419",
+    "coop": false
   },
   {
     "appId": 1771260,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Forgotten Polish town, Incident at a soviet military base and hellish monsters... This is a horror investigation story... Will you stop the relentless fight, or give into it?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143990/header.jpg?t=1734010665",
+    "coop": false
+  },
+  {
+    "appId": 4449490,
+    "name": "Rapid Miner Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Try Rapid Miner for free! Mine ores, upgrade your pickaxe, and experience the desktop overlay Pocket Mode. This demo includes the first stage and Pocket Mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449490/2b7ec4ac49d8298656d6fdf2f0594dc2f92753f9/header.jpg?t=1793952360",
+    "coop": false
+  },
+  {
+    "appId": 5297060,
+    "name": "Rome Invictus Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297060/52c6358153307b2e8900db759552173c8a8b9167/header.jpg?t=1791159717",
+    "coop": false
+  },
+  {
+    "appId": 5255080,
+    "name": "Slay the Demon Kings Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255080/8096aaaa78acabc016f88d5a017eb0b6d83a0400/header.jpg?t=1791155005",
+    "coop": false
+  },
+  {
+    "appId": 5236630,
+    "name": "FINITE JEST Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236630/24159b95733937616cf7e6ab9d1bd742903d3cb1/header.jpg?t=1791152234",
     "coop": false
   }
 ];
