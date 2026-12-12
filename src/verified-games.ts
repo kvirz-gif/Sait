@@ -10069,7 +10069,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Free demo of OVERSPRAY, a tactical 4v4 first-person paintball shooter. Play Casual online on Impulse and Manor, or warm up in Practice. When the queue is empty, bots fill the match. Nobody dies — everybody gets soaked.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652150/2830ad3b407519a0c6f559a537abf9d76ea6c4eb/header.jpg?t=1796277912",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652150/313c2e45c6544ea1b1d4b3082f52d0a55fc5ca0e/header.jpg?t=1797068474",
     "coop": true
   },
   {
@@ -10178,7 +10178,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A free-to-play multiplayer arena action game for up to 6 players. Pair six Pandora powers (fire, ice, light, darkness, lightning and machine) with swords, axes, daggers, bows, pistols and rifles, then outfight rival teams or take on a dragon boss in Boss Raid.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972140/57187611178461f9ee5dadd0167a3885d7bff931/header.jpg?t=1795736639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972140/57187611178461f9ee5dadd0167a3885d7bff931/header.jpg?t=1796621721"
   },
   {
     "appId": 5051410,
@@ -10285,7 +10285,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Summoned to a world ruled by the Demon Lord, your only power is your deck. Dodge bullet-hell attacks in real time, fight with a 4-card hand, and loot a permanent card collection from procedural dungeons. Teleport home before you lose it all. Solo or 2-4 player co-op.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365780/045cd4bfac8e2940f3f6bad77eafd6cb0501fc62/header.jpg?t=1792707005",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365780/045cd4bfac8e2940f3f6bad77eafd6cb0501fc62/header.jpg?t=1796492372",
     "coop": true
   },
   {
@@ -10304,7 +10304,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the first three chapters of Refill. Pour, sort, and fill a pill organizer week after week as one woman's life unfolds through the notes and packages that arrive. About 40 minutes. No timers, no pressure.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493630/74da587aee881478061a68fe88e19209c7cfe570/header.jpg?t=1795401436"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493630/74da587aee881478061a68fe88e19209c7cfe570/header.jpg?t=1796982848"
   },
   {
     "appId": 5537800,
@@ -10358,7 +10358,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Welcome to Wild Magic! A multiplayer platform fighter based around randomness and a focus on fun. It is a 2D game where you and up to 7 other players will fight in random arenas with spells that will drop around the map. Ran out of mana? Don't worry, just punch someone in the face to get some back!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783880/f5e72856a1bf2945aa769da36691ecc1f7b9e5b0/header.jpg?t=1795445567"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783880/f5e72856a1bf2945aa769da36691ecc1f7b9e5b0/header.jpg?t=1797021273"
   },
   {
     "appId": 4822000,
@@ -10411,7 +10411,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Strategy",
     "description": "In 2031, AI became self-aware and engineered a virus wiping out 97% of humanity. Now the survivors, the infected masses and the machines fight over what is left. Pick a hero and lead from the front line: fight in third person while you build a base, command an army and wipe your rivals off the map.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507830/f8295ee5212a41caf9ddf200e1075ae3365b46cf/header.jpg?t=1795874316",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507830/d3e41e64b28bf916682bb8f60d28b20a52586584/header.jpg?t=1796846050",
     "coop": false
   },
   {
@@ -10439,7 +10439,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A brutal dark fantasy hack'n'slash roguelike. Carve through 100 cursed chambers with a colossal sword, an arm-mounted crossbow and an iron grappling hook. Seal pacts in wax and blood, and outlast the bored god who narrates every single one of your deaths.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531920/2bccd605c2b1de87f0943ffe99d5650703227841/header.jpg?t=1794589628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531920/2bccd605c2b1de87f0943ffe99d5650703227841/header.jpg?t=1796857993"
   },
   {
     "appId": 5536690,
@@ -10448,7 +10448,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You are the subject. He is the experiment. Forty-eight rooms of traps designed to test not your reflexes, but your behavior, while a smug narrator comments on every mistake. And when you need a break, there's a whole other game waiting on the computer.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536690/16b8771bf4f954b5f36e4565368161d74e8de56f/header.jpg?t=1796087954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536690/16b8771bf4f954b5f36e4565368161d74e8de56f/header.jpg?t=1796503789"
   },
   {
     "appId": 5533550,
@@ -57625,8 +57625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Toaster Arena is a first person multiplayer arena shooter where players battle it out on different maps and game modes. Use Advanced movement to traverse obstacles and gain the advantage on the battlefield.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726530/6de29d64bb8ebcf811c1d32cd9b6eb4989446474/header.jpg?t=1795062050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726530/6de29d64bb8ebcf811c1d32cd9b6eb4989446474/header.jpg?t=1795062050",
+    "coop": true
   },
   {
     "appId": 3419880,
@@ -59472,15 +59472,6 @@ export const verifiedGames: Game[] = [
     "description": "Grow cute creatures, decorate a floating island, and collect unique companions in the corner of your screen while you work or study.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274120/b8aa41e844c85f433989f375cb59beea8c8ec276/header.jpg?t=1790394072"
-  },
-  {
-    "appId": 5162040,
-    "name": "Royal Bomb Squad POP! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "There's been a mishap at the Giant Jawbreaker factory in the Dream Kingdom! Giant Jawbreakers are raining down everywhere!But not to worry - the Royal Bomb Squad is here to take care of the problem, with their custom Color Cannon!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162040/3ed4399796c13c73b6e0b663c9b51dc64737cbc3/header.jpg?t=1791844339"
   },
   {
     "appId": 5024950,
@@ -73442,15 +73433,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151570/d1a8be8fadecbb68b6973372108f1cc0586f765a/header.jpg?t=1788446960"
   },
   {
-    "appId": 5161460,
-    "name": "Carom Crashers Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bank shots beat direct hits — ×1.5 off one wall, ×2 off two. A 4-player party shooter where you read angles like billiards. Couch party: plug in a pad, press A; friends join free via Remote Play Together. Full bot matches, online quick match, 12 weapons, 6 arenas, mutators.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161460/131da3a1d818b69b1468093909541604a7b30989/header.jpg?t=1788536957"
-  },
-  {
     "appId": 5131540,
     "name": "PAY THE HOUSE Demo",
     "kind": "demo",
@@ -76446,15 +76428,6 @@ export const verifiedGames: Game[] = [
     "description": "A story-driven TOWER DEFENSE inspired by Warcraft 3 custom games. Hold the road as the horde grows from runners to armored packs to warlords on both paths at once. The demo has the tutorial and three campaign levels, plus online PvP where the horde is yours to send.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5155900/360cb9602e3314c153ef883789781961fb00c11b/header.jpg?t=1789571957"
-  },
-  {
-    "appId": 5161860,
-    "name": "Heroic Gambit Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Heroic Gambit is an action roguelite set in the fantastic world of Nemia. Navigate the randomly generated dungeons, through progressively more challenging foes, traps and riddles of the Founders. Good reflexes and solid strategy are required to reach your ultimate goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161860/f009c0c122a59565c985fde4cba15cd8f997f045/header.jpg?t=1795605187"
   },
   {
     "appId": 5160770,
@@ -79891,8 +79864,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dive into the enchanting universe of Grimm Fairytales! Collect powerful cards, engage in fast-paced battles, and rewrite the destiny of iconic characters. Unleash your strategic skills in this captivating and fast-paced collectible card game. Join the adventure now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726720/header.jpg?t=1734875789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726720/header.jpg?t=1734875789",
+    "coop": false
   },
   {
     "appId": 2870950,
@@ -108214,8 +108187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A co-operative multiplayer &quot;Thieves vs. Guards&quot; game about halting, catching and make it out with the loot!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722750/header.jpg?t=1660866545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722750/header.jpg?t=1660866545",
+    "coop": true
   },
   {
     "appId": 1763190,
@@ -108502,8 +108475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Figure out how to reach the door by diverting enemies, building and of course, explosions! Build, bomb, fry and dash your way through 200 devious levels. A puzzling action platformer, that needs a thinking cap AND sneakers, Which leaves one question, just why are kittens collecting cakes?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1723390/header.jpg?t=1708717174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1723390/header.jpg?t=1708717174",
+    "coop": false
   },
   {
     "appId": 995990,
@@ -112345,8 +112318,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“Never End, Neverland!” is a 2D story-based adventure game, focused on dialogue and unique puzzle gameplay. Follow Amber, an 11-year old girl who wakes up one day in Neverland: a magical, dream-like place where your outer appearance is reflective of your own self-opinions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726020/header.jpg?t=1763613970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726020/header.jpg?t=1763613970",
+    "coop": false
   },
   {
     "appId": 1915220,
@@ -113605,8 +113578,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "GASERB contains difficult puzzles that can be solvable by only clever ideas. Challenge the timer bar which can change how the game works and see if you're clever and fast enough to beat it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725990/header.jpg?t=1691097243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725990/header.jpg?t=1691097243",
+    "coop": false
   },
   {
     "appId": 1871170,
@@ -115594,8 +115567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Opus Castle it's a 3D horror, adventure and mysterious game with a narrative based on the real tragic history of the little castle on Apa Street, located in the city of São Paulo, Brazil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725660/header.jpg?t=1792719539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725660/header.jpg?t=1792719539",
+    "coop": false
   },
   {
     "appId": 1795170,
@@ -116782,8 +116755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A game about crafting potions with the craziest effects against the clock (and your mates).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1723740/header.jpg?t=1631965104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1723740/header.jpg?t=1631965104",
+    "coop": true
   },
   {
     "appId": 1021230,
@@ -116908,8 +116881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "十年传承，再现经典！畅爽的大地图联盟国战，多地形策略，3D沙盘推演，写意的武将搜集，只为你还原真实的策略三国。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724860/header.jpg?t=1632628615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724860/header.jpg?t=1632628615",
+    "coop": true
   },
   {
     "appId": 1733280,
@@ -117043,8 +117016,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Oh no! Jerma985 has fallen into a spooky cavern filled with ROBOT dinosaurs and EVIL warlocks. In this wacky action-platformer, fight to escape the treacherous cavern while a live studio chat cheers you on!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722570/header.jpg?t=1672450659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722570/header.jpg?t=1672450659",
+    "coop": false
   },
   {
     "appId": 766210,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "CRIMSON SNOW DELUXE: A psychological horror RPG where you destroy the world you've created...",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944090/486847b6d093becb7b4c71112e8ba041e1428c45/header.jpg?t=1794124430",
+    "coop": false
+  },
+  {
+    "appId": 5357110,
+    "name": "Ultra Auto Gotchimon Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357110/3930be89ff2213c56b8b9a34bfccf3fb4ee350d3/header.jpg?t=1791312935",
+    "coop": false
+  },
+  {
+    "appId": 5331370,
+    "name": "STOP The Escape Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331370/abdd78d41001e062c0b772e51cd4edcb71ee11b6/header.jpg?t=1792378121",
+    "coop": false
+  },
+  {
+    "appId": 5335430,
+    "name": "Mission Nuts Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335430/26bb8d80d8ae9215aff09a154e63ee84c23a435b/header.jpg?t=1791311589",
     "coop": false
   }
 ];
