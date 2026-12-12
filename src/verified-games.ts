@@ -14858,7 +14858,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starvault VR is the first true VR MOBA shooter, blending classic MOBA strategy with explosive hero-shooter action. Squad up, master unique heroes, unlock insane skins, and jump into intense 5v5 battles. Step into the arena!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4020320/609648b5615b1b4527c1d2793ce72ee5a827d639/header.jpg?t=1796155268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4020320/609648b5615b1b4527c1d2793ce72ee5a827d639/header.jpg?t=1796928534"
   },
   {
     "appId": 4672520,
@@ -15047,7 +15047,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Rewrite history in a free-to-play card battler built for competitors. Shift the Timeline to change the rules for both players, Immortalize your agents into their ultimate forms mid-match, and win deliberate, skill-first duels. Made by CCG champions, creators and community leaders.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221310/a9dd09cd8c0179374327c62adcf1c1a423b13881/header.jpg?t=1792988270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221310/a9dd09cd8c0179374327c62adcf1c1a423b13881/header.jpg?t=1796713286"
   },
   {
     "appId": 2830090,
@@ -15128,7 +15128,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/9368e8af4009ba20085beb079a516c918dcc0d6e/header.jpg?t=1796255484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/9368e8af4009ba20085beb079a516c918dcc0d6e/header.jpg?t=1796926949"
   },
   {
     "appId": 5629520,
@@ -15227,7 +15227,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638290/607c624d66643c8c13a777ee9ff6b9957b4d3c06/header.jpg?t=1796147495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638290/607c624d66643c8c13a777ee9ff6b9957b4d3c06/header.jpg?t=1796651504"
   },
   {
     "appId": 4818210,
@@ -15280,7 +15280,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your tower lives on your desktop, always on top of whatever you're doing. An incremental-idle survivor of endless waves: it shoots on its own, you drive the progression. Collect, climb the difficulty and beat your record. Free.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848460/3147b9c5a07c61fea64fe52390d5550fd600c8bf/header.jpg?t=1796081102",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848460/3147b9c5a07c61fea64fe52390d5550fd600c8bf/header.jpg?t=1796981203",
     "coop": true
   },
   {
@@ -15317,7 +15317,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Brazilian folklore is full of monsters the rest of the world has never met. Play the demo of this roguelite deckbuilder, where every summon is paid for by sacrificing a card already on the table. Land ten hits to seal each creature into your grimoire before your candle, your life, burns out.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392970/abf5c330d6759d149f86084522f9672ccd76ac6d/header.jpg?t=1793379744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392970/abf5c330d6759d149f86084522f9672ccd76ac6d/header.jpg?t=1796677166"
   },
   {
     "appId": 5448430,
@@ -15389,7 +15389,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try the first ten waves of Leftovers for free. You are a pickle with a fork, and the fridge wants you gone. Five characters, two co-op modes, solo, couch or online for up to four players. Everything you earn carries over to the full game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499980/e90da3ec3d9844efaed56aa17277aa793b144621/header.jpg?t=1795826011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499980/e90da3ec3d9844efaed56aa17277aa793b144621/header.jpg?t=1796315711"
   },
   {
     "appId": 5340560,
@@ -15470,7 +15470,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Free demo. An unpaid-rent argument leads Var to a house book that changes her housemates whenever they cross the kitchen threshold. A short psychological horror visual novel about living together, resentment, and making other people easier to bear.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428480/f6b9953e4b4ed2038f36c089f1836ca384b161be/header.jpg?t=1796290649"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428480/f6b9953e4b4ed2038f36c089f1836ca384b161be/header.jpg?t=1796712474"
   },
   {
     "appId": 5436140,
@@ -15488,7 +15488,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The free demo of Lighthold, a cozy incremental lighthouse defense. Survive the first 15 nights against the shadows, grow your lighthouse by day, adopt a companion and take on the New Moon Lord. You can stop after night 15. We both know you won't want to.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436830/a53fadb12f3055c224820b1b8bc24246eb1192e5/header.jpg?t=1794505574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436830/a53fadb12f3055c224820b1b8bc24246eb1192e5/header.jpg?t=1796507657"
   },
   {
     "appId": 5254530,
@@ -54587,15 +54587,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282330/7abc68927021fd00132969c2926d4fb16a14fff1/header.jpg?t=1790867503"
   },
   {
-    "appId": 5175150,
-    "name": "Hit The Beer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Hit The Beer is a lightweight idle collection game that stays in the corner of your desktop. Your anonymous keyboard rhythm brews different beers without recording what you type, attracting customers with unique tastes to come and sample them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175150/72821d62ac60d7196ae53651ca5af6c4ac4b8732/header.jpg?t=1794760004"
-  },
-  {
     "appId": 5312190,
     "name": "VIRSTEX ENDSTRAIN Demo",
     "kind": "demo",
@@ -73010,15 +73001,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153150/6d5097e3f0b2102f9576377a9511db9c1029a729/header.jpg?t=1796309080"
   },
   {
-    "appId": 5174700,
-    "name": "Kick The Piñata! Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Grab your trusty bat and smash piñatas in this colorful incremental game. Buy weapons, unlock upgrades, rebirth, and build your strangely arranged home. Everything is cute, everything is fine, and the piñatas are definitely not alive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174700/e4df31046b4e47ead9aed3e258f325497a46f193/header.jpg?t=1789399281"
-  },
-  {
     "appId": 5061500,
     "name": "Contested Space Demo",
     "kind": "demo",
@@ -73062,15 +73044,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Shoot &amp; Jump. Every shot moves you: each bullet's recoil knocks you back across the board. Pick from 4 guns, build with common cards plus the Poison, Burn and Ramming archetypes, and survive 3 waves ending with The Checkmate.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4345880/69d19bb6b45873d5955b2724fc59a524126c11a8/header.jpg?t=1792424873"
-  },
-  {
-    "appId": 5175140,
-    "name": "廃人メダルゲーマーが勝負を挑んで来た！～メダルタワー編～ Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Let's play some medal games with your classmate, the hardcore medal game addict! But your classmate is obsessed with racking up medals. Let's show them the joy of just playing for fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175140/e4ce0d5af2971350dba3676608772160b103bbed/header.jpg?t=1788523116"
   },
   {
     "appId": 5176000,
@@ -76086,15 +76059,6 @@ export const verifiedGames: Game[] = [
     "description": "To bring her deceased sister back to life, a young girl sets out to steal the Golden Apples from three witches. Dodge beautiful yet merciless bullet patterns in this dark fantasy bullet hell shooter filled with madness.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039560/26504ef55141af8c540f32a99fd78b99adca3e83/header.jpg?t=1788353383"
-  },
-  {
-    "appId": 5175340,
-    "name": "The Doi Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175340/500e2900e9a35e677f0480a8713f7808bb3b7ade/header.jpg?t=1788351509"
   },
   {
     "appId": 5060270,
@@ -81997,8 +81961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Developed in collaboration with researchers, The Tipping Point is a fun and educational game about climate science. You play as an arctic climate researcher and must get off the ice sheet before it collapses. On your way, you will gather and analyze data about the ice sheet, before it is lost.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749030/header.jpg?t=1708632708"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749030/header.jpg?t=1708632708",
+    "coop": false
   },
   {
     "appId": 2806830,
@@ -83824,8 +83788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "myMO (my Music Oasis) is an immersive multiplayer game built for a community of DJs, Musicians, and Music Fans to share beats while raving in a virtual world that features player customizable Dance Clubs, DJ Controlled Lights &amp; Awesome Visual Effects.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1750240/header.jpg?t=1706199715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1750240/header.jpg?t=1706199715",
+    "coop": true
   },
   {
     "appId": 2431510,
@@ -99322,8 +99286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fiasco Restoration and Repair is a game about free-form art restoration without any of the proper tools or know how. The only resources available to you are those you can scavenge from the garage. Improvise solutions to complex problems, make mistakes, and restore the artwork no matter the cost!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748170/header.jpg?t=1677522182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748170/header.jpg?t=1677522182",
+    "coop": false
   },
   {
     "appId": 2295390,
@@ -113317,8 +113281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Have you ever shot a revolver? Now grab one, feel its coldness and weight, install a scope, and make a goddamn perfect shot. Learn how to use and customize different types of guns. Create levels and share them with the community. We've created this sandbox inspired by the popular VR titles for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751270/38621cffd1250fd953863f12ba253fc0414eb648/header.jpg?t=1776246659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751270/38621cffd1250fd953863f12ba253fc0414eb648/header.jpg?t=1776246659",
+    "coop": false
   },
   {
     "appId": 1823830,
@@ -115873,8 +115837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "When a nightmare creeps into reality, the only ones that can help are those whose magical powers we’ve believed in since childhood. A brave teddy bear and his fairy sidekick head to the darker side of “happily ever after” to rescue his owner, Alicia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747650/header.jpg?t=1729061027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747650/header.jpg?t=1729061027",
+    "coop": false
   },
   {
     "appId": 1631780,
@@ -115999,8 +115963,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Low gravity sci-fi FPS team deathmatch game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748740/header.jpg?t=1633986640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748740/header.jpg?t=1633986640",
+    "coop": true
   },
   {
     "appId": 1719130,
@@ -116188,8 +116152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A sci-fi shoot'em'up game with heavy focus on upgrades experimentation, featuring two unlikely heroes that must work perfectly together, despite their share of secrets, to surpass their limits and succeed in eliminating a threat that might destroy both Earth and Andraxia if left unchecked.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749310/header.jpg?t=1704504500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749310/header.jpg?t=1704504500",
+    "coop": false
   },
   {
     "appId": 799830,
@@ -116269,8 +116233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bridge of Dawn is a free, open-sourced 3D arcade/racing style game for one or two players. Follow the story of Vulpes the Fox as he rushes to catch the sun and find out the secret to everlasting life in this lighthearted and fun game for all ages.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1750410/header.jpg?t=1769615741"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1750410/header.jpg?t=1769615741",
+    "coop": true
   },
   {
     "appId": 1748370,
@@ -116278,8 +116242,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The name says it all - in The Hunt, you get, well, hunted by hunters who will do everything they can to hunt you down. In order to survive, you must explore, scavenge, craft, and fight in order to survive. And if you survive and scavenge for long enough, there might just be a way to escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748370/header.jpg?t=1633009178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748370/header.jpg?t=1633009178",
+    "coop": false
   },
   {
     "appId": 1689280,
@@ -116467,8 +116431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jump and jump to reach the goal.Play with one button.There are 5 stages and all mixed stages.Jump with timing in the direction that changes every 1 second.No thorns and no time limit, but it will be difficult to reach the goal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747370/header.jpg?t=1680577819"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747370/header.jpg?t=1680577819",
+    "coop": true
   },
   {
     "appId": 1745550,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Beavertale demo version",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351050/0f715b2912b9194089731e0af4b36b499e48cf14/header.jpg?t=1791244344",
+    "coop": false
+  },
+  {
+    "appId": 3075070,
+    "name": "随缘修仙",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "自幼心中藏着一个修仙梦，渴望有朝一日能御剑乘风，漫步云端，仗剑走天涯。在一次偶然的山林探险中，我意外发现了一本古老的修炼秘籍《随缘修仙》，从此踏上了梦寐以求的修仙之路。在无数个寒来暑往中，我潜心修炼，渡过九死一生的天劫，终于在一个霞光万丈的清晨，我，成仙啦！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075070/header.jpg?t=1736417295",
+    "coop": false
+  },
+  {
+    "appId": 3358270,
+    "name": "Galeid.",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "「いつもあなたの傍に」 Galeid.は不気味な夢の世界で魚を釣ったりゴミを食べたり世界を救ったりする こわかわホラーRPGです。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358270/header.jpg?t=1750750405",
+    "coop": false
+  },
+  {
+    "appId": 3338680,
+    "name": "ちらしーる",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A puzzle game where you have to follow the arranged themes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338680/header.jpg?t=1735002000",
+    "coop": false
+  },
+  {
+    "appId": 3284020,
+    "name": "Cashrooms",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Cashrooms is an interior design simulator where you can regularly receive items, sell and trade them on Steam to create the room of your dreams.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284020/header.jpg?t=1735842185",
     "coop": false
   }
 ];
