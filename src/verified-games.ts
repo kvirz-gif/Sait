@@ -174,15 +174,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300460/7425947eca9ffaa47993c4de15478c94cbef7130/header.jpg?t=1794253521"
   },
   {
-    "appId": 5153260,
-    "name": "Pending Review Demo",
-    "kind": "demo",
-    "genre": "Инди · Симулятор",
-    "description": "Попробуйте демоверсию независимого проекта.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153260/b1d0887bc72ec242e08d4f99bd57d5b7d0c3f4c1/header.jpg?t=1791199439"
-  },
-  {
     "appId": 730,
     "name": "Counter-Strike 2",
     "kind": "free",
@@ -6882,7 +6873,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Moonlit Vigil is a first-person narrative horror game where you are the cemetery's new caretaker. Explore the grounds and uncover what really happens to bodies once they're buried in this atmospheric nightmare filled with jumpscares.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544420/528e2cf0461dd24b71b79e72208a450b4f0686bf/header.jpg?t=1795988466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544420/528e2cf0461dd24b71b79e72208a450b4f0686bf/header.jpg?t=1796365021"
   },
   {
     "appId": 5629600,
@@ -6909,7 +6900,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Axomorph Idle, an idle biogentics game about evolving an axolotl from a cell to an ultimate axolotl form. Journey through an idle adventure through growth, expansion, mutation, and transcendence stages. If you love numbers, or axolotls, this game might be it for you. Try it out today for free!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513920/d24da3a73d09c97a746937df1ab45c2b7115726a/header.jpg?t=1794242996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513920/d24da3a73d09c97a746937df1ab45c2b7115726a/header.jpg?t=1796777373"
   },
   {
     "appId": 5121140,
@@ -6998,7 +6989,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Small choices. Wonderfully weird stories. Meet fictional companions, explore illustrated Solo adventures and keep your favorite endings. Or invite a friend to a private word story in browser Multiplayer. Adults 18+; separate accounts required for Multiplayer.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/20014651e04546a950b95fb9cd4297fce5330d3d/header.jpg?t=1795750244",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/20014651e04546a950b95fb9cd4297fce5330d3d/header.jpg?t=1796375890",
     "coop": false
   },
   {
@@ -7098,7 +7089,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512880/1b923cf2ef229d548328a562ecab95cc49f70efe/header.jpg?t=1795336962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512880/8c7d44f0cd26a048d8882592266de8f5b1576f13/header.jpg?t=1796829938"
   },
   {
     "appId": 5567830,
@@ -7116,7 +7107,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Try a turn-based tower defense where every directional shot makes the enemies advance. Protect the temple, complete recipes, and transform your defenses. This demo includes a tutorial and three maps, with keyboard and mouse controls and French or English interface text.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379200/6d7ace9d61accf689969cc5c59ee47c237d88fc1/header.jpg?t=1795348585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379200/6d7ace9d61accf689969cc5c59ee47c237d88fc1/header.jpg?t=1796895118"
   },
   {
     "appId": 5409980,
@@ -7215,7 +7206,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Ninety minutes of the real game, free. Build a trading empire across a never-ending galaxy of cats: haggle with Otter ports, outrun Raccoon raiders and fly your own fighter into the wreck-choked Tangles. Your captain and every credit you earn carry over to the full game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/503f184c1025955bb981ddcb9373c83ad06b1085/header.jpg?t=1795870726"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/ab868ee8b9727d919a58dc31d6851704cd869c01/header.jpg?t=1796782054"
   },
   {
     "appId": 5606640,
@@ -7224,7 +7215,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/7ba4c796b17a5d064a97b68753e1a2fbcde91151/header.jpg?t=1795832319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/2a25c63878a40e8903f25106173433fd2cab1244/header_alt_assets_0.jpg?t=1796786073"
   },
   {
     "appId": 5641580,
@@ -7269,7 +7260,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the first nights of Sweatshop 24 for free: build your first toy line under the North Pole with up to 6 friends, meet Santa's quota, and find out what comes down the cargo elevator when you don't. Your crew, your conveyor belts, your funeral.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540520/b5486868fa5cd603b01204ba1f979ded7124bf32/header.jpg?t=1796200562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540520/ac518fb22f0e30ca2e1dde086811d53d2e5bcac0/header.jpg?t=1796573720"
   },
   {
     "appId": 5578170,
@@ -7350,7 +7341,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Experience an immersive terminal management simulator. Manage passengers, organize schedules, inspect luggage, catch smugglers, and prevent illegal activities. Not every passenger is innocent — some will try to trick you or smuggle illegal items. Stay alert and run your terminal efficiently.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007010/07c137f640902a3f8064a31e4cb05c2210061884/header.jpg?t=1795528353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007010/07c137f640902a3f8064a31e4cb05c2210061884/header.jpg?t=1796734768"
   },
   {
     "appId": 5034400,
@@ -7359,7 +7350,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An idle fishing game that lives on your desktop, right on top of your taskbar. Your chosen angler casts all day while you work or play. Click a bite for a better catch, fill your aquarium with your best fish, and keep watch for Patchy, the legendary fish nobody has ever caught.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034400/c82a90c7b04caf7ae22ab55a42c559cc63e7f88e/header.jpg?t=1796134078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034400/3fc631427874f1337b01f2ac7e44a60f9269c8d1/header.jpg?t=1796914719"
   },
   {
     "appId": 5017520,
@@ -7521,7 +7512,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635980/435bb54fa37f63bd7f6b3f1b70e842a018afb764/header.jpg?t=1795981016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635980/435bb54fa37f63bd7f6b3f1b70e842a018afb764/header.jpg?t=1796753414"
   },
   {
     "appId": 5646190,
@@ -30870,15 +30861,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273960/1c107c6fc16a940c891dd7b76605cbe53dfd4f9c/header.jpg?t=1792188490"
   },
   {
-    "appId": 5152770,
-    "name": "For Our King Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A medieval Tower Defense x Autobattler Roguelite. Defend your Keep across escalating waves, recruit different unit types, and cast spells from different Schools of Magic. Spend what you earn on a skill tree with over 300 upgrades, and place them on a Decree Bar with many unique modifiers and mults.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152770/3eb8b49bad48c4f2954a0bb6d8d536d52f8e3f62/header.jpg?t=1792434017"
-  },
-  {
     "appId": 5316630,
     "name": "Backstabbers Demo",
     "kind": "demo",
@@ -45331,15 +45313,6 @@ export const verifiedGames: Game[] = [
     "description": "(The demo contains the 8 first levels of Sisyphus inc.) Train Imps to push Jerry the Boulder, speak with various inhabitant of the Underworld, and resist the unpleased gods to free Sisyphus from his eternal punishment in a short incremental et narrative game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082160/c61dece0ed211c99de7e2bf142fe5202f0884b38/header.jpg?t=1791398391"
-  },
-  {
-    "appId": 5154010,
-    "name": "Night of the Idle Horde Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An idle and incremental game and homage to B-movie horror classics. Watch your zombies march across your desktop, growing from a lowly Shambler into a massive horde, with help from little critters that march with them and automate Brain collection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154010/a7328e48749e8f4531dc1902f5187b9623e856a8/header.jpg?t=1791398080"
   },
   {
     "appId": 5169730,
@@ -67635,15 +67608,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689730/89428096ac3ba65740abd5bdb3f222a364bcd227/header.jpg?t=1789650019"
   },
   {
-    "appId": 5153820,
-    "name": "Game Market Mayhem Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Game Market Mayhem is a cozy organization simulator where you sort 5,120 scattered game boxes according to their genres and platforms. Transform a massive pile of boxes into the perfect game store. Fill the shelves, unwind, and enjoy the satisfaction of everything being in order!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153820/5e9a93f8d2fb8a2a6766ca5dbb0452e775ff6a20/header.jpg?t=1789649258"
-  },
-  {
     "appId": 4692480,
     "name": "Arc of Icarus Demo",
     "kind": "demo",
@@ -68092,15 +68056,6 @@ export const verifiedGames: Game[] = [
     "description": "You find a terrified young man hiding in your apartment hallway. The twist? He just escaped from your sadistic boss. Desperate for college tuition, this brilliant art student was tricked by a shady agency. Now, hide him, protect him and plot your revenge. Your choices dictate his fate!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047010/b205a031612f51642b5972e372fbb5367313cfa0/header.jpg?t=1789520588"
-  },
-  {
-    "appId": 5153910,
-    "name": "DashBreaker Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "From breaking asteroids to piercing massive warships, grow your small craft into a force to be reckoned with. DashBreaker is an active incremental game: dash through enemies, gather resources, and buy permanent upgrades. Unlock new abilities and wipe out more enemies with every dash.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153910/baf4aeb473861f367e6c19ef9e27cf62962de694/header.jpg?t=1793681792"
   },
   {
     "appId": 5242560,
@@ -73234,7 +73189,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5153150,
-    "name": "Skyscraper Security: Zombie Rain Demo",
+    "name": "Zombie Rain: Skyscraper Security Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Play solo or in two-player online co-op in this free retro FPS demo. Try seven Lockdown waves and three Infiltrate floors with Skyguard, Breacher, and Deadeye.",
@@ -110606,8 +110561,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You may not know much about cars, it doesn't matter. We don't want you to unscrew thousands of screws like other games. We offer to you, a fun car repair simulation with simple mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709070/header.jpg?t=1743864934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709070/header.jpg?t=1743864934",
+    "coop": false
   },
   {
     "appId": 1836170,
@@ -112676,8 +112631,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "What do you do when you lose someone you love? A Taste of the Past is an emotional sidescroller about reconnecting with your Chinese culture while navigating a train to the afterlife. Featuring a wholesome story, cooking minigames, and hope.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706930/header.jpg?t=1662574797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706930/header.jpg?t=1662574797",
+    "coop": false
   },
   {
     "appId": 1909230,
@@ -115205,8 +115160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mazing is a maze game with different Course Genres",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706770/header.jpg?t=1650627428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706770/header.jpg?t=1650627428",
+    "coop": true
   },
   {
     "appId": 1730290,
@@ -115277,8 +115232,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Cubic Dweller is a hard 2d platformer that is made to be fun and enjoyable but has tricky jumps and movement. There are boss fights and new mechanics that you will come across whenever you start a new world. Give this game a try and have fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706060/header.jpg?t=1679692343"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706060/header.jpg?t=1679692343",
+    "coop": false
   },
   {
     "appId": 1804580,
@@ -115340,8 +115295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An unguided, free-to-roam, seamless, VR experience, centered around product and architecture visualization. Supports both VR and 2D modes. (renderB does NOT feature audio and is NOT a game)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706390/header.jpg?t=1637728090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706390/header.jpg?t=1637728090",
+    "coop": false
   },
   {
     "appId": 1672920,
@@ -115754,8 +115709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Star Shift Origins tells the story of the first crew of the Dauntless. Trapped in an alternate reality and on the run, the crew desperately searches for answers while being hunted by the relentless Earth Systems Alliance (ESA).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706310/header.jpg?t=1758371193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706310/header.jpg?t=1758371193",
+    "coop": false
   },
   {
     "appId": 1784410,
@@ -116177,8 +116132,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discovering, brewing and perfecting powerful elixirs, mixtures and draughts. Exploring unique, randomly-generated fantasy lands. Overcoming obstacles and dangers using various potions and gathering ingredients for stronger ones. Welcome to Ingredienta!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705730/header.jpg?t=1684018640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705730/header.jpg?t=1684018640",
+    "coop": false
   },
   {
     "appId": 1730910,
@@ -116483,8 +116438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore a new world of twists and turns where you will be at the edge of your seat. Secrets of the Lost Tomb is an Egyptian-themed role-playing game with puzzles, first and third-person perspectives, and adventure. Players can enjoy a challenging yet engaging campaign and also party up with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709060/header.jpg?t=1635005015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709060/header.jpg?t=1635005015",
+    "coop": true
   },
   {
     "appId": 1691510,
@@ -116789,8 +116744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pizza Apocalypse is a pint-sized, turn-based tactics game where you attempt to deliver pizzas, meet quirky characters, and hopefully don’t get disembowelled by cosmic horrors along the way! With a heavy focus on unique abilities and customisation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706710/header.jpg?t=1637328356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706710/header.jpg?t=1637328356",
+    "coop": false
   },
   {
     "appId": 1747370,
@@ -117500,8 +117455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Looking for some stress relief? Sit back, relax and explore mesmerizing scenery while solving stimulating marble pop challenges. Let your worries disappear as you travel to different calming environments and work through the levels with your favorite music playing in the background.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1707840/header.jpg?t=1646682691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1707840/header.jpg?t=1646682691",
+    "coop": false
   },
   {
     "appId": 1676880,
@@ -134853,6 +134808,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Uncover the secrets of an abandoned research laboratory by drawing patterns to cast powerful spells in order to escape a puzzle and monster-infested world.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721750/header.jpg?t=1739721747",
+    "coop": false
+  },
+  {
+    "appId": 5041510,
+    "name": "Idle Clicker Tower Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041510/7003e176e70c6ecceb71f74eb217cbdd4cec1dd2/header.jpg?t=1791347443",
+    "coop": false
+  },
+  {
+    "appId": 5376660,
+    "name": "Mortal Chess Demo",
+    "kind": "demo",
+    "genre": "Sports",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376660/850ef718a04c935c56e60797d129f8d01441ad20/header.jpg?t=1796635131",
+    "coop": true
+  },
+  {
+    "appId": 5135380,
+    "name": "Digsum Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135380/23ab802f058f0828b6f00216a8974b7c59b9d5f4/header.jpg?t=1791345823",
+    "coop": false
+  },
+  {
+    "appId": 5252090,
+    "name": "Draft to Legion Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252090/7fb3af9f8db4b427fac4b4b937fb8f3bfa76dee5/header.jpg?t=1792192542",
+    "coop": false
+  },
+  {
+    "appId": 5281590,
+    "name": "Into The Country Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281590/40185c517ba061c6ce79364cdf7aa056589f7fcf/header.jpg?t=1791339545",
     "coop": false
   }
 ];
