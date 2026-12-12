@@ -13481,7 +13481,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "“RichBash” is an online party board game. Roll dice around the island to buy land, collect tolls, match with the Book of Fate and global events, and create famous scenes in small games. Support various fun outfits and stand up interactions. Suitable for friends to block and pit against each other",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/e2e94d7d6c1da29589ad6d4098be21825fea4629/header.jpg?t=1793699015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1796758217"
   },
   {
     "appId": 5447730,
@@ -13688,7 +13688,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A free solo tower defense demo with heavy machinery and a fictional investment market. Draw, place, and merge rigs; take extra workloads for bigger payouts; and grow a small construction company without letting the site overflow.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357620/7db37e7f67768f6b1e7c54b22ff7551cbd503fce/header.jpg?t=1794086366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357620/7db37e7f67768f6b1e7c54b22ff7551cbd503fce/header.jpg?t=1796874859"
   },
   {
     "appId": 5474450,
@@ -29558,15 +29558,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5170460,
-    "name": "Tainted Tide Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The world is drowning, and the Tainted are evolving. Scavenge, upgrade your raft, and survive each passing day in this roguelite survival RPG. Master match-3 combat, dodge deadly attacks, craft powerful abilities, and fight to finish a mission humanity cannot afford to lose.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170460/154b943b3b6c04859150e450bbb2cc1ff5da0d3e/header.jpg?t=1792593409"
-  },
-  {
     "appId": 5363620,
     "name": "Shifty Letters Demo",
     "kind": "demo",
@@ -43895,15 +43886,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4597400/63d3fc985aeb656bdc70e7ffacbe6e567d5a6550/header.jpg?t=1796236701"
   },
   {
-    "appId": 5170680,
-    "name": "Federal Cadet Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Federal Cadet is a single-player police simulation and investigation game. Start as a cadet in Pinewood, patrol the town, question witnesses and suspects, analyze evidence, and rise through the department ranks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170680/64753529e3630f2e192821fd89ef2a508ff0746f/header.jpg?t=1791709886"
-  },
-  {
     "appId": 5091660,
     "name": "Robot Vacuum Cleaner Quest Demo",
     "kind": "demo",
@@ -48669,9 +48651,9 @@ export const verifiedGames: Game[] = [
     "name": "Kingslayers",
     "kind": "free",
     "genre": "Indie",
-    "description": "A PvPvE and single-player roguelite where turn-based doesn’t mean slow. Outbuild AND out speed the enemy. Play solo at your own pace and climb the ascension ranks or hop into PVP for fast paced action where speed actually matters. Explore thousands of builds and break the game however you like!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1795755082"
+    "description": "MOBA style champions with roguelite runs/upgrades duking it out on a dang space turtle. In this game turn based doesn't restrict your speed. Play as fast as you want solo or in PVP mode to outbuild AND out speed your opponent. Broken builds await so get on in here and theorycraft something spicy",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1796992320",
+    "coop": true
   },
   {
     "appId": 5387760,
@@ -72425,15 +72407,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153480/af907d91fe7f40e3cd3f8b8cdc4287a2d4efdfba/header.jpg?t=1793534822"
   },
   {
-    "appId": 5170970,
-    "name": "Mia's Journey Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Help Mia, a curious and adventurous girl who loves helping others, no matter the situation. She is trapped in the cat kingdom and wants to return to her human body, but she will have to overcome various puzzle challenges to achieve her goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170970/df5d7811bc291f6b356169226b5f703a69b224ed/header.jpg?t=1788792969"
-  },
-  {
     "appId": 5102280,
     "name": "Fool King Demo",
     "kind": "demo",
@@ -76277,15 +76250,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175070/8f14f32770cb8a6c14beaafd2d2aea792aab2e4a/header.jpg?t=1788293526"
   },
   {
-    "appId": 5170640,
-    "name": "BWAG Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Blast through a ridiculous pixel-art Wild West in BWAG, a fast-paced vertical-scrolling arcade shooter. Dodge bullets, gun down angry vegetables, chase high scores, hit Cheekpoints, and get a taste of the crude comedy and chaos of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170640/d8c977b41d9d3bb2629d15f424515ab6597de936/header.jpg?t=1788284851"
-  },
-  {
     "appId": 5161160,
     "name": "La Bidouillerie Demo",
     "kind": "demo",
@@ -77103,15 +77067,6 @@ export const verifiedGames: Game[] = [
     "description": "A card-driven tower defense game where one wrong choice ends your run. Place defenses, upgrade your deck between rounds, and protect your floating island from endless waves of enemies.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118890/1d89c9227f6fc8f0ec52fb8f0eab0517e0c2dfba/header.jpg?t=1787939121"
-  },
-  {
-    "appId": 5170500,
-    "name": "Clickbait Tycoon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a clickbait media empire in pixel-art 1980s New York. Publish outrageous stories, hire outrage algorithms, battle editors-turned-monsters raise Pocket Pals, and sell out - again and again - until you own the news. And the weather.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170500/b81e94cf68ca1d1cea0a270554c8f5d313537875/header.jpg?t=1792192490"
   },
   {
     "appId": 4832670,
@@ -95785,8 +95740,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Made by hololive fans, for hololive fans. Idol Showdown is the definitive fan-made hololive fighting game experience, powered by rollback netcode. Engage in exciting duels as your favorite hololive talent and prove once and for all who the strongest idol is using the game’s easy-to-learn controls.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742020/header.jpg?t=1782447738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742020/header.jpg?t=1782447738",
+    "coop": true
   },
   {
     "appId": 2300280,
@@ -98449,8 +98404,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A twin stick, fixed shooter, bonus hell, pixel art, shoot 'em up. Aliens have invaded and you, a blue housecat with a stretchy head, are, of course, our last hope. Fight the aliens on earth, under the ocean and in space in this risk/reward based fixed shooter inspired by old school shoot 'em ups.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742290/header.jpg?t=1744465898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742290/header.jpg?t=1744465898",
+    "coop": false
   },
   {
     "appId": 1946140,
@@ -109627,8 +109582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Indigo Loop is a quick-count, time management puzzle game with a splash of strategy and luck. It shares the classic puzzle game spirit of being easy to pick up and challenging to master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744270/header.jpg?t=1671207379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744270/header.jpg?t=1671207379",
+    "coop": false
   },
   {
     "appId": 1952270,
@@ -110293,8 +110248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In 2160, political dissidents were not sentenced directly to death but were sent for 'cognitive and orientation tests' to a prison from which no one had ever escaped alive. This is the story of James Webb, who was sentenced to life in prison.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742910/header.jpg?t=1748119728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742910/header.jpg?t=1748119728",
+    "coop": false
   },
   {
     "appId": 1679060,
@@ -114865,8 +114820,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3d robot fighter with rollback netcode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743050/header.jpg?t=1638624794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743050/header.jpg?t=1638624794",
+    "coop": true
   },
   {
     "appId": 1031970,
@@ -115369,8 +115324,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Create, Share, and Play with Card Game Simulator",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742850/header.jpg?t=1785473304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742850/header.jpg?t=1785473304",
+    "coop": true
   },
   {
     "appId": 1559340,
@@ -115828,8 +115783,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into a short story about stranded rebel fighting for his survival on a foreign mysterious planet which is a spaceship graveyard. Encounter scavengers fighting for valuable ship parts. Meet other survivors -help others to help yourself. An action platformer with metroidvania elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742510/header.jpg?t=1758275233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742510/header.jpg?t=1758275233",
+    "coop": false
   },
   {
     "appId": 1425580,
@@ -116161,8 +116116,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Andalia is a fantasy real-time strategy game (RTS) with a diverse range of civilisations, resources and environments. Build up your town and lead your forces into war against enemy players. Alternatively you may construct a monument and hold it long enough to reach victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743880/header.jpg?t=1703354105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743880/header.jpg?t=1703354105",
+    "coop": true
   },
   {
     "appId": 1758200,
@@ -116512,8 +116467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Abettor is a top-down shooter where enemies constantly spawn all around you. In this game, not only does the world generate around you, but the enemies do as well. Kill as many enemies and achieve your highest score. How many can you kill in Abettor?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743120/header.jpg?t=1679533410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1743120/header.jpg?t=1679533410",
+    "coop": false
   },
   {
     "appId": 1717810,
@@ -134856,5 +134811,50 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346550/57493f5a636b98d5c9b033c316b50e4ac6c4653f/header.jpg?t=1792749121",
     "coop": false
+  },
+  {
+    "appId": 3330620,
+    "name": "Wheelie King 8 - Motorbike simulator 3D",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Realistic 3D motorbike simulator All devices cross-play (IOS,Steam,Android). Steam-deck compatible. Realistic motorbike wheelie game. Customize bikes. Play offline &amp; online. Change bike parts. Spray paint bike parts. Play offline &amp; online Change bike parts Spray paint bike parts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330620/1e8d1c9b5efe55e0c1cd327947e843404f2751a9/header.jpg?t=1790433505",
+    "coop": true
+  },
+  {
+    "appId": 3388220,
+    "name": "Virion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A sci-fi action roguelike with frenetic combat including ranged, melee and dodging",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388220/header.jpg?t=1735709714",
+    "coop": false
+  },
+  {
+    "appId": 2993500,
+    "name": "SHADOWBOX: Mausoleum of Natural History",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Experience the story of life on Earth like never before with SHADOWBOX: Mausoleum of Natural History, a virtual, interactive, and free-to-play museum featuring 3D scans of real fossils.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993500/header.jpg?t=1788885816",
+    "coop": false
+  },
+  {
+    "appId": 3384720,
+    "name": "Disguise Royale",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Disguise Royale, oyuncuların avcılardan kaçmak veya gizlenmiş rakiplerini ortaya çıkarmak için günlük eşyalar gibi dönüşebildiği eğlenceli bir fizik tabanlı çok oyunculu oyundur. Parti oyunları için mükemmel ve kahkahalarla dolu anlar için ideal!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384720/header.jpg?t=1776253291",
+    "coop": true
+  },
+  {
+    "appId": 1761730,
+    "name": "NeverRage",
+    "kind": "free",
+    "genre": "Action",
+    "description": "NeverRage is a third-person online role-playing game, with action &amp; tab-targeting combat that combines theme-park and open-world sandbox experiences. -Craft &amp; Survive -Lobby The Chief -Expand The Castle's Influence",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761730/352da29616e1c136f0d9f5c30bb5816bfd1be93c/header.jpg?t=1793736007",
+    "coop": true
   }
 ];
