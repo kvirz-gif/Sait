@@ -17657,7 +17657,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Try PURLOIN for free: sneak onto a monster-guarded dark island, stack everything you can carry on your head and wobble home to build your island in the sky. Join a friend who owns the game to play together, and keep your island when you get the full game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669310/772cdd46a679df70596002f674b50bf0f0ff6508/header.jpg?t=1796250767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669310/98079528b420378362cd757c57cc5a1cc4da27bd/header.jpg?t=1796858809"
   },
   {
     "appId": 5650000,
@@ -17683,7 +17683,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "This is a demo. And you're just an intern training to become a Game World Maintenance Worker. Figure out how to gather ingredients and brew potions to send to the heroes. Along the way, clean up the mess left behind by your work. Make it spotless and fill all the slots with full potions.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553810/b1442abee60d85954098f460c6d93206a4fa4014/header.jpg?t=1794979840",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553810/b1442abee60d85954098f460c6d93206a4fa4014/header.jpg?t=1796804902",
     "coop": false
   },
   {
@@ -17837,7 +17837,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Co-op PS1 horror on a North Sea trawler for 1-4 players. Fish, steer through the storm, keep the engine alive and watch the cameras while the jobs split you up. There's one more aboard than there should be, and you'll hear it before you see it.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407340/db21718b45f84801d9b23a824ab9a143f1181011/header.jpg?t=1793641141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407340/80d3f7d485a2d72fc932c350f62eb4486504ff3a/header.jpg?t=1796770372"
   },
   {
     "appId": 4826310,
@@ -17999,7 +17999,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free demo of Things Left Unsaid, a tiny cozy ASMR game. Spend three quiet days piecing five broken antiques back together and finishing them with all five hand tools, then haggle with collectors at the counter, including two rounds of the Curio Gathering.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232430/6ba131af3b6e8dc51f505f13b279d76cc2187d25/header.jpg?t=1796370268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232430/6ba131af3b6e8dc51f505f13b279d76cc2187d25/header.jpg?t=1796719506"
   },
   {
     "appId": 5331330,
@@ -18152,7 +18152,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play solo or grab up to 3 friends for 4-player online co-op and take the city back! Shred hordes of thousands of robots, rip off their parts, hack the big ones and ride them into the crowd. Four kids, one broken key, and a whole city that has to go dark.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407860/4d6e9a4e21f98da4a6a1584e8d2208a77505fb6d/header.jpg?t=1793126457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407860/4d6e9a4e21f98da4a6a1584e8d2208a77505fb6d/header.jpg?t=1796988327"
   },
   {
     "appId": 5261280,
@@ -18278,7 +18278,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try Sumeru Divine Endeavor, a cultivation and sect management game with no need for constant clicking. Recruit disciples, master mystical arts, collect treasures and forge bonds. Cultivate quietly on your desktop, or switch to immersive mode to focus on your sect.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289820/576ed4de30def5780e91bd483df8d4791a32de05/header.jpg?t=1793541709"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289820/576ed4de30def5780e91bd483df8d4791a32de05/header.jpg?t=1796443457"
   },
   {
     "appId": 5429820,
@@ -22507,8 +22507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience a hardcore dark-fantasy RPG where tactical mastery is your only hope. Recruit legendary heroes, brave perilous dungeons, and challenge the very gods who forsook this world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765770/d8c26f1b988f954abc7f3bc982d54b2b1fc511d2/header.jpg?t=1777948611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765770/d8c26f1b988f954abc7f3bc982d54b2b1fc511d2/header.jpg?t=1777948611",
+    "coop": false
   },
   {
     "appId": 4542240,
@@ -49466,15 +49466,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689460/8a47406aa048b8662d47b8e616b6e9f6203c3911/header.jpg?t=1791305674"
   },
   {
-    "appId": 5182510,
-    "name": "Martial Art’s History Demo  ",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Martial Art’s History: Early Republican China kung fu fighter inspired by classic kung fu films. Play varied warriors with unique authentic martial arts. Retro flat art depicts old dojos and arenas, with single-player story and local 2P duels &amp; solid fluid melee combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182510/74739568fd59b4f5ad2fea260d2898156f859a1c/header.jpg?t=1791305622"
-  },
-  {
     "appId": 5363090,
     "name": "RULEBALL Demo",
     "kind": "demo",
@@ -71696,15 +71687,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221120/71b16d7a1fd1e841edff05ec22b9147895be173d/header.jpg?t=1789001083"
   },
   {
-    "appId": 5181120,
-    "name": "Catnip Fever Dreamland Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181120/af6c5799762b50b857ba9a26ee0bc9c9ab794c81/header.jpg?t=1789000369"
-  },
-  {
     "appId": 5036170,
     "name": "The Clues Demo",
     "kind": "demo",
@@ -72063,15 +72045,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196080/3ddaccff6d2018e4f07f5c3bb0916850b18b2cca/header.jpg?t=1788897312"
-  },
-  {
-    "appId": 5181900,
-    "name": "Runecast Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free RUNECAST demo: all of Act 1 and Act 2 up to wave 5 on Easy, ending against the Web Queen. Cast runes, summon heroes, choose promotions and prepare your company at the Forge, the Tent and with equipment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181900/97c68d663dbc386aebb6f251a5b7b07cbb9a6678/header.jpg?t=1792540715"
   },
   {
     "appId": 4633520,
@@ -86704,8 +86677,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "X8 is the next generation Hero Shooter, FREE to PLAY (and crossplay) everywhere! Executing its directive to assemble worthy opponents, the rogue mod X8 has collected characters from across different games. Engage in 5v5 VR battles and restore a path back to their worlds!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763510/header.jpg?t=1741727250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763510/header.jpg?t=1741727250",
+    "coop": true
   },
   {
     "appId": 2660930,
@@ -107872,8 +107845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the world of Freight Hopper. A high-octane first-person parkour experience. Test your spontaneous planning and reach the goal as fast as possible!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763190/header.jpg?t=1693263137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763190/header.jpg?t=1693263137",
+    "coop": true
   },
   {
     "appId": 1915040,
@@ -113155,8 +113128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Line Strike game, you get the role of the commander of a small army. All you need to do is select the type of troops and install it on the battlefield. The game does not require a quick reaction and microcontrol, only knowledge of the stats of your units and tactical ingenuity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1796742703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1796742703",
+    "coop": true
   },
   {
     "appId": 1304510,
@@ -113506,8 +113479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Obama is a third person action-adventure game with bullet-hell inspired combat. Cleanse an unknown alien planet of the beasts that now inhabit it. Find out who is in command and reveal their ultimate goal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763620/header.jpg?t=1642640900"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763620/header.jpg?t=1642640900",
+    "coop": true
   },
   {
     "appId": 1823760,
@@ -115486,8 +115459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "DOT’S HOME is a single-player, 2D, narrative-driven video game that follows a young Black woman in Detroit living in her grandmother’s beloved home, as she travels through time to relive key moments in her family’s history where race, place, and home collide in difficult choices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763520/header.jpg?t=1762876867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763520/header.jpg?t=1762876867",
+    "coop": false
   },
   {
     "appId": 1640880,
@@ -115729,8 +115702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A team based or solo based sci-fi shooter that has various game modes including: 1. Conquest - Capture points to accumulate points. Highest score wins 2. Rush - Bomb objectives or defend. 3. Deathmatch and Team Deathmatch. 4. Capture the flag. 5. Kill confirmed: Collect dogtags from dead players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765040/header.jpg?t=1706636710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765040/header.jpg?t=1706636710",
+    "coop": true
   },
   {
     "appId": 1747650,
@@ -115756,8 +115729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action survival game where you will craft weapons to survive waves of slime monsters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763330/header.jpg?t=1730159164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763330/header.jpg?t=1730159164",
+    "coop": true
   },
   {
     "appId": 1266900,
@@ -115900,8 +115873,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hunted is a free to play game in which you are the last survivor of an alien invasion, you must attack and destroy alien ovals that try and kill you. You can build, craft, and explore.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765060/header.jpg?t=1729025706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765060/header.jpg?t=1729025706",
+    "coop": true
   },
   {
     "appId": 1746890,
@@ -115945,8 +115918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mi Scusi is a casual adventure game following the exploits of the Scusi Man, an unstoppable force of Scusi causing chaos across the world...and beyond! Discover secrets and accomplish tasks in each level to unlock unqiue cosmetics and travel to new locations in this wacky world of Scusi.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763230/header.jpg?t=1637589993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763230/header.jpg?t=1637589993",
+    "coop": false
   },
   {
     "appId": 1669930,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350850/f44389267ee0137f5d2a8b93c595aee860c7c88a/header.jpg?t=1792192618",
+    "coop": false
+  },
+  {
+    "appId": 3353280,
+    "name": "Subvirtual",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Clear the subgrid of cubes without touching the bombs by sorting out how many connections are safe! Happy puzzling!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353280/header.jpg?t=1761772150",
+    "coop": false
+  },
+  {
+    "appId": 3272960,
+    "name": "DEAD LAMB WALKING",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A story about a dead lamb walking.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3272960/header.jpg?t=1739776724",
+    "coop": false
+  },
+  {
+    "appId": 3143990,
+    "name": "Restless Grounds",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Forgotten Polish town, Incident at a soviet military base and hellish monsters... This is a horror investigation story... Will you stop the relentless fight, or give into it?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143990/header.jpg?t=1734010665",
     "coop": false
   }
 ];
