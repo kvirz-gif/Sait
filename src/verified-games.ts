@@ -2251,8 +2251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Build the strongest team of pets and tussle with your friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714040/header.jpg?t=1794573220"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714040/header.jpg?t=1794573220",
+    "coop": true
   },
   {
     "appId": 3889960,
@@ -8376,7 +8376,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Racing",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660730/88343b3b66ef97bd584f9d76f562692fc07d4879/header.jpg?t=1796121786",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660730/88343b3b66ef97bd584f9d76f562692fc07d4879/header.jpg?t=1796983112",
     "coop": true
   },
   {
@@ -8403,7 +8403,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Try Writelings free with the Night Owl. A small illustrated writer sits in the corner of your screen and works on a book of their own, but only while you type. Longer books and more writers are in the full game, and your demo progress carries over.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570680/9e1d9e924ac03172f8ceb7a43341f81ff56b4e85/header.jpg?t=1795532202",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570680/9e1d9e924ac03172f8ceb7a43341f81ff56b4e85/header.jpg?t=1796750664",
     "coop": false
   },
   {
@@ -8422,7 +8422,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Snow. Parcels. Neighbors. A cozy winter week as the new mail carrier on a buried street. Shovel, chip ice, and let Dougie the dog sniff out what's under the drifts. Everyone on the lane needs a favor. Some will even say please.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592390/dd4e272afd8e59772c848f45f39db3bb8720919d/header.jpg?t=1794994033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592390/dd4e272afd8e59772c848f45f39db3bb8720919d/header.jpg?t=1796718222"
   },
   {
     "appId": 5564490,
@@ -8592,7 +8592,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the private performing arts college full of love and dreams - Xingmengdian~! The sweat of youth and dreams is sprinkled in every corner of the college. Come and experience a happy and colorful campus life with the idols you meet!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543960/header.jpg?t=1794287396",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543960/header.jpg?t=1796892615",
     "coop": false
   },
   {
@@ -8601,7 +8601,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A tiny medieval village lives on top of your taskbar. Every file you delete falls from the sky, and its little villagers turn your digital trash into new ideas, buildings and festivals. Watch a lone campfire grow into a walled town while you work.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465230/bf8dec063b3f2cab77c637839fbb10bedd84d437/header.jpg?t=1795342383",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465230/bf8dec063b3f2cab77c637839fbb10bedd84d437/header.jpg?t=1796731235",
     "coop": false
   },
   {
@@ -8656,7 +8656,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fallgate is a dynamic multiplayer arena FPS inspired by classic arena shooters, featuring advanced movement, projectile-based weapons, wallbangs and competitive PvP combat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1796250556"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1796756267"
   },
   {
     "appId": 5230000,
@@ -8692,7 +8692,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A free-to-play MMORPG where two rival nations wage open-world war. Build a class-free hero, master magic, push your gear up a deep +N upgrade path, and fight for your town in massive PvP, on a modern engine and in HD.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243580/1aca9410b5bb55501a6a209d6e419e0aef15cb6c/header.jpg?t=1793680334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243580/1aca9410b5bb55501a6a209d6e419e0aef15cb6c/header.jpg?t=1796376584"
   },
   {
     "appId": 5512180,
@@ -8700,7 +8700,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512180/f61200ffb21378ba1feb10e9d7f4084faa79f012/header.jpg?t=1795502862",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512180/f61200ffb21378ba1feb10e9d7f4084faa79f012/header.jpg?t=1796675611",
     "coop": true
   },
   {
@@ -8727,7 +8727,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "A philosophical, character-driven sci-fi adventure blending visual novel storytelling, dungeon exploration, and turn-based combat. Play as Adrian, a legendary mercenary. Pilot a Mana Mecha into uncharted Rifts, meet people on other paths, and witness civilizations collide as the old order falls...",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624100/b8c1c039aca1e84ae171f12910df84c54ab90935/header.jpg?t=1795495458",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624100/b8c1c039aca1e84ae171f12910df84c54ab90935/header.jpg?t=1796618970",
     "coop": false
   },
   {
@@ -8736,7 +8736,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Chinese folk horror × idle turn-based. Lead mercenaries through ten eerie regions in Nightbound: recruit from the roster, assign skills, farm affix gear, then watch auto-battles unfold line by line in the combat log. Gear sets your ceiling; formation decides how the fight plays out.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499900/1767202359db6f62e22f962f88e56c271a1b544a/header.jpg?t=1795510426",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499900/1767202359db6f62e22f962f88e56c271a1b544a/header.jpg?t=1796632360",
     "coop": false
   },
   {
@@ -8907,7 +8907,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A desktop companion game. Open a tiny window on the screen to a distant place.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135810/64310ea9920aa33e9e3fa09fcadd661732b43bb3/header.jpg?t=1794287656",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135810/64310ea9920aa33e9e3fa09fcadd661732b43bb3/header.jpg?t=1796990943",
     "coop": true
   },
   {
@@ -72460,15 +72460,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119870/7dac8a40a3c2e6083bf4c228ee30f6790e94d3be/header.jpg?t=1795002026"
   },
   {
-    "appId": 5158480,
-    "name": "Pointless Climb Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Escape an impossible abyss as Ilia Movahed in a brutal, parkour climber. Execute precision vaults, wall climbs, and high stakes jumps to reach the summit. There are no checkpoints. one simple mistake will send you tumbling back to the start.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158480/61e3e77db0e1bd9f859041ca6ad90349fab3a951/header.jpg?t=1795285311"
-  },
-  {
     "appId": 5128940,
     "name": "PSYCHO CASKET Demo",
     "kind": "demo",
@@ -72485,15 +72476,6 @@ export const verifiedGames: Game[] = [
     "description": "Burn flesh‑eating chocolate with your flamethrower, solve puzzles, uncover the truth behind the ChocoPhobia Protocol, and survive Cocoa Bruno — the Fudgeborn. The chocolate is rotten. Don’t eat it!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852000/6f48be48161dbc7bbdf7bc1a2f40d2814a3cecb0/header.jpg?t=1791744183"
-  },
-  {
-    "appId": 5157990,
-    "name": "Backmarkers Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Three race weekends with the worst team in the National League. Two cars, live pit-wall strategy, fuel and tire calls as the weather turns, and a garage full of parts nobody can quite vouch for. A slice of the full racing management sim.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157990/a6562d9c760cb7341b13fd1b7f70a79a6b47087d/header.jpg?t=1788941183"
   },
   {
     "appId": 4627080,
@@ -95559,8 +95541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Fly through Subspace, build your own ship, and engage in epic battles. Mine asteroids and research new technologies. Uncover the origins of the alien homeworld by solving weekly events in this Co-op PvE MMO.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717290/header.jpg?t=1784450907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717290/header.jpg?t=1784450907",
+    "coop": true
   },
   {
     "appId": 2351420,
@@ -100176,8 +100158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Feel like your life is going in circles? Let's go in circles together! Collect, shoot and taunt your way to victory against your opponents or join them to fight zombie robots for the top of the leaderboard. Then use your winnings to customize!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714270/header.jpg?t=1677546214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714270/header.jpg?t=1677546214",
+    "coop": true
   },
   {
     "appId": 2188230,
@@ -110184,8 +110166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crash-land onto a unique and hostile alien world and begin your fight to survive. Face its inhabitants, upgrade your technology, create outposts &amp; bases, and find a way to repair your ship. Explore the beautifully strange terrain, all while blasting and crafting your way off of the planet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715750/header.jpg?t=1795443802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715750/header.jpg?t=1795443802",
+    "coop": false
   },
   {
     "appId": 1999680,
@@ -116196,8 +116178,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help guide a young boy escape a terrible nightmare in a castle. Discover the long buried secrets within the dark.The Fortress of Varnolis is a mystery horror game where you explore the deepest reaches of the ancient Fortress that you have awoken within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714010/header.jpg?t=1659076332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714010/header.jpg?t=1659076332",
+    "coop": false
   },
   {
     "appId": 1760510,
@@ -116619,8 +116601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "​A VR-first, real-time, chess-family strategy board game for 2 to 4 players (AIs included). With very simple and elegant rules, move your pieces, shoot enemies, and the last Leader standing wins.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714760/header.jpg?t=1632802137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714760/header.jpg?t=1632802137",
+    "coop": false
   },
   {
     "appId": 867660,
@@ -116682,8 +116664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A police detective returns to his abandoned hometown, where he must confront his past and an unsolved case draped in shadows. Follow Peter Bennet through a first-person, puzzle-solving horror game, and sample the mystery and heavy atmosphere of Westwood Shadows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717810/header.jpg?t=1659774676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717810/header.jpg?t=1659774676",
+    "coop": false
   },
   {
     "appId": 1727040,
@@ -117087,8 +117069,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EFO is a side scrolling platformer, wherein you control an alien who has crash landed, and must reach the top of the mountain in order to call for a ride home before the battery on your distress beacon runs out. The climb is difficult, but you have the power of telekinesis!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718070/header.jpg?t=1670243532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718070/header.jpg?t=1670243532",
+    "coop": false
   },
   {
     "appId": 1722570,
@@ -117132,8 +117114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter this crafting-driven Metroid-like game to plunge deep into your emotions. You must craft spells to defeat monsters plaguing your heart, and explore a dreamscape to unlock the skills needed to defeat your nemesis.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717050/header.jpg?t=1666987182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717050/header.jpg?t=1666987182",
+    "coop": false
   },
   {
     "appId": 1592680,
@@ -117177,8 +117159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Magister: The First Two Days gives you the chance to begin your investigation in this murder-mystery card-battler RPG. Build and customize your deck to fight in battles, or use ‘Tactical Diplomacy’ to pacify those who stand in your way. Gather clues and investigate the death of your predecessor!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716720/header.jpg?t=1630517932"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716720/header.jpg?t=1630517932",
+    "coop": false
   },
   {
     "appId": 1710570,
@@ -134854,6 +134836,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Find and free the hidden Ghosts spread throughout distinct Arcade Game Worlds, and create your own ones!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888450/header.jpg?t=1783734386",
+    "coop": false
+  },
+  {
+    "appId": 5138050,
+    "name": "Call of The Cur(s)e Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138050/ce8215f7c6a9d14b23ac780109db6a6208756509/header.jpg?t=1791328379",
+    "coop": false
+  },
+  {
+    "appId": 5377810,
+    "name": "Warring Kingdoms: Chronicles of War Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A RPG where you build and rule a fantasy kingdom, manage resources, command large-scale battles, and use your character's abilities to change the course of war.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377810/94bd95b6feec11bd7f89a956123b685bb708d0d0/header.jpg?t=1791326344",
     "coop": false
   }
 ];
