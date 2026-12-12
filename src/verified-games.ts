@@ -1505,7 +1505,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You must stay alive in this horror/puzzle adventure. Try to survive the vengeful toys waiting for you in the abandoned toy factory. Use your GrabPack to hack electrical circuits or nab anything from afar. Explore the mysterious facility... and don't get caught.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721470/00ca34a0c863a8d86c6582904249216d6aa263bd/header.jpg?t=1791907814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721470/00ca34a0c863a8d86c6582904249216d6aa263bd/header.jpg?t=1791907814",
+    "coop": false
   },
   {
     "appId": 1997040,
@@ -9087,7 +9088,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Welcome to the world of controlled burning! A casual puzzle game about controlled burning: setting fire to grassland before spring, so the dead grass burns away and the field never turns into forest. You are the one trusted to do it. This demo includes 10 stages, tutorial included. Enjoy!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513500/9295cfc94fd57e779f574d7b15075a04a2d91df4/header.jpg?t=1796004964",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513500/9295cfc94fd57e779f574d7b15075a04a2d91df4/header.jpg?t=1796965558",
     "coop": false
   },
   {
@@ -9124,7 +9125,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Battle dangerous Wanderlings! Explore mysterious floating islands, collect magical Manabies, even the rarest ones, and take care of them. Build your own flying base. Manabies is an action-adventure game where a little logic and mathematical thinking go a long way in battle.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548100/665d21ce27250c6daa53d98614928dde14222bad/header.jpg?t=1794992832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548100/665d21ce27250c6daa53d98614928dde14222bad/header.jpg?t=1796655204"
   },
   {
     "appId": 4463600,
@@ -9214,7 +9215,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Tear through waves of doodle enemies in a fast-paced FPS where the Pencil, Stapler, and Paintbrush are your weapons. Keep moving, chain kills, and finish stunned enemies by tearing them apart.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4632380/62e1035b9485eba429ad0e5c4b396f341d901218/header.jpg?t=1793527053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4632380/62e1035b9485eba429ad0e5c4b396f341d901218/header.jpg?t=1796661435"
   },
   {
     "appId": 5130320,
@@ -9223,7 +9224,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free dark fantasy MMORPG in your browser and on PC. Climb 150 floors of the Raven Tower in turn-based battles, join a brotherhood for team expeditions and brotherhood wars, test your build in the PvP arena, forge your gear and trade loot with other players.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130320/b7d2df9382ede8270228e85d800cd526abb55e57/header.jpg?t=1794748867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130320/b7d2df9382ede8270228e85d800cd526abb55e57/header.jpg?t=1796677945"
   },
   {
     "appId": 5351540,
@@ -9267,7 +9268,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your mic or type: SAY ANYTHING—the robots understand! In this sci-fi adventure, talk to characters in your own words and command them to manipulate the world as you hunt a spy. Explore a tropical island where machines have real personalities and emotions. Total conversational freedom.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1796085449",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1796689528",
     "coop": false
   },
   {
@@ -9276,7 +9277,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Ticker &amp; Trade is a multiplayer financial simulator. Trade stocks, options &amp; bonds on a live order book, run Corporations &amp; Mutual Funds, invest in Commercial Real Estate, race at the Turf Club, mine Crypto &amp; run Power Grids, and curate Fine Art Museums to build your empire!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012600/63cb9c95f8f64e67e8ba5d0855120d8859b64043/header.jpg?t=1796075668",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012600/63cb9c95f8f64e67e8ba5d0855120d8859b64043/header.jpg?t=1796939187",
     "coop": true
   },
   {
@@ -9322,7 +9323,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "LASTHIT is an original indie game that blends tactical strategy, roguelike elements, and deck-building. As the commander, you defend against monster invasions by positioning your troops and increasing your combat power—striking with the last hit to eliminate enemies before they go berserk.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533970/4be0c6069ceba04ddaff4949ab559ab3dac2126b/header.jpg?t=1794821172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533970/4be0c6069ceba04ddaff4949ab559ab3dac2126b/header.jpg?t=1797050029"
   },
   {
     "appId": 5288310,
@@ -9438,7 +9439,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Pilot a combat mech in this solo survival shooter. Aim BASTION’s Gatling, dash through swarms and upgrade your weapons as you fight. Hold Solargraben for 15 minutes, face KILN-9 and earn VECTOR for future runs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592560/4511d5ab38c240e7fce649e4bdf823c9a9d078b0/header.jpg?t=1795467383",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592560/4511d5ab38c240e7fce649e4bdf823c9a9d078b0/header.jpg?t=1797027208",
     "coop": false
   },
   {
@@ -9447,7 +9448,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342980/10606887a353ce455684a6602c0fdb2abfddd993/header.jpg?t=1795445751",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342980/8ed866cbbff48087f7f980102704c8f5d0380a92/header.jpg?t=1796289646",
     "coop": true
   },
   {
@@ -9466,7 +9467,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An incremental multiboxing game where you run every game at once on one PC. Build a grid case, pull games from blind boxes, place keyboard plugins, and raise Keysprites to hit keys for you. This free demo covers the first two generations (22 games).",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560150/d5589da1d85d23eaf37f0926871efaa596576796/header.jpg?t=1796002426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560150/d5589da1d85d23eaf37f0926871efaa596576796/header.jpg?t=1796475286"
   },
   {
     "appId": 5557500,
@@ -43656,8 +43657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "„The Simple Balance“ is a tactical turn-based RPG. Explore a dark fantasy world and defeat enemies with magic spells, mighty weapons, and learned abilitys. Manage your team and deploy them promisingly to win the battle. Find out what is going on in this mysterious world and why you are here.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719480/header.jpg?t=1769091301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719480/header.jpg?t=1769091301",
+    "coop": false
   },
   {
     "appId": 2113500,
@@ -59905,15 +59906,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233760/c26f82f6df93b38a9912243a371b83dc91375367/header.jpg?t=1790330442"
   },
   {
-    "appId": 5159340,
-    "name": "Orcthal Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "You are the raid. Play as an orc warrior carving through armies in this 3D survivors-like. Auto-cast devastating abilities, level up with powerful perks, loot the fallen, pillage their settlements and come back again, and again, stronger!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159340/0ebceb4844f240d0d11a94acde0b0bcb3a2777d1/header.jpg?t=1793785906"
-  },
-  {
     "appId": 5257240,
     "name": "AutomaticBox Demo",
     "kind": "demo",
@@ -63764,15 +63756,6 @@ export const verifiedGames: Game[] = [
     "description": "Nanotinker is an isometric 3D plateformer. Use your tools and your mind to evolve in an abstract universe that blends known plateformer and puzzle features. Unriddle environmental puzzles, progress and outsmart traps to unravel a mysterious story.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224870/4470df33e1fe54c91ba43370012e95af8f900061/header.jpg?t=1789995854"
-  },
-  {
-    "appId": 5159670,
-    "name": "Slop Slop Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The swamp is hungry. The hut demands tribute. And you? You're just trying to survive. Slop Slop is a co-op survival game for up to 8 players. Each day, a mysterious hut in the swamp demands a new offering of food. Fail to deliver, and… well, let's just say the swamp doesn't do eviction notices.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159670/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1791550916"
   },
   {
     "appId": 5124070,
@@ -72352,15 +72335,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176450/048965cda8e49b4b35faba2b4dbcef884b074f27/header.jpg?t=1789498287"
   },
   {
-    "appId": 5159140,
-    "name": "Octbuster: Video Rental Store Cleanup Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of Octbuster, a physics sim meets a tidy-up game. Over 10,000 VHS tapes and an octopus with tentacle arms to scoop them up by the armful. A cart buddy, a kitten army, a buried arcade, co-op multiplayer, and no generative AI. Your save carries into the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159140/22294f6e48759f6938e86ae6c92c91be3ef9df26/header.jpg?t=1795623465"
-  },
-  {
     "appId": 4918980,
     "name": "Sharehouse (Demo)",
     "kind": "demo",
@@ -77417,15 +77391,6 @@ export const verifiedGames: Game[] = [
     "description": "An Action Roguelite where Aggressive Play is Rewarded Handsomely! Explore a Non-Euclidean Dungeon filled with hidden mysteries in this oh so cute adventure about a catling and his sentient floating sword!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129100/c029484c9244bb911d952443af4397fb7b06890d/header.jpg?t=1795929032"
-  },
-  {
-    "appId": 5159320,
-    "name": "Corposlop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Corposlop is an automation game that lives on your desktop. Harvesting resources using bureaucracy, and refine it into components to feed the corporate machine. Make advanced factories and efficient pipelines to make the most out the limited land you have.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159320/95ed1080d4b6bfa2688279f4debc74c74a17f61b/header.jpg?t=1788154029"
   },
   {
     "appId": 5122730,
@@ -87198,8 +87163,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Collectible cards spring to life in this wacky Tactical CCG. Assemble a deck to challenge your friends and rivals, and engage in glorious CARD BATTLES! Will you choose fearsome dragons, or the deadly squirrels?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719390/header.jpg?t=1746323746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719390/header.jpg?t=1746323746",
+    "coop": true
   },
   {
     "appId": 2630100,
@@ -95586,8 +95551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "inAntrum Prototype is the first 90-minute entry into the mystical fantasy world of Antrum. Play an atmospheric 3D action-adventure RPG in which you infiltrate the capital city of Haven as Fynn and experience exciting adventures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718700/header.jpg?t=1684348913"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718700/header.jpg?t=1684348913",
+    "coop": false
   },
   {
     "appId": 2413140,
@@ -113028,8 +112993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mayflower Reflections is an exciting VR film that explores the story of the Mayflower Voyage of 1620. Hear the captivating story of the Plymouth Colony as you are immersed in their journey. Become inspired as you learn how the actions of these early travellers laid the groundwork for modern America.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718860/header.jpg?t=1645703509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1718860/header.jpg?t=1645703509",
+    "coop": false
   },
   {
     "appId": 1805310,
@@ -113433,8 +113398,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A new multiplayer, third-person, horror experience: Escape from an appaling environment by solving different puzzles with the help of your friends, and hiding from a hideous monster... or maybe becoming one ;) Unlock new maps, cosmetics and skins with the new Horror Night DLCs",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721350/header.jpg?t=1756041243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721350/header.jpg?t=1756041243",
+    "coop": true
   },
   {
     "appId": 1871830,
@@ -115692,8 +115657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Race. Compete. Run. Clash head to head with your friends, ducking and weaving obstacle to obstacle until you prove yourself to be the best once and for all.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1720140/header.jpg?t=1636225555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1720140/header.jpg?t=1636225555",
+    "coop": true
   },
   {
     "appId": 1275210,
@@ -116259,8 +116224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this short and light-hearted adventure game, you inadvertently rent a house with a ghost. Should you befriend the ghost, or drive it out of the house? Multiple endings available depending on your choices and the items you find!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719130/header.jpg?t=1633971435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719130/header.jpg?t=1633971435",
+    "coop": false
   },
   {
     "appId": 1451230,
@@ -116844,8 +116809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the procedurally generated world and test your skills in a fast-paced combat combining ranged and melee attacks. Defeat a variety of different enemies and bosses, fight in the arena, collect upgrades and unlock different arrow and trap abilities in this small rogue-like action-adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719100/header.jpg?t=1678464814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719100/header.jpg?t=1678464814",
+    "coop": false
   },
   {
     "appId": 1744620,
@@ -116889,8 +116854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Open world, 3rd Person, Action/Adventure. Dynamic characters, intriguing plot and awesome music. Features multiple endings, secret bonus content and much more. Explore the world and uncover secrets that have long been hidden underneath rust and dust.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721410/header.jpg?t=1631541633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721410/header.jpg?t=1631541633",
+    "coop": false
   },
   {
     "appId": 1384290,
@@ -134854,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A RPG where you build and rule a fantasy kingdom, manage resources, command large-scale battles, and use your character's abilities to change the course of war.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377810/94bd95b6feec11bd7f89a956123b685bb708d0d0/header.jpg?t=1791326344",
+    "coop": false
+  },
+  {
+    "appId": 4799050,
+    "name": "Slop Slop",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The swamp is hungry. The hut demands tribute. And you? You're just trying to survive. Slop Slop is a co-op survival game for up to 8 players. Each day, a mysterious hut in the swamp demands a new offering of food. Fail to deliver, and… well, let's just say the swamp doesn't do eviction notices.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
+    "coop": true
+  },
+  {
+    "appId": 3451060,
+    "name": "Health Insurance Claim Denier",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An incremental game about denying health insurance claims. 🚫",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451060/header.jpg?t=1737769671",
+    "coop": false
+  },
+  {
+    "appId": 3342600,
+    "name": "Letters from the War",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Modern reimagining of text adventure games with a new gameplay and multiple endings. Censor letters coming from soldiers at the front and make the history of your nation.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342600/header.jpg?t=1742600975",
+    "coop": false
+  },
+  {
+    "appId": 2944090,
+    "name": "Crimson Snow Deluxe",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "CRIMSON SNOW DELUXE: A psychological horror RPG where you destroy the world you've created...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944090/486847b6d093becb7b4c71112e8ba041e1428c45/header.jpg?t=1794124430",
     "coop": false
   }
 ];
