@@ -16316,7 +16316,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A frantic word puzzle where letter tiles rise, the board falls, and golden keys must be rescued. Spell fast, trigger orb powers, chase combos, unlock achievements and earn high-scores.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654770/a7cb4ba113384c2d319e658d49c8499079e4f840/header.jpg?t=1783326112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654770/197eabc57a9806a13519b985d4d5333914d48c0b/header.jpg?t=1796889782"
   },
   {
     "appId": 4781090,
@@ -16334,7 +16334,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Forget FOMO! Forget Gacha traps! This ain't no loot grab-fest. You know the feeling when the ladder means nothing. In Rankbreaker, your rank is your currency, and you steal it from your enemies. Every point on The Trophaeum belongs to someone and right now it isn't you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4580920/2c0e991c68ddae4fe74ddd808f72aa117f05a299/header.jpg?t=1794022697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4580920/2c0e991c68ddae4fe74ddd808f72aa117f05a299/header.jpg?t=1796966366"
   },
   {
     "appId": 4622250,
@@ -16577,7 +16577,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Idle Knight turns your clicks, keystrokes, and controller inputs into XP while it runs in the background. Use your PC, grow your knight, build your character, collect skins, open hourly chests, clear dungeons, and climb the ranks.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579750/cafc3815e01fa562767df5b8f8a9d10ac275a32f/header.jpg?t=1795972142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579750/cafc3815e01fa562767df5b8f8a9d10ac275a32f/header.jpg?t=1796746372"
   },
   {
     "appId": 4742780,
@@ -16766,7 +16766,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Pull up a chair at the table. Twelve classic card games: Setback, Hearts, Cribbage, No-Limit Hold'em, Spades, Euchre, Golf, Gin Rummy, Blackjack, Casino, Thirty-One and Solitaire. Wrapped in a cozy cocktail-lounge hub.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/2efd0d85374128b5d038eaea9d722393320703d3/header.jpg?t=1796244970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/db9d0bbe0d7a76e90ac185ef4a86f33746915d03/header.jpg?t=1797105940"
   },
   {
     "appId": 4696950,
@@ -16910,7 +16910,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "&quot;Robot Hospice&quot; is a 2D pixel art adventure game where beloved robots spend their final days in a hospice. As a new staff member, you will gently yet painfully bid farewell to these cherished machines that once lived alongside humans.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3590010/c94acea102da6a641c9d96b019498e399627f200/header.jpg?t=1787491640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3590010/c94acea102da6a641c9d96b019498e399627f200/header.jpg?t=1796994283"
   },
   {
     "appId": 4763650,
@@ -40275,15 +40275,6 @@ export const verifiedGames: Game[] = [
     "description": "Demo For Priority One",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375800/f40d0a4eab19564c6c209993dd78f5d4ce947baa/header.jpg?t=1791555108"
-  },
-  {
-    "appId": 5178710,
-    "name": "Caracol - Wars of Religion in the 17th Century Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Lead your nation through the turbulent events that shaped the 17th century, and face the wars of religion, from the Jülich Succession to the Bohemian Revolt.Relive HistoryAn accurate reconstruction of the events, politics, society, and culture of the 17th century, with over 180 historical commanders and a hundred interactive events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178710/9b67106b5cd6b1a25d2b537833513d6dd44faee0/header.jpg?t=1792939411"
   },
   {
     "appId": 5289460,
@@ -67439,15 +67430,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158960/d18728cd226d97d70e239b1693b2dd9183672d55/header.jpg?t=1789650315"
   },
   {
-    "appId": 5178110,
-    "name": "Rally Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178110/5b1302a5f471e8f2a1061fd8812617b2e8fa98f5/header.jpg?t=1789650221"
-  },
-  {
     "appId": 4689730,
     "name": "StellarDrive Demo",
     "kind": "demo",
@@ -78847,8 +78829,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Set in a fantasy atmosphere inspired by Incan mythology, Pong Temple takes the well-known gameplays of Pong and Brick Breaker and mixes them into a procedural dungeon crawler focused on action and reflexes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757130/header.jpg?t=1764195732"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757130/header.jpg?t=1764195732",
+    "coop": false
   },
   {
     "appId": 2706370,
@@ -106846,8 +106828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a walking simulator developed by Unreal 4. The scene contains a certain amount of fragmented dialogue content. It tells the story of a young girl who left her hometown to venture into the outside world. .......",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758930/header.jpg?t=1667022854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758930/header.jpg?t=1667022854",
+    "coop": false
   },
   {
     "appId": 2093760,
@@ -113857,8 +113839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trial of Empires TD, is a Free to Play 3D tower defense game. Pick your ally and build your strategy with different combinations. Compete with other players on the Leaderboards with Single-Player or CO-OP game modes",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1756090/header.jpg?t=1719910403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1756090/header.jpg?t=1719910403",
+    "coop": true
   },
   {
     "appId": 1758390,
@@ -113866,8 +113848,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to evolve your brains, my lovely idiots. Seriously, this is a casual and entertaining multiplayer game, with a little brainstorming. Just have fun with others.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758390/header.jpg?t=1646211097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758390/header.jpg?t=1646211097",
+    "coop": true
   },
   {
     "appId": 1541220,
@@ -115198,8 +115180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help an old axolotl bring life back to a dying island in the Time on Frog Island Prologue - a small, self-contained, mini adventure and prelude to the full Trading Time game. Download the prologue for free and be sure to wishlist the full game if you enjoyed this first mini-adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755950/header.jpg?t=1784224980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755950/header.jpg?t=1784224980",
+    "coop": false
   },
   {
     "appId": 1681160,
@@ -115243,8 +115225,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Touch the dots to collect pointskeep high 'point per second' in singleplayIn multiplay, get the most points within the time limitMove : WASD or Arrow key and Space barDraw : Mouse buttonWave ON OFF : F key",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1756920/header.jpg?t=1679634400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1756920/header.jpg?t=1679634400",
+    "coop": true
   },
   {
     "appId": 1758450,
@@ -115252,8 +115234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "仙侠类次时代MMORPG游戏，加Outpop1102，领20元红包~",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758450/header.jpg?t=1642144690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758450/header.jpg?t=1642144690",
+    "coop": true
   },
   {
     "appId": 1270910,
@@ -115972,8 +115954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "10 minutes and you are free. Only 10 minutes and you will not be asked for anything else. Stay in these cells for 10 minutes and you don't have to come back here anymore. But at the same time, only one condition is required of you..... Be attentive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758200/header.jpg?t=1756316699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758200/header.jpg?t=1756316699",
+    "coop": false
   },
   {
     "appId": 1514100,
@@ -116080,8 +116062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Join Cubert, a 3rd dimensional shape, on his quest to escape the 2nd dimension. Navigate puzzles by morphing Cubert's form and interacting with the world to escape back to the 3rd dimension.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757430/header.jpg?t=1728322492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1757430/header.jpg?t=1728322492",
+    "coop": false
   },
   {
     "appId": 1746870,
@@ -116233,8 +116215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Fast-paced racing game in a retro 80's neon style.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755980/header.jpg?t=1695294906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755980/header.jpg?t=1695294906",
+    "coop": true
   },
   {
     "appId": 1691400,
@@ -133751,15 +133733,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5178850,
-    "name": "Nightshift; Nowhere Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178850/01fc060b8375e6d353dec5c7fc902dafd696a100/header.jpg?t=1792927836",
-    "coop": false
-  },
-  {
     "appId": 5230040,
     "name": "Coastal Cargo Demo",
     "kind": "demo",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311740/3a66e130f7338f21aa9273936ffc24056158aaad/header.jpg?t=1791225916",
+    "coop": false
+  },
+  {
+    "appId": 3350820,
+    "name": "The Crossroads",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Serve customers and guide their stories to their best, or worse, endings. Help resolve their conflicts with a chat and a drink!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350820/header.jpg?t=1734470508",
+    "coop": false
+  },
+  {
+    "appId": 3300480,
+    "name": "POCKET MYSTERY EP DX",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A surreal, murder-mystery puzzle game originally designed for the GameBoy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3300480/header.jpg?t=1786663194",
+    "coop": false
+  },
+  {
+    "appId": 3286140,
+    "name": "Providentia Academy",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Providentia Academy is a 2D visual novel with the themes of romance, mystery and horror.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286140/header.jpg?t=1734423666",
     "coop": false
   }
 ];
