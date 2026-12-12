@@ -3269,7 +3269,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape Baldi's schoolhouse again in this new remastered version of Baldi's Basics Classic! Use stealth and strategy to collect all 7 notebooks and win! Featuring three games in one, gameplay improvements, a more authentic art style, accessibility improvements, and brand new ways to play!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712830/header.jpg?t=1723051067"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712830/header.jpg?t=1723051067",
+    "coop": false
   },
   {
     "appId": 4510830,
@@ -7638,7 +7639,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "PLAY FOR FREE WITH FRIENDS! Clean, sort, and restore messy places together. Enjoy a relaxing tidy-up experience or turn up the chaos! Take on jobs, earn money, and build your own cleaning business. Just leave every place cleaner than you found it. How hard could that be?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242050/951d81fa1c6e1386376ac91860db633afcb1c77a/header.jpg?t=1795810259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242050/951d81fa1c6e1386376ac91860db633afcb1c77a/header.jpg?t=1796860974"
   },
   {
     "appId": 5561170,
@@ -7682,7 +7683,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "A career-driven bush flight simulator where judgement, skill and reading the terrain determine whether you make a profit. Take on flying jobs across unforgiving wilderness, build crucial infrastructure and earn a reputation among the island's scattered communities.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891710/6ddfc079aa252491fe4469f8bffc5d3983331c13/header.jpg?t=1795706806",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891710/6ddfc079aa252491fe4469f8bffc5d3983331c13/header.jpg?t=1796302811",
     "coop": false
   },
   {
@@ -7691,7 +7692,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Tayamnica is a third-person puzzle game featuring world exploration. This calm, atmospheric game—free of time limits—transports you to another world where Amelia has ended up after failing to notice a portal that suddenly appeared before her. Help Amelia find her way back to her own reality.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336910/9bfc622937266fd0dc5eaa112a63817d63e10554/header.jpg?t=1795599461",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336910/9bfc622937266fd0dc5eaa112a63817d63e10554/header.jpg?t=1796717128",
     "coop": false
   },
   {
@@ -7719,7 +7720,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try the six training missions of Shield Line: Riot Police Tactics. Read the crowd, form your shield line, negotiate or intervene, and see how every decision shapes the next morning's headline.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555050/fdf47bdfc5e76deb15c49638947c7e1f439bc07d/header.jpg?t=1795184500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555050/fdf47bdfc5e76deb15c49638947c7e1f439bc07d/header.jpg?t=1796737553"
   },
   {
     "appId": 4944120,
@@ -7835,7 +7836,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D action platformer with guns, a surprisingly useful plunger, roguelike runs, co-op and 8-player deathmatch.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430560/afa0644f9d04a1ba32cdefe1e524a52fd516c3c3/header.jpg?t=1794360757",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430560/afa0644f9d04a1ba32cdefe1e524a52fd516c3c3/header.jpg?t=1796747052",
     "coop": true
   },
   {
@@ -7880,7 +7881,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CLETTER Homophone Word Spelling pictures English sounds. 7-color coding (colorful phonics) shows patterns. Spell right → words pop. Each level: tap letters, robot carries them, showing growth + 12 achievements. Switch CN/EN UI. Charts spot weak words &amp; progress. PC numpad adds fun.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302590/79c9a49a679283aecb5d6dbf3be600471e5304b1/header.jpg?t=1794554357",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302590/1e46e6d50490d8dc175bc7c5fb436396eac42caf/header.jpg?t=1796653550",
     "coop": false
   },
   {
@@ -8007,7 +8008,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The land of Myrridon awaits: a living, text-driven fantasy world inside a modern graphical client. Set out from castle Steepmarch into human-voiced quests, RNG dungeons, raids, and a sprawling Mastery Tree. Fully playable by screen reader. Read the world, type your intent, and go deeper.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3665700/66dca9de3e797dd08cdbdae6e378d7bb71525267/header.jpg?t=1795218820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3665700/66dca9de3e797dd08cdbdae6e378d7bb71525267/header.jpg?t=1796400945"
   },
   {
     "appId": 4731070,
@@ -8060,7 +8061,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Simulation",
     "description": "Lead Alma and his companions across a continent torn by war in this free tactical RPG demo. Play through Chapter 9 of Alma's story, command allies in turn-based grid battles, combine their strengths, and enjoy illustrated combat and support conversations.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559740/841a9193eff8cc4c07c851828ce0d541a55ca417/header.jpg?t=1795575068",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559740/841a9193eff8cc4c07c851828ce0d541a55ca417/header.jpg?t=1796484318",
     "coop": false
   },
   {
@@ -26969,8 +26970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A CRPG about how an actual Utopia could be achieved with advanced technology. If you had almost every power imaginable, like controlling free will or altering your DNA and character, how would you use this power?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712320/7bf4da945028245fb8263039c41bd4c306e09beb/header.jpg?t=1776305357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712320/7bf4da945028245fb8263039c41bd4c306e09beb/header.jpg?t=1776305357",
+    "coop": false
   },
   {
     "appId": 4374110,
@@ -70475,8 +70476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Five Likes Please is a fast-paced multiplayer arena shooter. Build your arsenal by obtaining new weapons and buying attachments. Obtain &quot;likes&quot; and buy powerful streaks, such as vehicles and power weapons. We know this game is bad, so as long as we can at least get five likes, that would be great.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709320/header.jpg?t=1723434999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709320/header.jpg?t=1723434999",
+    "coop": true
   },
   {
     "appId": 2899320,
@@ -76374,15 +76375,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035040/805ea84b7b925cc248c9b1c3baca3ef76e4063cc/header.jpg?t=1788302269"
   },
   {
-    "appId": 5154620,
-    "name": "Tumble: A Cozy Dice Roguelite Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tumble's first act, free: five dice, a familiar scorecard, and a shop that breaks the house rules. Two dice sets, fifteen charms, and a boss waiting at ante 4 - win to open a higher stake. Wishlist the full game for all five sets, 53 charms, and endless mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154620/01538020d1bcba0ffe519d15cafb6968ab10a1fb/header.jpg?t=1792192478"
-  },
-  {
     "appId": 5075240,
     "name": "Robokitties: MEGASTRUCTURE Demo",
     "kind": "demo",
@@ -77353,15 +77345,6 @@ export const verifiedGames: Game[] = [
     "description": "Lyden Lys Demo is a knowledge-based metroidvania about an existential journey through a lost homeland. Control the surroundings through music, explore a smoldering world and find yourself. Experience a touching standalone story written specifically for this demo.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132950/60652ec2d309b2817fb1eef51435546e4a94f3ca/header.jpg?t=1789219686"
-  },
-  {
-    "appId": 5155070,
-    "name": "Sky Strike Overdrive Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fast-paced 2D retro synthwave arcade shooter inspired by 80s classics. Take control of an advanced starfighter, dodge endless enemy waves, upgrade your arsenal, and chase the ultimate high score in a neon-drenched sci-fi universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5155070/a5d218ef3bbd180302e7761204bf009ebcbe20e8/header.jpg?t=1787925870"
   },
   {
     "appId": 4877360,
@@ -87737,8 +87720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DFD: Game Master Edition is the ultimate TTRPG toolkit to bring your games to the next level. With the ability to host and manage sessions, create limitless characters and maps, and access exclusive GM tools. This edition offers unparalleled control over your tabletop experiences.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710740/header.jpg?t=1753962939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710740/header.jpg?t=1753962939",
+    "coop": true
   },
   {
     "appId": 2343550,
@@ -100220,8 +100203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an adventure plot game in the pixel style of kesulu. Follow the tourists described by Lovecraft to have an incredible Cave Adventure. In the depths of darkness, there are eyes staring at you",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1711600/header.jpg?t=1675748734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1711600/header.jpg?t=1675748734",
+    "coop": false
   },
   {
     "appId": 2190570,
@@ -110426,8 +110409,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Play backgammon, checkers, and chess versus friends or computer AI with different difficulty levels. Local and online gameplay, with online support for 2 players and 62 spectators. All with voice chat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710720/header.jpg?t=1669903829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710720/header.jpg?t=1669903829",
+    "coop": true
   },
   {
     "appId": 2009730,
@@ -112442,8 +112425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Can a single Unreal Engine developer create a decent online multiplayer shooter with little to no budget? This game has game-modes you know from AAA games. Combined with state of the art graphics and a dynamic time and weather system. Come and see for yourself!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713290/header.jpg?t=1680706903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713290/header.jpg?t=1680706903",
+    "coop": true
   },
   {
     "appId": 1894570,
@@ -116654,8 +116637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Go Home, Mr. Fisk! is a challenging (im)precision platformer, where a single mistake may bring you all the way back to the beginning. Mr. Fisk must make his way up a mountain to get back home to his lake, but climbing is a challenge for a salmon not used to moving on dry land.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1711080/header.jpg?t=1726345663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1711080/header.jpg?t=1726345663",
+    "coop": false
   },
   {
     "appId": 1752430,
@@ -116906,8 +116889,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You play as Joy, a lost controller trying to find their buttons back after you've been smashed to pieces. You will have to cross a cyberpunk style city, and a fantasy filled forest using the simple buttons you can find, and some of the more advanced ones. Good luck, and watch out for dragons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710990/header.jpg?t=1631642373"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710990/header.jpg?t=1631642373",
+    "coop": false
   },
   {
     "appId": 1739360,
@@ -117203,8 +117186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Many go in, only one comes out. In this battle to death metal are you able to gain the title KING* OF THE PIT? Let your viewers mash and find out who headbangs the best - the ideal way to make raffles and giveaways more exciting! *or queen",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710570/header.jpg?t=1729676834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1710570/header.jpg?t=1729676834",
+    "coop": false
   },
   {
     "appId": 1583630,
@@ -134853,6 +134836,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281590/40185c517ba061c6ce79364cdf7aa056589f7fcf/header.jpg?t=1791339545",
+    "coop": false
+  },
+  {
+    "appId": 3381510,
+    "name": "Nephilim",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Battle Angels and Demons alike as Strider Lazarus -  a fighter born again to master Darkness and Light - in this student-made isometric combat game. ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3381510/header.jpg?t=1738375693",
+    "coop": false
+  },
+  {
+    "appId": 2888450,
+    "name": "Hidden Arcade: Hundreds of Ghosts!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Find and free the hidden Ghosts spread throughout distinct Arcade Game Worlds, and create your own ones!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888450/header.jpg?t=1783734386",
     "coop": false
   }
 ];
