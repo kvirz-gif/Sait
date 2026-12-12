@@ -15650,7 +15650,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Looks Fine on Paper is a spatial logic puzzle game. Deduce each room's shape and position from area requirements and clues. Resolve interconnected constraints involving rooms, doors, windows, and furniture. Every decision can affect the entire layout. Can you satisfy every condition at once?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440040/171ea38a07c4de050c2251914ecec4f15b7dc685/header.jpg?t=1795729106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440040/171ea38a07c4de050c2251914ecec4f15b7dc685/header.jpg?t=1796457270"
   },
   {
     "appId": 5173380,
@@ -15758,7 +15758,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "recovery_sewers.vid is a first-person horror game with a found-footage aesthetic. On Halloween night, a game of hide-and-seek in the town's abandoned sewers turns into a nightmare when something else joins the game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328570/f5fce7359c790178fff2bd76b84cf0964f38e0b7/header.jpg?t=1793464434"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328570/947269b07b97ec9eb82a63d34ebe378988f62c8f/header.jpg?t=1796439122"
   },
   {
     "appId": 5452330,
@@ -15794,7 +15794,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down zombie survival game for solo or online co-op play with up to 8 players. Scavenge a procedural world by day: craft, farm, fortify and level skills as you use them. Five days to prepare, then one night against a horde you can't hide from. Can you make it to sunrise?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372800/03b24b91d0322e3c2f29157c8808e5d6d98816b4/header.jpg?t=1795615842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372800/bb2cb682210bf3ae355d94c62fcf5910d518e9a0/header.jpg?t=1797093355"
   },
   {
     "appId": 5483340,
@@ -15830,7 +15830,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418960/7c83128b5b9c1715db21cac68a6e8f8a6968a872/header.jpg?t=1794930709"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418960/74b3349abe86882369b9ae78a0fb9bbc6393e9f3/header_alt_assets_1.jpg?t=1796552441"
   },
   {
     "appId": 5479200,
@@ -16118,7 +16118,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Thirty days. One Ludus. Your chance at glory. Recruit, train and equip gladiators. Watch auto-battles or intervene with quick-time events. Reach 300 Fame to unlock the Primus, then risk your finest fighter in a battle to the death.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467180/bd32503b7bdd2f2360f0c37fd0925ca3859d169e/header.jpg?t=1795944264"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467180/bd32503b7bdd2f2360f0c37fd0925ca3859d169e/header.jpg?t=1797013911"
   },
   {
     "appId": 5469070,
@@ -17089,8 +17089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《大航海征途》是一款航海主题的策略游戏，背景设定为架空的中世纪魔幻世界。在这个世界里，您可以：从单帆船到飞空舰队，亲手打造您的无敌舰队，全服首位建造者更可获得【大航海家】尊享称号;招募传奇船长，借助他们独特的技能纵横四海，书写属于您的航海传奇;经营各港口珍稀货物，通过独特的“订单系统”把握商机，每一次决策都可能让您富甲一方;巧妙搭配各具特色的船长技能，组建专属于您的王牌舰队，掌控海洋霸主的权柄;在公海激战与排名赛中一决高下，用实力证明谁是真正的海上霸主，缔造属于您的辉煌时代。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755840/06e093fd7e38980342ded6b9182a5e8db22fd16e/header.jpg?t=1780888155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755840/06e093fd7e38980342ded6b9182a5e8db22fd16e/header.jpg?t=1780888155",
+    "coop": false
   },
   {
     "appId": 4269810,
@@ -26712,15 +26712,6 @@ export const verifiedGames: Game[] = [
     "description": "Arithmeria is a non-violent RPG for kids that replaces traditional combat with arithmetic questions and realm restoration. Enjoy a full adventure campaign followed by a robust endgame built for grinding and farming!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324870/ab229ee744a04fedf8c34b0fcb062066e67f1cea/header.jpg?t=1792400757"
-  },
-  {
-    "appId": 5177210,
-    "name": "Desktop Fighter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Turn your desktop into a living battleground! In this free-to-play idle RPG, your stickman fighter battles while you work. Collect loot and chests, merge items into stronger gear, improve your build, and hunt for rare tradable items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177210/236485322914f5583ab8c8421014179c2a9b7df8/header.jpg?t=1796468161"
   },
   {
     "appId": 4025880,
@@ -42883,8 +42874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Visit the French National Assembly from home, using your computer, your Steam Deck, or your virtual reality headset.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1753400/header.jpg?t=1753966878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1753400/header.jpg?t=1753966878",
+    "coop": true
   },
   {
     "appId": 3121980,
@@ -62849,15 +62840,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040320/acbeebc245e8be96d85018ea92f98e40a9da10fc/header.jpg?t=1795895861"
   },
   {
-    "appId": 5177250,
-    "name": "Sole Mates: Tidy Up the Shoe Store Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Two thousand pairs of sneakers are scattered across the shop floor and every shelf is empty. Find each shoe's match, read its model and size, then put it where it belongs. No timers, no score, no way to fail - just a shop slowly coming back to order.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177250/498823b0d38438ec9a2a4a78fa38db7294f4c21c/header.jpg?t=1796205862"
-  },
-  {
     "appId": 5013110,
     "name": "Buckaroo Demo",
     "kind": "demo",
@@ -71669,15 +71651,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4311420/4cdcf4e155ba07ce254bc5ac840f64962096c8d8/header.jpg?t=1792430245"
   },
   {
-    "appId": 5176830,
-    "name": "Send More Monsters Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176830/592440acc0e8d69b515ee6faac1e0c14133f84cc/header.jpg?t=1789036878"
-  },
-  {
     "appId": 5135490,
     "name": "LumberBoy Demo",
     "kind": "demo",
@@ -71766,15 +71739,6 @@ export const verifiedGames: Game[] = [
     "description": "The Clues is a challenging logic deduction game set in Paw Town. Play as a cat detective, read the clues, and identify every Criminal and Innocent. No guessing, no luck—every handcrafted puzzle has a unique solution.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036170/51115f6d580e716e9b4311228248e91ae13a3bfb/header.jpg?t=1788994376"
-  },
-  {
-    "appId": 5176960,
-    "name": "VOIDHOLD: Squad Survival Roguelite Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Command three troopers, a combat dog and an eagle-drone against hordes that never stop growing. Give orders, land your own shots and stack synergies until your squad shreds whole waves. A third-person roguelite: hold the line across the demo's first three biomes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176960/dbd4ee10746b2e27fc3c00d968f3d873b1379654/header.jpg?t=1794324024"
   },
   {
     "appId": 5209730,
@@ -72954,15 +72918,6 @@ export const verifiedGames: Game[] = [
     "description": "Step behind the security terminal in this tense psychological game. Review shift directives, scan incoming personnel, and make life-or-death decisions. Trust no one, and quarantine every doubt before the contagion breaches the facility.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179900/6333098d70b7992040be116435e4f4c8312bf365/header.jpg?t=1789366022"
-  },
-  {
-    "appId": 5175980,
-    "name": "Dodgeon Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Dodgeon, a pure-dodge neon arcade game. Two powers, three enemy types, one arena: pick your matchup and survive the flood of projectiles as long as you can. Every run is ranked, with local and online leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175980/27686b33516ed9db95993bfd39b5042191fba7a2/header.jpg?t=1790895862"
   },
   {
     "appId": 5192040,
@@ -76581,15 +76536,6 @@ export const verifiedGames: Game[] = [
     "description": "Join Momotaro on his journey to the Oni King. Match orbs to attack, exploit Fire, Water, and Plant weaknesses, fight alongside your companions, and choose your own path across the island.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024200/657d6c6214447e8e4a177ec97b085c4f3b5b25f2/header.jpg?t=1791817436"
-  },
-  {
-    "appId": 5177060,
-    "name": "Pegs & Sorcery Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Power up your hero party with special orbs in this unique pachinko-style deckbuilder. Smash through enemies, collect soul shards, and strategically upgrade your abilities to defeat increasingly challenging foes in an addictive roguelike adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177060/d95b8e395cf2f61b1dfbde9e6a17313eb67f7591/header.jpg?t=1788359491"
   },
   {
     "appId": 4343680,
@@ -113695,8 +113641,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ibatic is a fast-paced platformer in which you evolve in a fantastic world. Beat the fastest time in each level by sliding, jumping and dashing through various deadly environments using the power of your staff.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751800/header.jpg?t=1642435390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751800/header.jpg?t=1642435390",
+    "coop": false
   },
   {
     "appId": 1855750,
@@ -114694,8 +114640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A sidescrolling 3D adventure shortgame that combines multiple genres and features various action and puzzle sequences. Its artistic approach is supported by powerful visuals, intense atmosphere and a unique game narrative on the boundaries of science-fiction and fantasy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751980/header.jpg?t=1794337467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1751980/header.jpg?t=1794337467",
+    "coop": false
   },
   {
     "appId": 1807410,
@@ -115945,8 +115891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《大城主攻略版》是一款拥有沉浸式体验感以三国时代为背景的战争策略类游戏。军阀四起，天下大乱，玩家化身一代君王带领传世神将征战乱世。天时地利，攻城略地；排兵布阵，革图易虑，全方位展现东方战争艺术的魅力，跟随主公以国之名，平定天下，创太平盛世！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1753490/header.jpg?t=1639376620"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1753490/header.jpg?t=1639376620",
+    "coop": true
   },
   {
     "appId": 1696290,
@@ -116062,8 +116008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "In a remote corner of the Milky Way, you, a star hunter, will control a fleet, take on a wide variety of bounty contracts and missions, and venture into the vastness of space. You will hunt for mysterious items for your employers and explore specific targets in uncharted territory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755920/75b8af0869583be5b98972ede932c24e161ddb7b/header.jpg?t=1795485993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755920/75b8af0869583be5b98972ede932c24e161ddb7b/header.jpg?t=1795485993",
+    "coop": true
   },
   {
     "appId": 1752840,
@@ -116071,8 +116017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deathrun Guys - Bunnyhop is an endless platform running game with the goal of getting the highest score and getting into the top players list. This game features a Bunnyhop mechanic to gain more speed while jumping.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752840/header.jpg?t=1663621181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752840/header.jpg?t=1663621181",
+    "coop": true
   },
   {
     "appId": 1664350,
@@ -116269,8 +116215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Destroy robots and send humans flying by ramming into them as a big angry elephant, or a giant mammoth and cause as much chaos as possible. The objective is simple but it won't be easy. Features fast paced action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755130/header.jpg?t=1756461235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755130/header.jpg?t=1756461235",
+    "coop": false
   },
   {
     "appId": 1695870,
@@ -116341,8 +116287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Friends of little Yus is a speedrunning game, race to the flag as fast as possible to reach the top. New rounds start every 14 days resetting the leaderboard meaning fresh chances for everyone!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752430/header.jpg?t=1662017543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752430/header.jpg?t=1662017543",
+    "coop": false
   },
   {
     "appId": 625340,
@@ -134855,6 +134801,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Cashrooms is an interior design simulator where you can regularly receive items, sell and trade them on Steam to create the room of your dreams.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284020/header.jpg?t=1735842185",
+    "coop": false
+  },
+  {
+    "appId": 5289400,
+    "name": "Jaded Jade Jayden Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Help Jayden get rid of those pesky workers that entered princess Yunlong palace uninvited!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289400/249022f50d23ef9a2cd513a11d01efc56e957a62/header.jpg?t=1791229149",
+    "coop": false
+  },
+  {
+    "appId": 3898260,
+    "name": "Polemista: PROTO-1 - Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Hack terminals, hijack cameras, and outsmart Labyrinth guards as you infiltrate the lockdown shipyard of a dystopian Polish Tricity, a PSX-styled cyberpunk stealth immersive sim.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3898260/c8fac16d8eee3c84fa8047eb8c81c76f986bfd92/header.jpg?t=1791229024",
+    "coop": false
+  },
+  {
+    "appId": 5076810,
+    "name": "Req/s Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076810/04260a92e357f2528d9c8f61d6453819d2f5606a/header.jpg?t=1791228532",
+    "coop": false
+  },
+  {
+    "appId": 5332300,
+    "name": "Lootkeeper: Tidy up the loot Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332300/bc1bfff659e108540ebbbcfd59ab60c37c0c9ccd/header.jpg?t=1791227207",
+    "coop": false
+  },
+  {
+    "appId": 5302910,
+    "name": "The Fallen Chronicles Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302910/9b3ffa21d86f751bd1ec4124359017f430b5b220/header.jpg?t=1791226238",
+    "coop": false
+  },
+  {
+    "appId": 5311740,
+    "name": "RUIN: 35th Anniversary - Definitive Edition Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311740/3a66e130f7338f21aa9273936ffc24056158aaad/header.jpg?t=1791225916",
     "coop": false
   }
 ];
