@@ -2165,8 +2165,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Neighbors: Suburban Warfare is a chaotic online multiplayer party brawler where suburban rivals go to war. Team up with friends in wild PvE and PvP matches, destroy rival houses with everyday items turned weapons, and defend your home using traps, gadgets, and crazy team combos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1732430/80b8baec5e77c8338c3931182b631fbde5c5a083/header.jpg?t=1790698746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1732430/80b8baec5e77c8338c3931182b631fbde5c5a083/header.jpg?t=1790698746",
+    "coop": true
   },
   {
     "appId": 2569510,
@@ -11195,7 +11195,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A creepy toy-room survivors-like. Fight as a tiny toy while a giant Kid watches. Try the Grass and Snow Campaign worlds on tiers I–II, start as Reverant and earn demo coins to unlock Mordrax and Shard. Mom says he's fine.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489380/eb84121cdfceab6f2a4562376e3f0336fdf3a1cd/header.jpg?t=1794706162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489380/eb84121cdfceab6f2a4562376e3f0336fdf3a1cd/header.jpg?t=1796642632"
   },
   {
     "appId": 5421310,
@@ -11573,7 +11573,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The free demo of Climb &amp; Punishment, a physics-throw roguelite fought from the top of a wall. Rain bouncing rocks on the climbing horde, chain kills into slow-mo, stack artifacts, and chase the Steam leaderboard - solo or in local co-op.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399000/607a21a6755dd136c9e3a5f6ff12f17e5cf02ce0/header.jpg?t=1795443637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399000/607a21a6755dd136c9e3a5f6ff12f17e5cf02ce0/header.jpg?t=1796858018"
   },
   {
     "appId": 5416310,
@@ -11591,7 +11591,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Abyssal Merge is a chaotic bullet heaven roguelite where multitasking is your only hope of survival. As a lone captain in a monster-infested ocean, you must fight off waves of enemies while simultaneously catching and merging the fish in your net to unlock game-breaking weapon synergies.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682170/5f11de01dc41195b2539c1016fd54c549923081c/header.jpg?t=1794026422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682170/33dc04f9d48c35f14dad37c8f2af003a1bc775e2/header.jpg?t=1797019719"
   },
   {
     "appId": 5273770,
@@ -11609,7 +11609,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Historical novel with RPG-elements about the Origins of the Rus’ state. Four knyazzes. Four lives. The only mystery. Your decisions influence on who you are going to become, and who you are in the new circle.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445060/dbd53e2252536b5afe7ca72b37ca270e16b56518/header.jpg?t=1796110650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445060/dbd53e2252536b5afe7ca72b37ca270e16b56518/header.jpg?t=1796911881"
   },
   {
     "appId": 4291130,
@@ -11752,7 +11752,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Play the whole first Temptation of Harem of Lies for free: seven Courts, 20 adult anime characters and a named Succubus waiting at the end. Unveil, deduce, banish. Every Court can be won by reasoning alone, and your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462130/47963b36fd1fb564e64cf07ba2e307cc275e0612/header.jpg?t=1795956029",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462130/47963b36fd1fb564e64cf07ba2e307cc275e0612/header.jpg?t=1796847481",
     "coop": false
   },
   {
@@ -11770,7 +11770,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "A chess-fighting game where nothing is captured for free. Every capture drops both pieces into a 3D arena for a real-time 1v1 duel: attack with melee, cast spells, grab powerups! Only the survivor takes the square! An old school, fast-paced 1v1 PVP experience both in local couch-mode or via Steam!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337960/0b080fdaa3c504c62a2bb11bbe4fc1470c069874/header.jpg?t=1796156556",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337960/0b080fdaa3c504c62a2bb11bbe4fc1470c069874/header.jpg?t=1796507951",
     "coop": true
   },
   {
@@ -11788,7 +11788,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "A folk horror action platformer in which you play a boomerang-wielding warrior on a quest for revenge. As Aoife, an orphan raised to hunt monsters, you will face the demonic hordes of the sorceress Morrakhad across abandoned villages, derelict farmland, and hidden caves.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640560/d0033ae66c6cbf97dd3fa8b9bbef44dffad19563/header.jpg?t=1796269632",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640560/d0033ae66c6cbf97dd3fa8b9bbef44dffad19563/header.jpg?t=1796779750",
     "coop": false
   },
   {
@@ -11816,7 +11816,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The free demo of Glacis: all of Act 1. Tower defense on real terrain. You can't block the enemy's road, but you can move the earth: raise the ground to bend their path and put your guns on the heights. Hold fifteen battlefields, from the first operation to the last.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520050/572862da5de162b3e49138eb8d42b4b8689726f2/header.jpg?t=1796223572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520050/572862da5de162b3e49138eb8d42b4b8689726f2/header.jpg?t=1796488947"
   },
   {
     "appId": 5531240,
@@ -11861,7 +11861,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a corrupted digital world in Code Fragment, a 2D puzzle-platformer. Run, jump, and evade hazards, uncover hidden paths, and use visual logic blocks to change rooms, reveal secrets, and find new ways forward.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435300/91c9dca7aa223281a60c40af20f2d8bb2cc8b374/header.jpg?t=1794625221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435300/91c9dca7aa223281a60c40af20f2d8bb2cc8b374/header.jpg?t=1796693429"
   },
   {
     "appId": 5526050,
@@ -76268,15 +76268,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173060/99e1bb553151e830a9947d9f46705dbd922a3527/header.jpg?t=1792208302"
   },
   {
-    "appId": 5165360,
-    "name": "While 1 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Don't touch the walls. While 1 is a minimalist mouse-only action game centered around this simple concept. Create a loop around the level while avoiding obstacles synchronized to the music.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165360/f1ead176695d74af9279641ed0761f2153e2f2ad/header.jpg?t=1790747982"
-  },
-  {
     "appId": 5035040,
     "name": "Too Many CUBES! Demo",
     "kind": "demo",
@@ -76311,15 +76302,6 @@ export const verifiedGames: Game[] = [
     "description": "Live the life of a footballer and play every match with cards. This free demo covers the first half of your debut season - card matches, jokers, transfers and all. Your progress carries over to the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175070/8f14f32770cb8a6c14beaafd2d2aea792aab2e4a/header.jpg?t=1788293526"
-  },
-  {
-    "appId": 5165060,
-    "name": "Beltrunner Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Fly, dodge, salvage, repeat. Beltrunner is a sci-fi bullet-hell horde-survival roguelite: your guns fire themselves while you drift-dodge asteroids, hazards and pirate raiders. Draft 20+ weapons, fuse maxed ones into screen-clearing evolutions, and tear down multi-phase bosses solo or in co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165060/d78f33723ef69bbb1ad38e8f6d4b8d4f96ea0561/header.jpg?t=1789826142"
   },
   {
     "appId": 5170640,
@@ -89998,8 +89980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bulanci is an action multiplayer and easy-to-play party game where you take pillow fights with your frenemies to the next level. Make your sleepless nights memorable by being fluffy and deadly!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1732920/header.jpg?t=1731260922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1732920/header.jpg?t=1731260922",
+    "coop": true
   },
   {
     "appId": 2474900,
@@ -91636,8 +91618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Card Storm Idle is an incremental game with both idle and active playstyles. Research and craft card deсk to earn as much resource as possible! Build up your power and see how far you can get. Bring the card storm down on monsters!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1734280/header.jpg?t=1695519406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1734280/header.jpg?t=1695519406",
+    "coop": false
   },
   {
     "appId": 1903290,
@@ -115045,8 +115027,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A machine-learning utilizing application for immersing in a bundle of multi-world diverting storylines of random interesting scenarios in which the characters are vocally interactable.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730290/header.jpg?t=1638317654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730290/header.jpg?t=1638317654",
+    "coop": false
   },
   {
     "appId": 1806670,
@@ -115072,8 +115054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Become the mayor and build the city of your dreams! In this game, anything is possible. Whatever you can imagine in a city-building and development simulator, you can do. Start from the very beginning and unlock new possibilities for developing your city in Global City!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731270/2744d562b3a68884f79f38c80879502fb59a27b6/header.jpg?t=1796628547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731270/2744d562b3a68884f79f38c80879502fb59a27b6/header.jpg?t=1796628547",
+    "coop": false
   },
   {
     "appId": 1569720,
@@ -115774,8 +115756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dessert Tank is a single-player real time strategy game. Players can combine different parts to create tanks that do different things and build their own army of tanks. Players must quickly adapt to the situation on the battlefield against waves of enemies in order to achieve victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1735400/header.jpg?t=1736698211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1735400/header.jpg?t=1736698211",
+    "coop": false
   },
   {
     "appId": 1763520,
@@ -115828,8 +115810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The world of Opera is fading away! To bring the spirit of music back to life and help restore Lirica to its former glory, join Renatta and new musical friends as they explore the world, solve music puzzles, and restore life to Lirica.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733460/header.jpg?t=1670244325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733460/header.jpg?t=1670244325",
+    "coop": false
   },
   {
     "appId": 1607980,
@@ -116017,8 +115999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "英雄道國際服於2003年研發，提供港澳台地區華人玩家懷舊體驗，非喜誤入。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730910/header.jpg?t=1754462105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730910/header.jpg?t=1754462105",
+    "coop": true
   },
   {
     "appId": 1765040,
@@ -116863,8 +116845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A third person multiplayer virtual dance club featuring live DJ performances",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733280/header.jpg?t=1648695401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733280/header.jpg?t=1648695401",
+    "coop": true
   },
   {
     "appId": 1598180,
@@ -133670,15 +133652,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5164510,
-    "name": "Stick Crisis Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Demo of a game in development (beta). Content, balance and presentation may change before release.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164510/83ba657931eb199471971a6caf62d55ba6cd1ef3/header.jpg?t=1792420320",
-    "coop": false
-  },
-  {
     "appId": 3306050,
     "name": "Potion Problems",
     "kind": "free",
@@ -134117,15 +134090,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A funny story about four cute girls. Join their class and have a good time with this relaxing game!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470430/header.jpg?t=1743346808",
-    "coop": false
-  },
-  {
-    "appId": 5165160,
-    "name": "Unharvest Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Drain the life from everything around you in this reverse-farming incremental game. Infect all that grows, upgrade your plagues, and wither the world until nothing living remains.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165160/1cef0a990452c3fbd445b28f0239ef0354125389/header.jpg?t=1796897710",
     "coop": false
   },
   {
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Wonderland is a top-down turn-based strategy game that requires real-time action, where you'll play as a little girl to learn her inner story and discover the secrets of Wonderland.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3356800/header.jpg?t=1737079245",
+    "coop": false
+  },
+  {
+    "appId": 5304830,
+    "name": "RWR:Renegade Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304830/46d4e8c71280f936eb11ba74e7d55628dbbe6dc3/header.jpg?t=1791299256",
+    "coop": false
+  },
+  {
+    "appId": 5359200,
+    "name": "Honey, I'm an Agent Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359200/407c819a432a7c3408006841567384cc0f424191/header.jpg?t=1791298886",
+    "coop": false
+  },
+  {
+    "appId": 5031250,
+    "name": "The Last Station - Baku Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5031250/0ebb2fe1ed153b14fa4151a83a3aca9b12b8934a/header.jpg?t=1793965731",
+    "coop": false
+  },
+  {
+    "appId": 5248310,
+    "name": "KAARTEL Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "A hidden-movement strategy game: analyze the map, track the thief across Europe, catch them before they escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248310/5962e07f5306b036a4212f0c10fd9f4f7672847c/header.jpg?t=1792756925",
     "coop": false
   }
 ];
