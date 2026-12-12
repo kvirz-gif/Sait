@@ -14399,7 +14399,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Save the Red Box: Prologue is a minimalist precision platformer focused on pure mechanics. Navigate through lethal traps to reach the Red Portal, trigger chaos Mode, and fight your way to the Green Portal to finish the level. No distractions, just skill.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708090/cf7783bb62c5c37d3dba8191d2a6c7b5b961356c/header.jpg?t=1794144208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708090/cf7783bb62c5c37d3dba8191d2a6c7b5b961356c/header.jpg?t=1797027778"
   },
   {
     "appId": 4162150,
@@ -14480,7 +14480,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Arise! This isn't the world you knew, but at least it's a cute one! Explore a turn-based, story driven JRPG that feels alive! Befriend strange, anthropomorphic creatures, wield bizarre, unique weapons, uncover secrets in an interactive world and...pet dancing bats? Just, don't look closer...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/e6ad68dd5095494c0598c74bd9e629ba3d5b177f/header.jpg?t=1783011224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/438e88cc8931d2d0260e682df5c66f6f13d2d7f0/header.jpg?t=1796750193"
   },
   {
     "appId": 4842460,
@@ -14606,7 +14606,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&quot;Even? Odd? Forget the math!&quot; Enter the Collatz Conjecture—mathematics' greatest unsolved mystery—reimagined as a high-speed roguelike action game. Play as &quot;Ichi,&quot; the muscle-brained magical girl, teleporting between lanes to smash back incoming numbers with charge shots!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4495530/6d1e3fdfcb0b02863697d7fe4d68d96785fcd0d3/header.jpg?t=1783257491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4495530/6d1e3fdfcb0b02863697d7fe4d68d96785fcd0d3/header.jpg?t=1796657732"
   },
   {
     "appId": 4835800,
@@ -44822,15 +44822,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168860/c81c175f63570acc7f3593e3fae518c171d9f38d/header.jpg?t=1791419092"
   },
   {
-    "appId": 5173050,
-    "name": "DABANGGU Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play a complete round of Korean alleyway team tag with bots in Ikseon-dong. Run, disguise yourself as street props, outsmart the taggers, and break every captured teammate out of base.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173050/71c0657ccca03eb8542dab90f092918eb376f040/header.jpg?t=1791419002"
-  },
-  {
     "appId": 5159950,
     "name": "Pack or Die Demo",
     "kind": "demo",
@@ -50519,15 +50510,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101480/aca13475b9f0ceacff1020f172b67462e9f04fa9/header.jpg?t=1795594930"
   },
   {
-    "appId": 5173120,
-    "name": "Hair Removal Salon Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Ready your laser, rev up those trimmers, and run your own hair removal salon! Utilize cutting-edge salon tech, leaving clients hair-free and feeling fresh. Manage their pain levels, launch ludicrous sales pitches, and sink profits into gear upgrades and employees. Become a grooming powerhouse!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173120/2ed1dc1c5f24c6a29733675864f0ed7d59d45660/header.jpg?t=1792464807"
-  },
-  {
     "appId": 1799230,
     "name": "Escape: Malice - Friend Pass",
     "kind": "demo",
@@ -55377,15 +55359,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322630/2451276076353738bf549ee2564abee69a3e3743/header.jpg?t=1790796424"
-  },
-  {
-    "appId": 5172710,
-    "name": "Dread of the Deep Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Aim your beam, fire, and choose which side to leave in the dark. Fight overwhelming hordes and combine weapons into powerful builds. Shape your lighthouse with a sprawling talent tree, and uncover what waits beneath the waves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172710/392bed1701535bc306299544cda4dd85c3226029/header.jpg?t=1790786879"
   },
   {
     "appId": 5303040,
@@ -63218,15 +63191,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154710/3e97f301befb26c4a8f49416db388626907ba764/header.jpg?t=1791853045"
   },
   {
-    "appId": 5172200,
-    "name": "JETGRAVE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "JETGRAVE is a fast-paced side-scrolling shoot ’em up for 1-3 players inspired by the arcade and console shooters of the 16-bit era. Take on the first three missions of hostile skies, overwhelming enemy forces, massive war machines, and an abomination that should have stayed buried.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172200/910e1c689a3d5f88aa7051ec9523f6c7c5d1205f/header.jpg?t=1792104414"
-  },
-  {
     "appId": 5256640,
     "name": "Meteor Spin Demo",
     "kind": "demo",
@@ -68852,15 +68816,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036020/2a0bea74e9c1c9837b1d48262eff306c9eed69f4/header.jpg?t=1791115084"
   },
   {
-    "appId": 5172500,
-    "name": "Monster Girl Tactics: Oubliette Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A dark romance SRPG. Pledge your life to feisty and unhinged monstergirls, then defeat your foes using careful positioning and strategical wit. From the downtrodden rise a revolting mafia; join them in a wild hunt for power, revenge, change... and love.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172500/de9c67418784de100380386d2dcb7f3e5c3a46d8/header.jpg?t=1791654531"
-  },
-  {
     "appId": 5180820,
     "name": "Stack the Pack! Demo",
     "kind": "demo",
@@ -72911,15 +72866,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128480/fc81d879fca4ee72c3a80debdf0c32a5bb3f8651/header.jpg?t=1788565170"
   },
   {
-    "appId": 5171870,
-    "name": "AFKTower Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The first 500 floors of AFKTower, a pixel-art idle RPG docked to the edge of your screen: Hell, the Caves and the Surface, 10 key-gated bosses, 12-rarity loot and 4 classes. It keeps earning while closed. The demo keeps its own save: the full game starts from floor 1.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171870/4c8a904d1dd7b45b2b9f38e8d242484bbd256a92/header.jpg?t=1796285430"
-  },
-  {
     "appId": 5032760,
     "name": "Whoever Left the Light On Demo",
     "kind": "demo",
@@ -76203,15 +76149,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a massive factory aboard a moving ark. Melt, separate, and refine chaotic scrap using realistic thermodynamics. Process materials by mass instead of items, craft based on material properties, and optimize complex production lines in strictly limited space.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164020/4c3cf96f66f26f1fc5cd5aa72c2e55dda86d182f/header.jpg?t=1793285653"
-  },
-  {
-    "appId": 5173060,
-    "name": "Coliseum Slap Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Administra tu propio coliseo en este simulador de física en primera persona. Captura gladiadores, lánzalos a la arena, desbloquea mejoras y graba tu propia voz para escuchar cómo reaccionan durante la partida.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173060/99e1bb553151e830a9947d9f46705dbd922a3527/header.jpg?t=1792208302"
   },
   {
     "appId": 5035040,
@@ -111166,8 +111103,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The story is set in nondescript rural junior high scool. Tomoki belong to a club that mix literatureclub and tea ceremony club. That called &quot;Kotonoha Circle.&quot; It was the night he saw Far fireworks. He meets soaked girl in the center of lake.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744570/header.jpg?t=1652009547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744570/header.jpg?t=1652009547",
+    "coop": false
   },
   {
     "appId": 1961750,
@@ -111913,8 +111850,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Revisiting a childhood classic, Beasts of Burden is a disturbing experience that will traumatize your child-self. Explore a Groundhog-Day scenario where all is not as it seems, and discover the horrifying truth lying just under the surface in this impactful psychological horror nostalgia trip.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745430/header.jpg?t=1703199287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745430/header.jpg?t=1703199287",
+    "coop": false
   },
   {
     "appId": 1781140,
@@ -115099,8 +115036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Laserboy escape The Scientist's experimental vision facility without racking up a massive bill. 13 levels of mayhem and confusion in glorious CRT vision. Now with challenging new achievements!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745740/header.jpg?t=1765693883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745740/header.jpg?t=1765693883",
+    "coop": false
   },
   {
     "appId": 1533600,
@@ -115864,8 +115801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Get emotionally involved and challenge yourself with this all new Story Rich RPG adventure! Explore the destiny of Hikari Megami, a young woman mysteriously teleported to Enolu, a world that is being consumed by darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746780/header.jpg?t=1634315112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746780/header.jpg?t=1634315112",
+    "coop": false
   },
   {
     "appId": 1389850,
@@ -116017,8 +115954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Truth Is Pretty Out There. Only you can decipher the mystery of Boomtown USA. Comb a mysterious government base for evidence, investigate the set of a ghost hunt, and unravel the truth, no matter how ridiculous it may be!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745750/header.jpg?t=1702659571"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745750/header.jpg?t=1702659571",
+    "coop": false
   },
   {
     "appId": 1767180,
@@ -116107,8 +116044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kingdom Fall is a simple and challenging 3rd person Action RPG where you play a druid archer that slays hordes of enemies in beautiful landscapes across the lands of a fallen Kingdom. Level up, gain scrolls and power up your skills to slay all evil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746890/header.jpg?t=1633734238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746890/header.jpg?t=1633734238",
+    "coop": false
   },
   {
     "appId": 1743880,
@@ -116242,8 +116179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Serene Asylum is a first-person psychological horror puzzle game. Solve puzzles as you uncover the dark history of the insane asylum and try to escape before you are stuck in game forever. But don't be scared, it's just a game after all, right? Now... if you can read this, you need to wake up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746870/header.jpg?t=1637630378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746870/header.jpg?t=1637630378",
+    "coop": false
   },
   {
     "appId": 1749310,
@@ -116287,8 +116224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this action-adventure game from DASA Studios, play as lone astronaut Jennifer Sousa as she evades deadly robots, solves puzzles to collects access keys, and uncover the secrets of outpost 3 to escape planet Aelea!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747210/header.jpg?t=1633288369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747210/header.jpg?t=1633288369",
+    "coop": false
   },
   {
     "appId": 1649920,
@@ -116539,8 +116476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Axilon: Legend of Artifacts - Prologue is a short linear corridor first-person fantasy action RPG game. Awaken your true power and resist the forces of evil that are trying to destroy your world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745550/header.jpg?t=1729200085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745550/header.jpg?t=1729200085",
+    "coop": false
   },
   {
     "appId": 1561060,
@@ -116665,8 +116602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A casual logic puzzle in the style of cellular automata. Features a 3D top down view and casual music. The objective is to place automaton cubes, hit play and by simulation of the cubes crush all the glass mushrooms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744620/header.jpg?t=1731588654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1744620/header.jpg?t=1731588654",
+    "coop": false
   },
   {
     "appId": 349510,
@@ -134856,5 +134793,68 @@ export const verifiedGames: Game[] = [
     "description": "NeverRage is a third-person online role-playing game, with action &amp; tab-targeting combat that combines theme-park and open-world sandbox experiences. -Craft &amp; Survive -Lobby The Chief -Expand The Castle's Influence",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761730/352da29616e1c136f0d9f5c30bb5816bfd1be93c/header.jpg?t=1793736007",
     "coop": true
+  },
+  {
+    "appId": 5274060,
+    "name": "How To Ride Elevator Like A Human Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A chill puzzle game about an alien trying to understand one of humanity’s strangest social rules: why does everyone avoid eye contact in elevators?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274060/8da235bb82740b533da7280deccde679f3c8fa3a/header.jpg?t=1791249134",
+    "coop": false
+  },
+  {
+    "appId": 4961130,
+    "name": "Ember Camp Knight Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961130/90d6bbd72d845be1abc8957e7f92df88d458547d/header.jpg?t=1791248858",
+    "coop": false
+  },
+  {
+    "appId": 5358620,
+    "name": "Apocalypse Jumpers Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358620/767a52287d3bcda005a42e2347823cb568426440/header.jpg?t=1791247369",
+    "coop": false
+  },
+  {
+    "appId": 5356330,
+    "name": "Chess You Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356330/aa18abc856fd5621e3c8c9420197638da0c73b33/header.jpg?t=1791246628",
+    "coop": false
+  },
+  {
+    "appId": 5334900,
+    "name": "Souls Make Chains Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334900/51e3b583fc2720bd92265b5d69fff5cfac08b3df/header.jpg?t=1791245951",
+    "coop": false
+  },
+  {
+    "appId": 5338120,
+    "name": "Flash Freeze Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338120/75a28e74ff8c08956d1843d55bfd33eee5378221/header.jpg?t=1791245104",
+    "coop": false
+  },
+  {
+    "appId": 5351050,
+    "name": "Beavertale Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Beavertale demo version",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351050/0f715b2912b9194089731e0af4b36b499e48cf14/header.jpg?t=1791244344",
+    "coop": false
   }
 ];
