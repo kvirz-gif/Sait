@@ -6180,7 +6180,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In Waiting is a first-person psychological horror game where you explore a haunted manor guided by Eleanor, an AI-powered ghost. Solve puzzles, uncover dark secrets, and experience true AI conversations that run 100% on your device with zero data collection.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772070/f0f3454092db5a347252b16885c126eef98fc781/header.jpg?t=1795884757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772070/f0f3454092db5a347252b16885c126eef98fc781/header.jpg?t=1796587131"
   },
   {
     "appId": 5300300,
@@ -6189,7 +6189,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a vast pixel-art MMORPG where adventure, progression, crafting, trading, PvE, and ranked PvP shape your journey. Play alone or with others, master your class, conquer powerful bosses, and build your legacy in the world of Elementys.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300300/2b529bcbcd27f2e44ede2cd1642c036eae54266f/header.jpg?t=1794679215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300300/2b529bcbcd27f2e44ede2cd1642c036eae54266f/header.jpg?t=1796823075"
   },
   {
     "appId": 3920400,
@@ -6197,7 +6197,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Land of the Valiant blends RPG, survival, and life simulation in a multiplayer medieval world. Build, produce, trade, and survive in a player-driven economy where Khalendor becomes what its inhabitants make of it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/def7e298ac659914a01fc423963f1ce6afdc2189/header.jpg?t=1795604927",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/def7e298ac659914a01fc423963f1ce6afdc2189/header.jpg?t=1796995115",
     "coop": true
   },
   {
@@ -6242,7 +6242,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starcore is a free-to-play voxel fortress-defense roguelite. Build, mine, research, and fight escalating swarms solo or in four-player co-op. Wage team battles in Corenet, or create and share custom scenarios through Steam Workshop.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/609a030f46b38d1ecd120e3bc355429f5b84c70f/header.jpg?t=1796121223",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/609a030f46b38d1ecd120e3bc355429f5b84c70f/header.jpg?t=1796916717",
     "coop": true
   },
   {
@@ -6360,7 +6360,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&lt;仙途有约&gt;是一款MMORPG动作仙侠游戏巨作，游戏拥有唯美的场景，精良的画面，悠长的故事，难尽的情缘。海市楼台，雾漫灵山，完美诠释国风神韵。宏大背景，曲折剧情，凄美再现仙侠长歌。",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1794636505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1796954493"
   },
   {
     "appId": 5423320,
@@ -6378,7 +6378,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Undealt is an idle RPG that lives in the corner of your screen. Four heroes fight on their own while you work or play — you come back to equip the loot, forge better gear, learn skills and collect cards that rewrite the rules of combat. Free to play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205880/f2a0603edd09251507938ea286c5a484820929e1/header.jpg?t=1794748050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205880/f2a0603edd09251507938ea286c5a484820929e1/header.jpg?t=1796865939"
   },
   {
     "appId": 5562310,
@@ -6404,7 +6404,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Croaked is a frog-themed roguelike survivor where you choose unique frogs, battle massive hordes of enemies, evolve weapons, discover special events, and defeat challenging bosses while creating new builds every run.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267930/6bd2d61b62a64154afa56a44b5756d774d979fde/header.jpg?t=1796058863",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267930/6bd2d61b62a64154afa56a44b5756d774d979fde/header.jpg?t=1796314683",
     "coop": false
   },
   {
@@ -6423,7 +6423,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Destroy &amp; defeat disease in an incremental action game where you guide a white blood cell through the human body. Fight disease, earn Protein, die, and buy permanent upgrades for the cells that follow. Unlock powerful abilities and confront disease bosses. EVERY CELL DIES. YOUR BODY REMEMBERS.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407980/e2ddbd6d8c19563bac426416371e970c645e0530/header.jpg?t=1796085861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407980/e2ddbd6d8c19563bac426416371e970c645e0530/header.jpg?t=1796436287"
   },
   {
     "appId": 5575030,
@@ -6450,7 +6450,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet Tiny Spud, a little potato who lives on your desktop. Watch him binge TV beside your work, cook disasters, play his retro console and wander onto your taskbar. The demo has the first week of his story, two days out and no time limit. Your progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635380/5a65cca7e489bc0380b8a136127f6214bd1b5298/header.jpg?t=1795539372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635380/5a65cca7e489bc0380b8a136127f6214bd1b5298/header.jpg?t=1796758950"
   },
   {
     "appId": 5615020,
@@ -6504,7 +6504,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Relax with 80 free pixel art pictures in this cozy color by number game. Paint them in four styles, from classic pixels to mosaics, toy bricks and sparkling jewels. No timers, no pressure. Just color at your own pace.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478680/b2f0967f5174776100f6c9fc47b154487097c2bc/header.jpg?t=1794864259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478680/b2f0967f5174776100f6c9fc47b154487097c2bc/header.jpg?t=1796307417"
   },
   {
     "appId": 5198770,
@@ -6566,7 +6566,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Drive Japan’s superconducting maglevs at up to 603 km/h. Break speed records, run timetabled services through living countryside, handle emergencies at speed, ride along in the passenger cabin or head out trackside as a spotter.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507480/0ea6357715ecaab8dff6f2d4ed81f6a93f062bbb/header.jpg?t=1795616924",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507480/0ea6357715ecaab8dff6f2d4ed81f6a93f062bbb/header.jpg?t=1797041933",
     "coop": false
   },
   {
@@ -6602,7 +6602,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Aleryos is a free-to-play persistent space strategy MMO. Develop your planets, design fleets, master the Pillars, confront rival players and PvE threats, and build an alliance powerful enough to dominate the galaxy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151020/affc99e0e3b5afbb7981eac8aa32639ae43f4d8a/header.jpg?t=1794921609",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151020/affc99e0e3b5afbb7981eac8aa32639ae43f4d8a/header.jpg?t=1796805137",
     "coop": true
   },
   {
@@ -6657,7 +6657,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "From a veteran 4X developer comes a game of logistics, trade and empire. Lead one of seven European powers from 1500 to 1950: explore the New World, ship its wealth home, industrialise your Capital, and hold an empire that wants to break free. Can you exploit the New World to control the Old?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1796083691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1796900316"
   },
   {
     "appId": 5577750,
@@ -6827,7 +6827,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Step through the varnish and into Van Gogh's The Starry Night. Explore a museum after closing time, talk to the people inside the painting, find hidden objects, and learn the stories behind the art. Free demo of Through the Varnish.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/58c148ba7ca4790dd402a4ca9ee2f9c910898724/header.jpg?t=1796141567",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/58c148ba7ca4790dd402a4ca9ee2f9c910898724/header.jpg?t=1796938366",
     "coop": false
   },
   {
@@ -28337,8 +28337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An online multiplayer game of crafting, survival, civilization building, and player collaboration. Start in the stone age and live, build, and invent your way to higher civilization. Live and die as well as you can, to gain the experience you need to achieve even more in your next life!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1702760/header.jpg?t=1770826645"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1702760/header.jpg?t=1770826645",
+    "coop": true
   },
   {
     "appId": 4341080,
@@ -62865,15 +62865,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275010/97d169cfd7c10aa32f669e367ee6f6e6db33dbb9/header.jpg?t=1790215986"
   },
   {
-    "appId": 5152110,
-    "name": "DESKTOP BUG KILLER Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This desktop incremental shooter pits you against swarms of mechanical bugs spawning from screen edges to destroy your PC core. Grab weapons and shoot to hold back bug waves. Earn gold each run to unlock a massive skill tree, upgrading weapons, damage, desktop pets, special abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152110/ed97edd158634c4ca1758af909e2e3322a647706/header.jpg?t=1792466235"
-  },
-  {
     "appId": 5280570,
     "name": "PixelFall Demo",
     "kind": "demo",
@@ -63340,15 +63331,6 @@ export const verifiedGames: Game[] = [
     "description": "Meteor Spin is a cosmic roguelike deckbuilder where slot mechanics meet planetary defense. Spin the defense slots, trigger explosive module synergies, and protect your planet from incoming meteor storms!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256640/db208ddf6b9674b6821932519336cc36b1275fd7/header.jpg?t=1793545807"
-  },
-  {
-    "appId": 5152390,
-    "name": "Dragon Era: Rogue Slots Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A turn-based roguelite JRPG where every battle begins with a slot machine SPIN! Match elemental heroes, stack relic synergies, and hire delightfully quirky crew from 800+ recruitable members as you sail through strange islands, comedic random events, and treasure-filled adventures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152390/3e2da3a83afc7b50e9f4d0ccf7b2b705605d149e/header.jpg?t=1795786520"
   },
   {
     "appId": 5249540,
@@ -66758,8 +66740,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Enter Freeland, a multiplayer VR MMORPG! Explore vast planets, quest, level up, find epic gear, and battle bosses. Fly through space, race cars, ride dragons, horses and jet skis. Create your own full-body AI avatar, join guilds, or build your own planet, stories and quests!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705390/446639927775b864c4ee40ff9072809fc51c5b79/header.jpg?t=1786741046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705390/446639927775b864c4ee40ff9072809fc51c5b79/header.jpg?t=1786741046",
+    "coop": true
   },
   {
     "appId": 1655420,
@@ -77236,15 +77218,6 @@ export const verifiedGames: Game[] = [
     "description": "Save Us, Doctor Faust! is an immersive medieval doctor simulator where you diagnose diseases, study medicine, and craft remedies from raw ingredients. Examine your patients, grind and distill ingredients, experiment with recipes — and remember: one mistake could cost a life.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163270/8f01a4ed8ba23f1bfde71951d4a7535874db4c36/header.jpg?t=1792601834"
-  },
-  {
-    "appId": 5152400,
-    "name": "National Transit Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A sandbox strategy game. Build your nation's transport network, grow your economy, develop your cities, and raise your people's prosperity. Every map is procedurally generated and unique.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152400/9311604f0489e31e4cda36d0df829a516316c5ed/header.jpg?t=1792192477"
   },
   {
     "appId": 5000220,
@@ -100085,8 +100058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Practisim Designer is a sandbox for budding or expert stage designers to create innovative stage designs for the practical shooting sports like USPSA, IPSC, Steel Challenge, IDPA and others. Design stages, play them and export the written stage briefings to PDF.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701370/bdd434a2de6ca0fc4ae6c0ee23e87bbbb90e8dd0/header.jpg?t=1773433921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701370/bdd434a2de6ca0fc4ae6c0ee23e87bbbb90e8dd0/header.jpg?t=1773433921",
+    "coop": false
   },
   {
     "appId": 2286020,
@@ -106385,8 +106358,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Zleepy is a difficult 2D platformer where you control a super sleepy character that falls asleep every few seconds. Your goal is to get to the bed at the end of each map without dying. You have to keep your character awake, use your abilities and fall asleep in the safest places possible!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701320/header.jpg?t=1664582513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701320/header.jpg?t=1664582513",
+    "coop": false
   },
   {
     "appId": 1573770,
@@ -106781,8 +106754,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a brave Warrior keen in his swordsmanship, a wise Sage spellcasting powerful Magic or an adventurous Bard healing wounded allies. Is that not your take? Then create your own Heroes! Set their Weapons, Skills, Passives and join the battle to prove your own hierarchy through Bloody Efforts.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705410/header.jpg?t=1684530519"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1705410/header.jpg?t=1684530519",
+    "coop": true
   },
   {
     "appId": 1945030,
@@ -108104,8 +108077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Create mechs and battlefield dioramas using built-in photo mode, mecha builder, and level editor. Based on developer tools for our upcoming mecha turn-based tactics game, Kriegsfront Tactics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1703930/header.jpg?t=1725008749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1703930/header.jpg?t=1725008749",
+    "coop": false
   },
   {
     "appId": 1358810,
@@ -111776,8 +111749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A FighterRPG set in an absurd Robo-Authoritarian society. The forbidden headwear has awakened your consciousness. Defeat all who come against you in tense duels. Ignite the fires of an uprising, lead your forces in battle and decide the fate of Genu Corp.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701670/header.jpg?t=1782613405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701670/header.jpg?t=1782613405",
+    "coop": true
   },
   {
     "appId": 1895130,
@@ -113522,8 +113495,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "HipWitch is a chill puzzle game that invites you to explore a beautiful nature reserve. Play as Prom, a young witch helping a cast of quirky characters. Use a variety of spells, and the power of 90s dial-up internet to solve the tasks ahead!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701460/header.jpg?t=1645932570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701460/header.jpg?t=1645932570",
+    "coop": false
   },
   {
     "appId": 1875980,
@@ -115520,8 +115493,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Left to Survive is an action shooter game with the post-apocalyptic world setting with a base building feature. Become a hero, challenge other players, join tournaments, raid bases. Would you be able to survive in a dead world?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1702140/18a959b2c6abed3d753844d5daa18e9b587097a4/header.jpg?t=1793620474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1702140/18a959b2c6abed3d753844d5daa18e9b587097a4/header.jpg?t=1793620474",
+    "coop": true
   },
   {
     "appId": 1804590,
@@ -117572,8 +117545,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You play as a gun in order to shoot down lots of enemies in order to increase your high score. Enemies of different difficulties and colors...and even a boss fight. Pick up power-ups and don't die to beat your high score and unlock new colors to customize your gun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1704820/header.jpg?t=1634217299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1704820/header.jpg?t=1634217299",
+    "coop": false
   },
   {
     "appId": 1686620,
@@ -134853,6 +134826,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269500/09fe630a4517e60f025da9631c88f6cb90010e85/header.jpg?t=1791360900",
+    "coop": false
+  },
+  {
+    "appId": 3453540,
+    "name": "Jurard Run",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A short side-scroller shooter game featuring Jurard T Rexford of holostars! Fight against corruption beasts and 4 other holostars members in this simple boss-rush game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453540/header.jpg?t=1738907820",
+    "coop": false
+  },
+  {
+    "appId": 2634210,
+    "name": "100 lil jumps",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Nara the frog has been cursed and can only make 100 jumps. Complete the challenge and break the curse",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634210/header.jpg?t=1738904493",
+    "coop": false
+  },
+  {
+    "appId": 2721750,
+    "name": "From Nava",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Uncover the secrets of an abandoned research laboratory by drawing patterns to cast powerful spells in order to escape a puzzle and monster-infested world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721750/header.jpg?t=1739721747",
     "coop": false
   }
 ];
