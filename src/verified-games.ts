@@ -12158,7 +12158,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A Metroidvania built around discovery and curiosity. Play as Bolt, a cat exploring a floating whale-city where you might melt walls with soap, become a rat to talk to enemies, or even hack the rules of the world. Explore, experiment, and uncover Whalington’s secrets. Curiosity doesn’t kill the cat.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869690/8ba1eb9ee1b5c7c3e1f128b6ac04b8c161d0dd11/header.jpg?t=1796031111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869690/8ba1eb9ee1b5c7c3e1f128b6ac04b8c161d0dd11/header.jpg?t=1796694457"
   },
   {
     "appId": 5618480,
@@ -12184,7 +12184,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602620/1dd3b163490c58276ba30ccebaba3419b6406975/header.jpg?t=1795057464",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602620/d17a539217e479ca273a7f7ac620f0b1ed9f7892/header.jpg?t=1796646770",
     "coop": true
   },
   {
@@ -12194,7 +12194,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The opening of A Witch's Husband. Spar with your father-in-law at the croft, wake in your own blood after the raid, and fight four sword duels on a Highland pass: block and strike from three directions, parry at the last moment, break your enemy's guard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439570/ed2db6391486f88ec8130f2c998010710aea61da/header.jpg?t=1796293396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439570/ed2db6391486f88ec8130f2c998010710aea61da/header.jpg?t=1796725958"
   },
   {
     "appId": 5188410,
@@ -12302,7 +12302,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A rhythm-integrated roguelike that fuses survivor-style gameplay with dynamic music mechanics. Your firepower flows directly from the rhythm, meaning your combat build is also your custom game music. It’s time to conquer the universe with your own rhythmic symphony of destruction!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4138880/7f87308c3796ee0a2ac3f060ae54d2d7c49bc327/header_alt_assets_0.jpg?t=1796281694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4138880/7f87308c3796ee0a2ac3f060ae54d2d7c49bc327/header_alt_assets_0.jpg?t=1796617311"
   },
   {
     "appId": 5335290,
@@ -12311,7 +12311,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Party chaos for up to 8 friends! Pilot a DiscPod, a small hover-robot that leaves a solid trail behind it. Touch any trail and you're out! Cut friends off, slip through the gaps, bounce discs off walls and raid the Overlord together. Online, 4 on one screen, or against Bots.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/deb1b0b76984e5de56741f6838473b49d7c2fdc1/header.jpg?t=1796317981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/deb1b0b76984e5de56741f6838473b49d7c2fdc1/header.jpg?t=1796654697"
   },
   {
     "appId": 5495730,
@@ -12329,7 +12329,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Grow a living weapon in this deep-sea action roguelite demo. Begin as an octopus, jellyfish, or sea snake; unlock the hermit crab. Graft organs, combine their abilities, evolve your body, and take on a complete ten-wave dive with three bosses.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446350/9fc445d91d2e4d91f636170a05799495cbffacc0/header.jpg?t=1793757081"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446350/83a89383a48601a6d160995720e5f635e3407f38/header.jpg?t=1796562209"
   },
   {
     "appId": 5268920,
@@ -12373,7 +12373,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Work together to complete one million levels, one player at a time. Continue where the previous left off. Chat with others while you wait for your turn. How long will it take?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257200/989e148f3c5a42443b00f9352fbede25a4c99c71/header.jpg?t=1793530801",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257200/989e148f3c5a42443b00f9352fbede25a4c99c71/header.jpg?t=1796466289",
     "coop": true
   },
   {
@@ -12437,7 +12437,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Perfectly Folded is a cozy organizing game in a clothing store the cats have wrecked. Fold, hang and shelve every shirt, hat and shoe, catch the cats hiding in plain sight, then hire them to help you tidy up.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404440/ff1923849d2999ce691a04d7ed9d288b64eed4ee/header.jpg?t=1793778144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404440/ff1923849d2999ce691a04d7ed9d288b64eed4ee/header.jpg?t=1796825199"
   },
   {
     "appId": 5466140,
@@ -12500,7 +12500,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build an underground base, assign survivors to produce resources, and deploy firepower on the surface to hold back ever-stronger zombie hordes. Collect Crystal Cores, research new technologies, and rebuild stronger with each run. Protect your survivors and push for higher waves.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311860/d0528bb25ef12c0fc011f1b18eee78f1feb08739/header.jpg?t=1794188652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311860/61d7dcb684e40b94b530d7687622b0e5f491762d/header.jpg?t=1796825890"
   },
   {
     "appId": 5464830,
@@ -12563,7 +12563,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play your first week as a regional First Officer in Pilot Tycoon, a pilot career RPG. Bid for your schedule by seniority, handle in-flight emergencies through quick-time events, and manage money, stress and reputation. The full game takes your career all the way to mainline Captain.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392650/2d3529da2d7c5ad31d17c355101b4fa6d12b9606/header.jpg?t=1793721267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392650/2d3529da2d7c5ad31d17c355101b4fa6d12b9606/header.jpg?t=1796679847"
   },
   {
     "appId": 5431470,
@@ -23893,8 +23893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience an exciting journey in a surreal world, fight for your name, your social status and to survive. Leave the arena as a winner, with money, a lot of loot and hopefully a good speedrun time. Retry to improve, test different weapons, loadouts and skillsets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737600/header.jpg?t=1775025877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737600/header.jpg?t=1775025877",
+    "coop": false
   },
   {
     "appId": 2454750,
@@ -29655,15 +29655,6 @@ export const verifiedGames: Game[] = [
     "description": "Tiny, unseen Chinoris quietly fix the small things humans lose, at a cost few ever question. Alon is new to this life, and he hasn't learned to stop asking why. Venture through fields, forests, cities, and caves to uncover the truth, and decide what a life is really worth.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403640/4cd204617d66802ecca230f4e7a7c063da06b682/header.jpg?t=1792376556"
-  },
-  {
-    "appId": 5166380,
-    "name": "缚于邪神低语的少女 TheWhisperingGodBoundGirl Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "这是一部关于爱与救赎的视觉小说。 被墟神选中的那一刻起，沈暮云就不再是人类了。 杀不死的身体、脑海中永不停歇的饥饿、随时可能失控伤及无辜的力量——这些足以压垮一个少女的东西，她独自背负了多年。 直到那个秋夜，在一条暗巷里，她遇到了那个隶属“第零部门”、嬉皮笑脸却深不可测的陆长明。 从互相戒备到彼此依靠，两个异类的生活就此交缠。然而平静之下，信徒的阴谋与墟神的苏醒正一步步逼近……",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166380/45ae90074c9e16c273e31ff0d3e62cb7852043b1/header.jpg?t=1793366330"
   },
   {
     "appId": 5343950,
@@ -76583,15 +76574,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956880/b4d8dd9da66bad04d84a12ff0e0a8b1dd3a65dab/header.jpg?t=1793569946"
   },
   {
-    "appId": 5165960,
-    "name": "RuiNsGate Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of RuiNsGate Survivors. Fight through Stage 1 all the way to its boss, and get a full taste of the treasure-hunt loop: weapon drops, rarity rolls, and enchantments. Your save data carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165960/e3445e9cfb503acbf8b9779fae5965629517d613/header.jpg?t=1792855610"
-  },
-  {
     "appId": 4888070,
     "name": "Frontactics: Demo",
     "kind": "demo",
@@ -96307,8 +96289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "SCP: Observer is a frightening experience in which you'll play the role of a maintenance engineer trapped inside a security room. Survive by managing the emergency power supply, monitoring the facility's camera system for threats and blocking the paths of oncoming horrors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1738710/header.jpg?t=1768943867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1738710/header.jpg?t=1768943867",
+    "coop": false
   },
   {
     "appId": 3703550,
@@ -106612,8 +106594,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape the Bobber occupied levels by doing puzzles and strategic movement through levels. Experience a variety of levels and challenges through out your play through, overcoming obstacles and those that block your path completely. Just don't get tagged In the processes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736730/header.jpg?t=1663243859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736730/header.jpg?t=1663243859",
+    "coop": false
   },
   {
     "appId": 2056190,
@@ -110590,8 +110572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Colonize Prologue is a combination of survival game and building strategy that takes place during the colonization period - the 17th century. It tells the story of a settlement in the new world and all the difficulties encountered by the early settlers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736450/header.jpg?t=1704410200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736450/header.jpg?t=1704410200",
+    "coop": false
   },
   {
     "appId": 1949750,
@@ -113632,8 +113614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The classic strategy SLG mobile game &quot;Clash of Seven Heroes&quot; uses a brand-new war strategy and magnificent scenes to unfold the intricate historical scroll of the &quot;Warring States&quot; period for you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1738740/header.jpg?t=1664237017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1738740/header.jpg?t=1664237017",
+    "coop": true
   },
   {
     "appId": 1737050,
@@ -113641,8 +113623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "War and Empires is a war strategy game set in the Middle Ages. It tells a story about the ferocious barbarians continued to expand into the empire's territory and occupied the holy city symbolizing imperial power in the dark ages!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737050/header.jpg?t=1643084447"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737050/header.jpg?t=1643084447",
+    "coop": true
   },
   {
     "appId": 1809760,
@@ -113839,8 +113821,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Dr. Lora Heugens talks about anxiety, how to calm down and feel good about yourself. She talks about common scenarios that normally makes people anxious and goes into details to react to them. She describes the process that will enable you to calm yourself quickly and efficiently anytime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736510/header.jpg?t=1642466714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736510/header.jpg?t=1642466714",
+    "coop": false
   },
   {
     "appId": 1531190,
@@ -115270,8 +115252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The demonic Tower of Imalsrith has appeared on the battlefield of the Kingdom of Infantriell and the Empire of Fractile. Conquer it in this action-packed card game with rogue-lite elements!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739100/header.jpg?t=1672581941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739100/header.jpg?t=1672581941",
+    "coop": false
   },
   {
     "appId": 1786760,
@@ -115621,8 +115603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An award-winning, fully-voiced sound novel. In 1888 in Yoshiwara, the pleasure district of Tokyo, a man meets a woman. Soon after, the illustrious escort Hakuhi dies. So begins a tale of the events leading up to her death, told from the perspective of two men with nothing in common.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737150/header.jpg?t=1639719215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737150/header.jpg?t=1639719215",
+    "coop": false
   },
   {
     "appId": 1674670,
@@ -116773,8 +116755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fun arcade game where plates are falling down, use the tray to catch the plates and bring them down to the bottom of the screen between the tables, use just left and right to control the tray,",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739360/header.jpg?t=1638624251"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739360/header.jpg?t=1638624251",
+    "coop": false
   },
   {
     "appId": 1721410,
@@ -134856,5 +134838,23 @@ export const verifiedGames: Game[] = [
     "description": "A hidden-movement strategy game: analyze the map, track the thief across Europe, catch them before they escape.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248310/5962e07f5306b036a4212f0c10fd9f4f7672847c/header.jpg?t=1792756925",
     "coop": false
+  },
+  {
+    "appId": 3124380,
+    "name": "GUNPYRE",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Hold your Gunpyres akimbo in this fast-paced twin-stick shooter, set in the Crypt Alchemist’s semi-procedural dungeon. Remember, Vampyres are your guns and blood types are your bullets, so be assured to brutally steal them from your enemies in order to collect upgrades and take down your target.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124380/header.jpg?t=1738764723",
+    "coop": false
+  },
+  {
+    "appId": 2389480,
+    "name": "Starcade FACTIONS",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Starcade FACTIONS is a turn-based strategy game that puts you in command of epic, fast-paced ship battles, perfect for quick bursts of action.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389480/3e045ea5787f8b3c2c7092357ed950d13b2d35cb/header.jpg?t=1788997100",
+    "coop": true
   }
 ];
