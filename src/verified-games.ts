@@ -10735,8 +10735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An anime-style 3rd-person action, looter and modern warfare shooter that can be played solo or in two-player co-op. A sequel based the events of Banzai Escape 2. You control an elite clone sister fighting through chaotic underground tunnels against factions like pirates and military corporations",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758950/7097425c7db18ce039d4f196128f5fa1c489546c/header.jpg?t=1790225558"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1758950/7097425c7db18ce039d4f196128f5fa1c489546c/header.jpg?t=1790225558",
+    "coop": true
   },
   {
     "appId": 3451980,
@@ -17135,7 +17135,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "SINDIKAT is an online board strategy game for up to four participants. Buy businesses, collect rent and strike deals with friends or bots. The winter season brings contracts, two 100-level reward tracks and new looks for your game table.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428460/4002b49e410764a8652fccfec98b86054c0eacf4/header.jpg?t=1796155851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428460/7d39c24aa4c84de2396159b2fd4f9340387fff68/header.jpg?t=1796755056"
   },
   {
     "appId": 3579100,
@@ -17315,7 +17315,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Farm RPG is a menu based farming RPG/MMO. Build your farm, grow crops, fish, craft, and explore. Unlock a variety of exciting daily activities as you progress. Engage with helpful townsfolk and collaborate with fellow players in a vibrant community for trading and teamwork.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287550/header.jpg?t=1780495489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287550/922ec3bf78ecc705e6e5cfb03b68c34735b6aac3/header.jpg?t=1797022964"
   },
   {
     "appId": 4688740,
@@ -17495,7 +17495,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670500/94ac91a6e50993e1feebdf4e28dbb756e17180e7/header.jpg?t=1795551532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670500/0f16d75967841d75b95c2485cc5b795ec99c750f/header.jpg?t=1796506232"
   },
   {
     "appId": 5582260,
@@ -17549,7 +17549,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514430/9035611a0b8e34a6f1ce0d4e011e440d330878ba/header.jpg?t=1795543140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514430/9035611a0b8e34a6f1ce0d4e011e440d330878ba/header.jpg?t=1797088233"
   },
   {
     "appId": 5161340,
@@ -17648,7 +17648,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664880/a7ad98a7eb97c9933b39e14697d1d45718441aeb/header.jpg?t=1795468354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664880/f21c66ea4bf52a5c1c82df37b7aca270b3dc65fd/header.jpg?t=1796646100"
   },
   {
     "appId": 5669310,
@@ -58520,15 +58520,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242750/5b3e01d77d878f9eedabb33c5e9355d1e540a3dd/header.jpg?t=1790683125"
   },
   {
-    "appId": 5180530,
-    "name": "Armorer: Tidy Up the Armory Before Dawn Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy first-person sorting game. Three thousand six hundred weapons lie in a heap across a two-floor medieval armoury, and every one of them has exactly one right place. Learn the hall, earn the skills that reveal it, and set it all right before dawn.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180530/3d7d454e1b063ed01244b57b1691806c05fa9584/header.jpg?t=1796205679"
-  },
-  {
     "appId": 5124770,
     "name": "Autolantis Demo",
     "kind": "demo",
@@ -71993,15 +71984,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1788931287"
   },
   {
-    "appId": 5180340,
-    "name": "Little Cat Goes Fishing Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is a relaxing and cozy auto-fishing game. Choose your character, prepare your fishing rod, cast your line, watch the fish bite, collect your catches, and build your own fishing journey step by step.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180340/c98339f5227b211544bd6a7cb7c29e8ac94e81b6/header.jpg?t=1791864445"
-  },
-  {
     "appId": 5189360,
     "name": "水迎え星 Where Stella Meets Water Demo",
     "kind": "demo",
@@ -72315,15 +72297,6 @@ export const verifiedGames: Game[] = [
     "description": "Torizon Telecom is a text-based FPS game set in a vast world composed entirely of text. “Telecom”—a world where everything is text. “Telecom”... But does any other world exist beyond “Telecom”...? Or is “Telecom” the only one that exists...?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599570/2e5bb69fc2544fd2eb6a3bed9e0ef69587694e4a/header.jpg?t=1795765418"
-  },
-  {
-    "appId": 5180790,
-    "name": "Arcane Dash Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Arcane Dash demo gives you full access to Episode 1 - Glimmelion - in the spirit of the shareware model from the 80s and 90s, it's 1/4 of the game completely free with no time limits and no restrictions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180790/6c947999763fbe7e31be27816a02f2cf75705f9a/header.jpg?t=1793193210"
   },
   {
     "appId": 5027820,
@@ -106855,8 +106828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A gross 2D point-and-click precision platformer about parasitic worms. Guide them through a human body as they evolve from tiny parasites to city-engulfing monsters in this tough-as-nails arcade slither-em-up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763180/header.jpg?t=1741109178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763180/header.jpg?t=1741109178",
+    "coop": false
   },
   {
     "appId": 1910720,
@@ -109780,8 +109753,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Child of Lothian is a historically-accurate 3rd person stealth-adventure game where you play as an Orphan who has been robbed of her childhood as her family is put to trial during the 18th century Witch Hunt trials. The game takes place in the old town of Edinburgh.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761260/header.jpg?t=1657452243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761260/header.jpg?t=1657452243",
+    "coop": false
   },
   {
     "appId": 2014980,
@@ -110788,8 +110761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Universe 51: Tannhäuser Wars is a free-to-play fast-paced multiplayer FPS, taking inspiration from games like DOOM and Quake. In Tannhäuser Wars, two unfamiliar groups are mysteriously teleported to the same location. Since communication between them is impossible or undesirable, they clash!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761770/header.jpg?t=1670246939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761770/header.jpg?t=1670246939",
+    "coop": true
   },
   {
     "appId": 1962330,
@@ -111400,8 +111373,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In Prosperous Universe start your galactic empire by trading on the real-time market exchange with other real players. Build your 1st base from humble beginnings &amp; watch as your business flourishes with complex supply chain strategies. Economics, politics &amp; realism fuel this immersive business MMO.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761220/header.jpg?t=1780929160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761220/header.jpg?t=1780929160",
+    "coop": false
   },
   {
     "appId": 1844240,
@@ -114694,8 +114667,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather your friends (or your enemies) and play Ultimate T.A.G. - A light-hearted, fun, callback to the game of everyone's childhood! With multiple game modes such as Classic, Infection, and Freeze Tag, endless hours of fun are guaranteed!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761820/header.jpg?t=1640210238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761820/header.jpg?t=1640210238",
+    "coop": true
   },
   {
     "appId": 918570,
@@ -115045,8 +115018,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The van of justice is an action casual simulation game that contains many physical interaction elements. Knock all the students who bullied kim out. And it's also a good idea to show them around the police van of the police &quot;J&quot;. At final, buy a nuke in kim's home and explode the entire school!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761660/header.jpg?t=1678303484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761660/header.jpg?t=1678303484",
+    "coop": false
   },
   {
     "appId": 1702140,
@@ -115828,8 +115801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "2 clicks magic",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1760510/header.jpg?t=1725270727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1760510/header.jpg?t=1725270727",
+    "coop": true
   },
   {
     "appId": 1761860,
@@ -115837,8 +115810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Our civilization has fallen. From the ashes, four new powers emerge. Immerse yourself in a combat-heavy twist on a classic turn-based 4X strategy where steam, steel, atom and diesel-punk corporations clash to spread their technology and the way of life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761860/header.jpg?t=1770389419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761860/header.jpg?t=1770389419",
+    "coop": false
   },
   {
     "appId": 1745750,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Providentia Academy is a 2D visual novel with the themes of romance, mystery and horror.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286140/header.jpg?t=1734423666",
+    "coop": false
+  },
+  {
+    "appId": 4769880,
+    "name": "hexGame: Hero Path Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Hero Path Demo is a compact version of the adventure. Choose a hero from ordinary NPCs, explore the world, fight enemies, collect equipment, and experience the full gameplay loop through a separate story with limited biomes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769880/6a1e01662f6ee9e98b3e3c5d76335f393c9793e3/header.jpg?t=1791209393",
+    "coop": false
+  },
+  {
+    "appId": 5096270,
+    "name": "The Last Ores Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096270/8fb2b0c7a8933244b22f708acbca7ac45424e299/header.jpg?t=1791209124",
+    "coop": false
+  },
+  {
+    "appId": 5350850,
+    "name": "Taktiko Maxima Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350850/f44389267ee0137f5d2a8b93c595aee860c7c88a/header.jpg?t=1792192618",
     "coop": false
   }
 ];
