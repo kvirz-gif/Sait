@@ -4785,7 +4785,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Alone at a highway rest stop in the middle of the Appalachian Mountains, the night breeze begins to caress your cheek. The scent of wet pine whispers that you’re home. The taste of iron in your mouth reminds you that you can’t stay here forever.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627710/f85c01d25cb34131519d2df1dbbf3a6a3b156534/header.jpg?t=1796162125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627710/f85c01d25cb34131519d2df1dbbf3a6a3b156534/header.jpg?t=1796670990"
   },
   {
     "appId": 5586290,
@@ -4803,7 +4803,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bulgasari: Blocks &amp; Bullets is a multitasking action roguelike where combat and block puzzle happen at the same time. Devour scrap to grow stronger, create your own build, and survive against endless machine hordes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1796093315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1796888426"
   },
   {
     "appId": 5566520,
@@ -4812,7 +4812,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Monster-collecting auto-battler desktop companion. Assemble, customize, strategize elemental synergies, craft powerful skill loadouts, and conquer regions as your squad fights autonomously in fast-paced real-time combat at the edge of your screen while you work, study, or play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566520/bd8d85016008c8552fe5fe4787bd0786f354f508/header.jpg?t=1796048875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566520/7a0ee4bdc06e49d6e09ceca0dd070796b1f1b5ab/header.jpg?t=1796565306"
   },
   {
     "appId": 5655760,
@@ -4839,7 +4839,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Master the four elements in this incremental bullet heaven. Defeat waves of monsters before an arcane defense system floods the dungeon, and uncover what’s causing chaos in your village.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/57fa2a3ea3813a8888b6e7dcda7586a8015190d5/header.jpg?t=1796070083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1796740110"
   },
   {
     "appId": 5530640,
@@ -4857,7 +4857,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533940/e6b4196600dbde9f3554e87f158723c9c997d180/header.jpg?t=1796035643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533940/e6b4196600dbde9f3554e87f158723c9c997d180/header.jpg?t=1796912109"
   },
   {
     "appId": 5404300,
@@ -4866,7 +4866,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sail a bluewater cruising yacht through real currents and tides. Plot your course on the chart, then take the helm yourself or engage the autopilot. Dock to resupply and rest before setting sail again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1796033004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1796389819"
   },
   {
     "appId": 5536390,
@@ -4875,7 +4875,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Glyphwild is a 3D bullet-heaven roguelite where runes combine. Socket a fireball under a lightning rune and fireballs rain on shocked foes. Wire wild rune chains, carve through thousands of creatures and towering bosses across 6 living vales, alone or in online co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1796057119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1796814845"
   },
   {
     "appId": 4633650,
@@ -4884,7 +4884,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Cluckin’ Crash is an asymmetrical multiplayer party game where a chicken sprints through wild platform courses while a driver tries to crash, ram, and knock it off the map. Fast-paced best-of-five rounds create unpredictable physics chaos.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633650/16b33db68024f76643ce267a72c9b6085005adac/header.jpg?t=1796057699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633650/16b33db68024f76643ce267a72c9b6085005adac/header.jpg?t=1796655159"
   },
   {
     "appId": 3513130,
@@ -4902,7 +4902,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A Pomodoro timer, desktop companion, and Steam Inventory game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/09a521417ff804c6e79abf1969ee02b7c1fcf894/header.jpg?t=1796054440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/09a521417ff804c6e79abf1969ee02b7c1fcf894/header.jpg?t=1796635272"
   },
   {
     "appId": 5513350,
@@ -4992,7 +4992,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lootale Slash is a pixel-art action MMORPG. Explore a shared world, choose from six classes, conquer dungeons and world bosses, hunt rare gear, and create a playstyle that is truly your own.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253350/12d320cdafcc35af3731a566f08156015ba700bb/header.jpg?t=1796056835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253350/12d320cdafcc35af3731a566f08156015ba700bb/header.jpg?t=1797001282"
   },
   {
     "appId": 5510590,
@@ -5037,7 +5037,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Run, jump, and race your way to the finish together! Create your own missions, collect a variety of BE@RBRICK(BEARBRICK), and explore a growing MMORPG world filled with adventure. Play, create, and connect your way. LET'S PLAY &amp; CONNECT!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220670/b81d641827d7d4c02969f25055be212060cbf391/header.jpg?t=1796012890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220670/b81d641827d7d4c02969f25055be212060cbf391/header.jpg?t=1796722328"
   },
   {
     "appId": 4824200,
@@ -5091,7 +5091,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A delightful action adventure set in a mysterious another world! Defeat enemies in satisfying hack-and-slash combat, and explore dungeons filled with puzzles. Combine unique skills and gear to raise the ultimate adventurer and save the continent!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386280/400c9a767ab1efeadf805ea8fa33fbf98440bd37/header.jpg?t=1796013019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386280/19c38e391bd3190d82911918e34e2c78b99cad05/header.jpg?t=1796650949"
   },
   {
     "appId": 5650780,
@@ -5109,7 +5109,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "After a great war, only one reference box survived - and you have it. The vendor sends robots for inspection, but doesn't always tell the truth. In this demo you check the papers, seal them, and drive the robot yourself. Miss a fault - it shows up mid-fight. Full game: Hermetica store page.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642290/54c73a8b512d586a4b87a124cf6c5cd266a7de24/header.jpg?t=1796009178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642290/54c73a8b512d586a4b87a124cf6c5cd266a7de24/header.jpg?t=1796812448"
   },
   {
     "appId": 5506270,
@@ -5136,7 +5136,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A first-person, grid-based dungeon crawler powered by full D&amp;D 5th Edition rules. Lead a party of four through one level of a gothic dungeon in turn-based combat against the undead, in this demo for The Lich - A Dungeon of Despair, releasing December 2026.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052730/a26a106bb868943cb7cb98ad88e30eaa81822506/header.jpg?t=1795996200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052730/a26a106bb868943cb7cb98ad88e30eaa81822506/header.jpg?t=1796871346"
   },
   {
     "appId": 5460070,
@@ -5172,7 +5172,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An online power company tycoon. Start with an exercise bike wired to a car battery and a street full of dark houses, and grow it into a utility that lights whole regions with solar, wind, gas, hydro and nuclear, on a grid you wire yourself.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1795867175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1796929509"
   },
   {
     "appId": 5125120,
@@ -5190,7 +5190,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "无套路、无强制消费 耐玩性佳：海量特色玩法持续更新，长久陪伴乐趣无穷！ 匠心巨制：团队潜心一年重磅打造，热血体验诚意奉上！ 人气保障：专注打造火爆大服，激情永不落幕！",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437770/7817bff72534825b83224a6cc6a859d52a089ae2/header.jpg?t=1796091255"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437770/7817bff72534825b83224a6cc6a859d52a089ae2/header.jpg?t=1796787109"
   },
   {
     "appId": 5344130,
@@ -5235,7 +5235,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free fantasy RPG with heroes and 350+ magical creatures. Play on your own whenever you want, or join a live stream's caravan from Steam or via Twitch or Kick chat. Build your heroes, tame creatures and forge your gear.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578650/15ee162069da15f74df281933b05cd48dbf225e8/header.jpg?t=1796215597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578650/15ee162069da15f74df281933b05cd48dbf225e8/header.jpg?t=1796831391"
   },
   {
     "appId": 5554870,
@@ -5262,7 +5262,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pick up a small square canvas and hang your first painting on the orange task wall. The demo has a starstruck pink mouse to draw and a tiger seal to carve. Friends can join online to watch the big screen, hold up their art and put on a song.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615650/b40fa0eebe3a73fafee6b38ded42bd7c684ec3c1/header.jpg?t=1795972901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615650/e1a15188d0bb96692b7dde3099a067e5d2d0f651/header.jpg?t=1796388073"
   },
   {
     "appId": 5568870,
@@ -5271,7 +5271,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the opening 20 waves of this desktop idle auto-battler. Open fantasy packs, recruit a party of up to four, and let them fight while you work. Sweep your mouse across the battlefield to leave a trail of fire.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568870/56f6b95e1cbea7c5bcb2f41ade5413d64c144c11/header.jpg?t=1796142487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568870/bc92438212dbe91071177ccd55aef1d7c4eb82c4/header.jpg?t=1796957001"
   },
   {
     "appId": 5583050,
@@ -5397,7 +5397,7 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Tired of traditional Minesweeper? Try Loop Minesweeper! Familiar rules, but the board never ends. Had enough of flat boards? Rotate a sphere and sweep mines in 3D. Want something stranger? Try negatively curved space on a Poincaré disk. Super cool.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514130/0eb472893a3f0dc1216b68cbc5ae84558c116d59/header.jpg?t=1795705442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514130/0eb472893a3f0dc1216b68cbc5ae84558c116d59/header.jpg?t=1796638938"
   },
   {
     "appId": 4360100,
@@ -55386,15 +55386,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229590/79d8879c5d570bc524f822fa016df9c6f31ecddc/header.jpg?t=1790808949"
   },
   {
-    "appId": 5148410,
-    "name": "Stellar Courier Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Arcade space shooter. You are a courier with one package to deliver across a broken galaxy. Plane-like flight, fights with pirates in a story campaign. Pick your ship between missions. No grind, no filler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148410/6aa0719a3894eccf1842f4bb69215097efd9d4a9/header.jpg?t=1792432156"
-  },
-  {
     "appId": 5320380,
     "name": "Carve The Cave Together Demo",
     "kind": "demo",
@@ -59623,15 +59614,6 @@ export const verifiedGames: Game[] = [
     "description": "The future of minesweeper games we were promised. Minesweeper 2007 is a mine flagging puzzle game with new mechanics and a nostalgic 2000’s Frutiger Aero aesthetic. Flag your way through dozens of original puzzles, relax, and pretend it's still 2007…",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273290/c17a878374840cdbb9705141d1a01377fb10de63/header.jpg?t=1790365058"
-  },
-  {
-    "appId": 5148350,
-    "name": "Silicon Sprint: Data Center Incremental Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An active incremental about running an AI data center. Sweep your cursor through swarms of data packets to turn them into cash, then pour it into racks, GPUs, drones and more. Keep it cool, keep it powered, and grow your company from one laptop into AGI.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148350/c6f60159908486c4558ec7deb3696c57161332d9/header.jpg?t=1794157259"
   },
   {
     "appId": 5299210,
@@ -91202,8 +91184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dash Realm is a 2D multiplayer top down action shooter, ideal for those boring breaks between two games. Compete against your friends in the arena and claim victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693540/header.jpg?t=1725734662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693540/header.jpg?t=1725734662",
+    "coop": true
   },
   {
     "appId": 2386580,
@@ -107528,8 +107510,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game tells the story of Jeff Logar and his daughters Tahoma and Sahale. Both girls run away after heavy row with their brutish father Jeff. They got lost in the dark forests of Seattle (USA). There, Jeff will undergo a lifechanging transformation to save his daughters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694360/header.jpg?t=1668272877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694360/header.jpg?t=1668272877",
+    "coop": false
   },
   {
     "appId": 2068560,
@@ -110669,8 +110651,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Venture Within, a deep-sea roguelite game, you take on the role of Alice Tharp as she enters magically altered hydrothermal vent towers where she must battle against strange creatures and avoid natural hazards to find her mother and her lost research team.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696900/header.jpg?t=1653825097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696900/header.jpg?t=1653825097",
+    "coop": false
   },
   {
     "appId": 1709070,
@@ -116393,8 +116375,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a casual VR game where you try to hold your hoop steady so that it does not touch the bar. Extremely addicting with a pleasant low-poly style environment that will not burn up your computer. Enjoy this unique game that utilizes the best of VR at no cost and no in-app purchases!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696290/header.jpg?t=1643321139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696290/header.jpg?t=1643321139",
+    "coop": false
   },
   {
     "appId": 1748740,
@@ -116717,8 +116699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DunDun VR is a short, surreal, humorous seated or standing experience in VR. It’s a linear single-player first-person adventure with a serene and atmospheric soundtrack. By the way, don’t forget to collect the eggs!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1695870/header.jpg?t=1752495140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1695870/header.jpg?t=1752495140",
+    "coop": false
   },
   {
     "appId": 1755980,
@@ -117068,8 +117050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Clash of Legions is an incredibly fun, fast−paced fantasy tactical Collectible Card .Open booster packs to reveal a variety of cards from 7 different races and build a powerful deck to take to battle. Choose from 1 of 4 unique classes and exploit its unique skill set to your advantage and play−style",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694290/header.jpg?t=1698720052"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694290/header.jpg?t=1698720052",
+    "coop": true
   },
   {
     "appId": 703970,
@@ -117599,8 +117581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Peblito: Rock and Roll is a 3D platformer where you play as Peblito, a small yet determined pebble, on his journey through a mystical volcano. Dash, swing, and roll your way through a variety of obstacles in this lighthearted platforming adventure inspired by 90's platforming collect-a-thons!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696230/header.jpg?t=1628558940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696230/header.jpg?t=1628558940",
+    "coop": false
   },
   {
     "appId": 1632020,
@@ -117833,8 +117815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is the VR version of Wardwell House which is an innovative and realistic horror game with outstanding atmosphere. You must find hidden clues and objects of interest that slowly reveal the haunting story. Feel the build-up of fear as you traverse the forest and make your way through the House.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694530/header.jpg?t=1653605041"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694530/header.jpg?t=1653605041",
+    "coop": false
   },
   {
     "appId": 1632960,
@@ -117851,8 +117833,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "In Ironfell you can can gather stockpiles of resources to gain an unfair advantage over your enemies. The longer you’ve been playing for, the more resources you have, the stronger you are. And you take that full advantage into battles set in a massive persistent world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693750/header.jpg?t=1627599904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693750/header.jpg?t=1627599904",
+    "coop": true
   },
   {
     "appId": 1442410,
@@ -118067,8 +118049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Low Light Combat is a free competitive multiplayer shooter where light is your only weapon. Matches take place during a rapidly changing day and night cycle, meaning your fast paced fights quickly become tense and thrilling battles of wit.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696820/header.jpg?t=1758307173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696820/header.jpg?t=1758307173",
+    "coop": true
   },
   {
     "appId": 1570960,
@@ -134853,6 +134835,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253300/4bb7b37a32343d41f53abd846cb2c8fb060589a7/header.jpg?t=1792759737",
+    "coop": false
+  },
+  {
+    "appId": 3424470,
+    "name": "The Day Valentine Died, and So Did I!",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A New Kind of Romantic Adventure:Break the Flags! Akira Morisaki set up &quot;flags&quot; with girls for Valentine’s Day success. But receiving too many chocolates triggered a fatal surge of “love power”! Saved by the angel Chocoriel, he must relive February 14th and break the flags to escape his doomed fate.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424470/header.jpg?t=1739702888",
+    "coop": false
+  },
+  {
+    "appId": 2827560,
+    "name": "100 Romantic Cats",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827560/header.jpg?t=1744908032",
     "coop": false
   }
 ];
