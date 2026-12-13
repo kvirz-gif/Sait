@@ -28718,7 +28718,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "This is a turn-based strategy game. You'll assume the role of the Special Investigations Division Chief at the Bureau of Crisis Response (BCR), leading agents deep into Bleak Mountains City, a metropolis steeped in retro 1980s charm, to investigate and contain various supernatural “Visions”.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324040/c59e87a9bcd1ea26aa2f680607f83c61b641969a/header.jpg?t=1795006642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324040/c59e87a9bcd1ea26aa2f680607f83c61b641969a/header.jpg?t=1796986545"
   },
   {
     "appId": 4292280,
@@ -28880,7 +28880,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "某天，林铭和娜比意外掉入了一个由神秘古镜创造的世界。他们无法看到彼此，但可以听到对方的声音。现在，需要您和伙伴一起，通过交流沟通来交换彼此视角的线索，共同帮助他们离开这里。",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276300/4ce653f42b78098b8f59c3f2eeb8f1f0e9afbfdc/header.jpg?t=1787718794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276300/4ce653f42b78098b8f59c3f2eeb8f1f0e9afbfdc/header.jpg?t=1797175175"
   },
   {
     "appId": 4252030,
@@ -31032,15 +31032,6 @@ export const verifiedGames: Game[] = [
     "description": "Beat A Boo is an online co-op game for up to 4 players, blending roguelike and horror with music. Run from vile creatures, destroy cursed artifacts, capture ghosts, and do the Devil’s bidding.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328070/41375633dc788dae0517675fa30a9884cbb0e4c5/header.jpg?t=1792428673"
-  },
-  {
-    "appId": 5205640,
-    "name": "Ragnarok Roads Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Lead a convoy across post-nuclear Scandinavia in 1986. Scavenge irradiated ruins, recruit survivors, and fight tactical vehicle battles on frozen roads. This is a retro-style strategy game, rewarding the planning, perceptive and persistent players, like games used to be.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205640/61162fa1a7ff6ddffc359131140703e6c5d17c7d/header.jpg?t=1792169064"
   },
   {
     "appId": 5401660,
@@ -39654,15 +39645,6 @@ export const verifiedGames: Game[] = [
     "description": "You exist. You don't know why. You don't know where you came from. You are in a strange space where nothing is stable, two voices are talking to you, and that is all you know. So you do as they say. The first room of Memory Dive, complete — from the first object to the door.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015150/e67d5d2acf3234d142c2d5339451063e1e217d2e/header.jpg?t=1791907617"
-  },
-  {
-    "appId": 5205700,
-    "name": "Cats Don't Carry Car Parts Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A 1–4 player co-op horror game where a train crash strands you in a dark Soviet forest. With your friends, scavenge and carry parts to rebuild a dismantled truck, escape the Soviet Oblast of Novak, and survive cat-themed tests to convince IT you belong there.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205700/e87e4eb421896e077a0c627e8e3dad1d323fc473/header.jpg?t=1792435730"
   },
   {
     "appId": 5188520,
@@ -54578,15 +54560,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230530/19123e833ae1ce83778914e398c13d531d18da42/header.jpg?t=1795795378"
   },
   {
-    "appId": 5205910,
-    "name": "Talk Of The Tavern Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205910/38b795064976088de0ff3104464cb87cb98e6bef/header.jpg?t=1790859493"
-  },
-  {
     "appId": 4980900,
     "name": "Oaks vs Orcs Demo",
     "kind": "demo",
@@ -56221,8 +56194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combine skills with many effects at once to destroy your enemies. Choose your hero and evolve them into a customized champion as you encounter strange monsters and unique characters in this crazy colorful ARPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824120/2a4d11e711121ecec9aab178a443416b00b83b35/header.jpg?t=1748627560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824120/2a4d11e711121ecec9aab178a443416b00b83b35/header.jpg?t=1748627560",
+    "coop": false
   },
   {
     "appId": 3458850,
@@ -68609,15 +68582,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165240/15bf81dde719c80f84b6487408c58a550de55fb3/header.jpg?t=1792596767"
   },
   {
-    "appId": 5205720,
-    "name": "Decadrive Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of Decadrive, a top-down arcade racer about endless traffic and a dying fuel gauge. Play Career phases 1-3 and Survival for up to five minutes. Wishlist the full game on Steam to keep driving.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205720/e11f6623cdb513c0878bae612314a65a94f20651/header.jpg?t=1789171647"
-  },
-  {
     "appId": 5227280,
     "name": "GLITCHVERSE Demo",
     "kind": "demo",
@@ -72054,15 +72018,6 @@ export const verifiedGames: Game[] = [
     "description": "A 2 Player Anomaly Horror game where not every player sees the same reality. Explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown Bobby loses his temper...",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164600/4895a68c8dce3e75fa8819550f39f0b16f28d3a6/header.jpg?t=1796147934"
-  },
-  {
-    "appId": 5206180,
-    "name": "Tiny Fishing Club Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy desktop fishing companion you can leave beside your work. Fish solo or hang out online with friends, catch rare fish, customize your tiny angler, collect pets, and grow your little club.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206180/d8f8f1dd571d0f6d455031c69641194e15181d71/header.jpg?t=1788694636"
   },
   {
     "appId": 5116710,
@@ -84931,8 +84886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Turn-based strategy card game where you use different creatures and spells to defeat your enemies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824570/header.jpg?t=1733339521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824570/header.jpg?t=1733339521",
+    "coop": true
   },
   {
     "appId": 2332210,
@@ -111922,8 +111877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Legacy of Aeroja is a Fantasy Action Rpg made in RPG Maker MV. It follows Aeroja as they go from newborn drake to full sized dragon, dealing with the loss of their parent and the harsh winter and people around them. A tale of excess awaits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824380/header.jpg?t=1646401369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824380/header.jpg?t=1646401369",
+    "coop": false
   },
   {
     "appId": 1906880,
@@ -112651,8 +112606,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BASAULT VR is a virtual reality movement shooter. Run, jump, swing around on your grappling hook and shoot with a variety of complex yet familiar firearms. Use those tools to survive and reach the end of this roguelite!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1823830/header.jpg?t=1697460378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1823830/header.jpg?t=1697460378",
+    "coop": false
   },
   {
     "appId": 725100,
@@ -112975,8 +112930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fighting Mad Lads is a fast-paced party game, for two to four local players set in “Neo-City” where the rules are changing each round. It’s time to party &amp; to fight ! Challenge your friends through 5 mini-games and become the new King of the streets (and the master of the couch).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1823760/header.jpg?t=1700732455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1823760/header.jpg?t=1700732455",
+    "coop": true
   },
   {
     "appId": 1767320,
@@ -113578,8 +113533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Elements of Dreams is pixel art action role playing game (much like the original Legend of Zelda). Play as the heroine who must discover four unique powers in order to defeat her nightmares and find her purpose.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824710/header.jpg?t=1642975614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824710/header.jpg?t=1642975614",
+    "coop": false
   },
   {
     "appId": 1824830,
@@ -113587,8 +113542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A fantasy themed casual auto battler",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824830/header.jpg?t=1640338360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824830/header.jpg?t=1640338360",
+    "coop": true
   },
   {
     "appId": 1841060,
@@ -113641,8 +113596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Magic Disc Golf lets you take control of your disc and steer it towards the basket. Find the optimal route, navigate challenging terrain, and use your speed boost to cover some extra ground. Choose from three 18-hole courses and four game modes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824910/header.jpg?t=1742668389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824910/header.jpg?t=1742668389",
+    "coop": false
   },
   {
     "appId": 1805190,
@@ -114019,8 +113974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into Christmas Mansion! Blast through snowy match-3 levels, unlock boosters, and help the Elf rebuild Winterland. Decorate cozy cottages, craft treats, and enjoy a joyful holiday journey filled with winter magic!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824170/a451a3d1c476381a6000bbb2dd446c145af18550/header.jpg?t=1768576811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824170/a451a3d1c476381a6000bbb2dd446c145af18550/header.jpg?t=1768576811",
+    "coop": false
   },
   {
     "appId": 1659050,
@@ -132050,15 +132005,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5206240,
-    "name": "Kyle Coral Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206240/3744b792834642668a578644d90a988efe3e2f10/header.jpg?t=1796415974",
-    "coop": false
-  },
-  {
     "appId": 3981270,
     "name": "Sunny Orchard Demo",
     "kind": "demo",
@@ -134855,6 +134801,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A short 2D exploration adventure in a retro style! Explore a laundromat in the middle of the night and try to clear it!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3145540/header.jpg?t=1776347414",
+    "coop": false
+  },
+  {
+    "appId": 4900700,
+    "name": "Dead Awake Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "You fell asleep in class. You woke up in The Purgatory. Explore a nightmarish world between life and death, manage limited resources, and fight dreadful creatures in a desperate attempt to make it home safe.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900700/a04649d90394e7f37656037fb6086cd4de7677e8/header.jpg?t=1790879244",
+    "coop": false
+  },
+  {
+    "appId": 5226570,
+    "name": "Skunked: Way of the Spray Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A side scrolling hack and slash adventure with fun skunk characters and combo action",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226570/5f9d2f06589f85d87f446b4f297cbd0bce66a2f5/header.jpg?t=1790993872",
+    "coop": false
+  },
+  {
+    "appId": 4781240,
+    "name": "ETCH Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781240/f530e4c9c70eb660ae3a082bb464a99daa7f7feb/header.jpg?t=1794709645",
+    "coop": false
+  },
+  {
+    "appId": 5007650,
+    "name": "Five-Star Courier and the Fog That Reeks of Death",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Experience the work of a courier in a city of living rumors and legends. Pay off your debt by carrying out strange requests from mystical customers. Uncover the reason behind the appearance of a mysterious fog that smells of decay.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007650/a57a06b7612de5ef61b3b6a5ed824505a43773ca/header.jpg?t=1793840922",
+    "coop": false
+  },
+  {
+    "appId": 5299140,
+    "name": "Sponge Bridges Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299140/e5a86c804a80fb12c1d143c4d1c9cd675083ef0f/header.jpg?t=1792192573",
+    "coop": false
+  },
+  {
+    "appId": 5294840,
+    "name": "Dead Bet Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294840/16fec23e734773c7af66cea802ae5d3f0fe31d29/header.jpg?t=1790874331",
     "coop": false
   }
 ];
