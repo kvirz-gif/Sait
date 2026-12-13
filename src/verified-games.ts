@@ -23921,7 +23921,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Nocturnal Quest is a Semi-Idle Adventure RPG with 100s of spells &amp; effects, 6 classes, 12 specializations, and countless builds. Have your teams grind gear and progress through an infinity of levels!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330930/f2cf9bb1ddba46140f44ef9ab472caf597d65952/header.jpg?t=1774983759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330930/f2cf9bb1ddba46140f44ef9ab472caf597d65952/header.jpg?t=1796827678"
   },
   {
     "appId": 1548340,
@@ -54290,15 +54290,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211900/ff9d9700c3cbfa8b0a3cca806120ae20864f993c/header.jpg?t=1793466711"
   },
   {
-    "appId": 5195210,
-    "name": "Engagement Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "One capital ship. Fifteen minutes until relief. Bolt salvaged guns onto your hull with a visual for every upgrade, raise a wing of named pilots who rank up, fuse and fly in squads, and hold out against a Hollow swarm that grows every minute you survive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195210/a13201a027bcdb558f80865081a27986fe132aee/header.jpg?t=1794627949"
-  },
-  {
     "appId": 5331830,
     "name": "Cyber Ninja: Tokyo Rumble Demo",
     "kind": "demo",
@@ -59933,15 +59924,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223850/3bab7d928ca8fd7a3147e43bf5474b0f6d08df02/header.jpg?t=1790264393"
   },
   {
-    "appId": 5195860,
-    "name": "Everybody Loves a Good Hole Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Everybody Loves a Good Hole is a short, satisfying incremental about steering a black hole and swallowing everything in sight. Devour colorful cubes for XP and coins, grow bigger, and pour it all into a deep upgrade tree. Bigger cubes, wilder chaos, just one more run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195860/327ac63e57b2c18e1d632e86cc18e2289cacec80/header.jpg?t=1790922909"
-  },
-  {
     "appId": 2562380,
     "name": "ENFYNYTY",
     "kind": "free",
@@ -63360,15 +63342,6 @@ export const verifiedGames: Game[] = [
     "description": "Blank Slate is a first-person crime sandbox — craft graded fake IDs, run shady storefronts, launder dirty cash, hire a crew — ID makers, a dealer and a store manager — train them up, pay their wages, and let them lift the work, and outrun the heat in a city that looks the other way.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800120/dfa98e698f606199aa9f1e417bf2748d32de9357/header.jpg?t=1795730441"
-  },
-  {
-    "appId": 5196030,
-    "name": "Collapsle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Collapsle is a fast-paced match-three score attack roguelite set in the Gold Rush West. Create powerful synergies and score big, with tons of items, characters, customization options, and more to discover!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196030/837f027b63e0d47b8638ba66c9bf5bc861e8fcf0/header.jpg?t=1790703675"
   },
   {
     "appId": 5205580,
@@ -71426,15 +71399,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161010/05a03d285565028362d2d2f68047193d8c7dfcb3/header.jpg?t=1789041922"
   },
   {
-    "appId": 5196310,
-    "name": "Courage and Faith: Into the Dark Woods Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dark, atmospheric party-based RPG where you form an expedition, make difficult choices, manage tension, and fight tactical turn-based battles. AI-generated narration reacts to your decisions, making each journey into the forest feel distinct.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196310/d449405855f81663af990a88533645b2f02b0a71/header.jpg?t=1789039892"
-  },
-  {
     "appId": 4311420,
     "name": "Camp Manager Simulator (Demo)",
     "kind": "demo",
@@ -71829,15 +71793,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992510/16a61af0e02f20ddd712a9ed84e2fe366d53a86f/header.jpg?t=1788904811"
-  },
-  {
-    "appId": 5196080,
-    "name": "Haunted House Hellshift Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196080/3ddaccff6d2018e4f07f5c3bb0916850b18b2cca/header.jpg?t=1788897312"
   },
   {
     "appId": 4633520,
@@ -72774,15 +72729,6 @@ export const verifiedGames: Game[] = [
     "description": "Project OC is a multiplayer online desktop idle game. Unlock 1000+ customization options through idle gameplay and freely mix appearances, outfits, expressions, and actions to create your unique OC.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136420/a9035506eb8c3c5953dd356ebbe7c9459f8a6dd6/header.jpg?t=1792485709"
-  },
-  {
-    "appId": 5195460,
-    "name": "Chroma Keyboard Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Four tracks and one fifteen-minute Epic from Chroma Keyboard: a calm four-key rhythm game with no fail state, where every run plays to the last note. Twelve tones folded onto four keys, each keeping its own colour.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195460/f84a97bd730eea982496967612314638ce5e96ec/header.jpg?t=1788666673"
   },
   {
     "appId": 4295890,
@@ -78118,8 +78064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Smelogs Playground is a Free-to-Play Real-Time Strategy game with charming aesthetics and a simple but effective gameplay mechanism. Take over the playful and rocky Smelogs to compete against each other for fun and honor!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799530/header.jpg?t=1733955146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799530/header.jpg?t=1733955146",
+    "coop": true
   },
   {
     "appId": 1937700,
@@ -85795,8 +85741,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unreal Mashup will test your gaming ability with a solid first person shooter base experience. Fight against bots or join your friends in their personal server automatically created at every login. This high pace futuristic shooter is Fast!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800000/header.jpg?t=1796147536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800000/header.jpg?t=1796147536",
+    "coop": true
   },
   {
     "appId": 2687190,
@@ -101554,8 +101500,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Flash Party brings another major update: new colorful stickers, weekly free heroes, community event trophy wall... The fun and exciting fighting party continues! Flash Party is a platform fighter. Attack, jump, dodge, and block... throw your opponents off-stage with all sorts of moves!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799370/header.jpg?t=1716944349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799370/header.jpg?t=1716944349",
+    "coop": true
   },
   {
     "appId": 2256760,
@@ -106585,8 +106531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "On the great island of Mata Nui, the matoran compete for honor and glory in the great sport of Kolhii! With the copper masks up for grabs, all bets are off in this highly competetive arena. This is where champions are made!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799950/header.jpg?t=1661454092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799950/header.jpg?t=1661454092",
+    "coop": true
   },
   {
     "appId": 2112150,
@@ -109276,8 +109222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Minigames meet FPS madness in this epic party game. Play with your friends, your enemies and your friends recently turned enemies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799650/header.jpg?t=1763389127"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799650/header.jpg?t=1763389127",
+    "coop": true
   },
   {
     "appId": 1992120,
@@ -111868,8 +111814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Medusa's Heart of Stone is a 2D narrative driven game with action sequences, puzzles and quest interspersed throughout. Feared by mortals and forsaken by the gods, Medusa embarks on a journey to find someone who could love her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800920/header.jpg?t=1647374260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800920/header.jpg?t=1647374260",
+    "coop": false
   },
   {
     "appId": 1846390,
@@ -114640,8 +114586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Helix is a low-poly multiplayer FPS Hero-Shooter with MOBA-like Mechanics where during a match you will have to kill your opponents and steal their DNA to unlock and upgrade your abilities, giving you an edge against anyone standing in your way.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801060/header.jpg?t=1638490320"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801060/header.jpg?t=1638490320",
+    "coop": true
   },
   {
     "appId": 1809160,
@@ -114667,8 +114613,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have a spaceship ship full of robots, a drone and a planet to sabotage for the safety of the solar system. Highblast is a game about an agency protecting a solar system from a greedy civilisation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801630/header.jpg?t=1726982093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801630/header.jpg?t=1726982093",
+    "coop": false
   },
   {
     "appId": 1618910,
@@ -114703,8 +114649,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this relaxed indie adventure game, you play a wizard that can shoot 'mouse-pointer' spells at little mushroom enemies, and whatever else lurks in the forrests... Explore the map, and enjoy the 3D, level based gameplay!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800520/header.jpg?t=1701153614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800520/header.jpg?t=1701153614",
+    "coop": false
   },
   {
     "appId": 1739100,
@@ -114892,8 +114838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A top down twin stick zombie slaying shooter that you are sure to play again and again!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800730/header.jpg?t=1636653238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800730/header.jpg?t=1636653238",
+    "coop": true
   },
   {
     "appId": 1778430,
@@ -134855,6 +134801,60 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334870/8854757dfe60f38a45e02519925e84d54a7b302f/header.jpg?t=1790997614",
+    "coop": false
+  },
+  {
+    "appId": 3261460,
+    "name": "Whiskara",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Whiskara is an action role-playing game where Lyra has to stop the god Hypnos from taking over the world",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3261460/606f47ca072413d618d2d5022c6578930abf6a71/header.jpg?t=1750120751",
+    "coop": false
+  },
+  {
+    "appId": 3329040,
+    "name": "Throw Home",
+    "kind": "free",
+    "genre": "Action",
+    "description": "(This game was created as both a proof of concept and game design showcase) A 2D action showcase for players new to video games.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3329040/header.jpg?t=1738355991",
+    "coop": false
+  },
+  {
+    "appId": 3311380,
+    "name": "Netveil",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A pixel art psychological horror game with a point-and-click system that takes the style of an interactive desktop environment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3311380/header.jpg?t=1776954254",
+    "coop": false
+  },
+  {
+    "appId": 3262210,
+    "name": "Jungle Jim",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An action/adventure 2D platformer game focus on exploration",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262210/header.jpg?t=1732032407",
+    "coop": false
+  },
+  {
+    "appId": 3297920,
+    "name": "Finity",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Fuse monsters, build strategic decks, catch wild beasts, and battle players worldwide in the ultimate monster MMO!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297920/header.jpg?t=1736090594",
+    "coop": false
+  },
+  {
+    "appId": 3217600,
+    "name": "Idle Sphere",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Stunning sphere-themed idle/incremental game. Experience simplicity's beauty.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217600/header.jpg?t=1737701944",
     "coop": false
   }
 ];
