@@ -1639,8 +1639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spark your competitive soul with Asphalt Legends and feel the collective heartbeat of the road! Join forces with other players to speed through intense arcade races, perform jaw-dropping stunts, and charge towards victory while driving the finest hypercars!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815780/62d97fdca8328c041820e8dfa3cf4997d68881ab/header.jpg?t=1796430900"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815780/62d97fdca8328c041820e8dfa3cf4997d68881ab/header.jpg?t=1796430900",
+    "coop": true
   },
   {
     "appId": 2918150,
@@ -26333,7 +26333,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Celebrating the 20th anniversary of the PixelJunk Monsters series, the legendary series returns to its hand-drawn roots in glorious 4K! Run, dance, and build towers to defend against Monsters, with new roguelike elements adding strategic depth. Play solo or with up to two players online or locally.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246900/827ba1f73de8e033d32a495f5a0b64c5ff80f84c/header.jpg?t=1796202553"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246900/827ba1f73de8e033d32a495f5a0b64c5ff80f84c/header.jpg?t=1796864701"
   },
   {
     "appId": 4754070,
@@ -26405,7 +26405,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Greece is starving! Build and manage your god-run tavérna along the road before Hades lures your people into the Underworld with promises of a full belly.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389890/7b9836aca47543748e9637df5465b92e082fe64a/header.jpg?t=1795648558"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389890/7b9836aca47543748e9637df5465b92e082fe64a/header.jpg?t=1796824460"
   },
   {
     "appId": 5307450,
@@ -26495,7 +26495,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253500/c1aff4b3e3c563d1f46c958dfb1d8b45e65cc57c/header.jpg?t=1792405210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253500/484996c9bf7f3d7e16a3b12b63f4fbdccc1f7446/header.jpg?t=1796824693"
   },
   {
     "appId": 5257180,
@@ -40932,15 +40932,6 @@ export const verifiedGames: Game[] = [
     "description": "Cook homemade cat food and serve it to the pickiest customers on Earth. Learn every breed's tastes as you feed your way across the world's cities, one perfect bowl at a time. A cozy cooking and collection game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819270/b05edd1fafa768bf6413d610df48b6baf69a3358/header.jpg?t=1791512704"
-  },
-  {
-    "appId": 5200920,
-    "name": "BATTLE: PARTS & POWER Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build robots, equip factories and defend your headquarters in a strategy auto-battler. Collect parts, refine your army and take on Campaign, Endless Solo, co-op Duo or a Duel with a friend.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200920/2c371ebe78835d205cdfd5ffcc61521e5f67ced6/header.jpg?t=1794521738"
   },
   {
     "appId": 5232140,
@@ -63254,15 +63245,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153960/91d26ce1fa1f15f4dfa321831740ad4a20d49b96/header.jpg?t=1793385622"
   },
   {
-    "appId": 5200600,
-    "name": "Ashen Swarm Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A gothic bullet heaven roguelite where you wield the power of deadly sins. The Judge knew not all were guilty, yet condemned the world. Burn hordes with Wrath, turn foes into swine with Pride and devour the fallen with Gluttony. Fight to reach the Judge and stop the sentence from being carried out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200600/fbf367bf4400e02967ec144a3b1e8d50e038461e/header.jpg?t=1796272045"
-  },
-  {
     "appId": 5232610,
     "name": "Bouncemetry Demo",
     "kind": "demo",
@@ -72342,15 +72324,6 @@ export const verifiedGames: Game[] = [
     "description": "A Demo for the Dark Fantasy Action Hack N' Slash RPG Night Hazard. Experience the first area of the game- Awaken from your slumber and ride for the great Castle Golgotha and defeat the evil lurking within.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140480/52d0e2bb5561725e518344ec27751698edb1f223/header.jpg?t=1788827331"
-  },
-  {
-    "appId": 5201410,
-    "name": "Genius Simulator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "**Play a god-tier genius whose subtle glance is misread as the world's salvation formula!** In this deck-building Roguelike, turn fanatical overthinking into strategy: observe your opponent's mental flaws, shatter their logic chain, or strike their blind spots for an instant kill!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5201410/8e0eee05dc76c5c60aff51cc9af81daecda66247/header.jpg?t=1794616813"
   },
   {
     "appId": 5153270,
@@ -98485,8 +98458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Perdition Man: Interval is a side scrolling run n' gun steeped in heavy atmosphere. You are alone on your mission and unable to control what you see and what you are about to do. In this single player campaign you must traverse platforming sections and push on through hordes of haunting enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1813420/header.jpg?t=1719643001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1813420/header.jpg?t=1719643001",
+    "coop": false
   },
   {
     "appId": 2290480,
@@ -111823,8 +111796,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game takes the official position as the subject matter, only through ceaselessly kills the enemy to have the opportunity to advance",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1814360/header.jpg?t=1647591877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1814360/header.jpg?t=1647591877",
+    "coop": true
   },
   {
     "appId": 1916930,
@@ -112714,8 +112687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump into an exciting new take on a classic concept! Alien Prop Hunt is an action packed team-based game where one team desperately tries to hide in plain sight, while the other relentlessly searches through environments to find them!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812580/header.jpg?t=1758664263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812580/header.jpg?t=1758664263",
+    "coop": true
   },
   {
     "appId": 1766160,
@@ -113020,8 +112993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Jivana is a story-driven adventure game. Embody Aelis, a water priestess who uses her powers to open the path for her community, forced to flee after the appearance of a huge cataclysm. Explore the enchanting landscapes of Jivana, use your ability to manipulate water and lead your people to safety.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815340/header.jpg?t=1642936696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815340/header.jpg?t=1642936696",
+    "coop": false
   },
   {
     "appId": 1794250,
@@ -113308,8 +113281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "it's simple, fast, rocking, without pauses, without life, without time will you save the earth? Asteroides is a 70/80s shooter with realistic physics and a completely three-dimensional environment. Moving, destroying and surviving is complicated in an infinitely finite space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815170/header.jpg?t=1661159430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815170/header.jpg?t=1661159430",
+    "coop": false
   },
   {
     "appId": 1843190,
@@ -113443,8 +113416,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Meteor Volleyball! is a simple, fun, comic-like volleyball game that simulates your life if there were a meteor heading towards Earth and you have to survive by piloting a volleyball robot. Protect your home and survive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816080/header.jpg?t=1644917189"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816080/header.jpg?t=1644917189",
+    "coop": false
   },
   {
     "appId": 1782600,
@@ -113488,8 +113461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a free version of Smart Factory Tycoon, a game inspired by Little Big Workshop introducing the first productions. Smart Factory Tycoon is a tycoon management game where you design your dream factory with robots, plan all steps of production, research new technologies and become a tycoon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810980/header.jpg?t=1795371945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810980/header.jpg?t=1795371945",
+    "coop": false
   },
   {
     "appId": 1811400,
@@ -113497,8 +113470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle up to 4 of your friends in this local play brawler to become the ultimate bomb testing robot. It's an explosive game of keep away!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811400/header.jpg?t=1641394969"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811400/header.jpg?t=1641394969",
+    "coop": true
   },
   {
     "appId": 1169760,
@@ -114208,8 +114181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Race On Ice 2020 Pro is an ice racing game where you can drive the drivers of the year 2020 . The goal is very simple, you take a driver and try to win the race. But be careful because depending on the driver you take, it will be more difficult to win the race.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812430/header.jpg?t=1660924072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812430/header.jpg?t=1660924072",
+    "coop": false
   },
   {
     "appId": 1766550,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321100/071cb557739e76e6f104fb9e741a05d84bc54e42/header.jpg?t=1792872586",
+    "coop": false
+  },
+  {
+    "appId": 2640030,
+    "name": "Wonder Ball",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An action 3D platformer with fast-paced gameplay and low-poly style graphics, inspired by the greatest classics of the genre. Full of platforming levels, combat arenas, many collectibles and secrets. Explore five worlds of Cyberland and save them from the malicious Virus and its army of bots!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640030/header.jpg?t=1780322662",
+    "coop": false
+  },
+  {
+    "appId": 1482620,
+    "name": "Slappyball",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "It's hands playing volleyball. Compete online and show who has the better ball handling skills. Style on your opponents through skill and a superior fashion sense.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482620/header.jpg?t=1730997541",
+    "coop": true
+  },
+  {
+    "appId": 3187380,
+    "name": "Death Becomes You: Yuri Onsen Vacation",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Alice and Sophie finally have the time to go on an onsen retreat. However, their trip gets inturrupted by mysterious magic. The last straw: &quot;MY FOOD!!!&quot; Will the couple be able to find the culprit and finally enjoy their vacation?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3187380/header.jpg?t=1781208269",
     "coop": false
   }
 ];
