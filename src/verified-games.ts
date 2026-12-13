@@ -2475,8 +2475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "The MMORPG of a massive and magnificent fantasy! Let's explore the MMO world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827180/header.jpg?t=1779961808"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827180/header.jpg?t=1779961808",
+    "coop": true
   },
   {
     "appId": 4119420,
@@ -6685,8 +6685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A social casino where the only thing at stake is bragging rights. Play 20+ games, from slots, Plinko and Crash to live poker and case battles with friends, using free play-money chips. Climb weekly leaderboards, finish quests and unlock cosmetics. No real-money gambling or payouts.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825840/0651543ac07cecf70d9a3ce1d66250420e3e8a60/header.jpg?t=1794002480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825840/0651543ac07cecf70d9a3ce1d66250420e3e8a60/header.jpg?t=1794002480",
+    "coop": true
   },
   {
     "appId": 4989520,
@@ -7567,8 +7567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A stranger texts your phone by mistake. You could ignore it, the way everyone ignores everything now. Instead, you answer. Angel Offline is a short visual novel about one accidental conversation that becomes something more, told entirely through the messages you choose to send.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903830/643dbd9c654e13184a35f9a09777cb9371df90cc/header.jpg?t=1793158325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903830/643dbd9c654e13184a35f9a09777cb9371df90cc/header.jpg?t=1793158325",
+    "coop": false
   },
   {
     "appId": 5040660,
@@ -29321,7 +29321,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580930/2b9e9239d38d2029231c9ff606416d571e04935a/header.jpg?t=1794871970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580930/2b9e9239d38d2029231c9ff606416d571e04935a/header.jpg?t=1797169956"
   },
   {
     "appId": 5446390,
@@ -29420,7 +29420,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Zombie Train is a roguelite survival defense game. Fight endless zombie hordes, defend your base camp, and cooperate or compete with other survivors. Combine weapons and cards to build your ultimate armored train. Every choice matters!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538010/2d6f5066587e31ff1d32d543c900401d056e4c8e/header.jpg?t=1795707711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538010/2d6f5066587e31ff1d32d543c900401d056e4c8e/header.jpg?t=1796697730"
   },
   {
     "appId": 5417660,
@@ -29447,7 +29447,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The CHU demo. Wake up back in the barracks, survive three days and get out through the guardhouse: the story right up to the ending. Plus the whole online co-op Side Story, all 6 chapters, free. The full game launches January 14, 2027.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451960/dba1334a55021ab6b010341111e372c97146f4c5/header.jpg?t=1795793512"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451960/dba1334a55021ab6b010341111e372c97146f4c5/header.jpg?t=1796773180"
   },
   {
     "appId": 5433980,
@@ -29456,7 +29456,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433980/da4e9b7a9445069fdf27735adea324cd316e10ab/header.jpg?t=1794665186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433980/da4e9b7a9445069fdf27735adea324cd316e10ab/header.jpg?t=1796888589"
   },
   {
     "appId": 5064270,
@@ -29672,7 +29672,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "RED RESET a thrilling fast-paced combat, story-driven adventure where you come across memorable characters in a world where not everything is as it seems. Experience a history filled with secrets only the keen-eyed will unveil.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598090/51246a41ad66e9cbff8e5dd7d42108748235047e/header.jpg?t=1793646484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598090/51246a41ad66e9cbff8e5dd7d42108748235047e/header.jpg?t=1797086847"
   },
   {
     "appId": 5399210,
@@ -29726,7 +29726,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore the vast ruin of a massive colony ship, find powerful weapons, ships and equipment, and decide the fate of existence itself. Dodge bullets, distract missiles and outmaneuver your enemies, then retaliate with lasers and heavy artillery.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3903960/0b03745f437e8ab6782352e3560fdd17a4fe97cd/header_alt_assets_0.jpg?t=1792857391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3903960/0b03745f437e8ab6782352e3560fdd17a4fe97cd/header_alt_assets_0.jpg?t=1796963921"
   },
   {
     "appId": 5300740,
@@ -29825,7 +29825,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight alongside your past in a fast paced multiplayer arena! Every round adds your previous actions back into the battle, turning simple fights between four unique characters into ever growing temporal chaos.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260420/d7c00299b4fb23e8112a89af2ad2e2ce627c3b8b/header.jpg?t=1792359376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260420/d7c00299b4fb23e8112a89af2ad2e2ce627c3b8b/header.jpg?t=1796951652"
   },
   {
     "appId": 5393330,
@@ -29879,7 +29879,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Fast Food Fortune is a simulation management game. Hire and train your crew. Upgrade and maintain your equipment. Unlock upgrades that will help you on your way. You are graded on how well you do and profits are multiplied. In order to be profitable you will have to lock in when you clock in!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122620/4f66acdf9450dba754c57bb6971c534fb31727d4/header.jpg?t=1794241766"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122620/e44093d7b43dc51220e8ce40f80460bd116236a9/header.jpg?t=1797113203"
   },
   {
     "appId": 5403680,
@@ -45380,15 +45380,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187170/b9754b44ab1803bd49422070019ca24a67019344/header.jpg?t=1791745098"
   },
   {
-    "appId": 5207450,
-    "name": "Swarmbreaker Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Swarmbreaker is an incremental tower defense game where you must defend your base from a giant living wave of alien bugs. Build defenses to block their path, deploy heavy weapons, upgrade your arsenal, and break the swarm!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207450/82403fcbe2fa22c0ae41e156c0c5a6d12b3338f3/header.jpg?t=1795024299"
-  },
-  {
     "appId": 5338330,
     "name": "Light Factory Demo",
     "kind": "demo",
@@ -56698,8 +56689,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A historically based recreation of my home city of Hereford in England UK from the year 1642. I have pieced together a picture of the city as it once was. Take a step into 17th century life and experience history in full 3D with realistic graphics. Explore the whole city and surroundings .",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827570/header.jpg?t=1738763281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827570/header.jpg?t=1738763281",
+    "coop": false
   },
   {
     "appId": 1883980,
@@ -68544,15 +68535,6 @@ export const verifiedGames: Game[] = [
     "description": "In Oathbreak Dungeons, you descend—alone or with up to three friends, locally or online—into a procedural abyss that never repeats itself. In every room, reality-warping cards alter your capabilities. Survive the chaos. Or become part of it.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d7ad4b2f8459305b233de656cda92aaf7bca0653/header.jpg?t=1789192462"
-  },
-  {
-    "appId": 5206680,
-    "name": "Angel Offline Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A stranger texts your phone by mistake. You could ignore it, the way everyone ignores everything now. Instead, you answer. Angel Offline is a short visual novel about one accidental conversation that becomes something more, told entirely through the messages you choose to send.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206680/32cd4cca1603f8b935067d8b9257009b21efc403/header.jpg?t=1789190001"
   },
   {
     "appId": 3110570,
@@ -105802,8 +105784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《Football Street: Fight》 is a street hip-hop animation style soccer ACG game created by JCE and published by HOGA. In the game, you will collect and play as different characters in PVP team Competition. The game mode includes 4v4 team competition and club league.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1826980/43b5ee2561edaaeff65089d6b25ea21a83a6c86d/header.jpg?t=1795748924"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1826980/43b5ee2561edaaeff65089d6b25ea21a83a6c86d/header.jpg?t=1795748924",
+    "coop": true
   },
   {
     "appId": 2128440,
@@ -106396,8 +106378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Become a young white blood cell in training and learn how they mature and fight against invading pathogens. Team up with other types of cells, with unique strengths and weaknesses, and overcome disease for good. To serve and protect the human body at all costs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825150/header.jpg?t=1660997407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825150/header.jpg?t=1660997407",
+    "coop": false
   },
   {
     "appId": 1694360,
@@ -108853,8 +108835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "casual multiplayer action game. Play easily and quickly!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825700/header.jpg?t=1656415764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825700/header.jpg?t=1656415764",
+    "coop": true
   },
   {
     "appId": 1466950,
@@ -109672,8 +109654,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "He can't escape the memories that haunt him, and soon Setyo realizes he must return to Neo-Surabaya to save what's left of his family. Experience the upheaval of Setyo's mundane life in Bay City in this action-adventure prologue to Rendezvous.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825480/header.jpg?t=1681183623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825480/header.jpg?t=1681183623",
+    "coop": false
   },
   {
     "appId": 1966740,
@@ -113272,8 +113254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Cupid Story is a small RPG / dating sim in the Cupid Island universe. The cupid Noelia has a mission: get the human Daniel a girlfriend in 14 days. Too bad he's got no talent at all to make her job easier.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825440/header.jpg?t=1762888659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825440/header.jpg?t=1762888659",
+    "coop": false
   },
   {
     "appId": 1666830,
@@ -113452,8 +113434,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Race against your friends in a colorful platform world filled with colors and fun obstacles. Take boost to run faster or try to find the most efficient path to be the first little bunny to reach the goal. Choose from 8 levels. Collect those tasty carrots to rack up a high score and come out top!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827770/header.jpg?t=1715930984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827770/header.jpg?t=1715930984",
+    "coop": true
   },
   {
     "appId": 1590320,
@@ -113506,8 +113488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "A social, Discord-based, football/soccer sim",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825200/header.jpg?t=1672184560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825200/header.jpg?t=1672184560",
+    "coop": true
   },
   {
     "appId": 1675600,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294840/16fec23e734773c7af66cea802ae5d3f0fe31d29/header.jpg?t=1790874331",
+    "coop": false
+  },
+  {
+    "appId": 2776480,
+    "name": "ZomBay",
+    "kind": "free",
+    "genre": "Action",
+    "description": "ZomBay is a zombie shoot'em up game. Survive waves of endless zombies and gain exp to get the best guns!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776480/b9c59d8f498aa0d30eba2a3271eb191add77caa7/header.jpg?t=1755742690",
+    "coop": false
+  },
+  {
+    "appId": 3277660,
+    "name": "The Time Traveling Toxicologist",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Travel back in time, investigate a murder, and prevent it from ever happening!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277660/header.jpg?t=1731460567",
     "coop": false
   }
 ];
