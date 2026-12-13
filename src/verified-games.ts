@@ -21986,7 +21986,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Pilot devastating combat mechs, fly through massive sci-fi battlefields, unleash tactical nukes, and destroy enemy machines in this fast-paced arcade FPS built for chaos, speed, and domination",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398810/03c1c5ebb069c5926a545055fbccc4148aee1142/header.jpg?t=1795641121"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398810/03c1c5ebb069c5926a545055fbccc4148aee1142/header.jpg?t=1797100422"
   },
   {
     "appId": 3307700,
@@ -22049,7 +22049,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Mannequin Syndrome is a first-person and third-person action horror game for solo play or online co-op with up to four players. Explore the Syntrax research complex, piece together what happened, and try to make it out alive.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722510/f7a8f737e224ee58ea1ab4161facba6d60f09adc/header.jpg?t=1795175405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722510/63233481b978390bdcd4d470bc25655b7e8c8338/header.jpg?t=1797101702"
   },
   {
     "appId": 4514790,
@@ -49223,15 +49223,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233710/374482aa708c733a8199f25eec46aba788e1af1d/header.jpg?t=1795288129"
   },
   {
-    "appId": 5192440,
-    "name": "PactSworn Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fight through hordes of eldritch monsters to purge the source of the corruption! Earn gold, buy weapons, and level up to create unique and powerful builds to cut through the chaos. Unlock different warlocks and weapon sets to explore all the different ways to play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192440/2c41c04b4169563742a9ca591cfe4514d15297f9/header.jpg?t=1794389579"
-  },
-  {
     "appId": 4843860,
     "name": "Brick Busters Demo",
     "kind": "demo",
@@ -49896,15 +49887,6 @@ export const verifiedGames: Game[] = [
     "description": "Unleash the fighters of time once more for a showdown unlike no-other! Fight your way through different time periods, use your environment to your advantage and become the ultimate warrior!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301290/22a9d7a3c108a41bd5ead3b033cba93c09414edc/header.jpg?t=1791236895"
-  },
-  {
-    "appId": 5192570,
-    "name": "Jellystar Empires: When Space Bunnies Attack!! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192570/15ca818a0defea30d22842d41a631210dfd87a63/header.jpg?t=1791235878"
   },
   {
     "appId": 5243250,
@@ -62404,8 +62386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Challenge your friends to identify famous movies based on your most boring possible description of the plot! Can you stump them or are your friends actual true cinema fanatics that can name Citizen Kane from the most minute detail?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792500/header.jpg?t=1759185500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792500/header.jpg?t=1759185500",
+    "coop": true
   },
   {
     "appId": 3089850,
@@ -64386,15 +64368,6 @@ export const verifiedGames: Game[] = [
     "description": "Lost Budapest is an action-adventure game about a detective's life, in the noir atmosphere in the pre-WW2 Budapest. The gameplay consists of investigations, logical challenges and limited violence against gang members.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154140/8df725e2ca8933371e5080966ae099307187a04c/header.jpg?t=1789733673"
-  },
-  {
-    "appId": 5192900,
-    "name": "Pirate Treasure: Tidy Up! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Attention, greenhorn! Prove you’re worthy of joining the crew in this demo by tidying up our decoy treasure vault, built to fool invaders. Sort every piece of fake loot into its rightful place and upgrade your sluggish hook hand!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192900/1b5abff4300e1f60f530e232a07ce24188bd05b7/header.jpg?t=1791560589"
   },
   {
     "appId": 5098250,
@@ -72209,15 +72182,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151910/9762e9fc62868550d9997d54005534a8c2ee61c4/header.jpg?t=1788767015"
   },
   {
-    "appId": 5192890,
-    "name": "Crypt Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Crypt Survivors is a dark fantasy survival roguelite where you battle endless demons inside a cursed crypt. Choose your class, survive brutal rooms, collect upgrades, defeat powerful bosses, and awaken ancient crystals to unlock new abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192890/7a4c5d3dfb3b8206798d02b1730d67940be9ad8b/header.jpg?t=1795305091"
-  },
-  {
     "appId": 5204570,
     "name": "Pew Pew Magic Wizard Fighter Demo",
     "kind": "demo",
@@ -72684,15 +72648,6 @@ export const verifiedGames: Game[] = [
     "description": "Step behind the security terminal in this tense psychological game. Review shift directives, scan incoming personnel, and make life-or-death decisions. Trust no one, and quarantine every doubt before the contagion breaches the facility.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179900/6333098d70b7992040be116435e4f4c8312bf365/header.jpg?t=1789366022"
-  },
-  {
-    "appId": 5192040,
-    "name": "Hardground Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Inherit your grandfather’s neglected ranch and turn it into a thriving farming empire. Raise animals, grow crops, produce valuable goods and build your dream ranch. Explore the countryside, fish, hunt, complete quests, and work your way towards becoming a millionaire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192040/7e890ca66519580ca756a711c554d05b99659fe1/header.jpg?t=1788539334"
   },
   {
     "appId": 5156830,
@@ -99655,8 +99610,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Anica is a RPG game that made everything by only 1 person who are a cleaner at day and game developer at night, due to labor shortage the developer need to do everything on his own from composing music, game design, programming, bad script writing, not so good story writing, badly drawn art.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790770/header.jpg?t=1678191271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790770/header.jpg?t=1678191271",
+    "coop": false
   },
   {
     "appId": 2281860,
@@ -105766,8 +105721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Project New Home. You will play as a teen girl that will explore the world with her drone Cassandra but encounter mysterious obstacles along the way. She has the power to open all the portals. On her adventure, you will find mystery creatures that will help you or hunt you down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787450/header.jpg?t=1786483316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787450/header.jpg?t=1786483316",
+    "coop": false
   },
   {
     "appId": 2119440,
@@ -105910,8 +105865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fast-paced gameplay, rainbow colours and snappy animations all come together to give you a retro arcade-feel game with renewed graphics and avatars. There's a variety of different modes for you to choose from, and different skins to unlock and leaderboards for you to show off to your friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790870/header.jpg?t=1664214957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790870/header.jpg?t=1664214957",
+    "coop": false
   },
   {
     "appId": 1275670,
@@ -113029,8 +112984,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Equipped with your pot plant companion, travel through the roots of time delving into the past and present depths of an ancient submerged city. Exploring grand halls, navigating between walls, and taking advantage of ancient mechanisms on your mission to steal the heart of the city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1791820/header.jpg?t=1771873958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1791820/header.jpg?t=1771873958",
+    "coop": false
   },
   {
     "appId": 1779690,
@@ -113218,8 +113173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Isabella, your classmate, is someone you were never close to but someone you certainly noticed. One day however, you notice that Isabella stopped coming to class. You start to discover how important you were to her despite never even having a conversation with her before.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788840/header.jpg?t=1777317239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788840/header.jpg?t=1777317239",
+    "coop": false
   },
   {
     "appId": 1821870,
@@ -114532,8 +114487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ein Online-Rollenspiel mit umfangreichem Crafting- und Wirtschaftssystem. Sammle, handle und produziere oder erledige Quests und Event-Aufgaben. Die herzliche Community und der direkte Draht zum Entwickler machen das Spiel zu etwas Besonderem.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788270/header.jpg?t=1699195973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788270/header.jpg?t=1699195973",
+    "coop": false
   },
   {
     "appId": 1706770,
@@ -114856,8 +114811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Kingdoms Conquer is a Massive National Battles Card Strategy Game. Recruit troops, build the battle lineup, conquer and expand your territory, all is to make your realm grown more powerful and finally reign over all the realms! Write your own history and become the one true king of all the kingdoms!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1791700/header.jpg?t=1662716270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1791700/header.jpg?t=1662716270",
+    "coop": true
   },
   {
     "appId": 1794730,
@@ -115225,8 +115180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kids are going missing in the Copple Doe Town over the last 10 years and nobody has any clue about the kidnapper. Will Ume be able to find out who is behind these disappearances or she will be the next victim?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792070/header.jpg?t=1642658868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792070/header.jpg?t=1642658868",
+    "coop": false
   },
   {
     "appId": 1788040,
@@ -115234,8 +115189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "&quot;Ice Orange Pudding&quot; is a game that is falsely biased towards Qinglily and is based on the plot, interspersed with some small games and puzzle-solving games. The game mainly tells about herself. In the future, a certain girl may be alone in order to invent a robot as her sister. Leah",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788040/header.jpg?t=1635918680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788040/header.jpg?t=1635918680",
+    "coop": false
   },
   {
     "appId": 1740540,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Step into the fast-paced, high-energy world of System Critical 3, the ultimate VR platformer-shooter designed exclusively for VR.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280730/e94f00d35be54c31150153792c4b5f8827d6288e/header.jpg?t=1791039466",
+    "coop": false
+  },
+  {
+    "appId": 3275200,
+    "name": "失欲",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "《失欲》是一部基於帝國主義時期歐洲的短篇反烏托邦小說，它通過多線敘事，描繪了奧盧格帝國從資本主義逐漸過渡到半奴役制度的過程，呼籲人們反資本、反戰、反封建。 The English version is still being translated and produced.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275200/header.jpg?t=1737136236",
+    "coop": false
+  },
+  {
+    "appId": 2824970,
+    "name": "Christmas Countdown",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Join Santa's elves in a festive race against time to wrap presents and fill Santa's sleigh before Christmas Eve in this fun and cheerful game for the whole family.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824970/header.jpg?t=1732552876",
+    "coop": false
+  },
+  {
+    "appId": 3330280,
+    "name": "Free Solitaire",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Free solitaire collection, no ads. 120+ variants. Highly customizable. Card editor.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330280/header.jpg?t=1779796932",
+    "coop": false
+  },
+  {
+    "appId": 3190910,
+    "name": "OVER ROAD",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An engaging grab action game that takes place on a road floating in the air",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3190910/header.jpg?t=1790835177",
+    "coop": false
+  },
+  {
+    "appId": 3279120,
+    "name": "Arisen Force: Life Devotee - Initial Ver.",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Enjoy a stylish action combat experience as you explore a chapter storylines from Journey to the West.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3279120/header.jpg?t=1749607054",
     "coop": false
   }
 ];
