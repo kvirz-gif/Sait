@@ -147,15 +147,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559950/a6bb97a2b59252f65dbabc69da6ea786e13fa2ca/header.jpg?t=1795206066"
   },
   {
-    "appId": 5200070,
-    "name": "Dynamic Breach Demo",
-    "kind": "demo",
-    "genre": "Тактический шутер",
-    "description": "Командуйте отрядом в тактической операции против сверхъестественных угроз.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200070/15d189f172fd6493564e435d653adc2a554e0387/header.jpg?t=1795517879"
-  },
-  {
     "appId": 5265010,
     "name": "KYC: K stands for Killing Demo",
     "kind": "demo",
@@ -26171,7 +26162,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A free to play fantasy pirate MMORPG where you choose one of four classes, assign your own stats, learn skills, hunt rare loot, forge gems into gear and enter timed dungeons with other players. Every advantage is earned through play, with no power for sale.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254100/2c097a024896498e4ad4ed6df046610b3fd9a674/header.jpg?t=1792419528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254100/2c097a024896498e4ad4ed6df046610b3fd9a674/header.jpg?t=1797166347"
   },
   {
     "appId": 5394270,
@@ -26180,7 +26171,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Online co-op party game for up to 4 players. Drive a garbage truck through a colorful cartoon city, hang off the back, and sort recyclable, organic and glass into the right compartment. The faster your crew cleans every block, the more stars you earn.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394270/57823a4ae4b071300d5fd50e72b7f29810a0ce80/header.jpg?t=1795633562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394270/57823a4ae4b071300d5fd50e72b7f29810a0ce80/header.jpg?t=1796994669"
   },
   {
     "appId": 5122390,
@@ -32407,8 +32398,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lokko is a bouncy, action-packed 3D platformer where YOU create the adventure! In Lokko, players race to deliver hot pizzas around the globe while battling the sinister Goobol fast-food corporation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810630/9fbd735ec2d2487a0d6b55270571a028fc36f0f6/header.jpg?t=1792853039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810630/9fbd735ec2d2487a0d6b55270571a028fc36f0f6/header.jpg?t=1792853039",
+    "coop": true
   },
   {
     "appId": 3767300,
@@ -45063,15 +45054,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951880/73476d46562f1b33197aa9a353f477b39a17ab67/header.jpg?t=1794755797"
-  },
-  {
-    "appId": 5199990,
-    "name": "DITY: Origins Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Autumn 1974. A cleaner from a forest parish is sent to town for soap. He speaks a language where &quot;don't worry, I won't help you&quot; means &quot;I will&quot; — and everyone hears a refusal. The beginning of the story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199990/ec814f0b459461d381fa8a140b2e6d520357bf87/header.jpg?t=1791406135"
   },
   {
     "appId": 5132530,
@@ -59006,15 +58988,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299440/8c209b4bfdf89d3e91b363345470e56d72cf37ce/header.jpg?t=1792914071"
   },
   {
-    "appId": 5199790,
-    "name": "Crownsink Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199790/44d8b87572f2702e5d1de9e6eaa7cae0ac8609e0/header.jpg?t=1790512680"
-  },
-  {
     "appId": 4058330,
     "name": "Deep Siren Demo",
     "kind": "demo",
@@ -59553,15 +59526,6 @@ export const verifiedGames: Game[] = [
     "description": "Play a free, approximately 30-minute demo of Twelve Knots, a 2D Korean folk horror adventure. Ring a brass bell to reveal hidden traces, investigate ominous objects, and solve puzzles tied to forgotten rituals.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262610/d9a8820ddbca66b500ac56bb3856fd7e4bf7944f/header.jpg?t=1792476979"
-  },
-  {
-    "appId": 5200510,
-    "name": "Spin Ball Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Spin Ball is a fast-paced 2D physics sports game. Swing your arms and legs to slap the ball, master angles and momentum, and score in local 1-4 player chaos. Try a taste of the 50+ level campaign, plus PvP and party modes, with a handicap system that keeps matches fair no matter the skill gap",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200510/055b2d40f45591a06c9e6eabe6213b2d99add1a6/header.jpg?t=1790344386"
   },
   {
     "appId": 5218800,
@@ -98044,8 +98008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hullbreakers is a space arcade game with fast paced combat, quick maneuvering, and strategy. Use an ever-evolving spacecraft to wipe out endless hordes of enemies and relentless bosses in order to make your mark on the leaderboard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808210/header.jpg?t=1679967955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808210/header.jpg?t=1679967955",
+    "coop": false
   },
   {
     "appId": 2226550,
@@ -107359,8 +107323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Obama Maze is a 3D horror experience with the former United States president, Barack Obama. You must navigate through his courses collecting all 7 of his &quot;Obamiums.&quot; Collect all 7 in order to leave his maze.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808060/header.jpg?t=1761547683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808060/header.jpg?t=1761547683",
+    "coop": false
   },
   {
     "appId": 1995290,
@@ -111040,8 +111004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The world is your canvas in this innovative first-person puzzle platformer. Tag walls and other surfaces with different colors of spray paint to reveal new ways to navigate each level, including bouncing off, sliding across, and sticking to the surfaces you paint.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808400/header.jpg?t=1670245698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808400/header.jpg?t=1670245698",
+    "coop": false
   },
   {
     "appId": 1951050,
@@ -111742,8 +111706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Roxy Raccoon's Pinball Panic is a reimagining of the 3D Platformer but told through a unique, pinball format. End the witch’s wicked schemes and conquer her many challenges. Prove once and for all, that you are the true pinball champion!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807690/header.jpg?t=1742189396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807690/header.jpg?t=1742189396",
+    "coop": false
   },
   {
     "appId": 1800920,
@@ -112615,8 +112579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Tower defense game by WandCast Games. Battle armies of orcs, goblins and undead in a desperate bid for survival. Design a maze to confound your foes. Destroy them with towering defenses. Control the battle with your powers. Save your people from the ancient and evil Blood Orc! Game by two people.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807940/header.jpg?t=1657298022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807940/header.jpg?t=1657298022",
+    "coop": false
   },
   {
     "appId": 1839440,
@@ -112975,8 +112939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Achromira is a story rich platformer where Mira, the character you play as, has to search for all the crystal shards in order to restore colour to her own world and that of others. Follow her on her journey to rescue three unique worlds, Achrome City, Rutate and Gryd.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809760/header.jpg?t=1647781016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809760/header.jpg?t=1647781016",
+    "coop": false
   },
   {
     "appId": 1873130,
@@ -114325,8 +114289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Try your hand at exciting survival and prove that you are not afraid of any challenges! Defeat all the evil dead and free the virtual world from danger. You need to confront these monsters by any means. Be the bravest!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808810/header.jpg?t=1640171755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808810/header.jpg?t=1640171755",
+    "coop": false
   },
   {
     "appId": 1788270,
@@ -114370,8 +114334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Wanderer is an immersive, narrative-driven game with a focus on atmosphere. You play as a little robot, wandering through the end of the world. Will you too fade into memory? Only you can uncover secrets long kept hidden and take control of fate. Enjoy The Wanderer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809610/header.jpg?t=1638306866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809610/header.jpg?t=1638306866",
+    "coop": false
   },
   {
     "appId": 1731270,
@@ -114532,8 +114496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight off robot hordes with help of your friends or alone as soon as possible build the helicopter and escape that damned and creepy junkyard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809160/header.jpg?t=1637575980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809160/header.jpg?t=1637575980",
+    "coop": true
   },
   {
     "appId": 1475440,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "This is an epic search game in which you roam the vast, mysterious world of stars, like a dream, collect numerous tools, musical instruments, precious objects, and listen to stories from the inhabitants of the stars while searching for something you have lost.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293360/header.jpg?t=1738690691",
+    "coop": false
+  },
+  {
+    "appId": 5121680,
+    "name": "火箭工厂 Rocket Factory Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121680/411c6ba00cf147c5ce17a84350e4d6f028a89b8d/header.jpg?t=1792939549",
+    "coop": false
+  },
+  {
+    "appId": 5203910,
+    "name": "Odyssey Simulator Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203910/f9cf50337aadfec50e58c30079feb46e6cdb0010/header.jpg?t=1790937480",
+    "coop": false
+  },
+  {
+    "appId": 5336230,
+    "name": "Dragonhaul Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336230/75567440daec058f317558c25470af69cfd938e8/header.jpg?t=1790937353",
+    "coop": false
+  },
+  {
+    "appId": 5321100,
+    "name": "Third Bloc Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321100/071cb557739e76e6f104fb9e741a05d84bc54e42/header.jpg?t=1792872586",
     "coop": false
   }
 ];
