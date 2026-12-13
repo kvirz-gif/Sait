@@ -25001,7 +25001,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Follow a bamboo path into a shared temple. Sweep leaves, meditate, strike a wooden fish, or count prayer beads. Earn incense and wish slips through practice, then light a stick or write a wish by hand as other players pass through the courtyard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379150/7f3478d6f5fb918bc06bc01697cf3bf249512b5d/header.jpg?t=1794521379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379150/f5621d6f022edd862fc0575f1f7d0a068f2b7da6/header.jpg?t=1797155016"
   },
   {
     "appId": 5405530,
@@ -25163,7 +25163,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Face the guardians of the sky. Beyond The Roots is a challenging 2D pixel art Boss Rush where every fight is a test of precision. Play as a determined human aiming to rise to the rank of gods and take down the fallen angels blocking your path.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296670/c0ead9ef772cf0c3554da6a7e2223c70bdbd545e/header.jpg?t=1795957730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296670/4c01c2f5c9701694836e0682d4b8b978d5c90a1e/header.jpg?t=1796943280"
   },
   {
     "appId": 5408480,
@@ -25280,7 +25280,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play ball at The Palace. One free exhibition, the Mudcats at the Regents, in full 3D with bobblehead ballplayers, a royal grandstand and Chuck Baseball in the booth, delighted by every error. Real rules, terrible players, three to nine innings.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402420/bc590b7e9a1d0930dbb91f2252c69d69f2e0fdf9/header.jpg?t=1792430511"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402420/bc590b7e9a1d0930dbb91f2252c69d69f2e0fdf9/header.jpg?t=1796769709"
   },
   {
     "appId": 5402410,
@@ -25352,7 +25352,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106820/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796349352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106820/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796805472"
   },
   {
     "appId": 5393370,
@@ -25388,7 +25388,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250980/e144452731506cd12ff90ab2a7c376eef796c263/header.jpg?t=1792429622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250980/e144452731506cd12ff90ab2a7c376eef796c263/header.jpg?t=1796757814"
   },
   {
     "appId": 5207110,
@@ -25514,7 +25514,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A chaotic 2–4 player co-op puzzle game. Work together to solve test rooms, interact with giant buttons, and try not to press the wrong thing. Every mistake sends the facility further into chaos!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089400/d7cd74bcb9e5e75f654571b15410536cb3e40abd/header.jpg?t=1792525190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089400/d7cd74bcb9e5e75f654571b15410536cb3e40abd/header.jpg?t=1796725286"
   },
   {
     "appId": 4813900,
@@ -44840,15 +44840,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000440/52ba051be4a50f92cc112a2ddf4361c0248a0aa1/header.jpg?t=1791416865"
   },
   {
-    "appId": 5198790,
-    "name": "Fate Candle: Three Kingdoms - Chronicle Restored Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Armies are easy to raise. A true general is hard to recognize. After the fire at Red Cliffs, heroes scatter under aliases. Rise from one city, judge them by deeds, and restore their names. Govern, forge bonds, grow your faction, and win ten-slot battles to end the chaos before the world collapses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198790/44e17e75bea2aeda4e872c52de0cb3001aaa16ae/header.jpg?t=1792079477"
-  },
-  {
     "appId": 5199540,
     "name": "SeverLink Prototype",
     "kind": "demo",
@@ -53730,15 +53721,6 @@ export const verifiedGames: Game[] = [
     "description": "Become the slasher in a retro horror-comedy bullet heaven. Hunt campers across Camp Crestwood, unlock nine brutal weapons, weaponize a fully destructible map, and survive an escalating response in this free playable slice of No Survivors. Expect dark humour and ridiculous radio chatter.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148710/5ebc246e36e3f0e222fbfbdceaf551d8d9192e01/header.jpg?t=1794677476"
-  },
-  {
-    "appId": 5199160,
-    "name": "Shifted Shells Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Shifted Shells is a high stakes supernatural gambling game where you test your luck and skills against a mysterious wizard. Track the ball 75 times right through increasingly difficult rounds, build your winnings, and spend the collected souls on upgrades and abilities that give you an edge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199160/71ed0d1bb59831699d120cf3f29fb3c7a8d750e7/header.jpg?t=1795613822"
   },
   {
     "appId": 5330740,
@@ -68708,15 +68690,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206680/32cd4cca1603f8b935067d8b9257009b21efc403/header.jpg?t=1789190001"
   },
   {
-    "appId": 5199190,
-    "name": "Everest Survival Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive a full expedition on a 1:1 satellite-mapped Mount Everest. Acclimatize, manage oxygen, cold, fatigue and supplies, pitch your tent at each camp, cross crevasses in the Khumbu Icefall and push for the 8,848 m summit — then make it back down alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199190/8d73c4c381d365a0b7ecaad25339c35e8e7aa4b6/header.jpg?t=1791490166"
-  },
-  {
     "appId": 3110570,
     "name": "迷途梦境 Lost Dream Chronicle demo",
     "kind": "demo",
@@ -71586,15 +71559,6 @@ export const verifiedGames: Game[] = [
     "description": "My Memory of us is beautifully crafted 2D adventure game about friendship and its power during the toughest times. Dive into a stunning realm brimming with, exploration, stealth, and puzzles. Join two kids raised in contrasting environments and guide them through survival during an occupation era.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/769880/678601a9fc3e4c5c295ecefd3ddfcc0d3f261a2f/header.jpg?t=1788965160"
-  },
-  {
-    "appId": 5198640,
-    "name": "Astrosaurox Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198640/40e1deb28aee7977d18dc2adf09f1a25f3e7bf95/header.jpg?t=1788963828"
   },
   {
     "appId": 4022900,
@@ -109942,8 +109906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive the waves! Buy weapons and ammo! Unlock new stages! Purchase companions! Solve daily quests and get rewards! Casual Pixel Warrior is a wave shooter where your endurance to last an infinite fight depends on your skill, unlocked weapons and purchased ammo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807240/header.jpg?t=1778226928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807240/header.jpg?t=1778226928",
+    "coop": false
   },
   {
     "appId": 1736450,
@@ -111346,8 +111310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Space Beastz is a cooperative multiplayer music and rhythm game. On a music-playing spaceship, players must time their actions just right to keep multiple instruments running and make the most amazing music the galaxy has ever heard!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805700/header.jpg?t=1650634977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805700/header.jpg?t=1650634977",
+    "coop": false
   },
   {
     "appId": 1745430,
@@ -112291,8 +112255,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Equipped with nothing but water balloons, you must help a young child named Leek on an uber-challenging journey home!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805310/header.jpg?t=1771947250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805310/header.jpg?t=1771947250",
+    "coop": true
   },
   {
     "appId": 1874560,
@@ -112516,8 +112480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Crown Delights Deli is a visual novel with multiple dialect/language choices. As the cashier at a Brooklyn bodega, choose to talk in English, AAVE, or Spanish to a diverse cast of characters as you try to maintain a five-star rating for your boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807460/header.jpg?t=1645045210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807460/header.jpg?t=1645045210",
+    "coop": false
   },
   {
     "appId": 1772820,
@@ -113263,8 +113227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An ancient Chinese folk puzzle game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807300/header.jpg?t=1689926517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807300/header.jpg?t=1689926517",
+    "coop": true
   },
   {
     "appId": 1671330,
@@ -113551,8 +113515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this sci-fi pick your own story game, you must help astronaut Dorothy Chen survive in a vast underground alien city beneath the moon's surface. She faces insane robots, mutant canines, starvation, and insanity inside the city of the Anthria. Whether she survives is up to YOU.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805720/header.jpg?t=1710354423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805720/header.jpg?t=1710354423",
+    "coop": false
   },
   {
     "appId": 1810980,
@@ -114244,8 +114208,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Scriptur is a kinetic visual novel featuring original artworks, soundtrack, and characters. You woke up on the train, knowing not how you ended up in it and where it was going. What is the secret behind all this? Will it be possible to reveal it and restore the memories of what happened?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807410/header.jpg?t=1638715762"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807410/header.jpg?t=1638715762",
+    "coop": false
   },
   {
     "appId": 1377450,
@@ -114397,8 +114361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter, if you dare...Haunted House Escape - A VR Experience: A chilling mini escape adventure leading through an abandoned house. Highly realistic, immersive graphics and sounds. Be aware, you might not be the only one there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1806670/header.jpg?t=1666353719"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1806670/header.jpg?t=1666353719",
+    "coop": false
   },
   {
     "appId": 1809610,
@@ -114649,8 +114613,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Snake Force is an alternative top-down shooting game inspired by the classic game Snake. In this game, you’ll rescue your bros and fight along side with them. You and your bros will stand in a line, and shoot at the same point. Keep the shape of your squad, because bullets hurt whatever they hit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1806040/header.jpg?t=1637927166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1806040/header.jpg?t=1637927166",
+    "coop": false
   },
   {
     "appId": 1761660,
@@ -114784,8 +114748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Solaris Rift is a roguelike card game featuring variable encounters, sci-fi narrative, and strategic gameplay. Face off against the terrifying storm drones of the Satex Army, the saboteurs of the gang known as the RogueStars, and the venomous vinelings of the Queen of Thorns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805210/header.jpg?t=1670245472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805210/header.jpg?t=1670245472",
+    "coop": false
   },
   {
     "appId": 1755950,
@@ -133580,15 +133544,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5198940,
-    "name": "Shadow Sovereign Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198940/4a28620fcdbfe619fbd79eb5a1f7654dd0ff9727/header.jpg?t=1791406256",
-    "coop": false
-  },
-  {
     "appId": 3023230,
     "name": "Nicu Ștefan Cristian's Mongol",
     "kind": "free",
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329100/4e24c7ae05fc8d51f8d9d8724a8047f67f2dab88/header.jpg?t=1790953934",
+    "coop": false
+  },
+  {
+    "appId": 3311180,
+    "name": "Space Contact",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Space Contact is a relaxing short adventure game of a girl who goes on a journey to find a legendary star.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3311180/header.jpg?t=1733231662",
+    "coop": false
+  },
+  {
+    "appId": 2665940,
+    "name": "Ninja Resurrection: A tale of Kuro",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The hardest fighting game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665940/header.jpg?t=1783617904",
+    "coop": false
+  },
+  {
+    "appId": 3295990,
+    "name": "Braise Satan",
+    "kind": "free",
+    "genre": "Action",
+    "description": "BRAISE SATAN is a frantic cooking game set in Hell. Chop, fry, and blend your way to heaven, while fighting off the mischievous imps.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295990/header.jpg?t=1731349813",
+    "coop": false
+  },
+  {
+    "appId": 3210790,
+    "name": "The Stairway",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A 3D parkour game through the memories of a life. The goal is to reach the top, sometimes the way forward is not obvious.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210790/header.jpg?t=1785263112",
+    "coop": false
+  },
+  {
+    "appId": 3293360,
+    "name": "三日月　星めぐりの歌",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "This is an epic search game in which you roam the vast, mysterious world of stars, like a dream, collect numerous tools, musical instruments, precious objects, and listen to stories from the inhabitants of the stars while searching for something you have lost.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293360/header.jpg?t=1738690691",
     "coop": false
   }
 ];
