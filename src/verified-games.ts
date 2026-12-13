@@ -30026,15 +30026,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250000/5923e591da15910e1ad13fd97f32452391650cfe/header.jpg?t=1792390214"
   },
   {
-    "appId": 5210190,
-    "name": "Offworlders: Galactic Ventures Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Top-down space trading and combat on a working frontier. Run cargo, hunt salvage, fight pirates, and build a corporation that survives twenty cycles of pressure from the Cryos Foundation, the Frontier Allegiance, and the Sable Syndicate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210190/7a1704326cd8ffe8879d30202218361df0a58e75/header.jpg?t=1792352441"
-  },
-  {
     "appId": 4315710,
     "name": "Undergone Demo",
     "kind": "demo",
@@ -30689,7 +30680,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Turn filthy carpets into satisfying clean stripes in this free first-person cleaning simulator demo. Play the tutorial and your first mission, with a limited selection of tools and upgrades.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381120/c0bd3aebe6cb06e32ea8e091e3984e345c8f6aec/header.jpg?t=1792220332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381120/c0bd3aebe6cb06e32ea8e091e3984e345c8f6aec/header.jpg?t=1796575832"
   },
   {
     "appId": 5398070,
@@ -30842,7 +30833,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Tidy up a cozy castle, solo or with 3 other friends! Queen Zoe has called upon you to clean and redecorate her family home. Put everything in its rightful place, remove dirt and rubbish, and repair banners and rugs. Go at your own speed or try to beat your best time against your friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348860/fdc8320f0fe62cfa9fdc3596b4fc7eaf5a46a981/header.jpg?t=1792185296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348860/e02376a56afd7fe4910373373538a9bc478c5487/header.jpg?t=1796779329"
   },
   {
     "appId": 5211580,
@@ -30896,7 +30887,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Defend The Wall on the tactical grid using your pair of Battle Vehicles called Duoshifters. Outmaneuver waves of scavenged war machines, unleash game-breaking hacks and chain synergies. Draft, fight, and survive in this endlessly replayable tactical roguelite.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371910/86c24cefe54a26d38d26ff974f799ac1c77e87bc/header.jpg?t=1794320401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371910/86c24cefe54a26d38d26ff974f799ac1c77e87bc/header.jpg?t=1796742090"
   },
   {
     "appId": 5408850,
@@ -31004,7 +30995,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Settle a 10,000 year war in this comedic Top Down Action RPG where God is just a guy in jeans. Gather powerful weapons and even more powerful allies as you dash, slice, shoot, and bomb your way through a war-torn world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383710/820e05dfaf0f1f9c60936f672ad933e597bc57e5/header.jpg?t=1794899920"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383710/c14ed9cb0ac1053ca4f2ed06031844201af0ee1e/header.jpg?t=1796885421"
   },
   {
     "appId": 5409270,
@@ -31085,7 +31076,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Apprentice Mage Gale is an Autobattler RPG where your entire party depends on you. You are their ONLY damage dealer, so master 16 spells, build your mage through 100+ skill nodes, overcome monsters and bosses, and fight across eight lands on the road to the Demon Lord.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221600/b1072ca08ba51a73e65aa58a30d0cfe9248d5053/header.jpg?t=1796482954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221600/b1072ca08ba51a73e65aa58a30d0cfe9248d5053/header.jpg?t=1796744805"
   },
   {
     "appId": 5412070,
@@ -31121,7 +31112,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy post-apocalyptic gunsmith simulator where you run a traveling workshop from the back of your camper. Craft, repair, restore, and customize unique weapons from scavenged junk while serving settlers, mercenaries, and gangs across the wasteland.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319690/30f587fb6c4caab80c19b406e8dfb6b622f273d9/header.jpg?t=1792606328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319690/30f587fb6c4caab80c19b406e8dfb6b622f273d9/header.jpg?t=1796734110"
   },
   {
     "appId": 5039210,
@@ -31211,7 +31202,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A dark, turn-based roguelike deckbuilder where poker hands are your weapons and your own puppet body is fair game to sacrifice. Rip off a limb for a desperate edge, refine your deck, and survive one more fight.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345560/24390212c299f91b14d265d7a166d561f4baaed5/header.jpg?t=1792462210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345560/24390212c299f91b14d265d7a166d561f4baaed5/header.jpg?t=1797157549"
   },
   {
     "appId": 5274980,
@@ -31283,7 +31274,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Relive the era of Flash mini-golf games on more than 99 holes based on real courses! And do it... for The Joy of Putting!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168430/17da5d40112a91ea8090edd125fb88d635ceace2/header.jpg?t=1796327769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168430/17da5d40112a91ea8090edd125fb88d635ceace2/header.jpg?t=1796659128"
   },
   {
     "appId": 4229920,
@@ -45596,15 +45587,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314890/f3b4e63aec83e537939dc6cf5857b3c3407cf140/header.jpg?t=1791378850"
   },
   {
-    "appId": 5210470,
-    "name": "Hexograph Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Hexograph is a hexagonal twist on nonogram puzzles. Use logic to solve handcrafted multi-color grids, read clues across three directions, untangle special hint rules, and reveal colorful hidden pictures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210470/cadeb666bbbd752d69c710dbf68779d20ccfda12/header.jpg?t=1792056654"
-  },
-  {
     "appId": 4740760,
     "name": "Prime World Legends Demo",
     "kind": "demo",
@@ -49509,15 +49491,6 @@ export const verifiedGames: Game[] = [
     "description": "Retro back to the year 1977! With the Commodore PET, computers finally became accessible to the masses.It only had 8K.Explore the PET with unprecedented depth as you play the 2D RPG. You play the warrior Frederick, driven by steel, dreams, &amp; conviction. The Demo is limited to zone 0 and the village.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076370/efaa3187151511df58f1936b5a6a71e1fef30465/header.jpg?t=1794230329"
-  },
-  {
-    "appId": 5211420,
-    "name": "DEBTBOUND: Never Unplug Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DEBTBOUND: Never Unplug is a FPS roguelite where you’ll fight waves of enemies while building your upgrade deck, discovering new items, and exploring procedurally generated maps. Your weapon can also mutate into different combat styles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211420/8fad0266d76bb142a3a5a25c9c5d2b6d09367082/header.jpg?t=1791295694"
   },
   {
     "appId": 5321980,
@@ -75040,8 +75013,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Choose your Spells, Perks, and Traits, then let the Wizard do all of the work in this unique Idle RPG! Tap Wizard 2 is a fusion of the Idle, Incremental, ARPG, and Twin-Stick Shooter genres, resulting in a game like no other!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836550/header.jpg?t=1736461140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836550/header.jpg?t=1736461140",
+    "coop": false
   },
   {
     "appId": 2911850,
@@ -97846,8 +97819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A choices-matter narrative RPG set in an alternate universe of the Picture of Dorian Gray by Oscar Wilde. Save your boyfriend Basil from the Devil by making questionable choices, gaining allies, and making doughnuts explode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836850/header.jpg?t=1681411531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836850/header.jpg?t=1681411531",
+    "coop": false
   },
   {
     "appId": 2329980,
@@ -102139,8 +102112,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Collect containers with your spaceship to activate color-coded gates, navigate through challenging levels as fast as possible and deliver your cargo. Experience a unique combination of puzzle solving, precision cave-flying and cargo shooting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837400/header.jpg?t=1734970838"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837400/header.jpg?t=1734970838",
+    "coop": false
   },
   {
     "appId": 494490,
@@ -109051,8 +109024,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2053, biotech searchers are abducted, two skilled mercenaries have to extract them. BornWild • Versus is a video-based visual novel with a thrilling action/ sci-fi story. Experience the series in two ways: Watch &amp; Chill or collect every detail and make the best choices in Intelligence Ops mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835020/header.jpg?t=1662018153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835020/header.jpg?t=1662018153",
+    "coop": false
   },
   {
     "appId": 1768550,
@@ -109168,8 +109141,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get a taste of the single-player and multiplayer action of Monster Hunter Rise and its massive expansion Monster Hunter Rise: Sunbreak in this demo. Experience new Sunbreak features as you taken on Great Izuchi, Tetranadon, Astalos and Malzeno!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836450/header.jpg?t=1792721036"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836450/header.jpg?t=1792721036",
+    "coop": true
   },
   {
     "appId": 1934810,
@@ -109519,8 +109492,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore an open, post-apocalyptic city, delving into run-down shops and apartments, where mutated creatures run rampant. Few survivors remain alive in a small, secure settlement. Paying off your debt to the mafia will be no easy task as you dive into the dangerous, contaminated city of Castan.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836170/header.jpg?t=1653774196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836170/header.jpg?t=1653774196",
+    "coop": false
   },
   {
     "appId": 1962600,
@@ -112093,8 +112066,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bomb Hero Is this a three elimination game? Is this a multiplayer game? NO！ This is the most difficult game in history!!! The difficulty of getting started is Epic!!! is a leisure competitive game integrating elimination, MoBa, strategy and other elements.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835930/header.jpg?t=1646811399"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835930/header.jpg?t=1646811399",
+    "coop": true
   },
   {
     "appId": 1862180,
@@ -113209,8 +113182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Baleado até a morte, você é um defunto mecânico se lembrando de como morreu, e das vidas torturadas que agora ficam para trás. Uma aventura em prosa para 20 minutos de pavor existencial no presente pós-singularidade.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835440/header.jpg?t=1641772939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835440/header.jpg?t=1641772939",
+    "coop": false
   },
   {
     "appId": 1851730,
@@ -113335,8 +113308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It is a rainy night in the Spring of 2005. Lily is left home alone after her Papa put her to bed. She is awoken by a cry for help outside her window. It is coming from the well. Help Lily gather rope to go down the well and save the poor soul trapped down there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1834870/header.jpg?t=1641260119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1834870/header.jpg?t=1641260119",
+    "coop": false
   },
   {
     "appId": 1795880,
@@ -113434,8 +113407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3d shooter strategy aim trainer game, using your scroll wheel will choose either your pistol or rifle. Using obstacles as cover avoiding trains and bullets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835690/header.jpg?t=1740786291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835690/header.jpg?t=1740786291",
+    "coop": true
   },
   {
     "appId": 1373670,
@@ -133526,15 +133499,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5211510,
-    "name": "Whitopia Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211510/7550617e7e724c4072552af93e4127d1241bcee8/header.jpg?t=1791381558",
-    "coop": false
-  },
-  {
     "appId": 5113370,
     "name": "Scherbenmark: The Old Mine Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334610/410001dfca6c00e7721c3b4f227ad92c191b3fc1/header.jpg?t=1792468548",
+    "coop": false
+  },
+  {
+    "appId": 3174770,
+    "name": "MatchOOlu",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A card matching game like no other. Test your memory. Test your dexterity. Explore your mind.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174770/header.jpg?t=1745009679",
+    "coop": false
+  },
+  {
+    "appId": 2815360,
+    "name": "Run from the Hunt",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An Horror Clicker Game, where you have to click to run from the hunt.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2815360/header.jpg?t=1752689768",
+    "coop": false
+  },
+  {
+    "appId": 3218090,
+    "name": "Off Trail",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Off Trail is a procedurally generated infinite downhill skiing game. Discover the beauty, life, and treachery, of the mountain.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218090/header.jpg?t=1729696875",
+    "coop": false
+  },
+  {
+    "appId": 3217240,
+    "name": "Soccer Manager 2027",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Manage elite football clubs and lead your dream team as a football manager!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217240/aa5941a594b2936fda7746e41ba13e30d29e8ed2/header.jpg?t=1791397045",
     "coop": false
   }
 ];
