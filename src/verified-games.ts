@@ -22859,7 +22859,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Puzzle platformer featuring real hand drawn tangram tessels layered into parallax worlds. Navigate custom puzzles as you roll and jump between colorful tiles on this angular adventure.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661660/2a6f0830b1db8792c10f51531596396510e401b1/header.jpg?t=1794350606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661660/2a6f0830b1db8792c10f51531596396510e401b1/header.jpg?t=1796761978"
   },
   {
     "appId": 3985980,
@@ -23273,7 +23273,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Wake up in the mysterious city of Liftograd! Explore a massive, atmospheric 80s building where every floor holds a secret. Master the physics of an authentic vintage elevator, leave your mark on the walls with spray cans, and manipulate the world around you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4514150/6e985e2645d3b306e76b1537849ea42ce042ee54/header.jpg?t=1793912975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4514150/4c9ddc50800c19f250b2c172f0dd5b30fc24e9f0/header.jpg?t=1796593005"
   },
   {
     "appId": 3628540,
@@ -23345,7 +23345,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Dead End Streets is an investigative anthology of psychological horror and survival horror set in the 1990s. Explore cold cases, corporate secrets, and paranormal events across a series of expansive DLC chapters.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358330/a991b80d4dfdc5d53f1273d52d3f6051cb725adc/header.jpg?t=1796183895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358330/a991b80d4dfdc5d53f1273d52d3f6051cb725adc/header.jpg?t=1797101148"
   },
   {
     "appId": 4140180,
@@ -54965,15 +54965,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309450/bf453907127c7235ac433bbc2d705567954eda7d/header.jpg?t=1792583137"
   },
   {
-    "appId": 5193660,
-    "name": "FLEX KING Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Read the aim, dodge in four directions, and strike back in bullet time. Take on solo arcade challenges or team up in local two-player co-op, dodging together through changing formations. Practice tough stages, push further in Endless mode, and make every move look good.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193660/2f50e28f20cf0fcebea162a8da5a40551e38eedf/header.jpg?t=1790821845"
-  },
-  {
     "appId": 5267290,
     "name": "Rulehouse Demo",
     "kind": "demo",
@@ -68789,15 +68780,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110570/7677ec7d0d303c9a3abb502353bf22f3823ba05b/header.jpg?t=1792666349"
   },
   {
-    "appId": 5193940,
-    "name": "Lead the Charge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo: lead Huo Qubing or Zhang Liao across the Mobei Steppe and the Western Regions. Fight beside your army, pick upgrade cards, switch formations and sound the charge. The full game adds 3 more commanders and 6 more battlefields.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193940/b8818e3c6ef92a73655d5a8f6fd65ca66c9862e4/header.jpg?t=1792282138"
-  },
-  {
     "appId": 5234550,
     "name": "Mine Liebe Musik 1 Demo",
     "kind": "demo",
@@ -71435,15 +71417,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082660/bbea2cb15061885394073e735f37a55c7142f543/header.jpg?t=1789042892"
   },
   {
-    "appId": 5193870,
-    "name": "Logic Arrows Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Logic Arrows is a sandbox game where you design your own mechanisms: from logic gates to an entire computer. Use simple elements to build complex systems, solve engineering challenges and master computer logic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193870/5f164771b18526e972714b4d679777678c496769/header.jpg?t=1794330562"
-  },
-  {
     "appId": 5161010,
     "name": "Oneiric Voyage Demo",
     "kind": "demo",
@@ -72459,15 +72432,6 @@ export const verifiedGames: Game[] = [
     "description": "Battle Runes of Metalaria is an action packed, chaos infused board game for up to four players. Stack your runes on the board to make vertical and horizontal combos or smash your opponents pieces to smithereens",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204300/3e9e86f3d5b4a22a12371442071650118dee0362/header.jpg?t=1788998831"
-  },
-  {
-    "appId": 5193700,
-    "name": "Quadra Break: Variations Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Quadra Break: Variations lets you switch off your brain and shatter a whole screenful of blocks into pieces. You can even play Go and poker with blocks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193700/bbd3ccf6e2a5efa30e3a53b83acf8a75e93e1578/header.jpg?t=1794547310"
   },
   {
     "appId": 4858560,
@@ -93607,8 +93571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kill the spy who has blended in! Up to 8 players battle royale imposter",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794490/da218fca74cdf3de1999b85eb2ba2bf2f03e1159/header.jpg?t=1744171511"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794490/da218fca74cdf3de1999b85eb2ba2bf2f03e1159/header.jpg?t=1744171511",
+    "coop": true
   },
   {
     "appId": 2416480,
@@ -106522,8 +106486,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the &quot;Firefly&quot; task force and unveil the sinister plot behind the exclusion zone in the world of Lost Light. You could either scavenge for supplies or go out with guns blazing and plunder. Survive the brutal domain where danger lurks in every corner!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1797880/header.jpg?t=1711521041"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1797880/header.jpg?t=1711521041",
+    "coop": true
   },
   {
     "appId": 1981090,
@@ -112822,8 +112786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Blue Fire: Void Maker is a 3D platforming and level creation game. Let your imagination run wild designing hardcore, epic or silly levels and sharing them with others! The possibilities are endless in this FREE spin-off of the highly-rated action adventure game Blue Fire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793350/header.jpg?t=1726840686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793350/header.jpg?t=1726840686",
+    "coop": false
   },
   {
     "appId": 1822300,
@@ -113191,8 +113155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast through the Doge Dimensions and explore the multiverse in this open world adventure. Fly, dash, and defy gravity as you discover unknown terrain and take on a variety of challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1797410/header.jpg?t=1643334119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1797410/header.jpg?t=1643334119",
+    "coop": false
   },
   {
     "appId": 1538670,
@@ -113218,8 +113182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After Dark VR is a VR online co-op survival horror where you play as either a Hunter on the hunt to strike down your next victim or as Survivors working together to stay alive and escape.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794250/header.jpg?t=1691496125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794250/header.jpg?t=1691496125",
+    "coop": true
   },
   {
     "appId": 1869430,
@@ -113731,8 +113695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Endless Battlefield is a competitive multiplayer online FPS game. It gives players the capacity to control various weapons and vehicles in the game.The FPS covers 6 modes: Conquest, Capture the Flag, Rush, Team Deathmatch, Deathmatch and Kill Confirmed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1795880/header.jpg?t=1659378723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1795880/header.jpg?t=1659378723",
+    "coop": true
   },
   {
     "appId": 1643590,
@@ -114730,8 +114694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sit around the campfire with your friends and assemble a spooky ghost story. Was it an eldritch cult or the living dead causing trouble for the local townsfolk? Did the terror happen in a derelict gas station, or perhaps it was an abandoned carnival? And how did they meet their fate?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793370/header.jpg?t=1637340747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793370/header.jpg?t=1637340747",
+    "coop": false
   },
   {
     "appId": 1800520,
@@ -114820,8 +114784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "THE SPRITE TRIALS is a speedrunning platformer with a nice selection of upsetting level design, confusing visuals, and life-ruining replayability. Meditation is recommended before and after playing. Based on the original WebGL version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794730/header.jpg?t=1695820546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794730/header.jpg?t=1695820546",
+    "coop": true
   },
   {
     "appId": 1786640,
@@ -115009,8 +114973,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "「ゲームはもっと、シンプルでいい。」 この理念のもと、物理演算と将棋を掛け合わせた超将棋は制作されました。 あなたが友人や世界の強敵たちと切磋琢磨しながら、この懐かしい、それでいて 未知のボードゲームを楽しんで頂ければそれ以上の喜びはありません。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1795170/header.jpg?t=1663932842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1795170/header.jpg?t=1663932842",
+    "coop": true
   },
   {
     "appId": 1467670,
@@ -115117,8 +115081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PlanetDrop - A Tiny Space Adventure is a computer game where you command a spaceship in an orbit of a planet. Your primary task is to capture &quot;drop zones&quot; with your shuttles and commandos. You rely on stealth, agility and speed, rather than on firepower.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793060/header.jpg?t=1636123502"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793060/header.jpg?t=1636123502",
+    "coop": false
   },
   {
     "appId": 1661260,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Enjoy a stylish action combat experience as you explore a chapter storylines from Journey to the West.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3279120/header.jpg?t=1749607054",
+    "coop": false
+  },
+  {
+    "appId": 5328700,
+    "name": "Heliobane Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The free demo of HELIOBANE: the first three stages of World 1, from the Tharsis Belt to Admiral Husk, with stage 3's secret route. Build your first loadout at the Magpie, learn the Breaker, and see if the Amiga-style shoot 'em up is for you. The demo keeps its own save.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328700/2691686600f764d68c3bcb43f888f415138a6b1a/header.jpg?t=1796699486",
+    "coop": false
+  },
+  {
+    "appId": 5257480,
+    "name": "Stranding Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "You play as Yu Xiao, a freelance artist scraping by on commissions after losing your job.Clients keep sending revision after revision. Your mother calls to deliver her habitual put-downs. And you — prone to spiraling thoughts rooted in your family of origin — can't help but spiral.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257480/aab44280894a3574bbe11d6cb88d701defd2d93f/header.jpg?t=1791006216",
+    "coop": false
+  },
+  {
+    "appId": 5255570,
+    "name": "The Veiled Atlas: A Cycle of Falls Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A turn-based 4X of rival governments contesting the dim Atlas through economy, war and an Influence-weighted Council. You can win every battle and still lose the vote.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255570/fc133dcd93a5e2587250fed200119e4c0849c16c/header.jpg?t=1790999503",
+    "coop": false
+  },
+  {
+    "appId": 5334870,
+    "name": "Mafia Rogue Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334870/8854757dfe60f38a45e02519925e84d54a7b302f/header.jpg?t=1790997614",
     "coop": false
   }
 ];
