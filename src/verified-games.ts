@@ -24272,7 +24272,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Jump into a true real-time strategy, and fully 3D battles! Order of Kings is an MMO game mixing RTS and SLG. You can control massive troops, plan combining 3D terrain and physical collision effects, join in alliances with friends, compete with other server players, and build your own legend!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192650/ea9fac2303f954376bf0c5fe26cc9ea1d59120fe/header_alt_assets_4.jpg?t=1795835005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192650/6de951600f667e21e588186b1e2a1de9e1216332/header.jpg?t=1795835005"
   },
   {
     "appId": 4319100,
@@ -24542,7 +24542,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Deploy entire squads and command in real time. Combine infantry, armor, artillery and aircraft across 42 campaign missions, three expedition acts and 15 waves of Ringwatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603100/236fc547814e0cfc77ec267f120448c24c3072b4/header.jpg?t=1795623808"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603100/236fc547814e0cfc77ec267f120448c24c3072b4/header.jpg?t=1796619309"
   },
   {
     "appId": 4078690,
@@ -24623,7 +24623,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "A 3D automation game in an asteroid belt for 1 to 4 players. Mine and crack open asteroids, automate production with belts and drones, and keep your turrets supplied when announced raids hit, even while you work in another sector.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584760/db65e481d23477eb55497f2ecff6c558d1fbedc4/header.jpg?t=1796197532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584760/db65e481d23477eb55497f2ecff6c558d1fbedc4/header.jpg?t=1796635151"
   },
   {
     "appId": 5556470,
@@ -24641,7 +24641,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A laid-back, satisfying roguelike autobattler where you rig magic dice, stack game-breaking synergies, and trigger absurd chain combos to take on a cursed dungeon or other players in async PvP.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590450/c08378016763c2d52990bafd5cf5b6a6dac4e441/header.jpg?t=1796269352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590450/f2cc2d9e4dffa696072266b0f483e8ad637f0335/header.jpg?t=1796962186"
   },
   {
     "appId": 5044490,
@@ -24722,7 +24722,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A first-person 3D online murder mystery for you and your friends. Each player takes a role, walks the same crime scene, hunts for clues, and argues their way to the truth. Start with a free case. For paid episodes, one player buys and the whole group joins.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451420/1090b95376c31806ce4fcfef8637ce433bdb002d/header.jpg?t=1796379133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451420/1090b95376c31806ce4fcfef8637ce433bdb002d/header.jpg?t=1796864300"
   },
   {
     "appId": 5553480,
@@ -24731,7 +24731,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Roll. Claim. Mutate. Rule the board! Territory control meets roguelike fusion in 30-min clashes on a 14-tile ring. Enjoy CPU duels &amp; Daily Challenges—plus solo Rush Mode (in dev), pairing Relics, Blood Covenants &amp; carry-over cards vs. bosses. Battle friends too for wild, scream-worthy toll wars!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553480/ff31c773943919ccb56985e1de7ff7b47e74a00d/header.jpg?t=1796204670"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553480/ff31c773943919ccb56985e1de7ff7b47e74a00d/header.jpg?t=1796816596"
   },
   {
     "appId": 5572450,
@@ -26460,15 +26460,6 @@ export const verifiedGames: Game[] = [
     "description": "Line Clear puts you inside a British mechanical signal box in the 1990s, working junctions the traditional way.Work the box the way it was really doneAbsolute Block working.Mechanical Interlocking.Plungers &amp; RepeatersWorking Learn a craft, not a minigame FeaturesAuthentic 1990s British Rail era signaling: semaphore signals,...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976490/d50e45bad08a71bf15b898a2701d994f46263e42/header.jpg?t=1793788906"
-  },
-  {
-    "appId": 5197920,
-    "name": "Probability Workshop Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "In Probability Workshop, you don't buy tickets — you write the rules. Design a lottery: choose numbers, price, prize tiers, revenue split, then run 60 draws. Watch sales shift, retailers come and go, lives change with each win or near miss. Includes the 60-draw cycle and final summary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197920/822c619cb8f94b8894d2c593e113853671b6357d/header.jpg?t=1792411953"
   },
   {
     "appId": 5302740,
@@ -33496,8 +33487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build a unique team, where each character has a random weapon, race and class. Strong combinations of heroes, enhanced by the ballad creation system and jelly dwarfs, will capture your adventure in history!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803580/header.jpg?t=1764336617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803580/header.jpg?t=1764336617",
+    "coop": false
   },
   {
     "appId": 3815140,
@@ -63803,15 +63794,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831950/52bc223b2e5c319707c0b188c72f0a8067d6f1f6/header.jpg?t=1795104457"
   },
   {
-    "appId": 5197990,
-    "name": "Cutset Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Cut pipes and close valves until no route from source to sink survives. This demo is the first 20 of the game's 80 puzzles: same rules, same exact fuel ration, no partial credit. Demo progress is saved separately from the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197990/d819c42b973e93de6ac7810b3ddb333ceef3061e/header.jpg?t=1789902965"
-  },
-  {
     "appId": 5114010,
     "name": "Starhold: Last Light Demo",
     "kind": "demo",
@@ -63855,15 +63837,6 @@ export const verifiedGames: Game[] = [
     "description": "Doomsday Anchor: a turn-based containment management strategy game. Take over an anomalous facility, process containment items and events with limited manpower, and let each choice shift four gauges and draw the whisper of an unnameable presence. A half-hour trial.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992470/4a2927e3ad54105fb0d139f27dff0a5947d53e05/header.jpg?t=1792684787"
-  },
-  {
-    "appId": 5197620,
-    "name": "元戎 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "2D hex-grid turn-based tactical RPG. Four cultural origins, procedurally generated continents, and a unique formation &amp; command system. Lead your troops to fight outnumbered on ever-changing battlefields and forge your own military legend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197620/1935f8dbe286a7104f9ac772088d76a50f07e513/header.jpg?t=1791339702"
   },
   {
     "appId": 5231980,
@@ -87163,8 +87136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Sensorium Galaxy invites you to experience the uncharted realms of PRISM. Immerse yourself in a revolutionary 30-minute set featuring tracks written, crafted and produced exclusively by Carl Cox for ‘Intermundium,’ his debut virtual show.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803610/header.jpg?t=1704799390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803610/header.jpg?t=1704799390",
+    "coop": false
   },
   {
     "appId": 1878460,
@@ -107260,8 +107233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Dive into the wild west as a saloon owner with this Free Prologue version of Deadwater Saloon. Customize your character and face the consequences of your choices as you forge friendships and enemies of townsfolk, travellers, outlaws and lawmen all while building your saloon business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802420/header.jpg?t=1727395128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802420/header.jpg?t=1727395128",
+    "coop": false
   },
   {
     "appId": 2088520,
@@ -110995,8 +110968,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the world of Coal Mining! Start with almost nothing and get to the top - develop your mine, sell coal, buy new machines and avoid dangers in this sandbox simulator. Take control of numerous mining machines. Destroy, mine, drill, transport and blow things up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804650/header.jpg?t=1704407899"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804650/header.jpg?t=1704407899",
+    "coop": false
   },
   {
     "appId": 1610350,
@@ -113857,8 +113830,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Galaxity Korea created avatars based on major regions of Korea. It is a special playground where you can communicate with people from all over the world and play mini games. Do you want to meet new friends and play various games? We invite you to Galaxity Korea.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805190/header.jpg?t=1644543667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805190/header.jpg?t=1644543667",
+    "coop": true
   },
   {
     "appId": 1828160,
@@ -114487,8 +114460,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a war-torn city, avoid capture by soldiers, and collect the supplies Albert and Camille need to create the first vaccine to fight tuberculosis. As you progress, you will learn about the methods used to create BCG and how vaccines work.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804580/header.jpg?t=1637915828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804580/header.jpg?t=1637915828",
+    "coop": false
   },
   {
     "appId": 1636490,
@@ -114559,8 +114532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this first-person horror experience you will solve puzzles while navigating the pitch black Reed forest. Armed with only your flashlight you are at the mercy of the forests inhabitants, with limited time to find your way before they find you and end your adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802460/header.jpg?t=1678282249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802460/header.jpg?t=1678282249",
+    "coop": false
   },
   {
     "appId": 1745740,
@@ -114703,8 +114676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Here is the work of a UE4 individual independent game developer. In this pixel game with simple plot, you will face 21 carefully designed bosses (two of them are plot characters), 16 magical treasures, difficult battles and challenge modes that bring new experience!!!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804590/header.jpg?t=1690864751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804590/header.jpg?t=1690864751",
+    "coop": false
   },
   {
     "appId": 1803470,
@@ -114712,8 +114685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A unique puzzle adventure where world peace has been achieved on Earth and it is up to you to discover the secrets of humanity and initiate open contact with the friendly races of the cosmic spheres.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803470/header.jpg?t=1726506135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803470/header.jpg?t=1726506135",
+    "coop": false
   },
   {
     "appId": 1791700,
@@ -114757,8 +114730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Glade is a beautiful open world survival set on a stylized island which has been struck all over from large and mysterious meteorites creating a bridge for evil creatures from another world to enter and destroy anything in their path.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803060/header.jpg?t=1725967005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803060/header.jpg?t=1725967005",
+    "coop": false
   },
   {
     "appId": 1661270,
@@ -132383,15 +132356,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5197640,
-    "name": "Hanafuda Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197640/eb610f66051f27bc4f3a4d1e90a5b2c1ac1406e9/header.jpg?t=1791587873",
-    "coop": false
-  },
-  {
     "appId": 5273060,
     "name": "Catadel: Slot Defense Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Stunning sphere-themed idle/incremental game. Experience simplicity's beauty.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217600/header.jpg?t=1737701944",
+    "coop": false
+  },
+  {
+    "appId": 5241930,
+    "name": "Siege of the Isletress Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241930/4d6c08d408b774331175301226bc0ccc3063c0fc/header.jpg?t=1790959627",
+    "coop": false
+  },
+  {
+    "appId": 5341400,
+    "name": "IMITATORS Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341400/5d266143de8800ba4d74a026a6a16c0b4ccd0261/header.jpg?t=1790956613",
+    "coop": false
+  },
+  {
+    "appId": 5221090,
+    "name": "Outbreak Z Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221090/1daef44bb453c3acb748e7a8da9150659fc64459/header.jpg?t=1795221121",
+    "coop": false
+  },
+  {
+    "appId": 5329100,
+    "name": "Boothill Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329100/4e24c7ae05fc8d51f8d9d8724a8047f67f2dab88/header.jpg?t=1790953934",
     "coop": false
   }
 ];
