@@ -26075,15 +26075,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310170/5a3350dc47f6203e12d57423150a5c93699141c4/header.jpg?t=1795692063"
   },
   {
-    "appId": 5213410,
-    "name": "Audiospeed Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213410/22e8ecc3fc254b107830af98237c3ec15353a0b8/header.jpg?t=1792421256"
-  },
-  {
     "appId": 5072370,
     "name": "Gildoria - Organize a Dragon's Hoard Demo",
     "kind": "demo",
@@ -32579,7 +32570,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A chaotic couch multiplayer where you play 3 games at once. Grab your friends and dive into a brain-melting challenge.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298240/da94e2fe6a5013d973e8dacd894f5d4230ef0a2e/header.jpg?t=1788155173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298240/da94e2fe6a5013d973e8dacd894f5d4230ef0a2e/header.jpg?t=1796913729"
   },
   {
     "appId": 2786380,
@@ -32741,7 +32732,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "我们想打造一种很不一样的塔防游戏， 它应该很紧张，很刺激，除了策略， 还应该有英雄操控，玩起来更像我们过去玩的魔兽RPG, 潮水一样无数的怪，还能多人合作。 对了！ 玩家之间还要能够公平竞技来一场PK, 这种PK要比MOBA游戏轻度一点， 可以1对1。于是有了现在的《策马守天关》！！！欢迎来体验！",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3984570/0cd4cf2d8b3aa06114a151ebf8704c5ccb918353/header.jpg?t=1766400108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3984570/94c1e66c077ada1577f43fcfaffdc50c2ec418dd/header.jpg?t=1796956428"
   },
   {
     "appId": 4189530,
@@ -32759,7 +32750,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fast-paced arena shooter where angels battle angels with divine weapons in surreal cathedrals. Quick matches with bots — jump in and fight, solo or online.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376000/1c20272af0a521a99d17e36a8260369379f38cab/header.jpg?t=1796125365"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376000/1c20272af0a521a99d17e36a8260369379f38cab/header.jpg?t=1796726275"
   },
   {
     "appId": 3961650,
@@ -53480,15 +53471,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355350/8c6da8de315c7e9c7651cd7eaebecf301cf0a7f5/header.jpg?t=1790980392"
   },
   {
-    "appId": 5212870,
-    "name": "Clash of Crests Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The old king is dead and the ravens circle. Ride with Sir Savaric through The Raven's War - five battles and an interlude of turn-based medieval tactics on hex battlefields, with Saxon, Norman and Saracen troops to lead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212870/28c0317b16dfee2ed5714081942db0ac6e83fd85/header.jpg?t=1795271819"
-  },
-  {
     "appId": 5353770,
     "name": "CarSim Racing Demo",
     "kind": "demo",
@@ -55323,15 +55305,6 @@ export const verifiedGames: Game[] = [
     "description": "Decorate your own elegant plates using a variety of delicious ingredients, from sushi to sweet desserts. Arrange every detail with easy controls, set the cozy atmosphere, and create the perfect presentation. Relax, learn at your own pace, and get into the flow.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288240/7ef9660ff8e76a2dba3367d81b4873799048d7f1/header.jpg?t=1790774789"
-  },
-  {
-    "appId": 5213590,
-    "name": "Halloween Poppp Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Demo Content: • Full access to Easy Mode • Combo system &amp; Gem upgrade system unlocked • All items available to use • Built-in leaderboard (data not shared with full game) • Local achievements (not synced with full release)Note: The Easy Mode in demo is great for new players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213590/697cafcf9d3684b0efc357cb34574772221daece/header.jpg?t=1790774003"
   },
   {
     "appId": 5314230,
@@ -74293,8 +74266,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rambell is an online and local multiplayer party game for 2-8 players. Beat up your friends in a variety of absurd games and destroy friendships in the unique collection of mini-games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843050/header.jpg?t=1777884420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843050/header.jpg?t=1777884420",
+    "coop": true
   },
   {
     "appId": 2909280,
@@ -102544,8 +102517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Work together or betray each other! Unlock lobby-wide upgrades. Survive a 4-day expedition to reach the final boss. A Multiplayer 3D Platformer with a sprinkle of Roguelike and Battle Royale!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840660/header.jpg?t=1669560353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840660/header.jpg?t=1669560353",
+    "coop": true
   },
   {
     "appId": 2200390,
@@ -103309,8 +103282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcom aboard! You're now the crew of Revision, global leading company of space exploration. Operate Project Noah. Follow the manual. The destiny of space explorer dog Noah is on your hand.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840480/header.jpg?t=1666842244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840480/header.jpg?t=1666842244",
+    "coop": false
   },
   {
     "appId": 2159370,
@@ -109735,8 +109708,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action game suitable for live game play and streaming, which looks cute but full of unreasonable traps! &quot;RUKIMIN's Disappointing Adventure!&quot; series is a 2D side-scrolling action game in which you control Shobomi, a cute cat character, and aim for the goal!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843350/header.jpg?t=1722691231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843350/header.jpg?t=1722691231",
+    "coop": false
   },
   {
     "appId": 1395420,
@@ -110788,8 +110761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jouer et bouger : des jeux vidéo en mouvement sur mobile, tablette et ordinateur.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840870/header.jpg?t=1772447496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840870/header.jpg?t=1772447496",
+    "coop": true
   },
   {
     "appId": 1864080,
@@ -111004,8 +110977,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Shootball Arena is a fast paced online multiplayer game in which football and third person shooter merge together. Choose your avatar, hold your favorite gun and challenge your friends in exciting matches up to ten players. You need speed, agility and a perfect shot… do you have what it takes?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841760/header.jpg?t=1759254542"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841760/header.jpg?t=1759254542",
+    "coop": true
   },
   {
     "appId": 1877710,
@@ -112174,8 +112147,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "《新三國 漢室復興》是一款以正統三國為背景的即時對戰SLG沙盒手遊，遊戲集國戰、團戰、武將養成、城市建設、陣營對抗、模擬經營等玩法為一體，打造最正統的三國世界。玩家在遊戲中可以可選一地鑄城、養民、練兵，招募三國名仕英豪，帶兵征戰四方！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840440/header.jpg?t=1783048897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840440/header.jpg?t=1783048897",
+    "coop": true
   },
   {
     "appId": 728140,
@@ -113074,8 +113047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arcade, Puzzles, Speedrunning: Old school one-screen puzzle action game. Lure all Zombies into the traps to advance to the next level. Includes Steam Leaderboards and Personal Challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843190/header.jpg?t=1686136105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843190/header.jpg?t=1686136105",
+    "coop": false
   },
   {
     "appId": 1820030,
@@ -113407,8 +113380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "🎮 ToS Gamepad Companion adds custom vibration feedback to any game! Assign vibrations to any button, adjust strength, choose motors, and control timing. Enhance immersion with dynamic effects. Works with any gamepad and any game, old or new! Elevate your gaming experience today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841350/header.jpg?t=1726275642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841350/header.jpg?t=1726275642",
+    "coop": false
   },
   {
     "appId": 1825200,
@@ -113461,8 +113434,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "« Santa Closes » is a pint-sized point &amp; click adventure in which you take on the role of an Elf whose sole mission is to save Christmas...but the poor devil will soon find how hard spreading that holiday cheer can be.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841060/header.jpg?t=1640269062"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841060/header.jpg?t=1640269062",
+    "coop": false
   },
   {
     "appId": 1840100,
@@ -118692,15 +118665,6 @@ export const verifiedGames: Game[] = [
     "description": "Run a snack factory together in this free prologue of Snack Factory Together. Craft tasty treats for profit, upgrade your machines, unlock new products, and fulfill massive orders. Do you have what it takes to meet the demand?",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895330/1bf58a07a19f6a101698b0d8436739f1ff546895/header.jpg?t=1790769494"
-  },
-  {
-    "appId": 5213390,
-    "name": "GUNBOAT-8 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Command the ultimate vessel in this 1-4 player fast-paced naval bullet-heaven roguelike! Blast through enemy fleets, collect powerful upgrades, and combine devastating synergies to create wildly overpowered builds before the waves overwhelm you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213390/290d32ec140f20815b9325668342b2a24db6e95b/header.jpg?t=1792665416"
   },
   {
     "appId": 5113840,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234180/0514b75dc1e17e204cfa4b7992332a79cbb91aab/header.jpg?t=1790841507",
+    "coop": false
+  },
+  {
+    "appId": 3061040,
+    "name": "Cutout World",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Cutout World is a platform that allows users to generate 3D environments and characters using generative AI and create interactive games or video content.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061040/header.jpg?t=1758595507",
+    "coop": false
+  },
+  {
+    "appId": 3243300,
+    "name": "The Human Test / Restart",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Two games in one! - Prove you are not human by completing 9 impossible challenges. - Explore various scenes directly inspired by a poem, solving a few riddles along the way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243300/header.jpg?t=1729186798",
+    "coop": false
+  },
+  {
+    "appId": 3106200,
+    "name": "Muramasa Burden",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Wield a cursed katana to defend the world of living against Yokai spirits from other realm.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106200/header.jpg?t=1729179771",
+    "coop": false
+  },
+  {
+    "appId": 3212420,
+    "name": "The Library",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "It's a very simple game where you can escape from the library on the 8th floor!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212420/header.jpg?t=1729146308",
     "coop": false
   }
 ];
