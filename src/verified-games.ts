@@ -68231,15 +68231,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146680/745826e965bdc07f22a61a25dc2c36bb960d6529/header.jpg?t=1792157793"
   },
   {
-    "appId": 5209900,
-    "name": "Bearly Awesome: Chapter 1 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Become a Bearlie and get your first taste of Bearly Awesome! Explore the colorful world of Snuzzleland, solve puzzles, collect shiny Honeycomb Coins, uncover hidden paths and belly-bump enemies out of your way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209900/f0d57138b5fd47aa1cc211fcaf3d7acdda2dc19a/header.jpg?t=1790974129"
-  },
-  {
     "appId": 5204980,
     "name": "100 Years Atop Mount Ellumbee Demo",
     "kind": "demo",
@@ -71264,15 +71255,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036170/51115f6d580e716e9b4311228248e91ae13a3bfb/header.jpg?t=1788994376"
   },
   {
-    "appId": 5209730,
-    "name": "Bouncy Ball Battle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bouncy Ball Battle is a chaotic, turn-based online multiplayer game where physics meets strategy. Break through blocks to open up lines of attack, line up your shots, and bounce off walls to knock out your opponents and be the last ball standing!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209730/c643892e2be40c6b4eb26d33fff0ff36f61fb577/header.jpg?t=1793407106"
-  },
-  {
     "appId": 5080980,
     "name": "Waifu Bubble Demo",
     "kind": "demo",
@@ -71478,15 +71460,6 @@ export const verifiedGames: Game[] = [
     "description": "This is a first-person hack-and-slash game. Your cool moves (fast-moving attacks, airborne attacks, attacking enemies in mid-air...) will convert into rage points. Rage points then turn into bullets, and pour onto your enemies. There are also satisfying slashing physics",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180020/7454f5ac91dfd9d2097365ab30b04c4c41e42ff8/header.jpg?t=1788941650"
-  },
-  {
-    "appId": 5208800,
-    "name": "Junkpot Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A roguelike about bidding blind on sealed storage crates. Read the odds, buy the crate, then stack charms that multiply what falls out. Type combos, rarity bonuses and odds boosts compound into one engine. Build it fast — the quota doubles every round.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208800/dd60bb7d0da4854789082d1a77817342c8530b65/header.jpg?t=1791299798"
   },
   {
     "appId": 5151680,
@@ -76696,8 +76669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A comical CCG where movie characters rule on and off screen. Build decks with genre tropes and eccentric stars, and outsmart rival directors in simultaneous-turn battles. Complete your Leads' story arcs to win chaotic cinematic showdowns.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830700/e5e46fa0f8d55b27ee345c6d7d9d58b39b94674a/header.jpg?t=1777839274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830700/e5e46fa0f8d55b27ee345c6d7d9d58b39b94674a/header.jpg?t=1777839274",
+    "coop": true
   },
   {
     "appId": 2907680,
@@ -103246,8 +103219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "- Search for clues to progress the story. - Make choices to help your partner. - Collect bits and pieces to reveal secrets and lore bits. - Use your visions to see what he is feeling at the moment. - Don't drown in your own regrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1834000/header.jpg?t=1667199816"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1834000/header.jpg?t=1667199816",
+    "coop": false
   },
   {
     "appId": 1677570,
@@ -107044,8 +107017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From the creators of Gazmatera: Return of the Generals! December 24th is a fast-paced classic FPS, inspired by the Quake 2 and Team Fortress. Collect crates to earn bonuses, destroy your enemies with 9 types of weapons and play with your friends with support up to 18 players on one map!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1831740/header.jpg?t=1758139686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1831740/header.jpg?t=1758139686",
+    "coop": true
   },
   {
     "appId": 2083010,
@@ -110086,8 +110059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kandra The Moonwalker is a 3D platformer demo inspired by the great classics of N64 and PlayStation. Find collectibles, explore different worlds, unlock habilities, and return magic to the world by recovering the magic feathers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829200/header.jpg?t=1652778421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829200/header.jpg?t=1652778421",
+    "coop": false
   },
   {
     "appId": 1883820,
@@ -110338,8 +110311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Vanildo, a skilled retired adventurer is forced to return to work because of the peculiar events that are taking place in the city of Pirarotoba, including the disappearance of his old friend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830270/header.jpg?t=1768444394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830270/header.jpg?t=1768444394",
+    "coop": false
   },
   {
     "appId": 1100880,
@@ -110599,8 +110572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a beautiful &quot;Idle&quot;, &quot;Incremental&quot; game based on spirals and mathematics. Your goal is to make the spiral grow farther and farther from the origin. The game is very simple, but it is very deep and can be enjoyed for a long time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827980/header.jpg?t=1795823819"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1827980/header.jpg?t=1795823819",
+    "coop": false
   },
   {
     "appId": 1967100,
@@ -113425,8 +113398,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The white colossus fell from the sky, and the Demon Led Countless Demons to destroy all good things. For the future of the planet, for the belief in their hearts, five girls from different places, with different identities gathered together, embarked on the road to the demon king.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828630/header.jpg?t=1649067192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828630/header.jpg?t=1649067192",
+    "coop": false
   },
   {
     "appId": 1827770,
@@ -113596,8 +113569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Un prototipo, un idea di quello che potrebbe essere un RPG classico con le meccaniche di un Souls-like. Questo gioco si concentra soprattutto sulla storia che viene narrata in poche righe di dialogo e sta al giocatore capire come stanno le cose...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828160/header.jpg?t=1639955325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828160/header.jpg?t=1639955325",
+    "coop": false
   },
   {
     "appId": 1784980,
@@ -113614,8 +113587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Experience the first stages of terraforming an entire planet in this space survival open world terraforming crafting game prologue. Explore, survive, collect, build your base then create oxygen, heat and pressure to make an hostile planet livable for humanity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830840/header.jpg?t=1773677935"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1830840/header.jpg?t=1773677935",
+    "coop": false
   },
   {
     "appId": 1312290,
@@ -113641,8 +113614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embody an almost fairytale like princess. Housed at the top of a tower she faces an abundant amount of suitors who show up to win her over. Take the control of the princess, create your own tower, place traps and send suitors packing in this colorful and offbeat universe!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1832140/header.jpg?t=1639990963"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1832140/header.jpg?t=1639990963",
+    "coop": false
   },
   {
     "appId": 1770810,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Travel back in time, investigate a murder, and prevent it from ever happening!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277660/header.jpg?t=1731460567",
+    "coop": false
+  },
+  {
+    "appId": 4974750,
+    "name": "Everything MUST Fit! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974750/d409aa1b4f5af8c1a2e4a50d2b8148a1b5f3b37c/header.jpg?t=1790865859",
+    "coop": false
+  },
+  {
+    "appId": 5335010,
+    "name": "BoomScroll Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Evaporate endless hordes of creatures as you scroll your way to freedom! Grab upgrades, build your arsenal, and scroll at the speed of light to make it as far as you can!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335010/30c06cbe592040001657528e8ebadff7b6a96f64/header.jpg?t=1796387496",
+    "coop": false
+  },
+  {
+    "appId": 5334610,
+    "name": "SCRAPWAVE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334610/410001dfca6c00e7721c3b4f227ad92c191b3fc1/header.jpg?t=1792468548",
     "coop": false
   }
 ];
