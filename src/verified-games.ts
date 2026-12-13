@@ -21374,7 +21374,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Virtual pets, WITHOUT the responsibility! Collect cute marimo moss balls and care for them on your schedule. They will always stay alive for you! Switch to Desktop Pet Mode and your Momos will keep you company on any digital space (including livestreams!) There’s a multitude of moss to amass!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109980/7312f01f89beca2e8d1489de27ea565c7268bb51/header.jpg?t=1792591212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109980/7312f01f89beca2e8d1489de27ea565c7268bb51/header.jpg?t=1796846260"
   },
   {
     "appId": 5131060,
@@ -21590,7 +21590,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427030/4a59b62a26eebf9712922444f81a680bc4319562/header.jpg?t=1792529425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427030/4a59b62a26eebf9712922444f81a680bc4319562/header.jpg?t=1796633391"
   },
   {
     "appId": 5400530,
@@ -21626,7 +21626,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A turn-based world-conquest strategy game on a ruined Earth. Recruit heroes sponsored by spirits of history and myth, unify your region, then fight across the world in 3x3 formation battles where every unit is led by a hero.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1795335208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1796894043"
   },
   {
     "appId": 5430290,
@@ -21959,7 +21959,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A free-to-play co-op sci-fi looter shooter where every mission changes the universe for everyone. Squad up with up to 4 friends, on the ground or in space, in real time or turn based, and push back the Void together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277880/979482138f3b0a23a268b44296e785bc158aca44/header_alt_assets_0.jpg?t=1795676936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277880/734da11756a3b5b075c87e286f9922c5b9a41ae1/header.jpg?t=1795676936"
   },
   {
     "appId": 4526660,
@@ -64118,15 +64118,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242540/1dd4782f8f1d538f21f3b3e4a04330022f15628e/header.jpg?t=1789803390"
   },
   {
-    "appId": 5190670,
-    "name": "Scopa Sweep Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Traditional Italian Scopa card game turned roguelike. Play against your rival and capture all the cards on the table while trying to score as many points as possible. Sweep the board with a SCOPA to increase your multiplier and complete objectives for permanent bonuses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190670/33174ae89a52d6cd75ea662edc94500edfb3215d/header.jpg?t=1789801839"
-  },
-  {
     "appId": 5228150,
     "name": "Last Civilization: Inherited Flame Demo",
     "kind": "demo",
@@ -67590,15 +67581,6 @@ export const verifiedGames: Game[] = [
     "description": "VERteX-1: AINIA is a game that combines tower defense and first-person shooting with a retrofuturistic vector art style. Analyze the levels to devise defense strategies and prevent attackers from destroying the simulation that keeps humanity alive.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767620/c1438194babb7dd7daaca6bc7dfd4dbfc9a97d50/header.jpg?t=1791320212"
-  },
-  {
-    "appId": 5190760,
-    "name": "Swarm Slasher Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An endless, seething swarm of tens of thousands of monsters is coming for you. Hold back the tide of biomass in frantic battles! Build your defenses, annihilate everything that moves, and upgrade your death blender to insane power. Can you withstand 100,000 enemies at once?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190760/c9fc65eb1ad24f87dc2982cacfc260a1e22ad0b4/header.jpg?t=1792347486"
   },
   {
     "appId": 5187840,
@@ -71685,15 +71667,6 @@ export const verifiedGames: Game[] = [
     "description": "BREACH is a fast-paced action psychological Horror FPS set inside the facilities of Helix Construct Systems.You are a test subject.Trapped inside an experimental facility with no clear way out, you will have to fight, run, and improvise your way through a series of increasingly dangerous Chambers. Every room is designed to test you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215790/f24726168f7ab02513c423ad6f98d0e74e63ecf3/header.jpg?t=1788973542"
-  },
-  {
-    "appId": 5190730,
-    "name": "Amalgamated Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190730/db4a8e93df5d5ae543022381f96882da0da1f860/header.jpg?t=1788973173"
   },
   {
     "appId": 3550590,
@@ -90232,8 +90205,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build a car factory in the beginning of XX century. Discover new cars and technologies. Manage employees. Make tons of money and stay on top. Car Manufacture: Prologue, being a shortened version of the full game, is a great way to try this automotive tycoon game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785980/header.jpg?t=1724760137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785980/header.jpg?t=1724760137",
+    "coop": false
   },
   {
     "appId": 2271520,
@@ -106963,8 +106936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crystal Souls: Fragment Hunters is a top down indie space game where you shoot enemy ships, gather crystals, and upgrade your own ship.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784180/header.jpg?t=1714066011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784180/header.jpg?t=1714066011",
+    "coop": true
   },
   {
     "appId": 1141320,
@@ -112120,8 +112093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Urbek City Builder: Prologue is a free city building game where you can build your own neighbourhoods: from nightlife district to industrial district. Don't exhaust your natural resources before you have an educated population to build more efficient structures. Try it yourself for free!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785820/e668492bdb8e15a1ce566366f3d7ee2a52c292a8/header.jpg?t=1756048143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785820/e668492bdb8e15a1ce566366f3d7ee2a52c292a8/header.jpg?t=1756048143",
+    "coop": false
   },
   {
     "appId": 1907170,
@@ -112912,8 +112885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this stealth adventure game you'll guide ArgentoBOT through an ancient library to find the hidden treasures resting inside of it. Survive the dangers crawling in the shadows, use objects to stun or distract your enemies end use strategically the lights to hide from threats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787040/header.jpg?t=1643957778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787040/header.jpg?t=1643957778",
+    "coop": false
   },
   {
     "appId": 588120,
@@ -114037,8 +114010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Joc narativ în realitate virtuală. Marcat în copilărie de trauma Primului Război Mondial, un pictor român trăiește în 1939 panica începerii unei noi tragedii, clacând treptat și evadând în spațiul abstract al propriei arte.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784980/header.jpg?t=1639949002"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784980/header.jpg?t=1639949002",
+    "coop": false
   },
   {
     "appId": 1830840,
@@ -114829,8 +114802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "百变个性外形，多样养成策略，畅享热血战斗，体验超能者的都市传说！玩荣耀斗罗，加Outpop1102（VX），领20元现金！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786760/header.jpg?t=1639466586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786760/header.jpg?t=1639466586",
+    "coop": true
   },
   {
     "appId": 1806040,
@@ -114901,8 +114874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A collection of spooky microgames featuring fast-paced gameplay inspired by horror classics. Chop off legs, hurl hatchets, clash cards with Nosferatu, and many other ghoulish acts of terror! Features the original SPOOKWARE, SPOOKWARE @ the Video Store, and SPOOKWARE: Prologue for free!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786640/header.jpg?t=1727799896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786640/header.jpg?t=1727799896",
+    "coop": false
   },
   {
     "appId": 1468960,
@@ -115018,8 +114991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Xenture is a short looter shooter game. Players need to destroy six hives located on the map then return to the spaceship to complete the game. We support multiple achievements for you to challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786730/header.jpg?t=1636616005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1786730/header.jpg?t=1636616005",
+    "coop": false
   },
   {
     "appId": 1756920,
@@ -115126,8 +115099,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A new real time social deduction game, each players starts with a public Talent ( skill ) and a hidden independent Faction (winning condition), real time lightning, flashlight management and hiding in shadow.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784410/header.jpg?t=1690471504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784410/header.jpg?t=1690471504",
+    "coop": true
   },
   {
     "appId": 1720140,
@@ -115297,8 +115270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Saboteur has infiltrated a science team on a space station, trying to bring it down. The Security forces must now find an eliminate him, without killing any innocent scientists, before the station goes critical.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785600/header.jpg?t=1744740775"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1785600/header.jpg?t=1744740775",
+    "coop": true
   },
   {
     "appId": 1735400,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pop bubbles, fight monsters, and keep rocking to the beat in BubbleBeast DigiDungeon, an arcade-style music puzzle game!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071280/header.jpg?t=1775422122",
+    "coop": false
+  },
+  {
+    "appId": 5332580,
+    "name": "Anshi Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332580/1aef34857f4b2ceb1bd3b3a09af8c5956ddf8573/header.jpg?t=1791167063",
+    "coop": false
+  },
+  {
+    "appId": 5351220,
+    "name": "BLUEBELL Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The demo for BLUEBELL.It contains the entirety of Book 1, Chapter 1.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351220/dfc0c682d4028f908ecbf23326b91dd4106eb515/header.jpg?t=1791039901",
+    "coop": false
+  },
+  {
+    "appId": 5280730,
+    "name": "System Critical 3 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Step into the fast-paced, high-energy world of System Critical 3, the ultimate VR platformer-shooter designed exclusively for VR.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280730/e94f00d35be54c31150153792c4b5f8827d6288e/header.jpg?t=1791039466",
     "coop": false
   }
 ];
