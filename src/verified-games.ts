@@ -1344,9 +1344,9 @@ export const verifiedGames: Game[] = [
     "name": "STALZONE",
     "kind": "free",
     "genre": "Action",
-    "description": "STALZONE is the PvPvE extraction shooter where you don't have to start over — and the only one with persistent world worth belonging to. You are invited to explore the Chernobyl Exclusion Zone twisted by anomalies and divided between rival factions whose territories shape the danger around you",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818450/03ac3c6b881ac2c344fb465bfec8a707d24f33a9/header.jpg?t=1796813736"
+    "description": "STALZONE is an open-world MMO shooter with extraction elements, set in the Chernobyl Exclusion Zone. Pick a side and set out on a long journey through abandoned settlements, anomaly-warped lands and contested faction territories, fighting your way past mutants and rival players",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818450/03ac3c6b881ac2c344fb465bfec8a707d24f33a9/header.jpg?t=1797021203",
+    "coop": true
   },
   {
     "appId": 1049590,
@@ -27116,7 +27116,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "《Immortal Rebirth: Desktop Cultivation》 is a relaxing idle desktop pet game. Watch your character automatically meditate, concoct pills, and fly on a sword right on your desktop. Build your own miniature realm, unlock multiple lives through reincarnation, and accumulate power even while offline.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307060/b5b6433efbcc4fb69cff1f8ead35bd7c1fd9389e/header.jpg?t=1773045540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307060/3741b84f4dadaf14040349d2dc9d992943e8022c/header.jpg?t=1796813484"
   },
   {
     "appId": 4452060,
@@ -27314,7 +27314,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "PRO ELEVEN is an online football game supporting full 11v11 matches. Train your player, build your team, and enjoy real-time football together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3818350/de66f7fea947a0a01b5c0aea6c4e791d91221fb7/header.jpg?t=1787211915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3818350/de66f7fea947a0a01b5c0aea6c4e791d91221fb7/header.jpg?t=1796479396"
   },
   {
     "appId": 4331920,
@@ -27485,7 +27485,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Netoo is a minimalist logic puzzle where you try to place small magnets into their correct spots by rotating transporter magnets with rotators. The difficulty of the game increases gradually, thanks to new mechanics introduced every 10 levels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017520/4b5c582cc7246f81f2822775a3880277fd48b464/header.jpg?t=1792596634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017520/4b5c582cc7246f81f2822775a3880277fd48b464/header.jpg?t=1796653377"
   },
   {
     "appId": 4011110,
@@ -60757,8 +60757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "XO evolved is a revolutionary new twist to the game of tic tac toe. XO Evolved is a much more complex and strategic version of tic tac toe, featuring more shapes, exciting mechanics such as lasers, and cards with special effects to turn the tide of the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817260/header.jpg?t=1733879758"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817260/header.jpg?t=1733879758",
+    "coop": true
   },
   {
     "appId": 2934320,
@@ -67385,15 +67385,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215110/3c4ae9420e11666c6edd3ba48bcf1f6224aef2ae/header.jpg?t=1790254833"
   },
   {
-    "appId": 5202900,
-    "name": "忒伊亚：灵魂之塔 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "&quot;Rock-Paper-Scissors players—your game has finally received an update!&quot; The first playable version of this game is finally here. It might seem a bit complex at first... but hey, it’s based on a game that even three-year-olds can play; once you get the hang of it, I’m sure you’ll find it fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202900/72266ba96f0011d6aa1c5bc965ba48cd454a5105/header.jpg?t=1789594832"
-  },
-  {
     "appId": 5251290,
     "name": "Rune Tale Demo",
     "kind": "demo",
@@ -67970,15 +67961,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189900/b24ae7a4927dc21fa152cdea613c8b969b868ff3/header.jpg?t=1789418794"
   },
   {
-    "appId": 5202960,
-    "name": "SIGNOS: AI Robot Builder Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202960/835b68bede374e0c2b597d6ef72b842d3064480b/header.jpg?t=1796076583"
-  },
-  {
     "appId": 5241890,
     "name": "Megastore Chaos Demo",
     "kind": "demo",
@@ -68375,15 +68357,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216860/a025ee13f6b558eb0550a5a56ca6f19164b9cfa6/header.jpg?t=1790464753"
   },
   {
-    "appId": 5203110,
-    "name": "March and Conquer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The March and Conquer demo, is a short taste of the larger game. During the battle, use the skill tree to train units to fight against enemies on the battlefield. Gain gold and mana from wins and train different units and upgrade your army. March across multiple lands and fight fearsome foes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203110/c8ca173ff148592d4306d53ddc56c8803539384d/header.jpg?t=1789570126"
-  },
-  {
     "appId": 5231750,
     "name": "Dead Spin Demo",
     "kind": "demo",
@@ -68526,15 +68499,6 @@ export const verifiedGames: Game[] = [
     "description": "NECROCYTE is a first-person open-world zombie survival game. Explore an unpredictable wasteland filled with dynamic wildlife and mutated enemies. Scavenge randomized loot, build your shelter, master diverse weapons, and unlock extraordinary cybernetic abilities.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4827340/f25f53362a22a8568949c6fc09f8aee53d7c2933/header.jpg?t=1795456911"
-  },
-  {
-    "appId": 5202610,
-    "name": "Into The Lumberwoods Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An interdimensional rift just ruined Mothman's peaceful shack life! Into the Lumberwoods is a fast-paced top-down bullet hell roguelite about a very annoyed Mothman defending his woods using anything that isn't nailed down. Venture into the woods and blast weird monsters back to where they belong.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202610/26d34ab0aae14fd8d796aeeeaf5b0f2c5a1fe53f/header.jpg?t=1789214172"
   },
   {
     "appId": 5211370,
@@ -72414,15 +72378,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988140/72cc23bb061fa5f8fc69855b673668c441761406/header.jpg?t=1788545025"
-  },
-  {
-    "appId": 5202470,
-    "name": "Damage Numbers Go Brr! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Damage Numbers Go Brr! is a chill incremental auto battler. Watch small numbers turn into absurdly huge numbers as you defeat enemies, get stronger, and vibe to the music while damage numbers fill your screen.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202470/47b0a47758d583643e0bf885db44aaa170683084/header.jpg?t=1792510591"
   },
   {
     "appId": 5204810,
@@ -89692,8 +89647,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Host immersive tabletop campaigns in a world imagined entirely by you! Build from the ground up with The RPG Engine, an intuitive virtual tabletop that lets you create unparalleled roleplaying environments for your party to get lost in.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818180/header.jpg?t=1729680552"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818180/header.jpg?t=1729680552",
+    "coop": true
   },
   {
     "appId": 2282020,
@@ -111652,8 +111607,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ModBots is a third-person arena rogue-like in which players play as robots fighting through randomized arena layouts against hordes of grunt robots and larger gladiators. As the players advance, they gain upgrades and weapons to enhance their abilities to fight and survive in the everchanging arena!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818960/header.jpg?t=1651526073"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818960/header.jpg?t=1651526073",
+    "coop": true
   },
   {
     "appId": 1646280,
@@ -111868,8 +111823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join KK and his gang of supernatural detectives as they investigate a strange disappearance, only to stumble upon something more sinister. Build relationships with your team and piece together their stories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817250/header.jpg?t=1760471737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817250/header.jpg?t=1760471737",
+    "coop": false
   },
   {
     "appId": 1918260,
@@ -112453,8 +112408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Survival Island&quot; is a open sandbox survival game. We will be born on a barren island, and there will be many rare and exotic animals on this island. By collecting, building, manufacturing, and fighting his survivors, we will finally survive on this deserted island.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817670/header.jpg?t=1677763695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817670/header.jpg?t=1677763695",
+    "coop": true
   },
   {
     "appId": 1689730,
@@ -112714,8 +112669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Technomagic is a free browser MMO RPG game. The battle system is based on the rules of logic. Every fight victory depends not only on luck, armor or weapons, but also on the power of your thoughts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817910/header.jpg?t=1643789488"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817910/header.jpg?t=1643789488",
+    "coop": false
   },
   {
     "appId": 1751270,
@@ -114118,8 +114073,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EXIT 2 is a free multiplayer horror game in which a team of players must collect and deliver keys and then escape, while another player must stop them as a monster.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816880/559e4671d5653abc0ba8f0d784bac5a64e32b56b/header.jpg?t=1790023478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816880/559e4671d5653abc0ba8f0d784bac5a64e32b56b/header.jpg?t=1790023478",
+    "coop": true
   },
   {
     "appId": 377300,
@@ -114226,8 +114181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "There is a doctor possessed by demons inside Marrakech hospital, he is invoking evil creatures. Pacientes inside need your help. Use a blessed Ak and defeat the creatures that comes your way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1819250/header.jpg?t=1645799385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1819250/header.jpg?t=1645799385",
+    "coop": false
   },
   {
     "appId": 1653970,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Alice and Sophie finally have the time to go on an onsen retreat. However, their trip gets inturrupted by mysterious magic. The last straw: &quot;MY FOOD!!!&quot; Will the couple be able to find the culprit and finally enjoy their vacation?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3187380/header.jpg?t=1781208269",
+    "coop": false
+  },
+  {
+    "appId": 5295900,
+    "name": "Guild Manager Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "You are the guild master. In a world ravaged by gates, recruit the Awakened and raise them to protect what remains.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295900/1817927cacdff3183f631c769dbf05fcfc4d694b/header.jpg?t=1794589996",
+    "coop": false
+  },
+  {
+    "appId": 3250060,
+    "name": "Fairy Comedy: A Love Hard To Find Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250060/e32f03f0dcfcc24a26c4da31d13b67fb32f99ed7/header.jpg?t=1791774785",
+    "coop": false
+  },
+  {
+    "appId": 5201980,
+    "name": "Meowtopia Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5201980/381b05e2c02a55402432bd5ead1d1e2aa0bafb02/header.jpg?t=1790904755",
+    "coop": false
+  },
+  {
+    "appId": 5276750,
+    "name": "Everbastion Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276750/95970735fdcc7200033d19c34b2e0de1ddde7309/header.jpg?t=1791423508",
+    "coop": false
+  },
+  {
+    "appId": 5328590,
+    "name": "Shortcut Hero: Grid City Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328590/79f98f413781a152ca1d9521d9c1535ab66a3788/header.jpg?t=1790900693",
     "coop": false
   }
 ];
