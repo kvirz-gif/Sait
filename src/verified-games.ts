@@ -19123,7 +19123,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Roxy sets the terms. Bianca can’t get into her own boutique. Tom came to the seaside to flirt and somehow he’s running errands. Play both women’s stories from start to finish in this free demo of a cheeky ’90s-style point-and-click adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537860/2c566e00f2cba5069a59c28b5b51fa9e973b8dd6/header.jpg?t=1795606160",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537860/2c566e00f2cba5069a59c28b5b51fa9e973b8dd6/header.jpg?t=1796899536",
     "coop": false
   },
   {
@@ -19321,7 +19321,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take back a world overrun by machines, room by room. Laryen 2.0 is a free-to-play action RPG: pick Breaker, Seeker or Conduit, clear Incursion runs with up to 4 friends, keep the gear you find and duel in the Arena. Built for desktop: WASD, mouse and keys.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142990/03f66d215dd8d831f0511cb32f4adb9539b5bfd6/header.jpg?t=1796281547",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142990/b56972e64dd913ca33e4a47aaf5144df8c8ea48f/header.jpg?t=1796980619",
     "coop": true
   },
   {
@@ -19376,7 +19376,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578880/44cadfb9d4c204f6344351c66111940cfcfe8be4/header.jpg?t=1795351094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578880/44cadfb9d4c204f6344351c66111940cfcfe8be4/header.jpg?t=1796987762"
   },
   {
     "appId": 5581490,
@@ -19403,7 +19403,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The opening of a bullet heaven roguelite, free. Play the first two levels of the retreat — dodge a surging horde, draft a build, and unlock archetypes and permanent perks as you push north. Solo or online co-op. Wishlist the full game to keep going.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987460/5df1271ab9b4d992420a8ddc28228dd035fd0486/header.jpg?t=1796244883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987460/5df1271ab9b4d992420a8ddc28228dd035fd0486/header.jpg?t=1796824284"
   },
   {
     "appId": 5532190,
@@ -19430,7 +19430,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Grab your friends and set up a cozy campfire. Chat and make friends as you relax by the campfire, customize your campsite, forage in the forest, fish in the river, catch bugs, and cook up different foods in this cute multiplayer hangout game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569450/dd95fa03a268b272922757d4c814c3a42b570c04/header.jpg?t=1796064815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569450/dd95fa03a268b272922757d4c814c3a42b570c04/header.jpg?t=1796299654"
   },
   {
     "appId": 5608790,
@@ -19474,7 +19474,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Recruit a party of classic RPG heroes and send them adventuring for levels and loot. Conquer the realm, then retire your heroes to unlock meta bonuses that make the next generation even stronger. Play actively to speed your progress, or idle your way to victory!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329490/8a10242a2eb149a4001db8cde0aaa5650e21c162/header.jpg?t=1796125478",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329490/8a10242a2eb149a4001db8cde0aaa5650e21c162/header.jpg?t=1796760007",
     "coop": false
   },
   {
@@ -19609,7 +19609,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1794910228",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1796438873",
     "coop": false
   },
   {
@@ -59231,15 +59231,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221830/350830cf299c48c970173b8a4027e628371806b7/header.jpg?t=1790447367"
   },
   {
-    "appId": 5185180,
-    "name": "Business Rivals Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185180/6b4583395c68c34b65b7b568cd9b206ce0947e36/header.jpg?t=1790447228"
-  },
-  {
     "appId": 5264030,
     "name": "Project RedTeam: Contract Offensive Demo",
     "kind": "demo",
@@ -60280,8 +60271,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Flappy Octane is an endless level, speed increasing game. You pick a car, and jump through rings. The rings are generated at random heights and the speed of the game increases. ​How far can you get? Can you get #1 on the leaderboards?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772270/6431abe59bc564ac778a481595d0f4c561423909/header.jpg?t=1784998132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772270/6431abe59bc564ac778a481595d0f4c561423909/header.jpg?t=1784998132",
+    "coop": false
   },
   {
     "appId": 3310560,
@@ -63308,15 +63299,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274110/8ba4a3303835a94255d3a9295e15acdb4fbc279b/header.jpg?t=1791015955"
   },
   {
-    "appId": 5185150,
-    "name": "Tactical Archer 2.0 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deploy towers through a magical war table, then draw your bow and fight the infected creatures yourself. Sample the opening stage of four seasonal chapters—from summer woods and desert ruins to an autumn canyon and winter snowfields—in online co-op for up to four players, on desktop PC or in VR.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185150/dd30ff2155fd6946aa48bcc790d3e1d959983351/header.jpg?t=1794203316"
-  },
-  {
     "appId": 5255640,
     "name": "Compression Quota Demo",
     "kind": "demo",
@@ -64305,15 +64287,6 @@ export const verifiedGames: Game[] = [
     "description": "Gumblaster Mayhem is a 3D retro-style first-person shooter game where you, as a player, shoot out some gumballs using the three weapons that you must use to take down the sour mutants to survive.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5141420/7f798347955dcb048f0e17e7c3ae0fe4c1e3e922/header.jpg?t=1789750810"
-  },
-  {
-    "appId": 5185170,
-    "name": "Biodome Bastion Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Crash-land on a hostile alien world in this classic tower defense game and defend your outpost against relentless waves of evolving insectoid creatures. Build powerful defenses, unlock new technologies, and uncover the mystery behind a species capable of adapting to any environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185170/a8fd843a777dc0513dc44adf49257175806562cd/header.jpg?t=1792192499"
   },
   {
     "appId": 4866390,
@@ -67761,24 +67734,6 @@ export const verifiedGames: Game[] = [
     "description": "Jawed is a psychological horror game where you play as Adam, a man muzzled by a life of silent torture since the disappearance of his fiancée. Presented with evidence that she may be alive, Adam must confront their strained relationship and face the only thing that can truly set him free: the truth.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829600/06ee8cc8cbb2c2edf716d475c4bf02c2dcaaa81d/header.jpg?t=1789563759"
-  },
-  {
-    "appId": 5186100,
-    "name": "2D Factory Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186100/e73b359dad7d56e09f33782bbaf1e6f77fc65220/header.jpg?t=1793042398"
-  },
-  {
-    "appId": 5185120,
-    "name": "Stickman & Wildland Chariot Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is an action‑survival game that combines highway exploration, vehicle customization and roguelike shooting. Your war chariot is your only hope. Fire up your engine and embark on this endless survival dash",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185120/081322ac7273fa6cc20aea40c862f5d88c25cb89/header.jpg?t=1789557374"
   },
   {
     "appId": 5250340,
@@ -109708,8 +109663,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face extreme challenges in a precision platformer where every move is a daring jump! Use your skill to fling yourself and stick to surfaces, navigating adrenaline-filled scenes and unpredictable obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772180/header.jpg?t=1793887728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772180/header.jpg?t=1793887728",
+    "coop": false
   },
   {
     "appId": 1715750,
@@ -110950,8 +110905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Village of Zombies you can fight against zombies and mutants together with other players or alone on different maps, the goal is to survive as many levels as possible. The game always starts at level 1 and with each level increase, more zombies and stronger zombies come.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772720/1f4eb11c83636c40da6ac7ec1c22b9d3d6b40a03/header.jpg?t=1765293797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772720/1f4eb11c83636c40da6ac7ec1c22b9d3d6b40a03/header.jpg?t=1765293797",
+    "coop": true
   },
   {
     "appId": 1953870,
@@ -112822,8 +112777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mushy is a round based first person shooter. The attackers plant a bomb and the defenders defuse it; all while engaging in armed combat!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772820/header.jpg?t=1655993857"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1772820/header.jpg?t=1655993857",
+    "coop": true
   },
   {
     "appId": 1241380,
@@ -113326,8 +113281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game is all about the challenge. It has no in-between levels, only boss fights. Each boss is unique and will challenge your instincts and reflexes. Every boss you defeat will grant you a valuable upgrade.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1773570/header.jpg?t=1657881534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1773570/header.jpg?t=1657881534",
+    "coop": false
   },
   {
     "appId": 1862960,
@@ -114640,8 +114595,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alien Age is a chaotic merging single player game. As an alien, you combine and deliver a variety of resources before hopeful towns crumble to dust. Prime your engine and shine your saucer, towns are eager to see what the future holds… and they won't wait forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774390/header.jpg?t=1774968938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774390/header.jpg?t=1774968938",
+    "coop": false
   },
   {
     "appId": 1663260,
@@ -115567,8 +115522,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A simple multiplayer FPS game with a sci-fi/space-like atmosphere, offering multiple gamemodes, weapons, skins and gaming styles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774130/header.jpg?t=1689684961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774130/header.jpg?t=1689684961",
+    "coop": true
   },
   {
     "appId": 860960,
@@ -115630,8 +115585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Hidden Room is an escape room containing various puzzles. Several popular rumors speak of a hidden treasure somewhere in the home of Tom Barkley, an American archaeologist who moved to Germany.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771380/header.jpg?t=1763401877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771380/header.jpg?t=1763401877",
+    "coop": false
   },
   {
     "appId": 1679590,
@@ -115720,8 +115675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "tERRORbane is a comedic adventure where bugs are your FRIENDS! Enjoy exploring a crazy and outlandish world, full of unique, quirky characters and homages to the history of videogaming, challenge the Developer with your creativity and be the Bane of Errors!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1773410/header.jpg?t=1708954542"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1773410/header.jpg?t=1708954542",
+    "coop": false
   },
   {
     "appId": 1714010,
@@ -115774,8 +115729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A persistent multiplayer strategy world of alliances, betrayal, war, and consequence.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771260/c750f5921cacb2e2c259f897243e4a410223f8d0/header.jpg?t=1785663722"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771260/c750f5921cacb2e2c259f897243e4a410223f8d0/header.jpg?t=1785663722",
+    "coop": true
   },
   {
     "appId": 1753490,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236630/24159b95733937616cf7e6ab9d1bd742903d3cb1/header.jpg?t=1791152234",
+    "coop": false
+  },
+  {
+    "appId": 3294370,
+    "name": "Facing the Rain",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Story-driven RPG adventure, where you take the role of a hotel maid in her first job. Soon you notice the gloom surrounding the hotel and its owner. But doing the right things, you can make a difference.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294370/header.jpg?t=1790596653",
+    "coop": false
+  },
+  {
+    "appId": 3262760,
+    "name": "Valley of Stars",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Welcome to this little Valley of Stars! Select your hero and start the battle. Defeat the big devil in the deep forest...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262760/header.jpg?t=1735093332",
+    "coop": false
+  },
+  {
+    "appId": 1907040,
+    "name": "EmptyEpsilon",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A Co-op spaceship bridge simulator where you form a crew of 3 to 6 players serving in various roles like Captain, Helms, Relay, Weapons and Science officer. It's designed to run on almost any system and to be highly customizable due to it's extensive GM screen and powerful scripting capabilities.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907040/header.jpg?t=1751185032",
+    "coop": true
+  },
+  {
+    "appId": 3333630,
+    "name": "Mnamosyna",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Mnamosyna is an action roguelike game where you challenge dungeons to find your memories stolen by a dragon. Choose from four weapons with different attributes and learn skills that you can use to defeat enemies and use the memories you recover to create combo attacks that combine attack and evasion",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333630/header.jpg?t=1733678932",
+    "coop": false
+  },
+  {
+    "appId": 3248650,
+    "name": "JOBifAI",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Land your dream job with JOBifAI! With an impressive CV and AI-crafted portfolio, you've got an interview at Grizley Studios! However, you forgot what you submitted... can you convince the art director that you're the perfect fit anyway?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3248650/header.jpg?t=1733646676",
     "coop": false
   }
 ];
