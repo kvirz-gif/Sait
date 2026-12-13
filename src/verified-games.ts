@@ -19817,7 +19817,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Painting is fun, so start for free! Paint white hex floors in your color and fight over castles in this casual battle game demo. Play paint battles against CPUs and puzzles, or jump online. Join full version (PlayTest) players for team battles and island minigames. Optional VR with hand tracking.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453050/a17f8d0ab2c610db0a9422c5f935359d9f45dd24/header.jpg?t=1795855928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453050/a17f8d0ab2c610db0a9422c5f935359d9f45dd24/header.jpg?t=1796810298"
   },
   {
     "appId": 5465930,
@@ -19826,7 +19826,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Discover the first complete story of Mr. StoryTeller in this free demo. Within the reaches of a cosmic library, open the first tome and enter &quot;DON'T DO IT&quot;: a loop of psychological horror, liminal apartments, and harrowing choices. Can you break the cycle?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465930/f93cfd4b35bc021d16b4b9ac03605990d24f4112/header.jpg?t=1793053625"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465930/f93cfd4b35bc021d16b4b9ac03605990d24f4112/header.jpg?t=1796667149"
   },
   {
     "appId": 4778470,
@@ -19835,7 +19835,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Experience the opening of BUNSIK in this first-person psychological horror demo. Take orders, cook food, clean the Korean snack bar, then walk through an old neighborhood to your rooftop home. An ordinary night shift gradually becomes unsettling.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778470/095463538da3c352720ea2f6a9cd75e5e910aeb5/header.jpg?t=1796109083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778470/095463538da3c352720ea2f6a9cd75e5e910aeb5/header.jpg?t=1796712538"
   },
   {
     "appId": 5396140,
@@ -20042,7 +20042,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Experience the Berlin 10K in 3D! Control one of three athletes with different goals, manage your pace, attack, take refreshments, and make tactical decisions in real time. Can you lead your runner to success?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424540/bf08d597518d507b5e698ae19b52daecf1b496c0/header.jpg?t=1796034083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424540/bf08d597518d507b5e698ae19b52daecf1b496c0/header.jpg?t=1796826496"
   },
   {
     "appId": 5423980,
@@ -20105,7 +20105,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Carefully observe the seven patients. Identify the one who doesn't belong, fire your one and only bullet, and complete the test. Shoot the wrong one and you die. You get only one chance.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264520/3cd9261e4406f01b0fb2d54cfb7743f57a6c7ff9/header.jpg?t=1794240492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264520/3cd9261e4406f01b0fb2d54cfb7743f57a6c7ff9/header.jpg?t=1796649360"
   },
   {
     "appId": 5407600,
@@ -20204,7 +20204,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A monster-raising autobattler where you hatch, feed, and train your monsters, shape their builds, and discover powerful team synergies.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366760/8edb2d3d612a92d7b9393dbfddad05bd2c5f13a2/header.jpg?t=1793111656"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366760/8edb2d3d612a92d7b9393dbfddad05bd2c5f13a2/header.jpg?t=1796481470"
   },
   {
     "appId": 5272040,
@@ -20258,7 +20258,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Plan the perfect infiltration. Route a stealth robot past patrols and cameras, hack terminals, operate machinery, and manipulate the environment to create your path. Then execute your plan and watch it play out. Every decision matters.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352030/28719204a5e52d2f5000ccd1d857a465639d6ea0/header.jpg?t=1794833162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352030/28719204a5e52d2f5000ccd1d857a465639d6ea0/header.jpg?t=1796718547"
   },
   {
     "appId": 5453280,
@@ -20303,7 +20303,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423540/0098e91350832bcb43efc3618ff256bc98375269/header.jpg?t=1792877318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423540/0098e91350832bcb43efc3618ff256bc98375269/header.jpg?t=1797074349"
   },
   {
     "appId": 5455170,
@@ -20384,7 +20384,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy idle farm that lives in a small window on your screen. Duck workers harvest, haul and sell your crops while you work or play. Grow the farm, open the Duck Pond, earn Heirloom Seeds and dress your ducks in hats and bows.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336920/3f106f72c3074c94684922861193a98e14b4ae74/header.jpg?t=1793172898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336920/352b17b6b1ca340eb0b7ad051f5cc2bda0add75c/header.jpg?t=1796819040"
   },
   {
     "appId": 5305040,
@@ -20393,7 +20393,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Core0 blends incremental defense with auto-battling combat. Deploy units, combine automatic weapons, and turn each run into permanent upgrades. Experiment with builds and withstand increasingly fierce attacks.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305040/a9ac934ad4251c8c8aca321677c6dd5d0c725c5b/header.jpg?t=1792853550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305040/c60419f025ee47f16e5a701418cebca05d0a32fc/header.jpg?t=1796759526"
   },
   {
     "appId": 5451280,
@@ -20411,7 +20411,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Online co-op roguelite for 1 to 4 players: swap between five elemental weapons to chain vulnerabilities, send damage soaring with no cap at all and survive 20 waves of machines that adapt to your weapons.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452680/56f0d68452dc33a7fc2e8cbd0a5ccf7c6ab0cbb9/header.jpg?t=1792838585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452680/56f0d68452dc33a7fc2e8cbd0a5ccf7c6ab0cbb9/header.jpg?t=1797000084"
   },
   {
     "appId": 5451950,
@@ -20519,7 +20519,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of Penko Vox: Japanese. Start your voyage in Hajimari Town: talk to residents in your own words, call them by voice, catch word spirits on Route 1 and get gentle corrections, all fully offline on your PC. Your progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416050/fb375eb33b866beaaaebe0175bfaab05515280ef/header.jpg?t=1793373042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416050/fb375eb33b866beaaaebe0175bfaab05515280ef/header.jpg?t=1796753434"
   },
   {
     "appId": 5387360,
@@ -49934,15 +49934,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289080/3e5aaa738e1bc5d6ad59c4c7cfcf7bf8d9706f8a/header.jpg?t=1793230690"
   },
   {
-    "appId": 5187860,
-    "name": "Capybara Clash Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187860/d23251c1279f229c8e293b37ac09cdf477844268/header.jpg?t=1791231924"
-  },
-  {
     "appId": 4892420,
     "name": "DeckDEX - TCG Live Simulator DEMO",
     "kind": "demo",
@@ -63668,15 +63659,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247760/0c92302dc3e9d9774e9e48d280a41143b00d8702/header.jpg?t=1789980149"
   },
   {
-    "appId": 5187940,
-    "name": "Dreamfend Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dreamfend Demo is a shortened taste of a pixel-art roguelite survival game. You play a plush bear guarding a sleeping child from nightmares. Fight off hordes, collect and upgrade weapons, hunt for map upgrades, defeat the bosses, and survive the night. Just don't lose yourself in the fight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187940/4dfda3f8ad2b77446d425042efabce3c477c84b9/header.jpg?t=1790202068"
-  },
-  {
     "appId": 5232000,
     "name": "Ping & Prowl Demo",
     "kind": "demo",
@@ -71948,15 +71930,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189220/fab25e810db4dc23cb04b3e2193aa64e6b35081a/header.jpg?t=1789073836"
   },
   {
-    "appId": 5187910,
-    "name": "BASIC PARADE or: \"you should be depressed.\" Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Demo demo demo demo demo [demo] demo | Socially underdeveloped Lisa found solace in books... Until her eyes fell out. You take the role of Henry, the therapist assigned to guide Lisa through her depression. There's just one problem: she isn't depressed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187910/8d3d6245e72fa7384b69669989347d11eebe20cb/header.jpg?t=1793716403"
-  },
-  {
     "appId": 4992510,
     "name": "Fantasy Siege Demo",
     "kind": "demo",
@@ -72972,15 +72945,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a squad of evolving cats in this free tactical roguelite deckbuilder demo. Share one hand across your team, combine cards and Cat Toys, and explore all three floors. Play manually or use Auto Play. Progress from Normal difficulty through Challenge 2.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/045fa91009c8f4e249b1cee8d5aa4eee9371f2d5/header.jpg?t=1796468946"
-  },
-  {
-    "appId": 5187600,
-    "name": "1930: Tinta & Balas Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "1930: Ink &amp; Bullets is a first-person tactical turn-based strategy game that places you in a high-tension duel against a relentless AI. Analyze the table, plan your moves, and use every resource at your disposal to win the match.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187600/b793d562b67111edc194928863c9079be70de629/header.jpg?t=1788477363"
   },
   {
     "appId": 5166320,
@@ -97828,8 +97792,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Roll for Initiative is a virtual translation of modern tabletop gaming, intended to be an introduction to the system for new players and a chance for experienced players to play tabletop games on their own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778060/header.jpg?t=1682526196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778060/header.jpg?t=1682526196",
+    "coop": false
   },
   {
     "appId": 2266190,
@@ -105730,8 +105694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Paranormal Horror! Using just a handycam go inside a very dark abandoned hospital, the nightvision will help you to see, explore the place and face all kinds of brutal entities in a creepy inmersive enviroment *Mission: Find a fuse to return the power and then destroy the place by setting it on fire",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775990/header.jpg?t=1769724702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775990/header.jpg?t=1769724702",
+    "coop": false
   },
   {
     "appId": 2113630,
@@ -111949,8 +111913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Biggest Stream Hover Racing is a Twitch integrated racing game for windows. With up to 500 viewers racing against the streamer using ai controlled hover cars all kinds of mayhem and fun occurs for both you and your fans.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775640/header.jpg?t=1700506856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775640/header.jpg?t=1700506856",
+    "coop": true
   },
   {
     "appId": 1877160,
@@ -113002,8 +112966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fragroom: Defenders is a Tower Defense multiplayer shooting game set in a zombie post-apocalyptic town. Choose your weapons, fight against different enemies, find the best team and tactics to save your shelter from zombie foragers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1776650/header.jpg?t=1644704274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1776650/header.jpg?t=1644704274",
+    "coop": true
   },
   {
     "appId": 1852660,
@@ -113479,8 +113443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Chilli con Valley! Help the Bean reach its chilli con Carne pot as fast as possible. Jump over Obstacles and dangerous objects just like lava and knives. Who doesn't want to help a poor little bean? Chilli con valley is a game for people with a lot of persistence and a mentally strong head.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775110/header.jpg?t=1642438296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1775110/header.jpg?t=1642438296",
+    "coop": false
   },
   {
     "appId": 1751800,
@@ -114550,8 +114514,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play an experimental asymmetric co-op multiplayer with your friend! Have one person move through a FPS horror level while the other be the eye in the sky. Can you and your friend communicate well enough to make it through all the difficulty levels?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774560/header.jpg?t=1638478630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774560/header.jpg?t=1638478630",
+    "coop": true
   },
   {
     "appId": 1761820,
@@ -115072,8 +115036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Garda is a 2d pixel art tower defense and exploration game. Protect your totem that is keeping your world out of the darkness. Wander across an immense desert. Learn about the weird laws of this world by using technology and energy systems to power defense turret against the numerous enemies…",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778430/header.jpg?t=1636643588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778430/header.jpg?t=1636643588",
+    "coop": true
   },
   {
     "appId": 1786730,
@@ -115297,8 +115261,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "FOOD DECISIONS is an educational game for healthy nutrition. Explore food in a lab, a restaurant, a supermarket, a kitchen, and more. Battle your friends in mini games like Food Olympics and Health Chess. Live a day in an open world and get feedback on your diet at the end of the day.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1777800/header.jpg?t=1635847485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1777800/header.jpg?t=1635847485",
+    "coop": true
   },
   {
     "appId": 1499540,
@@ -115351,8 +115315,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A classic fantasy role-playing game, telling the tale of the kingdom of Bernicia falling into chaos as the forces of darkness encroach on every front. Answer Queen Amelia's call for help as a brave adventurer seeking fame and fortune in a troubled land.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778310/header.jpg?t=1635743875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778310/header.jpg?t=1635743875",
+    "coop": false
   },
   {
     "appId": 1785600,
@@ -115441,8 +115405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this game for kids full of weird characters, you learn about everything traffic-related; from traffic behavior, crossing a zebra, using a bicycle properly, wearing seat belts, and many other important things, all through the story of a small park full of cute monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778850/header.jpg?t=1634724927"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778850/header.jpg?t=1634724927",
+    "coop": false
   },
   {
     "appId": 1780690,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Land your dream job with JOBifAI! With an impressive CV and AI-crafted portfolio, you've got an interview at Grizley Studios! However, you forgot what you submitted... can you convince the art director that you're the perfect fit anyway?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3248650/header.jpg?t=1733646676",
+    "coop": false
+  },
+  {
+    "appId": 5222750,
+    "name": "星月大陆：放置帝国 Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "A retro pixel-art idle RPG with strategic team-building and hero collection. All heroes and resources obtained via exploration and offline gains. Features free draws, gear sets, achievement perks, and Steam-exclusive daily bonuses. Perfect for casual solo idle fans.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222750/08b17a043d82ec983980c80f74efb1f70e751f06/header.jpg?t=1791435460",
+    "coop": false
+  },
+  {
+    "appId": 4567570,
+    "name": "Elmer Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Elmer is a hand-drawn 2D narrative adventure with Metroidvania elements, set in a world filled with strange places, eccentric characters, and hidden stories.Explore AltroQuando, fight mysterious creatures, and meet unique inhabitants through dialogues, narrative events, and optional content.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567570/fd8848f9e0a0b15cf7196ee9fb24158aa1fdde9f/header.jpg?t=1791108260",
+    "coop": false
+  },
+  {
+    "appId": 4883170,
+    "name": "Nanoquarium Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try the desktop aquarium free. The demo opens the tropical tank: collect and breed its first two tiers of real fish, aquascape it your way, and run the click-through overlay while you work. No clock, no pressure — and your whole tank carries straight into the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883170/1abf027f0320b75de01e0c6dc0387a1ff8302fd7/header.jpg?t=1791105723",
+    "coop": false
+  },
+  {
+    "appId": 5262830,
+    "name": "Run Man: Wash The Dish Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Scrub dishes, upgrade your tools, and share your overseas “good life” on an in-game social feed. Try the pixel-art demo of Run Man: Wash the Dish: unlock ten dish types, tackle ten bills, then keep washing in endless mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262830/24f7169d7f92329905c79ab7ea145fa1a687b33b/header.jpg?t=1792428978",
     "coop": false
   }
 ];
