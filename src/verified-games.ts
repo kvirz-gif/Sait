@@ -31409,7 +31409,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Free-to-play 2D side-scrolling MMORPG on PC. Party up for boss raids, collect costumes and pets, and level through colorful worlds. New players get 10,000 Diamonds automatically at Lv.100. Auto-battle is built in for busy days.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3825780/e819ce20d48b4022cebbf7b021b7975f802cf74e/header.jpg?t=1795071146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3825780/e819ce20d48b4022cebbf7b021b7975f802cf74e/header.jpg?t=1796779611"
   },
   {
     "appId": 3760180,
@@ -54164,15 +54164,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322730/fe0158b963c289c26a2a6cd662e87fb3d7dfd09d/header.jpg?t=1791113314"
   },
   {
-    "appId": 5211900,
-    "name": "MMA Tactics - Martial Arts Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A tactical turn-based MMA simulation with (optional auto-battle) and perma-death. From your backyard to a world title. Recruit Fighters, Assign Perks, Train Stats, Build Synergies, Manage Injuries, Unlock strategies, Upgrade your Gym, Bribe the Commission and create a roster of MMA Champions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211900/ff9d9700c3cbfa8b0a3cca806120ae20864f993c/header.jpg?t=1793466711"
-  },
-  {
     "appId": 5331830,
     "name": "Cyber Ninja: Tokyo Rumble Demo",
     "kind": "demo",
@@ -60406,8 +60397,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Joutsen Ara is an indie short game that participated in the 2021 Good Game Jam. It tells the story of two girls, each from a different side of the world, who are passionate about nature. When a blue macaw takes flight in Brazil and a whooper swan in Finland, both girls decide to chase after them!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837670/header.jpg?t=1734191167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837670/header.jpg?t=1734191167",
+    "coop": false
   },
   {
     "appId": 2545330,
@@ -62676,15 +62667,6 @@ export const verifiedGames: Game[] = [
     "description": "The conquistadors just landed and they are coming for your treasure! You must protect your Sanctuaries against this new threat. Take arms, lay down traps, improve your empire and lead your Heroes into battle to repel the invaders!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268970/342540e4378db7e90069ac7d6be870452e484122/header.jpg?t=1796054813"
-  },
-  {
-    "appId": 5211890,
-    "name": "Campaign Forge Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Campaign Forge, in three acts: play a hand-crafted opening chapter instantly, forge your own world and first two chapters with the bundled AI running entirely on your PC — no account, no key — and design a boss, then fight it. Everything you forge carries into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211890/d0c0cdf1f75778e6d5b8be31000d71c533e61036/header.jpg?t=1791805013"
   },
   {
     "appId": 5238150,
@@ -89539,8 +89521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sans Logique is a first-person game that blends puzzle and adventure gameplay. You'll explore different dreamlike worlds, discover the story of your character, and solve some original puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837620/header.jpg?t=1696622400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837620/header.jpg?t=1696622400",
+    "coop": false
   },
   {
     "appId": 391150,
@@ -90142,8 +90124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dummy Falls is a co-op game where you and your teammate tries to overcome various obstacles until the end.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840330/header.jpg?t=1703715116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840330/header.jpg?t=1703715116",
+    "coop": true
   },
   {
     "appId": 2094600,
@@ -105856,8 +105838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Grocket is a minimalist, precision-based adventure and puzzle game. To survive in space, you not only have to escape numerous dangers, but also prove your skills at playing with and against other players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839540/header.jpg?t=1782306552"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839540/header.jpg?t=1782306552",
+    "coop": true
   },
   {
     "appId": 1976230,
@@ -107422,8 +107404,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Possession Obsession is a 2-4 player local multiplayer party game. As interns, you and your friends will compete for a coveted position at the infamous HELLC. Utilize your demonic powers and possess mortals to complete the boss's tasks in any way possible.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1838030/header.jpg?t=1658517457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1838030/header.jpg?t=1658517457",
+    "coop": true
   },
   {
     "appId": 2064380,
@@ -111841,8 +111823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Vigorus is a visually stunning rhythm platformer, a musical adventure into a bizarre world, with a talking frog puppet as your guide. While playing, become our girl Vigorus, retrieve the memory once was lost, and help your little companion to save the world from monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840150/header.jpg?t=1714092217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840150/header.jpg?t=1714092217",
+    "coop": false
   },
   {
     "appId": 1631240,
@@ -112309,8 +112291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "These are series of enigmas games. Enjoy thinking about puzzles. This 1.6.0 version contains an Eulerian Graphs series (with online time challenge) But more types of enigmas are coming soon...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1838400/header.jpg?t=1653857882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1838400/header.jpg?t=1653857882",
+    "coop": false
   },
   {
     "appId": 1886870,
@@ -112363,8 +112345,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Use your Magic Pen to help the Tiny, Adorable Fox. Let's Join The Fox's Drawing world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839440/header.jpg?t=1678147447"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839440/header.jpg?t=1678147447",
+    "coop": true
   },
   {
     "appId": 1701460,
@@ -113011,8 +112993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crystal Clash is a mix of Lane Battles and Deckbuilding - with action-packed tug-of-war strategy, just like your favorite RTS mods from back in the day! :) Play 2v2 or co-op with a friend, or pair up with new allies and enemies! Collect cards, build your decks and have fun crushing your enemies!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839660/header.jpg?t=1728852879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839660/header.jpg?t=1728852879",
+    "coop": true
   },
   {
     "appId": 1859030,
@@ -113488,8 +113470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action/Arcade/Rail-Shooter. It's Christmas Eve and it's up to you to save Christmas, by delivering all the Christmas presents while saving people from an alien invasion, using only your magic Present Cannons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840100/f471506fa2a75e44527cdcddf5a3c6f6b139cbb3/header.jpg?t=1773945774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840100/f471506fa2a75e44527cdcddf5a3c6f6b139cbb3/header.jpg?t=1773945774",
+    "coop": false
   },
   {
     "appId": 1659950,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Manage elite football clubs and lead your dream team as a football manager!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217240/aa5941a594b2936fda7746e41ba13e30d29e8ed2/header.jpg?t=1791397045",
+    "coop": false
+  },
+  {
+    "appId": 5318760,
+    "name": "Downcave Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318760/f4e7d241d9d6198ad1f456c91ce01670810d0dac/header.jpg?t=1790841524",
+    "coop": false
+  },
+  {
+    "appId": 5234180,
+    "name": "4 SCREENS, 1 PUTT Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234180/0514b75dc1e17e204cfa4b7992332a79cbb91aab/header.jpg?t=1790841507",
     "coop": false
   }
 ];
