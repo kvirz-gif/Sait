@@ -897,10 +897,10 @@ export const verifiedGames: Game[] = [
     "appId": 1782210,
     "name": "Crab Game",
     "kind": "free",
-    "genre": "Party · Кооператив",
-    "description": "Соревнуйтесь в безумных мини-играх.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608"
+    "genre": "Action",
+    "description": "Crab Game is a First-Person Multiplayer game where you play through several different minigames based on children's games, until only one player stands victorious.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608",
+    "coop": true
   },
   {
     "appId": 843380,
@@ -20969,7 +20969,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Start your collection in this free five-day demo. Open second-hand game lots, inspect your finds, fill your shelves and connect old consoles by hand. Try the built-in minigames on the CRT and discover the stories tucked inside old boxes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428170/b4f718a378a4886c46605e3ccef07ebf0c240a1b/header.jpg?t=1796256267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428170/d2d604fb75830e852710c39987b16695d59a9ca0/header.jpg?t=1796882441"
   },
   {
     "appId": 5308060,
@@ -21005,7 +21005,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Experience the opening chapter of My Funeral Is Sunday, a Japanese-inspired, slice-of-life visual novel about friendship and the things left unsaid. Spend an ordinary Friday with Haruto and his friends before an unexpected invitation changes their weekend.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432210/54273d4831176ea0f47d9a7b88d97f297e29dae1/header.jpg?t=1794582705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432210/54273d4831176ea0f47d9a7b88d97f297e29dae1/header.jpg?t=1797131064"
   },
   {
     "appId": 5447040,
@@ -69050,15 +69050,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167340/1c10cf5e3e1afe1557556f657de20133628d7cfb/header.jpg?t=1793532114"
   },
   {
-    "appId": 5189170,
-    "name": "Boarding House: Night Shift Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Welcome to your new job. Get ready... because your first night might be your last.Boarding House: Night Shift — Welcome to the Night ShiftA survival horror game that takes you to a secluded boarding house deep in the mountains, where a simple night job turns into a desperate fight for survival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189170/057b232644a97ce00729a82581fba726d7223cd8/header.jpg?t=1789980102"
-  },
-  {
     "appId": 3136420,
     "name": "King Of The Pirates",
     "kind": "free",
@@ -71570,15 +71561,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115970/688ed0ed922a968e0515784feab8088cb2e8ad0c/header.jpg?t=1789018468"
   },
   {
-    "appId": 5189280,
-    "name": "ODD ODDS Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A single-player roguelike gambling game set entirely in one room. To clear a crushing debt, win coins at the claw machine, cash out at the ATM, and upgrade at the typewriter before the devil collects. Then the doorbell rings. Ally, or scammer? Who you deal with decides whether you get out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189280/974b62f1f2662000eedff113079b99bdafc167a4/header.jpg?t=1794231032"
-  },
-  {
     "appId": 5009310,
     "name": "Tutor, What's Next? Demo",
     "kind": "demo",
@@ -71874,15 +71856,6 @@ export const verifiedGames: Game[] = [
     "description": "[Distrail] features a protagonist who suddenly becomes the 'director' of the final escape vessel project,and This is a visual novel game that tells the story of the 80 days the project takes place.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1788931287"
-  },
-  {
-    "appId": 5189360,
-    "name": "水迎え星 Where Stella Meets Water Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A boy who trusts only what can be proven notices his childhood friend vanishing from photos and memories, one by one, in a small lakeside town. Where Stella Meets Water is a single-path youth romance visual novel with anime-style CG, no voice acting, and a 6-10 hours story that turns bittersweet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189360/7371ba04fd9885e1c4187e0c1a1b5194ba633d93/header.jpg?t=1789341500"
   },
   {
     "appId": 5128490,
@@ -110221,8 +110194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Extremely high skill-ceiling 6dof flight racing in a variety of environments with leaderboards, multiplayer and VR support",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781750/header.jpg?t=1753716848"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781750/header.jpg?t=1753716848",
+    "coop": true
   },
   {
     "appId": 1974090,
@@ -110851,8 +110824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Recruit a company of heroes to save a world in ruins after a devastating cataclysm. Valley Knights is a turn-based, tactical, roguelike, RPG set in a dark-horror fantasy world out of the 1980s, where every decision matters, and no one lives forever...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781590/header.jpg?t=1667490733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781590/header.jpg?t=1667490733",
+    "coop": false
   },
   {
     "appId": 1976490,
@@ -111580,8 +111553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Sing Together is a VR karaoke that aims to be the Earth's Biggest Karaoke.Sing your favorite songs, from the latest hits to old favorites, with people from all over the world in a variety of spaces",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781140/header.jpg?t=1700633020"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781140/header.jpg?t=1700633020",
+    "coop": true
   },
   {
     "appId": 5322280,
@@ -113092,8 +113065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lead Spe, the game‘s protagonist, through an eerie dollhouse in an effort to find her little brother. On her way, Spe will encounter the ghost-children, who are also trapped, and can use their different abilities to solve the environmental puzzles in order to escape the house.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779690/header.jpg?t=1643442912"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779690/header.jpg?t=1643442912",
+    "coop": false
   },
   {
     "appId": 1862210,
@@ -113740,8 +113713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help an owl find its chicks after losing them - and the ability to fly - in a thunderstorm. In this short 2D platformer you slowly recover your ability to navigate the dangers of the forest as you bring your chicks back to your hollow one by one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782600/header.jpg?t=1641725205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782600/header.jpg?t=1641725205",
+    "coop": false
   },
   {
     "appId": 1781160,
@@ -113749,8 +113722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Learn the ropes from your Dad to become an electrician. Repair and assemble sockets, panels, strips, plugs, chandeliers and even change light bulbs. Oh... and don't mix up the wires! Results might be shocking.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781160/header.jpg?t=1792503691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1781160/header.jpg?t=1792503691",
+    "coop": false
   },
   {
     "appId": 1698000,
@@ -113812,8 +113785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "War has broken out between the undead... All for one sole purpose: to determine the ONE - TRUE - SKELETON - KING. Do you have what it takes to claim the crown?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779720/header.jpg?t=1711586425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779720/header.jpg?t=1711586425",
+    "coop": true
   },
   {
     "appId": 1834870,
@@ -115414,8 +115387,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The fighting game looks like anime style.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1780690/header.jpg?t=1635595069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1780690/header.jpg?t=1635595069",
+    "coop": true
   },
   {
     "appId": 1526490,
@@ -115468,8 +115441,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Griselda just wants to be friends with Dianthus... but Dianthus can't stand her! Love or hate, they have to work together to keep the forest safe from dangerous Fae. Will working together help bring them closer? And can Griselda somehow pass Blantree's class?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779840/header.jpg?t=1726670360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779840/header.jpg?t=1726670360",
+    "coop": false
   },
   {
     "appId": 1577150,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Scrub dishes, upgrade your tools, and share your overseas “good life” on an in-game social feed. Try the pixel-art demo of Run Man: Wash the Dish: unlock ten dish types, tackle ten bills, then keep washing in endless mode.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262830/24f7169d7f92329905c79ab7ea145fa1a687b33b/header.jpg?t=1792428978",
+    "coop": false
+  },
+  {
+    "appId": 3284530,
+    "name": "OUTL1NED",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fast-paced 1D arcade shooter. The Y and Z axis are overrated, it's time to play a game that pushes X to the limit. OUTL1NED.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284530/header.jpg?t=1733222949",
+    "coop": false
+  },
+  {
+    "appId": 2595030,
+    "name": "Final Hour",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In a world on its deathbed, explore and connect with your neighbors for one last day.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595030/header.jpg?t=1733171751",
+    "coop": false
+  },
+  {
+    "appId": 3071280,
+    "name": "BubbleBeast DigiDungeon",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Pop bubbles, fight monsters, and keep rocking to the beat in BubbleBeast DigiDungeon, an arcade-style music puzzle game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071280/header.jpg?t=1775422122",
     "coop": false
   }
 ];
