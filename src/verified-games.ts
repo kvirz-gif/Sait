@@ -26543,15 +26543,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405380/8a71c4e29cecb0db0f6365cdae2aac5357d018a7/header.jpg?t=1792403159"
   },
   {
-    "appId": 5228990,
-    "name": "Desktop Buddy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Paint your own ragdoll buddies, build moving contraptions and play with a physics toybox on your desktop. Create Scenes, take Direct Control, and choose between gentle play and optional blood effects, persistent wounds and mortal injuries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228990/138c6eec56ffa63b35eb7ff943228fa5f6d669f4/header.jpg?t=1795015188"
-  },
-  {
     "appId": 5200990,
     "name": "Something's Off Demo",
     "kind": "demo",
@@ -38933,7 +38924,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In Warlocks Nexus, your medieval realm faces an existential threat: an invasion from beyond. This isn't just about survival; it's about adaptation. Explore a fully destructible, voxel world, scavenge for resources, and craft your way through incursions.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3662680/bde90c12ff178d9b61a42e179b54a949675194b5/header.jpg?t=1794469433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3662680/bde90c12ff178d9b61a42e179b54a949675194b5/header.jpg?t=1796757694"
   },
   {
     "appId": 5522560,
@@ -38969,7 +38960,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free fishing game made by one guy who has been making fishing games since 2008. Catch 100+ weird fish for the fridge door, work your way up from an Oak Branch to the Necro-pole, win the weekly derbies, beat real players 1v1, and tune the deck radio: 4 stations, DJs and 160+ original songs.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/5752132545a4cdbdd6a45e5a31b13a4a9ea754f9/header.jpg?t=1796514492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/8a2d630522989e541ae0f03c3278f4b46943fbaa/header.jpg?t=1796928608"
   },
   {
     "appId": 4918260,
@@ -39121,7 +39112,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A romantic, fantasy slice-of-life visual novel about Emile Mayer — the owner of A Slice of Comfort bakery in the Kingdom of Selias — when the Fae Kingdom's royal procession, and the interesting newcomer that comes with it, changes his life forever.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4482690/35d078c3aaaf6e86a226c8f73bc10c1d223673c3/header.jpg?t=1794884487",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4482690/35d078c3aaaf6e86a226c8f73bc10c1d223673c3/header.jpg?t=1797101662",
     "coop": false
   },
   {
@@ -39149,7 +39140,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "PIAST is an economic RTS - build wealth through productivity, specialisation and smart economic decisions, not just territorial expansion. Manage resources, develop production chains, organise logistics and trade in a dynamic marketplace. Transform a small medieval settlement into a prosperous town!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336480/23c65081e5aa1472549c73a9406d845ea13aa776/header.jpg?t=1794042374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336480/5d86975521469c6c983bfc9f2585b6386e884c7e/header.jpg?t=1796905237"
   },
   {
     "appId": 5193250,
@@ -39185,7 +39176,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pet the lucky cat, build a Japanese festival park lot by lot, then step up and play every machine yourself: claw, koi pond, pachinko, Daruma wheel and the giant Maneki Grand Slot. In-game koban only, no microtransactions.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934870/b096763b7fbec000a7fe47384ade7c9e16b49845/header.jpg?t=1796344690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934870/b096763b7fbec000a7fe47384ade7c9e16b49845/header.jpg?t=1796594576"
   },
   {
     "appId": 5237970,
@@ -39257,7 +39248,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 1-4 player strategy game. Build your fortress by day and defend it by night.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377030/136ef05bc868d4291643df228b70a57e2e9bbe8a/header.jpg?t=1792412830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377030/136ef05bc868d4291643df228b70a57e2e9bbe8a/header.jpg?t=1797224358"
   },
   {
     "appId": 5385410,
@@ -45090,15 +45081,6 @@ export const verifiedGames: Game[] = [
     "description": "Starlight Brigade is a realistic space action-adventure game with a precise combat system and full 6DOF controls. You command the Wayfarer, an aging light cruiser centuries past her time. Plot missile salvos, hunt down your enemy, design munitions, manage your crew, and send engineers to fix damage.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373740/dd4505f899da33e3194c1799b0db5764e85ce42d/header.jpg?t=1791400349"
-  },
-  {
-    "appId": 5228170,
-    "name": "Squircle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "It goes in the square hole! Squircle is neon pinball meets crazy golf, and it's super cool (just trust me, okay). This demo packs in 30 Golf levels across 3 planets, plus Pinball Mode on Easy and Medium. Fire, bounce, sink, repeat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228170/71c6e0bb03ad470803670caf238e6e07714385ac/header.jpg?t=1792491827"
   },
   {
     "appId": 5193160,
@@ -57978,15 +57960,6 @@ export const verifiedGames: Game[] = [
     "description": "The cutest cleanup operation in the world. A fast, hands-on incremental game. Take down the copycat &quot;Chippies&quot;, collect Star Candy, and keep your Ultimate going forever! Grow stronger with every material you gather — until the &quot;Chippy King&quot; falls!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309050/f7016fde214d5e75721ed4251100a8fa7125f702/header.jpg?t=1791441299"
-  },
-  {
-    "appId": 5228740,
-    "name": "Apoc Wilds Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A turn-based creature-collector in the ruins under a tear in the sky. Seal what you find, choose whether it evolves, and build a team of six. This demo covers roughly 2-3 hours in the opening Barrowlands - wishlist Apoc Wilds to continue the story beyond it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228740/d1af456d671d854d7aae678ca5708d2d66607658/header.jpg?t=1790726063"
   },
   {
     "appId": 5310580,
@@ -89908,8 +89881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rise for the Fight is a Cartoon Multiplayer FPS where you deal damage, gain kills, killstreaks, and multikills, to upgrade your gun or buy a new gun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871970/header.jpg?t=1789799339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871970/header.jpg?t=1789799339",
+    "coop": true
   },
   {
     "appId": 2531410,
@@ -98413,8 +98386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PvP racing action is back - with more and better content and with formulas! Enjoy multiplayer racing action more intensely than ever before!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871990/header.jpg?t=1727903672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871990/header.jpg?t=1727903672",
+    "coop": true
   },
   {
     "appId": 2126980,
@@ -103246,8 +103219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Traverse the Datascape, hack ICE to explore their programs and make a run on the SimulaCom corp! If that's not your thing just explore a section of the Datascape. A compact experience with a message to discover.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873080/header.jpg?t=1783195898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873080/header.jpg?t=1783195898",
+    "coop": false
   },
   {
     "appId": 2095870,
@@ -105703,8 +105676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dransik is a retro fantasy MMORPG that offers a variety of different ways to develop your character as you explore the world of Dransik.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871470/header.jpg?t=1716693336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871470/header.jpg?t=1716693336",
+    "coop": true
   },
   {
     "appId": 937380,
@@ -111661,8 +111634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A twisty-turny castle maze designed to show off the strengths of the Infinadeck omnidirectional treadmill. Designed for both slow and fast walkers, this experience is fun for all ages when paired with a full virtual reality setup.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874560/header.jpg?t=1684544039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874560/header.jpg?t=1684544039",
+    "coop": false
   },
   {
     "appId": 1899010,
@@ -111751,8 +111724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;You draw I puzzle&quot; is an interesting drawing Mosaic casual play, you can drag the graphics fragment to spell out the complete picture, can also draw the work that you like, cut into interesting fragments, let other players challenge your imaginative design. Have a good time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872740/header.jpg?t=1645454421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872740/header.jpg?t=1645454421",
+    "coop": false
   },
   {
     "appId": 1875590,
@@ -111940,8 +111913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Trapped VR is a VR puzzle game that focuses on how the player interacts with the game world. To win you must solve the puzzles surrounding you to figure out the secret code that unlocks the container doors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873550/header.jpg?t=1644373875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873550/header.jpg?t=1644373875",
+    "coop": false
   },
   {
     "appId": 1853820,
@@ -112057,8 +112030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is an experimental project, a sandbox life simulator that gives you the power to suggest how the game should evolve, which features we should focus on, which slice of life to tell and everything you can imagine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871830/header.jpg?t=1643998857"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871830/header.jpg?t=1643998857",
+    "coop": false
   },
   {
     "appId": 1793350,
@@ -112264,8 +112237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a turn-based strategy immortal cultivation game, where you can subdue spiritual pets from all walks of life, refine exclusive magic weapons, and meet immortals and Taoists. My cultivation is my master!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871170/header.jpg?t=1643348982"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1871170/header.jpg?t=1643348982",
+    "coop": true
   },
   {
     "appId": 1700860,
@@ -112381,8 +112354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Blown Away is a puzzle platformer that lets you explore the world of Yhorba. Let Mylo take you on an adventure and help him solve puzzles and save the island. In these puzzles you need to find certain parts that will help Mylo and the island of Yhorba to restore peace. Are you in for a new journey?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873130/header.jpg?t=1643214145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873130/header.jpg?t=1643214145",
+    "coop": false
   },
   {
     "appId": 1773570,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "a short but incredibly touching experience.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165060/header.jpg?t=1766311554",
+    "coop": false
+  },
+  {
+    "appId": 5318100,
+    "name": "KRIS: The Last Good Summer Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318100/e225273c64a08d40e599d6e86648208126a9a3d7/header.jpg?t=1790750437",
+    "coop": false
+  },
+  {
+    "appId": 5309820,
+    "name": "ALSTROEMERIA Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309820/87288a2652fbdfa5e02cec9aad1a1b4c67ac1a07/header.jpg?t=1790749833",
+    "coop": false
+  },
+  {
+    "appId": 5232800,
+    "name": "StellarSips:A Bartender’s Tale Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Stellar Sips: A Bartender's Tale is a relaxing visual novel. As a bartender on a turbulent colony, mix drinks and cook meals to spark unique conversations with diverse guests from across the galaxy. Unlock different endings and quietly shape the world's fate.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232800/a7e1c9c7a6fb8ec113a2fb0a142442c1590af752/header.jpg?t=1790749534",
     "coop": false
   }
 ];
