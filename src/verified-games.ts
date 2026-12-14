@@ -3981,8 +3981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "SOVL is a ruleset for playing fantasy wargames. It can be played with miniatures on a table or digitally on Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870300/header.jpg?t=1790777709"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870300/header.jpg?t=1790777709",
+    "coop": true
   },
   {
     "appId": 3953520,
@@ -6937,8 +6937,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Movie Night is a casual online multiplayer game giving players the ability to create their own virtual cinema to watch youtube with their friends in sync.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868410/b07c6582ef03d7c6f3316391951b1d3174f563b2/header.jpg?t=1793792458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868410/b07c6582ef03d7c6f3316391951b1d3174f563b2/header.jpg?t=1793792458",
+    "coop": true
   },
   {
     "appId": 5464240,
@@ -38042,7 +38042,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Average Routine is an anime themed turn-based RPG. In the game, you act as Era, meeting new friends around the school. Invite, upgrade your character, and overcome a variety of challenges!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4007150/5bc6f50685adfac762ee938daec0ad6575113bfe/header.jpg?t=1793907663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4007150/5bc6f50685adfac762ee938daec0ad6575113bfe/header.jpg?t=1796957002"
   },
   {
     "appId": 3344640,
@@ -38366,7 +38366,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Your adorable waifu lives on your taskbar, always by your side as you work, browse, or game. Customize her look with cute accessories and enjoy her calming presence throughout your day.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3759390/9a60eb616051580b3240f7e072f35851f695a502/header.jpg?t=1759130885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3759390/9a60eb616051580b3240f7e072f35851f695a502/header.jpg?t=1797205619"
   },
   {
     "appId": 3480770,
@@ -53615,15 +53615,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257390/4337ceb5c054dcc13a8046b151f26be0ae743ad8/header.jpg?t=1793087219"
   },
   {
-    "appId": 5226000,
-    "name": "Necromancer Incremental Graveyard Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Make undead, sell them for souls. An active incremental game where you make as much soul as possible to pay debt. Upgrade multiple different undead gravestones, use contracts, fill up soul jar and unlock perks to make even more souls  ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226000/fb1ebb608178ff45354773b191fbb5127e7a6407/header.jpg?t=1792532693"
-  },
-  {
     "appId": 5352070,
     "name": "BOP & POP: Billions to Hatch Demo",
     "kind": "demo",
@@ -58124,15 +58115,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309340/6492ff6d512e86cbf9b1e0e5a2e909a58df1a7f4/header.jpg?t=1793984179"
   },
   {
-    "appId": 5226520,
-    "name": "Sheepscape Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Sheepscape, a cozy sim about one shepherd, one dog and a field full of sheep. Take a Welsh smallholding from five muddy sheep to a flock worth something: herd them, shear each fleece at its best, sell the wool, breed a better flock and earn the deed to your next farm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226520/62065aa99abff0d14fa931c356c8f79f6a0bae94/header.jpg?t=1793911865"
-  },
-  {
     "appId": 5289850,
     "name": "Pinoptic Demo",
     "kind": "demo",
@@ -61135,8 +61117,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《晶灵清除计划》在传统俯视角大逃杀类游戏基础上独创晶珀系统，上千种组合的晶珀让您在每局比赛中配合不同枪械可以和队友打出不同战术以及流派。大而丰富的地图、华丽的人物技能、战术道具、神物和灵宠也是为您逆转战局所精心设计，快来跟我们一起跳伞吧！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870990/header.jpg?t=1732330824"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870990/header.jpg?t=1732330824",
+    "coop": true
   },
   {
     "appId": 2331860,
@@ -65203,8 +65185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "When 16 year old Andi falls for the last person her parents would approve of, she seems to have trouble processing the severity of her girlfriend's situation. Cute visuals and crude humor helps to mask dark topics in the way that puts you in the headspace of a teenage girl trying to shut it all out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870930/header.jpg?t=1768527613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870930/header.jpg?t=1768527613",
+    "coop": false
   },
   {
     "appId": 3078830,
@@ -67277,15 +67259,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4217720/83a7316042577a8ea0e3c8883b603a6531daf1da/header.jpg?t=1789523803"
   },
   {
-    "appId": 5227070,
-    "name": "Cosmic Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Cosmic Survivor: six stages, four special weapons to stack in the middle of the chaos, and the campaign's first boss. Fly the LT-10 through meteors, alien swarms and enemy fleets — and see how far you get.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227070/4bd4b00065005fd3b667efb15049ec48798cc353/header.jpg?t=1793558157"
-  },
-  {
     "appId": 5087700,
     "name": "Super Interactive Cats - Desktop Pets Demo",
     "kind": "demo",
@@ -67572,15 +67545,6 @@ export const verifiedGames: Game[] = [
     "description": "Persistent combat and sieges. Hardcore fantasy RP to run and govern territories. Leveling system. Crafting. Castle and fort sieges. Resource collecting.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5098050/e6c9c3740912dfc2cc970eeebbea924e5137c727/header.jpg?t=1789438067"
-  },
-  {
-    "appId": 5225930,
-    "name": "Compact Racing: Dirty Trucks 4x4 Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225930/55464d28166ae05323a3b103b7b58d30d3ccbd95/header.jpg?t=1789437344"
   },
   {
     "appId": 5172750,
@@ -68400,15 +68364,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight alongside Kannagi Mashiro, your childhood friend and a mysterious shrine maiden from a parallel world, to save your world in this 2D anime action game with visual novel storytelling.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116000/8b71d41ee82f567da89849f2e2017c37dd119580/header.jpg?t=1789101441"
-  },
-  {
-    "appId": 5226320,
-    "name": "SCOP Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelite twist on classic Italian Scopa. Build powerful combinations with Relics and Marks, visit Shops, defeat escalating Blind and Boss encounters, and experience the first three RUNS before continuing your journey in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226320/20b17e7d8b3e86899caf8d3415b0610a4502dd6f/header.jpg?t=1789101370"
   },
   {
     "appId": 4961410,
@@ -84517,8 +84472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive Planet Yubglub is a survival rouge-lite, where Earth Representatives must hurl dodgeballs while evading toxic slime aliens and their lethal projectiles. The Earth Reps. must carefully navigate through the harsh environment of planet Yubglub. Choose your character, and Survive Planet Yubglub!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869070/header.jpg?t=1764108090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869070/header.jpg?t=1764108090",
+    "coop": false
   },
   {
     "appId": 1824570,
@@ -94903,8 +94858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's either not for you or the best thing you ever played",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg?t=1780941066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg?t=1780941066",
+    "coop": true
   },
   {
     "appId": 1701130,
@@ -105721,8 +105676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "an exciting fast-paced first person action game with bullet-hell mechanics that make you feel like a powerful wizard. You get to plan your approach and then test your skills in combat and platforming situations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869310/header.jpg?t=1662309176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869310/header.jpg?t=1662309176",
+    "coop": false
   },
   {
     "appId": 2111770,
@@ -107089,8 +107044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Armed militaries are requested to clean an area infested by zombies. On each round you don't now if you will be a zombie or a soldier, so use the skills and items that was given to you and keep alert.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870280/header.jpg?t=1678365902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870280/header.jpg?t=1678365902",
+    "coop": true
   },
   {
     "appId": 1857970,
@@ -109717,8 +109672,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A simple game with big ambitions. Fight creatures, explore the world and progress your character in this ever changing world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870320/header.jpg?t=1653856065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870320/header.jpg?t=1653856065",
+    "coop": true
   },
   {
     "appId": 1973950,
@@ -112516,8 +112471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gunslinger Valley is a classical style fast paced arcade multiplayer shooter with western theme and modern weapons. It has multiple maps, many gamemodes and lots of weapons to choose from.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869430/header.jpg?t=1642763124"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869430/header.jpg?t=1642763124",
+    "coop": true
   },
   {
     "appId": 1674340,
@@ -115974,15 +115929,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277500/e08688fb5b76edd6bff72989209d85131173655e/header.jpg?t=1792155254"
-  },
-  {
-    "appId": 5225620,
-    "name": "Rebelote : Belote & Coinche – Friend Pass",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Friend Pass lets you invite up to 3 friends to join your online Belote and Coinche card games completely free. They can play multiplayer matches with you at no cost — no purchase required, invite-only.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225620/b2643fc1b822f3cd8f74c69697ebfa9bfda565fb/header.jpg?t=1790885539"
   },
   {
     "appId": 5237260,
@@ -134426,15 +134372,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5226570,
-    "name": "Skunked: Way of the Spray Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A side scrolling hack and slash adventure with fun skunk characters and combo action",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226570/5f9d2f06589f85d87f446b4f297cbd0bce66a2f5/header.jpg?t=1790993872",
-    "coop": false
-  },
-  {
     "appId": 4781240,
     "name": "ETCH Demo",
     "kind": "demo",
@@ -134855,6 +134792,69 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The demo of the hyper-movement action puzzle game where you speed through half of half the game - saving the souls of the damned, reviving them and executing them in specific ways decreed by the gods as fast as you can!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191690/7b49aad4c18a8a02772b77d0e23d45be27b8f766/header.jpg?t=1790770982",
+    "coop": false
+  },
+  {
+    "appId": 2691050,
+    "name": "Neongarten - Prologue",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A minimalist cyberpunk city builder inspired by Islanders and Luck Be a Landlord.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691050/header.jpg?t=1778505803",
+    "coop": false
+  },
+  {
+    "appId": 3210930,
+    "name": "Impersonal",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Impersonal is a game about lights, about relationships and how these relationships can affect people.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210930/header.jpg?t=1727255962",
+    "coop": false
+  },
+  {
+    "appId": 3176950,
+    "name": "じゅうにばんめにわるいゆめのさち",
+    "kind": "free",
+    "genre": "Action",
+    "description": "夢の中で羊をあつめる。落ち物パズル要素が申し訳程度に付属した、かわいい２Ｄアクションゲーム。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3176950/header.jpg?t=1745745808",
+    "coop": false
+  },
+  {
+    "appId": 3202810,
+    "name": "KAZEKAO",
+    "kind": "free",
+    "genre": "Action",
+    "description": "KAZEKAO is a fast-paced, challenging platformer that will put your precision and speed to the test. Are you ready to dash through the challenges and save Grandma Miauko's cakes?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3202810/header.jpg?t=1727120019",
+    "coop": false
+  },
+  {
+    "appId": 3179130,
+    "name": "PlayCOQ: The Coop Defender",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Prove your COQ's might in epic battles to save the coop from numerous foes! The Game is still in development!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3179130/header.jpg?t=1728223069",
+    "coop": false
+  },
+  {
+    "appId": 2731900,
+    "name": "Rise of the Eternal",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Rise of the Eternal is a 2D-side scroller developed in Unreal Engine 5. It has beat'em up aspects and boss battles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2731900/header.jpg?t=1728011932",
+    "coop": false
+  },
+  {
+    "appId": 3165060,
+    "name": "PLEASE SAY HI",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "a short but incredibly touching experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165060/header.jpg?t=1766311554",
     "coop": false
   }
 ];
