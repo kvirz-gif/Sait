@@ -37258,8 +37258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A free social deduction game with proximity voice chat, character customization, and hundreds of secret roles for 8-12 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867320/7b5ec4af01dc3cabf6d6027d37a703afad842e41/header.jpg?t=1796468570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867320/7b5ec4af01dc3cabf6d6027d37a703afad842e41/header.jpg?t=1796468570",
+    "coop": true
   },
   {
     "appId": 4001380,
@@ -59627,15 +59627,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198340/f0c74529023b39c88c174d90905cf906f1de3fd8/header.jpg?t=1790264689"
   },
   {
-    "appId": 5223850,
-    "name": "Fall Flux Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Control the gravity of the world. 33 stages across 5 chapters—each chapter brings new rules and a completely transformed world. And in the final room, the god who created this world is waiting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223850/3bab7d928ca8fd7a3147e43bf5474b0f6d08df02/header.jpg?t=1790264393"
-  },
-  {
     "appId": 2562380,
     "name": "ENFYNYTY",
     "kind": "free",
@@ -67149,15 +67140,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Stellar Broadcast. Guide humanity’s last colony ship through procedurally generated worlds, dangerous choices, alien encounters, and signal decoding puzzles. Play complete voyages with the standard start. Legacy Point upgrades unlock in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251870/455d9788eccb73c19905ab7b0bb87048ff7c8d08/header.jpg?t=1789987581"
-  },
-  {
-    "appId": 5225400,
-    "name": "Just Up: 2D Platformer Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Just Up: 2D Platformer is a vertical platformer where the goal is to reach the top. Jump and dash across platforms as you climb higher. Discover new places, explore changing environments, leave the atmosphere behind, and find out what awaits you at the top...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225400/22bc9b9d2326cb053ac39c7a4aecce6a5bb416e6/header.jpg?t=1793201486"
   },
   {
     "appId": 5232180,
@@ -86857,8 +86839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unite with friends or compete against them in our sci-fi themed Third Person Shooter! Enjoy 3 game modes - Free for All, Team Death Match, and Capture the Flag. Master various cutting-edge weapons. Host or join online lobbies for endless multiplayer fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863820/header.jpg?t=1696782184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863820/header.jpg?t=1696782184",
+    "coop": true
   },
   {
     "appId": 2473980,
@@ -89071,8 +89053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in the story of two brave space amazons who dare to challenge the irresponsible aristocratic system. Overcome all the obstacles that appear on your way - hordes of space scavengers, armies of General Admiral and get to the main villain - Evil Moneybag!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864190/header.jpg?t=1762512628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864190/header.jpg?t=1762512628",
+    "coop": false
   },
   {
     "appId": 2552900,
@@ -89710,8 +89692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MAGIC GUARDIAN is a non-classical tower-defense game challenging you to fight against the Evil forces to protect and save the Soaring Crystals. Why is it non-classical? Because it all happens in VR and YOU are the only defender!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863550/header.jpg?t=1692699516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863550/header.jpg?t=1692699516",
+    "coop": false
   },
   {
     "appId": 2371630,
@@ -107080,8 +107062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "舞斗会是一款像素风的格斗游戏，休闲有趣有梗。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864590/header.jpg?t=1658761993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864590/header.jpg?t=1658761993",
+    "coop": true
   },
   {
     "appId": 2076910,
@@ -110545,8 +110527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Assault Bots is a fast-paced multiplayer robot shooter game. Create your robot, let it drive, walk, or fly, and battle other players online in this intense shooter. Game features multiple maps and game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864080/header.jpg?t=1693715707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1864080/header.jpg?t=1693715707",
+    "coop": true
   },
   {
     "appId": 1915740,
@@ -112192,8 +112174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Competitive multiplayer match with vehicles and arcade elements that makes the gameplay unpredictable. Select and customize your operators and your weapons. Choose a strategy to win in a open map. Became a master of all game modes. Create your clan and level up until the BLACK ACE level!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868120/header.jpg?t=1643883205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868120/header.jpg?t=1643883205",
+    "coop": true
   },
   {
     "appId": 1879720,
@@ -112273,8 +112255,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are stuck in an unknown place, completely alone for eternity. Every decision you’ve made, will make, and could have made somehow rattling around your head. The only thing you can understand is a rock, with a gratified picture and some text that reads ‘Kilroy Was Here’!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868030/header.jpg?t=1679048473"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868030/header.jpg?t=1679048473",
+    "coop": false
   },
   {
     "appId": 1668150,
@@ -112381,8 +112363,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play drawing games online with your friends, for FREE!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1865130/header.jpg?t=1644651787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1865130/header.jpg?t=1644651787",
+    "coop": true
   },
   {
     "appId": 1860550,
@@ -112399,8 +112381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "On the stage where swords, machines and ponytails appear in modern society A school romantic comedy visual novel where you can enjoy exciting and exciting love patterns This is the first in the moonlight series. A cool and stoic girl in this work, You can enjoy Minato's love story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863520/header.jpg?t=1730820042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863520/header.jpg?t=1730820042",
+    "coop": false
   },
   {
     "appId": 1647440,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You are a robot tasked with inspecting a gigantic spaceship. Explore each room, repair systems and solve puzzles to discover the cause of mysterious anomalies.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182280/header.jpg?t=1727456531",
+    "coop": false
+  },
+  {
+    "appId": 5209060,
+    "name": "Arcane Architect Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209060/b5cf0d36de0ec694a2cc7a0c0d2ccd2eb0e176ca/header.jpg?t=1792192510",
+    "coop": false
+  },
+  {
+    "appId": 5191690,
+    "name": "The Undead Lawyer Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The demo of the hyper-movement action puzzle game where you speed through half of half the game - saving the souls of the damned, reviving them and executing them in specific ways decreed by the gods as fast as you can!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191690/7b49aad4c18a8a02772b77d0e23d45be27b8f766/header.jpg?t=1790770982",
     "coop": false
   }
 ];
