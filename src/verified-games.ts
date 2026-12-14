@@ -40022,7 +40022,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo for Windows and Mac. Build your own arena, fight your friends or face waves of zombies together. BrickOps combines multiplayer combat, map building and character customization, with Zombie Survival for solo players or squads of up to four.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309970/39154c9517e4d2b20d7ce9ac3db2021b1fd1bd7f/header.jpg?t=1795088915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309970/39154c9517e4d2b20d7ce9ac3db2021b1fd1bd7f/header.jpg?t=1797158457"
   },
   {
     "appId": 5258560,
@@ -40193,7 +40193,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Eternal Soul is a gothic Metroidvania where you steal the souls of your enemies. Explore the castle, find powerful items &amp; abilities, fight against demonic creatures, and learn the truth of your power.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289460/787c66fc9ea6237246aecf9466c7126de21f37e9/header.jpg?t=1791932513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289460/787c66fc9ea6237246aecf9466c7126de21f37e9/header.jpg?t=1797268141"
   },
   {
     "appId": 5353870,
@@ -40211,7 +40211,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A real-time strategy roguelite where your army fights on its own. Deploy heroes, mechs and support down the lanes, take the control points and break the enemy base. Between missions, enemy factions reinforce, counterattack and fight over territory. Campaign solo or co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1795234835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1796660279"
   },
   {
     "appId": 5327780,
@@ -40319,7 +40319,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Fight alongside your troops in a roguelike autobattler where your actions and preparation decide every battle. Build your city, equip and command a customizable army, counter diverse enemy factions, and combine talents, relics, and gear to create powerful strategies.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367780/656863fda06430ce794bc106421c48ae87e5beac/header.jpg?t=1795014842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367780/656863fda06430ce794bc106421c48ae87e5beac/header.jpg?t=1797179351"
   },
   {
     "appId": 4549850,
@@ -40553,7 +40553,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Lead three heroes with one shared deck in a dark fantasy tactical roguelite. Play each card as an action or a chess-inspired move. Read enemy attacks, break their formation and turn a desperate hand into a winning plan. Build your company. Brave the road.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327230/39e6efa0f2a5fdaaa0889ce6db60026c014465cf/header.jpg?t=1796463640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327230/39e6efa0f2a5fdaaa0889ce6db60026c014465cf/header.jpg?t=1797272562"
   },
   {
     "appId": 5311280,
@@ -58457,15 +58457,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274650/4bbbeb726fd8e6d5a4da73a6ec42e30318d77ccd/header.jpg?t=1791443452"
   },
   {
-    "appId": 5231920,
-    "name": "Speed Goes Up Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Race, earn, upgrade, repeat. Explore the first three tracks, turn faster laps into Bits, build a fleet of income generating Ghosts, and master drift powered boost. Upgrade your car in the Garage and customise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231920/3155947d0382f99042a577f79def5f8449b57437/header.jpg?t=1790618219"
-  },
-  {
     "appId": 5262890,
     "name": "Double Skunk Demo",
     "kind": "demo",
@@ -63353,15 +63344,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962900/0669840f19044c893088a90a7b51814eb7648c27/header.jpg?t=1793985700"
   },
   {
-    "appId": 5231580,
-    "name": "NEON WIRE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A hand-drawn wireframe breakout, running straight down a neon-lit road. This demo is one short 500m course, start to finish. Smash the blocks coming at you, dodge the ones you can't break, and make it to the goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231580/5f94a7b07565b2a7e5b2f18d611361f923e76236/header.jpg?t=1789911948"
-  },
-  {
     "appId": 5083980,
     "name": "Dead Link Demo",
     "kind": "demo",
@@ -63549,15 +63531,6 @@ export const verifiedGames: Game[] = [
     "description": "Uncover the mystery of West GroveWelcome to West Grove Academy, a prestigious school for students bonded with “spirit animals,” remnants of the Jinmenju tree that mirror each person’s personality. Toft, our protagonist, is the only student without any spirit animal.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264120/6c5276b2071f320ee78be63d35880a88108b9aab/header.jpg?t=1790307825"
-  },
-  {
-    "appId": 5231110,
-    "name": "Happy Project 12 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Happy Project 12. Become Hinata's father and play the first six months of her three-year road to the junior high entrance exams - up to the 2nd mock exam that decides her cram school class. Every week: make her study, or let her play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231110/fc8b29b4c8e1ed8dedc2f2fa115fc2c02398944a/header.jpg?t=1789827863"
   },
   {
     "appId": 4955030,
@@ -66987,15 +66960,6 @@ export const verifiedGames: Game[] = [
     "description": "Solve the murder as the High School club Smashville Detective Agency! Mystery is afoot in the normally quiet mountain town of Smashville. It is up to you to find the murderer and save the day!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797460/2ef2ae3b9ab713fe2f28ea53bc0d24e82164d7ed/header.jpg?t=1789930625"
-  },
-  {
-    "appId": 5231930,
-    "name": "Lightholm Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A tower defence where every enemy has a weakness, every tower overheats, and you fight too. Slow, burn or shock a body open, then drop a meteor on it. This demo holds the first five of the twelve boards, all four towers, all five spells and the whole 121-star skill tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231930/682d71298de20e9168552e50c18e3c914670ff59/header.jpg?t=1789607347"
   },
   {
     "appId": 5081530,
@@ -84607,8 +84571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take the form of a powerful werewolf and right the wrongs your people made to free the land from the vampire lord Balthazar’s deadly clutches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881040/header.jpg?t=1718724185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881040/header.jpg?t=1718724185",
+    "coop": true
   },
   {
     "appId": 2702660,
@@ -86470,8 +86434,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Form your team with up to 5 friends in Task Force Gaming's® Protocol: Children of War and enjoy the unique variation for military shooters based on real experience of US Army Soldiers who fought in Afghanistan.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878460/header.jpg?t=1697645349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878460/header.jpg?t=1697645349",
+    "coop": true
   },
   {
     "appId": 2597110,
@@ -101293,8 +101257,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A rhythm game where you swipe between two lanes to the beat. Form your own flow and unleash your greatest swiping performance.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879340/header.jpg?t=1776636954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879340/header.jpg?t=1776636954",
+    "coop": true
   },
   {
     "appId": 1922550,
@@ -109069,8 +109033,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The mysterious Yokai Monogatari has been opened, unleashing Yokai into the world! Help Miko seal them away and restore peace to the village. Build your deck and summon animals to defeat Yokai in this side-scrolling platformer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878620/header.jpg?t=1654780932"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878620/header.jpg?t=1654780932",
+    "coop": false
   },
   {
     "appId": 1992430,
@@ -109519,8 +109483,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "On one continent, a special group of individuals exists. Although their appearance is no different from mankind beings, but their bodies contain great power. They are entrusted with a divine destiny and can only be freed after passing a trial.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878810/header.jpg?t=1653060339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878810/header.jpg?t=1653060339",
+    "coop": false
   },
   {
     "appId": 1981300,
@@ -110086,8 +110050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A text-based incremental idle game with a ridiculous amount of unique content. Automate old stuff as you unlock new stuff to keep things interesting for hours and hours, no spam clicking necessary! Trimps is everything you love about your favorite games, distilled to their purest form.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877960/header.jpg?t=1651517965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877960/header.jpg?t=1651517965",
+    "coop": false
   },
   {
     "appId": 1944500,
@@ -110356,8 +110320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A Trippy Physics Based RPG. Make your way around a maze and try to figure out what is happening between different NPCs as they tell you things based on an Eastern Philisophy known as Ling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878450/header.jpg?t=1733638608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878450/header.jpg?t=1733638608",
+    "coop": false
   },
   {
     "appId": 1219540,
@@ -111661,8 +111625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gun Ugly is a surreal action packed First Person Shooter. Dash, slide and kick your way through scores of manic enemies in a colourful multiverse that provides you with an arsenal of ridiculous weaponry. In your hands a trombone is just as dangerous as a bucket of pupples.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879970/header.jpg?t=1695305532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879970/header.jpg?t=1695305532",
+    "coop": false
   },
   {
     "appId": 1116110,
@@ -111823,8 +111787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pirate Jam is a casual puzzle game where players assist an old sailor in organizing a messy home harbor. The goal is to strategically maneuver ships without causing any damage, with 20 unique levels to challenge different tactics and problem-solving skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878210/header.jpg?t=1711722394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1878210/header.jpg?t=1711722394",
+    "coop": false
   },
   {
     "appId": 1807460,
@@ -112093,8 +112057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Be permeated by the adrenaline-pumping gameplay worthy of the most famous shooters and survive the rise of madness! Experience the chaos and human perversion firsthand. This adventure will take you from the dark streets of DreamCity to the higher floors of the corporations that control it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879720/header.jpg?t=1726572865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1879720/header.jpg?t=1726572865",
+    "coop": false
   },
   {
     "appId": 1812580,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "As the last pixel restorer in the city, your job is to restore faded photographs that have been sealed away for a long time to their original glory.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110490/header.jpg?t=1789529816",
+    "coop": false
+  },
+  {
+    "appId": 5120020,
+    "name": "Beyond Opening Day Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A character-driven card management game about rebuilding a small shop in 30 turns. Choose cards, grow your money, reputation, and popularity, and aim for better outcomes together with a partner who reacts to your business decisions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120020/3ae759a47b30032de9d0a9a6970bd782e1523fe6/header.jpg?t=1790726675",
+    "coop": false
+  },
+  {
+    "appId": 5142720,
+    "name": "Sortalis Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142720/b4942dce84712ba28636b05f1848114811a4a3c9/header.jpg?t=1790726112",
+    "coop": false
+  },
+  {
+    "appId": 5228740,
+    "name": "Apoc Wilds Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A turn-based creature-collector in the ruins under a tear in the sky. Seal what you find, choose whether it evolves, and build a team of six. This demo covers roughly 2-3 hours in the opening Barrowlands - wishlist Apoc Wilds to continue the story beyond it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228740/d1af456d671d854d7aae678ca5708d2d66607658/header.jpg?t=1790726063",
+    "coop": false
+  },
+  {
+    "appId": 4606880,
+    "name": "Dominoir Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Dominoir is a strategic domino roguelike where every tile can trigger explosive combos. Build powerful upgrades, manipulate the board, and chain massive scores in a stylish noir casino. Think Balatro meets Dominoes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606880/bc3f141e2d9769f63f421e503aa1617004e94890/header.jpg?t=1790725726",
     "coop": false
   }
 ];
