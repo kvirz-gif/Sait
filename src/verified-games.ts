@@ -42587,7 +42587,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A co-op friendslop game with a heavy focus on customization via drawing. Scavenge liminal bunkers and obtain artefacts that may or may not aid you and your friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3604800/bc52d88b5ab1a47c772a7867db180e80b391a50c/header.jpg?t=1794919774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3604800/bc52d88b5ab1a47c772a7867db180e80b391a50c/header.jpg?t=1796924973"
   },
   {
     "appId": 3886520,
@@ -42821,7 +42821,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Adventure with Naya, an anthropomorphic fox, and Tawa, a tiny mouse, across dinosaur-filled islands. Explore, fight, sneak through narrow paths, and discover Tawa’s survival-focused Extra mode.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3799840/2b2522a5eb49f7ebc66bf40db30637eb8332c58a/header.jpg?t=1788159703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3799840/7d60f78b1935445b8e1f9bc752e842fec18715bc/header.jpg?t=1796713381"
   },
   {
     "appId": 3765230,
@@ -58601,15 +58601,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298870/66b5ef2a7c631c7780554bb599495459216bc625/header.jpg?t=1790935017"
   },
   {
-    "appId": 5235530,
-    "name": "T-Shirt Simulator - Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You’re down to your last savings and your final shot at success. Take that last spark of hope and turn it into a lucrative business! In T-Shirt Simulator, you’ll launch your store from scratch, set up production gear, print striking t-shirt designs, serve eager customers, and handle everything from single-item sales to special deal bulk...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235530/54b47cafeb2eb4f728131367ff2aeaa7b5992500/header.jpg?t=1790546826"
-  },
-  {
     "appId": 5215660,
     "name": "Kingsward TD Demo",
     "kind": "demo",
@@ -63794,15 +63785,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194860/8704ead9155442a94d03d94c5e38b80dced045a0/header.jpg?t=1789742615"
   },
   {
-    "appId": 5235700,
-    "name": "Wreck the Deck Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Take control of a powerful pirate cannon and turn everything on deck into flying debris! Shoot cannonballs, destroy objects, trigger devastating shockwaves, and collect cash to unlock powerful upgrades. The more you wreck, the stronger your cannon becomes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235700/6c8b58a19bbf6115ef436d660bd1a99e8579d1d7/header.jpg?t=1791396594"
-  },
-  {
     "appId": 5239290,
     "name": "Touchdown Demo",
     "kind": "demo",
@@ -67799,15 +67781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204980/b56cee7b39cf28653b7559d1f3c17ed5e8bc049d/header.jpg?t=1790788084"
   },
   {
-    "appId": 5234520,
-    "name": "Don't Panic, Defend! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Enemies keep coming. Your soldiers fight on their own. You decide who to buy, when to spend, and what the army is made of. Every copy of a unit costs more than the last. Losing only costs you the gold you're carrying. An incremental defense game that doesn't need fast hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234520/94ff3ed3814b9632f79010bca2c399b5b825c63a/header.jpg?t=1795940651"
-  },
-  {
     "appId": 5186220,
     "name": "The Killing Shift Demo",
     "kind": "demo",
@@ -69838,8 +69811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into The Prison, a modern reimagining of the classic late 90's game. Experience a vividly detailed prison world and strategic multiplayer gameplay. Customize your inmate, follow a gripping storyline, and discover new items and secrets. Will you escape or rule from within?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889920/header.jpg?t=1728305363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889920/header.jpg?t=1728305363",
+    "coop": true
   },
   {
     "appId": 2969710,
@@ -70081,8 +70054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Looking Inside Cells is a set of interactive Virtual Reality simulations for learning about cellular biology. Users can build cells by arranging their organelles, as well as transform them into specialized cells, such as red blood cells and e. coli bacteria.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889880/header.jpg?t=1721741698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889880/header.jpg?t=1721741698",
+    "coop": false
   },
   {
     "appId": 2776550,
@@ -106234,8 +106207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ULTRARUSH is a free-to-play, fast-paced arena shooter where you fight for tokens in the middle of arena. It highly relies on movement, reflexes and gamesense.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893350/header.jpg?t=1660233892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893350/header.jpg?t=1660233892",
+    "coop": true
   },
   {
     "appId": 1980420,
@@ -110428,8 +110401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Pick the best team, level up your units and battle other players in this relaxed auto-battler. Can you get 10 wins?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892970/header.jpg?t=1651419840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892970/header.jpg?t=1651419840",
+    "coop": true
   },
   {
     "appId": 1945060,
@@ -110842,8 +110815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cut to the chase with DOOM TOMB! A chase-based PvP game. Catch, evade and outplay your opponents in this 3D arena filled with obstacles! Chose from a selection of abilities and items that will suit your playstyle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893050/header.jpg?t=1673839203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893050/header.jpg?t=1673839203",
+    "coop": true
   },
   {
     "appId": 1443600,
@@ -111310,8 +111283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project XMAS is a retro style, horror, single - player game where you need to return to your home... The map is completely procedurallygenerated so every approach will be differend and specific.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/header.jpg?t=1740121909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/header.jpg?t=1740121909",
+    "coop": false
   },
   {
     "appId": 1903080,
@@ -111355,8 +111328,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Citywars TD is a cute multiplayer third person Survival Tower Defense. Build towers, gather resources, craft tools, upgrade weapons, level up buildings, expand your city with your friends and work under pressure before the next incoming wave of monsters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1890650/header.jpg?t=1790985859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1890650/header.jpg?t=1790985859",
+    "coop": true
   },
   {
     "appId": 1729420,
@@ -111553,8 +111526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defeat the ghosts who live in the castle! Make full use of the ninja weapons and skills to aim for the top floor where the ghost boss Yamatanoorochi is! Weapons such as shurikens, bombs and swords, and skills such as fire and freeze will surely help. Keep the peace of the village!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892410/header.jpg?t=1705048416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892410/header.jpg?t=1705048416",
+    "coop": false
   },
   {
     "appId": 1899700,
@@ -111643,8 +111616,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Хоррор от первого лица, рассказывающий историю отчаявшегося мужчины потерявшего свою жену при загадочных мистических обстоятельствах. Потратив долгие месяцы чтобы связаться с женой в потустороннем мире он отправляется на поиски книги мертвых.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889520/header.jpg?t=1645456541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889520/header.jpg?t=1645456541",
+    "coop": false
   },
   {
     "appId": 1881260,
@@ -111661,8 +111634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scuffy Game is a First-Person Multiplayer party game that let's you play various minigames to play with friends (or by yourself. Your choice).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893800/43148e92334cbed01ea1718cac76a6d4702c89dd/header.jpg?t=1762152199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893800/43148e92334cbed01ea1718cac76a6d4702c89dd/header.jpg?t=1762152199",
+    "coop": true
   },
   {
     "appId": 1536520,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "In PULSE DRIVE, you tap inputs to the beat to drive faster! It's an arcade Rhythm Racing game featuring a music-powered hover vehicle.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902850/db11586cebc9e62f3090724caefe40f36f685113/header.jpg?t=1792722651",
+    "coop": false
+  },
+  {
+    "appId": 3160360,
+    "name": "Cursed Loop",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Trapped in a nightmare, every death pulls you back into the same dark cycle. Test your spirit and courage as you escape the depths of a sinister mansion.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3160360/header.jpg?t=1753293884",
+    "coop": false
+  },
+  {
+    "appId": 3130160,
+    "name": "Ultra Sudoku",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sudoku puzzle game with 4 different variations including mixed boards",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3130160/header.jpg?t=1733528520",
+    "coop": false
+  },
+  {
+    "appId": 3152370,
+    "name": "Hide and Seek with Noah",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Where children's games take a captivating turn. A point and click adventure game where you play hide and seek with your friend Noah!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3152370/header.jpg?t=1725494119",
     "coop": false
   }
 ];
