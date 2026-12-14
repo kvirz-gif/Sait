@@ -4264,8 +4264,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore, adapt, and survive in Undawn, a free-to-play open-world survival RPG for mobile and PC developed by LightSpeed Studios and published by Level Infinite. Embark on an adventure with other survivors four years after a worldwide disaster where hordes of infected roam a shattered world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881700/header.jpg?t=1774904319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881700/header.jpg?t=1774904319",
+    "coop": true
   },
   {
     "appId": 3673150,
@@ -40778,7 +40778,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Experience the first hours of Nighthold in this demo. Build shelters, interact with survivors, explore the alien world, and fight the Rot and raiders to survive the night in this Sandbox RPG. Play solo or team up with friends in online co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173200/74fa8eb434cad17f1a5940e950a77f4a1006e4e2/header.jpg?t=1796135878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173200/74fa8eb434cad17f1a5940e950a77f4a1006e4e2/header.jpg?t=1796896067"
   },
   {
     "appId": 5238360,
@@ -62615,15 +62615,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271660/ae82ffab27555329d9ea10048bb22460ab4a3b49/header.jpg?t=1792420878"
   },
   {
-    "appId": 5232420,
-    "name": "フロアーⅩⅢの心象～S Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A person has died on the 13th floor of an apartment building. Ominous rumors about the complex begin to surface. As you investigate your deceased older brother, a connection to those rumors comes to light... Uncover the truth. A horror-mystery visual novel. This is a trial version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232420/7402c4964fab29edbee6e355af082dd618fd11e7/header.jpg?t=1790191646"
-  },
-  {
     "appId": 5241680,
     "name": "Zombie Car: Kaiju Killer Demo",
     "kind": "demo",
@@ -62919,15 +62910,6 @@ export const verifiedGames: Game[] = [
     "description": "Drellnathor is a roguelite dungeon crawler where you grow stronger between runs. Kill monsters, collect loot, and slay powerful bosses for permanent upgrades. Can you discover why you're trapped in a cycle of life and death?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153960/91d26ce1fa1f15f4dfa321831740ad4a20d49b96/header.jpg?t=1793385622"
-  },
-  {
-    "appId": 5232610,
-    "name": "Bouncemetry Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An incremental game made of seven physics simulations. Drop balls into a ring until it shatters, steal links on a gravity-free lattice, sweep a reactor with a beam. Upgrades change the physics itself, and automated simulations keep earning while you work on the next one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232610/5ac4a8b668aaf072b4dcda70b6fc710fc52fd0e7/header.jpg?t=1794238804"
   },
   {
     "appId": 4800120,
@@ -88558,8 +88540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight your friends as a cyberpunk robot ninja mercenary in DeltaBlade 2700 Re:Create, the remake of the original DeltaBlade 2700. It’s the same high energy, competitive local multiplayer brawler with fast paced sword combat and jetpacks you love, but with tons more features!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881430/header.jpg?t=1695404832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881430/header.jpg?t=1695404832",
+    "coop": true
   },
   {
     "appId": 2592000,
@@ -94237,8 +94219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cluck is an extremely fast-paced fps arena shooter. Spawn with only a pistol and find weapons, armor, health and powerups such as the Quack and Speed along the map. Jump pads and portals are also around the map, enabling you to get to your destination. And customize your own chicken!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1882750/header.jpg?t=1685983595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1882750/header.jpg?t=1685983595",
+    "coop": true
   },
   {
     "appId": 2187370,
@@ -106117,8 +106099,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "CycloHex is a twist on the classic board game Hex. Despite it's simple rules, there's a world of strategy in CycloHex and countless ways to out-think your opponent! Play against your friends locally or online, or take on the built-in AI!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1882950/header.jpg?t=1660603280"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1882950/header.jpg?t=1660603280",
+    "coop": true
   },
   {
     "appId": 2101990,
@@ -108565,8 +108547,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tap in the arrows on the screen as fast as possible to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883710/header.jpg?t=1655733110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883710/header.jpg?t=1655733110",
+    "coop": true
   },
   {
     "appId": 1768540,
@@ -109627,8 +109609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Weird Hat Fight is a party game where you use magical hats to fight your friends to the death.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883820/header.jpg?t=1652754730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883820/header.jpg?t=1652754730",
+    "coop": true
   },
   {
     "appId": 1979160,
@@ -111346,8 +111328,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Through lavish but perilous landscapes, assist a mammoth mother and her child escape from their extinction. Discover breathtaking views from 12,000 years ago. Beware of the increasingly hostile environment. Protect your offspring from the hunters tracking you and send them flying!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881350/header.jpg?t=1698691033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881350/header.jpg?t=1698691033",
+    "coop": false
   },
   {
     "appId": 1889660,
@@ -111454,8 +111436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Jean, a thief with the mystical power of morphing with the shadows. Creating yourself an improbable path in the dark and carefully dealing with guards in the light, you will try to steal back your deceased brother’s paintings. Do you have what it takes to avenge his legacy?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881340/header.jpg?t=1698691022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881340/header.jpg?t=1698691022",
+    "coop": false
   },
   {
     "appId": 1903270,
@@ -111499,8 +111481,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Race On Ice 2022 Pro is an ice racing game where you can drive 28 drivers of the year 2021-2022 of the category Pro and Lite . The goal is very simple, you take a driver and try to win the race.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883670/header.jpg?t=1660924145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883670/header.jpg?t=1660924145",
+    "coop": false
   },
   {
     "appId": 1693420,
@@ -111697,8 +111679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fun arcade and logic game, where you are greedy rabbit. In each level you have to collect all the vegetables and possibly stars. Then look for the open portal to the next level. Do this with the best result.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881260/header.jpg?t=1645217523"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881260/header.jpg?t=1645217523",
+    "coop": false
   },
   {
     "appId": 1893800,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Dominoir is a strategic domino roguelike where every tile can trigger explosive combos. Build powerful upgrades, manipulate the board, and chain massive scores in a stylish noir casino. Think Balatro meets Dominoes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606880/bc3f141e2d9769f63f421e503aa1617004e94890/header.jpg?t=1790725726",
+    "coop": false
+  },
+  {
+    "appId": 3185140,
+    "name": "Submerged Mystery: Takodachi",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Brave the Labyrinth and obtain lost powers to overcome great challenges in this Roguelike Dungeon-Crawler adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185140/header.jpg?t=1783741615",
+    "coop": false
+  },
+  {
+    "appId": 3171810,
+    "name": "花样人生模拟器",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Colorful Life Simulator &quot;is a life simulator that combines text and dynamic comics. In it, you can experience carefully arranged different lives by choosing different paths, from birth to old age, from construction sites to celebrities, and experience a complete and exciting random life!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3171810/header.jpg?t=1726135807",
     "coop": false
   }
 ];
