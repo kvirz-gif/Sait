@@ -33803,7 +33803,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet Little Friends on the PC with Crusaders Quest : Mini (CQ:Mini)! You can work and study During the game, Crusader Quest's warriors fought hard and saved the Hasla continent You're leaving. You can collect the original warriors and costumes just for this game, too. Let go of your boredom",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4038990/df7ea05ef26890eb5a2c04de1b92e79ed4c16c5c/header.jpg?t=1764729318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4038990/df7ea05ef26890eb5a2c04de1b92e79ed4c16c5c/header.jpg?t=1796784860"
   },
   {
     "appId": 3750430,
@@ -33983,7 +33983,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/c600d842ab8ae40dde6fbf349a2ce48d60095671/header.jpg?t=1796487038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/b3e5e1178dbddca5dfcd0d5a3224eb6b2b396165/header.jpg?t=1797090900"
   },
   {
     "appId": 5482730,
@@ -34055,7 +34055,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build your interstellar empire in Exo7! Colonize new worlds, extract Metal, Silicium, Tridioxid, and Antimatter, build mighty fleets, and explore hyperspace. Choose your faction, conquer raids and bounty hunts, and dominate Sector 7!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348940/892c1cf8eb06933e33dc9cee9082c7db280476ac/header.jpg?t=1794611255"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348940/892c1cf8eb06933e33dc9cee9082c7db280476ac/header.jpg?t=1796945454"
   },
   {
     "appId": 4927770,
@@ -34118,7 +34118,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lead a squad of 5-16 champions in a tactical Auto or Manual MMORPG. Build deep talent trees, gear up 200+ unique Champions across 11 races, optimize your strategic squad builds and dominate the global ranks!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977070/67b9fdbd86ef441e1f043472940cc92aab14cfe0/header_alt_assets_0.jpg?t=1795708434"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977070/7f38224272a905376ed32e4d14277382f833ea80/header.jpg?t=1795708434"
   },
   {
     "appId": 5011370,
@@ -34189,7 +34189,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Try the free demo of Hardpack Rally, an arcade rally game with twelve stages, two cars, and the Endless Road. Learn Vern’s old two-door and the all-wheel-drive Montara, chase stage times and your own ghost, or head into the Woods and just drive.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499620/44a1a6daf47311cbbeecf0b0ff59823c9a38434d/header.jpg?t=1796078049",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499620/bcc85140481dfa52645e5fa76a847a22bb41010e/header.jpg?t=1797149528",
     "coop": false
   },
   {
@@ -41623,8 +41623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced, third-person arena shooter which focuses on movement and skill-based comabt. Outmaneuver and out-gun enemies to win, with mechanics such as double jumping, evading, grapple hook and jetpacks. No paywalls, no microtransactions, just fun, and it's free!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850010/header.jpg?t=1757449219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850010/header.jpg?t=1757449219",
+    "coop": true
   },
   {
     "appId": 3926390,
@@ -56473,8 +56473,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Farmer Toon, a free multiplayer farm simulation game... unlike any other! From strategic breeding to dynamic markets and turn-based animal battles, every day is an adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848910/header.jpg?t=1759922376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848910/header.jpg?t=1759922376",
+    "coop": true
   },
   {
     "appId": 3173220,
@@ -57670,8 +57670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game will have to control a KITE and CUT other KITE LINES",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851200/69262373df880b8965df8f18759feab697b3c27c/header.jpg?t=1778478116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851200/69262373df880b8965df8f18759feab697b3c27c/header.jpg?t=1778478116",
+    "coop": true
   },
   {
     "appId": 3355150,
@@ -64001,15 +64001,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037520/ddedb2a5d0ed5a2bdc61f958f6e0c43888a43313/header.jpg?t=1794412010"
   },
   {
-    "appId": 5215940,
-    "name": "The Smiling Flesh Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Smiling Flesh is a tense, single-player survival horror where you play as a thief trapped in a decaying gothic mansion. Solve puzzles, explore forgotten halls, and outsmart a twisted entity that learns your movements. Find the treasure, or become the mansion's next victim.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215940/2680aff9b5c40490393b30d3d7008cc36ed22cf5/header.jpg?t=1792163950"
-  },
-  {
     "appId": 5260130,
     "name": "GearTopia Demo",
     "kind": "demo",
@@ -68049,15 +68040,6 @@ export const verifiedGames: Game[] = [
     "description": "Deadlight Maze is a tense horror maze game where players must survive deadly traps and escape relentless zombies using strategy, flashlight colors, and quick decision-making. Navigate dangerous mazes, freeze zombies with matching light colors, and survive the darkness before the maze consumes you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034040/74f8e42f1a9e00996e67701434a63cd1dbdec70f/header.jpg?t=1789364266"
-  },
-  {
-    "appId": 5216530,
-    "name": "Primal Heir: The Mortal Realm Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the opening of Primal Heir: The Mortal Realm, a story-driven 2D retro JRPG. Explore Muja Village and Gaman Forest, complete quests, build your party and battle monsters in classic turn-based combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216530/9054c72f31d1939856ccc5d7f6cc4682a97d7d7a/header.jpg?t=1790373224"
   },
   {
     "appId": 5053300,
@@ -94750,8 +94732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game takes you through many open worlds. Explore the worlds through stunning graphics and beautiful views. You have to explore what this game has to offer, this game will truly blow you away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850020/header.jpg?t=1791918781"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850020/header.jpg?t=1791918781",
+    "coop": false
   },
   {
     "appId": 2355990,
@@ -108880,8 +108862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BiblioMania is a multiplayer 2D platformer where you are a clerk in a cursed library. Work with (or triumph over) up to 3 friends while taking in and renting out books to many clients. But beware the events that happen at the library, they can change everything.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848120/header.jpg?t=1655759521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848120/header.jpg?t=1655759521",
+    "coop": true
   },
   {
     "appId": 1883710,
@@ -110779,8 +110761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free to play FPS game brought to you by Ryan Laley Games. Shoot your weapons and throw your grenades to take down your opposition. Welcome to Fireteam soldier!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850070/header.jpg?t=1680652880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850070/header.jpg?t=1680652880",
+    "coop": true
   },
   {
     "appId": 1444780,
@@ -112057,8 +112039,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "One day, the boy is suddenly caught up in an incident and is forced to face problems he has been avoiding, giving him an opportunity to think about himself. And the boy comes up with a solution on his own. What choice did the boy make?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1849510/header.jpg?t=1645188150"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1849510/header.jpg?t=1645188150",
+    "coop": false
   },
   {
     "appId": 1888010,
@@ -113020,8 +113002,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the continent in search of Mitriom, ancient energy crystals to power the various improvements of your caravan (Skills, Bonus, Cannon on the caravan etc). Dynamically manage your resources to adapt your skills according to the situation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847390/header.jpg?t=1729370303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847390/header.jpg?t=1729370303",
+    "coop": true
   },
   {
     "appId": 1855710,
@@ -113056,8 +113038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A lot of zombies are inducted in 「LEADING the DEAD」. You can try thrilling experience never before. Revenge the stupid people by destroying the barricade that is the only weak point in the wall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850400/header.jpg?t=1644216248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850400/header.jpg?t=1644216248",
+    "coop": false
   },
   {
     "appId": 1756090,
@@ -113245,8 +113227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You and your friend return to his home in the city, which after the nuclear war and the appearance of the &quot;Goro&quot; mutants will no longer be the same &quot;home&quot;. You will survive and fight with creatures that become more dangerous each new level. But you need to go through this to collect local riches!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847970/header.jpg?t=1743525237"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847970/header.jpg?t=1743525237",
+    "coop": false
   },
   {
     "appId": 1546930,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A multi ending narrative AVG.When nightmares and hallucinations alternate,you have to find the only truth among the many possible endings.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102390/3c8de63e13ac082a3d0e80e5f1025b2627b2fef6/header.jpg?t=1790812230",
+    "coop": false
+  },
+  {
+    "appId": 3208770,
+    "name": "Tiny Pixel Planets",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore the pixel cosmos, jumping from star system to star system. Land on fully procedural planets, and make them your home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208770/4335111db1508ab7eccd4fb2cd618ff251f1c5a2/header.jpg?t=1745598538",
+    "coop": false
+  },
+  {
+    "appId": 3200160,
+    "name": "Blood X Thirsty",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Serve drinks, enhance your brew, and fight off unruly customers in this fast-paced bartending sim!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200160/header.jpg?t=1728656405",
     "coop": false
   }
 ];
