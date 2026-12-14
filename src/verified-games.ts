@@ -35669,15 +35669,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367340/57d36718e05678e562bf0d531f02fba68c16d845/header.jpg?t=1791965765"
   },
   {
-    "appId": 5230480,
-    "name": "Dungeonbound Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230480/06a17ad2fc08e5f48b29c4ff4a5c77fdae5e4717/header.jpg?t=1792673868"
-  },
-  {
     "appId": 4846170,
     "name": "Help Me Get Up Demo",
     "kind": "demo",
@@ -39374,7 +39365,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A desktop idle bird‑watching game. Play passively or take manual control. Fill out your bird field guide and climb the ranks in the Big Year competition. Light‑hearted and low‑time‑commitment, it sits neatly on your desktop. Just click now and then for a nice casual break.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145380/8bc26d166771619c91753bf24ded3720a06232ff/header.jpg?t=1791713885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145380/8bc26d166771619c91753bf24ded3720a06232ff/header.jpg?t=1797219203"
   },
   {
     "appId": 5045340,
@@ -39410,7 +39401,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336560/b0232a4e4f5bb348c4e050063f7557835a9c5b0e/header.jpg?t=1792346587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336560/b0232a4e4f5bb348c4e050063f7557835a9c5b0e/header.jpg?t=1797172899"
   },
   {
     "appId": 5388010,
@@ -39491,7 +39482,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 2-player co-op puzzle-platformer. Chimp and Chip explore space and the jungle, pull levers and ropes together, unlock new abilities and face the Flea King. Neither of them can get through alone. Play locally or online with Steam Remote Play Together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333640/92193ca93a70308a099e3a66f88e6ca7a9faf56f/header.jpg?t=1796217110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333640/34a77570b0fe1076f9d2c32c69e74fd299559a69/header.jpg?t=1797190578"
   },
   {
     "appId": 5339520,
@@ -39680,7 +39671,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "(This is the Demo version)Can you shape the careers of future MMA Legends? Start with nothing. Build a dynasty. Navigate the politics, egos, and brutal economics of professional MMA. Management game where you sign fighters as clients, and your job is to maximize their success.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352340/d7f64bdc0c504c1f0bd50f8767043afe222aaf0e/header.jpg?t=1793193789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352340/d7f64bdc0c504c1f0bd50f8767043afe222aaf0e/header.jpg?t=1797170024"
   },
   {
     "appId": 5209750,
@@ -39788,7 +39779,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the first two shelters of Wands &amp; Whiskers, a cozy idle cat collector. Rescue 60 unique cats, wave the wand, decorate their favorite spots, and rehome settled cats to keep the rescue growing. Your demo progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312240/479a59237424a176bf9f0061c95560ec3d0a5cca/header.jpg?t=1795454019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312240/479a59237424a176bf9f0061c95560ec3d0a5cca/header.jpg?t=1796674636"
   },
   {
     "appId": 5353240,
@@ -39860,7 +39851,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Ashes of Animara is a top-down ship combat campaign. You are the last survivor of Animara. The Nihilus Order drained your world, and Lia, the atomic AI in your ship, is the only voice still with you. This is not a war. This is vengeance.This demo is the first strike.Create a pilot. Build one ship in the hangar and paint it your way.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349510/5526965354983356d489978b0b9527714902a8e9/header.jpg?t=1796053964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349510/cfc287a305cfa8b1387958cd000a143ffcbd5acb/header.jpg?t=1797111445"
   },
   {
     "appId": 5324980,
@@ -54432,15 +54423,6 @@ export const verifiedGames: Game[] = [
     "description": "Paw Pop Breakout is a fast-paced brick-breaking deckbuilding roguelike. Smash bricks and collect shards before time runs out. Your deck determines which bricks, power-ups, and obstacles appear. Build unique synergies, face random challenges, and break through the ever-increasing difficulty!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081870/87c243891ea5006b3696a371ef88c198df395455/header.jpg?t=1792427028"
-  },
-  {
-    "appId": 5230530,
-    "name": "Power Grid Tycoon",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Get a first look at Power Grid Tycoon, a 3D power-grid construction and management game. Explore its building tools and basic controls in this demo, and discover whether hands-on grid building is for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230530/19123e833ae1ce83778914e398c13d531d18da42/header.jpg?t=1795795378"
   },
   {
     "appId": 4980900,
@@ -73762,8 +73744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A chaotic stoneage arena brawler with destructible levels for up to 8 players. Customize your character and jump into action!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875100/header.jpg?t=1783162110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875100/header.jpg?t=1783162110",
+    "coop": true
   },
   {
     "appId": 2917030,
@@ -104938,8 +104920,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hardcore precision platformer, with creative mode, multiplayer versus, first competitive of the kind, with speedrun and international leaderboard. Jump and dash your way, between walls and obstacles, to reach the teleport portal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877190/header.jpg?t=1686916453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877190/header.jpg?t=1686916453",
+    "coop": true
   },
   {
     "appId": 1787450,
@@ -109465,8 +109447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Loopback is an arcade-style scrolling shooter game where you will battle through waves of enemies, fight unique bosses, and build new weapons as you complete the loop.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876540/header.jpg?t=1744122492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876540/header.jpg?t=1744122492",
+    "coop": true
   },
   {
     "appId": 1903640,
@@ -110671,8 +110653,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In a world of Losers, Cool Kids and Gods, where Losers wish they were Cool Kids, Cool Kids wish they were Gods and Gods rule over all, Cool Kid Cody embarks on his quest for Godhood! All he's gotta do is achieve the impossible: transform the biggest Loser in school into a Cool Kid.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877710/header.jpg?t=1732837777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877710/header.jpg?t=1732837777",
+    "coop": false
   },
   {
     "appId": 1917260,
@@ -111022,8 +111004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "This is a 2D Deck Building, Turn-Based, Card Strategy, Gangster Management experience. Use your cards to help in battle or in the open city. This game comes with 1 loopable city to take over in which the enemy becomes harder to defeat after every win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877830/header.jpg?t=1701805105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877830/header.jpg?t=1701805105",
+    "coop": false
   },
   {
     "appId": 1775640,
@@ -111040,8 +111022,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Platformer, where player controls white ball. The main feature of the ball is its jumping ability, the main enemy is water. The ball cannot fight water, so it makes the most of its jumping ability and tries to jump away from the water as far as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877160/header.jpg?t=1647591739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1877160/header.jpg?t=1647591739",
+    "coop": false
   },
   {
     "appId": 1852490,
@@ -111211,8 +111193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Aria is a narrative-driven adventure game following a young girl - Aria and her travelling companion, a “Dolki” (Half Dolphin, half Kiwi). A recent tragedy has left Aria adrift in her own imagination where corruption has begun to intrude upon the lands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875540/header.jpg?t=1678834167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875540/header.jpg?t=1678834167",
+    "coop": false
   },
   {
     "appId": 576430,
@@ -111535,8 +111517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It was only after I and my buddies escaped from the terrifying laboratory that I realized that there might be a bigger conspiracy behind it. The adventure is far from over, But don't forget, what's happening here is just the beginning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875610/header.jpg?t=1708677634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875610/header.jpg?t=1708677634",
+    "coop": false
   },
   {
     "appId": 1898050,
@@ -111733,8 +111715,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "百名英雄、怪物的策略塔防游戏！多角色养成随心搭配，多场景推图闯关，世界boss征战，玩家pvp对决，看谁智胜一筹！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875590/header.jpg?t=1645519496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875590/header.jpg?t=1645519496",
+    "coop": true
   },
   {
     "appId": 1889520,
@@ -112012,8 +111994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A Tale About flowers is a short visual novel in a cyberpunk city where you play as Canaan. As you investigate a murder you uncover some secrets you shouldn't have. What will be your fate ? Make choices to get one of the multiple endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875980/header.jpg?t=1667163628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875980/header.jpg?t=1667163628",
+    "coop": false
   },
   {
     "appId": 1721350,
@@ -132644,15 +132626,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5230040,
-    "name": "Coastal Cargo Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230040/0160ec829b16b4cdd2f7efb172bf3ccd40bc3aaa/header.jpg?t=1791437524",
-    "coop": false
-  },
-  {
     "appId": 3362870,
     "name": "SIMPWALK",
     "kind": "free",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Stellar Sips: A Bartender's Tale is a relaxing visual novel. As a bartender on a turbulent colony, mix drinks and cook meals to spark unique conversations with diverse guests from across the galaxy. Unlock different endings and quietly shape the world's fate.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232800/a7e1c9c7a6fb8ec113a2fb0a142442c1590af752/header.jpg?t=1790749534",
+    "coop": false
+  },
+  {
+    "appId": 2689970,
+    "name": "Tower Monster Rush",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "A tower defense game with brand new gameplay elements, innovatively combining the strategic tower defense with card battles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689970/header.jpg?t=1726762219",
+    "coop": false
+  },
+  {
+    "appId": 2799070,
+    "name": "Falos",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Falos: Learn to read 100+ words in 100+ languages while playing a game. A game where you match words to emojis across four different play styles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799070/header.jpg?t=1751629219",
+    "coop": false
+  },
+  {
+    "appId": 3110490,
+    "name": "Pixel Restorer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "As the last pixel restorer in the city, your job is to restore faded photographs that have been sealed away for a long time to their original glory.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110490/header.jpg?t=1789529816",
     "coop": false
   }
 ];
