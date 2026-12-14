@@ -36737,7 +36737,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Two detectives. Five eerie levels. One fight for survival. Explore dark locations with a friend in this free two-player co-op horror game. Collect hidden documents and items, survive dangerous creatures, and compete for the fastest Backrooms completion time on a global leaderboard.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1796376459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1797155346"
   },
   {
     "appId": 3938350,
@@ -40320,15 +40320,6 @@ export const verifiedGames: Game[] = [
     "description": "“Signal 17 Hertz” is a detective visual novel set in Moscow in the late 2000s. Roma arrives in Moscow and finds himself drawn into an investigation involving the city’s new drug — mysterious audio files that make people change and disappear. Only you can decide your role in this chain of events.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978570/78d866b512e4ed6158044b1ae5a220f4e0bcefd5/header.jpg?t=1791653405"
-  },
-  {
-    "appId": 5221870,
-    "name": "Cooking Carnage Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In a world where money is hard to come by, play as a cook of odd manners, and serve alien customers in your weird dinner. Prepare them nice and comforting meals… Or kill them, slice them and turn them into fresh meat to serve to your next order in line !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221870/fe2f6ee44a7d611e6d928380b979dfc1f6239bfa/header.jpg?t=1791543676"
   },
   {
     "appId": 3863690,
@@ -58952,15 +58943,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217700/328e7b5e29a76c16ef05711a195bc27d51494b99/header.jpg?t=1792346406"
   },
   {
-    "appId": 5221830,
-    "name": "The Tolerance Group Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Tolerance Group is calling all operators. You must take your first shift at site NOLA-04 Public House and watch for Tolerance Breaks that occur throughout the night. Accurately report anything that seems different and hope that you make it through the night.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221830/350830cf299c48c970173b8a4027e628371806b7/header.jpg?t=1790447367"
-  },
-  {
     "appId": 5264030,
     "name": "Project RedTeam: Contract Offensive Demo",
     "kind": "demo",
@@ -59526,15 +59508,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Wait, this is a game?&quot; A puzzle game played inside a file explorer. Rename files, change extensions, show hidden items and switch view modes to escape each folder your own way. 30 stages, and every fifth one is a .zip that demands all of it at once.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250640/60c74e67d527ff9290222f0f6730a641c4183942/header.jpg?t=1790314190"
-  },
-  {
-    "appId": 5222340,
-    "name": "Mysteries of Rodion Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A supernatural adventure with visual novel elements. Explore an antique shop filled with unusual characters, secrets, humor, and heartfelt stories.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222340/c7053f9e5ab282fa658dbc451be3ecd12d3f0ebb/header.jpg?t=1793407316"
   },
   {
     "appId": 4975080,
@@ -63423,15 +63396,6 @@ export const verifiedGames: Game[] = [
     "description": "Cozy Chessu is a narratively driven Chess-TCG hybrid. Play as Ryo, a former local who returns to his hometown to rekindle with the community through chess. Unlock new cards, discover new strategies, and make an effort to reconnect with the people of Enomura.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202400/a44d8afe5e71b48afd847426825d6c5526857028/header.jpg?t=1789931255"
-  },
-  {
-    "appId": 5222630,
-    "name": "Keepers of the Farkle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222630/d6afe8be88bab525a19658f6dd390b6f57878167/header.jpg?t=1794392597"
   },
   {
     "appId": 4833720,
@@ -78451,8 +78415,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Team game War chess: MMORPG + Catch pet + TCG + MOBA | | Fast paced, slow games, | | Easy to use, difficult to master. | | Loss mechanism, life mechanism | | Open world, free trade | | R &amp; D, production , free trad",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861670/header.jpg?t=1716564246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861670/header.jpg?t=1716564246",
+    "coop": true
   },
   {
     "appId": 2878100,
@@ -93508,8 +93472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Live as one of the young cyberspace character inside the world of N-Age and discover the secrets and story behind it. Build communities, fight other schools and prove your mettle. Fight the crippling darkness and evil that wants to throw the civilization into disarray once more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863390/header.jpg?t=1734321663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863390/header.jpg?t=1734321663",
+    "coop": true
   },
   {
     "appId": 2441610,
@@ -96919,8 +96883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Dire Destiny: Time Travel is a Roguelike tactic card game, which takes place in a steampunk world. You are summoned from another time and space to be the hero, who will fight against powerful mechanized army to save the human race.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861090/header.jpg?t=1716462241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1861090/header.jpg?t=1716462241",
+    "coop": false
   },
   {
     "appId": 2362840,
@@ -111202,8 +111166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the initial version, apart from chatting, you can also kill time by hunting demented michous. As for the weapons, you can not only choose basic sword but throwables. Before we bring about other functions, please just look upon this place as &quot;cat plaza on the cloud&quot; and have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863280/header.jpg?t=1785593239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1863280/header.jpg?t=1785593239",
+    "coop": true
   },
   {
     "appId": 1818960,
@@ -111832,8 +111796,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Don your xEMU Spacesuit, explore the Orontius Crater, and Lunar Module in an immersive first-person VR experience with out of this world accuracy and interaction. Follow real-life procedures, launch the Apollo-era Lunar Module, play Space Golf, and experience the moon like never before.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862180/header.jpg?t=1664407006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862180/header.jpg?t=1664407006",
+    "coop": false
   },
   {
     "appId": 1847060,
@@ -112102,8 +112066,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "HoverRace is a racing video game created by GrokkSoft in 1996.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862020/header.jpg?t=1778026594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862020/header.jpg?t=1778026594",
+    "coop": true
   },
   {
     "appId": 1807940,
@@ -112345,8 +112309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Infinite generation, jump, dodge, die, repeat. Are you the choosen one? Will you be in the Top 10 in the leaderboard? This game is insanely hard not everyone can be in the leaderboard because you need to TRYHARD. Good Luck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862210/header.jpg?t=1709407049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862210/header.jpg?t=1709407049",
+    "coop": false
   },
   {
     "appId": 1725990,
@@ -112498,8 +112462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vestige is a third-person Action Platformer student-made game in which you play as a small adventurer, eager to uncover forgotten secrets. Jump and dash through various challenges and experience an exciting and fast-paced combat against a variety of enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862960/header.jpg?t=1642894152"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862960/header.jpg?t=1642894152",
+    "coop": false
   },
   {
     "appId": 1858980,
@@ -112633,8 +112597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the frenzy of Air Hockey pushed to its extremes as the puck reaches lighting speeds.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862230/header.jpg?t=1642579532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862230/header.jpg?t=1642579532",
+    "coop": true
   },
   {
     "appId": 1531650,
@@ -112804,8 +112768,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's time to show the teacher who is the real boss of the classroom in this hilarious idle-clicker game! Click away to blast the teacher with your chosen weapon - watch as the teacher’s frustration grows and discover their funny reactions!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862840/header.jpg?t=1756736144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862840/header.jpg?t=1756736144",
+    "coop": false
   },
   {
     "appId": 1572920,
@@ -134856,5 +134820,41 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to the demo of Potion Making Practice - the digital version of the cult classic board game! Brew elixirs, earn movement tokens, and reach three Places of Power to reignite the Flame of Life.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962300/e6d725d6ef965d55a409e41ca9a345360d7e9ed6/header.jpg?t=1796054859",
     "coop": true
+  },
+  {
+    "appId": 3211700,
+    "name": "mirror insideout",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "You can not matching mirror. You will be turn insideout.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211700/header.jpg?t=1727919568",
+    "coop": false
+  },
+  {
+    "appId": 3220330,
+    "name": "Mangoo",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "None",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3220330/header.jpg?t=1788935923",
+    "coop": false
+  },
+  {
+    "appId": 3175930,
+    "name": "The Painting",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A short, emotional visual novel following a grieving man who relives memories of days long gone. An exploration of loss presented honestly and kinetically.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175930/header.jpg?t=1791494163",
+    "coop": false
+  },
+  {
+    "appId": 3182280,
+    "name": "Fault 24",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "You are a robot tasked with inspecting a gigantic spaceship. Explore each room, repair systems and solve puzzles to discover the cause of mysterious anomalies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182280/header.jpg?t=1727456531",
+    "coop": false
   }
 ];
