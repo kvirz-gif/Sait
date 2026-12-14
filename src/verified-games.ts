@@ -31061,15 +31061,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399960/ab33855383921c83cf5ceffcccb83d2f82114278/header.jpg?t=1794779269"
   },
   {
-    "appId": 5221600,
-    "name": "Apprentice Mage Gale Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Apprentice Mage Gale is an Autobattler RPG where your entire party depends on you. You are their ONLY damage dealer, so master 16 spells, build your mage through 100+ skill nodes, overcome monsters and bosses, and fight across eight lands on the road to the Demon Lord.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221600/b1072ca08ba51a73e65aa58a30d0cfe9248d5053/header.jpg?t=1796744805"
-  },
-  {
     "appId": 5412070,
     "name": "Tiny Trawler Demo",
     "kind": "demo",
@@ -35675,7 +35666,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cultivation incremental game where alchemy is the key to survival. Recruit minions, manage your alchemy room, seek elixirs to extend your lifespan, and reincarnate when your time runs out. Reincarnate again and again on your path to immortality.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319720/aabf4fd90b0059d5cca8ed4a522dece23270ef80/header.jpg?t=1793849088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319720/aabf4fd90b0059d5cca8ed4a522dece23270ef80/header.jpg?t=1796809431"
   },
   {
     "appId": 5367340,
@@ -35999,7 +35990,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Start broke. Work terrible jobs. Put that cash to work in real estate, businesses, and acquisitions until you hit your first million. That's where Chad Millionaire ends and Chad Billionaire begins. Your save carries over. The numbers are exaggerated. The financial logic underneath them isn't.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381410/674ecd16b5eda00792d114d3d39632e85857d4f0/header.jpg?t=1795371298"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381410/674ecd16b5eda00792d114d3d39632e85857d4f0/header.jpg?t=1796958375"
   },
   {
     "appId": 5363990,
@@ -36296,7 +36287,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A chaotic multiplayer deckbuilding PvP with GOBLINS. Grab items, throw them at your friends, and craft a goblin so broken your friends will hate you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354330/3d7557ae6e3c4ca236ebf3bad15e936e983ffba1/header.jpg?t=1796080806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354330/3d7557ae6e3c4ca236ebf3bad15e936e983ffba1/header.jpg?t=1797012610"
   },
   {
     "appId": 5141260,
@@ -59429,15 +59420,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211710/c54d42916a12f928b89aed426e340f20615acc33/header.jpg?t=1790339151"
   },
   {
-    "appId": 5221040,
-    "name": "SimRace Publisher Studio Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Try SimRace Publisher Studio for free: record your sim racing sessions, detect highlights, create videos, 9:16 Shorts and thumbnails, and test the YouTube publishing workflow. The demo uses limited quotas so you can try the workflow before choosing Lite or Pro.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221040/e382f0bfb71103929ab189f1caf8ac8eae2106f8/header.jpg?t=1791210038"
-  },
-  {
     "appId": 4958510,
     "name": "Jubaku Demo",
     "kind": "demo",
@@ -59607,15 +59589,6 @@ export const verifiedGames: Game[] = [
     "description": "This is an asymmetrical multiplayer horror game. Play a 3-minute game of hide-and-seek in an abandoned school at midnight. With only the beam of a flashlight to guide them through the darkness, the children must play KAKUREONI and bring the Ritual of Reincarnation to an end.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052020/e7678f8263a61ff10130393f8c8f7aec4ca8d7fa/header.jpg?t=1792260243"
-  },
-  {
-    "appId": 5220880,
-    "name": "Lucky Dog Rise Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Bring a lucky dog to your desktop! It stays in a screen corner, keeps you company while you work, and lets a little luck into your day. Take a break with a quick card game, win rewards, open blind boxes, collect outfits, and make your desktop a lucky nook for you and your pup!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220880/f4b0f629629ef0ffe8aa3f5da8af2b8d797877ae/header.jpg?t=1792787784"
   },
   {
     "appId": 5196530,
@@ -62370,15 +62343,6 @@ export const verifiedGames: Game[] = [
     "description": "Immerse yourself in the psychological horror of the Backrooms and urban legends, in VR. No jumpscares — just the fear of truly being there. Watch your sanity… you wouldn't want to actually become one of them.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253580/734428763f8e34450befc14dab6743166ea986ca/header.jpg?t=1790497207"
-  },
-  {
-    "appId": 5221190,
-    "name": "Mythic Battle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221190/930e6552fe35e9e4b4990ae22c8c3d3356836c00/header.jpg?t=1792192519"
   },
   {
     "appId": 5275010,
@@ -68258,15 +68222,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112170/14ce1c3db4a508503f82e0196ce06c1bd462a3a9/header.jpg?t=1789209378"
   },
   {
-    "appId": 5220980,
-    "name": "Pokremental Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Pokremental is an incremental game where you flip poker cards to earn money. Buy cards and upgrades to earn more money, or hire helpers to automate the process. Gamble at the casino or on the skill tree to progress faster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220980/8783f42f507241297346299dfcc59261d94e78e0/header.jpg?t=1789220045"
-  },
-  {
     "appId": 5092780,
     "name": "Heirs of the Moon Demo",
     "kind": "demo",
@@ -71028,15 +70983,6 @@ export const verifiedGames: Game[] = [
     "description": "You’ve taken a private tutoring job at the mansion of a wealthy pharmaceutical tycoon. But the seven heroines inside seem more interested in a different kind of lesson. Will you stay focused and finish your assignment, or uncover the secrets hidden within the mansion? The choice is yours.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009310/fd4715ce279747bd3ee3d844584fa0a8e80887c2/header.jpg?t=1789022030"
-  },
-  {
-    "appId": 5221120,
-    "name": "Survival Project：Island Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Survival Project: Island is a long-term island survival game. Explore over a dozen unique locations, gather, fish, hunt, craft, farm, and build. Manage weather, thirst, injuries, and supplies, build relationships, and use Traits and experience to make every new beginning stronger.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221120/71b16d7a1fd1e841edff05ec22b9147895be173d/header.jpg?t=1789001083"
   },
   {
     "appId": 5036170,
@@ -84526,8 +84472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pilot flying boats and swing from island to island using your grappling hook in epic 100-player battles in the sky.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860090/header.jpg?t=1708642230"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860090/header.jpg?t=1708642230",
+    "coop": true
   },
   {
     "appId": 2611580,
@@ -94030,8 +93976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Party Bots is an online party game for up to 100 players. Compete in various minigames to level up your bot!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859860/header.jpg?t=1741311128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859860/header.jpg?t=1741311128",
+    "coop": true
   },
   {
     "appId": 2399910,
@@ -105289,8 +105235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Solitarius is a 2D top-down wave shooter set in a sci-fi space environment. It is a free minigame that contains six different levels, eight different enemies and nine different weapons. Instead of surviving as long as possible you have to make it through each level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858860/header.jpg?t=1778226895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858860/header.jpg?t=1778226895",
+    "coop": false
   },
   {
     "appId": 2130230,
@@ -108907,8 +108853,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Short summary: Operation8 Project is a skill-based timing game,",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860150/header.jpg?t=1657433828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860150/header.jpg?t=1657433828",
+    "coop": true
   },
   {
     "appId": 1761260,
@@ -110581,8 +110527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Take control of a cat and invite your friends to participate in this amazing multiplayer match where you will have to be the fastest and smartest to unwind your ball of yarn first! Don't let the others outrun you because only one of you will have the chance to lift the Gold Cup 😺🏆",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858530/header.jpg?t=1694129008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858530/header.jpg?t=1694129008",
+    "coop": true
   },
   {
     "appId": 1957150,
@@ -111508,8 +111454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "With You is a cooperative two-player puzzle-playground. It's a tiny game that hopes to inspire couples to connect, communicate, and collaborate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860570/header.jpg?t=1720972101"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860570/header.jpg?t=1720972101",
+    "coop": true
   },
   {
     "appId": 1853650,
@@ -112111,8 +112057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enjoy a semi-AFK RNG-HELL RPG game that is ever expanding, find loot, own, get owned, all in the name of RNG. Climb leaderboards for overall XP, gather money, and become a part of a growing game and community!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860750/header.jpg?t=1655223065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860750/header.jpg?t=1655223065",
+    "coop": false
   },
   {
     "appId": 1838400,
@@ -112480,8 +112426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BLAST YOUR WAY through the UK's forgotten favourite space adventure: Space Quest 2099!Enjoy combat and movement based on the designs of the Quake 3 engine. Go alone or team up and shoot baddies in cooperative episodes with FULL MOTION VIDEO with SPECIAL EFFECTS!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860550/header.jpg?t=1716580259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1860550/header.jpg?t=1716580259",
+    "coop": true
   },
   {
     "appId": 1863520,
@@ -112561,8 +112507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A physics based, multiplayer melee shooter. Based on the classic game of sumo, your goal is to claim the ring in the middle. Use grenades, rockets and explosive melee weapons to push your opponents off the stage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858980/header.jpg?t=1673563684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1858980/header.jpg?t=1673563684",
+    "coop": true
   },
   {
     "appId": 1788840,
@@ -112831,8 +112777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Plant Sugarcane! Employ Pandas! Conquer the World! Sugarcane Empire is a story-based clicker game set in Chengdu, China and Kentucky, USA. Play as three generations of Chinese and American women. Experience how stories preserve us from death.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859030/header.jpg?t=1642099142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859030/header.jpg?t=1642099142",
+    "coop": false
   },
   {
     "appId": 1845420,
@@ -134856,5 +134802,59 @@ export const verifiedGames: Game[] = [
     "description": "A collection of very simple 1-3 input games.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3227280/header.jpg?t=1755026623",
     "coop": false
+  },
+  {
+    "appId": 5209600,
+    "name": "Chase Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209600/ddf0421f28e644ec8b6605bc4cf54420d1e7998d/header.jpg?t=1790785729",
+    "coop": false
+  },
+  {
+    "appId": 5191210,
+    "name": "Rallycross Legends Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191210/5f709b5f4f4afde0c0ffaa707d78312931c1f51f/header.jpg?t=1790784036",
+    "coop": false
+  },
+  {
+    "appId": 5284740,
+    "name": "夜の名前 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "全然違うわたしたち、同じ場所で、同じものに夢中になっていたあの頃━━『夜の名前』は、2000年のアーケード音楽ゲーム文化を「読む」テキストADVです。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284740/b34e2527a6f01bf83b4267b84612a5e4ae83daf7/header.jpg?t=1790783981",
+    "coop": false
+  },
+  {
+    "appId": 5316950,
+    "name": "You Must Peg Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316950/c4a8289ebf2ec2f6c2151d03427eb7516a8240b4/header.jpg?t=1792192592",
+    "coop": false
+  },
+  {
+    "appId": 5282940,
+    "name": "Packs To Riches Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282940/412eb28349c5907c6020383d06c3ca49748654e0/header.jpg?t=1790781428",
+    "coop": false
+  },
+  {
+    "appId": 4962300,
+    "name": "Potion-making: Path of the Alchemist Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Welcome to the demo of Potion Making Practice - the digital version of the cult classic board game! Brew elixirs, earn movement tokens, and reach three Places of Power to reignite the Flame of Life.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962300/e6d725d6ef965d55a409e41ca9a345360d7e9ed6/header.jpg?t=1796054859",
+    "coop": true
   }
 ];
