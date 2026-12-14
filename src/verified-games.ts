@@ -41624,7 +41624,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Island Market Simulator – In this strategy and economy simulation game set in an island town, build your trade empire by starting with a small market. Produce your goods through farming, livestock, and supply chain management, and expand your business with seasonal dynamics and festivals!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3880680/a081377427eaffe7f9baa0732e386685fe671f89/header.jpg?t=1770368107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3880680/a081377427eaffe7f9baa0732e386685fe671f89/header.jpg?t=1797163398"
   },
   {
     "appId": 3766210,
@@ -41687,7 +41687,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Argentine mile 1/4 career game. It contains rules based on category/time. Category drop, track invasion, overtaking, etc. If you like chopped or torn, this is your game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3827600/f6de7b6f080aba14e2bddd2fa796ed1dd19c2c30/header.jpg?t=1755720212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3827600/f6de7b6f080aba14e2bddd2fa796ed1dd19c2c30/header.jpg?t=1797013444"
   },
   {
     "appId": 3820630,
@@ -47923,8 +47923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Code ZIN: Esper Arena is a Free To Play anime-style third-person arena shooter. Test both your reflexes and strategy in adrenaline-inducing combat. Succeed and become immortalized or fail and be forgotten. This is your chance for glory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885380/bda26567670792e20ffd2588e602c2d59752e18d/header.jpg?t=1763977684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885380/bda26567670792e20ffd2588e602c2d59752e18d/header.jpg?t=1763977684",
+    "coop": true
   },
   {
     "appId": 3161430,
@@ -49059,15 +49059,6 @@ export const verifiedGames: Game[] = [
     "description": "Try Schema free. Step into Carbon, a barren planet that people are working to bring to life with little more than their hands, and play in worlds your friends build in Schema. All it takes is the code they give you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299620/c59740dabca3b497b3e02850948a08d3b4b9ea6b/header.jpg?t=1791323376"
-  },
-  {
-    "appId": 5233710,
-    "name": "Fruit Kombat Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of the viral brain-rot fruit novela turned chaotic 3D fighting game. Four fruit brawlers, a guided tutorial that teaches every move, offline duel and four-fruit deathmatch, plus online rooms for your friends. Farm aura and unleash weapon ultimates.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233710/374482aa708c733a8199f25eec46aba788e1af1d/header.jpg?t=1795288129"
   },
   {
     "appId": 4843860,
@@ -55645,8 +55636,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fell is a 2d Precision Platformer with a retro semi-1-bit aesthetic. Play through multiple unique areas, unlock new color palettes, and use fun movement abilities to conquer levels and make difficult jumps!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888570/header.jpg?t=1740606354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888570/header.jpg?t=1740606354",
+    "coop": false
   },
   {
     "appId": 1158880,
@@ -56545,8 +56536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hoi! Ensure your windmill runs consistently and your tulip fields are harvested. This clicker game will bring you closer to the iconic Dutch culture. Expect random events and make use of upgrades to increase your tulip wealth! Veel succes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883980/header.jpg?t=1742033217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883980/header.jpg?t=1742033217",
+    "coop": false
   },
   {
     "appId": 3462040,
@@ -58275,15 +58266,6 @@ export const verifiedGames: Game[] = [
     "description": "Jump into the chaos of Uyar Party! Compete in fast-paced minigames, outplay your rivals, and survive unpredictable arenas with up to 8 players online or against AI. The demo gives you a taste of the full party experience.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292430/22564868aa007d243fa7aa8270685c51bc61f546/header.jpg?t=1796154399"
-  },
-  {
-    "appId": 5234050,
-    "name": "The Last Byte: Serv-Bots Firewall Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Serv-Bot's Firewall free: hold the Grid against Greeb's cyber-threats for up to 29 cycles on Normal difficulty. The full game adds endless cycles, Easy/Hard/Insane, Legendary powers, 42 Steam achievements and leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234050/9a8188811889c3cf79a9eb8b9a2f6f924ec773cc/header.jpg?t=1791263591"
   },
   {
     "appId": 5228770,
@@ -67941,15 +67923,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854610/ed9ecfa26395f8bcc4ee0853d7ec7d6db9137741/header.jpg?t=1789240531"
-  },
-  {
-    "appId": 5233700,
-    "name": "Dadi Kingdom Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "One kingdom. Two rival powers. Your throne. In this action RPG, you hand down justice, manage your treasury and set out on adventures yourself, sword in hand. Choose between Church and Mages, conquer dungeons, court your queen and defend your throne.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233700/5c1d536fbc41f8a1de4fa378d3f58be5da5d590c/header.jpg?t=1796238500"
   },
   {
     "appId": 5199650,
@@ -102265,8 +102238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Evolve epic monsters and crush puny humans in this endless idle tower defense game! Unlock, upgrade, and evolve over 150 unique monsters and pets, ranging from cute and colorful flower creatures to epic fire breathing dragons, to assemble the ultimate team against the endless waves of enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887930/header.jpg?t=1702989209"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887930/header.jpg?t=1702989209",
+    "coop": false
   },
   {
     "appId": 2143620,
@@ -105154,8 +105127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Voice of Chernobyl is an EXTREME Survival Shooter with intense combat that can lead to total rage until you either stand victorious or achieve what you desire.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886120/15cdbf2463e1f4e6d4eb3f41cdd4216c6885dca3/header.jpg?t=1793899007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886120/15cdbf2463e1f4e6d4eb3f41cdd4216c6885dca3/header.jpg?t=1793899007",
+    "coop": true
   },
   {
     "appId": 2083250,
@@ -106585,8 +106558,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Surreal Experience is a job simulator blending elements of horror, dark humor, absurdity, and insane difficulty. What may seem like an easy gig holds more secrets and challenges than what initially meets the eye. Can you finish the job and escape with your life?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886010/header.jpg?t=1726497973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886010/header.jpg?t=1726497973",
+    "coop": false
   },
   {
     "appId": 2086120,
@@ -110554,8 +110527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "After months of waiting, Annie finally snags a ticket to the new art exhibit. However, things take a turn for the worst: she finds herself trapped in the museum's haunted basement. Help her navigate puzzles, traps, and more as she tries to escape - and find out the truth of what's really going on.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887330/header.jpg?t=1774108486"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887330/header.jpg?t=1774108486",
+    "coop": false
   },
   {
     "appId": 1945000,
@@ -111076,8 +111049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Agent Sigma, an operative assigned to a GOC assessment team. In a mission to exterminate an uncontained SCP-363 instance located in an abandoned mining tunnel - the situation suddenly goes critical. With communication broken and fellow agents now assumed KIA/MIA..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1884750/header.jpg?t=1678981395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1884750/header.jpg?t=1678981395",
+    "coop": false
   },
   {
     "appId": 1896660,
@@ -111715,8 +111688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Waking up in the darkness, unable to see the sunrise, he remembered the little master carefully carried him home. The base has already fallen into ruin and there are no signs of any living people here. Where did the little master go? Is there any hope left under the doomsday?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888010/header.jpg?t=1791805314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888010/header.jpg?t=1791805314",
+    "coop": false
   },
   {
     "appId": 1896710,
@@ -111877,8 +111850,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "FEEBLE is an interactive simulation game. Meet FEEBLE, the only surviving character in the village devastated by the epidemic, and save FEEBLE from the Grim Reaper. Look around the village, use various puzzles to protect from the Grim Reaper and save the FEEBLE.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886870/header.jpg?t=1644308055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1886870/header.jpg?t=1644308055",
+    "coop": false
   },
   {
     "appId": 1845790,
@@ -131132,15 +131105,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5233880,
-    "name": "餘燼之軍 EmbersOfWar Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233880/317a59feddb149951bbbb27849c1a64a9eef2f48/header.jpg?t=1791962072",
-    "coop": false
-  },
-  {
     "appId": 5342660,
     "name": "Mazehold Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Colorful Life Simulator &quot;is a life simulator that combines text and dynamic comics. In it, you can experience carefully arranged different lives by choosing different paths, from birth to old age, from construction sites to celebrities, and experience a complete and exciting random life!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3171810/header.jpg?t=1726135807",
+    "coop": false
+  },
+  {
+    "appId": 5250750,
+    "name": "SUPER-TYPE Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250750/faa1b7533ebf540fde148476799cf34ebff09cbf/header.jpg?t=1790700494",
+    "coop": false
+  },
+  {
+    "appId": 5238740,
+    "name": "Noble Fates Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238740/9f8ce562f54c87f169f25d9cf80ebcf0b3bd91c6/header.jpg?t=1794421843",
+    "coop": false
+  },
+  {
+    "appId": 5153430,
+    "name": "AFTERMATH: Bunker Trader Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153430/9e4a43df7a99ebe0d33dba84832f94d868a6af3b/header.jpg?t=1794658492",
+    "coop": false
+  },
+  {
+    "appId": 4902850,
+    "name": "Pulse Drive Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "In PULSE DRIVE, you tap inputs to the beat to drive faster! It's an arcade Rhythm Racing game featuring a music-powered hover vehicle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902850/db11586cebc9e62f3090724caefe40f36f685113/header.jpg?t=1792722651",
     "coop": false
   }
 ];
