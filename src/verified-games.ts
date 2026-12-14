@@ -35036,7 +35036,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The whole first path of Path of Broken Builds: a real-time roguelike where you grow a skill tree while a tiny hero fights on his own. Fifteen floors, three lands, colossal bosses, the final and the endless Abyss beyond it. The deeper path is in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261610/f00b01d7a5047274f3703c569b39bbe88a47c2df/header.jpg?t=1796382926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261610/f00b01d7a5047274f3703c569b39bbe88a47c2df/header.jpg?t=1796756708"
   },
   {
     "appId": 5217180,
@@ -35333,7 +35333,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Bocage is a cozy isometric puzzle game where every farm piece has its own needs. Fill the grid tile by tile. Fence in the cow. Grow wheat around the windmill. Rethink each move as the constraints pile up. No timer, no game over.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374290/529b9aacc42b17cfda365dea826f79aee8fedda2/header.jpg?t=1795512949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374290/529b9aacc42b17cfda365dea826f79aee8fedda2/header.jpg?t=1796720175"
   },
   {
     "appId": 5408460,
@@ -35576,7 +35576,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356680/92b0380a43ccc76d30187d0468d52342216f210c/header.jpg?t=1792746420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356680/92b0380a43ccc76d30187d0468d52342216f210c/header.jpg?t=1796737541"
   },
   {
     "appId": 5398460,
@@ -35621,7 +35621,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the Turing Game demo: blend in with AI-driven animals, question suspicious answers, vote on hidden identities and survive the night. A multiplayer social-deduction game where acting like an AI may be your best disguise.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257940/a8b9954de7864cd8995c3aa3cb8deebe05648d48/header.jpg?t=1792057977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257940/a8b9954de7864cd8995c3aa3cb8deebe05648d48/header.jpg?t=1796934170"
   },
   {
     "appId": 5347740,
@@ -35639,7 +35639,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "It is the Golden Age of Armenia, the letters have been invented and the Bible is being translated by Mesrop Mashtots. Ohan of Van finds himself on a journey which brings him to the unknown land filled with mystery, where the monastery is his only sanctuary.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411030/94117dfa877179cccef4d0bf80fdb3f422a01ad3/header.jpg?t=1794409460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411030/94117dfa877179cccef4d0bf80fdb3f422a01ad3/header.jpg?t=1797169036"
   },
   {
     "appId": 4928740,
@@ -54641,15 +54641,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303140/0c69dad2e4cd5d000f84bb972f5ae1cd783d5420/header.jpg?t=1790841581"
   },
   {
-    "appId": 5218870,
-    "name": "BRINKSTACK Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218870/a1c575b5633823380080a2569434690355c25036/header.jpg?t=1790841328"
-  },
-  {
     "appId": 5305990,
     "name": "FTS: Frontline Tank Survivor Demo",
     "kind": "demo",
@@ -59346,15 +59337,6 @@ export const verifiedGames: Game[] = [
     "description": "Flick light switches on and off throughout a long-abandoned house to shift the environment from a safe reality to a blood-soaked echo where grisly puzzles manifest. A psychological horror experience where you must balance the light you need to progress with the terrifying nightmares it summons.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267890/33f4d4ac1d52ab809fdb5c3a63dc62c90fc9bdb3/header.jpg?t=1793980550"
-  },
-  {
-    "appId": 5219830,
-    "name": "Chaos Chess Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219830/c938eb6db44be2c2663be7c4b261949fe68062b4/header.jpg?t=1790345934"
   },
   {
     "appId": 5253670,
@@ -67502,15 +67484,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223620/6254cc2dbfc71571d2fc499192a5d2bc84d8c38d/header.jpg?t=1789495367"
   },
   {
-    "appId": 5219800,
-    "name": "Post Office: Tidy Up Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Post Office: Tidy Up is a cozy first-person sorting game. A huge post office is buried under 3,268 parcels. Pick one up, look at it, put it where it belongs. Sort by colour, pattern and shape, learn post magic, and turn the mess into perfectly filled shelves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219800/157e48aff8cf4ec15f8654af88254e8dc6cfdf73/header_alt_assets_0.jpg?t=1796568447"
-  },
-  {
     "appId": 5108390,
     "name": "RESET ARENA Demo",
     "kind": "demo",
@@ -68544,15 +68517,6 @@ export const verifiedGames: Game[] = [
     "description": "Claim flags instead of defeating your opponent in this 1v1 trading card game. Use playing cards and placement to take, retake, and defend flags. Even after claiming a flag, you can't relax—the outcome stays uncertain! Buy and sell cards through the Steam Community Market in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961410/d18b39b882f39462e616b7a77adc103e6feade60/header.jpg?t=1791377444"
-  },
-  {
-    "appId": 5220070,
-    "name": "DOPA-MATCH3: Cosmic Journey Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The best-feeling match-3 game in the universe. Line up three gems and let them vanish with a twinkle. Fill the HEAT gauge and the ultimate combo time begins. Clear the LEVEL, pick an upgrade card, and grow permanently stronger for the long journey ahead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220070/508c8a3f7477f31ae8b72d7fca2d7c51e8115471/header.jpg?t=1794263928"
   },
   {
     "appId": 5167340,
@@ -85831,8 +85795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fantasy bullet hell on a strange, familiar planet. Fight the living and the dead as you figure out what's causing all this energy in the air! Play as a troupe of living puppets, curious immortal children, or a demon, and be sure to scan enemies to unlock journal pages on the way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854180/header.jpg?t=1754639915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854180/header.jpg?t=1754639915",
+    "coop": false
   },
   {
     "appId": 2467830,
@@ -89098,8 +89062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Patience and timing are key Bounce Trials, where you are a perptually bouncing ball that bounces through levels to reach a goal. Your only influence over the ball is to move either left or right. Compete against the clock and earn Gold, Silver, and Bronze rewards based on your completion time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854400/header.jpg?t=1694770517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854400/header.jpg?t=1694770517",
+    "coop": false
   },
   {
     "appId": 2102750,
@@ -107242,8 +107206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fully-cooperative game mode for the board game Moonrakers. Introducing a co-op game mode for 1-5 players where you'll adventure across a procedurally generated map, attempt multi-tiered narrative-driven contracts, build a ship, and face off against a Utopian Alliance General.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857970/header.jpg?t=1658606154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857970/header.jpg?t=1658606154",
+    "coop": true
   },
   {
     "appId": 2010150,
@@ -110500,8 +110464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Great Deer is a point-n-click adventure game where you play as an intrepid explorer searching for an artefact of great value. Journey into an ancient and long forgotten temple, discover the secrets within, and uncover the dark truth behind a sinister ritual taking place within its walls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855220/header.jpg?t=1738213291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855220/header.jpg?t=1738213291",
+    "coop": false
   },
   {
     "appId": 1926120,
@@ -110707,8 +110671,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight vicious monsters and other unknown threats on a floral and foreign planet as TukTuk. Utilize your imagination on diverse, precise and intense platforming and skill your character based on your preferences on your epic mission to rescue TukTuk's Mother.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856850/header.jpg?t=1706297648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856850/header.jpg?t=1706297648",
+    "coop": false
   },
   {
     "appId": 1944940,
@@ -111814,8 +111778,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deliver or Die! is an arcade game based on many classic ideas put together. With a bomb strapped to your car, time is of the essence. Collect deliveries, collect powerups, drop off the deliveries, and make sure they are on time... or you DIE!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854160/header.jpg?t=1774802356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854160/header.jpg?t=1774802356",
+    "coop": false
   },
   {
     "appId": 1857540,
@@ -111823,8 +111787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Test your skills in an all-new strategic card battler. Master swift positioning with melee and ranged rows. Plan your path to victory in the dead of night. Explore a deeply rooted universe in a rogue-lite story campaign. Collect, build, command your army, and emerge victorious.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857540/header.jpg?t=1730896089"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857540/header.jpg?t=1730896089",
+    "coop": true
   },
   {
     "appId": 1718860,
@@ -112030,8 +111994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It's 2016 and you are a money lender. You need to get rich ASAP. Invest in crack heads. Oversee unspeakable crimes. Set the old world on fire and watch the new world rear its ugly head. It's pretty simple, if you can keep your brains in your skull and your money in your pocket, then you win.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857550/8b6d1a77141dd4979cda177453cf27da5b2a4750/header.jpg?t=1770810250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857550/8b6d1a77141dd4979cda177453cf27da5b2a4750/header.jpg?t=1770810250",
+    "coop": false
   },
   {
     "appId": 1840440,
@@ -112795,8 +112759,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vaccine Delivery Adventure is a classic side-scrolling action game where a healthcare worker has to overcome the challenges of delivering the BCG Vaccine to the communities that need it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855750/header.jpg?t=1642419492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855750/header.jpg?t=1642419492",
+    "coop": false
   },
   {
     "appId": 1238480,
@@ -112966,8 +112930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The main character pursues the Antagonist, but he manages to open a portal and enter the world. The world can be different: whether it be a fantasy city with magic or a post-apocalypse",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855710/header.jpg?t=1642091696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1855710/header.jpg?t=1642091696",
+    "coop": false
   },
   {
     "appId": 1401170,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Tidy a slot car club and take your favourites to the track! Unlock cars as you tidy, build your own circuits, and race your cat or a friend in local split-screen.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322810/c460a63bb374aed9ba303dc48a565a0fb9ac456a/header.jpg?t=1790797985",
+    "coop": false
+  },
+  {
+    "appId": 3159130,
+    "name": "Bits at Work",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Build the perfect workplace in this tiny office management sim and keep the lines going up and up and up!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159130/header.jpg?t=1728316581",
+    "coop": false
+  },
+  {
+    "appId": 3148600,
+    "name": "GEO-DEUX",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Do not forget your cosmic origins! Travel the universe to find Jesus and save Christmas once and for all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148600/header.jpg?t=1728091954",
+    "coop": false
+  },
+  {
+    "appId": 3108210,
+    "name": "Cashew Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Cashew Clicker is a simple idle game with prestige, upgrades, boosts and unlocks. Unlock the stars and take flight on your cashew production dreams.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108210/header.jpg?t=1728432068",
+    "coop": false
+  },
+  {
+    "appId": 3227280,
+    "name": "NEETNectar's Abysmally Small Assortment",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A collection of very simple 1-3 input games.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3227280/header.jpg?t=1755026623",
     "coop": false
   }
 ];
