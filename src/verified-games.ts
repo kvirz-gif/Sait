@@ -34352,7 +34352,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A 1–6 player online co-op tactical RPG where everyone plans their actions simultaneously, coordinates by seeing teammates’ planned moves, and then acts together. Clear four stages and experience Tactful Tactics’ unique co-op gameplay by combining different weapons and skills.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206590/3292ae3c26bc4b8bfbc788d06a7a6e2f34e391b9/header.jpg?t=1792112482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206590/3292ae3c26bc4b8bfbc788d06a7a6e2f34e391b9/header.jpg?t=1796701562"
   },
   {
     "appId": 5298000,
@@ -34379,7 +34379,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Run a gunsmith's workshop in a survivor camp hidden in the Taihang Mountains. Open supply crates, assemble and enhance weapons, fulfill commissions, and search the ruins for resources. A good gun can earn your keep or help bring you home.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284610/1d988bf06149cf576a672d9e02920ce51caf1c9f/header.jpg?t=1792334692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284610/1d988bf06149cf576a672d9e02920ce51caf1c9f/header.jpg?t=1796698083"
   },
   {
     "appId": 5383390,
@@ -34415,7 +34415,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play five complete games of WordMaxed. Choose quick 5x5 or classic 10x10 boards, play solo, challenge the AI, pass and play, or battle friends online, with full scoring, tutorials, settings, and English, Spanish, and German support.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268230/dc4d916aecf5724590cf78c9efd8a9438dc73a44/header.jpg?t=1792102295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268230/dc4d916aecf5724590cf78c9efd8a9438dc73a44/header.jpg?t=1796958387"
   },
   {
     "appId": 3648930,
@@ -34442,7 +34442,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DEVILS is an arcade-logic game with rpg elements created in the retro atmosphere of Commodore 64 computers. It was created using 16 colors known from C64.  The game is available in two language versions: English, Polish and Chinese.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322030/d19fc4d446eeaa87e88a36cc71c5ef1b85eed3a9/header.jpg?t=1796317522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322030/6ca4083fadce5fb9a61b89aea73b2329dbc6c45b/header.jpg?t=1796659008"
   },
   {
     "appId": 4900690,
@@ -34460,7 +34460,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choose your unique spirit and descend into an endless procedural dungeon solo or with friends. Loot items, explore, and battle through hordes of enemies before they evolve and destroy you. Try the demo!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/d2e743da3ec1522fd187d0950c8604dd8f348c12/header.jpg?t=1796510627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/95c2ebaf989489624854205a1586d13a9924d62f/header.jpg?t=1797203625"
   },
   {
     "appId": 5358600,
@@ -34505,7 +34505,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Experience found-footage horror through the eyes of a missing cinema employee. Navigate a looping cinema, find anomalies, uncover the truth, and break the loop. Make sure every room is checked... thoroughly, or risk becoming another missing employee.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402010/bcb6054b51c14632f88cd2c8a334eb5b42cbe23d/header.jpg?t=1793388682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402010/bcb6054b51c14632f88cd2c8a334eb5b42cbe23d/header.jpg?t=1796638079"
   },
   {
     "appId": 5406080,
@@ -49160,15 +49160,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342500/7bf57d4a106b020970eb4459429cd63b009397f7/header.jpg?t=1791500795"
   },
   {
-    "appId": 5217280,
-    "name": "Fire Up Together Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217280/f62dd7c75987b534b52f1095e0a56e36427a81a0/header.jpg?t=1791318488"
-  },
-  {
     "appId": 5365590,
     "name": "A Game About Clicking A Rock Demo",
     "kind": "demo",
@@ -58745,15 +58736,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215660/e19dd8be031d1f033743aa1ba199d07586d07e76/header.jpg?t=1790647817"
   },
   {
-    "appId": 5217750,
-    "name": "Performance Review: Survivor Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Performance Review: Survivor is a satirical bullet heaven roguelite. Your weapons are office supplies, the horde is your coworkers, and your manager is an AI that's quietly evaluating whether you're still needed. Survive 30 years and maybe you retire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217750/ff12aad61dcf939fbadd106e40881ba1c409008b/header.jpg?t=1790544325"
-  },
-  {
     "appId": 5178030,
     "name": "Tower of the Immortals Demo",
     "kind": "demo",
@@ -58797,15 +58779,6 @@ export const verifiedGames: Game[] = [
     "description": "A cozy incremental on a retro desktop. Restore forgotten websites one block at a time, then connect them: where you place each page changes its income, traffic and repair speed. Upgrade, automate, and finish with a proper ending. No forced resets.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233980/09eb0407c623594e767fe0cbacc79fe3ac1a02f4/header.jpg?t=1790533706"
-  },
-  {
-    "appId": 5217630,
-    "name": "No Scope CEO Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build your first FPS esports team in this free demo. Recruit your roster, prepare your tactics and follow three Open Circuit matches. The demo ends after the tournament; league seasons and the rest of your club’s career continue in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217630/603cb03afd4144cf52cebdab03d79a62858b6661/header.jpg?t=1793686751"
   },
   {
     "appId": 5244950,
@@ -67833,15 +67806,6 @@ export const verifiedGames: Game[] = [
     "description": "Ro Sham Brawl is a rock, paper, scissors fighting game where you brawl your friends in chaotic rounds of fast-paced, physics-based competition. Launch powerful attacks with crazy abilities, while destroying arenas and friendships with every shot.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682680/d8c6ea731bab52d7734af8cbda743827f04d2e1c/header.jpg?t=1789408932"
-  },
-  {
-    "appId": 5217310,
-    "name": "Deadzone Cleanup Crew Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In this incremental game, scavenge scrap, upgrade your base, hire survivors, and clear zombie-infested zones in Deadzone Cleanup Crew, a click-to-clear game with escalating waves, bosses, and big satisfying numbers!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217310/aa95ad9bd54cadca5767c6d82834aa8cac9c8898/header.jpg?t=1794708904"
   },
   {
     "appId": 5240660,
@@ -110131,8 +110095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Game Dev Arcade is a collection of indie arcade games developed by Bulwark Creative. The source code will be available so you can see how they were developed! Play the games yourself, and then check out all the nitty gritty details that go in to making simple video games.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852870/header.jpg?t=1690507198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852870/header.jpg?t=1690507198",
+    "coop": false
   },
   {
     "appId": 1152690,
@@ -110981,15 +110945,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348970/fb46531811e53a468c45f04cc1936e32f2e69c79/header.jpg?t=1792192615"
   },
   {
-    "appId": 5217600,
-    "name": "Tie Down - Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Tie Down is a first-person, open-world multiplayer driving game. Take on procedurally generated, physics-based deliveries, buy, customize and sell vehicles, earn Greystone’s trust to unlock bigger contracts, build your business, make your fortune, and drive hard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217600/a70ee5fcbfc7febb9ced464a9101d6bb613f105c/header.jpg?t=1794271732"
-  },
-  {
     "appId": 5269690,
     "name": "Will It Launch? Demo",
     "kind": "demo",
@@ -111310,8 +111265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The Vortex, a metaverse connected social environment where all are welcome. The facilitation system ensures all people have an equal opportunity to speak.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852490/header.jpg?t=1651223098"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852490/header.jpg?t=1651223098",
+    "coop": true
   },
   {
     "appId": 1920820,
@@ -111598,8 +111553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Adventure is better together! Using the buddy system, take control of two young adventurers as they journey deep into a mysterious forest full of fear and wonder, retracing the steps of teacher and KIN Willows founder, Hazel Willow, who disappeared over a century ago.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853650/header.jpg?t=1646671450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853650/header.jpg?t=1646671450",
+    "coop": false
   },
   {
     "appId": 1910740,
@@ -112183,8 +112138,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Can your Colony survive 10 days or more in the desert? Find food, build your colony, recruit new workers, feed your population, craft tools and equipment, cook food and research technologies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853820/header.jpg?t=1644355490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853820/header.jpg?t=1644355490",
+    "coop": false
   },
   {
     "appId": 1860750,
@@ -112354,8 +112309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ampguard is a rogue-like game with a unique combat system and nasty monsters. Combine your skills and use them in the best possible way to emerge victorious from the battle against the Yokai.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852660/header.jpg?t=1672333081"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1852660/header.jpg?t=1672333081",
+    "coop": false
   },
   {
     "appId": 1868120,
@@ -112534,8 +112489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Warsaw: Paris of the North is a Choose Your Own Adventure Game, built on text, graphics with plenty of choices that develop the main character’s features and direct him to a variety of plots. Set in 1930’s Warsaw. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851620/header.jpg?t=1793114973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851620/header.jpg?t=1793114973",
+    "coop": false
   },
   {
     "appId": 1853260,
@@ -112543,8 +112498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the first hour What Lies in The Multiverse. A bombastic puzzle platformer about worlds turned inside out. Shift dimensions at the push of a button, solve brain-twisting logistical riddles, and race through the wilds of the multiverse in a bleakly &amp; hilarious story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853260/header.jpg?t=1736246179"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853260/header.jpg?t=1736246179",
+    "coop": false
   },
   {
     "appId": 1865130,
@@ -112894,8 +112849,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Polygunners is a cross between a twin-stick shooter and an RPG. Upgrade abilities, explore dungeons and towns, and fight bosses to progress through the world. Playing with your friends with local co-op cranks the experience up to 11 for satisfying dynamic gameplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853840/header.jpg?t=1642555172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1853840/header.jpg?t=1642555172",
+    "coop": true
   },
   {
     "appId": 1839660,
@@ -113083,8 +113038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a cat on a robot vacuum cleaner. Which means you are bus driver in the cat world! Dodge obstacles, pop innocent kids' baloons, dash through buildings to collect your fellow cat pussengers. Meow Express is a cute, fun and annoying casual arcade game, just like our furry friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851730/header.jpg?t=1717742622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851730/header.jpg?t=1717742622",
+    "coop": false
   },
   {
     "appId": 1825440,
@@ -113344,8 +113299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Have you ever DREAMED of working at the best burger place ever? Your dream is about to become a reality as you just landed a brand new job at Happy's Humble Burger Barn! Welcome to Happy Humble's Burger Barn, home of the chilled beef burger, can we take your order?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851380/633fe9cb1a446ac60161cd7d4b9ec8f1cd4d6d3f/header.jpg?t=1784135740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1851380/633fe9cb1a446ac60161cd7d4b9ec8f1cd4d6d3f/header.jpg?t=1784135740",
+    "coop": false
   },
   {
     "appId": 1824710,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Serve drinks, enhance your brew, and fight off unruly customers in this fast-paced bartending sim!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200160/header.jpg?t=1728656405",
+    "coop": false
+  },
+  {
+    "appId": 5319230,
+    "name": "Pintsized Platoon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319230/3929d6e4ea37e106bc0e99b9319da721e7f8c5fd/header.jpg?t=1790805397",
+    "coop": false
+  },
+  {
+    "appId": 4855710,
+    "name": "Casa de Cuy: A Finca Full of Fluff Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855710/cd71b7b136d4c26ed30bed02973d92097b2c622f/header.jpg?t=1790799865",
+    "coop": false
+  },
+  {
+    "appId": 5094170,
+    "name": "Grey Verge Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094170/d9ea854cd909848e32e1809abc6cdb2cb6b481ad/header.jpg?t=1790799601",
+    "coop": false
+  },
+  {
+    "appId": 5198720,
+    "name": "Tidy Arcana Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "This is the demo of Tidy Arcana, a cozy first person organizing game about restoring a magical library.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198720/d344974d9c7a04a60994b43ef5f94cc8a07dce18/header.jpg?t=1794060421",
+    "coop": false
+  },
+  {
+    "appId": 5322810,
+    "name": "Tidy Slot Cars Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Tidy a slot car club and take your favourites to the track! Unlock cars as you tidy, build your own circuits, and race your cat or a friend in local split-screen.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322810/c460a63bb374aed9ba303dc48a565a0fb9ac456a/header.jpg?t=1790797985",
     "coop": false
   }
 ];
