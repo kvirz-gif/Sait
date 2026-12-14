@@ -33083,7 +33083,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choose from 18 unique heroes and combine 200+ perks with branching traits, items, companions and alchemy to create spectacularly overpowered builds. Power Fantasy is a deep bullet-heaven roguelite that respects your time, rewards experimentation, and lets you break the game on purpose.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482190/e888126c6015bdf1f498f950bc6b2f9d163471b5/header_alt_assets_1.jpg?t=1796123449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482190/e888126c6015bdf1f498f950bc6b2f9d163471b5/header_alt_assets_1.jpg?t=1797154726"
   },
   {
     "appId": 3955930,
@@ -33272,7 +33272,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Cats VS Zombies is a hidden object game – the player's task is to find cats hidden on the map and eliminate the zombies. The game is designed in a zombie apocalypse style, but with a touch of humor.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4173130/d37146bacd734038c0227ee162069c4bcaec5abf/header.jpg?t=1786734050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4173130/d37146bacd734038c0227ee162069c4bcaec5abf/header.jpg?t=1796650740"
   },
   {
     "appId": 2929550,
@@ -33326,7 +33326,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy sci-fi idle tycoon about running a coffee station in space. Hire alien baristas, automate brewing across 6 decks, cash in on Rush Hour, then beat the Inspector and prestige for permanent upgrades. 29 alien workers, 5 arcade minigames, free to play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4089330/d537f03d9fd37c40fd696fc5e6436bb74bc8dfd0/header.jpg?t=1795287328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4089330/1068e6b879e401933e9d2b326a8d1558b55dbad1/header.jpg?t=1797098183"
   },
   {
     "appId": 3914720,
@@ -54965,15 +54965,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292060/677275d55fda82e26e09357dcc01abeb831b6929/header.jpg?t=1796048124"
   },
   {
-    "appId": 5214840,
-    "name": "Midnight Rogues Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build the sequence that fights for you in this roguelike auto-battler. Buy cards and arrange them across your board, then watch a timer automatically activate them in order. Change their placement to create powerful combinations and take down The City’s corrupted superheroes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214840/7cc319a56468c2062ca36a261fc253cc92a13a92/header.jpg?t=1793802075"
-  },
-  {
     "appId": 5301580,
     "name": "BOZÓ! Demo",
     "kind": "demo",
@@ -62858,15 +62849,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135140/c75315a5377ac4e263d5c4db639256c0721c10a1/header.jpg?t=1793617306"
   },
   {
-    "appId": 5214610,
-    "name": "PRINCESS VANGUARD Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Command five elemental princesses in this fast-paced 15-minute 2D top-down action RPG demo. Battle enemy hordes, unleash spectacular Special Skills, upgrade your weapons and equipment, and challenge the bosses of Chapter 1 across Stages 1–4.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214610/5a4b892d4a8aabde59591d0e468f0f6182b33a4f/header.jpg?t=1790125275"
-  },
-  {
     "appId": 5154710,
     "name": "Scrap Vanguard - Fight and Flight Demo",
     "kind": "demo",
@@ -67250,15 +67232,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199880/44d09b1023862faebee9adebe9835db11e0e1177/header.jpg?t=1789596272"
   },
   {
-    "appId": 5215110,
-    "name": "Fantasia Sango Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Fantasia Sango is a Three Kingdoms roguelike deck-builder. Build your hero deck, unleash combos and damage multipliers, upgrade via shop items &amp; skills, and conquer 9 chapters &amp; 81 stages. Climb Steam leaderboards in endless mode with 60+ heroes, live damage previews, and Chinese &amp; English support.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215110/3c4ae9420e11666c6edd3ba48bcf1f6224aef2ae/header.jpg?t=1790254833"
-  },
-  {
     "appId": 5251290,
     "name": "Rune Tale Demo",
     "kind": "demo",
@@ -67772,15 +67745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172750/5bacfd2949ea7ff165ce17a6cc54d6ac64449367/header.jpg?t=1789436505"
   },
   {
-    "appId": 5215360,
-    "name": "Nine Provinces DEMO",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "&quot;The Nine Provinces&quot; is an adventure-management text-based game. Set foot on the lands of the Nine Provinces, seek the ancient Nine Tripod Cauldrons, and encounter the moving tales that have been passed down through these realms. Different protagonists weave different stories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215360/d63fcd91e1515cfd24ff05932872a1273d5a74a7/header.jpg?t=1789831362"
-  },
-  {
     "appId": 5028070,
     "name": "Cellular Sorcery Demo",
     "kind": "demo",
@@ -67851,15 +67815,6 @@ export const verifiedGames: Game[] = [
     "description": "📌 About the Demo Version&quot;Can Harang protect the little demon from the clan's relentless pursuit?&quot;Welcome to the free demo of *The Fox Exorcist Wanted Respect*! This demo covers the story from the first meeting between a wounded exorcist and a starving demon, right up to the tense moment before a battle against a pursuer from...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045590/f14a2ec9fb074020e0e1a3bc10ac2957ce68c44e/header.jpg?t=1795582010"
-  },
-  {
-    "appId": 5214890,
-    "name": "Halley's Big Catch Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214890/9853be96b9093c13b55c797fdc0a106a5a426cf4/header.jpg?t=1789414498"
   },
   {
     "appId": 5022210,
@@ -109339,8 +109294,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Panzer Girls is an anime-style top-down shooter mixed with tower defense strategy. Lead your tank girl team, defend against monster waves, upgrade vehicles and build your own tactics with flexible skill combos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844150/fb9fb263c39424896718a384624a3006aee04e6b/header.jpg?t=1779950107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844150/fb9fb263c39424896718a384624a3006aee04e6b/header.jpg?t=1779950107",
+    "coop": false
   },
   {
     "appId": 1742910,
@@ -110680,8 +110635,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It’s a sensation: A real t-rex has just hatched from an egg – in YOUR dino zoo game! Create a fantastic animal world teeming with prehistoric creatures and wow your visitors. In this dino game, you’re the proud owner of a dino zoo with numerous attractions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844240/header.jpg?t=1727881845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844240/header.jpg?t=1727881845",
+    "coop": false
   },
   {
     "appId": 1878450,
@@ -111454,8 +111409,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Einherjar is a combination RTS and turn-based game, with roguelike elements. Defend against waves of enemies as your territory expands, and the opposition becomes tougher, while building up your base and defending and upgrading your resources.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846390/header.jpg?t=1665748018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846390/header.jpg?t=1665748018",
+    "coop": false
   },
   {
     "appId": 1142530,
@@ -112039,8 +111994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dungeon Runner is based in a Hub city and from there you will choose your quests and dungeon runs. There will be a lot of Game mechanics when the game is released.Quest SystemParty System Class change systemAnd much More!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847060/header.jpg?t=1646469448"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1847060/header.jpg?t=1646469448",
+    "coop": false
   },
   {
     "appId": 1872740,
@@ -112282,8 +112237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A two team multiplayer, top-down, survival game. There is only one deity in the shape of a bear against a team of robots builders. Robots need to create a base and gather resources in order to defend themselves against the bear. Nanook's task is to kill and destroy all robots bases.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845790/header.jpg?t=1644285767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845790/header.jpg?t=1644285767",
+    "coop": true
   },
   {
     "appId": 1588400,
@@ -112849,8 +112804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;The Dice Is cast&quot; The league match begins in the legendary board game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846370/header.jpg?t=1642994286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846370/header.jpg?t=1642994286",
+    "coop": true
   },
   {
     "appId": 1736510,
@@ -112939,8 +112894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Anchor is a form of creative writing of textual interaction of origin, using the function of dice, in which a random number of prepared options determine the development of the story (the dice have a will of their own).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846040/header.jpg?t=1768181261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846040/header.jpg?t=1768181261",
+    "coop": true
   },
   {
     "appId": 1680650,
@@ -112984,8 +112939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Infiltraliens is an action adventure game in which you take on the role of Gorp. Place 52, the world's most advanced and well-guarded military base is holding your alien friends captive. Can you make your way through the obstacles and pass the guards to save them?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845420/header.jpg?t=1643300459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845420/header.jpg?t=1643300459",
+    "coop": false
   },
   {
     "appId": 1302460,
@@ -113092,8 +113047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Two of us is two-player multi-puzzle game!! This game's goal is to finalize missile(puzzle) by collecting parts in spaceship,and to shoot alien's battleship.Let's finalize the puzzle efficiently by calling out each other to adjust timing and active communication!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843980/header.jpg?t=1644217944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1843980/header.jpg?t=1644217944",
+    "coop": true
   },
   {
     "appId": 1850400,
@@ -113353,8 +113308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Morin is a barkeeper with an unusual curse. All people look like shadows to him, except for one mysterious stranger... Solve the mystery of the curse, fight true darkness and mix the most unusual cocktails in the atmospheric visual novel — Into the Waves!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844860/header.jpg?t=1640903038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844860/header.jpg?t=1640903038",
+    "coop": false
   },
   {
     "appId": 1835690,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "It's a very simple game where you can escape from the library on the 8th floor!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212420/header.jpg?t=1729146308",
+    "coop": false
+  },
+  {
+    "appId": 5100110,
+    "name": "Abyss Card Legends Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Clear stages for god-tier gear, sacrifice to summon the Boss! In Abyss Card Legends, resurrect the ultimate Demon King with your own hands and claim the most game-breaking loot!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100110/2f44201872a36963a60992fbe37d497c2b638cfd/header.jpg?t=1792637718",
+    "coop": false
+  },
+  {
+    "appId": 5293920,
+    "name": "Toast Cat: Scratch & Win Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5293920/45fb6cdf22737624387429f6c1bd42f8208ff0b7/header.jpg?t=1790815887",
+    "coop": false
+  },
+  {
+    "appId": 5118090,
+    "name": "Poolside Memory Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A first-person chase horror set in endless liminal poolrooms. This free demo lets you play the opening part of the game — the pool rebuilds itself into a new nightmare every run.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118090/8d808e28aed012a96f84be9e3062b69d03656396/header.jpg?t=1792575878",
+    "coop": false
+  },
+  {
+    "appId": 5295350,
+    "name": "Hanzi Bird (Demo)",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295350/7eef252474e2643b6cfd2bb76cdb2fcfb9698692/header.jpg?t=1790815762",
+    "coop": false
+  },
+  {
+    "appId": 5102390,
+    "name": "虞州的罪羊 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A multi ending narrative AVG.When nightmares and hallucinations alternate,you have to find the only truth among the many possible endings.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102390/3c8de63e13ac082a3d0e80e5f1025b2627b2fef6/header.jpg?t=1790812230",
     "coop": false
   }
 ];
