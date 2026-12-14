@@ -51280,8 +51280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tired of losing at 'luck based' games? Yeah? Time to redeem yourself with 'The RPS Game Show'. If you win, you can still lose. If you lose, you can still win. Challenge your friends to a totally normal game of Rock Paper Scissors.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896180/19bc7b70d47eb5d3f87f63a7ebb99f4d8428507e/header.jpg?t=1745574232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896180/19bc7b70d47eb5d3f87f63a7ebb99f4d8428507e/header.jpg?t=1745574232",
+    "coop": true
   },
   {
     "appId": 3646640,
@@ -108673,8 +108673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Play an 2d turn based RPG multiplayer game, stylize your own shinobi and play different game modes alone or with your friends! Level up, unlock various items and skills and procced in your journey of becoming the next Kage!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895300/header.jpg?t=1774133358"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895300/header.jpg?t=1774133358",
+    "coop": true
   },
   {
     "appId": 2011330,
@@ -109726,8 +109726,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The combat is kind of like a Souls game and there is a multiplayer mode like Fall Guys.You must find the level end first and avoid getting stun-locked and damaged by enemies! Gaming is back in a big way!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896450/header.jpg?t=1662393408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896450/header.jpg?t=1662393408",
+    "coop": true
   },
   {
     "appId": 1896020,
@@ -109735,8 +109735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Run, Jump and Hunt through procedurally generated levels to feed your family in the post-apocalyptic world of the year 2000 after the Y2K bug occurred. Compete against everyone in the leaderboards to show who is the best hunter in the new world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896020/header.jpg?t=1792516931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896020/header.jpg?t=1792516931",
+    "coop": false
   },
   {
     "appId": 1980520,
@@ -110149,8 +110149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Dominion takes no prisoners! Fight for your survival in the unforgiving terrains that surround you, strengthen your hero through slaying dangerous creatures, gather a group of allies and bring the battle to Darza in this fast-paced roguelike cooperative bullet-hell MMO!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895130/header.jpg?t=1792886515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895130/header.jpg?t=1792886515",
+    "coop": true
   },
   {
     "appId": 1855220,
@@ -110860,8 +110860,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Skedaddle Out The Dungeon is an indie developed Rogue-like. Fight your way through randomly generated dungeons against the many monsters that inhabit it. Collect unique items, coins, and bombs to help obliterate anything that stands in your way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893890/header.jpg?t=1723739128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893890/header.jpg?t=1723739128",
+    "coop": false
   },
   {
     "appId": 1713290,
@@ -110878,8 +110878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Parasight is a 2D Action-RPG game with souls-like mechanisms. In this game, you will play as a little girl who wants to save herself from a dangerous biological virus, but she faces various difficulties and hardships in her journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1894570/header.jpg?t=1668000587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1894570/header.jpg?t=1668000587",
+    "coop": false
   },
   {
     "appId": 1923480,
@@ -111031,8 +111031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Pasajeros is developed through a collection of urban and surreal stories collected in a taxi in Bogotá . It’s a four-night adventure packed with micro-stories of vampires, mariachis, and thugs. In addition to the opportunity to find love or madness in the night magic of a city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896660/header.jpg?t=1668565968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896660/header.jpg?t=1668565968",
+    "coop": false
   },
   {
     "appId": 1897530,
@@ -111454,8 +111454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Three Finger Battle Arena is a game where you can punch your friends into orbit, then swing away like nothing ever happened!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893860/header.jpg?t=1645990684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893860/header.jpg?t=1645990684",
+    "coop": true
   },
   {
     "appId": 1901200,
@@ -111544,8 +111544,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "New century Galaxy legend is a free to play barrage game where you avoid barrages from all directions and survive as long as possible. Players who have survived for a long time can gain higher ranking, so try your best to overcome this challenge and keep breaking records!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1894510/header.jpg?t=1645579619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1894510/header.jpg?t=1645579619",
+    "coop": false
   },
   {
     "appId": 1879970,
