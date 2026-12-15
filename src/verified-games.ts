@@ -55136,15 +55136,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314840/2065a722c7399789e052970d33bff8debc94f403/header.jpg?t=1794963415"
   },
   {
-    "appId": 5241170,
-    "name": "Caster Crew Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241170/a1a8ccca892fad8f1d07f2f2fd45aa1dd67bbc2f/header.jpg?t=1792434654"
-  },
-  {
     "appId": 5306770,
     "name": "Florana Defense Demo",
     "kind": "demo",
@@ -67439,15 +67430,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189900/b24ae7a4927dc21fa152cdea613c8b969b868ff3/header.jpg?t=1789418794"
   },
   {
-    "appId": 5241890,
-    "name": "Megastore Chaos Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Megastore Chaos Demo - Turn massive messes into perfect order. Sort 30,452 items across 6 unique stores — from supermarkets and bookstores to electronics, games, wine and toys — while unlocking skills that make organizing faster and more satisfying.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241890/8c28f0c28bf77395f3dbeb376ac38e37f1c4c710/header.jpg?t=1789683672"
-  },
-  {
     "appId": 5045590,
     "name": "여우 퇴마사는 존중받고 싶었다. Demo",
     "kind": "demo",
@@ -68749,8 +68731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lead one of four factions of your choice and defeat all your opponents in fierce card battles with real players from all around the world. Destroy your enemies, reinforce the power of your empire, and comprehend “The Art of War”!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906570/header.jpg?t=1724073772"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906570/header.jpg?t=1724073772",
+    "coop": true
   },
   {
     "appId": 3125030,
@@ -97549,8 +97531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Take on the role of a one-man renovation team tasked with restoring various sports facilities to their former glory. Many of them have been destroyed as a result of time or lack of care. Don't let them go into complete oblivion - roll up your sleeves and breathe new life into them!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907350/header.jpg?t=1796597635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907350/header.jpg?t=1796597635",
+    "coop": false
   },
   {
     "appId": 2328910,
@@ -102508,8 +102490,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Impasto is a first-person horror adventure game inspired by the works and legacy of Francisco Goya, the revered yet tortured Spanish painter. Set within a world irreversibly altered by his fraying sanity, the player must use both stealth and wits to survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908240/header.jpg?t=1673767915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908240/header.jpg?t=1673767915",
+    "coop": false
   },
   {
     "appId": 2099150,
@@ -106783,8 +106765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Visit a part of war-torn Hamburg in the FREE Germany Prologue! Flip, renovate, repair and rebuild places destroyed during World War 2. Get to know the history and stories of civilians. Play an immersive building simulator with grappling storytelling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906590/header.jpg?t=1726480828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906590/header.jpg?t=1726480828",
+    "coop": false
   },
   {
     "appId": 2072830,
@@ -107080,8 +107062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Everyone knows the mafia, but with the ability to choose a role, a large community, many roles. Clan battles every week.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906220/header.jpg?t=1796384446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906220/header.jpg?t=1796384446",
+    "coop": true
   },
   {
     "appId": 2005350,
@@ -110437,8 +110419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Here's a girl named Lia -- an 8-year-old child who is accidently trapped in someone's dark basement -- in a secluded, small village. What is the hidden secret of the magician's basement? Discover suspicious items, follow clues, and solve puzzles. Will you be able to escape safely?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908140/header.jpg?t=1649846717"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908140/header.jpg?t=1649846717",
+    "coop": false
   },
   {
     "appId": 1954010,
@@ -111112,8 +111094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "One guy really liked to fantasize and come up with different unusual adventures in his head. His girlfriend Masha noticed this and suggested taking a walk, since the main character only did what he sat at home and dreamed of different worlds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907170/header.jpg?t=1655360549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1907170/header.jpg?t=1655360549",
+    "coop": false
   },
   {
     "appId": 346330,
@@ -111283,8 +111265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The earth was invaded by the demon race again.This time, they have gathered ancient fierce beasts. As one of the most valiant warriors, Defend them with your weapons! - Defend! The! Frontier!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906880/header.jpg?t=1646385869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906880/header.jpg?t=1646385869",
+    "coop": false
   },
   {
     "appId": 1890650,
@@ -111364,8 +111346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the year 2040, the town of Westbury Falls becomes the site of a multitude of unexplained events. When a petty conflict distracts its residents, it falls to a handful of unlikely people to fight against the greater evil in the shadows. Featuring Jake!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908150/header.jpg?t=1666996136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908150/header.jpg?t=1666996136",
+    "coop": false
   },
   {
     "appId": 1875610,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Gulping Snake is a simple, but not easy, 2D puzzle game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150660/header.jpg?t=1724750889",
+    "coop": false
+  },
+  {
+    "appId": 5212600,
+    "name": "The Cartoon Adventures Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212600/4455ca31632aa2592fbbf9ba857856691678a0a7/header.jpg?t=1790617190",
+    "coop": false
+  },
+  {
+    "appId": 5126870,
+    "name": "Nova Protocol Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126870/49d3b3b70a1eb36d7eb927365e562b537b750011/header.jpg?t=1790616549",
     "coop": false
   }
 ];
