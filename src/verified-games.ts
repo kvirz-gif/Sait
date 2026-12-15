@@ -39161,15 +39161,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934870/b096763b7fbec000a7fe47384ade7c9e16b49845/header.jpg?t=1796594576"
   },
   {
-    "appId": 5237970,
-    "name": "BugFactory Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build, automate and scale a software factory. Move bugs through Reproduce, Fix, Test and Deploy, eliminate bottlenecks, survive regressions and turn a manual pipeline into an increasingly powerful automated system.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237970/c87361651a782c4da88f1c87fd5ecdd0b256b14f/header.jpg?t=1791753926"
-  },
-  {
     "appId": 4915080,
     "name": "The Next Room Demo",
     "kind": "demo",
@@ -44333,7 +44324,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A cyberpunk bullet-heaven roguelite where the swarm becomes your army. Crack enemy machines with your shots, run through them to make them yours, and unleash a surge of power across five machine cities ruled by giant Wardens. Free the Grid, or claim it for yourself.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988920/65d836ec20494349c97765397edd4e6df7db0ab3/header.jpg?t=1796349979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988920/8e8b55141bf6491ad9f440a762c0453a69ca8f96/header.jpg?t=1796997275"
   },
   {
     "appId": 5213300,
@@ -44441,7 +44432,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Littermates is a 1 to 8 player co-op game about scrappy raccoons who steal a garbage truck! In this frantic physics game you use teamwork to juggle chaotic tasks, drive an unwieldy garbage truck through neighbourhoods, steal trash and treasures, dodge drones, and race to stay ahead of the sun",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187590/430d5199c38c16b06e5ec90a401c67a4689d70db/header.jpg?t=1795632557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187590/430d5199c38c16b06e5ec90a401c67a4689d70db/header.jpg?t=1797284190"
   },
   {
     "appId": 5339780,
@@ -44504,7 +44495,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Drive the daily workhorse cars of 1990s China. Deliver fragile cargo, carry passengers, chase down criminals, and weave through streets full of traffic, bikes, and pedestrians. Every vehicle has real weight and handling, and every job changes your approach. Do you have what it takes to be a Shifu?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264090/09c0fb628edf2d4fab707ce5539b5d769885abf5/header.jpg?t=1791564497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264090/09c0fb628edf2d4fab707ce5539b5d769885abf5/header.jpg?t=1796579418"
   },
   {
     "appId": 5267580,
@@ -44567,7 +44558,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Warm, handcrafted-looking environments with a medieval atmosphere Barrels, bread, goblets, meat, pots, and many other diverse items Relaxing room-to-room gameplay An inn that expands and unlocks new areas as you clean Character upgrades Pressure-free and stress-free gaming experience",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378040/f892f2d3624bb9fc57fa22d76de74214b900d02f/header.jpg?t=1795326692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378040/f892f2d3624bb9fc57fa22d76de74214b900d02f/header.jpg?t=1796655535"
   },
   {
     "appId": 4762400,
@@ -44657,7 +44648,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Desktop Fireworks Festival is a management sim that lives at the bottom of your screen and stays out of your way while you work, launching the fireworks you designed into the sky above your desktop. Grow your festival into a grand venue and light up the sky with a show of your own!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162110/b24d341852678a7126a55fdc5a19e1aded72f39b/header.jpg?t=1791419862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162110/b24d341852678a7126a55fdc5a19e1aded72f39b/header.jpg?t=1797160657"
   },
   {
     "appId": 5343600,
@@ -44972,7 +44963,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Dig a tunnel to the core of planets and build a factory inside of it. Drill deeper to unlock space as you grow your factory in the tight geometry of your mining shaft. Purchase alternate building shapes and production upgrades from your Capytalist oligarchs to harvest the galaxy for minimum wage.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132530/dc14b88ef3edea6c23abde0f01053b623ab190d5/header.jpg?t=1796324480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132530/0198dc0c62f813516566578f718098428db7eade/header.jpg?t=1797094564"
   },
   {
     "appId": 5170880,
@@ -62406,15 +62397,6 @@ export const verifiedGames: Game[] = [
     "description": "The conquistadors just landed and they are coming for your treasure! You must protect your Sanctuaries against this new threat. Take arms, lay down traps, improve your empire and lead your Heroes into battle to repel the invaders!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268970/342540e4378db7e90069ac7d6be870452e484122/header.jpg?t=1796054813"
-  },
-  {
-    "appId": 5238150,
-    "name": "No One Gets Through Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a maze of firepower in the No One Gets Through demo. Defend Chapter One's Campaign with machine-gun towers, upgrades and specializations. Choose one of three roguelike upgrades between battles, stack chapter bonuses, and shape your defense through placement and choice.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238150/0a7ebe2cc65c493592544b6e71ddd0baa62b752f/header.jpg?t=1790176501"
   },
   {
     "appId": 5126090,
@@ -81961,8 +81943,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An Accessibility First Real Time Strategy Game, built from the ground up to work with only one hand and limited sight. Entirely single player all movement and control is preformed via keyboard, the camera system was designed around the physical layout of the number pad on keyboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900540/header.jpg?t=1774654395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900540/header.jpg?t=1774654395",
+    "coop": false
   },
   {
     "appId": 2751850,
@@ -89944,8 +89926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tales of Yore is a light-weight 2D MMORPG featuring all your RPG tropes in one casual package. Explore, complete quests and slay evil monsters to write your Tale. Alternatively make yourself a nice purple hat and show off. The choice is yours!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1902880/header.jpg?t=1692870060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1902880/header.jpg?t=1692870060",
+    "coop": true
   },
   {
     "appId": 2363730,
@@ -90196,8 +90178,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Premortal VR is a medieval VR-only game. Explore and survive the procedurally-generated wilderness. Gather resources and craft gear. Build formidable bases. Overcome all boss trials to ascend!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903290/header.jpg?t=1710242429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903290/header.jpg?t=1710242429",
+    "coop": false
   },
   {
     "appId": 2477630,
@@ -109708,8 +109690,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Maneater and the Golden Teacher is a dark and emotional 2D point and click visual novel set in the aftermath of nuclear Armageddon. A post-apocalyptic recon unit recruit makes his first voyage to the surface world and questions the reality of his lifestyle and the underground society he grew up in.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899760/header.jpg?t=1652207576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899760/header.jpg?t=1652207576",
+    "coop": false
   },
   {
     "appId": 1896450,
@@ -110968,8 +110950,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your FPS expertise and beat it!! The enemy AI in the game will follow the player's behavior and try to surpass you; please do your best to defeat it, it may perform beyond your expectations, and the rest will surpass you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901300/header.jpg?t=1647418795"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901300/header.jpg?t=1647418795",
+    "coop": true
   },
   {
     "appId": 1807690,
@@ -111283,8 +111265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Gather all your grey matter and enter the dungeon. Sharing Lights is a 3D isometric puzzler in which you control multiple Ghosts at the same time. Manage their lights and use their abilities cleverly to reach the Architect and find the exit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903080/header.jpg?t=1674441494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903080/header.jpg?t=1674441494",
+    "coop": false
   },
   {
     "appId": 1480960,
@@ -111364,8 +111346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "If you see a ledge, it means that it is needed for something. A three-dimensional puzzle platformer about the change of gravity in three axes. Walk on the walls and hang from the ceiling. Do whatever you want. The main thing is to get out of here.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899710/header.jpg?t=1756316747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899710/header.jpg?t=1756316747",
+    "coop": false
   },
   {
     "appId": 1881340,
@@ -111382,8 +111364,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "▶ Fire ▶ Water ▶ Earth ▶ Wind - which class is for you?Gather your party and embark on an adventure to the Edge-World in a unique non-P2W 2D Side-Scroller MMORPG! Enjoy an open world full of life, exploration, roguelike expeditions &amp; challenging boss fights together with friends or on your own!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903270/header.jpg?t=1733944688"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903270/header.jpg?t=1733944688",
+    "coop": true
   },
   {
     "appId": 1908150,
@@ -111436,8 +111418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A VR Survival Horror game set in a decrepit out of commission restaurant. Survey the cameras and your surroundings, conserve and recharge your power, and whatever you do... Do NOT let them in your room.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900650/header.jpg?t=1754677446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900650/header.jpg?t=1754677446",
+    "coop": false
   },
   {
     "appId": 1893860,
@@ -111454,8 +111436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Simple, Fun, Multiplayer FPS game, strictly built and packaged for development testing and networking development.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901200/header.jpg?t=1645892227"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901200/header.jpg?t=1645892227",
+    "coop": true
   },
   {
     "appId": 1854160,
@@ -134786,15 +134768,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5238740,
-    "name": "Noble Fates Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238740/9f8ce562f54c87f169f25d9cf80ebcf0b3bd91c6/header.jpg?t=1794421843",
-    "coop": false
-  },
-  {
     "appId": 5153430,
     "name": "AFTERMATH: Bunker Trader Demo",
     "kind": "demo",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "本游戏主旨绿色健康阳光积极向上充满正能量，无不良导向。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159840/header.jpg?t=1725030533",
+    "coop": false
+  },
+  {
+    "appId": 5245550,
+    "name": "Path of the Yaoguai Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245550/026f0477ae8fcdd95b2d282ad81dcc6025a0a03c/header.jpg?t=1795602239",
+    "coop": false
+  },
+  {
+    "appId": 5299540,
+    "name": "Rural Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299540/8f4dedf3296f44c482fe3ab33b86cb1d8dfb11f2/header.jpg?t=1790665817",
+    "coop": false
+  },
+  {
+    "appId": 5234050,
+    "name": "The Last Byte: Serv-Bots Firewall Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Try Serv-Bot's Firewall free: hold the Grid against Greeb's cyber-threats for up to 29 cycles on Normal difficulty. The full game adds endless cycles, Easy/Hard/Insane, Legendary powers, 42 Steam achievements and leaderboards.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234050/9a8188811889c3cf79a9eb8b9a2f6f924ec773cc/header.jpg?t=1791263591",
     "coop": false
   }
 ];
