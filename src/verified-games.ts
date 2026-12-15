@@ -1951,8 +1951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Feeling like the computer desktop is too dull? Need something cute to heal oneself? Come and try this new completely free and open source V-Pet simulator. A cute and adorable pet that supports various feeding interactions to accompany you in game learning is definitely your best choice!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920960/header.jpg?t=1723439659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920960/header.jpg?t=1723439659",
+    "coop": true
   },
   {
     "appId": 3950020,
@@ -34913,15 +34913,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392160/d4e62c04ae8f586407e6f99f3e99a0625874856d/header.jpg?t=1792798396"
   },
   {
-    "appId": 5245780,
-    "name": "Timopet Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Register your to-dos as quests and focus with a timer. Cute desktop pets keep you company right on your screen! Complete a quest and your pets will give you coins as a gift! Open boxes with the coins you collect and gather all kinds of pets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245780/b762575870e8f0bc3bdc51f6df5edc84aa234d39/header.jpg?t=1795151063"
-  },
-  {
     "appId": 5207390,
     "name": "Sobakistan: The Land of Dogs Demo",
     "kind": "demo",
@@ -39708,15 +39699,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185100/899aa90960c306a9782c614fe5aeb9100f8d5961/header.jpg?t=1792192498"
-  },
-  {
-    "appId": 5246820,
-    "name": "修勾逃生搜打撤 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "**Dog Escape: Extraction Shooter** A cute meme‑themed top‑down shooter‑survival game. Step into the paws of a brave pup, scavenge for supplies amid hostile forces and colossal bosses. Hunt for rare loot, upgrade your gear, craft high‑tier weapons, and grow from a nobody into a formidable fighter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246820/06419396c1908597e7a07238111340981e2dbc90/header.jpg?t=1794305950"
   },
   {
     "appId": 5301970,
@@ -48815,7 +48797,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cute, real-time cookie factory puzzle. Animal customers keep pouring in, but you only have a few machines. Place them, link them to the ovens with rails, and bake the cookies your customers want. Can you fill every order on time?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330120/a64af22d213643ec2b0f7f20505ad5fbd155cc29/header.jpg?t=1795866829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330120/a64af22d213643ec2b0f7f20505ad5fbd155cc29/header.jpg?t=1796886325"
   },
   {
     "appId": 5088370,
@@ -48878,7 +48860,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Spin to summon minions and join the fight with Demon Skills. The DEMON JACKPOT demo takes you through Kingdoms 1 and 2 on Normal difficulty, with minion evolution, rune progression and Demon's Revelation cards to explore.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367050/0c046f7b2ba4ea7efdb297c528a2da051b9265ca/header.jpg?t=1795272247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367050/0c046f7b2ba4ea7efdb297c528a2da051b9265ca/header.jpg?t=1796558962"
   },
   {
     "appId": 4681750,
@@ -48914,7 +48896,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "In a world where music can wound, the most virtuosic musicians are the strongest fighters. Live their stories in this deckbuilder turn-based RPG. Build your deck of music scores and compose a song as you play!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313330/0f9f0ec82d19c47f67ebd3a69cbb9788686c257f/header.jpg?t=1794328844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313330/0f9f0ec82d19c47f67ebd3a69cbb9788686c257f/header.jpg?t=1796398775"
   },
   {
     "appId": 5371330,
@@ -48968,7 +48950,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Trapped in a mysterious mansion, two detectives investigate their mentor's disappearance. With different visions of their surroundings and a shell as their only tool and bond between them, they must cooperate to solve the puzzles, unravel the cult's story, and make it out alive.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188680/38af10e9e5f8f714e28337729a119f0ad28d9bf7/header.jpg?t=1793747444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188680/38af10e9e5f8f714e28337729a119f0ad28d9bf7/header.jpg?t=1797113736"
   },
   {
     "appId": 5212840,
@@ -49274,7 +49256,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Stack absurd combos onto a skewer. Fill your inventory with unique ingredients and skewer them to discover deliciously broken synergies. Grill, cash out, upgrade your skewer, and serve customers with unique demands in this fast, physical roguelike deckbuilder. Easy to learn. Hard to Master.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235480/6a24708ba0b4ffbafa28aa0b24872bf07d6ee3e9/header.jpg?t=1796200570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235480/19e4898360f5cff7133ed6b97fceb4432ce44138/header.jpg?t=1796816467"
   },
   {
     "appId": 5164340,
@@ -49283,7 +49265,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "COMBINE ELEMENTS into bizarre playstyles. Rip and devour segmented bugs in rooms in a side-scroller mayhem-physics rogue-arcade. No tiny stat boosts/platforming/permadeath. Instead, unlock extreme, double-edged characters, runes, spell combos and synergies to become whole again, through sacrifice",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/ca4e5293415768e5074b63ef3d652a3db63340c7/header.jpg?t=1796187469"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/93c37b21b0ef30dba79cb5d87b88eea095ee8c23/header.jpg?t=1797225904"
   },
   {
     "appId": 5336200,
@@ -67104,15 +67086,6 @@ export const verifiedGames: Game[] = [
     "description": "The plants have taken control, and the army sent you in! Farmers! Defend the Photosynthesis Core for 7 waves, alone or with your friends. A whole mutant flora ready to kill you, a multitude of weapons, and mutants you'll have to uproot before they grow back!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221780/9a64b1a8df946e4451ce6bb0f5e9fce4a0655987/header.jpg?t=1792192520"
-  },
-  {
-    "appId": 5246280,
-    "name": "Dirtnap Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dig, fly and fight through fully destructible maps in multiple game modes. Every character has its own unique ability, every biome its own hazards, and the weapon arsenal runs from machine guns to banana bombs to airstrikes. Play with friends, strangers, bots, or all of them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246280/d72788162bd227937c4b74286f54c0e24837b005/header.jpg?t=1792192534"
   },
   {
     "appId": 4945500,
@@ -96955,8 +96928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "STUG is a free multiplayer physics based tank combat game where every shot counts. Angle your armor to bounce incoming fire, and ricochet shots off walls to hit enemies in their weak points.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920500/header.jpg?t=1686214646"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920500/header.jpg?t=1686214646",
+    "coop": true
   },
   {
     "appId": 2260130,
@@ -102832,8 +102805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Overcome dangerous obstacles, Battle against other drivers, and Race to the death in this intense car racing game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918930/header.jpg?t=1665906766"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918930/header.jpg?t=1665906766",
+    "coop": true
   },
   {
     "appId": 2166720,
@@ -109123,8 +109096,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In SOUL JANITOR you play as a worker contracted into a night time janitorial job, but when you arrive you find out that your cleaning up more than just toliets. Armed with only your spray bottle fight your way through the facilities in order to complete your contract and escape the facility!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919400/header.jpg?t=1653405641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919400/header.jpg?t=1653405641",
+    "coop": false
   },
   {
     "appId": 1781750,
@@ -109195,8 +109168,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Alcohol Empire - unusual mixture of real-time strategy and card game. Use a variety of cards and a range of buildings you can buy or build to gain an advantage and defeat your opponents!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921270/header.jpg?t=1653173874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921270/header.jpg?t=1653173874",
+    "coop": true
   },
   {
     "appId": 1977440,
@@ -109303,8 +109276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Planet A is a purposeful Metaverse. A geo-spatially correct Digital Twin that has been created created for gameplay and education, and getting to know places that may or may not-yet exist in the real world. This is just the beginning - start your journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918590/header.jpg?t=1652998024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918590/header.jpg?t=1652998024",
+    "coop": false
   },
   {
     "appId": 1962530,
@@ -110464,8 +110437,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Descend deep in the dungeons of Catharsis to reclaim what you've lost. Dive into this First Person Dungeon Crawler featuring a grim aesthetic with a heavy focus on character growth, exploration and customization!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1917260/header.jpg?t=1737218817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1917260/header.jpg?t=1737218817",
+    "coop": false
   },
   {
     "appId": 1805700,
@@ -110842,8 +110815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "唐风还是和风，野史还是仙侠，一款全新画风的仙侠游戏等你来体验。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920820/header.jpg?t=1647586924"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920820/header.jpg?t=1647586924",
+    "coop": true
   },
   {
     "appId": 1896770,
@@ -111022,8 +110995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astral Slider is an immersive time-attack laser racer. Slide through a number of different astral cyberworlds and blast your way past obstacles to increase your speed and beat your top scores. Play flatscreen or in VR.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916930/header.jpg?t=1646948292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916930/header.jpg?t=1646948292",
+    "coop": false
   },
   {
     "appId": 1915660,
@@ -111094,8 +111067,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The World is Binary, a 3D visual novel, takes you on a journey of good and evil, science and religion, and questions what is true or false. The experience explores the ideas of love and fear, and offers practical steps on how you can improve your life and change the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918260/header.jpg?t=1646762009"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918260/header.jpg?t=1646762009",
+    "coop": false
   },
   {
     "appId": 1254130,
@@ -132419,15 +132392,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5245660,
-    "name": "EEL KNOW:Perfect Pitch　DEMO",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Boing! Watch the pitch pop up! An addictive pitch quiz game you won't be able to put down! Use the length of the garden eels as your clue to guess the correct pitch. Enjoy a relaxing pitch training experience you can play in just a few minutes, together with your cute, stretching eel friends.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245660/b5287cb8a634332ac6b12f6da8df80297d5cac35/header.jpg?t=1792471149",
-    "coop": false
-  },
-  {
     "appId": 5230880,
     "name": "Whodunit Sudoku Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Help Dad Relax and Enjoy His Bath Time in This Fast-Paced Score Chasing.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137300/header.jpg?t=1787852616",
+    "coop": false
+  },
+  {
+    "appId": 5252620,
+    "name": "Happy Happy Little Shop Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Run a little shop that fixes people's moods. Serve customers, deal with six difficult siblings, and make choices that shape your shop, your family, and the whole town.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252620/9c3d1d72329624c0e23767f889b313a9472e18f2/header.jpg?t=1796151986",
+    "coop": false
+  },
+  {
+    "appId": 5242300,
+    "name": "Keycap Co Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242300/4a82a983479a0c58df1d741a6d0821d0392511ef/header.jpg?t=1790522397",
+    "coop": false
+  },
+  {
+    "appId": 5268590,
+    "name": "IncrementalOS Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268590/bd153a956c25cc7d248217f12f16924a24665f33/header.jpg?t=1790519973",
+    "coop": false
+  },
+  {
+    "appId": 5304150,
+    "name": "DrpDrv Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304150/3406ba31be6c7bd861a59051ba5d95828dd5a1b8/header.jpg?t=1790513447",
     "coop": false
   }
 ];
