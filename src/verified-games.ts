@@ -39413,15 +39413,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386260/ce8ce281a7313d2e58dfb43ba9d522bcbd955680/header.jpg?t=1791676138"
   },
   {
-    "appId": 5243520,
-    "name": "Direlands: Extraction Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243520/748ba57e83932ed27cab907ff423ec7c7600364d/header.jpg?t=1792192531"
-  },
-  {
     "appId": 5389040,
     "name": "Infinite Night 2 Demo",
     "kind": "demo",
@@ -47167,8 +47158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore Novariel, a procedural generated land filled with various slimes. Fight your way through and gain rewards fitting your achievements. IMPORTANT: The game is currently playable but in a really basic state. It is currently not under active development anymore!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912980/header.jpg?t=1762172477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912980/header.jpg?t=1762172477",
+    "coop": false
   },
   {
     "appId": 3657100,
@@ -47780,7 +47771,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Underground is a first person urban exploring horror game where you explore a mysterious subway system, find useful loot inside of the abandoned buildings, and escape the creatures lurking in the dark. Will the train take you home—or deeper into the nightmare?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729730/435b3242e1b9cd5357558a29a9199e2554033e39/header.jpg?t=1792504033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729730/435b3242e1b9cd5357558a29a9199e2554033e39/header.jpg?t=1797008396"
   },
   {
     "appId": 3634950,
@@ -93301,8 +93292,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ethereal Rift is a procedurally generated ARPG based around crafting builds, gathering items and hack and slash combat. Play with up to 4 players in this dark fantasy adventure, slaying huge creatures and dark spirits to bring peace to the middle worlds.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909850/header.jpg?t=1706140226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909850/header.jpg?t=1706140226",
+    "coop": true
   },
   {
     "appId": 2423590,
@@ -96730,8 +96721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The world ended…But the fun didn’t! Race solo, or with your pals across the adorable post-apocalyptic world of Tray Racers! Grab a tray, surf the dunes, and get ready to SLIDE, DRIFT and TRICK your way to the finish line in this cute and colorful party racer, built for online multiplayer! YAHOOOOOO!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913870/header.jpg?t=1785842333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913870/header.jpg?t=1785842333",
+    "coop": true
   },
   {
     "appId": 2007570,
@@ -105613,8 +105604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grab a friend and build your very own battle bot. Add weapons to you bot and take your creation into battle against another team in online combat. Communicate with your partner to control your bot. You both control every part but each part has had their controls split between the both of you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910720/header.jpg?t=1661972431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910720/header.jpg?t=1661972431",
+    "coop": true
   },
   {
     "appId": 2020850,
@@ -108655,8 +108646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Qwilight is the most feature‑rich free BMS/BMSON player, offering diverse game modes, broad hardware support, rich online features, and easy accessibility. Community‑driven challenges and profile titles expand through the official Discord.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910130/82026fb9c9f6edc36dd5f09ed84106206f174df5/header.jpg?t=1796569923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910130/82026fb9c9f6edc36dd5f09ed84106206f174df5/header.jpg?t=1796569923",
+    "coop": true
   },
   {
     "appId": 1991570,
@@ -109582,8 +109573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Desolate Shores is a single player shooter game based in a Mars of the future. You have landed on one of the new islands that dot the land. Find your superior office and follow instructions to collect what you need and escape",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910330/header.jpg?t=1704027239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910330/header.jpg?t=1704027239",
+    "coop": false
   },
   {
     "appId": 1978290,
@@ -109834,8 +109825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this first-person VR-Horror game, you wake up in the middle of an empty circus arena, with a syringe in your arm and the feeling of being watched. Solve puzzles and discover clues to unveil the tragic backstory and find your way out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913960/header.jpg?t=1776675868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913960/header.jpg?t=1776675868",
+    "coop": false
   },
   {
     "appId": 1551220,
@@ -109915,8 +109906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A strategic fast-paced MOBA-styled game where you play as a team to complete objectives against the opposing team. Play as unique agents with a third-person view and use their abilities to change the outcomes of the chaotic battle arena with various game modes! No pay to win, just pure skill!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912170/header.jpg?t=1676083573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912170/header.jpg?t=1676083573",
+    "coop": true
   },
   {
     "appId": 1355770,
@@ -110140,8 +110131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take the Throne is a massively multiplayer battle royale game with up to 25 players in a free-for-all bloody fight to be the last one alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914570/header.jpg?t=1705004583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914570/header.jpg?t=1705004583",
+    "coop": true
   },
   {
     "appId": 1761220,
@@ -111139,8 +111130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This game is a 2D platformer game that becomes a ball and travels. You can't move on your own, but you'll reach the top if you tilt the ground and climb it. Don't ever give up. The top of the lonely world is always waiting for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910740/header.jpg?t=1667562654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910740/header.jpg?t=1667562654",
+    "coop": false
   },
   {
     "appId": 1190150,
@@ -134855,6 +134846,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "&quot;Echo&quot; is a puzzle/horror adventure game. Exploring the darkness, find your password and escape",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132180/header.jpg?t=1724063426",
+    "coop": false
+  },
+  {
+    "appId": 5305150,
+    "name": "Master of Arms Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305150/f9b019bebf1f67640f157d14da3b4d24a281d7d2/header.jpg?t=1790572383",
     "coop": false
   }
 ];
