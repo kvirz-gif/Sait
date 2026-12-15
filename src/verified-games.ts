@@ -46529,7 +46529,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Death Game Hotel is an intense VR poker battle, blending high-risk gambling with survival. Face off in Death Poker, where you bet more than chips—you risk your body parts! Death Game Hotel, a White Owls® game",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636230/d8841600c390e1c373993419d237ad1ecd4859d0/header.jpg?t=1795773203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636230/d8841600c390e1c373993419d237ad1ecd4859d0/header.jpg?t=1796805866"
   },
   {
     "appId": 3394530,
@@ -46879,7 +46879,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight and train with powerful Jutsu to rise through the ranks of your village in a ninja open-world MMORPG. Join over a hundred thousand players worldwide. Play now for free!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674010/d96c3376e1f2559c6d78f518a7c9fb0dcc91fb5d/header.jpg?t=1792344756",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674010/436c77e9c7a6b3bbe282875b576e4cfed17a67c0/header.jpg?t=1797312417",
     "coop": true
   },
   {
@@ -47096,7 +47096,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Super Cloud Fight allows you to experience a unique way of aerial combat with customizable planes, special combat maneuvers and powerups. Play with AI bots, friends or competitors!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697730/9b9c293734e8c9cf8ada0f4506325987c29c4afc/header.jpg?t=1794156481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697730/9b9c293734e8c9cf8ada0f4506325987c29c4afc/header.jpg?t=1796545865"
   },
   {
     "appId": 3557480,
@@ -62426,15 +62426,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146040/307a9f41fd154e1d7fded46101fc6a87c357d3af/header.jpg?t=1790171696"
   },
   {
-    "appId": 5242130,
-    "name": "Clairvoyage: The Lighthouse Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A short, singleplayer time-loop puzzle game in which you restore a lighthouse to prevent a shipwreck that has already happened. Hunted by shadows across an island, you unfold the lighthouse keeper’s tragic story and piece together a way to end the nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242130/c126d1e1b3c7b98bee7410b794b3c51ac54e6745/header.jpg?t=1793707830"
-  },
-  {
     "appId": 5254510,
     "name": "Love Joy Happiness Demo",
     "kind": "demo",
@@ -66773,15 +66764,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145620/0119d6385a7a49a6e9149a30b48c0a01afc6fb42/header.jpg?t=1791376852"
   },
   {
-    "appId": 5242600,
-    "name": "OKTOFYBER Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242600/5a53585cc5ed0be42204749c9d3f1c3d1b5e96e0/header.jpg?t=1789643346"
-  },
-  {
     "appId": 5158670,
     "name": "Boundary Cage Demo",
     "kind": "demo",
@@ -67095,15 +67077,6 @@ export const verifiedGames: Game[] = [
     "description": "You find a terrified young man hiding in your apartment hallway. The twist? He just escaped from your sadistic boss. Desperate for college tuition, this brilliant art student was tricked by a shady agency. Now, hide him, protect him and plot your revenge. Your choices dictate his fate!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047010/b205a031612f51642b5972e372fbb5367313cfa0/header.jpg?t=1789520588"
-  },
-  {
-    "appId": 5242560,
-    "name": "Baby Peak Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Baby Peak is a chaotic, physics-based multiplayer platform game where four babies race at the same time, and where reflexes and strategy collide. Your goal is simple: jump, climb, sabotage your rivals, and be the first to reach the golden pacifier. Explore the party modes and different levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242560/b0f85e2e5f50374cf1897e8718897027023789a3/header.jpg?t=1789508307"
   },
   {
     "appId": 5245730,
@@ -97486,8 +97459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nav charts are required for Colony Cephea, the first human colony outside of the Milky Way. Be our guiding light as humanity steps to the precipice of greatness. A short experimental, horror adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909450/header.jpg?t=1678929901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909450/header.jpg?t=1678929901",
+    "coop": false
   },
   {
     "appId": 2179220,
@@ -98530,8 +98503,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Unblocking is a casual VR game based on dragging piece blocks to clear lines/boards. It supports 3 game modes: Puzzle (multiple levels), Relax (time limit mode) and Arcade (lifes based mode)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908260/header.jpg?t=1686786697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908260/header.jpg?t=1686786697",
+    "coop": false
   },
   {
     "appId": 2154940,
@@ -102229,8 +102202,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hoogie hates visitors, perhaps? Find yourself in a dark forest where you must find different of number keys around the forest for a week before Hoogie finds you. Collect them all before then and after.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908730/header.jpg?t=1731185834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908730/header.jpg?t=1731185834",
+    "coop": false
   },
   {
     "appId": 2191920,
@@ -104956,8 +104929,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have a dream... but the clock is ticking. Your determination and your own two fists are all you have left. Make them count. 30 Days to be the Best is a 3D fighting game with RPG and time management elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908490/header.jpg?t=1794719750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908490/header.jpg?t=1794719750",
+    "coop": false
   },
   {
     "appId": 1942530,
@@ -108313,8 +108286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This small Narrative Point &amp; Click (Puzzle) game is about the mental health struggles of a adolescent high school dropout who's lost at life. Find out what they're struggling with, you might even recognize some things from your own life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908870/header.jpg?t=1745449883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908870/header.jpg?t=1745449883",
+    "coop": false
   },
   {
     "appId": 1983430,
@@ -110374,8 +110347,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Come play Nonogram Kingdom, a world where you can explore a whole range of different places by solving nonogram puzzles and unlock amazing prizes that allow you to customize your game. These puzzles are fun and a great way to keep your brain active and to challenge yourself daily.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909240/header.jpg?t=1672841782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909240/header.jpg?t=1672841782",
+    "coop": false
   },
   {
     "appId": 1494910,
@@ -110410,8 +110383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A modern game inspired by many popular 1980s arcade games that depicts a student locked inside of a school. You will need to trade for and collect corn to escape. You will also need to run away from Dr. Small and the teachers",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909040/header.jpg?t=1649865738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909040/header.jpg?t=1649865738",
+    "coop": false
   },
   {
     "appId": 1908140,
@@ -110743,8 +110716,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Planet after us is an RPG in an open 3D world, a feature of the game is the ability to put several guns on a fighter and at the same time the speed of the projectiles is comparable to the speed of the player’s movement, in order to hit the target, need to calculate the trajectory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909030/header.jpg?t=1696618409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909030/header.jpg?t=1696618409",
+    "coop": false
   },
   {
     "appId": 1739420,
@@ -111013,8 +110986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to VRuseum, a virtual experience designed by Secondarybounce that invites the user to explore, through a 10,000m2 architectural space, a selection of world-renowned digital artists curated by Boldtron.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909230/header.jpg?t=1688545090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909230/header.jpg?t=1688545090",
+    "coop": false
   },
   {
     "appId": 1908670,
@@ -111022,8 +110995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Charlie in the Moistverse of madness is a small fangame made to celebrate the amazing Moistverse meme that took the world by storm. Feel the power of screaming &quot;YEAA BABY&quot; from the top of your lungs to put fear on your enemie's hearts. This game truly makes you feel.. like Critical.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908670/header.jpg?t=1646994421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1908670/header.jpg?t=1646994421",
+    "coop": false
   },
   {
     "appId": 1875540,
@@ -132284,15 +132257,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5242830,
-    "name": "Silberheim Evolving Card Game Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Your First Step into SilberheimThe demo offers your first playable glimpse of Silberheim Evolving Card Game. Master its first lessons to prepare for release, and explore Silberheim through the hand-painted artwork and lore of its cards.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242830/c9b386261e8826a08e28735a702307892fca00d1/header.jpg?t=1796853451",
-    "coop": true
-  },
-  {
     "appId": 5313290,
     "name": "Remains on the bus Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126870/49d3b3b70a1eb36d7eb927365e562b537b750011/header.jpg?t=1790616549",
+    "coop": false
+  },
+  {
+    "appId": 3066060,
+    "name": "Smashing Simulator Idle",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Incremental game about smashing with unfolding gameplay and two prestige layers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066060/header.jpg?t=1746247138",
+    "coop": false
+  },
+  {
+    "appId": 3139720,
+    "name": "Cast Iron Flowers",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "a VR experience of the Chinese intangible cultural heritage program - Cast Iron Flowers",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139720/header.jpg?t=1725521173",
+    "coop": false
+  },
+  {
+    "appId": 2888860,
+    "name": "Go! Go! Hamster Chef!",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Help Hamster Chef cook yummy dishes and deliver them to his animal pals in this short, colorful, and definitely-not-spooky adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888860/header.jpg?t=1724092899",
+    "coop": false
+  },
+  {
+    "appId": 3132180,
+    "name": "Echo",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "&quot;Echo&quot; is a puzzle/horror adventure game. Exploring the darkness, find your password and escape",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132180/header.jpg?t=1724063426",
     "coop": false
   }
 ];
