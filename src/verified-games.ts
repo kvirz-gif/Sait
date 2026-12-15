@@ -27862,8 +27862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🔥 Chapel 3-D: The Ascent is a break-neck, violent boomer shooter inspired by classics of the genre. Experience the story behind the events of Cathedral 3-D and make your enemies regret ever crossing your path. Become a beast and let loose. 🔥",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904680/header.jpg?t=1793362957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904680/header.jpg?t=1793362957",
+    "coop": false
   },
   {
     "appId": 2978370,
@@ -45080,7 +45080,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The free demo of Doc Tommy: The Vig. You owe the Doc ten grand: answer questions about Our Business to pay it down. Twenty questions from the real board, all six categories, every difficulty, in High Stakes or Open Play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368640/f03187fccb66b35353192d73cc6382693b7a73df/header.jpg?t=1791401395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368640/c6ae04949455fdadcf784a08dd15db944375aa5e/header.jpg?t=1796681106"
   },
   {
     "appId": 5328680,
@@ -45251,7 +45251,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Hollow have come for the Reach. Take command of CNS Keystone, the Concord's only fleet station that can jump: aim its Prime Battery, build defences under fire and break flagship after flagship across a war of 24 systems. Alone or with a friend in online co-op.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375810/91c3bd43ecff41c6b08069b4c1440153f9f3e4d4/header.jpg?t=1796209911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375810/91c3bd43ecff41c6b08069b4c1440153f9f3e4d4/header.jpg?t=1796671048"
   },
   {
     "appId": 5201610,
@@ -45287,7 +45287,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Heal instead of fight. A co-op action JRPG inspired by SNES classics, for up to three on one screen or online. Play instruments to calm the angry creatures of an Asian fantasy world, and watch each one become a friend who brings a little more hope.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791580/5948c3258e6e23d9fdb997cde903a332e7d83ace/header.jpg?t=1793537590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791580/5948c3258e6e23d9fdb997cde903a332e7d83ace/header.jpg?t=1797035158"
   },
   {
     "appId": 5187170,
@@ -45332,7 +45332,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a hacker building cyber defense systems in this retro-futuristic strategy tower defense game. Build your firewall using limited compute power and sector space, connect mods, fight along your defenses running programs and expand to new sectors to protect the Grid from ever-growing chaos.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1792924537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797294970"
   },
   {
     "appId": 5355720,
@@ -45395,7 +45395,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 3D survivor-like roguelite with up to 4-player co-op! Level up, open chests, collect items, learn skills, and choose talents to create unique builds! From melee and ranged combat to crazy combos, every build feels awesome! Team up with friends, mow down hordes, and crush bosses!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120210/93ad4f46b3ad99c5c2cf30d26dbfdb4ce601f82d/header.jpg?t=1795340265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120210/1236074896885b8a62a6c6dbf6d32a485980f25e/header.jpg?t=1797066483"
   },
   {
     "appId": 5369640,
@@ -45404,7 +45404,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A desktop pet panda who lives on your screen. Pat it, squish it, pick it up and toss it, or offer bamboo and watch it react. While you work, it munches, naps, climbs windows, and peeks in from the screen edge, quietly keeping you company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369640/c1c4feffb9dbb48b0776943deac004c72e2aa9d7/header.jpg?t=1793764744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369640/c8414b7ef3b93afa18d227ad9b6ee2f1ccfa6d14/header.jpg?t=1796979087"
   },
   {
     "appId": 5277650,
@@ -45440,7 +45440,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "FOX ARCANA is a pixel art roguelike survivor. You play a fox against hordes of monsters, backed by the creatures you free, in a world that shifts to a new season with every boss you defeat.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326000/8280b6522ddfe9a76b7a01fdd8f026ba45639432/header.jpg?t=1795547425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326000/8280b6522ddfe9a76b7a01fdd8f026ba45639432/header.jpg?t=1797228185"
   },
   {
     "appId": 5257530,
@@ -53858,15 +53858,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995990/e1875c23b6802e23406759d8fed7dbf630731fd7/header.jpg?t=1794088239"
   },
   {
-    "appId": 5240180,
-    "name": "DichrowarMelee Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A 2D pixel-art asynchronous PvP auto-battler. Build and refine your team through PvE dungeons to earn gear and progression, shape unique builds via skill trees and equipment synergies, and compete against other players’ teams in asynchronous PvP battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5240180/f4fe4eaa3c4a3f8d8dcac0a13bd4ad81bcf3a194/header.jpg?t=1792192529"
-  },
-  {
     "appId": 5323060,
     "name": "Backrooms Insane Demo",
     "kind": "demo",
@@ -61261,8 +61252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Betrayed by his own servants, Byle - The former King of Hell - was exiled from his kingdom to the Human World. Now Byle rolls through a world much larger than him looking for a way back home. Attempt to always go faster and reach new heights to get Byle's strength back !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903990/header.jpg?t=1732097158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903990/header.jpg?t=1732097158",
+    "coop": false
   },
   {
     "appId": 3308210,
@@ -104974,8 +104965,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An online game that you'll play with 3-11 players as a Prisoner or a Guard and will try to escape or prevent escapes. Loot, Craft, and make your way to the exit, or investigate and arrest wanted players as a guard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904820/header.jpg?t=1680162167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904820/header.jpg?t=1680162167",
+    "coop": true
   },
   {
     "appId": 1908490,
@@ -106225,8 +106216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free Prologue to Technicity, a first-person city-building game with powerful tools that allow you to build faster and bigger. Design your own construction blocks and furniture in factories, terraform the open world, use vehicles to travel in cities that you or your friends create in solo or co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903510/header.jpg?t=1728762746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903510/header.jpg?t=1728762746",
+    "coop": true
   },
   {
     "appId": 1979240,
@@ -108403,8 +108394,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race with friends through dangerous obstacle courses in this action-platformer. Hop quickly to survive obstacles, compete with friends, and win prizes. Enjoy infinite replayability, leaderboards, customizations, cross-platform support, and perfect controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1905900/header.jpg?t=1791335292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1905900/header.jpg?t=1791335292",
+    "coop": false
   },
   {
     "appId": 919290,
@@ -109321,8 +109312,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Race through spellbinding worlds on magic brooms and craft crazy hexes to leave your opponents in the dust in this action-packed, magical arcade racer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903640/header.jpg?t=1709307470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903640/header.jpg?t=1709307470",
+    "coop": true
   },
   {
     "appId": 1924510,
@@ -109744,8 +109735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Retro Karting 22. Your reaction time, decision making and driving skills will be tested to the limit! Choose your character and kart and drift your way to victory! Race your own ghost images in this single player, time trial based, indie karting game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906070/header.jpg?t=1672255357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906070/header.jpg?t=1672255357",
+    "coop": false
   },
   {
     "appId": 1940310,
@@ -110014,8 +110005,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "My Pet Rock is a collection of mini games inspired by early arcade games and modern endless runners. If you are looking for a fun, aesthetically pleasing and relatively casual game to play then My Pet Rock is for you. Come and customize your newest pet, while earning the highest scores around.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904400/header.jpg?t=1676468219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904400/header.jpg?t=1676468219",
+    "coop": false
   },
   {
     "appId": 1962920,
@@ -110464,8 +110455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Early Access",
     "description": "Comrade Quack is a fun, hybrid, third person tower defense game aimed at young adult audiences! Play as Comrade Quack to defend the Mother Pond from filthy Capitalist Pigs with an array of combat turrets, barriers, and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904050/header.jpg?t=1649784583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904050/header.jpg?t=1649784583",
+    "coop": false
   },
   {
     "appId": 1887330,
@@ -111229,8 +111220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Aranet, space is connected through mirrors. You are an agent in Aranet and you need to learn the physics in this planet and fight for resources.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906100/header.jpg?t=1646616941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1906100/header.jpg?t=1646616941",
+    "coop": true
   },
   {
     "appId": 1673670,
@@ -134855,6 +134846,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try Serv-Bot's Firewall free: hold the Grid against Greeb's cyber-threats for up to 29 cycles on Normal difficulty. The full game adds endless cycles, Easy/Hard/Insane, Legendary powers, 42 Steam achievements and leaderboards.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234050/9a8188811889c3cf79a9eb8b9a2f6f924ec773cc/header.jpg?t=1791263591",
+    "coop": false
+  },
+  {
+    "appId": 3150660,
+    "name": "Gulping snake",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Gulping Snake is a simple, but not easy, 2D puzzle game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150660/header.jpg?t=1724750889",
     "coop": false
   }
 ];
