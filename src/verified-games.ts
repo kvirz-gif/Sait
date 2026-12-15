@@ -7783,8 +7783,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Iron Online is a new indie PvP MMO in Early Access! Designed around player vs player world events. Join our Discord! The invitation link is available on the game's login page. Still has lots of bugs! I'm working through them, please be kind for now.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930320/6f8ccaf682fbc40772cdc585fce8cf32750e4d8f/header.jpg?t=1793016342"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930320/6f8ccaf682fbc40772cdc585fce8cf32750e4d8f/header.jpg?t=1793016342",
+    "coop": true
   },
   {
     "appId": 5288120,
@@ -41182,8 +41182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lost Lives is a multiplayer 2D shooter with RPG elements set in the post-Soviet wasteland. Fight players in PvP or stand against hostile factions in co-op and endless survival. Hunt for loot, sell it for profit, and build a loadout that fits your playstyle. The right gear means life or death.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929230/header.jpg?t=1787305207"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929230/header.jpg?t=1787305207",
+    "coop": true
   },
   {
     "appId": 3917990,
@@ -50921,7 +50921,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The modern way to play NetHack. Master a deep, turn-based traditional roguelike with hand-drawn tiles, full voice acting, and 7 difficulty levels. 100% free and open source with zero ads, paywalls, or microtransactions.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1796146522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1796654678"
   },
   {
     "appId": 2952070,
@@ -66780,15 +66780,6 @@ export const verifiedGames: Game[] = [
     "description": "PYR is a first-person endless runner where speed is everything. Slash enemies, parry incoming attacks, chain movement boosts, and upgrade your loadout to outrun the darkness consuming the world. Every run is a chance to push further. The faster you run, the longer you survive!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199880/44d09b1023862faebee9adebe9835db11e0e1177/header.jpg?t=1789596272"
-  },
-  {
-    "appId": 5251290,
-    "name": "Rune Tale Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Rune Tale is an incremental auto exploration game where you harvest and utilize rune energy by matching sets on an expanding grid to level up and become an all powerful wizard.Match Runes to earn exp and level up.Invest Skill Points in a unique upgrade tree to grow in power.Solve Rune Word Puzzles to unlock customizable spells.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251290/8e0bfad144a5879928f3dd367515817db696980b/header.jpg?t=1792430369"
   },
   {
     "appId": 5234990,
@@ -101203,8 +101194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an epic journey, conquer levels for prizes, recruit unique fighters, wield new weapons, and engage in online multiplayer. Customize your fighters and bet in esports arenas for added excitement and rewards!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930340/header.jpg?t=1703713800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930340/header.jpg?t=1703713800",
+    "coop": true
   },
   {
     "appId": 1986470,
@@ -105892,8 +105883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Alice, Alice, the Red Queen is missing. The queen has been dismembered and Alice must find all her pieces. A horror-fantasy yuri visual novel filled with death, love, and forgotten memories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930440/header.jpg?t=1784053051"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1930440/header.jpg?t=1784053051",
+    "coop": false
   },
   {
     "appId": 2077550,
@@ -106243,8 +106234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Rat Royal is an exhilarating, asymmetrical multiplayer game! Embark on thrilling adventures as cunning rats, tasked with unleashing chaos, or take on the role of an exterminator on a mission to eradicate them. With unique mechanics and fast-paced gameplay, every game is full of strategy and tension.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928900/header.jpg?t=1747076058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928900/header.jpg?t=1747076058",
+    "coop": true
   },
   {
     "appId": 2089000,
@@ -108007,8 +107998,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D Online RPG where you can become the most wanted pirate, the strongest bounty hunter or even the highest-ranking Marine! Customize your character to be uniquely yours, level up and find treasures. Start your adventure in the world of Pirate Souls now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929990/header.jpg?t=1795756954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929990/header.jpg?t=1795756954",
+    "coop": true
   },
   {
     "appId": 1342630,
@@ -108133,8 +108124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Corleone Online is a MMORPG 2D game full of guns!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928790/header.jpg?t=1656106706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928790/header.jpg?t=1656106706",
+    "coop": true
   },
   {
     "appId": 1973450,
@@ -109384,8 +109375,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Go your own way! !! There is no fixed path for this game! The way you want to go! An open world racing game where you can become a small hamster and run around freely.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929830/header.jpg?t=1715743471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929830/header.jpg?t=1715743471",
+    "coop": true
   },
   {
     "appId": 1946150,
@@ -109744,8 +109735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A turn-based story-adventure sci-fi role-playing game. It's not big, the player's operation is very simple, just watch the plot, operate the movement and quickly select it in the battle interface. There are some simple side differences, and the overall exploration is up to two hours.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928800/header.jpg?t=1651685695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928800/header.jpg?t=1651685695",
+    "coop": false
   },
   {
     "appId": 1927080,
@@ -110599,8 +110590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You Assault A Island What Is Under Russian Control and you need to destroy enemy vehicles and supplies and there will be mission to do or free roam around the map or you could build build a base with the money you will have to get the player is a a robot show is being controlled by human",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929650/header.jpg?t=1736297792"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929650/header.jpg?t=1736297792",
+    "coop": false
   },
   {
     "appId": 1909030,
@@ -134570,15 +134561,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5250750,
-    "name": "SUPER-TYPE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250750/faa1b7533ebf540fde148476799cf34ebff09cbf/header.jpg?t=1790700494",
-    "coop": false
-  },
-  {
     "appId": 5153430,
     "name": "AFTERMATH: Bunker Trader Demo",
     "kind": "demo",
@@ -134856,5 +134838,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185180/6b4583395c68c34b65b7b568cd9b206ce0947e36/header.jpg?t=1790447228",
     "coop": true
+  },
+  {
+    "appId": 3075690,
+    "name": "Pudding",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "This is a game about pudding :)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075690/header.jpg?t=1722620793",
+    "coop": false
+  },
+  {
+    "appId": 3027960,
+    "name": "Qazaq: Son of the Sun",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Qazaq: Son of the Sun - a single-player first-person open-world game with puzzles set in Kazakhstan, where you are the last surviving Qazaq saved by the Sun God.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027960/header.jpg?t=1743593017",
+    "coop": false
   }
 ];
