@@ -51569,7 +51569,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The 3D anime-style shooting game &quot;E.T.E&quot; is launching early access soon. It offers three unique environments—sea, land, and air—plus a system for developing female characters and mechas. Famous voice actresses like Sakura Tange, Kana Hanazawa, Rie Tanaka, and Mikako Komatsu voice the characters.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450390/1b74ab4d42398adf0c910c51cd23bed658b005e5/header.jpg?t=1755396085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450390/1b74ab4d42398adf0c910c51cd23bed658b005e5/header.jpg?t=1796623415"
   },
   {
     "appId": 3060550,
@@ -51983,7 +51983,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You are hunted by a rogue computer program. Avoid the bot either by yourself or cooperate with others while attempting to collect electrical components around the world to activate beacons to open the escape hatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230330/header.jpg?t=1796057946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230330/header.jpg?t=1796924244"
   },
   {
     "appId": 3364980,
@@ -54648,15 +54648,6 @@ export const verifiedGames: Game[] = [
     "description": "What would life look like as a florist on Pont Notre-Dame in late 15th-century Paris? Personalize your home and shop, carry on your legacy, and grow flowers using real cultivation principles. The final page of the Guide Book may just be the first page of your real-life botanical journey.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296340/ff82b286af0f1b8564ac0511a89ecdc256d5fdbd/header.jpg?t=1793893941"
-  },
-  {
-    "appId": 5252030,
-    "name": "Intend System Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Strictly for mouse users. Try this right now: Pick a line on your screen—like a browser border and intend: &quot;Don't let me cross this line&quot;. Slowly move your cursor toward it and try to cross it. See how it gets stopped on its own? This mechanism is where our subconscious control exercises start.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252030/f720136a678a7825f5e1594993de86830f458440/header.jpg?t=1795964090"
   },
   {
     "appId": 5310090,
@@ -62390,15 +62381,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151870/15c454fca76ca0bff82b748d51c993778a30f14e/header.jpg?t=1790153634"
   },
   {
-    "appId": 5252600,
-    "name": "Noir Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Noir is a colorful, dynamic, and challenging platform game. Collect the orbs in each level to reveal the exit portal. Play through hundreds of levels to beat this fast-paced and exhilarating game !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252600/97846940999f891367e29f9030213285871c86c4/header.jpg?t=1793810982"
-  },
-  {
     "appId": 5171780,
     "name": "Karakam: Call of The Dark Manor Demo",
     "kind": "demo",
@@ -66807,15 +66789,6 @@ export const verifiedGames: Game[] = [
     "description": "River Runners is a single player auto-scroller adventure game developed for PC. The player plays against the rapid currents of the river while controlling a log and a merry band of animals, attempting to avoid the various obstacles that appear along the way.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187840/4261bdbe69ed5c552166eabaf69616e46505ae46/header.jpg?t=1789584504"
-  },
-  {
-    "appId": 5251870,
-    "name": "Stellar Broadcast Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Free demo of Stellar Broadcast. Guide humanity’s last colony ship through procedurally generated worlds, dangerous choices, alien encounters, and signal decoding puzzles. Play complete voyages with the standard start. Legacy Point upgrades unlock in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251870/455d9788eccb73c19905ab7b0bb87048ff7c8d08/header.jpg?t=1789987581"
   },
   {
     "appId": 5232180,
@@ -97683,9 +97656,9 @@ export const verifiedGames: Game[] = [
     "name": "bearcycle",
     "kind": "free",
     "genre": "Racing",
-    "description": "bearcycle® combines fast-paced motorcycle racing with wacky platforming madness. Grind, grapple, and rocket your way through the story mode—or create your own custom levels &amp; share them online!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932590/header.jpg?t=1678508107"
+    "description": "bearcycle® combines fast-paced motorcycle racing with wacky platforming madness. Grind, grapple, and rocket your way through the story mode—or create your own custom levels!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932590/header.jpg?t=1797213312",
+    "coop": false
   },
   {
     "appId": 2299920,
@@ -101239,8 +101212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Monster Stalker: Prologue is a free independent version of Monster Stalker, tells the early stage story of Monster Stalker. It combines card battle and RPG. Aliens invade earth and monsters are coming. You will build deck, fight various monsters and get teammates. Go fight and save earth!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1936710/header.jpg?t=1673424075"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1936710/header.jpg?t=1673424075",
+    "coop": false
   },
   {
     "appId": 2059280,
@@ -101653,8 +101626,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Alice, the protagonist of the game, enters a different world by mistake and finds that all the delicious food she likes has become a monster that can eat people. Alice wants to avoid the monster's pursuit while she wants to defeat the monster through her own wisdom and return to her own world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932730/header.jpg?t=1669785520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932730/header.jpg?t=1669785520",
+    "coop": false
   },
   {
     "appId": 2154630,
@@ -102058,8 +102031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bleeding Abyss is a chaotic, fast paced, overwhelming bullet hell game. Plan and manage your survival by investing your hard earned rewards into resources and unravel the secrets that lie in the underground. Do you have what it takes to escape?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931200/header.jpg?t=1683030883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931200/header.jpg?t=1683030883",
+    "coop": false
   },
   {
     "appId": 2177030,
@@ -105631,8 +105604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Win the battle through various card combinations! Tactical Card Battle RPG!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1933450/header.jpg?t=1716965453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1933450/header.jpg?t=1716965453",
+    "coop": true
   },
   {
     "appId": 1825150,
@@ -108466,8 +108439,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《驯龙物语》是一款治愈系，新生代轻策略回合制游戏，玩家作为“驯龙师”被召唤前来，邂逅冒险伙伴，育成可爱萌宠，共战七罪暗王…展开一场充满友情与治愈的奇幻异世界冒险之旅！游戏在丰富的宠物系统基础上还添加了伙伴羁绊系统、坐骑技能和翅膀系统。让玩家以更轻松的状态，体验爽快的回合策略玩法。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934810/header.jpg?t=1662597375"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934810/header.jpg?t=1662597375",
+    "coop": true
   },
   {
     "appId": 1895300,
@@ -109249,8 +109222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Local Paper Small Town is a 2-player co-op puzzle game about spreading happiness around a quirky papercraft town. Team up with a friend, using a physical newspaper and VR, to discover Smalltown and its charming cast of characters by communicating and relating between both formats.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931980/header.jpg?t=1652855053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931980/header.jpg?t=1652855053",
+    "coop": true
   },
   {
     "appId": 1283690,
@@ -109447,8 +109420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You Deserve a Seat at the Table provides players with the right tools to excel in corporate environments. This 2D Puzzle game offers an exciting alternative to common dull approaches. Ordinary business concepts such as Critical Thinking and Problem Solving are taught through interactive mini-games.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931970/header.jpg?t=1653616324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931970/header.jpg?t=1653616324",
+    "coop": false
   },
   {
     "appId": 1931960,
@@ -109456,8 +109429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BAW’s Pharmacy is a mobile time management and strategy game. Players manage a medical warehouse and sell products to hospitals and clinics. Customers will approach the sales counter and request a specific item for purchase.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931960/header.jpg?t=1653616724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931960/header.jpg?t=1653616724",
+    "coop": false
   },
   {
     "appId": 1910330,
@@ -132932,15 +132905,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5252090,
-    "name": "Draft to Legion Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252090/7fb3af9f8db4b427fac4b4b937fb8f3bfa76dee5/header.jpg?t=1792192542",
-    "coop": false
-  },
-  {
     "appId": 5281590,
     "name": "Into The Country Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Qazaq: Son of the Sun - a single-player first-person open-world game with puzzles set in Kazakhstan, where you are the last surviving Qazaq saved by the Sun God.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027960/header.jpg?t=1743593017",
+    "coop": false
+  },
+  {
+    "appId": 5226200,
+    "name": "Goblin Dodge Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226200/6900cd29f27c051da7f43df896cbbb3402d9b8b1/header.jpg?t=1790435426",
+    "coop": false
+  },
+  {
+    "appId": 5300520,
+    "name": "Graphmat Demo",
+    "kind": "demo",
+    "genre": "Design & Illustration",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300520/6592b15fd5587a6fed3a06fbaed3a173ef55b6fc/header.jpg?t=1792192574",
+    "coop": false
+  },
+  {
+    "appId": 5260140,
+    "name": "传家 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "《传家》是一款以民国为背景的族谱推理游戏。你将扮演受托调查的律师，翻阅报刊、尘封卷宗与函件，比对照片中的面孔，从零散记载中追查陈氏族人的身份与亲缘关系。通过检索、比对与推理，逐步把人物放回族谱中恰当的位置，让模糊的关系变得清晰。本试玩版提供部分调查内容，可体验资料检索、人物辨认与族谱编修的核心玩法。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260140/74f899b9c229d569300a83b017861c8e132324c4/header.jpg?t=1790418797",
+    "coop": false
+  },
+  {
+    "appId": 5253560,
+    "name": "ハルシネーション Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253560/d0863e52143fad35da2f47c797bad3291573507e/header.jpg?t=1795942871",
     "coop": false
   }
 ];
