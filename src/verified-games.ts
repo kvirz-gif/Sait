@@ -46672,8 +46672,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You arrive in a small village as a fortune-teller who reads the future in tea leaves. But an apocalyptic vision leads you to question its tranquillity. What if you had a part to play in this? Ready your cups and tea leaves, as the future of this village will be shaped by four unusual visitors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938770/e8018d2dab5f075585d3315d4c0f9072ca02cc39/header.jpg?t=1750147410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938770/e8018d2dab5f075585d3315d4c0f9072ca02cc39/header.jpg?t=1750147410",
+    "coop": false
   },
   {
     "appId": 3472700,
@@ -52541,7 +52541,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Click your way through Clickoin - a sleek clicker game where every coin press brings unique skins! Earn up to 4 steam drops per hour, unlock stunning visuals, and grow your collection with clever in-game mechanics.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401350/182c050b4b51b5a390b216ef79f2f2d1048eb2bf/header.jpg?t=1743976618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401350/182c050b4b51b5a390b216ef79f2f2d1048eb2bf/header.jpg?t=1796691807"
   },
   {
     "appId": 3576430,
@@ -52757,7 +52757,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "OWL is top down, rogue like bullet-hell that you can play with up to 1 friend. Everything is in beat, including your and the enemies attacks. With each new Instrument, new attack patterns unfold for you which will take you to your final obstacle; The Meowestro, the source of dissonance.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416680/3cc8e1e02913c13cea6d486ef40b9346b3221007/header.jpg?t=1794919758"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416680/3cc8e1e02913c13cea6d486ef40b9346b3221007/header.jpg?t=1796925116"
   },
   {
     "appId": 3564370,
@@ -58745,15 +58745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300750/335c033b82d843a5697bb925d39d73d9aa6bd9af/header.jpg?t=1790445065"
   },
   {
-    "appId": 5253320,
-    "name": "KYOTIKYO Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A relaxing first-person adventure where you play as a cat detective. Explore voxel environments, discover hidden animals, pet them, and complete quests to find specific pets. Enjoy the cozy atmosphere of KYOTIKYO.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253320/2c340b1ccc5c6e34219184eba4290acb878f2eef/header.jpg?t=1790440356"
-  },
-  {
     "appId": 3850570,
     "name": "Tidy Up Mall Demo",
     "kind": "demo",
@@ -63459,15 +63450,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3866600/5ec69da146bbe2932f31efe804ad103a4ce98f1f/header.jpg?t=1791086659"
-  },
-  {
-    "appId": 5253640,
-    "name": "Soul of Slime Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253640/0b68adadcf33f9dceb84986c483726961cb95354/header.jpg?t=1790906699"
   },
   {
     "appId": 5214450,
@@ -77038,8 +77020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gabriel's Auditory Playground has no graphics, no visuals, no way to experience the gameplay with your eyes. In Gabriel's Auditory Playground, your eyes have no use. Put your ears to the test and play through mini-games designed without sight in mind!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937700/header.jpg?t=1713443381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937700/header.jpg?t=1713443381",
+    "coop": false
   },
   {
     "appId": 2807190,
@@ -93544,8 +93526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This stand-alone prologue puts you in the tiny shoes of Grace Saunders – an 11-year-old girl delivering a letter, when things go horribly wrong… Experience the unique 1920s horror atmosphere of Alone in the Dark and prepare for the terror that awaits in Derceto Manor",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938800/header.jpg?t=1727256016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938800/header.jpg?t=1727256016",
+    "coop": false
   },
   {
     "appId": 2413930,
@@ -96514,8 +96496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Loot. Kill. Survive. Can you escape ? (probably not) Zumbi Blocks 2 is the official sequel to the 2013 free browser zombie game. Stuck on an island, cut off from the rest of humanity, you wake up. The secret to breaking free from this place lies asleep, underground. From the soil, zumbies emerge.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941780/header.jpg?t=1785448786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941780/header.jpg?t=1785448786",
+    "coop": true
   },
   {
     "appId": 2340180,
@@ -96757,8 +96739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into a stylized 2.5D metroidvania world. Beat enemies, find and collect items as you progress through a struggling world to finally escape the simulation. Are you ready for this journey?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1936860/header.jpg?t=1734967201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1936860/header.jpg?t=1734967201",
+    "coop": false
   },
   {
     "appId": 2362150,
@@ -97711,8 +97693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Nameless Braves is a kinetic-style Visual Novel. Set in the fantasy continent of Ankh-Seah during a dour era referred to as &quot;The Dark Age&quot;, one young man strives through trials and heartbreak to accomplish his dream of becoming a hero.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941750/header.jpg?t=1708093962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941750/header.jpg?t=1708093962",
+    "coop": false
   },
   {
     "appId": 2241250,
@@ -101104,8 +101086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome in the overstrike arena, a fast-paced competitive 2 versus 2 simulation where your only goal is to take control of the Overdrive and bring into your opponent's goal. Punch your adversaries, wall-ride, destroy and hack the various evolving arenas to get the advantage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937550/header.jpg?t=1675687350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937550/header.jpg?t=1675687350",
+    "coop": true
   },
   {
     "appId": 2098290,
@@ -105748,8 +105730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "1 vs 1 tactical turn-based battle game with tanks",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937910/header.jpg?t=1660820750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937910/header.jpg?t=1660820750",
+    "coop": true
   },
   {
     "appId": 2091980,
@@ -108826,8 +108808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this adventure, you'll travel through a magical library and platform your way through a library lost to time in order to reconnect a father and daughter after tragedy tore them apart. Utilize unique abilities to overcome the library's troublesome obstacles and unlock the pieces of the story!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939570/header.jpg?t=1653667289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939570/header.jpg?t=1653667289",
+    "coop": false
   },
   {
     "appId": 1953510,
@@ -109555,8 +109537,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into this magical underwater adventure. Explore a corrupted environment moving with your two transformations to help fix the disaster that almost ended life around your world. Ellisar is a third person contemplative exploration and adventure game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940310/header.jpg?t=1653302653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940310/header.jpg?t=1653302653",
+    "coop": false
   },
   {
     "appId": 1950020,
@@ -132788,15 +132770,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5253300,
-    "name": "DIGITRE:SUM 10/20 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253300/4bb7b37a32343d41f53abd846cb2c8fb060589a7/header.jpg?t=1792759737",
-    "coop": false
-  },
-  {
     "appId": 3424470,
     "name": "The Day Valentine Died, and So Did I!",
     "kind": "free",
@@ -134849,12 +134822,39 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5253560,
-    "name": "ハルシネーション Demo",
-    "kind": "demo",
+    "appId": 3068680,
+    "name": "Kakuro++",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A clean, ad-free Kakuro / Cross Sums puzzle game with 800 logic grids, from beginner-friendly puzzles to expert challenges. Perfect for fans of Sudoku-style number puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068680/header.jpg?t=1783530003",
+    "coop": false
+  },
+  {
+    "appId": 3105050,
+    "name": "HeartWare",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Yours decisions matters, leading to multiple unique endings that reflect your influence on Iris’s fate.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105050/header.jpg?t=1722429437",
+    "coop": false
+  },
+  {
+    "appId": 2444860,
+    "name": "自由江湖",
+    "kind": "free",
     "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253560/d0863e52143fad35da2f47c797bad3291573507e/header.jpg?t=1795942871",
+    "description": "A text multiplayer online MMO",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444860/header.jpg?t=1796961242",
+    "coop": false
+  },
+  {
+    "appId": 1059640,
+    "name": "Deepsea Salvor",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This highly randomized action roguelike is all about strategic positioning and using powerups to their fullest extent. Look for frequent updates to this early access title.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059640/header.jpg?t=1724274141",
     "coop": false
   }
 ];
