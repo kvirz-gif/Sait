@@ -48464,7 +48464,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Flopball is chaotic, physics-driven football where every match can go wildly wrong. Try the demo on Meadow, play online with other demo players or against bots, and turn the match upside down with five power-ups. Customize your player and get ready to flop.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528710/9afe859a512962704fd1e3f3f62ad98b16f1c6ca/header.jpg?t=1794163640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528710/919ddadeca783dd620e1c055e3580d4c6102dd0c/header.jpg?t=1797241438"
   },
   {
     "appId": 5323250,
@@ -48473,7 +48473,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starfall Defense is a real-time multiplayer tower defense game blending ancient mythology with cosmic sci-fi. Deploy legendary heroes like Pangu and Nuwa, trigger class synergies, and fend off alien swarms! Features 2-player co-op and ranked PvP. Free to play, pure strategy!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/0126a1b3a9fcb6b5b38f69d8a2c99aca0d827760/header.jpg?t=1795572337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/0126a1b3a9fcb6b5b38f69d8a2c99aca0d827760/header.jpg?t=1796992904"
   },
   {
     "appId": 5369820,
@@ -48572,7 +48572,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469930/85adad0ffad6de1c7c6a26faed6651fbff6b7fff/header.jpg?t=1796166087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469930/67c8c348e76c5055cbe04deea7fa89a38d9a0b03/header.jpg?t=1797294466"
   },
   {
     "appId": 5515880,
@@ -48608,7 +48608,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528230/67e1b572eeebd78cdda51c9f72dff91c8d94e2d9/header.jpg?t=1794730261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528230/f41c99669c2ed577c4a949afa0375931821e441e/header.jpg?t=1796699881"
   },
   {
     "appId": 3735690,
@@ -69847,8 +69847,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Slide chunks of the world to solve puzzles and help others. Control an ever-growing set of tiles and mechanics. Explore nine unique areas, unravel the mysteries of the universe, and reconnect the world -- one slider at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916890/86046f9cda97d0705f779cbf2942739260d706f3/header.jpg?t=1776571109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916890/86046f9cda97d0705f779cbf2942739260d706f3/header.jpg?t=1776571109",
+    "coop": false
   },
   {
     "appId": 1177540,
@@ -100852,8 +100852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Hohenheim: Skywards Fly high into the skyes and hope not to fall to the below as the Underbelly is ready to swollow you whole. A 3rd-person Plattformer with environmental puzzle and Randomly generated Maps.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916740/header.jpg?t=1672720955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916740/header.jpg?t=1672720955",
+    "coop": false
   },
   {
     "appId": 2066690,
@@ -105946,8 +105946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Awakened from a deep slumber, six students find themselves trapped inside an abandoned research facility, otherwise known as the &quot;Losinglight&quot;. Escape into a war torn city, and discover the truth behind an otherworldly being like no other.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916920/header.jpg?t=1660680890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916920/header.jpg?t=1660680890",
+    "coop": false
   },
   {
     "appId": 1882950,
@@ -106648,8 +106648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "In a certain sea area in the future, when your fleet is invincible, you will praise yourself for discovering this game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915040/header.jpg?t=1669370115"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915040/header.jpg?t=1669370115",
+    "coop": true
   },
   {
     "appId": 2063050,
@@ -108844,8 +108844,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "An innovative game to play a tabletop role-playing game in VR ! Let’s experience another side of RPGs. There are Game Master version and VR version. In this Game Master version, let's make VR players enjoy the game! You can also record players’ adventures like a movie director with various cameras.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914950/header.jpg?t=1654061810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914950/header.jpg?t=1654061810",
+    "coop": true
   },
   {
     "appId": 1964600,
@@ -109105,8 +109105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Divine Combat is a turn-based strategy game wherein you lead a team to victory against another team. The fights are in top-down view on a grid, much like similar turn-based unit management games. There is no penalty for losing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916000/header.jpg?t=1653425116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916000/header.jpg?t=1653425116",
+    "coop": false
   },
   {
     "appId": 704920,
@@ -110248,8 +110248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is an outdated, public beta for Siren's Call: Escape Velocity. Home is where your body is. And like any good tourist trap, Siren’s Call will do whatever it can to keep you there as long as possible. They will drag you down like crabs in a bucket. They will make this place home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915740/header.jpg?t=1779402058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915740/header.jpg?t=1779402058",
+    "coop": false
   },
   {
     "appId": 1617580,
@@ -110761,8 +110761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The good old Mafia in a virtual space, as close to the offline version. Become the Game Master, invite players and build the game atmosphere as in real life! Or find an open room to join as a player.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915220/header.jpg?t=1653039240"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915220/header.jpg?t=1653039240",
+    "coop": true
   },
   {
     "appId": 1893890,
@@ -111031,8 +111031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Banter or die! Play two hunters who are racing to kill a vampire in a 90s JRPG style comedy. Solve puzzles, kill rats, and tolerate puns. It's like classic LucasArts made a Final Fantasy knock-off. The key to survival is exploring the world and finding things to talk about!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915660/header.jpg?t=1701366509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915660/header.jpg?t=1701366509",
+    "coop": false
   },
   {
     "appId": 1914700,
@@ -111040,8 +111040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The world of Elteria is full of magic and monsters, And the Elteria Hunters are there to fight these monsters and protect the regions from evil. Level up your skill grind for equipment and become the strongest hunter!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914700/header.jpg?t=1729246273"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1914700/header.jpg?t=1729246273",
+    "coop": false
   },
   {
     "appId": 1785820,
@@ -125372,15 +125372,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267900/742b62093b73d4925dc011a68e9d25c85591f1bc/header.jpg?t=1790075293"
   },
   {
-    "appId": 5244420,
-    "name": "Who Gave Them Weapons Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build your crazy squad in this cartoony auto-battler and watch as it turns into total chaos! Equip teams with the silliest gear, crush friends online, or beat enemies in solo challenges. Mix and match warriors, discover powerful combos, and prove your strategy is more insane than the chaos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244420/e82724abc24f8fa9883af566fa96f89df4972888/header.jpg?t=1794793959"
-  },
-  {
     "appId": 5265370,
     "name": "Cosmo Cat: A Cozy Desktop Idler Demo",
     "kind": "demo",
@@ -134855,6 +134846,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305150/f9b019bebf1f67640f157d14da3b4d24a281d7d2/header.jpg?t=1790572383",
+    "coop": false
+  },
+  {
+    "appId": 3137300,
+    "name": "BathDad",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Help Dad Relax and Enjoy His Bath Time in This Fast-Paced Score Chasing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137300/header.jpg?t=1787852616",
     "coop": false
   }
 ];
