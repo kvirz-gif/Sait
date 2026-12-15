@@ -49754,15 +49754,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225550/5078d15139050f2e75bc53e1f25ef42f07a971e1/header.jpg?t=1791223467"
   },
   {
-    "appId": 5255120,
-    "name": "Portentum Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255120/7399a2b21e7eb6115186f62e5623ad5f7945e5f4/header.jpg?t=1792882212"
-  },
-  {
     "appId": 5332590,
     "name": "Primal Tactica Demo",
     "kind": "demo",
@@ -53729,7 +53720,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Become Charon, ferryman of the dead, in a dark fantasy action roguelite. Take souls aboard your boat, brave the deadly rivers of the underworld, and collect their fares. The farther they need to go, the greater the reward — and the greater the risk.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335470/9a6e3fcdc399f449326379848e13bc5d6d009e4c/header.jpg?t=1791218810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335470/9a6e3fcdc399f449326379848e13bc5d6d009e4c/header.jpg?t=1796925408"
   },
   {
     "appId": 5300060,
@@ -54134,7 +54125,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Master a blend of free-form melee combat, fluid platforming and sci-fi exploration in the Elta: Defy All Gods demo. Experience the beginning of the adrenaline-fueled action-platformer and become the champion of your fallen god, Elta.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654930/7cefd26034c7f51e93b036dd27d4ccc619ca301c/header.jpg?t=1793270613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654930/7cefd26034c7f51e93b036dd27d4ccc619ca301c/header.jpg?t=1796388886"
   },
   {
     "appId": 5211430,
@@ -54152,7 +54143,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A semi-idle crafting sim inspired by Path of Exile, for when you still love the loot but not the grind. Forge gear, gamble on affix rolls, and equip the adventurers who quest and delve in your place. Craft their gear, seal their fate.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191680/68aa96e00e5883da4734c39d694db70f2a5b8e90/header.jpg?t=1790868721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191680/68aa96e00e5883da4734c39d694db70f2a5b8e90/header.jpg?t=1796793607"
   },
   {
     "appId": 5202920,
@@ -58844,15 +58835,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301460/de4f0258b32b06ff6f16daad5013141bf3ffaf86/header.jpg?t=1795411041"
   },
   {
-    "appId": 5255330,
-    "name": "King's Cup: The online multiplayer drinking game Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255330/823287cbc4e12265ec47095214eeb9728ca4036c/header.jpg?t=1792192545"
-  },
-  {
     "appId": 4965520,
     "name": "Auto Ball Arena Demo",
     "kind": "demo",
@@ -62613,15 +62595,6 @@ export const verifiedGames: Game[] = [
     "description": "A sudden summer flood in Shuigang City traps ordinary households under their own roofs. Face hunger, thirst, damp, and illness. Take stock of supplies, buy emergency goods from the shop, and call on your neighbors for help.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274110/8ba4a3303835a94255d3a9295e15acdb4fbc279b/header.jpg?t=1791015955"
-  },
-  {
-    "appId": 5255640,
-    "name": "Compression Quota Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Clock in. Pick items off the belt, drop them in the hydraulic press, and slam them into tier-colored scrap. Hit quota or go in the press yourself. A short active incremental game about crushing things for reasons Management won't explain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255640/1fd5b69aa2269e949dc2c599a3968ba4f21956cd/header.jpg?t=1790041559"
   },
   {
     "appId": 5233110,
@@ -74383,8 +74356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The cryptid deck-building auto battler. Hunt for broken combos with cryptids like Bigfoot, Jimothy, Nessie, and the Chupacabra. If somebody's uncle saw it in the woods in 1973, there's a good chance it's a card in Portentum.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836460/7fc1c537ad4c19cfcf5e54b0a0965c941b412b4b/header.jpg?t=1796153930"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836460/7fc1c537ad4c19cfcf5e54b0a0965c941b412b4b/header.jpg?t=1796153930",
+    "coop": true
   },
   {
     "appId": 2213580,
@@ -96775,8 +96748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Sit back, relax and build puzzles to your heart's content. Assemble one of the many included puzzles, or add your own images. Customize size and shape of the pieces for any puzzle. Enjoy Classic mode or try out Zen mode for a new type of puzzle experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946140/header.jpg?t=1765807054"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946140/header.jpg?t=1765807054",
+    "coop": false
   },
   {
     "appId": 2361930,
@@ -101896,8 +101869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Adapt your Species to survive and thrive in the Oceans depths in this turn-based strategy game based on the hit board game Oceans.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945310/header.jpg?t=1682525337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945310/header.jpg?t=1682525337",
+    "coop": true
   },
   {
     "appId": 2195560,
@@ -104857,8 +104830,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the exciting world of My Museum! Experience the adventure of your life and get the exhibits. Use your talents to restore ancient artefacts! Build the greatest exhibition of all time! Will you become a part of HISTORY?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945030/header.jpg?t=1681207596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945030/header.jpg?t=1681207596",
+    "coop": false
   },
   {
     "appId": 1974610,
@@ -106333,8 +106306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Boxel Golf is a multiplayer golf game packed with challenging courses, custom hats, and a powerful level builder.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945820/header.jpg?t=1751978260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945820/header.jpg?t=1751978260",
+    "coop": true
   },
   {
     "appId": 2026990,
@@ -109285,8 +109258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cannes XR and NewImages Festival are proud to announce the launch of Alexandria, a new futuristic virtual world showcasing the best of international VR creation and designed to host immersive events throughout the year! 🕶️🌐🕶️",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946150/header.jpg?t=1652550752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946150/header.jpg?t=1652550752",
+    "coop": true
   },
   {
     "appId": 1967110,
@@ -109879,8 +109852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It is the end of 1920. The Polish-Bolshevik war has been going on for almost two years. The battle for Korosteń – a key railway junction and technical supply base – is underway. Break Bolshevik cyphers, ensure radio communication, and neutralise the fearsome armoured trains.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945760/header.jpg?t=1727877871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945760/header.jpg?t=1727877871",
+    "coop": false
   },
   {
     "appId": 1804650,
@@ -110077,8 +110050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Developed by Lumpy Pudding Productions, EASTER EGGSTRAVAGANZA is a 3D Platformer that puts you in the shoes of the Easter Bunny himself. Help the Easter Bunny collect eggs, explore levels, and make his way to the end as quickly as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944940/header.jpg?t=1650781814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944940/header.jpg?t=1650781814",
+    "coop": false
   },
   {
     "appId": 1850070,
@@ -110113,8 +110086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Skate and shoot your way through waves of enemies increasing your firepower along the way to become the champion. Run N' Gun is a First-person arcade shooter with a focus on movement. Become the Protagonist Bot and use your skills to survive waves of Antagonist Bots to win it all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945060/header.jpg?t=1649923723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945060/header.jpg?t=1649923723",
+    "coop": false
   },
   {
     "appId": 1318280,
@@ -110149,8 +110122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Déjà-vu is an online diffusion platform of immersive and virtual sound works offering the possibility to live or relive an experience originally conceived for the sound window, an outdoor linear device of 16 speakers integrated into Sporobole’s building facade.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944750/header.jpg?t=1649879281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944750/header.jpg?t=1649879281",
+    "coop": false
   },
   {
     "appId": 1610900,
@@ -110212,8 +110185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The Ducksuckers is a Kinetic Comedy Visual Novel about music, battling inner demons and the inability to let go. Taking about 40-60 minutes to read it's a short and sweet read, with some dramatic elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945000/header.jpg?t=1766968040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1945000/header.jpg?t=1766968040",
+    "coop": false
   },
   {
     "appId": 1925760,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266720/bb349428c311901b5e6843c32f12b1b4c797063a/header.jpg?t=1790362477",
+    "coop": false
+  },
+  {
+    "appId": 3077520,
+    "name": "Poodle Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Free to Play Poodle Clicker is a game full of stylish Poodles and original Music, mostly melodic metal songs, but there are more!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077520/header.jpg?t=1761467453",
+    "coop": false
+  },
+  {
+    "appId": 1591760,
+    "name": "Undying Symphony",
+    "kind": "free",
+    "genre": "Action",
+    "description": "«Undying Symphony» tells a story about challenges that Leningrad people faced during the Siege and shows us one of the most tragic episodes of Leningrad history",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591760/header.jpg?t=1742391620",
+    "coop": false
+  },
+  {
+    "appId": 3058250,
+    "name": "Gaggi Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to Gaggi Clicker, the ultimate click-and-collect game! Immerse yourself in the world of &quot;Gaggis&quot; – enchanting little creatures just waiting to be collected by you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058250/header.jpg?t=1721899963",
     "coop": false
   }
 ];
