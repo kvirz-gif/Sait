@@ -11234,15 +11234,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502290/3a1370d7ffbfc1d6b350694c68880e120fc91ecb/header.jpg?t=1794029887"
   },
   {
-    "appId": 5236980,
-    "name": "FlashBoss Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The first full tier of every FlashBoss course, free: about 200 words per language with example sentences, audio, spaced repetition and boss fights. Plus a weekly challenge and the new tier 0: the alphabet and how to read it. Your hero and progress carry into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236980/b36e29919e9464d960818ad41e82f1e280424e47/header.jpg?t=1796292236"
-  },
-  {
     "appId": 5479620,
     "name": "Star Chasers Demo",
     "kind": "demo",
@@ -43586,7 +43577,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "JellyPangPang: real-time online jelly battles for up to 6 players, in 3v3 teams or free-for-all! Poke, stretch and fling your squishy jelly — every texture feels different. Trap rivals with jelly bombs — pang-pang! Stages 1–15 are free; the Full Version Unlock DLC adds 16–50.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396440/5b30d48dc95e14144cb6bf282f302e8da2152984/header.jpg?t=1796129766"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396440/0280d740bb854718e5e91d2872a672de12070b99/header_alt_assets_0.jpg?t=1797065873"
   },
   {
     "appId": 5468720,
@@ -43694,7 +43685,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370420/1189b14397cfbb3a94d73285efc3078c709a70ec/header.jpg?t=1795886097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370420/1189b14397cfbb3a94d73285efc3078c709a70ec/header.jpg?t=1797284014"
   },
   {
     "appId": 5536760,
@@ -43757,7 +43748,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Play solo or with up to 4 players. Plan your turns together, chain your heroes’ skills into combinations that break the run open, and fight your way out of a labyrinth that changes every time. A turn-based tactical roguelite about what your party can do together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4597400/63d3fc985aeb656bdc70e7ffacbe6e567d5a6550/header.jpg?t=1796236701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4597400/63d3fc985aeb656bdc70e7ffacbe6e567d5a6550/header.jpg?t=1796424716"
   },
   {
     "appId": 5091660,
@@ -43784,7 +43775,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A pixel-art, turn-based roguelite deckbuilder where your cards are swords, axes and spears, and you throw them. Thrown weapons stay on the board: hit one with another to trigger Resonance, a combo attack that chains to nearby weapons. Synthesis moves abilities between weapons.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336570/8a3287ee934bcca20f66bf9e13f9696b47e0028a/header.jpg?t=1796020215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336570/8a3287ee934bcca20f66bf9e13f9696b47e0028a/header.jpg?t=1796631437"
   },
   {
     "appId": 5331840,
@@ -43892,7 +43883,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a wildland firefighter and battle raging wildfires around the world. Play solo or in co-op to rescue civilians, operate specialized vehicles, and outsmart fast-spreading, dynamic fires.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064860/e67a27a920d1832b2a563add4c916c39724b27f5/header.jpg?t=1794836210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064860/e67a27a920d1832b2a563add4c916c39724b27f5/header.jpg?t=1796730236"
   },
   {
     "appId": 4962420,
@@ -44045,7 +44036,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267440/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796260542"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267440/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796878274"
   },
   {
     "appId": 5348790,
@@ -81223,8 +81214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot things, kill things, collect things, destroy things, and explore in the island of Starnex. Starnex is filled with strange creatures, characters, and monsters. Find and defeat all four bosses and escape!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898120/header.jpg?t=1775225145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898120/header.jpg?t=1775225145",
+    "coop": false
   },
   {
     "appId": 2641710,
@@ -108448,8 +108439,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In “The Story of Jozic” a free stand alone expansion from the developers behind Rail Route you will take on the role of an apprentice train dispatcher in the bustling city of Prague - design, construct and automate your own railway network in real time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896900/header.jpg?t=1790810218"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896900/header.jpg?t=1790810218",
+    "coop": false
   },
   {
     "appId": 1768590,
@@ -109816,8 +109807,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "In this game, you control a group of industrial spies, such as &quot;head of household&quot; and &quot;drug addict&quot; (to be added in the future), and infiltrate them into facilities that are hostile to your company. The aim of the game is to accomplish the requests without letting the spies get caught by security.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899680/header.jpg?t=1652017631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899680/header.jpg?t=1652017631",
+    "coop": false
   },
   {
     "appId": 1744570,
@@ -110527,8 +110518,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Nightfall is a top down sci-fi game with turn based combat. After waking up on a strange world without any recollection of your past, you must explore, fight, and survive in order to rediscover your memories and find out why, and by whom they were taken away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1897490/header.jpg?t=1651601818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1897490/header.jpg?t=1651601818",
+    "coop": false
   },
   {
     "appId": 1841760,
@@ -110941,8 +110932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Go head-to-head in a game like soccer, but filled with colorful monsters! Note Brawl is a free-to-play fighting soccer game where you play with a diverse roster Every map and character is completely unique so there will always be something new to find out.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896770/header.jpg?t=1647576019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896770/header.jpg?t=1647576019",
+    "coop": true
   },
   {
     "appId": 1863280,
@@ -111040,8 +111031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Amy Chambers, a young woman on her way to the Black Ridge Mountains to meet with her friends for a weekend of camping will soon find that the forest holds more than just a good time for her and her friends. The saw beckons and it must feed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1897530/header.jpg?t=1654651166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1897530/header.jpg?t=1654651166",
+    "coop": false
   },
   {
     "appId": 1155580,
@@ -111418,8 +111409,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Get out of an underground research facility, but beware, don't get killed by the mysterious creatures. They hear you move. When they are close, hide and try not to breath. Avoid detection to get out of the facility.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898050/header.jpg?t=1717479660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898050/header.jpg?t=1717479660",
+    "coop": false
   },
   {
     "appId": 1883670,
@@ -111517,8 +111508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Визуальная новелла с глубоким сюжетом о парне, который не умеет жить эту жизнь. Помогите ему разобраться со своими тараканами, познакомьтесь со множеством интересных героев и узнайте, в чём смысл жизни!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899010/header.jpg?t=1645634401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899010/header.jpg?t=1645634401",
+    "coop": false
   },
   {
     "appId": 1892410,
@@ -111535,8 +111526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Graphwar is an artillery game in which you must hit your enemies using mathematical functions. The trajectory of your shot is determined by the function you wrote, and your goal is to avoid the obstacles and your teammates and hit your enemies. The game takes place in a Cartesian Plane.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899700/header.jpg?t=1719988232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899700/header.jpg?t=1719988232",
+    "coop": true
   },
   {
     "appId": 1894510,
@@ -111670,8 +111661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Someone thought it was a good idea to create the world's first sentient plant. It wasn't. Now there's a mildly dangerous and very angry plant making a mad dash for the exit, the only thing that stands in its way is the near-infinite number of mass-produced robot sentries programmed to destroy it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896710/header.jpg?t=1670245060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1896710/header.jpg?t=1670245060",
+    "coop": false
   },
   {
     "appId": 1105130,
@@ -115776,15 +115767,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277500/e08688fb5b76edd6bff72989209d85131173655e/header.jpg?t=1792155254"
-  },
-  {
-    "appId": 5237260,
-    "name": "The Halloway Haunting Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A first-person co-op horror game for 1-4 players. Explore six abandoned buildings in the town of Halloway, solve the puzzles that turn their lights back on, and get away from the thing hunting you in the dark. Play online, in splitscreen, or alone.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237260/4d96292c17eb6ff23609e748b3daa7da620911c4/header.jpg?t=1793232247"
   },
   {
     "appId": 5243660,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Where children's games take a captivating turn. A point and click adventure game where you play hide and seek with your friend Noah!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3152370/header.jpg?t=1725494119",
+    "coop": false
+  },
+  {
+    "appId": 3146540,
+    "name": "Heaven's Ladder",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Embark on a challenging platforming adventure where precision, patience, and skill are key to navigating breathtaking landscapes and reaching new heights.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146540/header.jpg?t=1725030797",
+    "coop": false
+  },
+  {
+    "appId": 3159840,
+    "name": "四叶草咖啡厅",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "本游戏主旨绿色健康阳光积极向上充满正能量，无不良导向。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159840/header.jpg?t=1725030533",
     "coop": false
   }
 ];
