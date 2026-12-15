@@ -2358,8 +2358,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hey Lightcatchers! Are you ready for massive 60-player shootouts? Enjoy fast-paced hero shooter action in Farlight 84!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928420/70ff5e6b298092f6ad33c7bc5c985fcefb162a94/header.jpg?t=1776926334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928420/70ff5e6b298092f6ad33c7bc5c985fcefb162a94/header.jpg?t=1776926334",
+    "coop": true
   },
   {
     "appId": 2239140,
@@ -3598,8 +3598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "The universe is full of Starlings, tiny orange aliens that want to take over the galaxy. Create your own space colony, fight epic battles and discover new planets. Train your soldiers, develop your technology and create unimaginable gadgets. Enjoy this huge social game with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927780/header.jpg?t=1770837370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927780/header.jpg?t=1770837370",
+    "coop": true
   },
   {
     "appId": 2962300,
@@ -30170,15 +30170,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085030/b26280787c7622e905def25a367857bf5f736271/header.jpg?t=1792333416"
   },
   {
-    "appId": 5248490,
-    "name": "What Do You Meme?® The Video Game Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248490/c0b020d6a93a85744f0d426ffba0871db6613c49/header.jpg?t=1792420926"
-  },
-  {
     "appId": 3682840,
     "name": "Patient Zero: Idle Virus Simulator Demo",
     "kind": "demo",
@@ -50066,7 +50057,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Steal cheese from the Cat Empire in an incremental bullet hell. Dodge deadly bullet patterns, collect resources, and invest your haul in permanent upgrades. Unlock dozens of weapons and perks, experiment with powerful builds, and take on increasingly dangerous bosses.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040020/cacf3942187eb1525e90eb9fc0e2ecbc2458a1a6/header.jpg?t=1796291779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040020/cacf3942187eb1525e90eb9fc0e2ecbc2458a1a6/header.jpg?t=1796971543"
   },
   {
     "appId": 4882390,
@@ -50093,7 +50084,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "No text, no tutorials—only glyphs and puzzles. Deduce the underlying rules from the puzzles themselves, decipher the enigmatic symbols that express them, and connect tiles to reshape the ancient temple.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317010/82a0385b07fcac72a349f19775eedc0a3e201307/header.jpg?t=1796313876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317010/82a0385b07fcac72a349f19775eedc0a3e201307/header.jpg?t=1797009784"
   },
   {
     "appId": 5130460,
@@ -50102,7 +50093,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A one-of-a-kind soulslike FPS set in an apocalyptic Western. Study who hunts you, count every bullet, fight through death again and again in a standalone adventure crafted just for the demo and offering a concentrated taste of the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130460/4965e1227cefa4baf5a225b62b62d9ac8c4fe491/header.jpg?t=1793956641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130460/4965e1227cefa4baf5a225b62b62d9ac8c4fe491/header.jpg?t=1797263968"
   },
   {
     "appId": 5151900,
@@ -50267,15 +50258,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316030/407e4ce3f95af82d235775b0648f79ddffefd38f/header.jpg?t=1795463624"
   },
   {
-    "appId": 5249760,
-    "name": "Swinging Pier Clean Simulator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Swing between skyscrapers on a co-op cleaning crew's precarious scaffold, blast years of grime away with foam and pressure washers, and try not to send your teammates flying. Solo zen or 4-player chaos — the choice is yours",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5249760/657f173362e97809e7ceab6f277605d57223536c/header.jpg?t=1791147112"
-  },
-  {
     "appId": 5199270,
     "name": "Mixed Martial Cards Demo",
     "kind": "demo",
@@ -50336,7 +50318,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of Just Make Sense (Instinct Lab): two instincts fully unlocked — Area and Timing — across five difficulty tiers. Cut exact proportions, feel the seconds pass; most rounds resolve in 15 seconds. Main mode, random runs and a codex. No trivia, no math — just your gut.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303600/1235e54dc34e02e4eed00fdeb0388cb12d1ff797/header.jpg?t=1791079880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303600/1235e54dc34e02e4eed00fdeb0388cb12d1ff797/header.jpg?t=1797001056"
   },
   {
     "appId": 5274150,
@@ -50363,7 +50345,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Incremental FPS game where Millions of Zombies came from the dead... AND THEY ARE FULL OF OIL!!!!!! Demolish Millions of Zombies. Buy Insane Weapons. and become a Zombie Oil Billionaire",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272310/9464c5bb59a74f3c19f7c272ba40796965c95347/header.jpg?t=1792357113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272310/9464c5bb59a74f3c19f7c272ba40796965c95347/header.jpg?t=1796927521"
   },
   {
     "appId": 3435410,
@@ -50390,7 +50372,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A cricket club management game. You are the president. The demo is one full season: pick three sides every week from one squad, keep the captain and the committee onside, then win the AGM vote to stay on. The career you start here carries into the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322860/89bc111e4e0ec96ed4ee02a8038caa0538d38fd0/header.jpg?t=1794436177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322860/89bc111e4e0ec96ed4ee02a8038caa0538d38fd0/header.jpg?t=1796951352"
   },
   {
     "appId": 5334560,
@@ -53757,15 +53739,6 @@ export const verifiedGames: Game[] = [
     "description": "A choice-driven psychological horror visual novel. Wake up as Haru, a streamer trapped in a beautiful fantasy world that resets with every death. Uncover hidden scenes, revisit familiar moments with new memories, and escape an endless death loop alongside the mysterious Elinia.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336090/71b0dfa29b65a84bc7f24bacf81a0eaab3d13091/header.jpg?t=1791190560"
-  },
-  {
-    "appId": 5249900,
-    "name": "Tankii Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5249900/4f774ddc45b1595ef6ac6111a6e9a7dee9d5c423/header.jpg?t=1794620969"
   },
   {
     "appId": 5282810,
@@ -58736,15 +58709,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300770/251f5b415fd8cd3110132b1ccdf86f3b3892e73c/header.jpg?t=1790461840"
   },
   {
-    "appId": 5249720,
-    "name": "干支になりたい猫 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A logic puzzle game where the order of the Chinese zodiac is the key to finding the cats hiding among the zodiac animals. Play 60 puzzles across the Rat, Rabbit, and Horse chapters in the demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5249720/ee3e5b8e36b2867f8eeb8c9cf0a486a062db24c8/header.jpg?t=1790457514"
-  },
-  {
     "appId": 5296940,
     "name": "Kat Domino: Agent of S.H.E.L.L. Demo",
     "kind": "demo",
@@ -62991,15 +62955,6 @@ export const verifiedGames: Game[] = [
     "description": "Dungeon: Build Unbound is an action roguelite for solo play or local co-op with up to 4 players on one screen. Collect and upgrade items to chain splitting bullets, lasers and melee into wild builds against growing hordes. Clear the campaign, then keep building as Endless mode ramps up.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232940/dd00c264a1f91a8059f575d063545fcb51519e1e/header.jpg?t=1793036563"
-  },
-  {
-    "appId": 5248420,
-    "name": "Fog Keeper Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "&quot;Fog Keeper&quot; is a tower-defense survival game. You will establish defenses on a fog-shrouded alien world, gather resources, research technologies, hold the Energy Tower against the monster hordes that surge in every night, and uncover the true secrets hidden within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248420/8169c0534428619e12dc2e78acc3926dc2bcbaa7/header.jpg?t=1792404897"
   },
   {
     "appId": 5191190,
@@ -97819,8 +97774,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You're a person who has been getting bullied online, then you find a comment that looks positive and decide to click the link attached. An evil virus corrupts your computer and you have to try to get rid of it. Will you be able to do it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928680/header.jpg?t=1762457871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928680/header.jpg?t=1762457871",
+    "coop": false
   },
   {
     "appId": 2142630,
@@ -102193,8 +102148,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tumble Toys: Aviation is a unique flying game where you play as a tiny plane in a big room.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928210/header.jpg?t=1707499146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928210/header.jpg?t=1707499146",
+    "coop": true
   },
   {
     "appId": 1257800,
@@ -109366,8 +109321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "When the world has gone silent, music finds a way. But when there is harmony there is discord. Interact, Fight, Dash, and Dodge your way through the dungeons filled with discourse and calamity to bring harmony back to your utopia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927950/header.jpg?t=1652792308"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927950/header.jpg?t=1652792308",
+    "coop": false
   },
   {
     "appId": 1870320,
@@ -109798,8 +109753,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game is a post apocalyptic TPS game 。 It can not only &quot;bump&quot; against zombies, but also userole skills to fight zombies. the game has two maps and eight levels to challenge, This game is not a complete and mature commercial game. It is only presented as a personal work and is permanently free.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927080/header.jpg?t=1654343244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927080/header.jpg?t=1654343244",
+    "coop": false
   },
   {
     "appId": 1653850,
@@ -109888,8 +109843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Animals Collision is a party game. Play as humanoid animal and fight for your victory: solo or online up to 4 players. There is no space for other animals on the arena!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927650/header.jpg?t=1671818242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927650/header.jpg?t=1671818242",
+    "coop": true
   },
   {
     "appId": 1904400,
@@ -109942,8 +109897,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ever dreamt of working a cash register with no pay or real-life customer interaction? Look no further! This simulation game brings a fresh-take to the notoriously dull tasks of customer service, introducing you to a cast of wacky characters and the baggage they carry.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928430/header.jpg?t=1651364708"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928430/header.jpg?t=1651364708",
+    "coop": false
   },
   {
     "appId": 1599410,
@@ -109987,8 +109942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "HANA—A cyberpunk puzzle-solver. “AI test run: successful. Your serial number: 22500814. Your mission is to help our clients live a perfect life.” —An unknown record, a cyberpunk ensemble. A choice of souls and reality, a story of the savior and the saved. Year 2250, Winter Lake City. Connect now.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928510/header.jpg?t=1651600244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1928510/header.jpg?t=1651600244",
+    "coop": false
   },
   {
     "appId": 1701670,
@@ -134856,5 +134811,50 @@ export const verifiedGames: Game[] = [
     "description": "Play as the mythological Chimera in this action-packed rogue-lite. Make your escape from a deadly tower filled with unrelenting enemies as you uncover its dark secrets. Enter this fantasy world and overcome intense challenges, find hidden lore, and discover the true reason behind your imprisonment.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069320/header.jpg?t=1771332566",
     "coop": false
+  },
+  {
+    "appId": 5158710,
+    "name": "干支になりたい猫",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A logic puzzle game where the fixed order of the Chinese zodiac is the key to finding the answer. Spot the cats hiding among the zodiac animals as you journey through the four seasons of Japan and meet all twelve zodiac friends!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158710/a163dba0844db255d6c8cf572fbd832a612c7088/header.jpg?t=1794274402",
+    "coop": false
+  },
+  {
+    "appId": 4883990,
+    "name": "Expedition Bonk Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A turn-based RPG where three F-tier heroines set out to defeat the Goblin King. Time your attacks and blocks, make every skill use count, and upgrade your party through a shared incremental skill tree. Designed to be completed in around 4 hours.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883990/08f01c2363bd7c899623f1687b76a56a60f04208/header.jpg?t=1790456118",
+    "coop": false
+  },
+  {
+    "appId": 5268960,
+    "name": "Flameward Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268960/6fbfd43d0614c33a198245e98bf825dffba3f3ba/header.jpg?t=1790450702",
+    "coop": false
+  },
+  {
+    "appId": 5221830,
+    "name": "The Tolerance Group Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The Tolerance Group is calling all operators. You must take your first shift at site NOLA-04 Public House and watch for Tolerance Breaks that occur throughout the night. Accurately report anything that seems different and hope that you make it through the night.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221830/350830cf299c48c970173b8a4027e628371806b7/header.jpg?t=1790447367",
+    "coop": false
+  },
+  {
+    "appId": 5185180,
+    "name": "Business Rivals Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185180/6b4583395c68c34b65b7b568cd9b206ce0947e36/header.jpg?t=1790447228",
+    "coop": true
   }
 ];
