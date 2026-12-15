@@ -39242,15 +39242,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393070/167041d52e588bb11f4e0abc239484538c35a872/header.jpg?t=1791738641"
   },
   {
-    "appId": 5247990,
-    "name": "Astro beasts Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247990/65782da6463f76a21df5e5f49e4dc1337749a64d/header.jpg?t=1791738061"
-  },
-  {
     "appId": 5072490,
     "name": "Eulogy of an Insect Demo",
     "kind": "demo",
@@ -41749,8 +41740,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as 1 of 3 factions in the fight for control of Domusalus, but beware the Kaecillian menace who threaten both locals and warring factions. Deploy with your gear, search for upgraded loot, and escape in time to keep it for your next assault for planetary dominance.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922260/29b7e4fdbfce9af8a4bf8d340348f5c724c29d22/header.jpg?t=1759330865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922260/29b7e4fdbfce9af8a4bf8d340348f5c724c29d22/header.jpg?t=1759330865",
+    "coop": true
   },
   {
     "appId": 2875340,
@@ -49508,7 +49499,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fall Off Reach is a first-person narrative survival game and the sequel to Drift Into Eternity. Alone in the wreck of the WANDERER IV, explore, repair failing systems, and delay the inevitable as everything keeping you alive collapses.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142150/149ebb728408c40112eaed6ca1223ddefba2fc5a/header.jpg?t=1791266717"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142150/149ebb728408c40112eaed6ca1223ddefba2fc5a/header.jpg?t=1796997931"
   },
   {
     "appId": 5186470,
@@ -49535,7 +49526,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Extend enemy routes with corridor tiles and combine turrets, traps, and blocker units in the free demo for this spatial-puzzle deckbuilding tower defense! Includes 3 tutorial stages and 8 main stages, with save data planned to carry over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286750/633e4a0e56475bb925cbf0ca08fe9ca98862d430/header.jpg?t=1793443606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286750/633e4a0e56475bb925cbf0ca08fe9ca98862d430/header.jpg?t=1796774031"
   },
   {
     "appId": 5250320,
@@ -49724,7 +49715,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Take charge of BR's diesel fleet from 1968 to 1976. Twelve classes, from the 08 shunters to the Deltics, and every locomotive an individual. Nine years of the real railway: the Westerns and Deltics in their prime, the Hymeks and Warships running down.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354260/ee77a18639db3429031788180f5fcd201aa90e53/header.jpg?t=1791823890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354260/44e1be0fce88f7be4a7f102e8b88e49c0f811332/header.jpg?t=1797285224"
   },
   {
     "appId": 4856730,
@@ -49769,7 +49760,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the first four days of Cups and Curses, a cozy magic coffee shop sim. Invent drinks, plan your board around the morning forecast, and get to know the regulars you will need when the Federation comes to your door.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338890/d1443016ad88d4a14f4bd0ff10797ccca4672606/header.jpg?t=1791685398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338890/384906b1dd88048775aee8f73743e2d26ec4329c/header.jpg?t=1797147783"
   },
   {
     "appId": 5323100,
@@ -49814,7 +49805,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Recruit a team of Primals, then equip and evolve them to survive deadly encounters! Loot powerful Relics and Augments and stack synergies to create wild gamebreaking teams. Primal Tactica is a roguelike autobattler where TFT meets Slay the Spire, with thousands of possible builds.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332590/16a46a0ffdf11cb1f186e5d91f00c9e42c9c73cb/header.jpg?t=1796080316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332590/16a46a0ffdf11cb1f186e5d91f00c9e42c9c73cb/header.jpg?t=1796692191"
   },
   {
     "appId": 5059390,
@@ -49841,7 +49832,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Arcostate is a sci-fi roguelike set in a post-post-cataclysmic earth still bearing the scars that led to its ruin. Explore a handcrafted map with both unique locations and procedurally generated zones, discover hundreds of items to aid your journey, and lose yourself in a retro-future world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148820/c93efb4fd2adb5900559e8d8cf42fa978bceeb11/header.jpg?t=1793932006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148820/c93efb4fd2adb5900559e8d8cf42fa978bceeb11/header.jpg?t=1797210913"
   },
   {
     "appId": 5212340,
@@ -50021,7 +50012,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Collect, care for, breed and trade colorful fish in a cozy aquarium game. Build your own 2.5D habitats: shape the landscape, add water and decorate. Play offline, at your own pace. But even the calmest waters hide hungry shadows...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261510/b9fcb26715f3de84f1925554b8658c52908cfcc4/header.jpg?t=1795897311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261510/183c3aeb269227d5589e6a6374936828da3f252a/header.jpg?t=1797169832"
   },
   {
     "appId": 5248620,
@@ -62300,15 +62291,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167500/e7cdf4cb8bc383603fb57d347a8c28fbaeae1767/header.jpg?t=1795769268"
   },
   {
-    "appId": 5247640,
-    "name": "SIM - Simple Idle Miner Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A charming, humorous, and slightly sarcastic idle game. Toil for the arrogant Ferdinand Fuchs, mine resources, and unlock powerful upgrades to enable the &quot;important people&quot; to escape the planet. But be warned: don't expect any gratitude!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247640/d607c8d2a567685b15703c29d8d548555f3b58d4/header.jpg?t=1790181587"
-  },
-  {
     "appId": 5252990,
     "name": "Rust & Shine Demo",
     "kind": "demo",
@@ -62847,15 +62829,6 @@ export const verifiedGames: Game[] = [
     "description": "An idle asteroid mining management simulator. Earn credits and advance through corporate tiers to expand your range of mining tools, policy upgrades and resource efficiency. Unlock the history of interstellar mining since the NofVS and, with a little help, uncover the truth behind the propaganda.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792660/81506cb3a8a91154c12fa45f6e71b50fe8d133ec/header.jpg?t=1790012053"
-  },
-  {
-    "appId": 5247530,
-    "name": "A Place for Every Potion Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy potion-sorting puzzle game. Pour scrambled liquids until every bottle runs pure, then shelve each one where it belongs, two puzzles competing for the same hands. Fill 4,160 potions across 52 shelves. No timers, no fail state, no rush.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247530/987838aea3bd3b11d87e88b248e71b11838480e3/header.jpg?t=1791968943"
   },
   {
     "appId": 5236860,
@@ -101077,8 +101050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight against demons and your own mind to save yourself from a never-ending hell in this retro-style survival-horror game about mystery, psychology, and the coldness of killing. Banish demons with deadly weapons and reassemble the mysterious pieces of a family gone missing in Psychosis.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922550/header.jpg?t=1745710594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922550/header.jpg?t=1745710594",
+    "coop": false
   },
   {
     "appId": 2208000,
@@ -102859,8 +102832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Upload your mind to the cloud and immerse yourself in a dystopian virtual holiday at the Cloud Hotel. This VR experience is a satirical commentary on our relationship with the virtual world through personal devices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926190/header.jpg?t=1666175122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926190/header.jpg?t=1666175122",
+    "coop": false
   },
   {
     "appId": 2171970,
@@ -109240,8 +109213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A semi sci-fi online PVP FPS shooter game with multiple maps, various weapon categories to master, incredibly fast paced movement with cool futuristic jetpack and jumppads around the map. Pickup armors and take control over enemy spawn to completely annihilate them",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1924510/header.jpg?t=1654970533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1924510/header.jpg?t=1654970533",
+    "coop": true
   },
   {
     "appId": 1943220,
@@ -109483,8 +109456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Special Forces operative Della retrieve the Bio-waste containers that are causing the zombie outbreak. Grenade, shotgun, snipe and flame your way through the zombie horde and then evacuate in the helicopter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921530/header.jpg?t=1733595899"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921530/header.jpg?t=1733595899",
+    "coop": false
   },
   {
     "appId": 1971790,
@@ -109843,8 +109816,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You’re a parkouring astronaut in a retro-neon dreamlike world hurling trough the vastness of space in order to get the last slice of pizza. Wallrun, jump, climb, use your grappling hook and portals to get the fastest time! For fans of Mirror's Edge, Beat Saber and CS:GO Surfing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1923170/header.jpg?t=1770725301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1923170/header.jpg?t=1770725301",
+    "coop": false
   },
   {
     "appId": 1973110,
@@ -110050,8 +110023,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Experience Vampire: The Masquerade in a new way through this isometric cRPG. Change perspectives as you travel through the Heartless Club as a Human and a Vampire. Roll the dice, take your choices, and embrace the night in this narrative prologue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926120/header.jpg?t=1769684335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926120/header.jpg?t=1769684335",
+    "coop": false
   },
   {
     "appId": 1945760,
@@ -110194,8 +110167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "illumizzle: Finding the lost light is a single-player puzzle adventure game. The main characters, Raco and Vera, live in a village in a virtual world where there is no natural light. Help them solve puzzles to finish their adventure of repairing their broken sun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925100/header.jpg?t=1650158450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925100/header.jpg?t=1650158450",
+    "coop": false
   },
   {
     "appId": 1840870,
@@ -110401,8 +110374,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A lost kitty. A dangerous environment. It's snowing. A cute indie platformer about a boy named Jason looking for a kitty named Mittens. Requires a standard qwerty keyboard and mouse. Compatible with MacOS and Windows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925760/header.jpg?t=1651454500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925760/header.jpg?t=1651454500",
+    "coop": false
   },
   {
     "appId": 1897490,
@@ -110770,8 +110743,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Take command of a tower as you battle 3 others in a game of strategy and wits. Each round, pick up to 3 actions, either attack another tower or defend from another tower. If you manage to attack a tower, then they lose 3 Life Points, but if they defend they lose nothing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1923480/header.jpg?t=1650724122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1923480/header.jpg?t=1650724122",
+    "coop": true
   },
   {
     "appId": 1877830,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304150/3406ba31be6c7bd861a59051ba5d95828dd5a1b8/header.jpg?t=1790513447",
+    "coop": false
+  },
+  {
+    "appId": 3091760,
+    "name": "Ciggy World",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Ciggy World is a clicker game where you click on a cigarette to earn rewards! In Ciggy World, every click brings you closer to a treasure trove of drops, or butts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091760/header.jpg?t=1723146277",
+    "coop": false
+  },
+  {
+    "appId": 3059480,
+    "name": "FireStarter 2",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "FireStarter 2 is a simplified forest fire simulation game that offers a first approach to fire science for all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059480/header.jpg?t=1727071253",
+    "coop": false
+  },
+  {
+    "appId": 3069320,
+    "name": "Chimera",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play as the mythological Chimera in this action-packed rogue-lite. Make your escape from a deadly tower filled with unrelenting enemies as you uncover its dark secrets. Enter this fantasy world and overcome intense challenges, find hidden lore, and discover the true reason behind your imprisonment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069320/header.jpg?t=1771332566",
     "coop": false
   }
 ];
