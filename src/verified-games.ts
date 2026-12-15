@@ -3368,8 +3368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Yi Xian: The Cultivation Card Game is an online DBG which contains a PVE mode called Uncharted Realms and a PVP mode. Every game is a deck building from scratch. Players can have stronger decks by changing cards, and then build more powerful routines to defeat all opponents to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948800/9716b2b89d514d139ed44ed27e5e2c0417a5cd8b/header.jpg?t=1792117083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948800/9716b2b89d514d139ed44ed27e5e2c0417a5cd8b/header.jpg?t=1792117083",
+    "coop": true
   },
   {
     "appId": 5135440,
@@ -26471,15 +26471,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253500/484996c9bf7f3d7e16a3b12b63f4fbdccc1f7446/header.jpg?t=1796824693"
   },
   {
-    "appId": 5257180,
-    "name": "All Peaceful at the Adventurer`s Guild Today.(Demo)",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "All Peaceful at the Adventurer's Guild Today is the ultimate tiny idle RPG, designed to fit neatly at the bottom of your desktop. Just leave it running on the side of your screen, and watch your very own guild grow. Become the Guild Master and build a guild that's truly yours!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257180/1439d12d67b033e0f78b6a4aa29e57f144f78dae/header.jpg?t=1795594800"
-  },
-  {
     "appId": 5334720,
     "name": "ANU: Tablets of Thoth Demo",
     "kind": "demo",
@@ -28483,8 +28474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Guide Bipboop, the autonomous little robot, through a series of mind-bending puzzles. You don't control Bipboop directly; instead, place terrain blocks strategically to help him reach the end. Are you up for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948300/header.jpg?t=1770455249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948300/header.jpg?t=1770455249",
+    "coop": false
   },
   {
     "appId": 4250510,
@@ -54413,7 +54404,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Overcommit: Probation is a narrative card-driven corporate satire about your first days as a junior programmer. Survive onboarding, strange legacy code, office rituals, and the quiet horror of proving your worth before the probation period ends.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811300/054eba5553a666180dbea976d72a9ccf358c3b95/header.jpg?t=1790861878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811300/7dcea93d14ddfc1dccde40d08206c7071ee4f5f0/header.jpg?t=1796915504"
   },
   {
     "appId": 5274260,
@@ -54476,7 +54467,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A realistic sawmill automation and management sim, played from a top-down view and made by a real sawmill worker. Logs are physics objects that roll, collide and jam your conveyors. Automate production lines, fight dirt and wear, master the market and turn waste into energy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097880/4ebef50ca453c969c296f289f12bbe7c60d789e7/header.jpg?t=1796230330"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097880/4ebef50ca453c969c296f289f12bbe7c60d789e7/header.jpg?t=1796982411"
   },
   {
     "appId": 5212370,
@@ -54575,7 +54566,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starfall Samurai blends slash-based action with incremental progression. Drag the mouse to aim your slash, then release as asteroids cluster together. Clear the screen in one strike, collect carrots, hone your sword techniques, and venture ever deeper into space.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972360/e8e9f5d4bc23bfca1d1331cf3fb617153a504365/header.jpg?t=1791861435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972360/e8e9f5d4bc23bfca1d1331cf3fb617153a504365/header.jpg?t=1797325972"
   },
   {
     "appId": 5309450,
@@ -54935,7 +54926,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Your music. Your club. Your desktop. Desktop Rave is a rhythm-based incremental desktop companion that turns the music you play into resources. Set up your club, get the playlist going, and invest your earnings into upgrading your equipment and attracting better customers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1795544175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1797345879"
   },
   {
     "appId": 5213930,
@@ -55007,7 +54998,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Tiny Harbor is a cozy desktop fishing management game where you grow your fleet, discover new species, expand production and automate your harbor, all while your little world keeps running alongside whatever else you’re doing.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5048810/d389b03967b43df83906880fee61112d720f412d/header.jpg?t=1793718743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5048810/da3bcca741f377fc9fd9331f303730c5d7d9ec18/header.jpg?t=1797349607"
   },
   {
     "appId": 5259940,
@@ -62415,15 +62406,6 @@ export const verifiedGames: Game[] = [
     "description": "Survive infinite waves of invaders in this survival mode! Shoot them down and defend your base for as long as you can. The demo Fight or flight will help you get the feel and base gameplay loop of the Scrap Vanguard experience",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154710/3e97f301befb26c4a8f49416db388626907ba764/header.jpg?t=1791853045"
-  },
-  {
-    "appId": 5256640,
-    "name": "Meteor Spin Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Meteor Spin is a cosmic roguelike deckbuilder where slot mechanics meet planetary defense. Spin the defense slots, trigger explosive module synergies, and protect your planet from incoming meteor storms!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256640/db208ddf6b9674b6821932519336cc36b1275fd7/header.jpg?t=1793545807"
   },
   {
     "appId": 5249540,
@@ -85678,8 +85660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Planet S is a real-time strategy game where your goal is to colonize multiple planets in a solar system to advance your civilization, build a city and supply it to grow your faction.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948430/a400540080219e7a1b00b9c8a43bdea00bdc74d8/header.jpg?t=1774019946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948430/a400540080219e7a1b00b9c8a43bdea00bdc74d8/header.jpg?t=1774019946",
+    "coop": true
   },
   {
     "appId": 2291130,
@@ -102445,8 +102427,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Albert Innovation is an immersive, narrative, atmospheric semi-horror game, where you will attempt to unravel the mysteries of what was once the most brilliant technological innovation company of the olden days. Manipulate machines, run away, and put an end to this nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948620/08e0bcccd4d9652c4b8458f3f4a48ebed832e71a/header.jpg?t=1752537448"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948620/08e0bcccd4d9652c4b8458f3f4a48ebed832e71a/header.jpg?t=1752537448",
+    "coop": false
   },
   {
     "appId": 839330,
@@ -108241,8 +108223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Masks of Deception is a 6 player horror game where you must use teamwork, equipment, and sensing abilities to identify then exorcize the demon in your group... otherwise the demon will slay you first.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946300/header.jpg?t=1706098972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946300/header.jpg?t=1706098972",
+    "coop": true
   },
   {
     "appId": 2023160,
@@ -109384,8 +109366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Frostbitten takes you into the depths of a national park's snow-ridden forest; a place notorious for consuming those who enter. Through the eyes of a park ranger in this survival horror experience, discover the dark secrets that lie beyond the clearing…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948440/header.jpg?t=1652661324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948440/header.jpg?t=1652661324",
+    "coop": false
   },
   {
     "appId": 1899760,
@@ -109798,8 +109780,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Psychological horror and mystery game about a boy who desperately wants a Normal life in the most abnormal city in the world. Help Timor understand his cruel life in this supernatural city and investigate murders while trying to escape Death. This is a visual novel and point and click game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1947300/713f46d1cc0a278679d545e3f908e7890fbd9d67/header.jpg?t=1784299505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1947300/713f46d1cc0a278679d545e3f908e7890fbd9d67/header.jpg?t=1784299505",
+    "coop": false
   },
   {
     "appId": 1928510,
@@ -109879,8 +109861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Nocturama Bononia is a container of interactive comics, of an urban fantasy genre, set in a nocturnal Bologna. Different stories and characters but with a single common denominator: living the most important night of one's existence.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949180/header.jpg?t=1728055735"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949180/header.jpg?t=1728055735",
+    "coop": false
   },
   {
     "appId": 1955690,
@@ -109942,8 +109924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "It is a free-to-play shooting game.You may choose 6 types of warships used in the WWII to play PvP and PvE naval battle. Start the voyage with your warships and fight for the honor of your fleet!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949220/header.jpg?t=1745751055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949220/header.jpg?t=1745751055",
+    "coop": true
   },
   {
     "appId": 1858530,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to Gaggi Clicker, the ultimate click-and-collect game! Immerse yourself in the world of &quot;Gaggis&quot; – enchanting little creatures just waiting to be collected by you.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058250/header.jpg?t=1721899963",
+    "coop": false
+  },
+  {
+    "appId": 5285550,
+    "name": "Card To Conquer Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Conquer your enemies in this roguelike deckbuilder. Win by upgrading your deck, purchasing powerful items and combining your cards in battle to find overpowered synergies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285550/00af32b74df3cf724c42c25447a35b860380e9c3/header.jpg?t=1790943804",
+    "coop": false
+  },
+  {
+    "appId": 5113820,
+    "name": "Highschool J Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113820/9b50671f1bce9058ae9c6642522fdf48c5fa8dc3/header.jpg?t=1793986790",
     "coop": false
   }
 ];
