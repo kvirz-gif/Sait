@@ -55960,8 +55960,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "'Tis the season for puzzles!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965860/header.jpg?t=1739212837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965860/header.jpg?t=1739212837",
+    "coop": true
   },
   {
     "appId": 3435600,
@@ -58697,7 +58697,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "WANGZHA Demo: a roguelike deckbuilder built on Dou Dizhu, the Chinese shedding game where a 2 beats an Ace. Play as many runs as you like, up to the fifth landlord. Same hands, same rules; multipliers are grown one hand at a time. Runs, seals and unlocks carry over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284150/43396a99a7e9cf42b4f7ac4e4bc243dd8b03e95d/header.jpg?t=1791956389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284150/25bcbd48ab36631cdb20edfd0a38bfd634b05911/header.jpg?t=1796997820"
   },
   {
     "appId": 4902720,
@@ -58706,7 +58706,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Borrowed Flesh, a body-horror deckbuilding roguelike where your whole party shares one deck. When a hero falls, every card they carried dies with them. Play the entire first act: start with 3 broken souls and earn 2 more by beating the act's boss.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902720/a990e29f3816670c0d780cc7ae23e977abea79ec/header.jpg?t=1795126807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902720/a990e29f3816670c0d780cc7ae23e977abea79ec/header.jpg?t=1796729142"
   },
   {
     "appId": 5217970,
@@ -58994,7 +58994,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Auris is a 2D Puzzle platformer where you play as a blind kid. Use echolocation to see objects, solve puzzles, fight enemies, and uncover hidden paths. Find your mother and help other trapped kids along your way out of the evil lab facility.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287240/f27c40e28b6a6b7c2c35fce94eb966f8ff843f43/header.jpg?t=1792118416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287240/f27c40e28b6a6b7c2c35fce94eb966f8ff843f43/header.jpg?t=1796794515"
   },
   {
     "appId": 5291700,
@@ -59102,7 +59102,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The roguelike tower defense card game where one card wins the run: Hatch. Grow your economy to afford it sooner, power up your main spell or overwhelm enemies with a swarm. Shape your build through a randomized skill tree and defend your egg until you can pay the price to hatch.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287370/897b8b93ec7a55ebafa3ee0a325fd6a3dc65a3ab/header.jpg?t=1791359683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287370/897b8b93ec7a55ebafa3ee0a325fd6a3dc65a3ab/header.jpg?t=1796609344"
   },
   {
     "appId": 5274800,
@@ -59219,7 +59219,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Edith station has been abandoned for a year - an unusually long time to sit derelict. You are a space station engineer sent up to decommission the station in a manual service elevator with the ability to stop between floors. Will you discover the truth or simply follow protocol?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279760/cf15b0f4eb51d381b5ac2e28c2da8933f1a13c7e/header.jpg?t=1795224640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279760/e9b768adb7bf8563e19a43b8249cab89d16795c2/header.jpg?t=1797296354"
   },
   {
     "appId": 5211550,
@@ -59246,7 +59246,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build an empire, govern worlds, and command fleets in a single-player Gothic real-time 4X. Play as the Imperium for 50 in-game years with the Balanced Game Director. Your decisions shape a campaign of rival powers, unfolding events, and crises.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198340/f0c74529023b39c88c174d90905cf906f1de3fd8/header.jpg?t=1790264689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198340/f0c74529023b39c88c174d90905cf906f1de3fd8/header.jpg?t=1796412605"
   },
   {
     "appId": 2562380,
@@ -61958,15 +61958,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239670/69bac242cb42ddff07d7232b1ed0d194b1a76281/header.jpg?t=1790206524"
   },
   {
-    "appId": 5265210,
-    "name": "Mimicry Kingdom Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Piece yourself together and explore a strange world in the Mimicry Kingdom demo. Collect body parts, explore, and fight—solo or online with other demo players. Try it to check performance and connectivity. Boss gates are unavailable.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265210/f91cc96c623929a11a3fa85c6be3e9a4254a431e/header.jpg?t=1790205085"
-  },
-  {
     "appId": 5272580,
     "name": "Shatterflap Demo",
     "kind": "demo",
@@ -63288,15 +63279,6 @@ export const verifiedGames: Game[] = [
     "description": "Space Gnomes is a wacky multiplayer co-op game where a team of space gnomes is trying to escape an invading empire of space-faring garden moles focused on enslaving the known universe.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077950/95517bbb3dd13f068925a70b31156a2bcd5d124b/header.jpg?t=1792522383"
-  },
-  {
-    "appId": 5265800,
-    "name": "Bullet Debt Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265800/0b20ece4df7bfe1c4bbf76683f21c8cd7bdfc147/header.jpg?t=1789779364"
   },
   {
     "appId": 5141420,
@@ -104587,8 +104569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Mutate and battle a collection of super cute goos in Goo Gladiators. Grow your team and fight others online in strategic auto-battling arenas. Form 'Goo Gangs' with your friends and rise up the leaderboards to become a 'Goo Master'.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966500/header.jpg?t=1787953433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966500/header.jpg?t=1787953433",
+    "coop": true
   },
   {
     "appId": 2114820,
@@ -106522,8 +106504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A crossover between Among Us and the Turing Test. In this multiplayer battle royale, you deceive others into believing you are artificial intelligence and not human. Hide amongst the AI, eliminate players you believe are human, and be the last person standing to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964800/header.jpg?t=1658082156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964800/header.jpg?t=1658082156",
+    "coop": true
   },
   {
     "appId": 1540680,
@@ -108007,8 +107989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Immerse yourself in this adventure of poetic and contemplative exploration as Elise, a young explorer full of energy. This mysterious world awaits you to overflow with colour and life !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966100/header.jpg?t=1717333631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966100/header.jpg?t=1717333631",
+    "coop": false
   },
   {
     "appId": 1848120,
@@ -108610,8 +108592,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Identification with something absolute and manifest as pure observation. Seeing things differently is a feature of our perceptual systems. Removed from the materialist plane of existence and world substantiation. Regions of the brain will find particular sets of images more challenging.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965970/header.jpg?t=1725960243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965970/header.jpg?t=1725960243",
+    "coop": false
   },
   {
     "appId": 1988940,
@@ -108655,8 +108637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "H.I.V.E. is a roguelite autochess game where the player leads the Clone revolution. It's the year 2424 a technology corporation has created the H.I.V.E. clones to take care of sanitation tasks. But now these beings have gained awareness and are taking over the city. Lead the clones to victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966740/header.jpg?t=1653580842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966740/header.jpg?t=1653580842",
+    "coop": false
   },
   {
     "appId": 1962770,
@@ -108772,8 +108754,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Become Rolando the Majestic and find out how he became the most powerful wizard to ever live! Explore parallel levels using magic and time-travel in a stealth based narrative adventure in order to take vengance against the men who took everything from him as a child.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965410/header.jpg?t=1653332455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1965410/header.jpg?t=1653332455",
+    "coop": false
   },
   {
     "appId": 1969280,
@@ -109123,8 +109105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Prologue chapter of Dorian Pink, a choices-matter narrative RPG set in an alternate universe of the Picture of Dorian Gray by Oscar Wilde. Save your boyfriend Basil from the Devil by making questionable choices, gaining allies, and making doughnuts explode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967110/header.jpg?t=1652594240"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967110/header.jpg?t=1652594240",
+    "coop": false
   },
   {
     "appId": 1921530,
@@ -109546,8 +109528,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "IHBAD is a 2D roguelike, Hack N Slash Platformer game where you play as a dog! Fight strange creatures and mighty mythical gods as you uncover your origin in this dark dystopian world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966910/header.jpg?t=1709373743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966910/header.jpg?t=1709373743",
+    "coop": false
   },
   {
     "appId": 1942610,
@@ -109600,8 +109582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Within a Victorian manor, wake up as Yu, a porcelain doll, modeled to look like The Mother’s perfect daughter. Solve puzzles with the help of a detachable hand, hide from grievous threats, explore the manor, and search for your past to reclaim pieces of your soul and claim your freedom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967100/header.jpg?t=1670242954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967100/header.jpg?t=1670242954",
+    "coop": false
   },
   {
     "appId": 1819860,
@@ -124994,15 +124976,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267900/742b62093b73d4925dc011a68e9d25c85591f1bc/header.jpg?t=1790075293"
   },
   {
-    "appId": 5265370,
-    "name": "Cosmo Cat: A Cozy Desktop Idler Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "An emotional desktop idle game where you spend time with your own cat floating through space and record your day as constellations.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265370/764f01f98470cc2d760862cc0ed16c12d3136306/header.jpg?t=1790423651"
-  },
-  {
     "appId": 4920750,
     "name": "Grim Siege",
     "kind": "free",
@@ -129572,15 +129545,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Lead the critters home as a retired Wizard, a caretaker of the world in this charming student project that takes you across floating islands and magical puzzles. Harness the energy of nature to fuel helpful spells. But beware, nature might fight back.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018430/f0a6b47332bdaa5f1299a2247dd6e016693ed995/header.jpg?t=1765810914",
-    "coop": false
-  },
-  {
-    "appId": 5265980,
-    "name": "DeepRise Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265980/8ecb6eaf4782200f6eb982801d968b1490b49d92/header.jpg?t=1792248897",
     "coop": false
   },
   {
@@ -134856,5 +134820,41 @@ export const verifiedGames: Game[] = [
     "description": "A silly game about hitting a ball back and forth. Play against a friend or a computer in 12 levels awesome style.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009320/header.jpg?t=1720907275",
     "coop": true
+  },
+  {
+    "appId": 5218180,
+    "name": "Desktop Arrow Defense Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "&quot;Desktop Arrow Defense&quot; is an idle tower defense mini-game that runs on your desktop. It lets you work while watching your tiny archer defend against incoming enemies. Upgrade your character's attributes, collect and enhance equipment, unlock skill combinations, and create your legendary archer!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218180/0f403e912a2571cfac8a0ea85f26693664cd585d/header.jpg?t=1790609383",
+    "coop": false
+  },
+  {
+    "appId": 5022310,
+    "name": "Roma Eterna Sons of Mars Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Gather your legions, build defenses, and conquer territory for ROME! Explore a doomed world, research new technologies, and uncover the legacy of Mars. &quot;Roma Eterna: Sons of Mars&quot; is a strategy and tower defense game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022310/9e36ef6a5229f441c1ed638d35f62e3dbdc1f310/header.jpg?t=1796842979",
+    "coop": false
+  },
+  {
+    "appId": 4983300,
+    "name": "重制十七岁 Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Remake17 is a galgame. You play as student Liang Yu, who travels back to high school ten years ago after an accident. Amid memory and reality, you'll find overlooked traces and the fates of three girls. Facing reality and illusion, regret and dreams, what will you choose?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983300/e27b3e80cab78a1c7615bbbab2a06cb2d4e60ca8/header.jpg?t=1790247618",
+    "coop": false
+  },
+  {
+    "appId": 5070430,
+    "name": "Yeet the Demo Chest",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play as a legless Mimic in a physics-based precision platformer! Aim and yeet yourself upward, but watch your wallet: every bounce off a wall or hit from an enemy knocks gold right out of you. Calculate your momentum, guard your treasure, and help the chest reach the light!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070430/e121929961efd9260a4382644eab85c9ee9b20b1/header.jpg?t=1797192191",
+    "coop": false
   }
 ];
