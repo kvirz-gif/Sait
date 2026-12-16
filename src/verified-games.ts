@@ -21413,15 +21413,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437020/3bbed8dab35f2ddef7288bb06b2937bdbf0ef83c/header.jpg?t=1792928509"
   },
   {
-    "appId": 5270040,
-    "name": "ともちゃんのお掃除パニック Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270040/21f3887da1b24eb07e1bbf5cab5bb0aba92a742e/header.jpg?t=1792580378"
-  },
-  {
     "appId": 5265050,
     "name": "再跑亿遍 Demo",
     "kind": "demo",
@@ -53912,15 +53903,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216500/ec339a6f18c3a78be7d79c1b477ee047d2d76149/header.jpg?t=1792677819"
   },
   {
-    "appId": 5270740,
-    "name": "Jump Or Drown Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270740/f960e32057fcb22eee2e7455532301e81fccb906/header.jpg?t=1790872587"
-  },
-  {
     "appId": 5337390,
     "name": "Robin Demo",
     "kind": "demo",
@@ -58358,15 +58340,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244950/b51ebcb9cb0c6801aa6673d0a9e12e4e9bce1426/header.jpg?t=1790532486"
   },
   {
-    "appId": 5270430,
-    "name": "Undersea Post Office Sim Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run the last post office on the seabed. Weigh every parcel, price it to the exact stamp, catch the forgeries, and pack the day's mail into a fish-shaped cargo hold that has to hang level. Four weeks. Four rent days. One desk between you and eviction.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270430/4a0f1a05620d3d9a695ce6a4314acba6e7cb7669/header.jpg?t=1791840833"
-  },
-  {
     "appId": 5165540,
     "name": "Neighbor Craft Demo",
     "kind": "demo",
@@ -62459,7 +62432,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Boltz is a minimalist logic puzzle where you try to remove all the target bolts and nuts on the screen. It offers a rich puzzle experience thanks to new mechanics added approximately every 10 levels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852870/b72b90ece5e679536052d4542fb118910c2bf721/header.jpg?t=1792596638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852870/b72b90ece5e679536052d4542fb118910c2bf721/header.jpg?t=1796653282"
   },
   {
     "appId": 5198350,
@@ -62495,7 +62468,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A story driven, turn based RPG about a job that stops being a job. You play Ethan, a repair technician in a workshop that keeps him small and well oiled. His routine is falling apart, and the world is broken in a way no one will explain. There is no villain, only a machine that decided to break him.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238180/1a7862eb33f095f089fab3a979e4ca5a26847da0/header.jpg?t=1796033623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238180/1a7862eb33f095f089fab3a979e4ca5a26847da0/header.jpg?t=1796924818"
   },
   {
     "appId": 5243740,
@@ -62648,7 +62621,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137960/0cfdf694f35814ac9dde2c73657e28d147f353eb/header.jpg?t=1793965042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137960/3d1051d118ed6cd83dbfc9100972ca64f3eb06f0/header.jpg?t=1797369450"
   },
   {
     "appId": 5175320,
@@ -62657,7 +62630,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Mauled Horde is a free-to-play 1–3 player co-op horde shooter. Survive relentless waves solo or with friends. Spend resources at Citadels to buy and upgrade weapons, unlock active and passive skills, activate traps, and shape your build as each round grows more intense.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175320/447f893cbec4facfe906856dcf822bec25134477/header.jpg?t=1794576191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175320/707c7cffbf36ac7f45c1792a59ba5c1fe7562d63/header.jpg?t=1797098608"
   },
   {
     "appId": 4942610,
@@ -62810,7 +62783,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Leaping Dungeon is a frog themed arena survival game placed in a roguelike dungeon where jumping is crucial to not get hit. Equip multiple auto-attacking weapons and tongues at the same time. Explore dungeons filled with flies, captured tadpoles and boss fights. Claim revenge on the Fly Lord!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691260/6af50d93a7a9809b2fceb9cac54d00921e4bea8a/header.jpg?t=1794490100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691260/6af50d93a7a9809b2fceb9cac54d00921e4bea8a/header.jpg?t=1796913629"
   },
   {
     "appId": 4962900,
@@ -62891,7 +62864,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Doomsday Anchor: a turn-based containment management strategy game. Take over an anomalous facility, process containment items and events with limited manpower, and let each choice shift four gauges and draw the whisper of an unnameable presence. A half-hour trial.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992470/4a2927e3ad54105fb0d139f27dff0a5947d53e05/header.jpg?t=1792684787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992470/37426f4f2db737fcf32e38789e4108c0af84da97/header.jpg?t=1797347741"
   },
   {
     "appId": 5231980,
@@ -94318,8 +94291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One rule : Press the pedal ! Madcar: Multiplayer brings together the craziest drivers ! Enjoy the funniest online races !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979510/77f9d220c1d8b7f32999c52710ba1ccc8565fe87/header.jpg?t=1792239954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979510/77f9d220c1d8b7f32999c52710ba1ccc8565fe87/header.jpg?t=1792239954",
+    "coop": true
   },
   {
     "appId": 5345030,
@@ -96919,8 +96892,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hitstun is a turn based fighting game with online matchmaking. Challenge your friends to an exciting battle with diverse characters and movesets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981350/header.jpg?t=1679960909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981350/header.jpg?t=1679960909",
+    "coop": true
   },
   {
     "appId": 2339160,
@@ -105046,8 +105019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Word War is a unique party game based on making words. Fight for the letters in the Arena and try to create words with them in order to score points.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981090/header.jpg?t=1662025798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981090/header.jpg?t=1662025798",
+    "coop": true
   },
   {
     "appId": 2114980,
@@ -105631,8 +105604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic zombie round survival. choose a map and see how many rounds you can survive with friends or alone.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1980420/header.jpg?t=1661379615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1980420/header.jpg?t=1661379615",
+    "coop": true
   },
   {
     "appId": 2021840,
@@ -105676,8 +105649,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pick up, fire and dodge the bombs! An action-packed multiplayer casual shooter with basic moves but still easy to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979240/header.jpg?t=1660111246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979240/header.jpg?t=1660111246",
+    "coop": true
   },
   {
     "appId": 742970,
@@ -108124,8 +108097,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Equinox is a free-to-play, fast-paced multiplayer arena shooter. Equinox mixes advanced movement techniques and projectile-based combat, producing a high-skill combat system. The game's objective is to capture the enemy's flag with adjustable team size, max score and match time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981190/header.jpg?t=1655182387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981190/header.jpg?t=1655182387",
+    "coop": true
   },
   {
     "appId": 618420,
@@ -108736,8 +108709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dinosaurs have invaded MewMew’s home and now it's time for him to pick up his trusty old meteor gun and send them right back to extinction. Keep your combo as high as possible and get stronger with items and powerups as you try to gain highscores in this chaotic 2D horde shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981830/header.jpg?t=1653121852"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981830/header.jpg?t=1653121852",
+    "coop": false
   },
   {
     "appId": 1981710,
@@ -108745,8 +108718,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a dangerous journey to a monastery where only death and decay remain. Explore the cursed hellscape and fight against challenging monsters in a realistic 3D-environment. Each play-session is unique from the previous one thanks to a randomized dungeon, with handcrafted rooms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981710/header.jpg?t=1653121809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981710/header.jpg?t=1653121809",
+    "coop": false
   },
   {
     "appId": 1876540,
@@ -108835,8 +108808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Master the four car elements and save the valley by exploring a cursed world, filled with battles, secrets, amazing characters, and exciting racing challenges against the best racers of the land. Will you be worthy of being the new shadow racer?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981300/header.jpg?t=1668341200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981300/header.jpg?t=1668341200",
+    "coop": false
   },
   {
     "appId": 1823100,
@@ -109159,8 +109132,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Space-Outpost is under assault! You must defend it. Fight off infinite waves of alien invaders. Survive as long as possible. A retro/arcade pixel-art outbreak challenge to set the highest score! Single-player and Local Co-Op enabled.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1980520/header.jpg?t=1652188614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1980520/header.jpg?t=1652188614",
+    "coop": true
   },
   {
     "appId": 1852870,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234860/47fe766791f5d3ed14a8f2ab0a26718d5528339e/header.jpg?t=1790175150",
+    "coop": false
+  },
+  {
+    "appId": 3032650,
+    "name": "Pizza Boy Z",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Pizza Boy Z is 3D runner game, where you play for ordinary pizza delivery person who has become an unusual hero.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032650/header.jpg?t=1738669203",
+    "coop": false
+  },
+  {
+    "appId": 2869050,
+    "name": "ScarQuest",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Raise armies to dominate, seize, and reign over the planet as its ruler.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869050/header.jpg?t=1719539437",
+    "coop": false
+  },
+  {
+    "appId": 2996100,
+    "name": "The Hole Town",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "To the town in the hole... a story about a place where I can't go.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996100/header.jpg?t=1719500864",
     "coop": false
   }
 ];
