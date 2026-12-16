@@ -54326,15 +54326,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3151070/f4a9ca349c808482dc066c007f9641d6656c341f/header.jpg?t=1790811538"
   },
   {
-    "appId": 5292060,
-    "name": "Eldwyn's Dungeon Academy Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Eldwyn's Dungeon Academy is a human made top-down action-adventure game where you explore dungeons, fight monsters, overcome traps, solve puzzles, and find hidden treasures. Complete the initial dungeons to unlock the final one. Can you find everything? This demo includes 2 dungeons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292060/677275d55fda82e26e09357dcc01abeb831b6929/header.jpg?t=1796048124"
-  },
-  {
     "appId": 5301580,
     "name": "BOZÓ! Demo",
     "kind": "demo",
@@ -57058,8 +57049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survivor of a post-apocalyptic world, the dead have returned to life to make you regret still being among the living. Moreover, their hearing has evolved, and every sound they perceive makes them stronger. A small piece of advice: I think you should stay discreet!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057030/header.jpg?t=1792250229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057030/header.jpg?t=1792250229",
+    "coop": false
   },
   {
     "appId": 2073450,
@@ -58707,15 +58698,6 @@ export const verifiedGames: Game[] = [
     "description": "Defend the realms from tyrannical warlords, then recruit them! Command epic turn-based battles to defend the land from oppression. When pirates invade the small kingdom of Forestgrove they awaken military leaders who rise against cruelty and subjugation.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208090/b1bc6fa951e14f4549fadfcb6e9f2752ab954647/header.jpg?t=1790286653"
-  },
-  {
-    "appId": 5292090,
-    "name": "Yakko Tako Royale Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292090/2ae7b058f8386aab68e87ef540aed42b85c75169/header.jpg?t=1790281084"
   },
   {
     "appId": 5279150,
@@ -73304,7 +73286,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Feel the specific atmosphere and humor of the Pool Cleaning Simulator. Take on the role of a pool boy and discover what fate awaits you in the free prologue of Pool Cleaning Simulator - Quackdzilla🦆!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2922800/header.jpg?t=1795462064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2922800/header.jpg?t=1796682724"
   },
   {
     "appId": 2973240,
@@ -73709,7 +73691,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A free-to-play space MMO in early alpha. Enlist with one of three companies, hunt aliens, fight rival pilots in the Danger Sectors, build ships and join a clan. Runs on Space3d, our own game engine written in Rust.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213580/76938e362a2683bb78c55bfe8e8f986076d4c77c/header.jpg?t=1793191907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213580/76938e362a2683bb78c55bfe8e8f986076d4c77c/header.jpg?t=1797280404"
   },
   {
     "appId": 5397330,
@@ -73718,7 +73700,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A chaotic co-op cooking game for 1–6 players. Run a fake fine dining restaurant bought with mafia money: cook badly, serve picky guests, lie your way out of complaints, put out fires and survive the health inspector – all while the Don comes to collect.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397330/a2c103d24a9ce64b4364c74f5b26c2d2a343b152/header.jpg?t=1795521921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397330/a2c103d24a9ce64b4364c74f5b26c2d2a343b152/header.jpg?t=1796652598"
   },
   {
     "appId": 2700640,
@@ -73736,7 +73718,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "CHESS, BUT...   NO TURNS,  NO CHECK OR CHECKMATE,  CAN'T MOVE THE SAME PIECE TWICE, 10×10 BOARD,  2 EXTRA KNIGHTS &amp; PAWNS,  PAWNS MOVE IN ANY DIRECTION",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997370/6c7b53d7b6890c9bccc61b803a15cf1a6ecdaa96/header.jpg?t=1793174440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997370/6c7b53d7b6890c9bccc61b803a15cf1a6ecdaa96/header.jpg?t=1797259136"
   },
   {
     "appId": 5417800,
@@ -97747,8 +97729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A short but sweet game about an Angel on a Bloody Bullet-hell mission to kill Satan! Dash, Double Dash, Grapple &amp; Blast your way through Hell to fulfill your Holy Mission. Will you be able to kill Satan? Or will you fail to master your abilities and DIE in this BLOODY HELL?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056220/header.jpg?t=1792414825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056220/header.jpg?t=1792414825",
+    "coop": false
   },
   {
     "appId": 2280220,
@@ -100996,8 +100978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mini Arenas is a fast-paced PVP arena shooter in which you and your friends can play and fight together. Play on a variety of stages and choose to play as one of four classes as you fight to be the last player alive!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056320/header.jpg?t=1669356381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056320/header.jpg?t=1669356381",
+    "coop": true
   },
   {
     "appId": 2084050,
@@ -102103,8 +102085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;XGAMER - AI Revolution&quot; is a sci-fi third-person RPG game. In the main world, it is divided into 4+1 areas, the first 4 areas are: phantom, earth, void and heat. Each core has 20 programs. Find out The Key is. By getting to know The Key and finding the world code, you will know the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055600/header.jpg?t=1680364632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055600/header.jpg?t=1680364632",
+    "coop": false
   },
   {
     "appId": 1873080,
@@ -103822,8 +103804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Graveyard Girls is a halloween-themed yuri visual novel about complicated grief and overcoming hardships. Collect Elle’s “scribbles” to learn about her struggles, befriend a mysterious girl, and have a conversation about death.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055540/header.jpg?t=1664539214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055540/header.jpg?t=1664539214",
+    "coop": false
   },
   {
     "appId": 1877190,
@@ -104218,8 +104200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dimwarper is an Icy Tower type of platformer, where You play as a mysterious character, who gained an ability to swap between two dimensions. Your task is to climb seven towers, controlled by seven wizards with different powers. This journey will require from You great focus and speed. Good luck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056190/header.jpg?t=1663232638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056190/header.jpg?t=1663232638",
+    "coop": false
   },
   {
     "appId": 2018830,
@@ -104911,8 +104893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run around an enormous mysterious house that once belonged to your dad, while running away from terrifying monsters and solving interesting puzzles. Discover what happened or maybe what was supposed to happen when you left.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057170/header.jpg?t=1726343918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057170/header.jpg?t=1726343918",
+    "coop": false
   },
   {
     "appId": 2077150,
@@ -106000,8 +105982,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A multiplayer snowball fighting game! Choose from different hero characters, team up with ur friends and best the opposing team in familiar game modes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056920/header.jpg?t=1710775240"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056920/header.jpg?t=1710775240",
+    "coop": true
   },
   {
     "appId": 1964800,
@@ -106045,8 +106027,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "By the Vine is a Christian-based Visual Novel. The story follows a young adult named Calum, who has to live on his best friend's farm after burning down his house. What hijinks will ensue as Calum adjust to his new life on the farm?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056370/header.jpg?t=1660377866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056370/header.jpg?t=1660377866",
+    "coop": false
   },
   {
     "appId": 1994220,
@@ -107206,8 +107188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Junkyard War is a unique take on the tower defense genre. Clear trash from the junkyard and recycle it into valuable resources while holding off waves of your competitor's army trying to make the trash disappear by burning it all down!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056570/header.jpg?t=1657792520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056570/header.jpg?t=1657792520",
+    "coop": false
   },
   {
     "appId": 1929990,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Your arms may be taken from you, but not your honour. Your legs have become your sword and shield. Run on walls, dive kick &amp; dash into your enemies, parry bullets with your shins. Become a warrior of legend, Armless Samurai!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2800020/header.jpg?t=1716611938",
+    "coop": false
+  },
+  {
+    "appId": 5185170,
+    "name": "Biodome Bastion Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Crash-land on a hostile alien world in this classic tower defense game and defend your outpost against relentless waves of evolving insectoid creatures. Build powerful defenses, unlock new technologies, and uncover the mystery behind a species capable of adapting to any environment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185170/a8fd843a777dc0513dc44adf49257175806562cd/header.jpg?t=1792192499",
+    "coop": false
+  },
+  {
+    "appId": 5215940,
+    "name": "The Smiling Flesh Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The Smiling Flesh is a tense, single-player survival horror where you play as a thief trapped in a decaying gothic mansion. Solve puzzles, explore forgotten halls, and outsmart a twisted entity that learns your movements. Find the treasure, or become the mansion's next victim.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215940/2680aff9b5c40490393b30d3d7008cc36ed22cf5/header.jpg?t=1792163950",
     "coop": false
   }
 ];
