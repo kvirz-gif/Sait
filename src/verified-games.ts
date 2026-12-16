@@ -48647,15 +48647,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280720/64e1feec342f6d38c01d34c3da3a9aa74f09010a/header.jpg?t=1792366513"
   },
   {
-    "appId": 5299620,
-    "name": "Schema Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Try Schema free. Step into Carbon, a barren planet that people are working to bring to life with little more than their hands, and play in worlds your friends build in Schema. All it takes is the code they give you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299620/c59740dabca3b497b3e02850948a08d3b4b9ea6b/header.jpg?t=1791323376"
-  },
-  {
     "appId": 4843860,
     "name": "Brick Busters Demo",
     "kind": "demo",
@@ -53309,15 +53300,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335470/9a6e3fcdc399f449326379848e13bc5d6d009e4c/header.jpg?t=1796925408"
   },
   {
-    "appId": 5300060,
-    "name": "SLOW ORBIT: Idle Planet Conquest Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Slow Orbit puts a tiny, self-running space war in the bottom corner of your screen. Leave your fleet to conquer planets while you do other things, then drop in to buy upgrades, pick promotions and take on tougher defenses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300060/a6c0000c533cc07983f1756aa96b4ee636d424ba/header.jpg?t=1790932527"
-  },
-  {
     "appId": 5126830,
     "name": "Infinite Loop Demo",
     "kind": "demo",
@@ -54288,15 +54270,6 @@ export const verifiedGames: Game[] = [
     "description": "BOZÓ is a dice roguelite where every roll can change your run. Build powerful combinations, use unique cards and relics, face dangerous challenges, and discover how far your luck can take you.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301580/33f720a9759f1e7e15015b01780547d42c88b366/header.jpg?t=1790807997"
-  },
-  {
-    "appId": 5300100,
-    "name": "Temporal Minesweeper Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Reason across time: a cell that is safe now may be a mine the next moment. With only the clues and rules, solve the puzzle step by step — without ever guessing. Combined rules build on one another for a pure brain-teaser.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300100/574fd77d0d79dad0d786e1c4375594fa4ae7c1cb/header.jpg?t=1792881675"
   },
   {
     "appId": 5310430,
@@ -57744,15 +57717,6 @@ export const verifiedGames: Game[] = [
     "description": "A fourth-wall-breaking narrative adventure. The Storyteller wants you to kick your nemesis, Charles the Chair, into the lava. It’s the climax of the script. But what if you refuse? Lead a rebellion of fired protagonists and reclaim the story from a narrator who’s lost the plot.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892510/61c18a68e556b1e6861ecd27c00314defc39d244/header.jpg?t=1790643451"
-  },
-  {
-    "appId": 5299770,
-    "name": "Pixel Nightshift: The Vesta Protocol Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You are on the night shift at a desolate robot logistics facility. Prepare orders, pack them, and deliver them. The routine appears simple, yet every night something shifts a little more out of place. Ten nights. Two endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299770/21f1a9225aaae4196c4be71a30baa0383b2a1198/header.jpg?t=1794070820"
   },
   {
     "appId": 5303630,
@@ -76282,8 +76246,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Try it now for free and Add to Wishlist! Step into a 1950s adventure with My Hotel: Echoes of the Past! As the new owner of a hotel shrouded in mystery, renovate with style, unravel secrets, and juggle faction intrigues. A captivating blend of history and adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080210/header.jpg?t=1776161937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080210/header.jpg?t=1776161937",
+    "coop": false
   },
   {
     "appId": 2806410,
@@ -78227,7 +78191,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Become an adventurer set on restoring order in a shattered voxel world. This demo covers the opening hours: procedural exploration, class and skill trees, action combat, up to a boss fight against the Stone Guardian.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103920/27f3483a4540228c416c3fdc10b597ca9ab990ff/header.jpg?t=1795422107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103920/86916c8de41bba3bc0b4a2bbc5edac37acde3ea5/header.jpg?t=1797350151"
   },
   {
     "appId": 4832300,
@@ -78236,7 +78200,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Lia calls Mado, asks her to find Ken, and the line goes dead... wait, why would Lia need to know if Ken remembers her? This is the free demo of Mado Marks, the 12th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832300/1e6be5c12c36a671adc7bfcc382126ab23da5abe/header.jpg?t=1796290944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832300/1e6be5c12c36a671adc7bfcc382126ab23da5abe/header.jpg?t=1796712453"
   },
   {
     "appId": 5030780,
@@ -78461,7 +78425,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Kittycat Couture is a cozy sandbox dress-up game about making outfits for cats. Style island residents, discover new designers, and fill your closet in this cozy game about appreciating fashion!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1787779340"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1797291033"
   },
   {
     "appId": 4999540,
@@ -78587,7 +78551,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Combine cards into powerful spells in this roguelite deckbuilder. Build your strategy around four elements, read enemy intentions in turn-based battles, and grow stronger between runs as Ray climbs the Tower of Starlight to find her missing mother.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1795336332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1797078042"
   },
   {
     "appId": 5114830,
@@ -78614,7 +78578,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Kick the Dungeon is a card-based tactical roguelike game based on the SRD 5.1 rules. Assemble a unique party, tailor your own build, and enjoy the thrill of combat. Use cards to cast familiar spells like Fireball and Magic Missile — every run offers a different experience.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943910/4c8bd307255ae580fd9abbb92aa9bad708663b8e/header.jpg?t=1791439388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943910/4c8bd307255ae580fd9abbb92aa9bad708663b8e/header.jpg?t=1797394375"
   },
   {
     "appId": 5080450,
@@ -101023,8 +100987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A universe where you can play with amazing robots that are designed, built and even programmed by you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080950/header.jpg?t=1679950896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080950/header.jpg?t=1679950896",
+    "coop": true
   },
   {
     "appId": 1840660,
@@ -103858,8 +103822,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Deep dive into space and explore the story of Robert and Catriona. You will discover the catastrophic events that happened on the station and get to know mysterious RESONANCES while being confronted with a tragic past.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079230/header.jpg?t=1673465423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079230/header.jpg?t=1673465423",
+    "coop": true
   },
   {
     "appId": 2149690,
@@ -104191,8 +104155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Those boards don't work on water! Outatime is a futuristic multiplayer hoverboard racing game. Lean-to-move system designed from the ground up for VR. Race against the clock and other hoverboarders in a futuristic setting. Will you claim victory, complete the race, or be out of time...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079890/header.jpg?t=1663465968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079890/header.jpg?t=1663465968",
+    "coop": true
   },
   {
     "appId": 1826980,
@@ -104569,8 +104533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Third Power is a unique puzzle adventure where players alternate between forms with distinct abilities in order to progress through a mysterious tomb. Avoid traps, solve puzzles, and uncover the secrets of an enigmatic curse as you advance toward discovering your third—and final—power.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077460/header.jpg?t=1663109002"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077460/header.jpg?t=1663109002",
+    "coop": false
   },
   {
     "appId": 1797880,
@@ -104857,8 +104821,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TrainFormation is a simple, fast-paced puzzle game. Place rails in front of an ever-accelerating train to cross procedurally generated levels, reach stations, collect power ups and make it as far as you can!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077150/header.jpg?t=1786919867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077150/header.jpg?t=1786919867",
+    "coop": false
   },
   {
     "appId": 2021130,
@@ -105046,8 +105010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Archivist's Curse brings you into an otherworldly harbor of knowledge: The Great Library, although unfortunately, you ended up in the dangerous section of the complex called Hall of Pawnsmoor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077550/header.jpg?t=1675331264"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077550/header.jpg?t=1675331264",
+    "coop": false
   },
   {
     "appId": 1674320,
@@ -105316,8 +105280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become Kalena, a warrior who finds herself pursuing her revenge against the goddess of volcanoes, travel through the fantastic islands of the Pacific, seek the blessings of the Forgotten Gods and fight Tiki minions to dispel the curse that gnaws at you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077270/header.jpg?t=1780945744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077270/header.jpg?t=1780945744",
+    "coop": false
   },
   {
     "appId": 1970780,
@@ -105478,8 +105442,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Vespa's Test is a short, relaxing personality test based on real psychological research. Answer a multitude of thought-provoking questions, and receive a vision tailored to your answers; what, in life, is holding you back?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077430/header.jpg?t=1659491310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077430/header.jpg?t=1659491310",
+    "coop": false
   },
   {
     "appId": 1886010,
@@ -105829,8 +105793,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "the Last Metal Shooter is a 2d Game art style run and gun action game focused on wave battles with the enemies and fighting using different weapons that can be selected and changed during the fights.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076910/header.jpg?t=1677000880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076910/header.jpg?t=1677000880",
+    "coop": false
   },
   {
     "appId": 1091320,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156200/6cfe23ea5362914cbe5920ab78f74d61871e6f16/header.jpg?t=1789659530",
+    "coop": false
+  },
+  {
+    "appId": 2866240,
+    "name": "Timber Tales",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore, upgrade and chop away!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866240/header.jpg?t=1762473608",
+    "coop": false
+  },
+  {
+    "appId": 2890800,
+    "name": "Event Horizon",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Event Horizon is an action-adventure sci-fi shooter with the heart of souls-like utilizing gun modification and first-person scanning to explore the unknown depths of the cosmos.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890800/header.jpg?t=1715024130",
+    "coop": false
+  },
+  {
+    "appId": 2871890,
+    "name": "FreshBallFall",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Colourful 3D-platformer where you help your Ball-friend in his adventures through different levels and obsticles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871890/header.jpg?t=1714808016",
+    "coop": false
+  },
+  {
+    "appId": 2880220,
+    "name": "The Collection: Chapters of Fate Prologue",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A First person, Short story indie horror game with an immersive atmosphere.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880220/header.jpg?t=1715364171",
     "coop": false
   }
 ];
