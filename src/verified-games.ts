@@ -2376,8 +2376,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "One-armed cook is a chaotic co-op cooking game for up to 4 people. Work as a team or cook on your own, set your own pace, and don't let the stress of a full restaurant catch up to you. The goofy physics-based aspect of the game gives this cooking game a new twist.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977530/header.jpg?t=1726551686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977530/header.jpg?t=1726551686",
+    "coop": true
   },
   {
     "appId": 2753000,
@@ -44201,15 +44201,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356080/59e7045ef3e2bbef217226a8e6ce6cb276ad4f9c/header.jpg?t=1793032786"
   },
   {
-    "appId": 5269630,
-    "name": "Gloombo Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Gloombo is a cozy desktop companion who works while you focus. Turn your focus time into things she can craft, build up her floating island, fulfill orders, discover new blueprints, and look after a friend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269630/06e2ccdd4f59c3c74cb08581846f46d5398edfda/header.jpg?t=1791548065"
-  },
-  {
     "appId": 4889550,
     "name": "Mage's Adventure Demo",
     "kind": "demo",
@@ -61730,7 +61721,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore a perilous hex map, delve into tense dungeons where time and torchlight run out, and fight turn-based battles where distance and positioning decide survival. Plan your expedition, manage supplies, and escape with treasure.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431860/bef998adb2eec94ae383ca07bb325db9a832c8e5/header.jpg?t=1796038140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431860/bef998adb2eec94ae383ca07bb325db9a832c8e5/header.jpg?t=1796931816"
   },
   {
     "appId": 5064010,
@@ -61792,7 +61783,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "The demo of Magnet Salvage: Road to Orbit. Swing a giant electromagnet and rip hundreds of pieces of scrap out of the desert. Grow your magnet and solar panels, pay the lease bills, and pull your sunken spaceship out of the quicksand section by section. Play until you lift the large cargo pod.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361250/5862494d743cee091c5340bd56fa523466168d7c/header.jpg?t=1794778419",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361250/5862494d743cee091c5340bd56fa523466168d7c/header.jpg?t=1796973392",
     "coop": false
   },
   {
@@ -61801,7 +61792,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "[b]One dungeon, three heroes.[/b]The Dungelo demo is a single fixed dungeon: five floors and the Warden waiting at the bottom. It's the same dungeon every time, so you can learn it, then try it again as the Knight, the Rogue or the Mage.[list][*]A full run takes about 15 minutes.[*]Plays offline, no account needed.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546700/4eb8d66e1f72e91410d19064bba65d55cd049976/header.jpg?t=1794614498",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546700/4eb8d66e1f72e91410d19064bba65d55cd049976/header.jpg?t=1796785319",
     "coop": false
   },
   {
@@ -62036,7 +62027,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Take on a brutal, platforming gauntlet! Clamber upwardly as a homesick gnome in search of his way back home, butt proceed with caution; one careless slip could spell a hard bonk back to the bottom...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235930/45020591393d9a4e8eb247ec17c8711cbf9c9687/header.jpg?t=1796242475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235930/45020591393d9a4e8eb247ec17c8711cbf9c9687/header.jpg?t=1796585616"
   },
   {
     "appId": 5268970,
@@ -62081,7 +62072,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fire spell-balls from all four paddles and clear the graveyard of monsters! Block breaking, evolved into a monster shooter. Hit a weakness and the blast chains through walls, taking the whole horde with it. Fun even with bad aim. Escaped monsters strengthen the next graveyard — you pick the order.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191480/725514f1587408a300bee41659f5f54e9e4166c1/header.jpg?t=1792285429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191480/a7e6617a3ca250b3ae22d45a7f065763b1243c3a/header.jpg?t=1797286081"
   },
   {
     "appId": 5146040,
@@ -62117,7 +62108,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Experience life as a medieval shepherd in this demo. Herd the flock with your loyal dog and protect them from wolves and bandits. Survive through basic crafting and sell your products at the market.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145150/3e56825354049c9840d5989075a60ad307e55ced/header.jpg?t=1791897167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145150/3e56825354049c9840d5989075a60ad307e55ced/header.jpg?t=1796640386"
   },
   {
     "appId": 5151870,
@@ -62361,15 +62352,6 @@ export const verifiedGames: Game[] = [
     "description": "A fantasy old-school action platformer. Use different attacks, timed blocks and quick reflexes to survive as health is a finite resource. Fight your way through hordes of enemies into the depths of the Eternal Dungeon. Who knows what you will encounter as you descend deeper!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274170/d689e8aa67f84825d9545bf26b400846f1f8569d/header.jpg?t=1791522101"
-  },
-  {
-    "appId": 5269040,
-    "name": "Stackade Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tower defense where you build with falling blocks. Drag each piece into place around your HQ, put the towers where they'll hit something, and make the enemies take the long way round. The demo has the full Campaign and the first nine levels of Infinity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269040/bf6643dab5335fcefb165348bc6e207433fce60d/header.jpg?t=1790049738"
   },
   {
     "appId": 5266260,
@@ -92725,8 +92707,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rival Rides - the ultimate VR PARTY game! Compete, laugh, and mess with your friends in a 4-player online setting.Uncover ridiculously fun games. Who will dominate the competition? Strap on your VR headset, hop on your ride, and dive into a world of hilarity and excitement. Ready, set, ride!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978380/header.jpg?t=1697197524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978380/header.jpg?t=1697197524",
+    "coop": true
   },
   {
     "appId": 2444890,
@@ -104209,8 +104191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Coalescence is a visual novel that takes you deep within Moniker Labs to explore its secrets. Play as one of three characters, each with their own storyline and dialogue options. Form relationships with the companions you encounter and try to make it out alive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979220/header.jpg?t=1698521088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979220/header.jpg?t=1698521088",
+    "coop": false
   },
   {
     "appId": 2098350,
@@ -108385,8 +108367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "It is the end of 1920. The Polish-Bolshevik war has been going on for almost two years. The battle for Korosteń – a key railway junction and technical supply base – is underway. Break Bolshevik cyphers, ensure radio communication, and neutralise the fearsome armoured trains - now in Virtual Reality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978470/header.jpg?t=1727878011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978470/header.jpg?t=1727878011",
+    "coop": false
   },
   {
     "appId": 1878620,
@@ -108727,8 +108709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Shopper's Paradise! Thieves' Paradise is a stealth action game where you will break into the capitalistic wonderland known as Shopper's Paradise in order to steal what you need. Explore 3 different storylines and 9 individually designed heists!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977440/header.jpg?t=1653169500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977440/header.jpg?t=1653169500",
+    "coop": false
   },
   {
     "appId": 1068350,
@@ -108970,8 +108952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Abort, Retry, Fail is a top-down roguelike action adventure in which you play as a lazy programmer that has to generate his own weapon and shoot his way through hordes of enemies. Are you brave enough to help him escape from computer hell of Windows 98?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977030/header.jpg?t=1652784111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977030/header.jpg?t=1652784111",
+    "coop": false
   },
   {
     "appId": 1829200,
@@ -108997,8 +108979,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "GoRogue Take the wheel and race across sun-baked desert roads in a high-speed off-road driving experience",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979160/header.jpg?t=1792891224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979160/header.jpg?t=1792891224",
+    "coop": true
   },
   {
     "appId": 1929830,
@@ -109105,8 +109087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience a new type of puzzle-solving in this new linear second and first person puzzle solving game. Control the little robot also known as Loskop and help him escape his old factory and out into the wild.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978290/header.jpg?t=1652352509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978290/header.jpg?t=1652352509",
+    "coop": false
   },
   {
     "appId": 1963480,
@@ -109132,8 +109114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GunBoxing is a free-to-play, fast-paced multiplayer shooter with a heavy focus on fighting game mechanics like melee combos/air juggles, parries, ducking and sidestepping attacks to punish, meter for super attacks, etc. combining long range shooting combat with crazy close range melee combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978090/header.jpg?t=1749113866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978090/header.jpg?t=1749113866",
+    "coop": true
   },
   {
     "appId": 1948440,
@@ -109294,8 +109276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape the underground research facility and discover the truth of your origin. ShadowBringer is a 3D stealth game where you take on the role of a shadowy monster. Awakened with no recollection of the past, a voice in your head whispers softly to you: &quot;Get out of this place&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976490/header.jpg?t=1670245332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976490/header.jpg?t=1670245332",
+    "coop": false
   },
   {
     "appId": 1772720,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "It is a idle cultivation game set in a mythical ultimate world by Chinese mythology, historical biographies, folk tales, and artistic creations.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006160/header.jpg?t=1720782775",
+    "coop": false
+  },
+  {
+    "appId": 5238150,
+    "name": "No One Gets Through Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build a maze of firepower in the No One Gets Through demo. Defend Chapter One's Campaign with machine-gun towers, upgrades and specializations. Choose one of three roguelike upgrades between battles, stack chapter bonuses, and shape your defense through placement and choice.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238150/0a7ebe2cc65c493592544b6e71ddd0baa62b752f/header.jpg?t=1790176501",
+    "coop": false
+  },
+  {
+    "appId": 5234860,
+    "name": "Tilemancer Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234860/47fe766791f5d3ed14a8f2ab0a26718d5528339e/header.jpg?t=1790175150",
     "coop": false
   }
 ];
