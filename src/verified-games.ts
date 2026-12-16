@@ -16432,8 +16432,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ME_iON is an online multiplayer shooter game with offline base-building mechanics, that's weird wacky and funny there are also funny little watermelons with banana guns so what's not to love about that :D",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963590/header.jpg?t=1781650914"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963590/header.jpg?t=1781650914",
+    "coop": true
   },
   {
     "appId": 4766420,
@@ -40142,15 +40142,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081090/75d7651baeaf376dc81b6dafd7e2fb1705c75174/header.jpg?t=1795962322"
   },
   {
-    "appId": 5263970,
-    "name": "Nightclub Security Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In this absurd first-person bouncer game, you have 10 seconds to decide who gets into the club. Check IDs, catch drunks and hidden contraband, confiscate forbidden items, then let them in - or slap, shove, grab, and throw them out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263970/47f85635605363c4cc0885b4ee8056cb5a1050fb/header.jpg?t=1793867208"
-  },
-  {
     "appId": 5384560,
     "name": "Axiom of Stars Demo",
     "kind": "demo",
@@ -57995,7 +57986,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A roguelite shooter combining physics-based collisions, inventory management, and active skills. Mix and match diverse vehicles, weapons, and builds to crush everything in the machine onslaught!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247850/bca622bf60ffd53bc1971e6082ad0e8b025b836a/header.jpg?t=1795939653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247850/80d9a7fcd82673a42f9773672fc76b55b91326a8/header.jpg?t=1797345385"
   },
   {
     "appId": 5278150,
@@ -58067,7 +58058,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Loot and fight your way through this roguelite dungeon crawler set in the land without a sun. Unlock powerful items and abilities to build unstoppable combinations. Cleanse dungeons, ruins, and the wild spaces of End from the evil that has returned to claim it.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644650/0a640b2557886dcd371a9e30cf67afc37072f410/header.jpg?t=1796350691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644650/0a640b2557886dcd371a9e30cf67afc37072f410/header.jpg?t=1796766838"
   },
   {
     "appId": 5305750,
@@ -58139,7 +58130,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A bold pachinko-inspired roguelike. With bunny girls. Build your best pegboard with special pegs, balls and passive effects to reach legendary scores. Lose and get executed on the spot. Oh did we mention this is a death game?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207160/b5dafdf6adbfa33ee598c866b8f8afa28bec3250/header.jpg?t=1795755523"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207160/b5dafdf6adbfa33ee598c866b8f8afa28bec3250/header.jpg?t=1796696212"
   },
   {
     "appId": 4892510,
@@ -58220,7 +58211,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Something is stealing people's skin. And your dad might be one of the victims... In Not My Dad, a first-person psychological horror game, complete your daily tasks while trying to live with the disturbing presence of &quot;DAD&quot;.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281410/ff09cb184eaef181c1ba8ac3c093aded3973f721/header.jpg?t=1792395661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281410/22298e0467627b6a0e2bb25a973a4056b757a63b/header.jpg?t=1796948386"
   },
   {
     "appId": 4687290,
@@ -58238,7 +58229,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "RAT TAG! is an online multiplayer tag game where you play as rats. Jump, run, and dive your way through handcrafted ratty arenas in a variety of tag-based game modes. Grab wacky items to outmaneuver or sabotage your friends. Bounce off walls, smack the cheese out of each other, and go rat feral.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280010/30b087e3d69652c1965f9eb8b601d09e2a8a4243/header.jpg?t=1796331180"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280010/30b087e3d69652c1965f9eb8b601d09e2a8a4243/header.jpg?t=1797009965"
   },
   {
     "appId": 5295040,
@@ -58292,7 +58283,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Your statement is already on record. Search messages, social media, and your calendar for evidence. Connect related records from all three apps to answer the investigator's questions. Decide who takes responsibility. Your evidence and choices will shape the investigation and the story.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174520/3dcba5eb2599087e68cd8982c7104893df6d7db4/header.jpg?t=1795751905"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174520/3dcba5eb2599087e68cd8982c7104893df6d7db4/header.jpg?t=1797255785"
   },
   {
     "appId": 5289780,
@@ -58328,7 +58319,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A hand-drawn survival tower defense on a hostile alien world. No fixed lanes — towers and ice walls reshape the swarm in real time. Command distinct frontline heroes, trigger ecological chain reactions, and defend the Purification Core across expanding battlefields.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146820/6dcb176d9a219d7c2b8387f87cae6c82e25627b8/header.jpg?t=1790599018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146820/6dcb176d9a219d7c2b8387f87cae6c82e25627b8/header.jpg?t=1796619209"
   },
   {
     "appId": 5242970,
@@ -58598,16 +58589,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "ALL GAS is an endless traffic-weaving roguelike experience on a highway that crumbles behind you as you drive.  Upgrade your vehicle and modify your environment in real-time as you weave through traffic.  Find your line, stay in the flow, and earn your spot on the global leaderboards.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217700/328e7b5e29a76c16ef05711a195bc27d51494b99/header.jpg?t=1792346406"
-  },
-  {
-    "appId": 5264030,
-    "name": "Project RedTeam: Contract Offensive Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A fast paced hacking roguelite built on real cybersecurity tradecraft. Recon targets, steal creds, move laterally, exfiltrate data, and ransom organizations to pay off your &quot;Debts To Be Paid&quot;. Over 500 cards and items to discover. High risk, high reward. Unauthorized access hell.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264030/646290ffe64704710160dcab9bbf7418f25b6357/header.jpg?t=1790995612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217700/1aa3767c1aced03b3e02a233951cb2b5998b3c18/header.jpg?t=1796595526"
   },
   {
     "appId": 5300750,
@@ -61895,15 +61877,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5263840,
-    "name": "Toiletocalypse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Work for piece-rate pay and try not to lose the battle against your own guts! The Toiletocalypse demo offers 5- and 10-minute Roguelike shifts filled with furniture assembly, cleaning, and desperate toilet runs. Plus a 30-minute preview of The Dump! Dig, sort trash, and try not to shit yourself!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263840/714199346fdd369e7941904684a74f63961ee22f/header.jpg?t=1794001689"
-  },
-  {
     "appId": 5253660,
     "name": "Smitty 2 Demo",
     "kind": "demo",
@@ -63306,15 +63279,6 @@ export const verifiedGames: Game[] = [
     "description": "Demo saves carry over into the full game. A desktop wallpaper engine, a catgirl companion, and a focus tool. Grow flowers, keep fish, decorate, and press flowers, with over 1,000 collectibles. Almost everything is yours to customize.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076090/541a91a9e74c06f620c9bc9bd6423241f01a36b8/header.jpg?t=1795269778"
-  },
-  {
-    "appId": 5263650,
-    "name": "High Voltage Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "High Voltage is a first-person incremental game about building your own power grid. Start with a pedal-powered generator, invest in wind and solar power, and keep the city supplied with electricity. Discover the basics, try your luck at the casino, and complete your first power contract.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263650/8c11bd33c39d2a37364cfdd7ebf8e7dd029a8a9b/header.jpg?t=1794629735"
   },
   {
     "appId": 5077950,
@@ -77011,8 +76975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🦅 wacky &amp; competitive baseball game! 🦌 Unlock over 100+ animals to assemble your team, each with different attributes 🐂",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963360/703c410187e31646c310c923c737a2860358d52a/header.jpg?t=1789005714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963360/703c410187e31646c310c923c737a2860358d52a/header.jpg?t=1789005714",
+    "coop": true
   },
   {
     "appId": 2857560,
@@ -105370,8 +105334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the magical world of Runaria! Explore dungeons, craft tools, chop trees, mine rocks, and discover treasure! Merge identical items to create valuable resources, Craft new tools and upgrade them with powerful enchantments! Setup passive mining drills and tree farms to rebuild your camp!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964220/header.jpg?t=1772473947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964220/header.jpg?t=1772473947",
+    "coop": false
   },
   {
     "appId": 1944710,
@@ -106621,8 +106585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Yugi-inspired card game -roguelike with an extra deck. Enemies use the same cards / rules as you. Reduce opponent's life from 20 to 0; by playing cards and attacking. Pick cards of 3-choices after each win. Currently 120 unique cards, 5 floors, and the final boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964590/header.jpg?t=1762736534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964590/header.jpg?t=1762736534",
+    "coop": false
   },
   {
     "appId": 2071050,
@@ -108511,8 +108475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cubegrid is an addicting puzzle game with lots of puzzling fun. The perfect pastime gaming experience for anyone who loves tricky brain teasers and strategy. A puzzle game perfect against boredom for children aswell as adults.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964600/header.jpg?t=1746100982"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964600/header.jpg?t=1796919983",
+    "coop": false
   },
   {
     "appId": 1978470,
@@ -108592,8 +108556,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Lizartian is a top-down action-adventure game. We will embody a lizard tamer, a Lizartian, who will have to travel the vast lands of Dekoto to enact his revenge. Along the way, he'll face dangers like savage bandits, rugged terrain, and the legendary sandstorm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963580/header.jpg?t=1654297372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963580/header.jpg?t=1654297372",
+    "coop": false
   },
   {
     "appId": 704020,
@@ -108700,8 +108664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Build up a Space Empire and establish control of the Galaxy and the Universe! Nova Empire is a multiplayer space game in which the aim is to build your empire and conquer the galaxy in epic space battles against your rivals with other allies worldwide!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962770/header.jpg?t=1668588994"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962770/header.jpg?t=1668588994",
+    "coop": false
   },
   {
     "appId": 1982050,
@@ -109204,8 +109168,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight your way through countless enemy waves in this story driven mix of First Person Shooter and Tower Defense. Bring death to various creatures in different worlds. Kill, collect crystals, level-up, die and revive again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964690/header.jpg?t=1760996915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964690/header.jpg?t=1760996915",
+    "coop": false
   },
   {
     "appId": 1931970,
@@ -109249,8 +109213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Race to Kyiv is a little meme-game about a farmer who got tired of the &quot;Bad BoyZ&quot; invading his country. As a driver, you get into a tractor and race to Kyiv to help and defend your main Grain sale point.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963480/header.jpg?t=1764612126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963480/header.jpg?t=1764612126",
+    "coop": false
   },
   {
     "appId": 1605430,
@@ -109618,8 +109582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fanfic game of &quot;Kemono Friends&quot;. Hack and slash action RPG. You can summon Friends and fight together. There are more than 30 Friends. There are more than 60 types of enemies. There are 4 levels of difficulty, so even people who are not good at action games can enjoy it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962920/header.jpg?t=1781013247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962920/header.jpg?t=1781013247",
+    "coop": false
   },
   {
     "appId": 1827980,
@@ -134856,5 +134820,41 @@ export const verifiedGames: Game[] = [
     "description": "A SameGame-style puzzle on a 32×32 board of 1,024 sand-colored tiles. Clear connected tiles of one color and the tiles above tumble down like real sand. Clear again during the wobble to extend a chain. The demo runs until the board has been refilled five times.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090390/77e5ef868b6015f323a75f547d4501e470f7965e/header.jpg?t=1790278205",
     "coop": false
+  },
+  {
+    "appId": 3062580,
+    "name": "Avocado",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Avocado is a clicker game made with the next generation in green technology, in which you click an avocado! In Avocado you click the avocado to obtain even more avocados! Drop new and exciting avocados to trade with your friends! Come and enjoy yourself as a part of the Avocado gang!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062580/header.jpg?t=1739654330",
+    "coop": false
+  },
+  {
+    "appId": 2912870,
+    "name": "Ember Point",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Ember Point is a red-hot, combat-focused, third-person action game. Play as a disgraced defector, Gravitus, from a militaristic mega-corporation. He is stuck cleaning up the mess his former employers left behind — all while wielding a top secret “cure” for a gruesome disease.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2912870/header.jpg?t=1734107802",
+    "coop": false
+  },
+  {
+    "appId": 3023170,
+    "name": "Dice Player One: Trailer",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "&quot;Dice Player One&quot; is a roguelike strategy game where dice reign supreme! Roll your dice, seize pivotal moments, and transform limited chances into boundless opportunities. Conquer challenges, unearth hidden secrets, and master the art of dice manipulation!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023170/header.jpg?t=1724416485",
+    "coop": false
+  },
+  {
+    "appId": 3009320,
+    "name": "Rectangulong",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A silly game about hitting a ball back and forth. Play against a friend or a computer in 12 levels awesome style.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009320/header.jpg?t=1720907275",
+    "coop": true
   }
 ];
