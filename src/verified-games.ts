@@ -37600,8 +37600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A corrupting mist spreads across the continent, turning humans and creatures hostile. Build, explore, and lead the last free settlement as you face relentless waves and uncover the origin of the darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961590/1becb2789ad70d0fea71a81efa0fbc5361d709cd/header.jpg?t=1760119696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961590/1becb2789ad70d0fea71a81efa0fbc5361d709cd/header.jpg?t=1760119696",
+    "coop": false
   },
   {
     "appId": 3873220,
@@ -49970,15 +49970,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882390/61ccfde925ff48842f56cdbffcc021e8aaba4270/header.jpg?t=1791198573"
   },
   {
-    "appId": 5263050,
-    "name": "Goddle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A demo for the Goddle game!Includes the standard mode, a fixed-size grid and a fixed timer.Have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263050/f3d0c469fa30cc825164048647d09ead7d661a9d/header.jpg?t=1796132681"
-  },
-  {
     "appId": 5317010,
     "name": "Temple of Glyphs Demo",
     "kind": "demo",
@@ -57698,7 +57689,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Love leaves clues. Join LOVE COMPANY, a company that delivers feelings of love. Inspect objects, follow emotional traces, and solve puzzles to uncover the truth behind those feelings in this first-person romantic mystery escape-room game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301650/b15eedf445ab0ab07fd78c9c8a70d1d3d738f687/header.jpg?t=1795706393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301650/2f1b9a0d740e98a8f3dcd7f34142065a275d9211/header.jpg?t=1796440121"
   },
   {
     "appId": 5210610,
@@ -58221,15 +58212,6 @@ export const verifiedGames: Game[] = [
     "description": "Your Grandma has willed you a collection of rocks deep in the woods, but when you arrive, you find that the rocks are strewn across the floor. Armed with your Grandma's journal, a determination to clean the collection, and the tools she left behind, you begin sorting through hundreds of rocks.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274650/4bbbeb726fd8e6d5a4da73a6ec42e30318d77ccd/header.jpg?t=1791443452"
-  },
-  {
-    "appId": 5262890,
-    "name": "Double Skunk Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Double Skunk, a cribbage roguelite. Powerups change what your count pays and one-shot cards shove the rival's peg back. Climb to the Parlor Cup, play the weekly shared deal, then keep your save for the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262890/82e74a2610418ca6af8c6d41973cea5d68dbec9d/header.jpg?t=1794191659"
   },
   {
     "appId": 5281410,
@@ -90187,8 +90169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Warrior’s Path is a singleplayer RPG, focused on your decisions in many different events. Those decisions can have longterm effects on other events. Prepare your character for hard fights with different crafting skills. How long can you walk on the warriors path? What's your story?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961020/header.jpg?t=1689497449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961020/header.jpg?t=1689497449",
+    "coop": false
   },
   {
     "appId": 2482420,
@@ -107980,8 +107962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have to peel, cut, shoot and smash crazy ingredients in rythme to the music ! It is a very good exercice if you want to get fit. Crazy Cook is a fun and crazy musical cooking game for the whole family ! Your goal is to create great recipes…with a twist : the ingredients are a bit hostile !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961230/header.jpg?t=1722019950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961230/header.jpg?t=1722019950",
+    "coop": false
   },
   {
     "appId": 2012650,
@@ -108052,8 +108034,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather your minions, conquer the lands and become the Darklord! Grim Horde is a fast arcade game with rogue-lite elements, where you lead your armies through the lands of the mortals, raze villages and claim souls. Die and rise again from your ashes and learn new summoning spells.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962560/header.jpg?t=1769217416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962560/header.jpg?t=1769217416",
+    "coop": false
   },
   {
     "appId": 1966100,
@@ -108601,8 +108583,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It’s the 100th year anniversary of the ultimate cooking competition show, Four Course Dungeon! Every year, chefs from across the land gather to compete in a hunting, gathering, and cooking battle royale. Four chefs will enter, but only ONE can claim the title of the Legendary Dragon Chef!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962600/header.jpg?t=1653692731"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962600/header.jpg?t=1653692731",
+    "coop": false
   },
   {
     "appId": 1963580,
@@ -108988,8 +108970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take control of a mage with the unique ability of possesing golems, overcome obstacles and puzles reliying on both character sinergies and dismantle the plans of the cult of mages that are trying to awake &quot;The ancient one&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962530/header.jpg?t=1652975961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962530/header.jpg?t=1652975961",
+    "coop": false
   },
   {
     "appId": 1878810,
@@ -109213,8 +109195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《守护神域》是款好玩护肝的放置挂机游戏，游戏将把你带到充满元素的奇幻大陆冒险。这里东西方的诸神混战不断，大陆时刻面临外敌入侵，人族生存处境岌岌可危，勇敢的少年勇者是否能够平息纷争，救赎世界呢。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962330/header.jpg?t=1652428242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962330/header.jpg?t=1652428242",
+    "coop": true
   },
   {
     "appId": 1964690,
@@ -109420,8 +109402,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Run n Jump your way through dangerous obstacles to save the lost maiden at the top. Find yourself dropped into a treacherous world running full speed while trying to avoid being massacred by the obstacles in your way. Do you have the skill to rescue the lost maiden?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961750/header.jpg?t=1651978742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961750/header.jpg?t=1651978742",
+    "coop": false
   },
   {
     "appId": 1628650,
@@ -109474,8 +109456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Luck can be useful, but the more you improve your strategy, the less you depend on it. Unlock the Little Inner Monsters we all have, in this codebreaking strategy game inspired by Wordle and Mastermind. As you play it regularly, create your own diary of feelings and reflections.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961790/header.jpg?t=1713818616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961790/header.jpg?t=1713818616",
+    "coop": false
   },
   {
     "appId": 1959480,
@@ -109483,8 +109465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Eternal Edge + is a casual Action-Adventure role-playing game following Cross, an Age-old warrior who is trying to wake his lost Wife from an Eternal slumber. Only together can they defeat the Skeleton King.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959480/header.jpg?t=1740068065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959480/header.jpg?t=1740068065",
+    "coop": false
   },
   {
     "appId": 1601700,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Pumpkin's Revenge Embark on an epic adventure with the Pumpkin-Head Hero. Navigate through mysterious dungeons, collect powerful loots, and battle fearsome monsters. Can you survive and become a legend?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058490/header.jpg?t=1758704834",
+    "coop": false
+  },
+  {
+    "appId": 5277920,
+    "name": "For Nora Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Shoot, dash, parry, and manipulate time in this thrilling action platformer as you race to rescue your kidnapped sister. you only have 1 week to save her, can you do it",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277920/a1ce8ec813f4e90d467f92682994c4cc750e0518/header.jpg?t=1793901407",
+    "coop": false
+  },
+  {
+    "appId": 5090390,
+    "name": "ThouSandSand Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A SameGame-style puzzle on a 32×32 board of 1,024 sand-colored tiles. Clear connected tiles of one color and the tiles above tumble down like real sand. Clear again during the wobble to extend a chain. The demo runs until the board has been refilled five times.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090390/77e5ef868b6015f323a75f547d4501e470f7965e/header.jpg?t=1790278205",
     "coop": false
   }
 ];
