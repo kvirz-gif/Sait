@@ -1800,8 +1800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "Riichi City is a competitive urban-style Anime mahjong game, featuring beginner-friendly mahjong tutorials, Ranked Matches and tournaments crowded with masters! Spice up the experience with our ACG characters voiced by famous CVs, and attractive items and decorations! Set off for Riichi City now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/df9ea360d584afd78d556a9e21caa742d423d039/header_alt_assets_7.jpg?t=1796036574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954420/345307e09e883fef8f52f7838e587d120c094fb1/header.jpg?t=1796036574",
+    "coop": true
   },
   {
     "appId": 3198850,
@@ -1978,8 +1978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Strikers Club is a multiplayer football game where you play as one player and compete in action-packed matches against others. Every move counts. Master dribbling, passing, and shooting while working with your team to outplay opponents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952920/134cf5a567b4ee04a70712a786b5a5a4bf536647/header.jpg?t=1786706539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952920/134cf5a567b4ee04a70712a786b5a5a4bf536647/header.jpg?t=1786706539",
+    "coop": true
   },
   {
     "appId": 544730,
@@ -20504,15 +20504,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387360/4a56078d0c6dbbec0cccdaf292b1910525959bdf/header.jpg?t=1792858857"
   },
   {
-    "appId": 5260020,
-    "name": "Rollamon Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Raise one monster on your stat sheet. Draft dice, spend XP, race for Arena Medals, and win on Contest Points. Four-player dice placement strategy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260020/531b4eae1de6f13d1138b94e7ea398663d38cccc/header.jpg?t=1792796014"
-  },
-  {
     "appId": 5435570,
     "name": "Hauntbound Demo",
     "kind": "demo",
@@ -25526,15 +25517,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311730/8bd26abdba47ca167f6680a92ae910fe6435b7e7/header.jpg?t=1792562536"
   },
   {
-    "appId": 5260180,
-    "name": "Army Factory Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Army Factory is an incremental strategy game where you develop a small village into a powerful military settlement. Build and upgrade structures, manage resources, train regiments, and conquer other cities to expand your territory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260180/aee02667d4b1367c112e3d45d359c85f371e645f/header.jpg?t=1792704786"
-  },
-  {
     "appId": 5350000,
     "name": "PROJECT M.E.D.S. Demo",
     "kind": "demo",
@@ -29763,15 +29745,6 @@ export const verifiedGames: Game[] = [
     "description": "Work the night shift at a quiet hotel where routine tasks slowly turn into something far more unsettling. Clean rooms, help guests, manage the hotel, and explore strange events as the elevator begins taking you to floors that should not exist.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310420/5a94fba388f5ba554845207bfd3aa0abf2c472bb/header.jpg?t=1793571444"
-  },
-  {
-    "appId": 5260420,
-    "name": "Replay Rumble Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fight alongside your past in a fast paced multiplayer arena! Every round adds your previous actions back into the battle, turning simple fights between four unique characters into ever growing temporal chaos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260420/d7c00299b4fb23e8112a89af2ad2e2ce627c3b8b/header.jpg?t=1796951652"
   },
   {
     "appId": 5393330,
@@ -34506,15 +34479,6 @@ export const verifiedGames: Game[] = [
     "description": "Keep your eyes open and find the anomalies! &quot;WHO CHANGED IT?&quot; is a next-gen online anomaly game for 1-8 players. But there's a catch: the anomaly creator is one of you! Objects can move, disappear, or duplicate. Snap photos of anomalies in different game modes and beat your opponents!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357130/affd88dad57296998b2af423ef786ca3290ab7b9/header.jpg?t=1792507587"
-  },
-  {
-    "appId": 5260360,
-    "name": "Blind Man's Buff Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An asymmetric online hide-and-seek party game. The hunter is completely blind — sound is the only light in his world. Hide, stay still, never make a noise. Play with friends over the internet or hunt bots alone. 2–20 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260360/272c83ea394cfd7f172e5637361cac67aee6bb11/header.jpg?t=1792964997"
   },
   {
     "appId": 5347420,
@@ -81655,8 +81619,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Visual novel fully animated in Live2D, Observing Scum Prisoners! In a prison called a dump, a betting card game among dangerous prisoners begins. Penalty game for the losers! Uncover the hidden pasts and bizarre crimes of these lunatics!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951520/header.jpg?t=1767125291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951520/header.jpg?t=1767125291",
+    "coop": false
   },
   {
     "appId": 2746200,
@@ -102031,8 +101995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bunny Hop : Eggstreme is a challenging 3D first-person platformer based on the famous movement feature called &quot;bunny hop&quot;. Beat your friends, explore the world, find all the secrets this universe offers you and become the very bester bhopper the world has ever known.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954100/header.jpg?t=1713700953"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954100/header.jpg?t=1713700953",
+    "coop": true
   },
   {
     "appId": 2162390,
@@ -105793,8 +105757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a web-slinging spider and struggle your way to the top in this unforgiving rage platformer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952780/header.jpg?t=1760814235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952780/header.jpg?t=1760814235",
+    "coop": true
   },
   {
     "appId": 2074500,
@@ -107890,8 +107854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is running game in 2D Platformer, enemies will appear on the way, kill them all if you want to reach the end of the land, Lung Cu. You have to focus on the game 100%, just one hit of enemy everything will back to the beginning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952270/header.jpg?t=1656607343"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1952270/header.jpg?t=1656607343",
+    "coop": false
   },
   {
     "appId": 2006330,
@@ -108700,8 +108664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take up the adventure and face down the uncompromising vertical platforming of RO-BOUNCE. Push upwards in quest of an anti-virus to save your village from the dreaded Malhax. Move forward with caution; one missed jump could lead to a long fall back down...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953510/header.jpg?t=1665279411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953510/header.jpg?t=1665279411",
+    "coop": false
   },
   {
     "appId": 1991520,
@@ -108826,8 +108790,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Time Thief is an action adventure game where leaving your village makes the clock tick. Manage your time to stay alive, stealing seconds from creatures around its overworld with your sword.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953060/header.jpg?t=1654224862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953060/header.jpg?t=1654224862",
+    "coop": false
   },
   {
     "appId": 1916000,
@@ -109519,8 +109483,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A first person exploration game set in the not so distant future. Remote operate a drone to explore this newly discovered cave system. Use tools to break away obstacles and propel your way down to find what lies below these long forgotten caves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953870/header.jpg?t=1651846620"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953870/header.jpg?t=1651846620",
+    "coop": false
   },
   {
     "appId": 1961790,
@@ -110122,8 +110086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Will you escape Deathmark Dungeon?Or will you remain trapped within like all those who went before you?Fight your way through seven levels of dark dungeons, bashing and smashing all the enemies who stand before you.Take up sword and spell to slice and zap your enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954010/header.jpg?t=1653416257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954010/header.jpg?t=1653416257",
+    "coop": false
   },
   {
     "appId": 1904050,
@@ -134856,5 +134820,41 @@ export const verifiedGames: Game[] = [
     "description": "A yuri visual novel about a vampiress and a monster hunter falling in love in Victorian England.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056940/header.jpg?t=1781208697",
     "coop": false
+  },
+  {
+    "appId": 5120580,
+    "name": "Stellar Orbit Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Work your first ten-minute shift in the Korrath Belt. Blast asteroids, haul in ore with your tractor and dodge pirates on the way back to sell it. Beat quota to unlock a 15-minute shift, then earn the Wraith in this top-down mining survival demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120580/5331bcef87eb429a168948b5c15b1fa891d22266/header.jpg?t=1797107169",
+    "coop": false
+  },
+  {
+    "appId": 5261760,
+    "name": "Two Years Later Demo",
+    "kind": "demo",
+    "genre": "Free To Play",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261760/d44473154f32f83938a528103841339a3bd681a6/header.jpg?t=1790319642",
+    "coop": false
+  },
+  {
+    "appId": 5297590,
+    "name": "Neural Drift Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297590/9c069347295d37109a3f735e6eb4db915c8b87b3/header.jpg?t=1791123114",
+    "coop": false
+  },
+  {
+    "appId": 5222340,
+    "name": "Mysteries of Rodion Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A supernatural adventure with visual novel elements. Explore an antique shop filled with unusual characters, secrets, humor, and heartfelt stories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222340/c7053f9e5ab282fa658dbc451be3ecd12d3f0ebb/header.jpg?t=1793407316",
+    "coop": true
   }
 ];
