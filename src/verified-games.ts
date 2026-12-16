@@ -11239,8 +11239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into Fishbait, a 4-player survival card game where every draw is a gamble. Avoid the Traps, play your cards right, and sabotage your rivals in a race to be the last fish swimming. Fast-paced, strategic, and dangerously addictive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001860/31cfb50d8afaa2818e7a87bbd1a4a863fe593af1/header.jpg?t=1785335740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001860/31cfb50d8afaa2818e7a87bbd1a4a863fe593af1/header.jpg?t=1785335740",
+    "coop": true
   },
   {
     "appId": 3907520,
@@ -34787,15 +34787,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270550/ee91f0ac0ef177be3a4bb8cafb7e6b3856136d4a/header.jpg?t=1792068882"
   },
   {
-    "appId": 5280390,
-    "name": "PatchWorld Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Unleash your imagination in PatchWorld, where music, art and creativity come to life. Through logic, physics and intuitive building blocks, create, share and discover worlds upon worlds. Bring your ideas to life or remix the community’s, on your own or with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280390/75be0ab7f8238a608de0f56c8f56346894b97fbd/header.jpg?t=1794080659"
-  },
-  {
     "appId": 5274370,
     "name": "AETHERIA Demo",
     "kind": "demo",
@@ -53012,15 +53003,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5281210,
-    "name": "Dream City Psyche Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Dream City Psyche is an open world investigation focused urban role playing game. You're a psychic born with a mission to find your missing uncle on a small island, Dream City. Investigate murders, find missing journal entries and unlock psychic abilities to unravel entities from another dimension.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281210/98782663e5655c2ec5811690c7b00b608ceb8856/header.jpg?t=1790998081"
-  },
-  {
     "appId": 4501160,
     "name": "Gimbap Heaven Demo",
     "kind": "demo",
@@ -54693,15 +54675,6 @@ export const verifiedGames: Game[] = [
     "description": "The free demo of The Drowned Table, a psychological horror dice roguelike where you cast physical 3D dice across a sinking cabin table to appease a demanding entity. No time limit. Play the first 3 of 8 depths with 80 Common dice and 34 Common Curios, and keep your Madness in check.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311680/5074cc81001fdc941bdb551097bc3f71b330e3ca/header.jpg?t=1795488449"
-  },
-  {
-    "appId": 5281070,
-    "name": "Mega Golf Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281070/dfd227cca7d0918a00595cc42f4e5d037e4b3a99/header.jpg?t=1790780732"
   },
   {
     "appId": 5200230,
@@ -58005,15 +57978,6 @@ export const verifiedGames: Game[] = [
     "description": "Everfall: Rewind is a single-player 3D action RPG set in a fantasy world. Explore the field, take on quests, battle enemies in third-person action combat, and grow stronger as you uncover what lies ahead.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222430/afaf0c4551f9a1a46cda6f3b211ad85184228262/header.jpg?t=1790622431"
-  },
-  {
-    "appId": 5281410,
-    "name": "Not My Dad Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Something is stealing people's skin. And your dad might be one of the victims... In Not My Dad, a first-person psychological horror game, complete your daily tasks while trying to live with the disturbing presence of &quot;DAD&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281410/22298e0467627b6a0e2bb25a973a4056b757a63b/header.jpg?t=1796948386"
   },
   {
     "appId": 4687290,
@@ -67832,7 +67796,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Click Click Dig is an idle mining game that lets you dig deep into the core of several planets. The prologue contains a unique planet, unique digger skins, and a store where you can unlock exclusive items in the main Click Click Dig game!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030580/header.jpg?t=1755896641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030580/header.jpg?t=1796853439"
   },
   {
     "appId": 3110130,
@@ -67850,7 +67814,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fast-paced FPS where precision and movement decide every fight. Choose your weapons, master maps, and challenge other players and/or bots in casual or competitive matches.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257910/872ce6b5df226c8577bb3bee577a1e258521de04/header.jpg?t=1794925211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257910/872ce6b5df226c8577bb3bee577a1e258521de04/header.jpg?t=1796721786"
   },
   {
     "appId": 3109990,
@@ -89611,8 +89575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gleeb Glob is a physics-based 2D precision platformer following a fatigued employee. Climb the corporate ladder by racing to the top through a series of challenging platforms. Run solo or race with others in competitive multiplayer matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005790/header.jpg?t=1739163470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005790/header.jpg?t=1739163470",
+    "coop": true
   },
   {
     "appId": 2472000,
@@ -91987,8 +91951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defend the Monsters’ Domain. Kill heroes and collect their treasures. Play the Monsters’ side and loot foolish warriors who dare to explore your realm. Build up your forces, upgrade them and equip them with better weapons, skills and tricks to lure and kill even more shiny forces of the light.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003060/header.jpg?t=1725435555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003060/header.jpg?t=1725435555",
+    "coop": false
   },
   {
     "appId": 2286520,
@@ -100519,8 +100483,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Choose your faction, construct your deck and put your strategy to the test in the evolution of the ultimate collectible tactics game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004320/header.jpg?t=1789426722"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004320/header.jpg?t=1789426722",
+    "coop": true
   },
   {
     "appId": 1018640,
@@ -104821,8 +104785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Old Roots: fight your fear and survive your fate. Inspired by the geography of Siberia and with inspiration from games like Doom or Hellblade, you will have to face your own fear and overcome your enemies... without losing control.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004730/header.jpg?t=1662104037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004730/header.jpg?t=1662104037",
+    "coop": false
   },
   {
     "appId": 2091510,
@@ -105910,8 +105874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this turn-based trading card game, you can face off against different opponents with your deck of cards over and over again. With the orbs you earn, you can constantly expand your card collection and thus redesign and strengthen your deck.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003760/header.jpg?t=1666079464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003760/header.jpg?t=1666079464",
+    "coop": false
   },
   {
     "appId": 1074440,
@@ -106360,8 +106324,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A FREE Prologue to Elohim Eternal: The Babel Code, a turn-based JRPG-inspired indie title inspired by Xenogears and Shin Megami Tensei. Play as Joshwa as he helps an ex-Judge let go of his past. Battle beasts with mechanical parts using elemental and divine magic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005350/e8808084cc64718dca1255ae9d13b7f6ec5226cf/header.jpg?t=1773233882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005350/e8808084cc64718dca1255ae9d13b7f6ec5226cf/header.jpg?t=1773233882",
+    "coop": false
   },
   {
     "appId": 4843280,
@@ -107998,8 +107962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Awake is an isometric puzzle game about a young girl named Aya who is suffering from insomnia. Aya must navigate various obstacles in her path as she moves between different planes of consciousness. Join Aya on her journey to explore the depths of her dreamscape and uncover the root of her anxiety.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005780/header.jpg?t=1654866525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2005780/header.jpg?t=1654866525",
+    "coop": false
   },
   {
     "appId": 1987290,
@@ -108016,8 +107980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the beginnings of Blacken Slash – a tactical roguelite RPG where the items you choose define your character. Create powerful builds from an abundance of loot as you try to save a corrupted retro computer system in bite-sized tactical puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003750/header.jpg?t=1658431135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2003750/header.jpg?t=1658431135",
+    "coop": false
   },
   {
     "appId": 2000310,
@@ -132959,15 +132923,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5280730,
-    "name": "System Critical 3 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Step into the fast-paced, high-energy world of System Critical 3, the ultimate VR platformer-shooter designed exclusively for VR.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5280730/e94f00d35be54c31150153792c4b5f8827d6288e/header.jpg?t=1791039466",
-    "coop": false
-  },
-  {
     "appId": 3275200,
     "name": "失欲",
     "kind": "free",
@@ -134856,5 +134811,50 @@ export const verifiedGames: Game[] = [
     "description": "FPS/Task Management Action Game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2972640/header.jpg?t=1718068070",
     "coop": false
+  },
+  {
+    "appId": 5162810,
+    "name": "Worm Capitalist Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Worm Capitalist is an incremental game about raising hungry worms, watching them devour everything pixel by pixel, and turning their poop into profit. Feed them, expand your colony, unlock upgrades, boost production, automate the process, and keep growing until the whole world is on the menu.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162810/f2a4bdf94463cd3b8f2e40384113c3dc7140edce/header.jpg?t=1796054297",
+    "coop": false
+  },
+  {
+    "appId": 4666690,
+    "name": "The Assessment Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An archaeologist is hired to assess a forgotten castle and uncovers the truth behind the human sacrifices entombed within its walls. Perform rituals, release trapped souls, and explore Gabrielle's most painful memories, corrupted by the castle's spirits.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666690/969432b0a08c007050ead09964331b169dbb56fe/header.jpg?t=1790107330",
+    "coop": false
+  },
+  {
+    "appId": 5049690,
+    "name": "Pixel Ball Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049690/8c57af0de677321f921b1bc207b2a49d6c78e649/header.jpg?t=1790006494",
+    "coop": false
+  },
+  {
+    "appId": 5199570,
+    "name": "Nova Match Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199570/f98f702521e772ab5cec050ce88276ec2d0db2fb/header.jpg?t=1792468760",
+    "coop": false
+  },
+  {
+    "appId": 5266190,
+    "name": "Just Dots Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266190/046172b080593706f9e680cc033e3bd107ebe707/header.jpg?t=1790873991",
+    "coop": true
   }
 ];
