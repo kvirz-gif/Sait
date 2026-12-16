@@ -2217,8 +2217,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Adventure awaits in Kathana, a classic MMORPG. Choose from eight distinct classes, complete quests with friends, challenge powerful bosses, explore dangerous dungeons, and compete in guild wars and PvP battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081880/6260d717dcf5720ee4d356e9090f4c0844ad797e/header.jpg?t=1784590299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081880/6260d717dcf5720ee4d356e9090f4c0844ad797e/header.jpg?t=1784590299",
+    "coop": true
   },
   {
     "appId": 2897580,
@@ -58079,15 +58079,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272560/857551e9e39a6997c6911ddf774e6b396fba065f/header.jpg?t=1792520995"
   },
   {
-    "appId": 5300770,
-    "name": "Dockable Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "Bring the elegance of the macOS Dock to Windows 11. Dockable is a beautiful bottom dock with magnifying icons, a Liquid Glass bar, light/dark themes, and smooth genie-style minimize animations — mirroring your taskbar apps in a cleaner, more delightful way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300770/251f5b415fd8cd3110132b1ccdf86f3b3892e73c/header.jpg?t=1790461840"
-  },
-  {
     "appId": 5296940,
     "name": "Kat Domino: Agent of S.H.E.L.L. Demo",
     "kind": "demo",
@@ -67795,8 +67786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A cozy adventure about love, kindness and slowing down. Two siblings are separated, a mystical forest is where they were last seen. In the darkest shadows, an old spirit is hiding, but the lights of an ancient city is shining between the branches. Fully narrated, easy to play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082840/85ba007c47067cfb30cd16d85246e0ba3c60c8e4/header.jpg?t=1766583251"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082840/85ba007c47067cfb30cd16d85246e0ba3c60c8e4/header.jpg?t=1766583251",
+    "coop": false
   },
   {
     "appId": 2992810,
@@ -78956,7 +78947,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A cyber-augmentation-induced virus outbreak causes an extinction-level event in 2053. Lead a squad of up to three and set out to find the source of the Fleshgrinder virus and stop it. Isometric, atmospheric, gory, loot-driven action-RPG in a post-apocalyptic world, inspired by the best in the genre.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078480/52da204cf059ac6c2d2870756ded76bda4d00e6b/header.jpg?t=1795772431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078480/52da204cf059ac6c2d2870756ded76bda4d00e6b/header.jpg?t=1797369582"
   },
   {
     "appId": 5097860,
@@ -89467,8 +89458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CALAMITY CREATURES is a 2D action game in boss rush format. Mechanical creatures of overwhelming stature stand before you. Gadgets in the prosthetic hands, the terrain, and the enemies' habits...use all the elements to dismantle the living calamity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081670/header.jpg?t=1707836393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081670/header.jpg?t=1707836393",
+    "coop": false
   },
   {
     "appId": 2448340,
@@ -96334,8 +96325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get to know a unique cast of characters in Heartbite: Dating in Daylight! Escape from a dire situation, collect candy and witness a decisive battle as you get closer to them. Behold stunning locations, uncover secrets and get a taste of different genre minigames in this dating sim!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083380/header.jpg?t=1679656420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083380/header.jpg?t=1679656420",
+    "coop": false
   },
   {
     "appId": 1378500,
@@ -101419,8 +101410,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Fantasy Puzzle-Adventure game, Based on the fairytale &quot;Hansel and Gretel&quot;. Play as both Hansel &amp; Gretel, Solve puzzles, Collect items, Meet magical creatures and live happily ever after!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082950/header.jpg?t=1685532214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082950/header.jpg?t=1685532214",
+    "coop": true
   },
   {
     "appId": 2146040,
@@ -103840,8 +103831,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Navigation Domination&quot; is an RPG game with the 15th century era of great voyage as the background. Based on the 14th to 19th centuries, especially the world after the great geographical discovery and the opening of new routes, maps, ports, cities and specialties for trade are constructed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082540/header.jpg?t=1775809910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082540/header.jpg?t=1775809910",
+    "coop": true
   },
   {
     "appId": 2066460,
@@ -104029,8 +104020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action game suitable for live game play and streaming, which looks cute but full of unreasonable traps! &quot;RUKIMIN's Disappointing Adventure!&quot; series is a 2D side-scrolling action game in which you control Shobomi, a cute cat character, and aim for the goal!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083250/header.jpg?t=1663962285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083250/header.jpg?t=1663962285",
+    "coop": false
   },
   {
     "appId": 2136450,
@@ -105199,8 +105190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Cross Aremica with only one penny and deliver the penny to mrBest. You have one penny and have to trade it for bigger and better items until you sell your last item and have enough money to buy a plane ticket to the next city, You have to cross 5 cities in order to deliver mrBest the penny.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082990/header.jpg?t=1769183481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2082990/header.jpg?t=1769183481",
+    "coop": false
   },
   {
     "appId": 1949850,
@@ -105433,8 +105424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "The painting run group project derived card game &quot;AnotherWorldQuest&quot;.It tells the story of a group of travellers to the other world and in the face of disaster.The game itself is similar to &quot;Hearthstone&quot; kind of card game, has a complete battle, collection, card draw function, etc..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083010/header.jpg?t=1688437063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083010/header.jpg?t=1688437063",
+    "coop": false
   },
   {
     "appId": 2077430,
@@ -105703,8 +105694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to Mono Playground! This game is a basic 2D platformer adventure, where you can run up walls, eat cookies, and earn a high score! You play as Mono Kitty, an intrepid adventure in search of something to nourish his cravings of adventure, and stomach! Hope y'all enjoy the experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080980/header.jpg?t=1658929548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080980/header.jpg?t=1658929548",
+    "coop": false
   },
   {
     "appId": 1986800,
@@ -133814,15 +133805,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5300520,
-    "name": "Graphmat Demo",
-    "kind": "demo",
-    "genre": "Design & Illustration",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300520/6592b15fd5587a6fed3a06fbaed3a173ef55b6fc/header.jpg?t=1792192574",
-    "coop": false
-  },
-  {
     "appId": 5260140,
     "name": "传家 Demo",
     "kind": "demo",
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A First person, Short story indie horror game with an immersive atmosphere.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880220/header.jpg?t=1715364171",
+    "coop": false
+  },
+  {
+    "appId": 5161100,
+    "name": "モチカと七つの菓罪 体験版",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "You wake up as a rice cake... A dark fantasy RPG where you switch between mochi and human forms to fight. This demo covers Chapter 1 through the end of Chapter 2.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161100/501603bd8aa99e4175f0a13f6f948230b86533d8/header.jpg?t=1790445088",
+    "coop": false
+  },
+  {
+    "appId": 5132240,
+    "name": "VIRTUAL ENCORE Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132240/366a7b77c14c3c23df66ecd005c19b965d7b1d8d/header.jpg?t=1789612353",
     "coop": false
   }
 ];
