@@ -3865,8 +3865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/2f5609eb0fdd454949f51f73f52aab9e0220ec49/header.jpg?t=1795404491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/2f5609eb0fdd454949f51f73f52aab9e0220ec49/header.jpg?t=1795404491",
+    "coop": true
   },
   {
     "appId": 1671200,
@@ -4194,8 +4194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deceit 2 is an online social deduction horror game. Inspire fear as the Infected, investigate as the Innocent, or create mayhem as the Cursed. Trapped with friends and strangers: who can you trust to help you escape?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064870/84f4194079103d0274f490508dabaf6a969d8dc2/header.jpg?t=1796900593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064870/84f4194079103d0274f490508dabaf6a969d8dc2/header.jpg?t=1796900593",
+    "coop": true
   },
   {
     "appId": 1129190,
@@ -25877,15 +25877,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5104000/0eee552a32542bd0e3221256b8cdb996811a4f5f/header.jpg?t=1792598998"
   },
   {
-    "appId": 5295160,
-    "name": "Farmer's Diary Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "There is a lot of work to be done on this farm. A long-term adventure awaits you where you can take farming and orcharding to the next level with your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295160/ddfa831d3e0a5acaa0ba7f34c2d48a25ade7dd63/header.jpg?t=1795712178"
-  },
-  {
     "appId": 5330700,
     "name": "Wake Demo",
     "kind": "demo",
@@ -30663,15 +30654,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416090/3b943224d8797b396e640fc5b4ee50b92cf7552a/header.jpg?t=1792185831"
-  },
-  {
-    "appId": 5295660,
-    "name": "Sekigahara 1600: Must Attack Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo of Sekigahara 1600. The demo includes six battlefields: Nancy, Bowang, Okehazama, Sekigahara, Gettysburg and Waterloo, plus the interactive tutorial. Any unit left in an enemy zone of control must attack: no quiet flanks, nothing held back. Pushing the line is the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295660/d03c316921907438b34328b613eafcd6832e057c/header.jpg?t=1792934618"
   },
   {
     "appId": 5348860,
@@ -74681,7 +74663,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Precise character slashing, scavenge resources along the way, and upgrade absurd gear. In this Roguelite loop, every escape is a brand-new journey. A demo version created using only some levels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4366950/20c8dd340e12aa8b6f65f349499a06d3b6513089/header.jpg?t=1790911192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4366950/a355f8b6cbebb58121ff400bd53c8d11bd52298a/header.jpg?t=1797424523"
   },
   {
     "appId": 5062280,
@@ -74717,7 +74699,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Drive the Cinderline as an anthropomorphic bird, exploring strange towns in an aging system. Gather ingredients to create the last S’MORE and deliver its delight to the Heart that keeps the system alive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1796613748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1796667247"
   },
   {
     "appId": 5075290,
@@ -74933,7 +74915,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The city's machines have turned on the people living in it. A top-down bullet-heaven roguelite for one to four players: cut through hundreds of enemies, draft cards mid-run to reshape your build, and spend what you salvage on a skill tree that outlives every death. This demo is District 1 entire.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148100/e78aaed3b526e86bba285a38808e81ca8b7629f2/header.jpg?t=1790942594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148100/9464db87c08ac3794ca38120a47c3f90f3261fd7/header.jpg?t=1797313290"
   },
   {
     "appId": 5121770,
@@ -74942,7 +74924,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Set sail with your friends aboard a flying pirate ship! Explore mysterious islands, recover treasures, and survive the dangers of the skies in this co-op adventure where every expedition can quickly descend into chaos.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121770/c799852802bc0ed787b2d37e9e40291c56f0b0fe/header.jpg?t=1796564545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121770/c799852802bc0ed787b2d37e9e40291c56f0b0fe/header.jpg?t=1797295602"
   },
   {
     "appId": 5082260,
@@ -99934,8 +99916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Grow creatures to destroy the enemy. A turn-based strategy game where your moves make your army. Creatures are groups of connected pieces on the board.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066690/header.jpg?t=1674513641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066690/header.jpg?t=1674513641",
+    "coop": true
   },
   {
     "appId": 2250210,
@@ -103912,8 +103894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《灵魂筹码:契约》是一款生存恐怖对战游戏。这是一场一旦坐上牌桌便无法回头的赌局，为了取胜所要付出的代价远超想象，你需要通过合作才能逃离这越陷越深的泥潭。不过要小心，你将面对的敌人并不只有恶灵，而你要合作的也不仅仅是人类同伴……",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066460/header.jpg?t=1683791956"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066460/header.jpg?t=1683791956",
+    "coop": true
   },
   {
     "appId": 2116520,
@@ -104524,8 +104506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Traverse through a fantastical island and utilize the local fauna to destroy obstacles. In this 2D platform, the player controls a character that has crash landed on a tropical island. Complete puzzles utilizing the creatures' unique abilities in order to fix their ship and return to the Skyway!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066270/header.jpg?t=1670245275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066270/header.jpg?t=1670245275",
+    "coop": false
   },
   {
     "appId": 1871470,
@@ -104857,8 +104839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🦀Crustacean Nations🦀 is a real-time strategy game about total crab warfare. Build a sprawling sand castle and amass huge armies to dominate the beach and become the one true crustacean nation!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063680/header.jpg?t=1660932044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063680/header.jpg?t=1660932044",
+    "coop": false
   },
   {
     "appId": 2092750,
@@ -105001,8 +104983,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Guardian is a 2D action-platformer set in the fantastic land of Erstwhile for the annual LARP event. Our heroine, Aria, dons the identity of Arcas and sets out on a quest to rescue the Greek Pantheon! With clever platforming and careful upgrades, help Aria achieve her goal and return home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066330/header.jpg?t=1705427993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066330/header.jpg?t=1705427993",
+    "coop": false
   },
   {
     "appId": 1684660,
@@ -105325,8 +105307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "At that day the Russians start a miss planned attack against Ukraine, Joe grabs his preferred weapon to stop the Zombie Russian Soldiers that got infected by a sick experiment of Putin. Fight for democracy and freedom in a wave like horror VR shooter experience for free.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064150/header.jpg?t=1728816352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064150/header.jpg?t=1728816352",
+    "coop": false
   },
   {
     "appId": 1379580,
@@ -105730,8 +105712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TVs is a single player platformer game combining intense action with challenging puzzles, focuses on a journey of a tv character called “u” who needs to drive his way on strange events in strange world to solve mysterious puzzles of his life till he finds the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063050/header.jpg?t=1716465511"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063050/header.jpg?t=1716465511",
+    "coop": false
   },
   {
     "appId": 2000320,
@@ -105928,8 +105910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Explore a small, story-rich world reflecting the struggles of college life. Play mini-games to complete the everyday tasks that you need to survive. Eventually, try to find a way to break the cycle of monotony and escape your bleak surroundings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064380/header.jpg?t=1677652618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064380/header.jpg?t=1677652618",
+    "coop": false
   },
   {
     "appId": 1992890,
@@ -130079,15 +130061,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5294910,
-    "name": "Too Much Baggage Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Ever wonder where your bags go after check-in? In Too Much Baggage, keeping the airport moving is your problem. Build and expand a network of belts, route bags through security, and adapt as your airport grows. How long can you keep the world’s baggage flowing?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294910/1587bee7a92af76e334d0f2eb0ce798dddc6366a/header.jpg?t=1795219985",
-    "coop": false
-  },
-  {
     "appId": 3778770,
     "name": "Ignis Dei",
     "kind": "free",
@@ -133067,15 +133040,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5294840,
-    "name": "Dead Bet Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294840/16fec23e734773c7af66cea802ae5d3f0fe31d29/header.jpg?t=1790874331",
-    "coop": false
-  },
-  {
     "appId": 2776480,
     "name": "ZomBay",
     "kind": "free",
@@ -133235,15 +133199,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A first-person chase horror set in endless liminal poolrooms. This free demo lets you play the opening part of the game — the pool rebuilds itself into a new nightmare every run.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118090/8d808e28aed012a96f84be9e3062b69d03656396/header.jpg?t=1792575878",
-    "coop": false
-  },
-  {
-    "appId": 5295350,
-    "name": "Hanzi Bird (Demo)",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295350/7eef252474e2643b6cfd2bb76cdb2fcfb9698692/header.jpg?t=1790815762",
     "coop": false
   },
   {
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A point and click visual novel about bug girls.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933810/header.jpg?t=1742878473",
+    "coop": false
+  },
+  {
+    "appId": 5215200,
+    "name": "Westner Hero 8 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Westner Hero 8 is a pixel-art card roguelike set in the Wild West. Collect cards, strengthen your character, and combine two cards into a more powerful one. Build your strategy, face dangerous enemies, and survive ever-changing adventures.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215200/4c4a3af6d9a16ed55b368fbdd4b187bfc279bb82/header.jpg?t=1791627209",
+    "coop": false
+  },
+  {
+    "appId": 5197560,
+    "name": "bar-hopping-bear- Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Explore a small part of bar-hopping-bear. Visit a cozy bar at night, chat with the people you meet, and discover little things that bring back memories. Enjoy a taste of the conversations, discoveries, and nostalgic atmosphere of the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197560/a41e668afed1419c0e5e7e05a7a018bc03c05ef2/header.jpg?t=1789700578",
+    "coop": false
+  },
+  {
+    "appId": 5030030,
+    "name": "What Killed Rachel Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030030/4d44d63f8685807048ca5286730c96e6d06e248b/header.jpg?t=1789700444",
+    "coop": false
+  },
+  {
+    "appId": 5224100,
+    "name": "Still Working? Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224100/3dea533f7050c7cc94553a12990d5227072d5426/header.jpg?t=1789699359",
+    "coop": false
+  },
+  {
+    "appId": 5257080,
+    "name": "PaperPet Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257080/689e68c0bf1e09defac022de5ed919e300c8c187/header.jpg?t=1789827239",
     "coop": false
   }
 ];
