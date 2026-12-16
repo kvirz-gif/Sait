@@ -4150,8 +4150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969870/header.jpg?t=1795589007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969870/header.jpg?t=1795589007",
+    "coop": true
   },
   {
     "appId": 3754990,
@@ -43949,15 +43949,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235120/2f482731acfdc34264da9dcf552e3461f201e66d/header.jpg?t=1796282416"
   },
   {
-    "appId": 5266340,
-    "name": "投籠 TohKago Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Throw it, aim it. Watermelon?—BOOM! A fresh take on a staple of Japanese school sports days. The rules are simple: Pick up fruits and throw them into your team's basket. In a chaotic free-for-all, a single watermelon can make all your steadily collected fruits go BOOM. Who will have the last laugh?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266340/211f6d84e37c5595f436a12133add314e6a173bf/header.jpg?t=1791457772"
-  },
-  {
     "appId": 5277190,
     "name": "Valley of Stability Demo",
     "kind": "demo",
@@ -48915,15 +48906,6 @@ export const verifiedGames: Game[] = [
     "description": "An arcade incremental where you break glucose, trigger explosive chain reactions, and turn ATP into powerful upgrades. Experiment with different builds, discover powerful combinations, and push a retro-futuristic cell simulation to its limits.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341140/0f2446fcb6f956cb3efe918eb605b7a6dbf31e61/header.jpg?t=1792130714"
-  },
-  {
-    "appId": 5266780,
-    "name": "Mythical Whalers Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Set sail in the shrouded seas. A procedurally generated world where each voyage is unique. Captain a crew of mythical races to face monstrous leviathans and gain status with cunning factions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266780/53bd15c175b4be67830fc829eba836b9aa3e07a4/header.jpg?t=1792449390"
   },
   {
     "appId": 5343200,
@@ -59975,7 +59957,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Land on a post-apocalyptic island. Gather, craft and grow a shack into a fortress, hold it against players and bots that raid like you, and take on the bunker bosses. Perfect for co-op weekends with friends - or play solo, PvE, PvP or Deathmatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1796142581"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1797293429"
   },
   {
     "appId": 3301040,
@@ -62435,15 +62417,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269040/bf6643dab5335fcefb165348bc6e207433fce60d/header.jpg?t=1790049738"
   },
   {
-    "appId": 5266270,
-    "name": "I Only Moved My Mouse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An incremental roguelite where your mouse cursor is the blade: hack and slash through the horde and hold the crystal at the center, tower defense style, wave after wave. Wield three weapons, draft awakenings, raise the forge and your relics, or switch on IDLE. Demo: the first of 20 themes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266270/b13cf858c12bb497801ff9df484b1274e7effc8e/header.jpg?t=1796308304"
-  },
-  {
     "appId": 5266260,
     "name": "PLEASE STOP THE RAIN Demo",
     "kind": "demo",
@@ -62622,15 +62595,6 @@ export const verifiedGames: Game[] = [
     "description": "OPEN THE DOOR! Question your sanity in this first person exploration and puzzle game. Discover a place where anything you can dream of might just be a door away from you. Go on. Open the door. It's as simple as that!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209520/1525a726b6fedb8ebda7e45289b1e6db5c6e6911/header.jpg?t=1790337191"
-  },
-  {
-    "appId": 5266190,
-    "name": "Just Dots Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266190/046172b080593706f9e680cc033e3bd107ebe707/header.jpg?t=1790873991"
   },
   {
     "appId": 5247350,
@@ -92923,8 +92887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Shenanigans is a chaotic party board game for you and your friends, where anyone and anything can change the course of the game at will. Don't let pesky rules stop you from winning. Just change them in your favor!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969570/header.jpg?t=1769097299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969570/header.jpg?t=1769097299",
+    "coop": true
   },
   {
     "appId": 2442050,
@@ -93229,8 +93193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Formula Bwoah is a free-to-play, cross platform racing game with pit stops, engine modes and changing weather. Download now to experience a game that rewards skillful play and risk taking in online multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969150/header.jpg?t=1701614216"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969150/header.jpg?t=1701614216",
+    "coop": true
   },
   {
     "appId": 1859860,
@@ -97954,8 +97918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Experience the frigid and relaxing atmosphere of Ski3 in this 3D rendition of a 90's classic. Ski down the unending alps and collect point by skiing over flags, but beware for you're not alone in these mountains.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967520/header.jpg?t=1695832403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967520/header.jpg?t=1695832403",
+    "coop": false
   },
   {
     "appId": 1701370,
@@ -105937,8 +105901,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this local co-op 2D platformer game, you and your friend cooperate to reach the end. Two of you simply needs to progress right. With different platforms that provide different challenges, how will you and your friend progress?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969910/header.jpg?t=1697466450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969910/header.jpg?t=1697466450",
+    "coop": true
   },
   {
     "appId": 1928900,
@@ -106558,8 +106522,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When a sarcastic bard is arrested and exiled to an abandoned castle, she expected to be at the mercy of a hungry, blood-thirsty vampire. She soon discovers that the vampire, Lucius, is not starving: he is gravely bored. She may just survive on borrowed time, one ballad each midnight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967870/header.jpg?t=1747131002"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967870/header.jpg?t=1747131002",
+    "coop": false
   },
   {
     "appId": 1964590,
@@ -107728,8 +107692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Whisper Books is a collection of high-profile visual novel, artistically expressed based on literature, with hand-painted illustrations, dubbing and interactive options. The gameplay is weak relative to storytelling, suitable for players and readers who like stories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970300/header.jpg?t=1705202288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970300/header.jpg?t=1705202288",
+    "coop": false
   },
   {
     "appId": 1078360,
@@ -108097,8 +108061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Life on the Edge is an educational tower defense game. You play as a cell struggling to survive waves of bacteria and the COVID-19 virus. Protect your cell and build an understanding of cell biology at the same time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968040/header.jpg?t=1655449275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968040/header.jpg?t=1655449275",
+    "coop": false
   },
   {
     "appId": 1568540,
@@ -108763,8 +108727,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "2D turn-based puzzle game with a medieval setting and two game phases. Allied and enemy characters will behave automatically after setting them up in the edit phase. you can see the outcome of the different iterations of the level in the game phase.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969280/header.jpg?t=1653516548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969280/header.jpg?t=1653516548",
+    "coop": false
   },
   {
     "appId": 1646880,
@@ -108997,8 +108961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trash Patrol is a local cooperative multiplayer game for 2-4 players. Break into a house, look for something to steal together with your raccoon friends. Don’t forget to wash and dry all items carefully! And watch out for the homeowner - They are not amused to see you within their home",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969130/header.jpg?t=1652992256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969130/header.jpg?t=1652992256",
+    "coop": true
   },
   {
     "appId": 1644990,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play as a legless Mimic in a physics-based precision platformer! Aim and yeet yourself upward, but watch your wallet: every bounce off a wall or hit from an enemy knocks gold right out of you. Calculate your momentum, guard your treasure, and help the chest reach the light!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070430/e121929961efd9260a4382644eab85c9ee9b20b1/header.jpg?t=1797192191",
+    "coop": false
+  },
+  {
+    "appId": 3059300,
+    "name": "DOG",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "DOG - click on dog. Give him a hat. Get him a toy. Such happy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059300/header.jpg?t=1720959275",
+    "coop": false
+  },
+  {
+    "appId": 2638340,
+    "name": "The Legend of Lumina",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A block pushing puzzle game with metroidvania style progression, set in a serene forest world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638340/header.jpg?t=1729483782",
+    "coop": false
+  },
+  {
+    "appId": 3059220,
+    "name": "Watermelon",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Watermelon is a clicker Game, in which you click a watermelon!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059220/header.jpg?t=1774636262",
+    "coop": false
+  },
+  {
+    "appId": 3062750,
+    "name": "DUCKS",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "DUCKS is a cute clicker game focused on growing your ever expanding collection of little ducks.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062750/header.jpg?t=1720392352",
     "coop": false
   }
 ];
