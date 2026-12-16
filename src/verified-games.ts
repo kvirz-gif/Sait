@@ -42010,8 +42010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stormgate is a free-to-play real-time strategy game with a full single-player campaign, 3-player co-op, and PvP versus modes on over 60 maps. Our Editor is also freely available for you to craft just about any custom game mode you can imagine. Join our development journey today!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012510/4e251165266f09be89f5b0e61cbd8d832fe2b4e9/header.jpg?t=1777771043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012510/4e251165266f09be89f5b0e61cbd8d832fe2b4e9/header.jpg?t=1777771043",
+    "coop": true
   },
   {
     "appId": 3785410,
@@ -53289,15 +53289,6 @@ export const verifiedGames: Game[] = [
     "description": "Descend into the depths of the ocean and explore an underwater world alongside a mysterious octopus. Together, you will discover marine creatures and uncover the mysteries that await at the bottom of the sea…",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309550/f62635ce19e8bf10545e685c0afc13983159b2ae/header.jpg?t=1791047705"
-  },
-  {
-    "appId": 5283940,
-    "name": "7 Shifts in Subway Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "7 Shifts in Subway is a first-person psychological horror game about a night-train operator. Watch passengers through cameras, follow strange subway rules, and try to survive two shifts where every mistake could be your last.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283940/63cbd0be789266d11fdff334679f66a4c3b4aee6/header.jpg?t=1794997534"
   },
   {
     "appId": 4211470,
@@ -73015,8 +73006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Competitive 3v3, team-based sport set in space! Kick, dribble and punch your way to victory! Play in ZERO G in the 1,5 Comeback Update, a complete refresh of the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012590/ae32358283f93442cbf2d227c1473fba657ed9c9/header.jpg?t=1792168351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012590/ae32358283f93442cbf2d227c1473fba657ed9c9/header.jpg?t=1792168351",
+    "coop": true
   },
   {
     "appId": 2905680,
@@ -93733,8 +93724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Interstellar Spacepunk Survival Permadeath MMORPG. Survive in humanity's final outpost, far far into the future. Traverse the untamed land, overcome countless perils across each and every dip &amp; hill, mountains, lush meadows and serene lakes, make new allies and build a reputation among the stars.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010380/header.jpg?t=1755697775"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010380/header.jpg?t=1755697775",
+    "coop": true
   },
   {
     "appId": 1239300,
@@ -105289,8 +105280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your new action-RPG addiction. Battle through the circles levels of hell in a psychedelic watercolor painted world. Unleash your creativity to create a character build that will take you all the way to the gates of heaven.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010240/header.jpg?t=1757682130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010240/header.jpg?t=1757682130",
+    "coop": true
   },
   {
     "appId": 2101220,
@@ -105334,8 +105325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bring your original deck of cards and play against everyone!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010530/header.jpg?t=1777360773"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010530/header.jpg?t=1777360773",
+    "coop": true
   },
   {
     "appId": 1983740,
@@ -105541,8 +105532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Online fighting game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010340/header.jpg?t=1759607360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010340/header.jpg?t=1759607360",
+    "coop": true
   },
   {
     "appId": 1949420,
@@ -106063,8 +106054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot to move, move to live, live to shoot! Blast Off Far Away (B.O.F.A.) is a space-themed, top-down arena shooter, with a focus on fast-paced arcade-esque gameplay, with the unique twist where movement is limited through the use of the player's gun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010150/header.jpg?t=1670242752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2010150/header.jpg?t=1670242752",
+    "coop": false
   },
   {
     "appId": 2025680,
@@ -107422,8 +107413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are some small-time journalists, exploited by your boss. When an abandoned Cold War-era shelter is discovered, your boss sends you there to do the story of a lifetime. Only you two will know what awaits you in there...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012070/header.jpg?t=1667494538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012070/header.jpg?t=1667494538",
+    "coop": true
   },
   {
     "appId": 2026470,
@@ -107836,8 +107827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Three players. Two teams. One kidnapped bunny! Play as three different characters in this fast-paced, competitive multiplayer game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2011330/header.jpg?t=1760724946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2011330/header.jpg?t=1760724946",
+    "coop": true
   },
   {
     "appId": 1990210,
@@ -107962,8 +107953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lofi Ball Is A 3D Platforming Game, Inspired By Super Monkey Ball And Ball Race, Dodge Obstacles And Smash Through Walls To Get To The End Of Each Level And Find Multiple Ways To Complete Levels, Has Endless Mode And Infinite Levels",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009850/header.jpg?t=1792818030"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009850/header.jpg?t=1792818030",
+    "coop": false
   },
   {
     "appId": 1995230,
@@ -134855,6 +134846,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "🤖 Hidden Robo Cats - Find and paint 100 hidden cats in this biggest Robo Cat factory! Beep... ⚡️ Test your attention and relax in this cozy and free game 😺",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807210/header.jpg?t=1725044408",
+    "coop": false
+  },
+  {
+    "appId": 5224640,
+    "name": "ThePostCards Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Exploration, decryption, design, and text—what wondrous changes might occur when these four elements are closely intertwined and influence each other?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224640/928030b34917b312e914008ba1f1953fec13740c/header.jpg?t=1789956321",
     "coop": false
   }
 ];
