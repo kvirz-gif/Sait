@@ -1505,8 +1505,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "MARVEL SNAP is everything you know and love about Collectible Card Games, but faster… Like WAY faster. You can enjoy all of the high stakes PvP strategy and deck building without having to watch your opponent play solitaire. Now THIS is what free-to-play should be.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/47bfae67977f349b56d1cfdceba9e6f9f9f4951e/header.jpg?t=1782145280"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/47bfae67977f349b56d1cfdceba9e6f9f9f4951e/header.jpg?t=1782145280",
+    "coop": true
   },
   {
     "appId": 588430,
@@ -39179,15 +39179,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045340/21e675861c8af224bbf332f69a1402d40c4fd035/header.jpg?t=1791708133"
   },
   {
-    "appId": 5276960,
-    "name": "BuzztteVTuber: Go Viral in 2018?!",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Time-leap back to 2018 and restart your VTuber career from zero. 48 weeks to go viral. Pull in your own avatar through the OBS / VTube Studio virtual camera and watch yourself stream inside the game. Miss a goal and time rewinds — your skills stay in your muscle memory, run after run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276960/f524c9bac10fe1f578995744e83b39f9fe4d96cf/header.jpg?t=1794490106"
-  },
-  {
     "appId": 5392250,
     "name": "Parasite Core Demo",
     "kind": "demo",
@@ -66113,7 +66104,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Free demo of All Night Ascension, a 3-layer Bagua inventory auto-battler. Play Tianhe and Qianji with branching cultivation encounters, Five-Element paths to Divinity, Divine Sense scouting, manual Domain clashes, and async duels against real players' builds.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/eb24c7bcba7a783c299bedc2463b910c32991755/header.jpg?t=1796260481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/0fb108ceaf7007c290afd8f19397a7f603b578e4/header.jpg?t=1797407730"
   },
   {
     "appId": 5060230,
@@ -66176,7 +66167,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play as a fennec fox in a survival adventure on an island packed with food! Keep your belly full as you explore the island, build defensive structures, and fend off relentless attacks from monsters of the deep.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243820/f6994e986ed0ab4ac106eb9dad785aa19222964f/header.jpg?t=1790067013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243820/18ab7260708d92dbc6a44bebf7954a17c561edd1/header.jpg?t=1797088228"
   },
   {
     "appId": 4182360,
@@ -66185,7 +66176,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Eldritch cult meets roguelite deckbuilding. Something stirs in a misty town... Recruit cute animal townsfolk, build your cult's deck, and grow your secret cult. Place buildings, pair them with townsfolk, and turn faith and devotion into forbidden power. Can you resist the Eldritch Gods' corruption?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182360/b0521a8c0c253ec429a0b732d1b682ff22a9a685/header.jpg?t=1796108691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182360/b0521a8c0c253ec429a0b732d1b682ff22a9a685/header.jpg?t=1796662273"
   },
   {
     "appId": 5045110,
@@ -66266,7 +66257,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "VERteX-1: AINIA is a game that combines tower defense and first-person shooting with a retrofuturistic vector art style. Analyze the levels to devise defense strategies and prevent attackers from destroying the simulation that keeps humanity alive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767620/c1438194babb7dd7daaca6bc7dfd4dbfc9a97d50/header.jpg?t=1791320212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767620/c1438194babb7dd7daaca6bc7dfd4dbfc9a97d50/header.jpg?t=1796998180"
   },
   {
     "appId": 5187840,
@@ -66554,7 +66545,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lin Xiao returns from school to find her home a cold funeral hall. Family missing. Strange Taoist priest. Obsessive classmate. Mysterious butterflies. She has seven days. Trapped in absurd horror, every choice leads to different endings. Your decisions decide her fate.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088550/dcccb22d195a61cb0a2b142b38d34a6970229a34/header.jpg?t=1789462965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088550/dcccb22d195a61cb0a2b142b38d34a6970229a34/header.jpg?t=1797357697"
   },
   {
     "appId": 5237450,
@@ -66590,7 +66581,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Groove Core is a rhythm-based bullet heaven roguelike shooter where you arrange your weapons on a sequencer. Mix and match 200+ items, build your ship, and flood the cosmos with bullet storms as deadly as they are beautiful.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703050/7c9dc472bf62ce2348d130b2cb8a172bce301466/header.jpg?t=1794119000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703050/7c9dc472bf62ce2348d130b2cb8a172bce301466/header.jpg?t=1796868583"
   },
   {
     "appId": 5054980,
@@ -75976,8 +75967,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Forest of Tails: Arena is a real-time action arena game that pits you against bugs, animals, and even other mice. Fight your way through waves, gain new skills, and loot powerful equipment to fight your way to the top.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996230/header.jpg?t=1714708885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996230/header.jpg?t=1714708885",
+    "coop": false
   },
   {
     "appId": 2716540,
@@ -91861,8 +91852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blend into the crowd, track down your friends and win the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997110/header.jpg?t=1695590923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997110/header.jpg?t=1695590923",
+    "coop": true
   },
   {
     "appId": 2245040,
@@ -92068,8 +92059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Do you have the intuition and cunning to successfully save yourself from the purges of a paranoid dictator? Prove your loyalty to the Tyrant in this social deduction game designed for 5-10 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996500/header.jpg?t=1691833644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996500/header.jpg?t=1691833644",
+    "coop": true
   },
   {
     "appId": 2365200,
@@ -104056,8 +104047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Manage your hive of nanobots in a Free-to-Play top-down arena shooter and exterminate all the bacteria and viruses infecting the body. Multiply the hive by absorbing bacteria to save people's lives as fast as possible while competing with others in order to become the fastest NanoHive Operator.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995320/header.jpg?t=1664573659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995320/header.jpg?t=1664573659",
+    "coop": false
   },
   {
     "appId": 2055540,
@@ -105883,8 +105874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "This game is mainly composed of two parts: you are forced to watch some author's nonsense, and some simple puzzle levels. There are 9 preset levels to help players understand the basic rules of the puzzle. Free level editor, players can edit and upload levels, Download them, and give your likes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995290/header.jpg?t=1659353499"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995290/header.jpg?t=1659353499",
+    "coop": false
   },
   {
     "appId": 1945820,
@@ -107791,8 +107782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fly and fight your way through the magically altered tree you once called home! Free your friends from the prison gems that bind them! Find all your friends to open up an escape portal and get to safety!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997060/header.jpg?t=1670243754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997060/header.jpg?t=1670243754",
+    "coop": false
   },
   {
     "appId": 1835020,
@@ -108079,8 +108070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chaotic Loop is a little game, where your objective is to complete the level you choose, also everytime you play something in the game will change and this makes the loop of finishing the level chaotic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995230/header.jpg?t=1725007234"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995230/header.jpg?t=1725007234",
+    "coop": false
   },
   {
     "appId": 1998760,
@@ -108115,8 +108106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a retro-styled puzzle game about keeping a hungry pet happy with tasty treats. Choosing treats the pet will enjoy will reduce their hunger strength level and choosing things they cannot eat will only make them hungrier!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997670/header.jpg?t=1667045803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997670/header.jpg?t=1667045803",
+    "coop": true
   },
   {
     "appId": 1710720,
@@ -115029,15 +115020,6 @@ export const verifiedGames: Game[] = [
     "description": "A 2D tactical RPG set in an empire on the brink. Lead your soldiers, exploit weapon matchups and break enemy morale. Eight chapters, solo or in co-op for two to three, with different endings shaped by the battles. Play in English, French or Italian.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253510/dcbdaa8c51a2d89350e1b1cc4a2104e36c87e300/header.jpg?t=1790943566"
-  },
-  {
-    "appId": 5277500,
-    "name": "3 Estrellas Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277500/e08688fb5b76edd6bff72989209d85131173655e/header.jpg?t=1792155254"
   },
   {
     "appId": 5243660,
@@ -132194,15 +132176,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5277170,
-    "name": "HEATSINK Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of HEATSINK, a first-person roguelite where standing still gets you killed. Two sectors of the Descent, up to THE HAMMERMAN, plus two FLIGHT courses.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277170/e703f182abb98c407bf397fb1134805b7d0fd987/header.jpg?t=1793814577",
-    "coop": false
-  },
-  {
     "appId": 3497350,
     "name": "Gladiator Rumble",
     "kind": "free",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight demonic hordes and drive your van in search of weapons and resources to destroy the gate of hell, all in a metal atmosphere !",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981030/header.jpg?t=1718377596",
+    "coop": false
+  },
+  {
+    "appId": 5185150,
+    "name": "Tactical Archer 2.0 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Deploy towers through a magical war table, then draw your bow and fight the infected creatures yourself. Sample the opening stage of four seasonal chapters—from summer woods and desert ruins to an autumn canyon and winter snowfields—in online co-op for up to four players, on desktop PC or in VR.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185150/dd30ff2155fd6946aa48bcc790d3e1d959983351/header.jpg?t=1794203316",
+    "coop": true
+  },
+  {
+    "appId": 5272520,
+    "name": "Auto Squad RPG Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272520/9b78c5e63ed702b2016d6bf074e65be95a95cc46/header.jpg?t=1790043747",
+    "coop": false
+  },
+  {
+    "appId": 5272610,
+    "name": "LTA: Light-years! Thrusters! Action! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272610/4965a613f0d10129275f412b3e8baa53e04371a4/header.jpg?t=1791191277",
     "coop": false
   }
 ];
