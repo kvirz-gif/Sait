@@ -14191,8 +14191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Syndeo-Complex you will explore five different environments connected by a hub. Each level has its own mechanics, weapons, enemies and bosses. The Keli, small droids, will (probably) guide you in your quest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988930/6a176487292601f3eeb47a029a56b6ab1972f732/header.jpg?t=1785763784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988930/6a176487292601f3eeb47a029a56b6ab1972f732/header.jpg?t=1785763784",
+    "coop": false
   },
   {
     "appId": 4617470,
@@ -27988,8 +27988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Another Day with You is an adventure game featuring mini-games galore. Explore this quiet corner of the city - time passes as you play, whether you are talking to locals, playing hide and seek, or at the arcade. Will you leave your date waiting? Did you bring flowers? It's Another Day with You.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991110/42b3591c068e04afb36c08841d4a473c4c3223d0/header.jpg?t=1776660494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991110/42b3591c068e04afb36c08841d4a473c4c3223d0/header.jpg?t=1776660494",
+    "coop": false
   },
   {
     "appId": 3987570,
@@ -30647,15 +30647,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350280/a52523650284ebc047206a915cbf6467bb52bbfa/header.jpg?t=1796059735"
   },
   {
-    "appId": 5274660,
-    "name": "Kick The Wallet Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In this game, you must build a machine that will feed you a ton of coins, before promptly killing you to regenerate the coins. It is a casual sci-fi roguelike where the items you have access to are randomized each turn and employ physics to get you where you need to be.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274660/19da5af420e802b0b06c047d29a22c1b26f33712/header.jpg?t=1792193699"
-  },
-  {
     "appId": 4683430,
     "name": "ScareZone: Haunted Attraction Tycoon Demo",
     "kind": "demo",
@@ -31077,15 +31068,6 @@ export const verifiedGames: Game[] = [
     "description": "A dark, turn-based roguelike deckbuilder where poker hands are your weapons and your own puppet body is fair game to sacrifice. Rip off a limb for a desperate edge, refine your deck, and survive one more fight.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345560/24390212c299f91b14d265d7a166d561f4baaed5/header.jpg?t=1797157549"
-  },
-  {
-    "appId": 5274980,
-    "name": "Block Battlefield.",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "《方块战场 Block Battlefield》 is a light Roguelike game that combines real-time falling blocks with auto-battler combat. By clearing blocks, you can deploy soldiers, choose random upgrades, and break through enemy fortresses. Build your block army and push your limits on an ever-changing battlefield!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274980/d92711f6b64a9c3499f9c3c87894d16752da5b03/header.jpg?t=1792155519"
   },
   {
     "appId": 5304940,
@@ -42532,8 +42514,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This single-player roguelike 2D game,Set in a vast continent within a Cultivation Realm, the game begins with the player controlling a Revived Patriarch – the first awakened elder of a dormant sect. Players assume this role to fulfill the mission of Developing the Sect.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990780/94b364bc38c49fcbf89f1b1051adc9334df12389/header.jpg?t=1753859053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990780/94b364bc38c49fcbf89f1b1051adc9334df12389/header.jpg?t=1753859053",
+    "coop": false
   },
   {
     "appId": 3062740,
@@ -58079,15 +58061,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222430/afaf0c4551f9a1a46cda6f3b211ad85184228262/header.jpg?t=1790622431"
   },
   {
-    "appId": 5274650,
-    "name": "Rock and Found Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Your Grandma has willed you a collection of rocks deep in the woods, but when you arrive, you find that the rocks are strewn across the floor. Armed with your Grandma's journal, a determination to clean the collection, and the tools she left behind, you begin sorting through hundreds of rocks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274650/4bbbeb726fd8e6d5a4da73a6ec42e30318d77ccd/header.jpg?t=1791443452"
-  },
-  {
     "appId": 5281410,
     "name": "Not My Dad Demo",
     "kind": "demo",
@@ -58950,15 +58923,6 @@ export const verifiedGames: Game[] = [
     "description": "The roguelike tower defense card game where one card wins the run: Hatch. Grow your economy to afford it sooner, power up your main spell or overwhelm enemies with a swarm. Shape your build through a randomized skill tree and defend your egg until you can pay the price to hatch.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287370/897b8b93ec7a55ebafa3ee0a325fd6a3dc65a3ab/header.jpg?t=1796609344"
-  },
-  {
-    "appId": 5274800,
-    "name": "Happy Two-Player Mahjong Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Happy Two-Player Mahjong is a focused two-player Chinese Mahjong game. Play against the computer with 8 difficulty levels or challenge another player over Windows LAN. Enjoy a fast 64-tile format with Chi, Pon, Kong, Ready Hand, wins, self-draws, tutorials, and full match results.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274800/fc7bbd18f9b40332ea2a8e2d67c6b1bcf1195458/header.jpg?t=1790315518"
   },
   {
     "appId": 5283510,
@@ -65051,7 +65015,7 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Two-player online solitaire duel.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979890/header.jpg?t=1738143731"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979890/header.jpg?t=1797001442"
   },
   {
     "appId": 2543210,
@@ -104227,8 +104191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a simulation fast food Sushi restaurant game. The difficulty of the game increases dramatically as the levels increase, making it ideal for those who are more than willing to challenge themselves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990710/header.jpg?t=1664406675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990710/header.jpg?t=1664406675",
+    "coop": false
   },
   {
     "appId": 2079230,
@@ -108025,8 +107989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Achromatic is a first-person horror puzzle game — Walk around the carnival you have been tasked with repairing and uncover the darker secrets that lie within. Solve puzzles and avoid the carnival workers as you try to escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990210/header.jpg?t=1655166345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990210/header.jpg?t=1655166345",
+    "coop": false
   },
   {
     "appId": 2008870,
@@ -108088,8 +108052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Realms, a first-person shooter inspired by the rules and aesthetics of popular tabletop RPGs. Use The Die of Chaos along with your abilities and alternate gun fire to help Fortuna explore different realms and destroy any and all threats along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990480/header.jpg?t=1654874822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990480/header.jpg?t=1654874822",
+    "coop": false
   },
   {
     "appId": 2005780,
@@ -108313,8 +108277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;White lady&quot; is a 3D stand-alone role-playing game developed by broken DuanQiaoCanXue studio. This game adopts the full real-time combat mode, and the combat experience is free and refreshing. The game depicts the legend of the White Snake, one of China's four major love myths and legends",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989920/header.jpg?t=1704448130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989920/header.jpg?t=1704448130",
+    "coop": false
   },
   {
     "appId": 1696900,
@@ -108403,8 +108367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FLAM est un justicier des temps modernes. Les ordres lui sont transmis, au sein de son bataillon par le colonel &quot;Marco Banzini&quot;. Il doit coûte que coûte se livrer à des missions pour régler les conflits tout en essayant de préserver sa propre vie.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991520/header.jpg?t=1653647286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991520/header.jpg?t=1653647286",
+    "coop": false
   },
   {
     "appId": 1965970,
@@ -108421,8 +108385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "&quot;Colorful Party Wars&quot; is a RTS (real-time simulation) game based on &quot;Colorful Party&quot; (a.k.a. &quot;Color-pari&quot;) the group in the virtual reality social game VRChat ! Select your favorite club and prove you’re the best to the rest of the members in Color-pari!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988940/header.jpg?t=1657427777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988940/header.jpg?t=1657427777",
+    "coop": false
   },
   {
     "appId": 1989990,
@@ -108430,8 +108394,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic arcade nostalgia and modern-indie design collide in this shooting-gallery boss battler! Play as a one-man army in offline solo OR bring a friend in online co-op/versus mode! Supports Mouse AND Lightgun play!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989990/header.jpg?t=1654917704"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989990/header.jpg?t=1654917704",
+    "coop": true
   },
   {
     "appId": 1675530,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "You will have to explore the devastated world after a global catastrophe in search of various items. In this 3D arcade in genre &quot;find and click&quot; you need to flying across the map, you will be searching for different objects.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034390/header.jpg?t=1738669210",
+    "coop": false
+  },
+  {
+    "appId": 5082940,
+    "name": "FUTURE AXIS BATTLE Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Dive into the captivating sights and sounds of the digital landscape of this new arcade puzzle game. Push the blocks to create combinations and avoid being crushed.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082940/8a5584b04926aa743d252b991ae894891825cf58/header.jpg?t=1790091966",
+    "coop": false
+  },
+  {
+    "appId": 5266690,
+    "name": "Nozie Tower Defense XL Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266690/93b9f51485506363045791ad992a081b796dd215/header.jpg?t=1790095837",
+    "coop": false
+  },
+  {
+    "appId": 5181020,
+    "name": "Bricken Alpha Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Experience Bricken’s Alpha Demo — randomized block spawns, fixed perk path, and a preview of the full roguelite progression coming at release",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181020/3cca34123c512957942e95ab4126e258b43957a2/header.jpg?t=1790450834",
+    "coop": false
+  },
+  {
+    "appId": 5276680,
+    "name": "EREBUS: The Northwest Passage Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276680/880cf0951eed375ac839c2d776c119aaf63a1642/header.jpg?t=1793829462",
     "coop": false
   }
 ];
