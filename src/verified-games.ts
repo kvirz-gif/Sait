@@ -1996,8 +1996,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle a friend in this fast paced 1v1 class-based first-person shooter. Chess takes a back-seat to FPS as you win duel after duel and capture the opponent's pieces until you've beaten their king and won the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021910/header.jpg?t=1794825521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021910/header.jpg?t=1794825521",
+    "coop": true
   },
   {
     "appId": 3144230,
@@ -64861,8 +64861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "A real-time tactics PvP sports game with an underground vibe. Control every player on your team in fast-paced matches that blend basketball, football, and hockey. Customize the action with adjustable time pace and team sizes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021070/header.jpg?t=1727095628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021070/header.jpg?t=1727095628",
+    "coop": true
   },
   {
     "appId": 3178660,
@@ -71054,7 +71054,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "DEMO: Build a skier's Valhalla or gouge it into MEGA Resort Inc. Balance the books, weather the storms, and keep pace as the mountain demands more. The yeti's real, and it's judging you. A ski resort tycoon based on real world ski development business model, with a taste of mountain culture",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147880/408515c989e2024642397f632f29d685ff085d33/header.jpg?t=1795967735"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147880/38975aba6e047e8aa364ca14bdfaf5e4790fdf7c/header.jpg?t=1797222214"
   },
   {
     "appId": 5082360,
@@ -71153,7 +71153,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "As CEO, build a ruthless corporate empire! Solve spatial factory puzzles, master complex supply chains, and manipulate dynamic markets to maximise profit. Mobilise local workforces, fund high-tech R&amp;D, and construct colossal megaprojects to satisfy your demanding Parent Company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193920/3d98a54f28bb0fbfc2f72cc859ed538750d3fd49/header.jpg?t=1796380765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193920/3d98a54f28bb0fbfc2f72cc859ed538750d3fd49/header.jpg?t=1796861203"
   },
   {
     "appId": 4036120,
@@ -88765,8 +88765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ashen Knights: One Passage invites you to explore the beginning of Ashen Knights story. Two heroes, two different genres: souls-like &amp; hack’n’slash. They switch places and trigger a wild emotional storm making sure you never get bored of playing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021230/header.jpg?t=1712051602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021230/header.jpg?t=1712051602",
+    "coop": false
   },
   {
     "appId": 2461890,
@@ -97216,8 +97216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight as an angel or a skeleton in this fast-paced free for all multiplayer arena shooter! Pay attention to gunfights as you can either heal or hurt your opponents!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022360/header.jpg?t=1677256893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022360/header.jpg?t=1677256893",
+    "coop": true
   },
   {
     "appId": 2051060,
@@ -104668,8 +104668,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The classical AG racer, FLASHOUT 3D, initially released more than 10 years ago, is back, to celebrate the upcoming launch of FLASHOUT 3! But we bring you not only the first installement of the series for FREE, but we have also remastered it and enhanced with upgraded graphics and new features!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022780/header.jpg?t=1770388666"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022780/header.jpg?t=1770388666",
+    "coop": false
   },
   {
     "appId": 2004730,
@@ -104794,8 +104794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Asteroid is an open world action adventure RPG set in space! Explore the universe to save planets, upgrade your ship and equipment, and defeat increasingly fearsome enemies!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020850/header.jpg?t=1766340693"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020850/header.jpg?t=1766340693",
+    "coop": true
   },
   {
     "appId": 1015190,
@@ -105001,8 +105001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Demolish &amp; Build 3: Excavator Playground is a playable sneak peek at the driving and demolition physics from the upcoming Demolition &amp; Build 3. In the game, you take control of a modern excavator and drive around a small test track or demolish structures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021130/header.jpg?t=1726148454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021130/header.jpg?t=1726148454",
+    "coop": false
   },
   {
     "appId": 1688320,
@@ -105316,8 +105316,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Track, train, and trade elemental spirits in Glyph-Bound! An indie MMORPG inspired by Pokemon Platinum, Final Fantasy Tactics, and Old School Runescape.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021840/header.jpg?t=1660226315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021840/header.jpg?t=1660226315",
+    "coop": true
   },
   {
     "appId": 1661020,
@@ -105496,8 +105496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mine Seeker is a strategic game where the player has to click tiles in order to find mines hidden under some of them. It might seem familiar to many people... If you like to play calming games with peaceful atmosphere you should give it a try!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023070/header.jpg?t=1780847911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023070/header.jpg?t=1780847911",
+    "coop": false
   },
   {
     "appId": 2073410,
@@ -107665,8 +107665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Monster Showdown: Prologue is the first 3 maps of an action packed VR shooter. Increase your chances of survival against an ever growing horde of monster by exploring your environment and strengthening yourself by picking up Perks, Ranged Weapons and Melee Weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023160/header.jpg?t=1790805520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023160/header.jpg?t=1790805520",
+    "coop": false
   },
   {
     "appId": 1968040,
