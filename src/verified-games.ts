@@ -58664,15 +58664,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230260/b0713d38313d9afcdaaf2ad22cb1f95b6d37653d/header.jpg?t=1796236296"
   },
   {
-    "appId": 5273290,
-    "name": "Minesweeper 2007 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The future of minesweeper games we were promised. Minesweeper 2007 is a mine flagging puzzle game with new mechanics and a nostalgic 2000’s Frutiger Aero aesthetic. Flag your way through dozens of original puzzles, relax, and pretend it's still 2007…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273290/c17a878374840cdbb9705141d1a01377fb10de63/header.jpg?t=1790365058"
-  },
-  {
     "appId": 5299210,
     "name": "Tales of Aetherland Demo",
     "kind": "demo",
@@ -63224,7 +63215,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Can you survive the horror of being yourself? Play Chapter 1 of Hell Is Other People, a cute and disturbing psychological horror about identity, isolation, and the terrifying reality of being different.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961750/b1abd3396279e1abac82510ab4343e35cd09df3f/header.jpg?t=1793920827"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961750/33d52876aeae226385bec0a901cfe3ef3980d780/header.jpg?t=1796989066"
   },
   {
     "appId": 5194860,
@@ -80818,8 +80809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Begin your monster-taming journey in Kādomon: Hyper Auto Battlers Prologue. Fight, collect, upgrade and evolve Kādomon to build your ultimate team in this prologue version of Kādomon: Hyper Auto Battlers. Experience the brand-new features, mechanics and Kādomon for the first time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1985320/header.jpg?t=1761941621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1985320/header.jpg?t=1761941621",
+    "coop": false
   },
   {
     "appId": 2440210,
@@ -101329,8 +101320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A couch co-op tower defense game, in which the towers you build can hurt you and your friends just as much as they can hurt your enemies. Build towers, aim them towards your foes and collect the crystals that drop in order to build more turrets and survive the endless hordes of enemies!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984140/header.jpg?t=1669415652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984140/header.jpg?t=1669415652",
+    "coop": true
   },
   {
     "appId": 2059350,
@@ -102049,8 +102040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Awakening of Legend is a free, retro-inspired, rogue-like adventure with randomized loot, transferable perks and combat inspired by the Active Time Battle (ATB) system from old school JRPGs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983120/header.jpg?t=1667582000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983120/header.jpg?t=1667582000",
+    "coop": false
   },
   {
     "appId": 2178970,
@@ -105451,8 +105442,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spectral Showdown is a party brawl game where you fight your friends, family or greatest enemies to the death! Possess creatures at your will and use their abilities to help you! May the best fighter win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1985660/header.jpg?t=1689973297"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1985660/header.jpg?t=1689973297",
+    "coop": true
   },
   {
     "appId": 2101600,
@@ -105577,8 +105568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Everyone's heard of Mothman– the moth creature that haunts the outskirts of Point Pleasant, West Virginia– but no one's heard of it like this! In some random idyllic Midwestern town, you meet Artemis (aka Mothman) at your favorite coffee shop and begin an agonizingly slow burn romance with them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983740/header.jpg?t=1778253782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983740/header.jpg?t=1778253782",
+    "coop": false
   },
   {
     "appId": 2093330,
@@ -105955,8 +105946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A hybrid of challenging turn-based strategy and customizable card collection gameplay set in a medieval fantasy universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986040/header.jpg?t=1709052751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986040/header.jpg?t=1709052751",
+    "coop": true
   },
   {
     "appId": 1654970,
@@ -107764,8 +107755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You've been called into the forest to investigate a wounded deer, but the forest is dark and all you have is a flashlight. Oh bother, what a Tuesday you're having.A retro PSX style horror game",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983430/header.jpg?t=1656021623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1983430/header.jpg?t=1656021623",
+    "coop": false
   },
   {
     "appId": 1973040,
@@ -107908,8 +107899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A cyberpunk-ninja FPS 3D-platformer. Throw kunai and teleport to them across 5 individual levels. Chain teleports with wall-runs and jumps to reach the goal in the fastest time and avoid falling to certain death along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982430/header.jpg?t=1658249931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982430/header.jpg?t=1658249931",
+    "coop": false
   },
   {
     "appId": 1997060,
@@ -108529,8 +108520,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A rouge-lite wave survival bullet hell focused on customizing weapons. Evolve weapon specializations from base weapons each run. Level up to compliment your next build with more projectiles, speed, and starting weapons. Complete chapters to get permanent stacking damage and new weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982050/header.jpg?t=1734883574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982050/header.jpg?t=1734883574",
+    "coop": false
   },
   {
     "appId": 1971630,
@@ -108700,8 +108691,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this apocalyptic world a cosmic being has taken over Earth and spread its corruption all over. Join the bounty hunter Cassius on his mission to destroy the corruption from the mansion in this FPS game. Be warned, grotesque monsters are hell-bent on stopping Cassius from reaching his goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981970/header.jpg?t=1653121890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981970/header.jpg?t=1653121890",
+    "coop": false
   },
   {
     "appId": 1981830,
@@ -134855,6 +134846,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "To the town in the hole... a story about a place where I can't go.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996100/header.jpg?t=1719500864",
+    "coop": false
+  },
+  {
+    "appId": 5051010,
+    "name": "Robovival Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051010/1faaa5b5574af3fbd5bce02ffb1b9eebd05f2990/header.jpg?t=1790132231",
     "coop": false
   }
 ];
