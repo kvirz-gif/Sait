@@ -15518,15 +15518,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952300/04addafbfcfb556fb354ce80ed30dd66ca925c40/header.jpg?t=1795539528"
   },
   {
-    "appId": 5276310,
-    "name": "Dad’s Gonna Be a Travel Influencer. 【Demo】",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "An unemployed dad and his college-student daughter set out to make a living as travel influencers. Puzzle out destinations from clues, pin them on the world map, and grow your channel with videos: geo-guessing meets streamer sim. Aim for one million followers, with 200+ history and geography trivia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276310/2579da3560ceedc20598c525c5692228fe11956b/header.jpg?t=1793928477"
-  },
-  {
     "appId": 5444420,
     "name": "Test Fire: Armor Penetration Sim Demo",
     "kind": "demo",
@@ -20709,15 +20700,6 @@ export const verifiedGames: Game[] = [
     "description": "The demo of Kichou Sentai. Play Episode 1, &quot;The Back Alley,&quot; all the way through. As Tsukasa, field commander of the evil Chojirikai, get a feel for a turn-based tactics game where every move enters the ledger. Episodes 2 and 3 continue in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424510/21a6cee4e8570dd110cda944bde448ce262a0458/header.jpg?t=1792719921"
-  },
-  {
-    "appId": 5276370,
-    "name": "Three Kingdoms Online Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276370/de1fee8443255ddbad123bbe97da726795bdf749/header.jpg?t=1795219476"
   },
   {
     "appId": 5448850,
@@ -39672,15 +39654,6 @@ export const verifiedGames: Game[] = [
     "description": "Get a taste of Roadside Burger Shack in this first-person cooking demo. Prep ingredients, grill patties, build burgers, manage your stock, and serve customers through a cozy roadside drive-thru.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394420/86b815a8aedd60b1671bd471b9683a14908b17e0/header.jpg?t=1791678691"
-  },
-  {
-    "appId": 5275550,
-    "name": "MEGA TAG PANIC Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275550/74ba7a7c6d839fc6b93374e150604c11a1e56c4a/header.jpg?t=1791584290"
   },
   {
     "appId": 4872960,
@@ -61805,15 +61778,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034270/4077b80dd28972e0c9ac9ac7a5cc143deaffaeec/header.jpg?t=1792106115"
   },
   {
-    "appId": 5275910,
-    "name": "MECH DISTRICT DEMO",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build factories, route resources with autonomous Hauler Bots, defend District Zero from PigDude raids, and deploy Raidframes and Superframes into turn-based combat. MECH DISTRICT is industrial automation where every production problem eventually becomes a combat problem.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275910/6c3692394a4534cea087d674b712a0e063ba07a2/header.jpg?t=1792192554"
-  },
-  {
     "appId": 5244900,
     "name": "Cutter: Nightshift Demo",
     "kind": "demo",
@@ -65320,8 +65284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "On a deserted island, a recurring phenomenon of large numbers of infected individuals appearing and disappearing continued. It was discovered that the cause was a virus, and efforts to uncover the virus and eradicate it have begun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1993560/header.jpg?t=1737292297"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1993560/header.jpg?t=1737292297",
+    "coop": false
   },
   {
     "appId": 2818260,
@@ -65825,7 +65789,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An online RPG on the island of Moruah. Catch dinos and raise them as pets. Your pet attacks whatever you attack, and Auto Battle keeps the hunt going. Pets raised from Lv 1 grow strongest, and an appraisal reveals their Bloodline. Party up with other hunters on one island. In English and Korean.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1796455910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1796723980"
   },
   {
     "appId": 4974600,
@@ -65834,7 +65798,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sculpt, slice, and paint real cake into perfect copies of everyday objects — then invite your friends online to spot the fake. Every cut reveals the sponge layers inside. Fool them, or get sliced open trying.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974600/72f637124805e6626804319e8ddce3458a8e2c38/header.jpg?t=1793445181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974600/72f637124805e6626804319e8ddce3458a8e2c38/header.jpg?t=1796642317"
   },
   {
     "appId": 5288230,
@@ -96082,8 +96046,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "[ Server Open ]The server is now open — jump in and play!Indie 2D MMORPG, Longer! Go adventure and be strong!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1994170/38459bedb25b6786d341f7bae12438ecf53602a3/header.jpg?t=1786802903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1994170/38459bedb25b6786d341f7bae12438ecf53602a3/header.jpg?t=1786802903",
+    "coop": true
   },
   {
     "appId": 1778060,
@@ -104803,8 +104767,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A person approaches you with a simple request: &quot;Friend! I have itch, scratch for me?&quot; How can you resist? They seem so nice, so itchy, and oh so scratchable. WARNING: This game is way too short and will leave you dissatisfied. But, hey, it's free. Play at your own risk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992580/header.jpg?t=1662401153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992580/header.jpg?t=1662401153",
+    "coop": false
   },
   {
     "appId": 1999970,
@@ -105613,8 +105577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Direct your battleship to glorious victory! Online battle under your leadership!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991860/be29d6e6cfeba0096dbf286773bcc2af903e9dd1/header.jpg?t=1781161371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991860/be29d6e6cfeba0096dbf286773bcc2af903e9dd1/header.jpg?t=1781161371",
+    "coop": true
   },
   {
     "appId": 2070120,
@@ -106252,8 +106216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "经典街机捕鱼风向标，开启捕鱼新纪元，海量金币每天领，豪华礼包送不停！游戏匠心巨作，扩展超多玩法！画面升级、爆率升级、福利升级、通通升级！超高炮倍、超多BOSS、超高倍率、超级好爆、一炮暴富、祝您成壕！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992890/header.jpg?t=1757054335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992890/header.jpg?t=1757054335",
+    "coop": true
   },
   {
     "appId": 2068460,
@@ -106333,8 +106297,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "There has been a containment breach in a secret facility located deep underground. Experiment E.C.H.O has escaped and is running loose. The lab has gone into shutdown mode, and it's dark...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1994220/header.jpg?t=1657929355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1994220/header.jpg?t=1657929355",
+    "coop": true
   },
   {
     "appId": 1967870,
@@ -107476,8 +107440,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Space Aces is a video game made for the spring 2022 offering of CAP 4053 at UCF. The player controls a space fighter capable of movement in 3 directions and rotation in 3 directions. The game supports any controller, keyboard, and the Thrustmaster 1600M flight stick.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992840/header.jpg?t=1656776572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992840/header.jpg?t=1656776572",
+    "coop": false
   },
   {
     "appId": 2056570,
@@ -107719,8 +107683,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Put on your headphones, close your eyes and watch the story in your imagination. What seems like a game may be something more. Is it a story waiting to be told or... felt? Enter the universe of Edgar A. Poe, where reason, like the devil, says &quot;Goodnight&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992120/header.jpg?t=1783079253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992120/header.jpg?t=1783079253",
+    "coop": false
   },
   {
     "appId": 1905900,
@@ -108043,8 +108007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Arruyo is a 3D first-person horror game, where the player is inside a farmhouse with different monsters that will try to kill him/her. To survive and discover the mystery of that place, the player will have to hide from these monsters while investigating the farmhouse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991570/header.jpg?t=1684841453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1991570/header.jpg?t=1684841453",
+    "coop": false
   },
   {
     "appId": 1990480,
@@ -108268,8 +108232,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Armed with nothing more than a dash and a hunger for survival, fend off the beasts that desire to slice you up and put you on a platter (with bread or crackers as a palette cleanser of course).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992430/header.jpg?t=1653917385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1992430/header.jpg?t=1653917385",
+    "coop": false
   },
   {
     "appId": 1989920,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276680/880cf0951eed375ac839c2d776c119aaf63a1642/header.jpg?t=1793829462",
+    "coop": false
+  },
+  {
+    "appId": 2749930,
+    "name": "LIO",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Unravel the story of a boy who wakes up in a mysterious world without any memories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2749930/header.jpg?t=1727735214",
+    "coop": false
+  },
+  {
+    "appId": 1148350,
+    "name": "The Powder Toy",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "The Powder Toy is a classic physics sandbox game, which simulates air pressure and velocity, heat, gravity and a countless number of interactions between different substances",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/header.jpg?t=1718645975",
+    "coop": false
+  },
+  {
+    "appId": 2995790,
+    "name": "Dark Throne",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Awaken as a knight in this 2D Metroidvania platformer. Explore, unlock abilities, and battle foes to escape a treacherous dungeon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995790/header.jpg?t=1718399419",
+    "coop": false
+  },
+  {
+    "appId": 2981030,
+    "name": "OutRoad Fury",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fight demonic hordes and drive your van in search of weapons and resources to destroy the gate of hell, all in a metal atmosphere !",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981030/header.jpg?t=1718377596",
     "coop": false
   }
 ];
