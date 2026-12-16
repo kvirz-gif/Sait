@@ -53435,15 +53435,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336090/71b0dfa29b65a84bc7f24bacf81a0eaab3d13091/header.jpg?t=1791190560"
   },
   {
-    "appId": 5282810,
-    "name": "Tunnel Brawl Friend Pass Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Join a friend who owns Tunnel Brawl and play complete underground tank duels for free. One owner can invite one Friend Pass guest into the same lobby and 1v1 match. Practise solo, then dig, flank and fight in the same arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282810/a43164464188cfa323b8fccc1f6797baec0e03d9/header.jpg?t=1790933721"
-  },
-  {
     "appId": 5335470,
     "name": "Mournwake: Across the Styx Demo",
     "kind": "demo",
@@ -53804,15 +53795,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299220/7b323085c3bd7cc8ed65a42b650bef15c3cf0409/header.jpg?t=1794344032"
   },
   {
-    "appId": 5282870,
-    "name": "Just Fly Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Just Fly is a cozy-adrenaline wingsuit game with no forced goals. Explore procedural sky islands filled with canyons, tunnels, and dangerous cave systems. Master proximity flying, dodge wind turbine blades, and enjoy relaxed flight with ragdoll crashes and instant respawns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282870/de6b10e2c7bae719c947fcb3c73d68f5e17a4a8c/header.jpg?t=1792667455"
-  },
-  {
     "appId": 4887100,
     "name": "Checkate Demo",
     "kind": "demo",
@@ -53883,15 +53865,6 @@ export const verifiedGames: Game[] = [
     "description": "A demo for a shortform, 2D top-down exploration adventure in an interconnected world. In this demo version, fall into a lonely seaside cove, find a magic leaf beneath a shriveled lotus tree and summon sacred fire. No map or quest markers here; the way through is up to you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322440/48a361d18a84eefd08226eb12e0f27e169241117/header.jpg?t=1795537635"
-  },
-  {
-    "appId": 5282330,
-    "name": "【体験版】メタルセイヴァーズ",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "体験版では物語の序盤、第９話までプレイできます。製品版で体験版クリア後の続きからプレイする方法は、製品版のRedame.txtをご確認下さい。ストーリー「ここではない、どこかの地球で…」嘘と秘密、それぞれの正義と愛。別世界の地球を舞台に、全9作品のスーパーロボット・スーパーヒーロー達が集い、数多の敵、数多の災厄に立ち向かっていきます。全40話超の大ボリュームで繰り広げられる、怒涛のクロスオーバー・ストーリー！バトルストーリーを読み進めていくと、バトルパートが始まります。複雑なシステムや操作はナシ！　オーソドックスなコマンドバトルシステムです。戦いの中で戦意を高め、必殺技を決めましょう！オマケストーリーの合間のインターミッションでは、充実のオマケ要素があります。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282330/7abc68927021fd00132969c2926d4fb16a14fff1/header.jpg?t=1790867503"
   },
   {
     "appId": 5312190,
@@ -58196,15 +58169,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165540/0ebf6737231a70821b513f9ce5e21b67e7a14c54/header.jpg?t=1790516241"
   },
   {
-    "appId": 5282830,
-    "name": "Enkhbayar's Olympiad Chess: Multi-Board Team Matches Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Team chess is single-player no more! Introducing Enkhbayar's Olympiad Chess—the first serious 4v4 team chess variant that isn't FFA or Bughouse! Download this free demo, drop a review, complain, vent, or just tell me what you think.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282830/65034cfda402a95c359061fcdbc76aa3e7e28bc4/header.jpg?t=1792688702"
-  },
-  {
     "appId": 5289550,
     "name": "Beast Tide: Slay to Ascend Demo",
     "kind": "demo",
@@ -58536,15 +58500,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178970/450cb88c2d17c8172598508cd195d345835d6073/header.jpg?t=1790358900"
-  },
-  {
-    "appId": 5281940,
-    "name": "War Of The Twelve Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dark fantasy tower defense. Place your heroines on the walls of Velmora and hold back waves of raiders and warlocks. Freeze, burn and shock the field and upgrade every heroine's skill tree. This free demo has the first 23 waves and three bosses, each with a cinematic entrance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281940/6795e1116d2f1ff80578427071976d992372e21d/header.jpg?t=1794286678"
   },
   {
     "appId": 5274140,
@@ -85066,8 +85021,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hooking Season is a chaotic couch competitive new take on the twin stick shooter gameplay, up to four players. Use your hook for maneuvering around the levels, and grabbing your opponents. The more you eat the fatter you get and in this world the fatter the better.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008530/header.jpg?t=1773919509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008530/header.jpg?t=1773919509",
+    "coop": true
   },
   {
     "appId": 2527370,
@@ -96019,8 +95974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It's hard to be a human in a world of vampires, isn't it? Explore an underground society, uncover its secrets, and make friends along the way. What awaits you on the path ahead - adventure? Or merely more heartache?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007570/header.jpg?t=1681313713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007570/header.jpg?t=1681313713",
+    "coop": false
   },
   {
     "appId": 2321460,
@@ -96802,8 +96757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Goi: Spooky Run is 3-10 players “Catch me if you can” online party survival game. Put your friendship to the test! Prank your friends, survive the ghost hunt, and be the last one standing in this chaos!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009310/header.jpg?t=1711693446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009310/header.jpg?t=1711693446",
+    "coop": true
   },
   {
     "appId": 2318020,
@@ -102013,8 +101968,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the Backrooms is a indie horror game developed by Brickmade Productions. This game will bring you the ultimate Backrooms survival experience, crafting, lore, entities, and a very in-depth health system which will keep you checking your watch non-stop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007010/header.jpg?t=1727749597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007010/header.jpg?t=1727749597",
+    "coop": false
   },
   {
     "appId": 2053250,
@@ -104551,8 +104506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In the period of 180 seconds you will analyze every object in your house... when the ambulance passes, the thunder, and the ringing of the phone. You live during the time of a pandemic and your mission is to use your real-world knowledge that you have learned about viruses. Would you be infected?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006770/header.jpg?t=1780670332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006770/header.jpg?t=1780670332",
+    "coop": false
   },
   {
     "appId": 2105940,
@@ -105496,8 +105451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "High-five a cannon, chase a flowerpot or escape the vicious hunters in Everything has Arms, a fast-paced hide and seek VR game. Room-Scale VR highly recommended.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008480/header.jpg?t=1662049444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008480/header.jpg?t=1662049444",
+    "coop": true
   },
   {
     "appId": 2087390,
@@ -105910,8 +105865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GODUMAS is a co-op horror game for 1-4 players. Explore the strange island, solve location based puzzles, run or sneak your way through local inhabitants and find a way to escape… before you are sacrificed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006730/header.jpg?t=1722624322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006730/header.jpg?t=1722624322",
+    "coop": true
   },
   {
     "appId": 1722750,
@@ -107458,8 +107413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Just a game about a friendly fungus. There's nothing wrong, is there?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006330/header.jpg?t=1739609981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006330/header.jpg?t=1739609981",
+    "coop": true
   },
   {
     "appId": 2012070,
@@ -107899,8 +107854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play as Dr. Jerusalem Jones, an explorer set on finding out the history behind the 7 major Dead Sea Scrolls. Along the way, the player gets to meet a whole cast of characters and traverse across the deserts and caves near the Dead Sea and Bethlehem to learn about the history behind these relics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008870/header.jpg?t=1655127810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2008870/header.jpg?t=1655127810",
+    "coop": false
   },
   {
     "appId": 1981190,
@@ -108070,8 +108025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the atmospheric puzzle-platformer Meat &amp; Greed, you will experience the horrors of a slaughterhouse from the perspective of different animals. Solve riddles and collaborate with other animals to try and escape this ill-fated factory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009730/header.jpg?t=1654592140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009730/header.jpg?t=1654592140",
+    "coop": false
   },
   {
     "appId": 1569700,
@@ -134856,5 +134811,50 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266190/046172b080593706f9e680cc033e3bd107ebe707/header.jpg?t=1790873991",
     "coop": true
+  },
+  {
+    "appId": 2327580,
+    "name": "SimPoly Drive",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Welcome to our open-world transportation strategy game! Choose from a variety of vehicles to transport goods and people across a dynamic landscape. Level up and increase your income as you explore the world. Become the ultimate transportation tycoon in our thrilling new game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327580/header.jpg?t=1797425530",
+    "coop": false
+  },
+  {
+    "appId": 2987370,
+    "name": "Hidden Chibis in Combinis",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Hidden Chibis in Combinis is a FREE hidden object game asking you to find cute Chibis hidden in Combinis. Can you find them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987370/header.jpg?t=1791514500",
+    "coop": false
+  },
+  {
+    "appId": 2989450,
+    "name": "tranceWave NEO",
+    "kind": "free",
+    "genre": "Action",
+    "description": "tranceWave NEO is a classic arcade twin-stick shmup, inspired by others in the &quot;trance shooter&quot; genre. Move, shoot, survive, and aim for a high score!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989450/header.jpg?t=1717543117",
+    "coop": false
+  },
+  {
+    "appId": 2975160,
+    "name": "Rose and Cross",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Our main character, absorbed in the study of sects and the occult, made a big mistake by going to an abandoned farm.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975160/header.jpg?t=1785517177",
+    "coop": false
+  },
+  {
+    "appId": 2807210,
+    "name": "Robo Cats",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "🤖 Hidden Robo Cats - Find and paint 100 hidden cats in this biggest Robo Cat factory! Beep... ⚡️ Test your attention and relax in this cozy and free game 😺",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807210/header.jpg?t=1725044408",
+    "coop": false
   }
 ];
