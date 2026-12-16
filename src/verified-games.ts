@@ -36907,8 +36907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Etheria is an Ethereal Hero RPG. To preserve the flame of civilization, humanity transfers their consciousness into the virtual world &quot;Etheria&quot;. And you, as a Hyperlinker, will enter the virtual world to uncover the hidden truths of Etheria.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084970/5fd47a617963e16a5e37347ba94851db8e0935e6/header.jpg?t=1796198970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084970/5fd47a617963e16a5e37347ba94851db8e0935e6/header.jpg?t=1796198970",
+    "coop": true
   },
   {
     "appId": 3907060,
@@ -49889,15 +49889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344400/1c31164a1c4619ec733988a94fa5e8ee83dab464/header.jpg?t=1791133201"
   },
   {
-    "appId": 5301400,
-    "name": "Bun G Bop Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bun G Bop is a low-stakes high-chaos co-op platformer about flinging your friend with a bungee cord while tagging a big tower. We built this game to be fun for all duos, even ones who suck at platformers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301400/89e30dd514dd2768aae6ce7ab201846ac50abd99/header.jpg?t=1792433822"
-  },
-  {
     "appId": 5303600,
     "name": "Just Make Sense: Instinct Lab Demo",
     "kind": "demo",
@@ -50040,24 +50031,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255180/f55342241d3a6c3094472842755b984054dc0f6d/header.jpg?t=1791043787"
-  },
-  {
-    "appId": 5301450,
-    "name": "Zombie Lab Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Experiment on your own undead test subject in Zombie Lab! Study regeneration, test strength, monitor mood, and push its limits with injections, electricity, crushers, and crash tests. Try the 15-minute demo, with more content available in the full version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301450/677ef7d2491b3a05fa1328aec0f87bc20e35086f/header.jpg?t=1792192577"
-  },
-  {
-    "appId": 5301360,
-    "name": "Horror Game Creator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your own nightmare in Horror Game Creator! Design eerie environments, place enemies, add jump scares, and give players a chance to fight back. This demo includes limited content, with additional items available in the full version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301360/f162dc7c390459968cbade72896d41e9c2415648/header.jpg?t=1792192576"
   },
   {
     "appId": 5021370,
@@ -58741,8 +58714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "I wanted to have a secondary voice social space that could be used for motion capture with just a normal webcam and only a low configuration computer. So VChat was born, and it supports both single-user virtual host mode and virtual image voice chatting and dating using network matching mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084380/header.jpg?t=1735216086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084380/header.jpg?t=1735216086",
+    "coop": false
   },
   {
     "appId": 3376150,
@@ -65041,8 +65014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Layer Hunt is a singleplayer, survival sandbox game where the goal is to survive and hunt down all the bosses. To reach your goal you will have to mine, craft, build, farm, fight and explore for new abilities and resources.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084230/header.jpg?t=1791923324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084230/header.jpg?t=1791923324",
+    "coop": false
   },
   {
     "appId": 3099840,
@@ -80044,8 +80017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Relive the classic gameplay of an old-school MMORPG. Select a class that suits your style and join your friends to explore the vast world of Trimurti Online. Upgrade your equipment and maximize your skills, face monsters and bosses, conquer dungeons.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083800/header.jpg?t=1712949319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083800/header.jpg?t=1712949319",
+    "coop": true
   },
   {
     "appId": 2765860,
@@ -97270,8 +97243,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Mysterious School&quot; is a horror game that supports multi player online and single player. Why do girls often cry on campus at midnight? What happened to the once famous No.1 middle school? Take your partner, find out the truth that the young girl has become a zombie, and help the girl reincarnate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084940/header.jpg?t=1753715536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084940/header.jpg?t=1753715536",
+    "coop": true
   },
   {
     "appId": 2293510,
@@ -100897,8 +100870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A new lead turns up old doubts about an 'Unsolved Case'. A trap, or a copycat killer? In this co-op puzzle game prequel to the award-winning Cryptic Killer series, put on your detective badges as you collaborate and communicate to crack the codes, solve the riddles, and catch the Cryptic Killer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084050/header.jpg?t=1796656580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084050/header.jpg?t=1796656580",
+    "coop": true
   },
   {
     "appId": 2171920,
@@ -104308,8 +104281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Choose from 4 different classes and various passive combinations to fight it out and compete for glory! Super Casual Ultimate Fight Fest (Extra Deluxe) is a free to play up-to-6-players online arena brawler that pits you and 5 other players in rapid 6-rounds games!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083450/header.jpg?t=1669121505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083450/header.jpg?t=1669121505",
+    "coop": true
   },
   {
     "appId": 2062130,
@@ -105289,8 +105262,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A mash-up of the common idle clicker genre and a city builder, Capitals is a fast-paced and competitive strategy game. Each match is set on a resizable game board made up of hexagonal tiles, randomly generated each time you play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083790/header.jpg?t=1662742343"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083790/header.jpg?t=1662742343",
+    "coop": true
   },
   {
     "appId": 2010340,
@@ -105577,8 +105550,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Desktop Jumpscares is a game-overlay that scares you with crAaAaAzzzy jumpscares anywhere on the go. You can customize sounds, frequency, images, and some other fun options to guarantee you crap your pants",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084110/header.jpg?t=1659314092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084110/header.jpg?t=1659314092",
+    "coop": false
   },
   {
     "appId": 2003760,
@@ -105685,8 +105658,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Solve Gamja-puzzles and Acquire Gamja-knowledges! Maze Of The Gamja is a free liner puzzle game with Gamja. Move or active your Gamja and get sweet potatos. 66 stages, 193 photos and 75 Gamja-knowledge are waiting for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083640/header.jpg?t=1659582746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083640/header.jpg?t=1659582746",
+    "coop": false
   },
   {
     "appId": 2080980,
@@ -133859,15 +133832,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5301370,
-    "name": "Christmas Mystery: 100 Hidden Cats Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301370/e2e1fedde775cadbd81df1cd0e6acaf63e72e82b/header.jpg?t=1790366081",
-    "coop": false
-  },
-  {
     "appId": 5148350,
     "name": "Silicon Sprint: Data Center Incremental Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132240/366a7b77c14c3c23df66ecd005c19b965d7b1d8d/header.jpg?t=1789612353",
+    "coop": false
+  },
+  {
+    "appId": 1686290,
+    "name": "Idle Heros",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《IDLE HEROS》 is a special placement game, invite your friends to form a fixed team, come to participate in the battle, placement can easily obtain a variety of resources",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1686290/header.jpg?t=1733018704",
+    "coop": false
+  },
+  {
+    "appId": 2792530,
+    "name": "Moss Piglets",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This real-time strategy game requires you to direct your horde of moss piglets through dynamic terrains and great dangers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2792530/header.jpg?t=1727848388",
+    "coop": false
+  },
+  {
+    "appId": 1681640,
+    "name": "politician simulator",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A short, 5 minute funny game about politicians",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681640/header.jpg?t=1714580869",
+    "coop": false
+  },
+  {
+    "appId": 2695780,
+    "name": "With Shining Eyes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Uncover secrets, experience history, solve puzzles and understand one another. Immerse yourself and explore a surreal and colorful world in this short, first-person adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2695780/header.jpg?t=1715143138",
     "coop": false
   }
 ];
