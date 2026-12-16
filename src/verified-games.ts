@@ -267,10 +267,10 @@ export const verifiedGames: Game[] = [
     "appId": 1973530,
     "name": "Limbus Company",
     "kind": "free",
-    "genre": "Тактическая RPG",
-    "description": "Соберите команду и отправляйтесь в мрачное приключение.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596"
+    "genre": "Free To Play",
+    "description": "As the Executive Manager of Limbus Company, lead your group of twelve Sinners, venture into the buried facilities of Lobotomy Corporation, and lay claim on the Golden Boughs.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+    "coop": false
   },
   {
     "appId": 1449850,
@@ -672,10 +672,10 @@ export const verifiedGames: Game[] = [
     "appId": 1974050,
     "name": "Torchlight: Infinite",
     "kind": "free",
-    "genre": "Action RPG",
-    "description": "Собирайте билды и сражайтесь с монстрами.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/8239fb450914aadc70a6fe79e9583673acc2be5e/header.jpg?t=1794568224"
+    "genre": "Action",
+    "description": "The fate of Ember Technology is in your hands. With abounding hero build possibilities, dive into an epic journey with endless loot, adrenaline-pumping fights &amp; new seasonal contents.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/8239fb450914aadc70a6fe79e9583673acc2be5e/header.jpg?t=1794568224",
+    "coop": true
   },
   {
     "appId": 3557620,
@@ -44426,15 +44426,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338260/0df9e28248c0f823a4593fa715790d3918dc2d3e/header.jpg?t=1791421554"
   },
   {
-    "appId": 5268660,
-    "name": "The Cardian - Light the Shrines Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Cardian is a tactical roguelike deckbuilding card-defense game where positioning is everything. Predict enemy movements, plan your path, and set your cards in advance. See the future, outsmart the swarm, and defend the last Shrines of Light!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268660/b9e252582f0192de9fa6c71982eeb3a42d4f64c7/header.jpg?t=1791421209"
-  },
-  {
     "appId": 5358560,
     "name": "hunter x Demo",
     "kind": "demo",
@@ -53444,15 +53435,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279190/72076fa81422fb463b927c7368b392d2f47416b3/header.jpg?t=1790951040"
   },
   {
-    "appId": 5268450,
-    "name": "Cranked Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Explore, race, and freeride in Cranked and experience the raw thrill of downhill mountain biking. It’s fast, responsive, and grounded -- we're chasing what it really feels like to ride. Easy to pick up, impossible to put down, and packed with virtually endless skill depth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268450/c2902c3d7a996cf883dfeeecc5fe735a928e66aa/header.jpg?t=1796281784"
-  },
-  {
     "appId": 4211470,
     "name": "MAEVOR Demo",
     "kind": "demo",
@@ -60892,7 +60874,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Auto battler RPG in ASCII art. Draft a party from 11 hero classes with 8 skill trees, and gear up for a dungeon crawl or a daily async PvP tournament. Want full control? Try live Arena duels. DT is f2p with none of the BS, and never p2w. Solo dev passion project for 10+ years; your feedback matters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1795740434",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1797373423",
     "coop": true
   },
   {
@@ -61280,7 +61262,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "FREEFLOW is a fast-paced, skill-based parkour game. This game is set in a mysterious facility where there is a AI voice explaining what to do and where to go. There is a unknown evil to this facility, can you discover it?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306800/header.jpg?t=1789640639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306800/5aedab24de5ef00ab8b980efe73fcd49199e5c80/header.jpg?t=1796679308"
   },
   {
     "appId": 2798430,
@@ -101779,8 +101761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "無料で気軽に遊べる！初心者も簡単に楽しめる麻雀ゲーム——『雀皇麻雀』。ついにSteamで登場！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973970/header.jpg?t=1689301665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973970/header.jpg?t=1689301665",
+    "coop": true
   },
   {
     "appId": 1928210,
@@ -104614,8 +104596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Panzer Arena:Prologue is an experimental tank PvP game. Boost, drift and flip your way through any kind of terrain in order to destroy your opponents. Use several types of abilities and weapons and compete in multiple game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974610/header.jpg?t=1663324729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974610/header.jpg?t=1663324729",
+    "coop": true
   },
   {
     "appId": 1657780,
@@ -104830,8 +104812,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Outnumbered is a mass-enemy top-down shooter where bullet heaven meets bullet hell. Evolve your ship, master your loadout and turn the tide against hordes of enemies. You may be outnumbered, but you are far from outpowered.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976230/df30b46b2b3dad53eec3bf2fc0c69ad44a59bc2c/header.jpg?t=1780584947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976230/df30b46b2b3dad53eec3bf2fc0c69ad44a59bc2c/header.jpg?t=1780584947",
+    "coop": false
   },
   {
     "appId": 2108210,
@@ -107782,8 +107764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An anti-social roguelike for the ages. Humans may be social creatures, but you sure as heck aren't! Use a variety of items and abilities to ensure your &quot;survival&quot; against hoards extroverted people. Be persistent, and keep your distance. No violence required.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973450/header.jpg?t=1705087063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973450/header.jpg?t=1705087063",
+    "coop": false
   },
   {
     "appId": 2027170,
@@ -108682,8 +108664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A completely free game of heroic defence against enemy aggression. Take part in the defence of Ukraine against Russian aggression. A tribute to the courage and valor of the Ukrainian armed forces.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974090/header.jpg?t=1653375378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974090/header.jpg?t=1653375378",
+    "coop": false
   },
   {
     "appId": 1965410,
@@ -108925,8 +108907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Your granddaughter is coming over on the ferry from the mainland. You have promised her a puppy for her birthday– a dachshund named “Peanut”. But Peanut has escaped her pen and is free on the island. You must traverse the island and rescue the mischievous puppy, before your granddaughter arrives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975120/header.jpg?t=1672676377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975120/header.jpg?t=1672676377",
+    "coop": false
   },
   {
     "appId": 1969130,
@@ -108979,8 +108961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Immersive VR training for careers and the workforce. GWPro enables students to practise job-ready skills safely, bridge the gap between theory and practice, and prepare for real-life careers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973950/header.jpg?t=1794305915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973950/header.jpg?t=1794305915",
+    "coop": true
   },
   {
     "appId": 1977030,
@@ -134363,15 +134345,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5268590,
-    "name": "IncrementalOS Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268590/bd153a956c25cc7d248217f12f16924a24665f33/header.jpg?t=1790519973",
-    "coop": false
-  },
-  {
     "appId": 5304150,
     "name": "DrpDrv Demo",
     "kind": "demo",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267380/421189de2a15291e0180e2e6d852f60742cd487b/header.jpg?t=1792148884",
+    "coop": false
+  },
+  {
+    "appId": 2953560,
+    "name": "小松穿越记 Wanna Wake up?",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "一觉醒来，小松发现——自己的好兄弟变成了前男友。 为了探索两人交往也是分手的真相，在疑似同居的屋子里进行了调查。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953560/header.jpg?t=1738017698",
+    "coop": false
+  },
+  {
+    "appId": 2730440,
+    "name": "シモツケノヤカタ",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "ヤカタを探索して消えた妹を探す2Dホラーアドベンチャーゲーム。 妹が消えた理由と不思議な生物達の目的は・・・ ダークでメルヘンなホラーアドベンチャーゲーム、是非楽しんでください！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730440/header.jpg?t=1721281886",
+    "coop": false
+  },
+  {
+    "appId": 2006160,
+    "name": "Single-handedly Challenge Ultimate World",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "It is a idle cultivation game set in a mythical ultimate world by Chinese mythology, historical biographies, folk tales, and artistic creations.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006160/header.jpg?t=1720782775",
     "coop": false
   }
 ];
