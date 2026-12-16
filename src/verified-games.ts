@@ -771,10 +771,10 @@ export const verifiedGames: Game[] = [
     "appId": 2051620,
     "name": "Enlisted",
     "kind": "free",
-    "genre": "Военный шутер · Кооператив",
-    "description": "Командные сражения пехоты и техники.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051620/e457983f97e463dc065ecedbd00c8e306f4e4abc/header.jpg?t=1793693220"
+    "genre": "Action",
+    "description": "In Enlisted, you are not only commanding a single soldier, but an entire squad! This MMO squad based shooter recreates the key battles of the bloodiest war of the 20th century, with hundreds of soldiers, tanks and aircraft taking part in each battle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051620/eb4aa41d142617867beb388ace3c981677c4b6b6/header.jpg?t=1797333774",
+    "coop": true
   },
   {
     "appId": 304930,
@@ -12726,15 +12726,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Immune Commander. You are a dendritic cell: rally neutrophils, charge into bacteria, carry antigen to the lymph node and craft antibodies. Play the tutorial and one full life run of this roguelike blend of RTS and tower defense built on real immunology.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486680/acdd7d1ab51ba402b50addbd1312d0bcd10425cc/header.jpg?t=1796742839"
-  },
-  {
-    "appId": 5291320,
-    "name": "Radical Moves 2 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "It's a fun cartoon-style game with Rob, being the radical dude at the centre of the action. With a Wham!, Bam! and Kabam! Rob takes on all comers to fight his way to the bitter end. Hot on his heels are several meanies all with one thing on their mind - Robs Downfall!!!.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291320/df24ac2df7890862f52cdc0174089aa76990938e/header.jpg?t=1793660412"
   },
   {
     "appId": 5409110,
@@ -44372,15 +44363,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159950/99f05890f478e810ed4d4581dfda8d59dc0feaca/header.jpg?t=1792677324"
   },
   {
-    "appId": 5291860,
-    "name": "Become Blackhole Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the first three stages of Become Blackhole for free. Start as interstellar dust, smash celestial bodies, and absorb their fragments to gain mass. Spend your Stardust on Star Map upgrades as you grow into an asteroid.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291860/456073348a74d498f521786d8dabdfacd9ac5646/header.jpg?t=1794947352"
-  },
-  {
     "appId": 5202440,
     "name": "YokaiRun Demo",
     "kind": "demo",
@@ -72511,7 +72493,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "R.A.V.E is a multiplayer concert simulator for experiencing livestreamed events. Create the stage, set the lighting, and start the show! Your audience awaits.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412990/header.jpg?t=1792806745",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412990/header.jpg?t=1797389733",
     "coop": true
   },
   {
@@ -72647,7 +72629,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A mystery visual novel following a boy who awoke in a strange building, with no recollection of where he is, how he arrived, why he’s here, or how to leave. Discover the answers to these mysteries as you search for a way out. Meet a small but colorful cast in your journey, and escape together!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596800/header.jpg?t=1746932867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596800/header.jpg?t=1796768032"
   },
   {
     "appId": 1293660,
@@ -72998,7 +72980,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Revive the boulder dash spirit with OxRox, a modern remake of the 2001 classic RoX with updated graphics, improved UI, controller support and Steam integration. Tackle new puzzles, compete on leaderboards, and explore bonus levels in this nostalgic yet fresh adventure. Now with Co-op!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/d46bbd084f109a654e6927c1d702b6a5ef25c2a7/header.jpg?t=1796332751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/55a19200c70e8bed49b2a510b3e3060d7ddc5622/header.jpg?t=1797109754"
   },
   {
     "appId": 2975980,
@@ -80314,8 +80296,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game is an ultimate sauna experience where players can enjoy socializing with friends and strangers that easily can become friends. It's all about having fun, relaxing, and experiencing the unique benefits of sauna culture.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051500/header.jpg?t=1707129315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051500/header.jpg?t=1707129315",
+    "coop": true
   },
   {
     "appId": 982300,
@@ -93256,8 +93238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Use whatever you can think of to destroy al the different objects that are keeping you away from playing with your human, but you will have to be fast because you have twenty minutes before he gets back home. Will you be able to make it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051650/header.jpg?t=1683815274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051650/header.jpg?t=1683815274",
+    "coop": false
   },
   {
     "appId": 2379620,
@@ -97171,8 +97153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Build colonies, research new technologies, assemble fleets and fight for control of the universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051060/header.jpg?t=1792998199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051060/header.jpg?t=1792998199",
+    "coop": true
   },
   {
     "appId": 2051050,
@@ -97180,8 +97162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Raise your castle, recruit troops, make allies and conquer Damoria. Medieval strategy with over 20 buildings, 13 units, alliances, crusades, dragons and a world map in 2D and 3D.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051050/header.jpg?t=1793261633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051050/header.jpg?t=1793261633",
+    "coop": true
   },
   {
     "appId": 2155100,
@@ -100933,8 +100915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Solve real materials science problems, contribute to science, and survive a new ice age in a puzzle adventure that combines engineering problems with a unique puzzle that will challenge how you look at the world around you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053100/header.jpg?t=1669686253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053100/header.jpg?t=1669686253",
+    "coop": true
   },
   {
     "appId": 1672280,
@@ -101860,8 +101842,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hellway combines the advantages of retro stylistic roguelike games and is maintained in a dark-fun atmosphere. Inherits such titles as Bomberman™ (stealth elements) or Diablo™ (hack'n'slash, character development)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053250/header.jpg?t=1666912284"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053250/header.jpg?t=1666912284",
+    "coop": false
   },
   {
     "appId": 2166610,
@@ -104902,8 +104884,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Magneko is a casual platform game. in the cute handmade toy world, you can jump or use the magnet magic to move, solve puzzles and collect dried fish to pass the levels. With a simple mouse click, you can use magic and begin your adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051020/header.jpg?t=1660966274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051020/header.jpg?t=1660966274",
+    "coop": false
   },
   {
     "appId": 2063680,
@@ -107197,8 +107179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's your first day as a PIZZA delivery boy and you get to deliver your first PIZZA at Scranny's house but when you arrive at the House they lock you up in a Prison Cell to later use you to achieve ultimate powers, Try your best to escape the House before Full Moon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050920/header.jpg?t=1769183638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050920/header.jpg?t=1769183638",
+    "coop": false
   },
   {
     "appId": 2059060,
@@ -107323,8 +107305,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Foil a little nerd's world domination plans with Kittey in A Game with a Kitty 1 and help a grumpy little Archchancellor solve a mystery in Darkside Adventures! And as a bonus, the collection also features Treasure Hunter Man 1.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055490/header.jpg?t=1656438869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055490/header.jpg?t=1656438869",
+    "coop": false
   },
   {
     "appId": 1825700,
@@ -131699,15 +131681,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5290970,
-    "name": "Battle Gaze Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Join the legendary warrior Battal in the official Battle Gaze Demo! Master fluid 2D hack-and-slash combat, unleash devastating sword and bow combos, and conquer challenging bosses in this action-packed prologue.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290970/c6f7679e84f26886bc4a8a5bbf9027907ca4548e/header.jpg?t=1792583088",
-    "coop": false
-  },
-  {
     "appId": 3023230,
     "name": "Nicu Ștefan Cristian's Mongol",
     "kind": "free",
@@ -134856,5 +134829,32 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265800/0b20ece4df7bfe1c4bbf76683f21c8cd7bdfc147/header.jpg?t=1789779364",
     "coop": true
+  },
+  {
+    "appId": 2668250,
+    "name": "Dragona: Fireborne",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A free-to-play fantasy MMORPG. Open Beta starts 18 December: pick one of four races and eight classes, transform into your class's dragon forms, and fight for your guild in PvP, weekend events and Castle Siege across the cursed land of Bartan.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668250/header.jpg?t=1796132210",
+    "coop": true
+  },
+  {
+    "appId": 2967870,
+    "name": "Xi-Portal",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Unravel the Mystery of Xi-Portal You'll have the chance to join a diverse community of students and explore the exciting world of Xi-Portal alongside captivating characters such as Schneider, Hikari, Ayako, Ai, and KakaMigu.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967870/header.jpg?t=1749486955",
+    "coop": false
+  },
+  {
+    "appId": 2800020,
+    "name": "Armless Samurai",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Your arms may be taken from you, but not your honour. Your legs have become your sword and shield. Run on walls, dive kick &amp; dash into your enemies, parry bullets with your shins. Become a warrior of legend, Armless Samurai!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2800020/header.jpg?t=1716611938",
+    "coop": false
   }
 ];
