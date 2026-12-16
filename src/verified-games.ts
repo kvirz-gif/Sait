@@ -1746,8 +1746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An unforgiving hardcore fantasy FPS dungeon PvPvE adventure. Band together with your friends and use your courage, wits, and cunning to uncover mythical treasures, defeat gruesome monsters, while staying one step ahead of the other devious treasure-hunters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/header.jpg?t=1791275491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/header.jpg?t=1791275491",
+    "coop": true
   },
   {
     "appId": 2764370,
@@ -43643,15 +43643,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962420/cbed088771a53b110fe64df41ffcd565a7c7b9c6/header.jpg?t=1794341600"
   },
   {
-    "appId": 5285130,
-    "name": "Ship Busters Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Sink ships the hard way, one plank at a time. The free Ship Busters demo: the tutorial, the shipyard and all seven battles of the Coral Shallows, boss fight included.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285130/f94af4eeb8f7d9cd75771c7b48a1049ce54b5750/header.jpg?t=1791464542"
-  },
-  {
     "appId": 5310060,
     "name": "Infested DX Demo",
     "kind": "demo",
@@ -48897,15 +48888,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356170/84cbd87607cea7032bc22efa5994e1dc6882e518/header.jpg?t=1791309224"
-  },
-  {
-    "appId": 5285530,
-    "name": "Samly's Bookly Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285530/cf4e92a4471ff5a97b0492d2ecdbc8904638464f/header.jpg?t=1793587384"
   },
   {
     "appId": 5263860,
@@ -69703,8 +69685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sink ships the hard way, one plank at a time. Arc your shot, tear the sails, set the deck alight, then charge every gun on the flank and fire them as one. Free to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095690/64a69223f83e51a883fc805e01c4d9334728ef4a/header.jpg?t=1793288757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095690/64a69223f83e51a883fc805e01c4d9334728ef4a/header.jpg?t=1793288757",
+    "coop": true
   },
   {
     "appId": 5560020,
@@ -69721,7 +69703,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Recruit heroes, build your team, and face waves of monsters in the Alice: Defense demo. Try a portion of the full game's battles and experiment with your team composition. We're working hard to make the game more fun.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1796490300",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1797354260",
     "coop": false
   },
   {
@@ -69830,7 +69812,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A woodcutting incremental where you explore different forests, process wood, and keep growing. Start with just a basic axe, max out your stats, and become the greatest lumberjack in the forest!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135490/602ff4774bc61469a6be5db700ee6dd27a08a1aa/header.jpg?t=1795148447"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135490/602ff4774bc61469a6be5db700ee6dd27a08a1aa/header.jpg?t=1797410013"
   },
   {
     "appId": 5051990,
@@ -70154,7 +70136,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A Napoleonic RTS with card-based army building and direct commander combat on horseback to support your troops. Open packs, equip your regiments, and command combined arms of infantry, cavalry, and artillery in real-time battles. Keep your veteran guard alive and bring them into the next battle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156670/255700004d87a803da0a8059151341482b3790a1/header.jpg?t=1792560926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156670/255700004d87a803da0a8059151341482b3790a1/header.jpg?t=1797369704"
   },
   {
     "appId": 5189220,
@@ -85714,8 +85696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In Costly Adventure, Match-3 gameplay meets the concept of roguelite runs. Party of adventurers is seeking a mighty artifact but they must meet the ever increasing payment demands from the bridge Troll.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014480/header.jpg?t=1738759054"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014480/header.jpg?t=1738759054",
+    "coop": false
   },
   {
     "appId": 1366850,
@@ -93193,8 +93175,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grab an orb and prepare to fight - It's about to go down. Compete your friends and knock down everyone!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013130/header.jpg?t=1687158818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013130/header.jpg?t=1687158818",
+    "coop": true
   },
   {
     "appId": 1718700,
@@ -96982,8 +96964,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "NecroCity: Prologue is just part of the gameplay that awaits you in the full version of the game. Take on the role of the young Prince of Undead, trying to prove himself in the world of the Undead Kingdom. Push back the hordes of monsters and build your fortress! 🔥",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012820/header.jpg?t=1717747577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012820/header.jpg?t=1717747577",
+    "coop": false
   },
   {
     "appId": 2316010,
@@ -102004,8 +101986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Phobos Project is a first-person psychological horror adventure exploring the depths of psychological horror. In this experiment you have to find a way out and keep your sanity level up through different hostile environments. Face your dread and try to find the source of the nightmare !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014650/header.jpg?t=1699475593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014650/header.jpg?t=1699475593",
+    "coop": false
   },
   {
     "appId": 2148320,
@@ -102157,8 +102139,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Ignited Steel is a mech roguelike turn-based-tactics game. This Prologue features a free standalone campaign where you will discover the origins of the robotic insurrection, as well as the new features added to the main game on Patch v1.1: Uprising.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015040/header.jpg?t=1667159400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015040/header.jpg?t=1667159400",
+    "coop": false
   },
   {
     "appId": 2151310,
@@ -104641,8 +104623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Traverse through 5 beautifully designed worlds with over 30 fun and exciting levels and try out the CO-OP mode with an extra 2 worlds worth of free content!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013680/header.jpg?t=1782424392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013680/header.jpg?t=1782424392",
+    "coop": true
   },
   {
     "appId": 1992580,
@@ -106252,8 +106234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Burning Requiem: Fates&quot; is a new 2-On-2 Indie Fighting Game produced by Project Requiem! Seeking to shake up the fighting game formula to bring some new flair! Featuring characters coming from the new tie in webcomic series of &quot;Burning Requiem&quot;!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016510/header.jpg?t=1680730270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016510/header.jpg?t=1680730270",
+    "coop": true
   },
   {
     "appId": 1906220,
@@ -107548,8 +107530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Build your own tank and battle with other players! Using building tool create unique shape, add weapons, movement and compete with other players in construction skills.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012650/header.jpg?t=1655996737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012650/header.jpg?t=1655996737",
+    "coop": true
   },
   {
     "appId": 1799650,
@@ -107764,8 +107746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Heart Lake is a first-person pixel-style game. Different personalities have different and distinct personalities. Players experience different journeys in the process of getting along with different personalities, and finally help the protagonist grow up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014980/header.jpg?t=1655373820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014980/header.jpg?t=1655373820",
+    "coop": false
   },
   {
     "appId": 1772180,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Exploration, decryption, design, and text—what wondrous changes might occur when these four elements are closely intertwined and influence each other?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224640/928030b34917b312e914008ba1f1953fec13740c/header.jpg?t=1789956321",
+    "coop": false
+  },
+  {
+    "appId": 2971680,
+    "name": "The Ethernal Spiral",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Eternal Spiral is an immersive fantasy action RPG that blends intense combat, with an interesting time loop mechanic that ensures that every time playing feels unique.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971680/header.jpg?t=1717135624",
+    "coop": false
+  },
+  {
+    "appId": 2866910,
+    "name": "Fallopian Frenzy! Come Again?",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Ten years ago (2014) I made my first game. This is that game. Mostly intact. I'm sorry.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866910/header.jpg?t=1740704437",
     "coop": false
   }
 ];
