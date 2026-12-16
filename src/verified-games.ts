@@ -1267,8 +1267,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arena Breakout: Infinite is a high-stakes tactical extraction shooter where every decision matters. Fight, loot, and extract—or lose it all. With stunningly realistic visuals, lifelike sound, and unforgiving PvPvE combat, every raid is a gamble between glory and ruin.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1791983571"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1791983571",
+    "coop": true
   },
   {
     "appId": 4025700,
@@ -1764,8 +1764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DRAGON BALL GEKISHIN SQUADRA is Dragon Ball's first team-oriented free to play game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072560/eb151a2237125fa69d7cd3b40d835c023c15d083/header.jpg?t=1788933613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072560/eb151a2237125fa69d7cd3b40d835c023c15d083/header.jpg?t=1788933613",
+    "coop": true
   },
   {
     "appId": 1013320,
@@ -57013,8 +57013,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D runner shmup(shoot-em up) where you may or may not save a nation by beating a game. Shoot and dodge bullets while you keep running and jumping! Enjoy a story where you play the game made by Cci while Ayry and Cci banter with each other(and talk about the world of Nosolute and game development)!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073450/header.jpg?t=1781084348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073450/header.jpg?t=1781084348",
+    "coop": false
   },
   {
     "appId": 4864070,
@@ -60370,8 +60370,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lord Amber maze: Prologue is a free entry to a turn-based dungeon-crawler set in a labyrinth of frozen time. Plan each move carefully, battle quirky monsters, and solve intricate puzzles, one dungeon at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070580/header.jpg?t=1768392203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070580/header.jpg?t=1768392203",
+    "coop": false
   },
   {
     "appId": 3190350,
@@ -77093,7 +77093,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A Wargame for Grognards, its a little bit complicated for the average user. it is chits representing the units . the combat is decided by dice rolls and modifiers. It is 2D topdown. with a fantastic A.I.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890000/header.jpg?t=1711656464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890000/header.jpg?t=1797388049"
   },
   {
     "appId": 2788340,
@@ -92851,8 +92851,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An over the shoulder arena battle multiplayer game. Battle as either the Dawn or Dusk teams for supremacy of the arena by holding capture points with your team mates. Last team standing at 20 minutes wins the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071720/header.jpg?t=1758644572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071720/header.jpg?t=1758644572",
+    "coop": true
   },
   {
     "appId": 2374210,
@@ -104380,8 +104380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astronite Landing on Neplea is the prologue to this fantastic 1bit metroidvania that combines action, exploration, puzzles and platforms. Take on Astronite's first major challenge and defeat the deadly Kronch.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071360/header.jpg?t=1726464904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071360/header.jpg?t=1726464904",
+    "coop": false
   },
   {
     "appId": 1466100,
@@ -105370,8 +105370,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Help a friendly frog named Phroge as they farm, craft, and explore. Plant and grow crops for potion crafting, discover their unique magical qualities, and explore to uncover new friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073410/header.jpg?t=1670243867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073410/header.jpg?t=1670243867",
+    "coop": false
   },
   {
     "appId": 1969910,
@@ -105784,8 +105784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dr. Pumpkin Island is shrouded in mystery and intrigue, with its inhabitants being some of the most unusual creatures you'll ever encounter. From the moment you step onto the island, you'll feel like you've entered a different world, with strange noises and peculiar sights around every corner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072830/header.jpg?t=1683558856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072830/header.jpg?t=1683558856",
+    "coop": false
   },
   {
     "appId": 852780,
@@ -105928,8 +105928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pour drinks, keep your regulars happy, and rake in tips. Then board up the windows and hold the bar when the horde arrives. Deadlight Tavern is a survival bar game for 1–4 players, set at the last cold beer before the end of the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071710/becb64c3a0c6beffa174f9a747d30e8d6f2b46b7/header.jpg?t=1794776643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071710/becb64c3a0c6beffa174f9a747d30e8d6f2b46b7/header.jpg?t=1794776643",
+    "coop": true
   },
   {
     "appId": 2056920,
@@ -106018,8 +106018,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Whether you are a keyboard warrior or not, you can take your keyboard here and use the keys on the keyboard as a weapon and launch letter-shaped bullets to defeat the guys who are trying to beat you",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071050/header.jpg?t=1728354527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071050/header.jpg?t=1728354527",
+    "coop": false
   },
   {
     "appId": 1998660,
