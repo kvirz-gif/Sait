@@ -53318,15 +53318,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283940/63cbd0be789266d11fdff334679f66a4c3b4aee6/header.jpg?t=1794997534"
   },
   {
-    "appId": 5279190,
-    "name": "BRASSWIND BRIGADE",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Drive tanks, pilot vintage aircraft, and build your own brigade in a single-player war RPG with real-time combat and tactical pause. Join Haiyan, a self-proclaimed princess, recruit companions through the story, collect vehicles, and craft upgrades on the road to liberating the kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279190/72076fa81422fb463b927c7368b392d2f47416b3/header.jpg?t=1790951040"
-  },
-  {
     "appId": 4211470,
     "name": "MAEVOR Demo",
     "kind": "demo",
@@ -54792,15 +54783,6 @@ export const verifiedGames: Game[] = [
     "description": "S.O.N.A.R. (Submarine Operators Not Actually Ready) is a 1–6 player co-op submarine sim where teamwork is essential, panic is inevitable, and sinking is always one wrong button away. Use sonar, pilot, fight, repair, and pray your friends know what to do.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933490/cad678d29ae66242ecf99197913314922e424ffe/header.jpg?t=1794559122"
-  },
-  {
-    "appId": 5279500,
-    "name": "Adventurer 95 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Попробуйте Roguelite-RPG на ретро-рабочем столе. Играйте за Воина, выбирайте навыки, находите добычу и сражайтесь с боссами. Мастерство ограничено 3-м уровнем, а количество походов не ограничено.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279500/ff387927346e63a13c3c542fe6c772c6aae06d13/header.jpg?t=1790774814"
   },
   {
     "appId": 5288240,
@@ -66707,7 +66689,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Novella Oscura is a dark fantasy JRPG set in the ruined kingdom of Albion and the mysterious Dreaming Realms of humanity. Explore a dying world, uncover its darkest secrets, and face enemies in a unique combat system that seamlessly blends real-time action with turn-based strategy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981750/577560c07bf57ea0406b46cfcaf58a6c8d636fa5/header.jpg?t=1789485867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981750/577560c07bf57ea0406b46cfcaf58a6c8d636fa5/header.jpg?t=1797282631"
   },
   {
     "appId": 5199560,
@@ -66779,7 +66761,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Keep your party alive while also dealing with all the boss mechanics on your own. Master your build, master bosses, become a better healer. Get blamed when your party dies. In this short little demo you will face 6 bosses and your job is simple - keep everyone alive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5240660/88321b76ec4ac614f99802d7335a01632ce413de/header.jpg?t=1793535420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5240660/88321b76ec4ac614f99802d7335a01632ce413de/header.jpg?t=1796736265"
   },
   {
     "appId": 5036610,
@@ -66788,7 +66770,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build delicious factories for a cat café full of opinionated guests. Plan at your own pace, keep plates fresh through the rush and chase a perfect three-star day. Try four kitchens in this free Global Plates demo, fully localized in 10 languages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036610/804ec1db7d71a2b1f74d42fe21240153dd61385f/header.jpg?t=1795968490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036610/927ef781eada5c7bed7eeff44fb3ed1575e7d921/header.jpg?t=1797366226"
   },
   {
     "appId": 5225350,
@@ -66815,7 +66797,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Guide two troubled mages through a civil war-torn 12th-century England in this spellcasting RPG. Level up your Liberal Arts, forge spells by combining conduits and watch the motions of the planets. The demo contains the prologue to Foundlings, exploring young Agnes's relationship with her Master.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644560/c302fef34438715b36fb613c97523a626cb085a2/header.jpg?t=1796289598"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644560/c302fef34438715b36fb613c97523a626cb085a2/header.jpg?t=1797240447"
   },
   {
     "appId": 5022150,
@@ -66842,7 +66824,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Top-down 2D single-player action base-building game. Defeat monsters and bosses to seize alien building energy, construct facilities on Earth to empower your character, farm and manage resources, and snowball your strength toward conquering the cosmos.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815690/7c1b98ca3b17276db514a23a378d8defcc8b20b4/header.jpg?t=1795852977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815690/5051aa6fbb0197634ce07b92a74a167240f23df0/header.jpg?t=1796822901"
   },
   {
     "appId": 5151620,
@@ -67292,7 +67274,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In Oathbreak Dungeons, you descend—alone or with up to three friends, locally or online—into a procedural abyss that never repeats itself. In every room, reality-warping cards alter your capabilities. Survive the chaos. Or become part of it.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d7ad4b2f8459305b233de656cda92aaf7bca0653/header.jpg?t=1789192462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d97dd5d4fb9ace5b08802d651186ea9533b6b1b3/header.jpg?t=1797140523"
   },
   {
     "appId": 3110570,
@@ -85696,8 +85678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A chaotic 3–9 player asymmetric party game where Ghosts possess household objects, ambush the Burglar, and steal control of the body to complete tasks. Control of the Burglar changes with every ambush until someone escapes. Take the body, finish your tasks, and escape the Kitsune’s cursed house!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999850/59e4be503d027a7f5639abb76383f327f78a586c/header.jpg?t=1791584312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999850/59e4be503d027a7f5639abb76383f327f78a586c/header.jpg?t=1791584312",
+    "coop": true
   },
   {
     "appId": 2367580,
@@ -101437,8 +101419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Souls on their perilous journey through the afterlife are left defenseless against the hungry darkness without the protective guidance of the Shepherds. Locate your flock, protect them from wolves, and guide them safely back home with your array of abilities and powers in Liminus: The Silent Guard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998250/header.jpg?t=1683322028"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998250/header.jpg?t=1683322028",
+    "coop": false
   },
   {
     "appId": 1945310,
@@ -104767,8 +104749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dungeon Redemption is an Indie turn-based tactical roguelike where you command adventurers on journeys into the deep of dungeons. Master survival puzzles, and dive into ever-changing maps to guard the holy contracts! The gameplay is challenging enough to satisfy the strategy lovers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999970/header.jpg?t=1662344352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999970/header.jpg?t=1662344352",
+    "coop": false
   },
   {
     "appId": 1869310,
@@ -105028,8 +105010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "An unique long-term strategy game with week-long matches with up to 101 players, set in the alternate reality of 1919.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997780/header.jpg?t=1728987871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997780/header.jpg?t=1728987871",
+    "coop": true
   },
   {
     "appId": 2102500,
@@ -105190,8 +105172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In the hot summer, experience an island fantasy adventure, you can control the cute chicken, run, jump and fly on the beach. Have 50 islands for you to play. You can also create your own levels while passing the level, and share the community for all your friends to play together.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001150/header.jpg?t=1662106414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001150/header.jpg?t=1662106414",
+    "coop": false
   },
   {
     "appId": 1177970,
@@ -106009,8 +105991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Keep it Cool, Man fuses the funky style with typing arcade-shooter gameplay. Add to it a mix of a stereotypical American movie like Independence Day as story and there you have it... man.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000320/header.jpg?t=1792576696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000320/header.jpg?t=1792576696",
+    "coop": false
   },
   {
     "appId": 2067000,
@@ -106324,8 +106306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "《三国群英之兵临天下》是一款以三国为题材，集策略及养成卡牌为一体的热血战争游戏。游戏采用写实的三国画风，贴合历史的故事剧 情，完美还原三国经典战役。收集培养武将、多重兵种类型、不同阵型随心搭配。点将史诗战场，无敌军团征伐，PVP真实对抗。一策谋定天下，名将任君调遣！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998660/header.jpg?t=1661161600"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998660/header.jpg?t=1661161600",
+    "coop": true
   },
   {
     "appId": 1157960,
@@ -107899,8 +107881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rue | la résistance is the third project of the RVT studio, which tells about the life of a group of partisans operating in the territory of occupied France. The game is based on the principle of a theatrical production: it is based on the play &quot;Ghost Sonata&quot; by August Strindberg",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999680/header.jpg?t=1655275145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1999680/header.jpg?t=1655275145",
+    "coop": false
   },
   {
     "appId": 1836450,
@@ -108043,8 +108025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an adventure with 6-mon the little robot. Take control of the robot and travel through a disused factory, avoiding falls, protecting yourself from projectiles and traversing dangerous levels to stop the activities of a crazy AI.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000310/header.jpg?t=1697807194"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000310/header.jpg?t=1697807194",
+    "coop": false
   },
   {
     "appId": 2050140,
@@ -108079,8 +108061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Scarlet, Princess of Badass, in her crusades against the takeover of aliens, monsters, hybrids, and &quot;Cancel Culture&quot; as she brings toughness back to humanity. Lead desperate allies, from a Nazi to a hobo and other Special Ed students, in liberating humankind from the satire of the Far Left.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998760/header.jpg?t=1742035935"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998760/header.jpg?t=1742035935",
+    "coop": false
   },
   {
     "appId": 1988630,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272610/4965a613f0d10129275f412b3e8baa53e04371a4/header.jpg?t=1791191277",
+    "coop": false
+  },
+  {
+    "appId": 2958770,
+    "name": "Mec Me Loffa",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Choose the right weapon for the right enemy and defeat Mec, the Final Boss... entra?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958770/header.jpg?t=1718698986",
+    "coop": false
+  },
+  {
+    "appId": 2972640,
+    "name": "Project Juggler",
+    "kind": "free",
+    "genre": "Action",
+    "description": "FPS/Task Management Action Game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2972640/header.jpg?t=1718068070",
     "coop": false
   }
 ];
