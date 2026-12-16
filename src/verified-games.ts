@@ -40169,15 +40169,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323450/47827b9c570210f70905f6721ebd6c1ce99b2ba3/header.jpg?t=1794396957"
   },
   {
-    "appId": 5289870,
-    "name": "Space Breakout Odyssey Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A sci-fi arcade breakout where your colony ship is the paddle. This demo is the opening of the campaign: trapped inside an alien cube, bounce your last projectile through ten levels of the outer shell, catch falling capsules to arm lasers, shields and multiball, and break your way deeper.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289870/25b080ca19360c27657adfc645480e6e47e6acf4/header.jpg?t=1791515672"
-  },
-  {
     "appId": 5089850,
     "name": "Meowgic Laundry Demo",
     "kind": "demo",
@@ -44946,15 +44937,6 @@ export const verifiedGames: Game[] = [
     "description": "Every Tower Is a Backpack! Item TD is a Tower Defense × Inventory Management strategy game. The demo features 16 items, the first 3 stages, and 3 difficulty levels. Arrange weapons and support items in your character's and Towers' inventories to create synergies and fight waves of monsters.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5201610/9433f5ae799b3db2cfe35569b4c36724c4cacdcf/header.jpg?t=1792166465"
-  },
-  {
-    "appId": 5289740,
-    "name": "Tiny Dwellings Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tiny Dwellings is a cozy pixel-art builder with over 1,000 hand drawn items to place, decorate, and unwind with. Create charming little homes and tiny dioramas at your own pace, surrounded by calm lo-fi vibes, soft lighting, and cozy ambience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289740/12c4bd84cc9e4484fe00719a2c05197dcb97925f/header.jpg?t=1795522204"
   },
   {
     "appId": 4694760,
@@ -49799,15 +49781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4336940/ab63d2f1c84cbdfa4b3cf330e1c0ee075e8b2b32/header.jpg?t=1795530769"
   },
   {
-    "appId": 5290170,
-    "name": "Stuffed: Two Foot Hero Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "🐻 Protect your owner!Step into the paws of a teddy bear and fight to protect your owner from waves of nightmares invading her dreams. Armed with homemade weapons and defenses, you'll battle through twisted dream worlds in an action-packed VR shooter that blends frantic combat with strategic survival.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290170/d0c2eb667e83117d53d27bec9dfe9d04755db229/header.jpg?t=1791189281"
-  },
-  {
     "appId": 5261520,
     "name": "Typo Arena Demo",
     "kind": "demo",
@@ -53948,15 +53921,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980900/21059b766220d433d4c3b0b8b0de49fe9f3a4d45/header.jpg?t=1794560491"
   },
   {
-    "appId": 5290050,
-    "name": "One More Floor Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "One More Floor is a short incremental game. Ride an elevator into the mines, hit the targets to multiply your coins each floor, and cash out before you die. Unlock new mines, collect rare gems, and buy permanent prestige upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290050/78193c9a3da9038c8f76a1c05834782148b2b5f1/header.jpg?t=1790882053"
-  },
-  {
     "appId": 5101600,
     "name": "Numpad Chef: Pizza Rush Demo",
     "kind": "demo",
@@ -57980,15 +57944,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174520/3dcba5eb2599087e68cd8982c7104893df6d7db4/header.jpg?t=1797255785"
   },
   {
-    "appId": 5289780,
-    "name": "Comrade, Secrets Escape! Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Comrade, thousands of bio-experiments are escaping. Line escape routes with guns, blast holes through the horde, and unlock absurd Soviet weapons in this incremental tower defence. Excessive force is authorized.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289780/76ed316e9041e4e846e61a2f395b3bfccd2a1f64/header.jpg?t=1791246433"
-  },
-  {
     "appId": 5139700,
     "name": "Twin Hooks Demo",
     "kind": "demo",
@@ -61515,15 +61470,6 @@ export const verifiedGames: Game[] = [
     "description": "Command the Kingdoms in this free fantasy RTS demo. Build your base, gather resources, lead warlords, and battle across Verduran in single-player skirmishes, Steam online multiplayer, or LAN. Try different strategies and share your feedback.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289980/68342222558f4aa4899e728b1fd92f8b0fc6854c/header.jpg?t=1795709692"
-  },
-  {
-    "appId": 5290070,
-    "name": "Hardwood Basketball Manager Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290070/f5a3e8a7b5ad5dde7ce92c4c26d6c7cc1e648e09/header.jpg?t=1790219461"
   },
   {
     "appId": 5253580,
@@ -91591,8 +91537,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A card battler where cards are your health. No turns, individual card permadeath. Construct defenses while launching projectiles to destroy your opponent's cards. Beat enemies and events to win cards from unique card pools. If all your cards on the field are destroyed, you die.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023500/header.jpg?t=1688488406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023500/header.jpg?t=1688488406",
+    "coop": false
   },
   {
     "appId": 2472840,
@@ -104173,8 +104119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Streamers, be the Race Director and connect with your community through real-time races you host on stream. Use pre-made tracks or build your own, invite your community and new players to join the race day chaos. Start those engines and call the action, live on stream!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025330/header.jpg?t=1701258178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025330/header.jpg?t=1701258178",
+    "coop": true
   },
   {
     "appId": 2136210,
@@ -104560,8 +104506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Shadow Government Simulator: Prologue is just part of the amazing adventure that awaits you in the full version of the game. A turn-based strategy game where you lead a secret society towards world domination. Investigate the influential and convert them to your faction via bribery, seduction &amp; more",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025750/header.jpg?t=1743592270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025750/header.jpg?t=1743592270",
+    "coop": false
   },
   {
     "appId": 2068200,
@@ -105055,8 +105001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A compilation of the collaborative efforts of the University of Pennsylvania Game Research and Development Environment's programmers, artists, writers, and sound engineers over the 2021-2022 academic year. Fight our enemies, view our art, explore our scenes, and listen to our soundtrack!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026430/header.jpg?t=1744004347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026430/header.jpg?t=1744004347",
+    "coop": false
   },
   {
     "appId": 1937910,
@@ -105694,8 +105640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hermea is an intern at Hermes' Delivery Service who transports mail by traversing perilous environments on foot and using a variety of abilities. Control Hermea to race against the clock and deliver timely as a faster time will reward a better score in this third person speedrunning platformer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023430/header.jpg?t=1659386145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023430/header.jpg?t=1659386145",
+    "coop": false
   },
   {
     "appId": 1808060,
@@ -105730,8 +105676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tvö is an online cooperative puzzle game where two players must use their wits and communication skills to find a way into the heart of the labyrinth. This game can be played using our in-game voice chat or a third-party option.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026990/header.jpg?t=1697513797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026990/header.jpg?t=1697513797",
+    "coop": true
   },
   {
     "appId": 1482860,
@@ -106009,8 +105955,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's Soccer except you can randomize the map, change the ball, strap ice cubes to everyone's feet- LAUNCH EVERYONE WITH ROCKETS- ADD 10 MORE BALLS- RANDOMLY TELEPORT EVERYONE- ...FINALLY SOME GOOD SPORTS!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025680/header.jpg?t=1716433697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2025680/header.jpg?t=1716433697",
+    "coop": true
   },
   {
     "appId": 1362040,
@@ -107368,8 +107314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cyber blades is a game where you fight back by slicing the enemy projectile with a melee weapon in a synthwave setting. It provides a unique experience that allows you to face hundreds of enemy archers with melee weapons. Slash arrows more powerfully, and get a higher score by cutting in a row!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026470/header.jpg?t=1661911735"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026470/header.jpg?t=1661911735",
+    "coop": false
   },
   {
     "appId": 2055490,
@@ -107431,8 +107377,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover all the different worlds with Simba The Cat. Find all the things that Simba the cat likes, you will unlock extra levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2027170/header.jpg?t=1761717207"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2027170/header.jpg?t=1761717207",
+    "coop": true
   },
   {
     "appId": 1534630,
@@ -107890,8 +107836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape the mall, don't let the cargo stop you! CBS: Eftm is a little out of the ordinary endless runner with unique but simple features. You'll notice it to be a single-key game and can turn into quite a bit of fun when played throughly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050140/header.jpg?t=1791088406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050140/header.jpg?t=1791088406",
+    "coop": false
   },
   {
     "appId": 2009850,
@@ -131978,15 +131924,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5289910,
-    "name": "Hazard Levels Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Enter unstable rifts, survive otherworldly creatures, and grab bizarre ingredients to fuel a secret brewery hidden beneath a British pub. Hazard Levels is a 1–4 player physics-driven co-op survival horror where the deeper you go, the stranger it gets. Just make it back before last orders.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289910/f6bd73b9c0484a07299e0a392fc7ff96da84d25c/header.jpg?t=1796057058",
-    "coop": false
-  },
-  {
     "appId": 5113370,
     "name": "Scherbenmark: The Old Mine Demo",
     "kind": "demo",
@@ -134856,5 +134793,68 @@ export const verifiedGames: Game[] = [
     "description": "The free demo of Happy Project 12. Become Hinata's father and play the first six months of her three-year road to the junior high entrance exams - up to the 2nd mock exam that decides her cram school class. Every week: make her study, or let her play.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231110/fc8b29b4c8e1ed8dedc2f2fa115fc2c02398944a/header.jpg?t=1789827863",
     "coop": false
+  },
+  {
+    "appId": 5239940,
+    "name": "Super DullanGO Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Embark on an Adventure, Durango! It's Super Durango!!!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239940/a05a367e758fd424c7094337aec40cce0dba29b2/header.jpg?t=1797190837",
+    "coop": false
+  },
+  {
+    "appId": 5079910,
+    "name": "Water's Bounty Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079910/fc98f58435af0cd649350ef34dc303dd73ed20fa/header.jpg?t=1789789024",
+    "coop": false
+  },
+  {
+    "appId": 5253640,
+    "name": "Soul of Slime Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253640/0b68adadcf33f9dceb84986c483726961cb95354/header.jpg?t=1790906699",
+    "coop": true
+  },
+  {
+    "appId": 5262430,
+    "name": "Still Inside Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262430/6639e7453c923548b8dfa4a1cf0c264075f36f2f/header.jpg?t=1797087381",
+    "coop": false
+  },
+  {
+    "appId": 5261850,
+    "name": "Heavyweight Bout Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261850/9fe4126c6de342f5fc95f9ddd5dfbf369113668f/header.jpg?t=1789782489",
+    "coop": false
+  },
+  {
+    "appId": 5263650,
+    "name": "High Voltage Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "High Voltage is a first-person incremental game about building your own power grid. Start with a pedal-powered generator, invest in wind and solar power, and keep the city supplied with electricity. Discover the basics, try your luck at the casino, and complete your first power contract.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263650/8c11bd33c39d2a37364cfdd7ebf8e7dd029a8a9b/header.jpg?t=1794629735",
+    "coop": false
+  },
+  {
+    "appId": 5265800,
+    "name": "Bullet Debt Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265800/0b20ece4df7bfe1c4bbf76683f21c8cd7bdfc147/header.jpg?t=1789779364",
+    "coop": true
   }
 ];
