@@ -34319,15 +34319,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230560/36051c447e5d9a80d575351dc9039ddeb6849245/header.jpg?t=1792102994"
   },
   {
-    "appId": 5268230,
-    "name": "WordMaxed Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play five complete games of WordMaxed. Choose quick 5x5 or classic 10x10 boards, play solo, challenge the AI, pass and play, or battle friends online, with full scoring, tutorials, settings, and English, Spanish, and German support.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268230/dc4d916aecf5724590cf78c9efd8a9438dc73a44/header.jpg?t=1796958387"
-  },
-  {
     "appId": 3648930,
     "name": "Streak of Power Demo",
     "kind": "demo",
@@ -43893,15 +43884,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a T-shirt brand with your friends online, or run the whole shop solo. Draw your own prints, then cut, sew, overlock and press every shirt by hand. Want a real factory? Bring up to 6. Do a bit of everything, or pick one station and master it. The demo covers your first five days.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344470/9aa635c7b4886bec3841b3ec754b56b3875ebec3/header.jpg?t=1792180811"
-  },
-  {
-    "appId": 5267440,
-    "name": "DungeonBox Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267440/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796878274"
   },
   {
     "appId": 5348790,
@@ -56905,8 +56887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BIPT is a single player time attack game with multiple endings. Figure out what to collect, and go for the best time! Bipt can slide, super jump, and teleport. Combine these tools and find the fastest path to the finish.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973410/header.jpg?t=1737516466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973410/header.jpg?t=1737516466",
+    "coop": false
   },
   {
     "appId": 1142740,
@@ -58907,15 +58889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581950/eb59f72f679107e76a28c0a659cc5d68a9ffceec/header.jpg?t=1793830193"
   },
   {
-    "appId": 5267890,
-    "name": "Flick Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Flick light switches on and off throughout a long-abandoned house to shift the environment from a safe reality to a blood-soaked echo where grisly puzzles manifest. A psychological horror experience where you must balance the light you need to progress with the terrifying nightmares it summons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267890/33f4d4ac1d52ab809fdb5c3a63dc62c90fc9bdb3/header.jpg?t=1793980550"
-  },
-  {
     "appId": 5253670,
     "name": "Malhaar Demo",
     "kind": "demo",
@@ -60362,7 +60335,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Cards of Eternity: The Wheel of Time is a strategic card game where players harness iconic characters, creatures, and the mystical forces of the One Power from the legendary fantasy world. Build decks, master unique abilities, and outplay opponents in dynamic, lore-rich battles.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940620/header.jpg?t=1744043063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940620/f5d2691dae0e5a4e396c84e9d0a07eb4318bd233/header.jpg?t=1797281066"
   },
   {
     "appId": 2478290,
@@ -60505,7 +60478,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "By yourself or with friends, your goal is to fight and explore on the mysterious islands. Become stronger, equip better items, craft a raft and sail parts of the oceans to find more hidden treasure, secrets, and bosses.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347630/ec9233ab4503b051391fe705dcbcfc68cee84754/header.jpg?t=1794756705",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1347630/ec9233ab4503b051391fe705dcbcfc68cee84754/header.jpg?t=1796830452",
     "coop": true
   },
   {
@@ -81169,8 +81142,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Assault Wing is a free 2D side scrolling retro PvP shooter. You will choose your ship, special weapon and ship modification. The arenas are physics based with destructible terrain. See who of your friends is best with the global ranking system.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971370/header.jpg?t=1706273704"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971370/header.jpg?t=1706273704",
+    "coop": true
   },
   {
     "appId": 2431130,
@@ -104344,8 +104317,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slimesventure is a strategy building game where you have to play against the time. Integrate yourself into a new life, take revenge on your enemies and get back what has been stolen from you. The value that was stolen from you is immense and would have changed your whole life, if you had known about",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972630/header.jpg?t=1709032720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972630/header.jpg?t=1709032720",
+    "coop": false
   },
   {
     "appId": 2136090,
@@ -105217,8 +105190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a bloodthirsty turkey seeking vengeance on everyone in the household! You must try to escape the house before you are caught and cooked. Use a large variety of brutal attacks to take down your enemies and show them who's boss!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973360/header.jpg?t=1678848893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973360/header.jpg?t=1678848893",
+    "coop": false
   },
   {
     "appId": 2107280,
@@ -105847,8 +105820,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Epic, classic-style fantasy role-playing game. Single player, party based, featuring real-time with pause gameplay. Combines open-ended exploration with an overall quest. Deep, complex role-playing system, with many skills, powers, spells, and items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970780/header.jpg?t=1704144425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970780/header.jpg?t=1704144425",
+    "coop": false
   },
   {
     "appId": 2083790,
@@ -107863,8 +107836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hunt for Junk is a retro Platformer that follows the graphical limitations of the classic Gameboy (e.g. 4 colors and a 160x144px resolution). Journey the world in your unending pursuit of delicious Junkfood! Avoid traps, fight enemies, collect coins and discover all of the hidden Junkfood items!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973040/header.jpg?t=1706654026"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973040/header.jpg?t=1706654026",
+    "coop": false
   },
   {
     "appId": 1961230,
@@ -108628,8 +108601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "2D role-playing game Players will play the protagonist, the protagonist's first-person perspective to experience the historical changes in Zhejiang in the past hundred years, and experience and learn from the protagonist's tenacious ideals, beliefs and spiritual strength.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971630/header.jpg?t=1653561711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971630/header.jpg?t=1653561711",
+    "coop": false
   },
   {
     "appId": 1807240,
@@ -108853,8 +108826,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A third person multiplayer virtual music venue featuring an in-game live music stream.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972180/header.jpg?t=1671930363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972180/header.jpg?t=1671930363",
+    "coop": true
   },
   {
     "appId": 1956110,
@@ -109087,8 +109060,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Uligo the slime in this sticky journey to find the way back home. Jump, dash, get launched, stick to any surface to triumph over any obstacles in your way. Will you overcome the dangers ahead?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971790/header.jpg?t=1786708332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971790/header.jpg?t=1786708332",
+    "coop": false
   },
   {
     "appId": 1761770,
@@ -109447,8 +109420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "When the bug army attacked Cacti Island, the Cacti Army deployed you into battle. Together with your comrade Emilio, you fight many battles in the trenches, cities, and woods of Cacti Island, unraveling the story behind the backstabbing attack of the bug army.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973110/header.jpg?t=1710584713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973110/header.jpg?t=1710584713",
+    "coop": false
   },
   {
     "appId": 1877960,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "DUCKS is a cute clicker game focused on growing your ever expanding collection of little ducks.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062750/header.jpg?t=1720392352",
+    "coop": false
+  },
+  {
+    "appId": 5245090,
+    "name": "Pokermancer Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245090/9a1cc4ea5ea851972fb317d5de2acdd3eb7647c4/header.jpg?t=1790206640",
+    "coop": false
+  },
+  {
+    "appId": 5265210,
+    "name": "Mimicry Kingdom Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Piece yourself together and explore a strange world in the Mimicry Kingdom demo. Collect body parts, explore, and fight—solo or online with other demo players. Try it to check performance and connectivity. Boss gates are unavailable.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265210/f91cc96c623929a11a3fa85c6be3e9a4254a431e/header.jpg?t=1790205085",
+    "coop": true
+  },
+  {
+    "appId": 5267380,
+    "name": "Tower Legends Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267380/421189de2a15291e0180e2e6d852f60742cd487b/header.jpg?t=1792148884",
     "coop": false
   }
 ];
