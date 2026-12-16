@@ -34922,15 +34922,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247820/ee70cceab1dbf2ce99e92e4562eec477e19a2ffe/header.jpg?t=1792694293"
   },
   {
-    "appId": 5261610,
-    "name": "Path of Broken Builds Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The whole first path of Path of Broken Builds: a real-time roguelike where you grow a skill tree while a tiny hero fights on his own. Fifteen floors, three lands, colossal bosses, the final and the endless Abyss beyond it. The deeper path is in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261610/f00b01d7a5047274f3703c569b39bbe88a47c2df/header.jpg?t=1796756708"
-  },
-  {
     "appId": 5217180,
     "name": "Nail It Or Fail It Demo",
     "kind": "demo",
@@ -36925,8 +36916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The 7th Sign Project is a classic 2D-platformer action game inspired by Doom, Quake, Abuse, and Painkiller games. Our goal is to entertain the player with massive enemy fights, boss fights, and stirring music.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958570/92699bd3f751ea92244b464962d584df4b6db9e4/header.jpg?t=1761736026"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958570/92699bd3f751ea92244b464962d584df4b6db9e4/header.jpg?t=1761736026",
+    "coop": false
   },
   {
     "appId": 4047380,
@@ -56374,8 +56365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Explore microscopic messengers of time inspired by micropaleontology and plankton research! Can ancient forms of plankton from over 10,000 years ago help us understand the future of freshwater ecology? Sound like a scifi movie? Actually, these are the realities of real world plankton!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1955040/header.jpg?t=1738810437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1955040/header.jpg?t=1738810437",
+    "coop": false
   },
   {
     "appId": 3189180,
@@ -56995,7 +56986,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Toaster Arena is a first person multiplayer arena shooter where players battle it out on different maps and game modes. Use Advanced movement to traverse obstacles and gain the advantage on the battlefield.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726530/6de29d64bb8ebcf811c1d32cd9b6eb4989446474/header.jpg?t=1795062050",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726530/6de29d64bb8ebcf811c1d32cd9b6eb4989446474/header.jpg?t=1797082266",
     "coop": true
   },
   {
@@ -57897,15 +57888,6 @@ export const verifiedGames: Game[] = [
     "description": "A number-merging incremental game where you build a lab to push numbers higher and uncover the God Number. Generate and merge matching numbers, upgrade and automate your machines, and discover how far numbers can go.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248150/389da85976380392ac697ea05539055c09b08101/header.jpg?t=1796138498"
-  },
-  {
-    "appId": 5261750,
-    "name": "HOLD THE COOP! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "HOLD THE COOP! is a chicken defense auto-battler where you protect your coop from waves of coyotes. Earn gold, buy upgrades, unlock stronger chicken units, and survive tougher rounds. Lose, upgrade, and come back stronger!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261750/a353b74e56ad543baa88c3805bf44842af6ae20c/header.jpg?t=1792431210"
   },
   {
     "appId": 5131830,
@@ -76921,8 +76903,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "MiniTrans is a city building and traffic simulation game. Players independently build main cities and satellite cities, develop metropolitan areas and city clusters, and build various transportation facilities between urban areas to transport commuters to earn taxes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958190/header.jpg?t=1790903248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958190/header.jpg?t=1790903248",
+    "coop": false
   },
   {
     "appId": 2080210,
@@ -81313,8 +81295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mariam Game is a narrative game, set in a fantasy version by help her get back to her home, where your choices impact the fate of you and Mariam. &quot;Survival Horror&quot;, &quot;Puzzle&quot; and &quot;Clicker&quot; and get story hints by playing &quot;Cards Mode&quot; and completing all the levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958140/header.jpg?t=1726325759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958140/header.jpg?t=1726325759",
+    "coop": false
   },
   {
     "appId": 2520950,
@@ -105937,8 +105919,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "K3LVN is a sci-fi action platformer where you play as an experiment trying to escape a space station lab where they’re being imprisoned. Through changing their state of matter, they can stick, jump, and roll their way to freedom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956280/header.jpg?t=1660005301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956280/header.jpg?t=1660005301",
+    "coop": false
   },
   {
     "appId": 2064150,
@@ -108448,8 +108430,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "C&amp;T is a Goofy Team-Strategy Multiplayer game where you play either as a cop or a thief in teams through a small town. Lets see who can rule between the crime and the law!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959380/header.jpg?t=1671716191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959380/header.jpg?t=1671716191",
+    "coop": true
   },
   {
     "appId": 1997670,
@@ -108988,8 +108970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Today, the intelligent revolution is taking place. Release in the field of art and design and industry has become the focus of research in art and technology majors. The theme of the project is &quot;Creating the future&quot; is a response to the times when the intelligent revolution is taking place.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956110/header.jpg?t=1744305802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956110/header.jpg?t=1744305802",
+    "coop": false
   },
   {
     "appId": 1918590,
@@ -109708,8 +109690,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Argentum Online, a 2D MMORPG, offers epic quests, dungeon delves, and battles in a fantasy world. Emphasizing community, it features alliances, PvP, and a player-driven economy, all within a vibrant open-world setting.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956740/header.jpg?t=1794826284"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1956740/header.jpg?t=1794826284",
+    "coop": true
   },
   {
     "appId": 1601340,
@@ -109816,8 +109798,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "I'm keyboard, you're mouse! The actor has to jump over buildings, avoid obstacles, and film without a hitch But the cameraman shouldn't miss the actor Caution) do it with your friend, will fight your friend. do it alone, your left and right hand fight",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1955690/header.jpg?t=1650512739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1955690/header.jpg?t=1650512739",
+    "coop": true
   },
   {
     "appId": 1914570,
@@ -109888,8 +109870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chaos law is a visual novel about the world and how it changes depending on how we view it. The genre and style constantly changes from meta-comedy to psychological horror. . The game is partly voice acted. There will be fully animated cutscenes and a very diverse soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1957150/header.jpg?t=1652640030"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1957150/header.jpg?t=1652640030",
+    "coop": false
   },
   {
     "appId": 1808400,
@@ -134856,5 +134838,23 @@ export const verifiedGames: Game[] = [
     "description": "A supernatural adventure with visual novel elements. Explore an antique shop filled with unusual characters, secrets, humor, and heartfelt stories.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222340/c7053f9e5ab282fa658dbc451be3ecd12d3f0ebb/header.jpg?t=1793407316",
     "coop": true
+  },
+  {
+    "appId": 2936220,
+    "name": "最强祖师",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "&quot;The Strongest Ancestor&quot; is a joyful simulation mobile game of fishing and cultivating immortals. The game contains a large number of cultivation memes and simulation management gameplay, such as farming, alchemy, refining tools, mining, and other gameplay.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936220/32da69d4a8d918cf89b0bdc6ecc8fd020eca77d5/header_alt_assets_0.jpg?t=1788745560",
+    "coop": true
+  },
+  {
+    "appId": 3058490,
+    "name": "Pumpkin's Revenge",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Pumpkin's Revenge Embark on an epic adventure with the Pumpkin-Head Hero. Navigate through mysterious dungeons, collect powerful loots, and battle fearsome monsters. Can you survive and become a legend?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058490/header.jpg?t=1758704834",
+    "coop": false
   }
 ];
