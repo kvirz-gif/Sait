@@ -24109,8 +24109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up and beat your opponents in NEOTAG LEAGUE, the futuristic sport where sci-fi parkour robots fight for the ball to score points! Jump, roll, wall run, grapple, dodge and attack in this team-based multiplayer game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068080/a895ff7230fffc33773d87b518b380415dbf9847/header.jpg?t=1774795361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068080/a895ff7230fffc33773d87b518b380415dbf9847/header.jpg?t=1774795361",
+    "coop": true
   },
   {
     "appId": 4064870,
@@ -27808,8 +27808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Are you ready to take on the challenge and become a Checkers champion?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067490/header.jpg?t=1771482400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067490/header.jpg?t=1771482400",
+    "coop": true
   },
   {
     "appId": 4315610,
@@ -85624,8 +85624,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fire long range missiles and fly through mountains in close aerial combat to fight in PvP with friends or against bots in huge 400 km x 400 km world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068550/header.jpg?t=1696625971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068550/header.jpg?t=1696625971",
+    "coop": true
   },
   {
     "appId": 5156550,
@@ -92050,8 +92050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Korean Political Figures: 2ND is a fighting game featuring a Korean politician who inherited a mobile game of the same name. Choose the politician you support and be reborn as the strongest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067610/header.jpg?t=1719907238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067610/header.jpg?t=1719907238",
+    "coop": true
   },
   {
     "appId": 2435800,
@@ -93049,8 +93049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore a world of magic and intrigue, filled with terrifying monsters and ferocious enemies! Discover the mysteries of Dracania, battle against the forces of evil and become a hero in Drakensang Online, the award-winning action RPG.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067850/header.jpg?t=1776771423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067850/header.jpg?t=1776771423",
+    "coop": true
   },
   {
     "appId": 2304450,
@@ -100546,8 +100546,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rampage Ball is a modern twist on a classic arcade game. It combines the gameplay of Arkanoid with RPG elements, allowing players to earn experience points and level up as they progress through the game. The game has an idle arcade feel as you progress through the levels and become more powerful.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068220/header.jpg?t=1691557960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068220/header.jpg?t=1691557960",
+    "coop": false
   },
   {
     "appId": 2225080,
@@ -104443,8 +104443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chickenoidz Super Pre-Party - multiplayer top-down arena shooter for up to 4 players. You can play local or altogether online via Remote Play. Steal the show using an array of incredible weapons, special equipment and even mutations. Smash your opponents to smithereens, rip everything around you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068200/header.jpg?t=1662522558"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068200/header.jpg?t=1662522558",
+    "coop": true
   },
   {
     "appId": 2122960,
@@ -105730,8 +105730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The doors are locked, no one answers and definitely won't help. Your task is to get out and not let yourself be caught! Solve puzzles, escape from the pursuit of Momo 2 and get out of this nightmare! This time Momo won't let you get bored!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067000/header.jpg?t=1658992301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067000/header.jpg?t=1658992301",
+    "coop": false
   },
   {
     "appId": 2083640,
@@ -105928,8 +105928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A roguelike deckbuilding tactics game that combines elements from 'Monster Train' and 'Into the Breach'.The player needs to establish organization in a destroyed world, defend against enemy attacks, and restore order.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068460/header.jpg?t=1664683499"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068460/header.jpg?t=1664683499",
+    "coop": false
   },
   {
     "appId": 2071710,
@@ -106054,8 +106054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person 3D puzzle game. Objects of the same color cannot collide with each other, and you're no exception. But not only you can change the color of yourself, but also you can change the colors of other objects with a wand. This game has 43 levels. It takes about 1~2 hours to pass.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066920/header.jpg?t=1739544536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066920/header.jpg?t=1739544536",
+    "coop": false
   },
   {
     "appId": 1470860,
@@ -122087,15 +122087,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4557390/da5a98df3d2085b08bedaa499c332ccf2df7e425/header.jpg?t=1790317372"
   },
   {
-    "appId": 5296060,
-    "name": "MannaRites Gold Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296060/39986edff0bb0c318f6f8518fb3304f94868682f/header.jpg?t=1790311794"
-  },
-  {
     "appId": 5175440,
     "name": "Pupmancer Demo",
     "kind": "demo",
@@ -132914,15 +132905,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5295900,
-    "name": "Guild Manager Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You are the guild master. In a world ravaged by gates, recruit the Awakened and raise them to protect what remains.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295900/1817927cacdff3183f631c769dbf05fcfc4d694b/header.jpg?t=1794589996",
-    "coop": false
-  },
-  {
     "appId": 3250060,
     "name": "Fairy Comedy: A Love Hard To Find Demo",
     "kind": "demo",
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257080/689e68c0bf1e09defac022de5ed919e300c8c187/header.jpg?t=1789827239",
+    "coop": false
+  },
+  {
+    "appId": 2940870,
+    "name": "Le Dernier Don",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Following a tragic event in an orphanage caused by horrific human experiments, an orphan tries to find other survivors while danger still lurks.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940870/header.jpg?t=1715634275",
+    "coop": false
+  },
+  {
+    "appId": 2944990,
+    "name": "Reality patrol: Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join the &quot;Reality Patrol&quot; agents in this stealth-action game where you can stop absurd conspiracies of villains trying to change history. Disguise yourself, use gadgets to protect timeline",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944990/header.jpg?t=1715627797",
     "coop": false
   }
 ];
