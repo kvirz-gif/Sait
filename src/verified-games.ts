@@ -3928,8 +3928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dave is the banana man who is keep shooting enemies and get their banana,and use some cool mechanic such as dash,double jump,grapple hook and rocket jump.If you are finding fast paced shooter game,this is what you need",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949740/header.jpg?t=1790089761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949740/header.jpg?t=1790089761",
+    "coop": true
   },
   {
     "appId": 4122860,
@@ -8082,15 +8082,6 @@ export const verifiedGames: Game[] = [
     "description": "Horde Below is a zombie-themed incremental tower defense game. Fight massive zombie hordes with your towers and your own weapon. Buy permanent upgrades, evolve your towers, and turn the battlefield into pure chaos.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419430/e314c76657694976f66b5dfc1a841f841cafadcb/header.jpg?t=1795084752"
-  },
-  {
-    "appId": 5257740,
-    "name": "Zaman Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "This demo makes it possible to discover one of Zaman's leaders, and play for up to 12 rounds on a map of your choice.Multiplayer cannot be accessed in the demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257740/ee650a802b5dace75e20e448bb9252d88975599b/header.jpg?t=1795084705"
   },
   {
     "appId": 5443730,
@@ -37123,8 +37114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "J-Jump Arena is a free-to-play, turn-based elimination party game, in which you'll probably blow yourself up - but still have a good time doing it! Think you’ve got the brains to survive the chaos?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949970/a157fa66fd9b70ac18e23999f7afd36ebbde6b0b/header.jpg?t=1778344505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949970/a157fa66fd9b70ac18e23999f7afd36ebbde6b0b/header.jpg?t=1778344505",
+    "coop": true
   },
   {
     "appId": 3809570,
@@ -63083,15 +63074,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114010/13b36685f844a512da97ef6db56a4bdce73fd3cf/header.jpg?t=1792036903"
   },
   {
-    "appId": 5258110,
-    "name": "Handsy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Your hands are the controller. Wave at your webcam, pinch to grab blocks, and build a tower tall enough to carry the key to the lock. The demo has the first 10 key levels and 3 rounds of Jenga mode — enough to find out what your hands are really like under pressure. Webcam required.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258110/d5b1ff47480f2be79118b537263849b8210daed5/header.jpg?t=1789895139"
-  },
-  {
     "appId": 5003750,
     "name": "Tideheart Demo",
     "kind": "demo",
@@ -86155,8 +86137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Welcome, Get Out!&quot; is a puzzle game where the cranky narrator really doesn't like you being there. It is a Point&amp;Click comedy adventure that will take you through 7 different hand-crafted levels against the wishes of the sarcastic narrator who is trying to stop you from succeeding.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949290/header.jpg?t=1697138384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949290/header.jpg?t=1697138384",
+    "coop": false
   },
   {
     "appId": 2299230,
@@ -93481,8 +93463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "On the ominous date of 8/8/1888, the entire population of Needle, Alabama seemingly vanished, leaving behind only a haunting silence and an eerie sense of dread. A first-person psychological-horror drama.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949370/header.jpg?t=1706282202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949370/header.jpg?t=1706282202",
+    "coop": false
   },
   {
     "appId": 2099280,
@@ -105946,8 +105928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You get a cannon, a fixed number of cannonballs, and a castle that has to end up flat. Work out which piece is holding the weight, hit that one, and let gravity do the rest of the job for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949850/13a0d0892240ff274a46878c31babc8b946cfddb/header.jpg?t=1792235740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949850/13a0d0892240ff274a46878c31babc8b946cfddb/header.jpg?t=1792235740",
+    "coop": false
   },
   {
     "appId": 2008480,
@@ -106054,8 +106036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Did you think this game was only about saving the world from an army of demons? No. This is a game about YOU. On the surface, it may be a new form of innovative experimental philosophical narrative RPG, but its deeper secrets could make you a god.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949420/header.jpg?t=1695382749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949420/header.jpg?t=1695382749",
+    "coop": false
   },
   {
     "appId": 2023070,
@@ -108835,8 +108817,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A minimalist top down shooter with slimes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949750/header.jpg?t=1653516622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949750/header.jpg?t=1653516622",
+    "coop": true
   },
   {
     "appId": 1953060,
@@ -109159,8 +109141,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Compete with your friends in this 3v1 asymmetrical party game. Team up as one of the piecelings or wreak havoc as the Mapster in an exciting race against time!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1950250/header.jpg?t=1652799193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1950250/header.jpg?t=1652799193",
+    "coop": true
   },
   {
     "appId": 1927950,
@@ -109447,8 +109429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A young girl, Erica Thimber, vanishes into thin air overnight. Is it a classic teen runaway? That's not what Lazarus Bundy, renowned serial killer hunter in charge of the case, believes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1950020/header.jpg?t=1787248417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1950020/header.jpg?t=1787248417",
+    "coop": false
   },
   {
     "appId": 1830270,
@@ -109960,8 +109942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tournament of Beans is a unique PvP game where you can alter the map to your advantage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951050/header.jpg?t=1780772085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951050/header.jpg?t=1780772085",
+    "coop": true
   },
   {
     "appId": 1925100,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113820/9b50671f1bce9058ae9c6642522fdf48c5fa8dc3/header.jpg?t=1793986790",
+    "coop": false
+  },
+  {
+    "appId": 4986330,
+    "name": "Handsy",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Your hands are the controller. Wave at your webcam, pinch to grab blocks, and stack a tower tall enough to carry the key to the lock. Solve physics puzzles across 90+ levels of wood, stone, glass, rope, and hope. Webcam required.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986330/d221b73cf6121b868415b807c8cabbc4ae494ebc/header.jpg?t=1795251906",
+    "coop": false
+  },
+  {
+    "appId": 3056940,
+    "name": "Carpe Noctem - Yuri Visual Novel",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A yuri visual novel about a vampiress and a monster hunter falling in love in Victorian England.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056940/header.jpg?t=1781208697",
     "coop": false
   }
 ];
