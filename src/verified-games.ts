@@ -11567,15 +11567,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682170/33dc04f9d48c35f14dad37c8f2af003a1bc775e2/header.jpg?t=1797019719"
   },
   {
-    "appId": 5273770,
-    "name": "Sam, We Talked About This Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Every sentence, image and video on the internet will feed Sam's bottomless hunger! Train your models, grow your subscribers, buy new hardware and scrape even more data, all to build a super-duper artificial intelligence and leave every rival behind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273770/4a9c2dda4594cef8d5e768e1582d0fdac0251f43/header.jpg?t=1796114572"
-  },
-  {
     "appId": 5445060,
     "name": "Rus: source Demo",
     "kind": "demo",
@@ -30692,15 +30683,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390410/b71e6fa7c7e2167103dfb17992dc819bcc330e75/header.jpg?t=1794846780"
   },
   {
-    "appId": 5273960,
-    "name": "Dugout Dice Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Step up to the plate in Dugout Dice Demo! Where classic dice combos meet roguelike baseball strategy! Roll Full Houses and Four-of-a-Kinds to drive in runs, conquer innings, and build unstoppable synergy with fan boosts and careful strategy on your journey to beat the odds and win the World Series!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273960/1c107c6fc16a940c891dd7b76605cbe53dfd4f9c/header.jpg?t=1792188490"
-  },
-  {
     "appId": 5316630,
     "name": "Backstabbers Demo",
     "kind": "demo",
@@ -36056,15 +36038,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817140/5f981ec7e06070defcc768530e787bcf59ddc704/header.jpg?t=1793333493"
   },
   {
-    "appId": 5273630,
-    "name": "Hyperlane Highway Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A VR hoverboard roguelite. Lean your whole body to steer and dodge, no thumbstick's needed. Use your duals blaster and abilities to dodge and build your run from 9 rival sponsors offering 90+ enhancement cards. Clear the hyperlanes to impress the sponsors, every death is monetized.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273630/93213d2eb4a393b80893ddae43bb9751e792ccad/header.jpg?t=1792637989"
-  },
-  {
     "appId": 5344200,
     "name": "Aer Isles Demo",
     "kind": "demo",
@@ -40464,15 +40437,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258580/809bea52c7e8e152fe880de5b8c97ac905204302/header.jpg?t=1791487361"
-  },
-  {
-    "appId": 5273380,
-    "name": "Motion de censure Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273380/4c8b0eb2a51de919af4f2393ba9998760240f8ac/header.jpg?t=1792227591"
   },
   {
     "appId": 5369480,
@@ -58572,15 +58536,6 @@ export const verifiedGames: Game[] = [
     "description": "Backup 94 is a 2D point-and-click adventure that returns to the atmospheric format fans have played for decades. Pixel art, retro 3d, classic puzzle design and moon logic, and without modern improvements. Capture the feeling of the 1990s adventure games that made that era of gaming great.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295600/9f46165c9f202f339950b51817b29b0a977c8a93/header.jpg?t=1790394596"
-  },
-  {
-    "appId": 5274120,
-    "name": "Wooberts Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow cute creatures, decorate a floating island, and collect unique companions in the corner of your screen while you work or study.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274120/b8aa41e844c85f433989f375cb59beea8c8ec276/header.jpg?t=1790394072"
   },
   {
     "appId": 5024950,
@@ -100780,8 +100735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This lightning fast arena shooter brings you right back to the highscore hunts of the arcade era. Use your arsenal of deadly weapons wisely against the increasingly ferocious monster hordes to survive as long as you can.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986470/header.jpg?t=1671130830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986470/header.jpg?t=1671130830",
+    "coop": false
   },
   {
     "appId": 1510460,
@@ -104236,8 +104191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CHIBI NINJA is a ruthless 2D Puzzle platformer. Play as The Legendary Hero and destroy hordes of mechanical beasts to save your world from a mind controlling extraterrestial parasite using detonable BOMB SHURIKENS. Be very wary though, you can only endure one single hit. Are you up to the task?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986980/header.jpg?t=1704413315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986980/header.jpg?t=1704413315",
+    "coop": true
   },
   {
     "appId": 1972630,
@@ -105874,8 +105829,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project Wunderwaffe: Prologue is some part of the full version of the game. The gameplay starts in the realities of World War II, the Soviets and Allies are coming. Your task in the game is to keep enemy troops as far away from your base as possible. Fight and survive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988830/header.jpg?t=1723102599"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988830/header.jpg?t=1723102599",
+    "coop": false
   },
   {
     "appId": 1831740,
@@ -105928,8 +105883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome, trainee! Use tactics and special equipment to become a true cop in the free version of Police Stories: The Academy. Neutralize criminals, search for clues and find a &quot;rat&quot; in the police station alone or in co-op with a partner.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986760/header.jpg?t=1659444876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986760/header.jpg?t=1659444876",
+    "coop": true
   },
   {
     "appId": 2091250,
@@ -106171,8 +106126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kick some asses in this cooperative retrowave game!!! Use powerful abilities and combos to destroy the evil minions of the Driftonics mega corporation and free humanity from the cyborg threat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986800/header.jpg?t=1658916126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986800/header.jpg?t=1658916126",
+    "coop": true
   },
   {
     "appId": 1346720,
@@ -106189,8 +106144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Seeking Light is an action adventure game in isometric perspective with a focus on boss fights. Fight your fears as Sunny and overcome the demons of your past. Explore your inner world, facing the personification of your phobias, and discover the story behind them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986790/header.jpg?t=1720040301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986790/header.jpg?t=1720040301",
+    "coop": false
   },
   {
     "appId": 1906590,
@@ -108151,8 +108106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Monster MMO. Mebula is a fantastical world where players can catch monsters called “Mebulys”, train them and compete against each other.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1987290/header.jpg?t=1793110071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1987290/header.jpg?t=1793110071",
+    "coop": true
   },
   {
     "appId": 2003750,
@@ -108214,8 +108169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The girl struck the match. What you see in the flame is the picture of LXNS`Live",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988630/header.jpg?t=1779096518"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988630/header.jpg?t=1779096518",
+    "coop": true
   },
   {
     "appId": 1959380,
@@ -108268,8 +108223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Meet BCI VR Horror Attraction: The Mad Trail created by members of BCI LAB room. This game gives you optimized fear by measuring brain waves during play. Also, you can check your shooting skills by scoring right after the expedition. Welcome to the tense BCI VR Horror Attraction: The Mad Trail.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988810/header.jpg?t=1654510032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988810/header.jpg?t=1654510032",
+    "coop": false
   },
   {
     "appId": 1844150,
@@ -108304,8 +108259,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chaste Tris is based on Tetris but there is no gravity. Blocks can be freely moved up, down, left, and right with the arrow keys. They can be rotated with X or Y keys and can also be held for later use with C. The space bar or H key can also be used to hard drop the blocks!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986120/header.jpg?t=1742275793"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986120/header.jpg?t=1742275793",
+    "coop": false
   },
   {
     "appId": 1914950,
@@ -132734,15 +132689,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5274060,
-    "name": "How To Ride Elevator Like A Human Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A chill puzzle game about an alien trying to understand one of humanity’s strangest social rules: why does everyone avoid eye contact in elevators?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274060/8da235bb82740b533da7280deccde679f3c8fa3a/header.jpg?t=1791249134",
-    "coop": false
-  },
-  {
     "appId": 4961130,
     "name": "Ember Camp Knight Demo",
     "kind": "demo",
@@ -134855,6 +134801,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051010/1faaa5b5574af3fbd5bce02ffb1b9eebd05f2990/header.jpg?t=1790132231",
+    "coop": false
+  },
+  {
+    "appId": 3025330,
+    "name": "Crazy World of Caleb-Level 1 to 7",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Experience the start of Caleb's difficult journey. For more get Crazy World of Caleb.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025330/header.jpg?t=1728386897",
+    "coop": false
+  },
+  {
+    "appId": 3006760,
+    "name": "Dysarmia",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An intergalactic RPG full of love and animals.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3006760/header.jpg?t=1718919459",
+    "coop": false
+  },
+  {
+    "appId": 3017120,
+    "name": "Egg Surprise",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A fun clicker with economic simulation in the penguin kingdom. Obtain rare collections, venture into dangerous dungeons, and build your own civilization!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017120/header.jpg?t=1791004990",
+    "coop": false
+  },
+  {
+    "appId": 3019380,
+    "name": "Terra Inferno",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Humans are ruining the lush world of Terra Inferno! Embody nature's wrath in this Turn-Based Tactics meets Resource Management Game, evoke natural calamities to devastate the human onslaught!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3019380/header.jpg?t=1718890986",
+    "coop": false
+  },
+  {
+    "appId": 2870840,
+    "name": "Ale & Tale Tavern: First Pints",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This is the free version of the game &quot;Ale &amp; Tale Tavern&quot;. Get ready for a thrilling mix of genres: a cooperative, first-person, open-world fantasy tavern simulator, action, fishing, hunting, exploration, and completing fun and diverse quests. And, of course, COOKING!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870840/header.jpg?t=1795369388",
+    "coop": true
+  },
+  {
+    "appId": 3034390,
+    "name": "Apocalypse Secrets",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "You will have to explore the devastated world after a global catastrophe in search of various items. In this 3D arcade in genre &quot;find and click&quot; you need to flying across the map, you will be searching for different objects.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034390/header.jpg?t=1738669210",
     "coop": false
   }
 ];
