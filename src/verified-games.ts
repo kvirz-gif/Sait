@@ -28987,8 +28987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Twin stick fighter-adventure game, where you take control of your enemies to use their skills against them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058210/e5165422f32816db8f79036870e3a24e4b751534/header.jpg?t=1769606619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058210/e5165422f32816db8f79036870e3a24e4b751534/header.jpg?t=1769606619",
+    "coop": true
   },
   {
     "appId": 4137660,
@@ -40241,15 +40241,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621760/5af3ead6ee89cdb416f3b9dbc6af990266994660/header.jpg?t=1792504998"
   },
   {
-    "appId": 5293680,
-    "name": "Starcore Survivor Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A sci-fi arena survival roguelite with auto-attacking weapons. Dodge enemies, collect materials, and build your loadout between waves. This demo features six starting weapons and seven waves on the Gate Deck, ending with an elite encounter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5293680/7fa2e7e4c5ffd24fcc919fb19352d31fd166f6f4/header.jpg?t=1791628015"
-  },
-  {
     "appId": 5023900,
     "name": "Elemental Bomb Demo",
     "kind": "demo",
@@ -48843,15 +48834,6 @@ export const verifiedGames: Game[] = [
     "description": "Build the most successful video game store in town! Develop your own games, stock your shelves with the latest hits, and take the first steps toward growing your small shop into the ultimate gaming empire.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263860/841380180f8024b20edee2faa49a3288ada38ab2/header.jpg?t=1791308123"
-  },
-  {
-    "appId": 5292970,
-    "name": "Ashburrow Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Descend into a gnoll warren alone or with up to five friends, on a flat screen or in VR, where death ends the run but not the story. Raise fallen allies, bank your gold into permanent unlocks, and hire guards to hold the gate when the Ashmane Clan musters to take it back.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292970/36993e9b5c7d4c2b465430236d8af90b113a4a38/header.jpg?t=1794061427"
   },
   {
     "appId": 5351250,
@@ -73961,7 +73943,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Experience Champion of Lore, a tactical turn-based deckbuilder where every card is a cinematic action. Chain combos on a hex grid, master two unique heroes, and battle corrupted myths inspired by Latin American folklore.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4178300/08ec7813bd2e9d8855b9ebe87e0785c00186fa00/header.jpg?t=1790267952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4178300/08ec7813bd2e9d8855b9ebe87e0785c00186fa00/header.jpg?t=1796752907"
   },
   {
     "appId": 5085210,
@@ -74195,7 +74177,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Frontactics is a strategic roguelike auto battler about building your own tactical squad. Recruit units, win battles, and earn resources! Awaken units into new roles each run, combine diverse synergies, and lead your squad against stronger foes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888070/ca522a3d7d634d73624ebfd7252e299430ee9fa3/header.jpg?t=1795996472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888070/ca522a3d7d634d73624ebfd7252e299430ee9fa3/header.jpg?t=1797086851"
   },
   {
     "appId": 4708700,
@@ -74276,7 +74258,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Run your own trading card shop. Rip packs chasing the big pull, price the shelves, hire staff, and duel your customers in Battleforge, a full TCG built into the game. This free demo covers your shop's first full Spring season, and your save carries straight into the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062190/8dc41e8b422ca467ca16e346564acb4a56b61e1c/header.jpg?t=1796615168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062190/8dc41e8b422ca467ca16e346564acb4a56b61e1c/header.jpg?t=1796704204"
   },
   {
     "appId": 5134690,
@@ -74348,7 +74330,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Join Momotaro on his journey to the Oni King. Match orbs to attack, exploit Fire, Water, and Plant weaknesses, fight alongside your companions, and choose your own path across the island.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024200/657d6c6214447e8e4a177ec97b085c4f3b5b25f2/header.jpg?t=1791817436"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024200/657d6c6214447e8e4a177ec97b085c4f3b5b25f2/header.jpg?t=1796766107"
   },
   {
     "appId": 4343680,
@@ -74384,7 +74366,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Pocket Cultivation is a strategy cultivation game centered around “Storage Bag Building.” Journey through a vast world of cultivation, collect items that suit your path, and carefully arrange them within the limited slots of your storage bag.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/84e3a1adf0f3df25674a2717403bfdfc22a836aa/header.jpg?t=1792432178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/84e3a1adf0f3df25674a2717403bfdfc22a836aa/header.jpg?t=1796663991"
   },
   {
     "appId": 5128230,
@@ -74393,7 +74375,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Recruit legendary summons, crush endless hordes and take down brutal bosses. Grow through 300+ upgrades, skills and allies, then put your build to the test in Endless - or in Ascension, a roguelite mode where every run starts from nothing and every card you pick shapes the climb.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/ec76e31a558e3afee9a25b319957b7771766fd70/header.jpg?t=1796083867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/52373f88cf8f768d0aed2dfc2aac5a25b2ce4c5f/header_alt_assets_0.jpg?t=1796678389"
   },
   {
     "appId": 5001850,
@@ -74456,7 +74438,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "What would you say to a goblin if you could speak to it in your own words? Bribe it, lie to it, threaten it... or just chop its head off. Warrior Quest is an old-school dark-fantasy dungeon crawler where you can fight, sneak, bluff, or bargain your way through. Whatever you do, roll well!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/99da0017b7dc97fb2146d7d1384e2da21860a5fb/header.jpg?t=1792597628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/99da0017b7dc97fb2146d7d1384e2da21860a5fb/header.jpg?t=1797356018"
   },
   {
     "appId": 5070230,
@@ -74465,7 +74447,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build and run your own video game store in this first-person retail management simulator. Order new titles, unpack deliveries, stock shelves, set prices, serve customers at the register, and reinvest your profits to customize and expand your growing business.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070230/8298e9322462ae15aaf6875215972850c026d5b0/header.jpg?t=1795961809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070230/8298e9322462ae15aaf6875215972850c026d5b0/header.jpg?t=1796885492"
   },
   {
     "appId": 5114850,
@@ -74546,7 +74528,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Dimenshaper is a handcrafted precision platformer about momentum, timing, and mastery. Switch dimensions to change what the world allows, and push for cleaner, faster runs through tightly designed levels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080950/326b6d347ad33cf8b6948c6fd8dfece3c03bd822/header.jpg?t=1796214229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080950/00f5e0e1cf3522512f495f099e500514f546007d/header.jpg?t=1796652877"
   },
   {
     "appId": 5068530,
@@ -81520,8 +81502,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crush the enemy team with your allies or plunder the Gilded Spire alone in this 2D platform-shooter. Customize and play as one of seven characters with unique mechanics and items.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061750/header.jpg?t=1704045261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061750/header.jpg?t=1704045261",
+    "coop": true
   },
   {
     "appId": 2169140,
@@ -85381,8 +85363,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Daniel has grown up in the Thick Oak Forest for years, living with his mother and father. His father, Oliver, was drafted into war four years before the events of Collision. His father disappears just a few hours before coming home. Solve his murder in a beginner friendly, turn based RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058500/header.jpg?t=1697803921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058500/header.jpg?t=1697803921",
+    "coop": false
   },
   {
     "appId": 2552850,
@@ -96235,8 +96217,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Save Our Solar System brings a fresh look on the tower defense genre. Shape the world around you with a lovable playable character. Harvest metal to upgrade towers. Collect rocket parts to advance to further planets. Fend off endless waves of asteroids.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061040/header.jpg?t=1688755378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061040/header.jpg?t=1688755378",
+    "coop": false
   },
   {
     "appId": 2251660,
@@ -100447,8 +100429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "How would you like to know that an uninvited guest, about whom you know absolutely nothing, will come to you at night? One thing is clear, he is unlikely to come in peace. What will you do? Prepare for his visit? Will you take a knife or hide in the closet? It's up to you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059280/header.jpg?t=1700409359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059280/header.jpg?t=1700409359",
+    "coop": false
   },
   {
     "appId": 2127310,
@@ -100951,8 +100933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In the utopian world of Nyx, resources have become endless. This did lead the people into the agony of lazyness, and many died because of fatigue. To overcome this state, the government has introduced a new, rewarding gaming system to distribute resources.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059350/header.jpg?t=1669384239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059350/header.jpg?t=1669384239",
+    "coop": false
   },
   {
     "appId": 2130500,
@@ -101743,8 +101725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark down the small path of a girl named Abby as she goes back home and digs through her childhood, reliving the past to help reveal the secrets of what actually happened. What will you uncover? Will the family mystery end with you, or will it be just another legend. REIMAGINED VERSION OUT NOW!!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058970/8ac0ef8ff5579b53fed761c542c670f5828e4522/header.jpg?t=1758227408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058970/8ac0ef8ff5579b53fed761c542c670f5828e4522/header.jpg?t=1758227408",
+    "coop": false
   },
   {
     "appId": 743770,
@@ -101761,8 +101743,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Brain Syndrome VR is a FPS bullet hell shooter featuring a cell shaded art style and an option for local multiplayer. Even though the game has VR in the title, it can be played without it. The game has more than 12 hand crafted levels ready for you to explore.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059550/header.jpg?t=1712232021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059550/header.jpg?t=1712232021",
+    "coop": true
   },
   {
     "appId": 1948620,
@@ -104407,8 +104389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Fracture: City of Destruction. An online multiplayer First Person Shooter offering a fast paced, arcade style shooter experience. Customize your weapons with camos, optics, and weapon kits and jump into battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062130/header.jpg?t=1662684777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062130/header.jpg?t=1662684777",
+    "coop": true
   },
   {
     "appId": 2095250,
@@ -107170,8 +107152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Spiderbro through a strange dystopia and overcome the shadow spider that is constantly hindering you. Collect items and solve puzzles and keep moving, don't let the shadow spider get the better of you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059060/cb8376eb07e3f9d32c33d112955841bdcff1d0d1/header.jpg?t=1761058144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059060/cb8376eb07e3f9d32c33d112955841bdcff1d0d1/header.jpg?t=1761058144",
+    "coop": false
   },
   {
     "appId": 1992840,
@@ -128774,15 +128756,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5293900,
-    "name": "Fish Them All! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5293900/ff35d25e3535d772161a06844f081747a0802d0d/header.jpg?t=1792363011",
-    "coop": false
-  },
-  {
     "appId": 4142630,
     "name": "Bane of Darkness",
     "kind": "free",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Smiling Flesh is a tense, single-player survival horror where you play as a thief trapped in a decaying gothic mansion. Solve puzzles, explore forgotten halls, and outsmart a twisted entity that learns your movements. Find the treasure, or become the mansion's next victim.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215940/2680aff9b5c40490393b30d3d7008cc36ed22cf5/header.jpg?t=1792163950",
+    "coop": false
+  },
+  {
+    "appId": 2504480,
+    "name": "Indigo Park: Chapter 1",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Explore the abandoned childhood wonder of Indigo Park! Guided by Rambley the Raccoon, help restore power to the destroyed amusement park while you run from the reason it shut down.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2504480/header.jpg?t=1779857498",
+    "coop": false
+  },
+  {
+    "appId": 2186980,
+    "name": "Deluge: Sermon for the Dead",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "High school girls have been disappearing from Abbotsford. Unravel the mystery before all things wash away in a tidal wave of deep despair. An interactive visual novel with psychological and lovecraftian undertones.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186980/12e6ccab6ca269538472471e660c46f7d28c1684/header.jpg?t=1776068404",
+    "coop": false
+  },
+  {
+    "appId": 2933810,
+    "name": "Lovebugz: An Anthro Insect Dating Sim",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A point and click visual novel about bug girls.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933810/header.jpg?t=1742878473",
     "coop": false
   }
 ];
