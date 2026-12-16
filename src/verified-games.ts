@@ -36011,15 +36011,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263640/7fcacab1f39eeef44552fd8c3ec3929a7154a692/header.jpg?t=1791835789"
   },
   {
-    "appId": 5287960,
-    "name": "Sort On The Ball Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy game about opening tons of capsules to sort and collect cute toy balls. Sort like you're on the ball!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287960/e9654a6c903758230c3e006209c3b7270504be28/header.jpg?t=1793689829"
-  },
-  {
     "appId": 5099050,
     "name": "Little Warrior Demo",
     "kind": "demo",
@@ -36889,8 +36880,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After a deadly virus left humanity paralyzed, survivors now battle on wheels! Customize your rig, sharpen your aim, and roll into fast-paced wheelchair warfare across multiple maps and modes. Join the fight!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019950/header.jpg?t=1761325263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019950/header.jpg?t=1761325263",
+    "coop": true
   },
   {
     "appId": 3608430,
@@ -48566,15 +48557,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105630/6b27541308fec1b0b396836d869769fc2d44195a/header.jpg?t=1792651073"
   },
   {
-    "appId": 5287550,
-    "name": "STEEL VANGUARD:Project ARES Trial Version",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "This is the demo version of “STEEL VANGUARD: Project ARES.”.Please note that save data from the demo cannot be carried over to the full game. Set in a sci-fi world, this top-down shooter challenges you to complete missions and earn the title of “ARES,” the strongest pilot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287550/569a7f2df8935041b9e89e118bde8ce9b3f0114a/header.jpg?t=1791872652"
-  },
-  {
     "appId": 5367050,
     "name": "DEMON JACKPOT Demo",
     "kind": "demo",
@@ -58754,15 +58736,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264500/c5f701ff945a79d65e02ef3909694202610d5d43/header.jpg?t=1794154775"
   },
   {
-    "appId": 5287370,
-    "name": "Demon Egg Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The roguelike tower defense card game where one card wins the run: Hatch. Grow your economy to afford it sooner, power up your main spell or overwhelm enemies with a swarm. Shape your build through a randomized skill tree and defend your egg until you can pay the price to hatch.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287370/897b8b93ec7a55ebafa3ee0a325fd6a3dc65a3ab/header.jpg?t=1796609344"
-  },
-  {
     "appId": 5283510,
     "name": "Junkyard Astronauts Demo",
     "kind": "demo",
@@ -58815,15 +58788,6 @@ export const verifiedGames: Game[] = [
     "description": "Try three shores of Tide Pools: uncover 15 seaside curiosities, improve your tools and fill a little museum with exhibits and visitors. A cozy, action-paced pixel-art incremental you can play at your own pace!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279150/49e49cc903084a133037681f70354c7d9e11c528/header.jpg?t=1790279310"
-  },
-  {
-    "appId": 5287580,
-    "name": "Neon Bastion Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You build the road the invaders walk. Lay it piece by piece, then line it with towers, each with three upgrade paths of five tiers. The demo of a bright, painted roguelite tower defense: two worlds, six stages, three commanders, couch co-op for 2–4 and the daily run.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287580/232977b24913fc134f6234e7a267c52786791e6a/header.jpg?t=1795702709"
   },
   {
     "appId": 5052020,
@@ -70280,7 +70244,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free beta of Synapse Grid: your trail is the arena. 8 missions, arena vs AI, Steam online and local split-screen. 1.89.0 live: Ring Circuit start is clean, Vantablack at 60, QUICK MATCH finds a host. SPACE opens the bug camera; SAVE sends the report to us.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1791310071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1797118355"
   },
   {
     "appId": 4400230,
@@ -70370,7 +70334,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102280/cfaef05e59f7c37edc15745298e20f3988def4fe/header.jpg?t=1792192448"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102280/9aca6351f5f6cdf1e0ebf153119fe1e54a972a4e/header.jpg?t=1796908100"
   },
   {
     "appId": 4599570,
@@ -70379,7 +70343,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Torizon Telecom is a text-based FPS game set in a vast world composed entirely of text. “Telecom”—a world where everything is text. “Telecom”... But does any other world exist beyond “Telecom”...? Or is “Telecom” the only one that exists...?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599570/2e5bb69fc2544fd2eb6a3bed9e0ef69587694e4a/header.jpg?t=1795765418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599570/2e5bb69fc2544fd2eb6a3bed9e0ef69587694e4a/header.jpg?t=1797321455"
   },
   {
     "appId": 5027820,
@@ -70388,7 +70352,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet Lofelia, your dreamy desktop companion who writes books as you work, study or game. In this cozy clicker game, every time you press a key Lofelia continues to write her stories. How will you decorate Lofelia's Cozy Corner?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027820/d300347ab161d700176b89899e0b516ca00fc83b/header.jpg?t=1795781356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027820/d300347ab161d700176b89899e0b516ca00fc83b/header.jpg?t=1796730286"
   },
   {
     "appId": 5193710,
@@ -70406,7 +70370,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Circuitra is a challenging visual logic puzzle game about building increasingly complex circuit boards. Limited inputs, tight board space and changing contract constraints force you to debug and rethink your designs in order to grow your circuit-design business.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114360/e0ede205d86880f9aeb2a6ef82dae206eb750b55/header.jpg?t=1791201979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114360/b05e98901cefd97f447ab2b015c6f8d3960aae32/header.jpg?t=1797193769"
   },
   {
     "appId": 4947430,
@@ -70550,7 +70514,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Three days behind the counter of a traditional Turkish tea house. Brew cay, grill toasties, run trays out to the shopkeepers on the street, and keep the okey corner from turning into a fight. Around half an hour, online co-op for 1-6 players, and the first day teaches you everything.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134620/9ca537420807af36017c8f98d0c4433684a8ba31/header.jpg?t=1796505015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134620/9ca537420807af36017c8f98d0c4433684a8ba31/header.jpg?t=1797270402"
   },
   {
     "appId": 5107400,
@@ -70586,7 +70550,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A 2 Player Anomaly Horror game where not every player sees the same reality. Explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown Bobby loses his temper...",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164600/4895a68c8dce3e75fa8819550f39f0b16f28d3a6/header.jpg?t=1796147934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164600/b1c8ca340456fe16c702f3ea6d0b338064149965/header.jpg?t=1797118589"
   },
   {
     "appId": 5116710,
@@ -70595,7 +70559,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Stop them before they take all the PCs! You are the last defense as the digital dimension collapses. In this fast-paced Action FPS, shred enemies, harvest their souls to grow stronger, and master rocket jumps to survive brutal platforming. Can you crash the system and save the last PC?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116710/5f8dbc28c1e47d190f9409b37ad8df101c8e9e35/header.jpg?t=1795123718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116710/5f8dbc28c1e47d190f9409b37ad8df101c8e9e35/header.jpg?t=1797003736"
   },
   {
     "appId": 5071120,
@@ -70910,7 +70874,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play solo or in two-player online co-op in this free retro FPS demo. Try seven Lockdown waves and three Infiltrate floors with Skyguard, Breacher, and Deadeye.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153150/6d5097e3f0b2102f9576377a9511db9c1029a729/header.jpg?t=1796309080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153150/94d2df0557a3fe5058d814bd4f301a2470c12255/header.jpg?t=1797013882"
   },
   {
     "appId": 5061500,
@@ -81241,8 +81205,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome into the realm of ELVERA, an Indie Third-Person PvP Action Game passionately developed by a single developer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018820/header.jpg?t=1720865786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018820/header.jpg?t=1720865786",
+    "coop": true
   },
   {
     "appId": 2684780,
@@ -84247,8 +84211,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;The Adventure of 30 Cents&quot; recreated dozens of 30 cents novels into a playable visual novel, with some AI illustration support. The official released version contains plots of line and over 10 endings. Only those completed all storylines can understand the entire story and relationship behind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2017590/header.jpg?t=1703427829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2017590/header.jpg?t=1703427829",
+    "coop": false
   },
   {
     "appId": 2691750,
@@ -96127,8 +96091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an RPG where you can decide what kind of build you are going to make. Become a tank that focuses on damage mitigation, healing and reflecting damage back to your opponents or a glass cannon that focuses on high burst damage with massive lifesteal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018870/header.jpg?t=1680604555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018870/header.jpg?t=1680604555",
+    "coop": true
   },
   {
     "appId": 2359320,
@@ -103966,8 +103930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Start your music journey in StarMaker VR, sing to release the real you and dance with your souls in the melody of the music! You will enjoy what you have changed in this all new experience!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020670/header.jpg?t=1673403648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020670/header.jpg?t=1673403648",
+    "coop": false
   },
   {
     "appId": 2120680,
@@ -104335,8 +104299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defend a Terraforming station against hordes of enemies in this short coop-only rail-shooter! A unique mix of nostalgic arcade elements and modern coop shooter gameplay. Triumph against your foes and compete for the top of the leaderboard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018830/header.jpg?t=1663163174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018830/header.jpg?t=1663163174",
+    "coop": true
   },
   {
     "appId": 2102410,
@@ -105820,8 +105784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After a failed spell during a vegetable contest in the Middle Ages, the vegetables come to life and try to invade the civilization. A little witch with her magic powers will need to fight against this invasion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018490/header.jpg?t=1684861555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018490/header.jpg?t=1684861555",
+    "coop": true
   },
   {
     "appId": 2089490,
@@ -105973,8 +105937,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "In the game, you have different spaceships and 13 different skills. Gain money, parts, and skill pieces in victory and create your own ship skill set. In combat, anticipate your opponent's actions, avoid his damage, allocate energy properly, deploy skills, and push him to his death step by step.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019110/header.jpg?t=1659442095"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019110/header.jpg?t=1659442095",
+    "coop": true
   },
   {
     "appId": 2019830,
@@ -105982,8 +105946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Backroom - Lost and Found is a story rich adventure game with some horror elements. Why is there an orphaned room hidden away in the depths of a strange liminal space? Is it &quot;the backrooms&quot; or something else? CYOA? SCP? Weirdcore? No clipping? And what's with the cute paintings?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019830/header.jpg?t=1679980747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019830/header.jpg?t=1679980747",
+    "coop": false
   },
   {
     "appId": 1864590,
@@ -107638,8 +107602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Space Rescue is a special space adventure game.You will navigate a tiny spaceship to slip into the puzzle where the Energy Spinels hidden. They have to glide up and down, avoiding a series of obstrucles, and eventually carry the Spinels back to their mother planet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018030/header.jpg?t=1655707870"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2018030/header.jpg?t=1655707870",
+    "coop": false
   },
   {
     "appId": 1982430,
@@ -122321,15 +122285,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260550/2023335bb4b98b06cb62f1ec702f98278a02a717/header.jpg?t=1795108274"
   },
   {
-    "appId": 5287650,
-    "name": "Wobblebound Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287650/415b5ad23b36986e8028b90109a0220c37a25a6c/header.jpg?t=1794828429"
-  },
-  {
     "appId": 4985180,
     "name": "Starstone",
     "kind": "free",
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Ten years ago (2014) I made my first game. This is that game. Mostly intact. I'm sorry.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866910/header.jpg?t=1740704437",
+    "coop": false
+  },
+  {
+    "appId": 4862650,
+    "name": "Ghosts and Monsters Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Survive waves of monsters in this pixel-art action roguelite. Collect organs, artifacts, and relics to build powerful synergies and uncover the mysteries of purgatory.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4862650/6d0eb034a1095eb804b16492e36c0d7a5088c335/header.jpg?t=1792186658",
+    "coop": false
+  },
+  {
+    "appId": 5267080,
+    "name": "Nobody Clocks Out Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267080/46a8786cdcd17ab898c0b1299eafa6a60444c89b/header.jpg?t=1796418185",
+    "coop": false
+  },
+  {
+    "appId": 5225560,
+    "name": "ONE MORE TERM Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225560/df00f175925342475b17cbae679b885660c4b933/header.jpg?t=1789835594",
+    "coop": false
+  },
+  {
+    "appId": 4934700,
+    "name": "FATE PACK Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Free demo. Your skills are permanent, your weapons are not. An anime auto battler where every fight wears your gear down, so you repair, sell or fuse before it breaks. Play 15 stages, finish your first 3-piece set and test your build in async PvP against other players' teams.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934700/b797fe61ebdf22dbdcdad9f23e585efb521a484b/header.jpg?t=1795708287",
+    "coop": true
+  },
+  {
+    "appId": 5231110,
+    "name": "Happy Project 12 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The free demo of Happy Project 12. Become Hinata's father and play the first six months of her three-year road to the junior high entrance exams - up to the 2nd mock exam that decides her cram school class. Every week: make her study, or let her play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231110/fc8b29b4c8e1ed8dedc2f2fa115fc2c02398944a/header.jpg?t=1789827863",
     "coop": false
   }
 ];
