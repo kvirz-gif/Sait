@@ -50632,8 +50632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grow your bakery franchise and manage bakeries in this cute idle tycoon game with over 150 desserts, 100+ in game awards, daily challenges, skill tree system, events each month with unique desserts and much more...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2087000/header.jpg?t=1745799641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2087000/header.jpg?t=1745799641",
+    "coop": false
   },
   {
     "appId": 3617310,
@@ -53883,15 +53883,6 @@ export const verifiedGames: Game[] = [
     "description": "Solve puzzles by rotating the environment to drop ingredients in your cauldron. In this Demo, play through 15+ stages, discovering blocks and ingredients with special twists. Collect the ingredients to help the witch create the ultimate potion!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286390/988fa2ce56925b711680b407b2e12226138d9b38/header.jpg?t=1792589072"
-  },
-  {
-    "appId": 5302800,
-    "name": "Style Over Substance Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Trapped in an unknown facility, they must clear and pass all five sectors to escape, each layered with its own deadly games. Uncover the mystery of who engineered this descent into hell. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302800/b57b8f3a103e04061eb3c9fd23b32cb0f088dac2/header.jpg?t=1790850085"
   },
   {
     "appId": 5321550,
@@ -58131,15 +58122,6 @@ export const verifiedGames: Game[] = [
     "description": "Mix colors and carry paint in this chaotic painting demo for 1-4 players. Try six commissions across Paris, Amsterdam, and Istanbul, plus an optional bonus challenge. Play solo, online, or together on one screen.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301120/5b611b6205881afbf9aad441d895b0aca78f441f/header.jpg?t=1790405191"
-  },
-  {
-    "appId": 5302600,
-    "name": "Rally the Parties Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A dungeon RPG that brings a party system to the roguelike. Recruit adventurers you meet and descend to the deepest floor with allies who think for themselves. The thrill of cutting through enemies, the tactics of formation and teamwork—a new experience where hack and slash meets tactics awaits you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302600/59ee4d5fa36e39960fcc6a08e411d7b670271e8e/header.jpg?t=1795752330"
   },
   {
     "appId": 5295600,
@@ -80765,7 +80747,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "❄️Snow Plowing Simulator - First Snow🎅 invites you to an immersive winter experience! Command a fleet of powerful snowplows, tackling realistic snowy landscapes. This free-to-play simulation adventure game challenges your plowing skills in dynamic weather conditions. Sit, relax, and plow🚜",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639460/header.jpg?t=1795461721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639460/header.jpg?t=1796682981"
   },
   {
     "appId": 2556050,
@@ -80819,7 +80801,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Soulbound is a 2D PvP platformer where one player races as a ninja while the other possesses enemies to try and steal their body. Dash, slash, and slide to maintain control of the ninja and leave your opponent in the dust in this fast-paced showdown!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093060/cb4840e090e36f6e61ee1bdab3212a362b8c5d55/header.jpg?t=1762542552"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093060/cb4840e090e36f6e61ee1bdab3212a362b8c5d55/header.jpg?t=1796743833"
   },
   {
     "appId": 2743080,
@@ -100456,8 +100438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "New Parkour Role Playing Game. No Time For Caution is a parkour-role-playing game with a tertiary perspective. Manage your character, try various game modes and face monsters to complete the parkours. Parkour and be an unstoppable warrior with your strong character.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2085910/header.jpg?t=1758626482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2085910/header.jpg?t=1758626482",
+    "coop": false
   },
   {
     "appId": 2068220,
@@ -101338,8 +101320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A competitive party game that pits demons against spell-casting hunters! A demon must possess a hunter to attack other hunters, and a hunter must successfully attack a possessed hunter to defeat the demon. But both sides must be careful to not attack members of their own team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086980/header.jpg?t=1667773895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086980/header.jpg?t=1667773895",
+    "coop": true
   },
   {
     "appId": 1393460,
@@ -104218,8 +104200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "这是一款3D俯视角的Roguelike射击游戏。 通过选择不同的天赋，玩家将Build出一个超强幸存者。 从而可以更好地击杀丧尸，并且活下来。 最终，玩家将会背负结束这场瘟疫的使命，为“清零”而战吧！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088250/header.jpg?t=1745913532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088250/header.jpg?t=1745913532",
+    "coop": true
   },
   {
     "appId": 2074980,
@@ -104650,8 +104632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;I can't sleep.&quot; A cute and possibly just a little bit scary puzzle platformer game. Move stickers to the right positions in order to get rid of the monsters and complete the sticker book.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088270/header.jpg?t=1724524353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088270/header.jpg?t=1724524353",
+    "coop": false
   },
   {
     "appId": 1997780,
@@ -104812,8 +104794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Howler Hidden regains consciousness in the forest and discovers that his world has changed. Can you save the Hiddens from extinction, organize the resistance and get the situation under control ? Become the ruthless shadow of the forests in this turn-based stealth strategy game",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086580/header.jpg?t=1692789574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086580/header.jpg?t=1692789574",
+    "coop": false
   },
   {
     "appId": 2001150,
@@ -105190,8 +105172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Neon Fighter is a tiny arcade game packed with lasers and explosions, in which every few seconds you are forced to switch weapons automatically, making you have to adapt quickly to the new situation and re-evaluate your perspective.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2087390/header.jpg?t=1727827420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2087390/header.jpg?t=1727827420",
+    "coop": false
   },
   {
     "appId": 1991860,
@@ -105424,8 +105406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Royal Idiots is a medieval style third person battle arena. Fight others using weapons you have in your arsenal, or your bare fists. The game has 6 weapons to choose from all with unique abilities which can give you the edge in a fight, or are just fun to mess around with.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086120/header.jpg?t=1667689495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2086120/header.jpg?t=1667689495",
+    "coop": true
   },
   {
     "appId": 1986760,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Uncover secrets, experience history, solve puzzles and understand one another. Immerse yourself and explore a surreal and colorful world in this short, first-person adventure.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2695780/header.jpg?t=1715143138",
+    "coop": false
+  },
+  {
+    "appId": 5172060,
+    "name": "Smooch King Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172060/da52be17c00bf8977404844559cbdef119096349/header.jpg?t=1789572544",
+    "coop": false
+  },
+  {
+    "appId": 5072100,
+    "name": "Tiny Industry Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072100/1517a4f68dbafad19ade32a99f3d5fd127d1c8fd/header.jpg?t=1791906121",
     "coop": false
   }
 ];
