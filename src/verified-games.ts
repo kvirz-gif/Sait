@@ -41101,8 +41101,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as VTuber Grimmi and friends as she attempts to escape an endless cursed forest. Enjoy a blend of Action, RPG progression, and Sandbox elements for a unique take on the Survivor-like genre.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068630/92ab7c7fb33f54406d3e272b732aa4ef11f2ef9d/header.jpg?t=1766408677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068630/92ab7c7fb33f54406d3e272b732aa4ef11f2ef9d/header.jpg?t=1766408677",
+    "coop": false
   },
   {
     "appId": 3913550,
@@ -48746,15 +48746,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108460/5b7925c64ef204c2158b152c63c182f802142ad5/header.jpg?t=1792458205"
   },
   {
-    "appId": 5297690,
-    "name": "House of the Lost: Revived Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "House of the Lost: Revived is a top-down action roguelike about exploring a haunted house. You'll be clearing rooms, crafting weapons and learning from every death. In this demo you can tackle the first two levels and first boss, either solo, or with a friend in local co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297690/13c4b6946942430fdf840f0ec72151c9743d3525/header.jpg?t=1795456274"
-  },
-  {
     "appId": 5360570,
     "name": "TaskPatch Demo",
     "kind": "demo",
@@ -51307,8 +51298,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In deep-sea action-adventure game Pakicetus Redux, take command, choose your mission, and lead the escort submarine Salvation along a seafloor rift. Balance resource collection, upgrades, and the fate of human civilization as you battle an emerging enemy bent on stopping your search for a new home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069380/header.jpg?t=1744403876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069380/header.jpg?t=1744403876",
+    "coop": false
   },
   {
     "appId": 3500790,
@@ -76265,7 +76256,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "PIGEONS. 1st multiplayer game. Fully created by Emperor Pigeon.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721260/a2f8100bec3b167335d6e2d54a316e162cf0f8ae/header.jpg?t=1780423695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721260/83573696479ffa2d5109f4903f19b6b10436377b/header.jpg?t=1797045638"
   },
   {
     "appId": 2865840,
@@ -96100,8 +96091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Ghosts over the Water: Changing the Tides of Japan's Future is an engaging strategy-based, multi-route historical visual novel. It is designed by a team of four undergraduate students associated with University of Texas, Austin's Japan Lab and Epoch Games Initiative.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070280/header.jpg?t=1680291862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070280/header.jpg?t=1680291862",
+    "coop": false
   },
   {
     "appId": 2353760,
@@ -96127,8 +96118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mouse Life - Parenthood is a simulation type game in which you play as a little mouse who has to raise his child. You will have to scavenge for cheese, stop ants from stealing it and stay away or hide from the cats that wish you gone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070060/header.jpg?t=1769098910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070060/header.jpg?t=1769098910",
+    "coop": false
   },
   {
     "appId": 2226000,
@@ -97657,8 +97648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Summon troops and use magic to defeat mage lords and other foes while surviving attacks from their followers. Learn new spells and recruit troops with unique powers. Venture across the land, battling ever stronger enemies until reaching the evil Mage King.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069220/header.jpg?t=1675041531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069220/header.jpg?t=1675041531",
+    "coop": false
   },
   {
     "appId": 2244320,
@@ -100438,8 +100429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Navigate your ship 🛸 and recover Wi-Fi while dodging obstacles and fighting space enemies in the 4 worlds and 8 available bosses. You can also play together with a friend in 2D cooperative multiplayer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069090/header.jpg?t=1672277038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069090/header.jpg?t=1672277038",
+    "coop": true
   },
   {
     "appId": 2211280,
@@ -101086,8 +101077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Mikaira (Archived)&quot; is a 2D, shoot 'em up, side scroller. You can shoot through enemies with guns, bust through them with superpowers, or dodge your way through their attacks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069480/header.jpg?t=1668804902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069480/header.jpg?t=1668804902",
+    "coop": false
   },
   {
     "appId": 2204960,
@@ -104821,8 +104812,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Cooper's Cleanup is a top-down collect-a-thon. You play as C.O.O.P.E.R, a robot vacuum who is moving around a home, &quot;cleaning&quot; up the collectibles hidden throughout the level. However, C.O.O.P.E.R is new to his environment, and needs some time to find his way around.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068560/header.jpg?t=1670243074"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068560/header.jpg?t=1670243074",
+    "coop": false
   },
   {
     "appId": 2051020,
@@ -105289,8 +105280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When Leo gets a request from his boss to come in to work at an unusual time, he's confused, but goes in anyway. When he gets there, his boss tells him to come up to his office. But when Leo attempts to go up, he faces some obstacles... Find your way to the fifth floor and figure out what's going on!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070120/header.jpg?t=1731688518"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070120/header.jpg?t=1731688518",
+    "coop": false
   },
   {
     "appId": 1956280,
@@ -105559,8 +105550,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You will take on the role of Danny Bent, a boy who wakes up in a train car. Without memories and without knowing why he is there, he soon realizes that something strange is going on. Can you solve all the puzzles? Of discovering the truth? Will you be able to escape?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070420/header.jpg?t=1684175432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070420/header.jpg?t=1684175432",
+    "coop": false
   },
   {
     "appId": 2023430,
@@ -112230,15 +112221,6 @@ export const verifiedGames: Game[] = [
     "description": "A punishing time-trial racer for dodgy cars and grassroot grit. Race real club-level motorsport disciplines against real or AI opponents on dynamic courses in cars not fit-for-purpose.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319270/3f96775646075fdc0d6b2559617c2820fd0ee729/header.jpg?t=1791288131"
-  },
-  {
-    "appId": 5296860,
-    "name": "Hide & Swipe Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296860/6d1831c8b9fdba5929577d6fa042f798fb972473/header.jpg?t=1791288008"
   },
   {
     "appId": 3876140,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Join the &quot;Reality Patrol&quot; agents in this stealth-action game where you can stop absurd conspiracies of villains trying to change history. Disguise yourself, use gadgets to protect timeline",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944990/header.jpg?t=1715627797",
+    "coop": false
+  },
+  {
+    "appId": 4329500,
+    "name": "Lich Lords Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4329500/405a1aaa4b3f7f18995eb84e3c6799060384bf1a/header.jpg?t=1796260597",
+    "coop": false
+  },
+  {
+    "appId": 5156200,
+    "name": "Shanhai Exorcist: Yin-Yang Chronicles Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156200/6cfe23ea5362914cbe5920ab78f74d61871e6f16/header.jpg?t=1789659530",
     "coop": false
   }
 ];
