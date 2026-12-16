@@ -285,10 +285,10 @@ export const verifiedGames: Game[] = [
     "appId": 2073850,
     "name": "THE FINALS",
     "kind": "free",
-    "genre": "Шутер · Разрушения",
-    "description": "Командные сражения на аренах с разрушаемым окружением.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659"
+    "genre": "Action",
+    "description": "THE FINALS is the ultimate free-to-play FPS Game Show. Compete across fast-paced Modes and stunning Arenas, with unparalleled, unscripted destruction that turns the environment into your greatest Weapon. Steal the Show!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
+    "coop": true
   },
   {
     "appId": 578080,
@@ -330,10 +330,10 @@ export const verifiedGames: Game[] = [
     "appId": 2074920,
     "name": "The First Descendant",
     "kind": "free",
-    "genre": "Кооперативный шутер · RPG",
-    "description": "Сражайтесь с инопланетными противниками в кооперативе.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1794892609"
+    "genre": "Action",
+    "description": "The First Descendant is a third-person looter shooter powered by Unreal Engine 5. Become a Descendant. Fight for the survival of humanity. Descendants have unique abilities to tackle both solo and co-op missions. Up to 4 players use varied mechanics to defeat giant bosses. BE THE FIRST DESCENDANT!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
+    "coop": true
   },
   {
     "appId": 2507950,
@@ -42109,8 +42109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Silent Seeker is a Hide &amp; Seek multiplayer game. Play in the clutches of the hunter to find the props hidden in the map! Or Play as a prop and hide from the hunter!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074550/header.jpg?t=1754769366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074550/header.jpg?t=1754769366",
+    "coop": true
   },
   {
     "appId": 3692480,
@@ -77588,7 +77588,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a dark isometric forest alone or in 1–4 player co-op. Gather and test hundreds of ingredients, brew potions and monster oils, build a home, and uncover why a dwarf village has held exactly thirty-four souls for two centuries.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227450/9f986ef8f8e5d9b6e4d6b0fa5e8077b59ab30673/header.jpg?t=1795316473"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227450/9f986ef8f8e5d9b6e4d6b0fa5e8077b59ab30673/header.jpg?t=1797347749"
   },
   {
     "appId": 5450440,
@@ -77633,7 +77633,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Auto-battler RPG: your archer attacks on its own while you build it up. Forge and merge gear, socket runes, level twelve skills and raise pets, then watch automatic PvP duels against rival archers. Clear chapters, push endless stages and team up with friends and guilds.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367650/8b510bbfd1acc0fb24bb66b294c7e5a840963619/header.jpg?t=1794432756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367650/8b510bbfd1acc0fb24bb66b294c7e5a840963619/header.jpg?t=1796944175"
   },
   {
     "appId": 5010310,
@@ -77659,7 +77659,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Try ten days in a cozy New York pizza shop where every slice costs $1. Roll dough, prepare toppings, bake and cut pizzas, then serve hungry neighbors. Shop for ingredients, upgrade your kitchen, share leftovers, and chip away at your debt.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435170/827c8784c1e0ca1476a76d958aff34ca0a03e0d6/header.jpg?t=1794717940",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435170/827c8784c1e0ca1476a76d958aff34ca0a03e0d6/header.jpg?t=1796719778",
     "coop": false
   },
   {
@@ -77678,7 +77678,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Build your own mining company in the coal region of Grubental! Construct your colliery above ground, descend into procedurally generated depths, and operate over 15 heavy machines. Master mine statics, infrastructure, complex transport networks, and sell your coal on dynamic markets.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866060/f7ab1224a5387c64a8de9b08e19dd5d998b453f6/header.jpg?t=1792405160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866060/f7ab1224a5387c64a8de9b08e19dd5d998b453f6/header.jpg?t=1796721555"
   },
   {
     "appId": 5030830,
@@ -77732,7 +77732,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Henry, a religious young man, witnesses violent shootouts and fragments of his past at night in his dreams. In reality, he’s just an ordinary man, visiting his pastor while struggling with anger and guilt. Fight inside his dreams in this isometric pixel-art shooter to experience his True Confession.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008080/d1532bae5222e682dc5eb95a2c1377554b3ef881/header.jpg?t=1793635800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008080/d1532bae5222e682dc5eb95a2c1377554b3ef881/header.jpg?t=1796809296"
   },
   {
     "appId": 5085200,
@@ -99835,8 +99835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A survival horror game based off of Five Nights at Freddy's featuring many iconic characters from Barney &amp; Friends. Defend, upgrade, and discover secrets throughout the one night you will spend trapped in a prison.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074460/header.jpg?t=1699034550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074460/header.jpg?t=1699034550",
+    "coop": false
   },
   {
     "appId": 2259740,
@@ -101689,8 +101689,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Utomah is a 2D platformer in which the player navigates through a nightmarish world. Grapple, latch, and dash through incredible environments, discovering the darkness of one's inner mind, encountering true horrors along the way. Prepare to push your skills to the limit!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076840/header.jpg?t=1781144269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076840/header.jpg?t=1781144269",
+    "coop": false
   },
   {
     "appId": 2058970,
@@ -101995,8 +101995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "SHAFTED is a QUICK resource management game. Build your mini mining colony. Optimize your mineral outputs. Strategically position your buildings with turn based tactics. Pay off your contracts or else you'll get SHAFTED.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074530/header.jpg?t=1742914321"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074530/header.jpg?t=1742914321",
+    "coop": false
   },
   {
     "appId": 2149400,
@@ -103912,8 +103912,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bloom: Roots of Renewal is a first person shooter inspired by Hexen and Quake. Use your skills of magic and maneuverability to quell the overgrowth and free the forest and lost village of these creatures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074700/header.jpg?t=1664282888"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074700/header.jpg?t=1664282888",
+    "coop": false
   },
   {
     "appId": 1790870,
@@ -104299,8 +104299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast twin-stick shooter where you compete for the top spot in the leaderboards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074980/header.jpg?t=1795515400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074980/header.jpg?t=1795515400",
+    "coop": true
   },
   {
     "appId": 2006770,
@@ -105118,8 +105118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Local multiplayer tanks in space!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074500/header.jpg?t=1684862742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074500/header.jpg?t=1684862742",
+    "coop": true
   },
   {
     "appId": 1174380,
