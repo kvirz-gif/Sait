@@ -3332,8 +3332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ultimate Rewards Await! Enter the Chaos Carnival! Brand-new SP Hero &quot;Child of Chaos&quot; arrives, full-server Faction War erupts, 100 free summons up for grabs, and the limited-edition Dark Lady figure makes its debut. This year's biggest update is here—now is the perfect time to join.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203070/f7f02854bc3b0c39e8392c9d74844330cd1a4f3e/header.jpg?t=1789474301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203070/f7f02854bc3b0c39e8392c9d74844330cd1a4f3e/header.jpg?t=1789474301",
+    "coop": true
   },
   {
     "appId": 4104440,
@@ -43435,15 +43435,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258990/7bbcffe6aa2eca9cb3bbb29738d5c61ddc7a2253/header.jpg?t=1791453657"
-  },
-  {
-    "appId": 5339290,
-    "name": "Street Value Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You owe the Shark, and you have thirty days. Deal across seven gritty New York neighborhoods with one deck: Hustle cards bend the market; Street cards shake the cops. Take turf from rival crews, survive Collection Day, then risk it all for one more week!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339290/98973fcbe1b53f3683ddad2791205de5f2c54862/header.jpg?t=1792538131"
   },
   {
     "appId": 5266060,
@@ -95444,8 +95435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Athenian Rhapsody: Thunder Goober's Personality Dungeon is a FREE dangerously goofy RPG with fast paced, unique combat and zany secrets and adventures. Your goal is to build your own rhapsody, the story of you - the player - an experience which cannot be replicated by others.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2202710/header.jpg?t=1726175142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2202710/header.jpg?t=1726175142",
+    "coop": false
   },
   {
     "appId": 2319240,
@@ -96254,8 +96245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "How long can you survive is a survival game that the more time you spend in the same game, the harder it will be to kill the enemies.Try to reach the top of the leaderboards by getting the longest time possible in infinite mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204870/header.jpg?t=1688646810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204870/header.jpg?t=1688646810",
+    "coop": false
   },
   {
     "appId": 2231890,
@@ -99431,8 +99422,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The blood moon has risen once again, meaning the yōkai (cryptids) have emerged from the murky depths of the sea. As the heir to the family restaurant, use your fishing and cooking skills to serve up some delicious yōkai sushi!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207010/header.jpg?t=1670966412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207010/header.jpg?t=1670966412",
+    "coop": false
   },
   {
     "appId": 2069090,
@@ -99521,8 +99512,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Ragnarök TD is a 2D top-down tower defense game created as a case study of Ninja Kiwi's Bloons TD 6 by the University of Michigan's WolverineSoft Studio. Follow the story of a small village in the North as they fend off the beasts of Ragnarök in this revamped Steam iteration of the original project.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205380/header.jpg?t=1673906782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205380/header.jpg?t=1673906782",
+    "coop": true
   },
   {
     "appId": 2219830,
@@ -99881,8 +99872,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join the robot Nem0-1 to collect photos of the animals inhabiting a post-human planet Earth filled with breathtaking sights and mysterious habitats. Complete your compendium by taking better photos, outsmart dangerous predators and explore the ruins of humanity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2202510/header.jpg?t=1669654540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2202510/header.jpg?t=1669654540",
+    "coop": false
   },
   {
     "appId": 2092040,
@@ -99935,8 +99926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Fallen Stars is the story of a astronaut called Thomas Jackson who travel to I.C.E.S 1 space station to perform several duties along side with his crewmates. They worked together to perform several duties on the space station. During their journey back earth, unexpected things happen to them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207160/header.jpg?t=1669367307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207160/header.jpg?t=1669367307",
+    "coop": false
   },
   {
     "appId": 2056320,
@@ -100016,8 +100007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Levels is a Virtual Reality First Person Shooter aim trainer experience with the goal to get a better score each playthrough. There are four different levels with different types of targets. The faster you complete the level, the more points you get.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203130/header.jpg?t=1669183830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203130/header.jpg?t=1669183830",
+    "coop": false
   },
   {
     "appId": 2174160,
@@ -100079,8 +100070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a skateboarding witch who battles against a tyrannical corporation seeking to destroy Halloween. Gain speed on your skateboard and use your hammer to deliver devastating melee attacks!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205950/header.jpg?t=1670241809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205950/header.jpg?t=1670241809",
+    "coop": false
   },
   {
     "appId": 2069480,
@@ -100097,8 +100088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Null G space station. A competitive and adaptive environment for flexible battle training. The Battle School creates peer to peer opposition in fast-paced combat training sims and solo training against rigorously designed AI drones. Team up or fly solo to win the advantage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204960/header.jpg?t=1675222822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204960/header.jpg?t=1675222822",
+    "coop": true
   },
   {
     "appId": 2197160,
@@ -105642,7 +105633,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In Foxy Dumplings, you’ll run your own food truck and make friends along the way. Cook dumplings from all over the world, take good care of your customers, and discover how a meal can mend more than just hunger in this cozy cooking sim. Rise to the top of Foxtagram, one heartfelt dish at a time.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731190/f626fc6806a0c5de62fa0fa62b57a113a2c299bf/header.jpg?t=1796116692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731190/f626fc6806a0c5de62fa0fa62b57a113a2c299bf/header.jpg?t=1797413846"
   },
   {
     "appId": 3797240,
@@ -105930,7 +105921,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&quot;A princess who lost everything flees with the Knight Commander!&quot; Become a father to protect the ruined kingdom's last princess. Guide a traumatized girl—caring, teaching, and learning when to let go. Your choices shape her destiny in this emotional raising sim RPG.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768290/84bd1c7b4bd142075070a3d70523f4f629a246e1/header.jpg?t=1792598389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768290/5c43bcbfdda11b11ece63c1b97acb5d1ca6513c6/header.jpg?t=1797435501"
   },
   {
     "appId": 4785240,
@@ -128163,15 +128154,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5339640,
-    "name": "时光镜 Demo",
-    "kind": "demo",
-    "genre": "Design & Illustration",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339640/72df64d76cebf71df0da9d117c113edd15bf637a/header.jpg?t=1792152418",
-    "coop": false
-  },
-  {
     "appId": 5219590,
     "name": "Guardian Demon Demo",
     "kind": "demo",
@@ -134857,5 +134839,23 @@ export const verifiedGames: Game[] = [
     "description": "Play a focused, shorter version of IT THINKS! Complete 12 contracts, from your first logic gate to an early taste of parallel GPU design, and carry your progress into the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198250/91ff57e0c2c48315d6a81cfa3711b53f6007aeba/header.jpg?t=1794744256",
     "coop": false
+  },
+  {
+    "appId": 2725240,
+    "name": "FADE^2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "FADE^2 is a 2D action game that brings platformer, runner and music interactive genre all together. A desperate journey of the reanimated one, and the storytelling of music from the bleached world. Run along the music, and play along the course!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725240/header.jpg?t=1743077097",
+    "coop": false
+  },
+  {
+    "appId": 2152630,
+    "name": "Dream Team Basketball",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Dream Team Basketball combines traditional CCG gameplay with innovative mechanics inspired from the game of basketball. Explore over 300 player cards and 400 traits and skills to create your team and engage in a competitive environment.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152630/header.jpg?t=1706822396",
+    "coop": true
   }
 ];
