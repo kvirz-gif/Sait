@@ -19748,15 +19748,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433070/4e55093cfa837c17f7630faa777805228a0d1f75/header.jpg?t=1793051740"
   },
   {
-    "appId": 5305510,
-    "name": "BetweenCats Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Slide cats of all shapes and sizes to leave exactly one empty space in each row and column. Meet 40 adorable cats and put your puzzle-solving skills to the test across 120 challenging levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305510/3e5f63fc7a91e9d332ac23f1aa361a29da9e1799/header.jpg?t=1794070682"
-  },
-  {
     "appId": 5453050,
     "name": "しろを塗る Castle Paint Demo",
     "kind": "demo",
@@ -53912,15 +53903,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303140/0c69dad2e4cd5d000f84bb972f5ae1cd783d5420/header.jpg?t=1790841581"
   },
   {
-    "appId": 5305990,
-    "name": "FTS: Frontline Tank Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A Survivors-like roguelite — with a tank. Play the complete first stage of FTS for free, fight through hundreds of enemies, upgrade the tank between waves, and build overwhelming firepower with powerful skills and battlefield support.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305990/7b061e86a22c7cdbdb4f1ad77f90733435dde299/header.jpg?t=1795896638"
-  },
-  {
     "appId": 5149190,
     "name": "Iron Frame Demo",
     "kind": "demo",
@@ -56599,8 +56581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Farm Wars is a real-time PVP strategy game where you compete to outwit your rivals. Plant crops during the day, defend your fields, and transform into animals at night to sabotage your rivals' fields. Outsmart your rivals, sabotage their plans, and dominate the battlefield with clever tactics!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094930/header.jpg?t=1736943024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094930/header.jpg?t=1736943024",
+    "coop": true
   },
   {
     "appId": 3403860,
@@ -82745,7 +82727,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A grapple-physics 3D platformer. You're a hamster tired of the wheel—so you flee upward, from cage to an antenna that leads to the moon. Swing, accelerate, nail your landings; when you fall, start over. The higher you climb, the heavier it gets. A narrator whispers: giving up is fine, too.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996650/042094be3e6b513524c4b94d3712bc9026524f24/header.jpg?t=1786119720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996650/58c83611477b1ac32003f60737fea88a5ffe6477/header.jpg?t=1797264708"
   },
   {
     "appId": 4964870,
@@ -82844,7 +82826,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "On a sun-warmed tropical shore, quietly craft a mighty sandcastle. Carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. Gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment. This is the demo for Sandcastle.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894830/aaa98cf31bc0708c6b767b5be4f668cc9814c93a/header.jpg?t=1786031986"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894830/aaa98cf31bc0708c6b767b5be4f668cc9814c93a/header.jpg?t=1797341669"
   },
   {
     "appId": 5002670,
@@ -84364,8 +84346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Black Gunner Wukong: Prologue is a TPS+ROGUE game where players will take on the role of Sun Wukong, using three heads, six arms, and six big guns to rampage through the US military base and rescue their master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095890/header.jpg?t=1737744125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095890/header.jpg?t=1737744125",
+    "coop": false
   },
   {
     "appId": 1114940,
@@ -87271,8 +87253,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A strategy board game set in the Romance of the Three Kingdoms. Combine various soldiers with generals and command your troops to aim for victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096380/header.jpg?t=1753346995"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096380/header.jpg?t=1753346995",
+    "coop": true
   },
   {
     "appId": 2570380,
@@ -87442,8 +87424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In this sci-fi RPG/visual novel, you are an extraterrestrial movie director at a low-budget movie studio. Struggle against capitalism, corruption, and your eccentric coworkers to get the movie done on time and under budget.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096220/header.jpg?t=1695165667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096220/header.jpg?t=1695165667",
+    "coop": false
   },
   {
     "appId": 2542530,
@@ -88486,8 +88468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nowhere: Mysterious Artifacts is a Multiplayer Survival Horror game for up to 4 players. Set in the Middle of the Unknown, you can craft, build, explore and discover secrets in the exciting first chapter from EFNSOFT.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094600/header.jpg?t=1718709987"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094600/header.jpg?t=1718709987",
+    "coop": true
   },
   {
     "appId": 2021230,
@@ -96775,8 +96757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Join our community on a fantastic journey across a vast, unique world. Discover new technologies, build infrastructure and brave new frontiers. All that with no fees or in-game purchases. Please note: This is a slow-paced game limited by Action Points that regenerate very slowly in real time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094350/header.jpg?t=1677602988"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094350/header.jpg?t=1677602988",
+    "coop": false
   },
   {
     "appId": 1928680,
@@ -100654,8 +100636,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cyberpunk social deduction game for 4 - 8 players in which players voices are made unidentifiable. Perfectly copy your friends speech patterns, mannerisms and opinions to win in this intense experimental party game. Find out how well you really know your friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096680/header.jpg?t=1671052032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096680/header.jpg?t=1671052032",
+    "coop": true
   },
   {
     "appId": 2199760,
@@ -101923,8 +101905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Balance chance and strategy to escape a procedurally generated maze of unique opponents in this first-person adventure/escape room blend. Follow your pendulum and try not to lose money; you're going to need it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095870/header.jpg?t=1781953877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095870/header.jpg?t=1781953877",
+    "coop": false
   },
   {
     "appId": 5284190,
@@ -104236,8 +104218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "LASER LAB is a 3D puzzle game with the theme of exploration and interaction. The player is trapped in a locked laboratory surrounded by laser beams, and those who reroute the beams' path can escape from the chamber. It contains multiple puzzle levels, casual and challenging. Never miss it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095250/header.jpg?t=1662660082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2095250/header.jpg?t=1662660082",
+    "coop": false
   },
   {
     "appId": 2071360,
@@ -105307,8 +105289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Table Ball by Lockyz Media is the ultimate virtual arcade game! Compete against friends or the computer in exciting matches of top-down Ping Pong. This game is perfect for players of all skill levels. Start playing today and see if you have what it takes to come out on top!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094090/header.jpg?t=1770425867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094090/header.jpg?t=1770425867",
+    "coop": true
   },
   {
     "appId": 1988830,
@@ -117027,15 +117009,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317340/8ad61acbe1cc6183e4601d75a780983816909f8f/header.jpg?t=1790741575"
-  },
-  {
-    "appId": 5305860,
-    "name": "Gateholt Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Gateholt is a co-op horror game for 1-4 players. Enter a cursed place and erase the marks an evil spirit has left behind. Every mark you erase brings it closer. You cannot fight it — run, or hide. The way back is still open.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305860/a95a0f9eef301e0b2c203bdea415d6ca53450039/header.jpg?t=1793530004"
   },
   {
     "appId": 4801300,
@@ -133571,15 +133544,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5305150,
-    "name": "Master of Arms Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305150/f9b019bebf1f67640f157d14da3b4d24a281d7d2/header.jpg?t=1790572383",
-    "coop": false
-  },
-  {
     "appId": 3137300,
     "name": "BathDad",
     "kind": "free",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A fast-paced farming idle game where each year lasts under a minute. Plant crops, automate production with workers, and advance through Ages to build a thriving, high-yield farm.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681730/1f38aa835b348555a831ae8f8fe4fcc66c044106/header.jpg?t=1789507564",
+    "coop": false
+  },
+  {
+    "appId": 2633210,
+    "name": "Catch Them Sweetie",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to the card fishing simulator! Time to clear the pond of monsters. Pick a target, build the Deck, and try your Luck! Oh, and don't touch the duck, okay?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633210/header.jpg?t=1728301804",
+    "coop": false
+  },
+  {
+    "appId": 2548940,
+    "name": "Divaラヴァーズ",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "中世ファンタジーの世界を舞台とした女性向け恋愛アドベンチャーゲームです。 Live2Dでキャラが動きます。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548940/header.jpg?t=1747092163",
+    "coop": false
+  },
+  {
+    "appId": 2918810,
+    "name": "Mereonozis 2D: The Kingdom of Gremlins",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A puzzle-bazed metroidvania. Help the robot to repair the station. But there are gremlins who will try to break everything you've just fixed!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918810/header.jpg?t=1713549323",
+    "coop": false
+  },
+  {
+    "appId": 2901290,
+    "name": "星影の館殺人事件",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "1935年の洋館を舞台に織り成す、レトロな雰囲気の怪異ホラーミステリーアドベンチャー",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2901290/header.jpg?t=1714141562",
     "coop": false
   }
 ];
