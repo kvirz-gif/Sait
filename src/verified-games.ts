@@ -39980,15 +39980,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348700/73f6e779e129ab3109a51e8391648e3207f9343b/header.jpg?t=1792607709"
   },
   {
-    "appId": 5327230,
-    "name": "Waywardens Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Lead three heroes with one shared deck in a dark fantasy tactical roguelite. Play each card as an action or a chess-inspired move. Read enemy attacks, break their formation and turn a desperate hand into a winning plan. Build your company. Brave the road.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327230/39e6efa0f2a5fdaaa0889ce6db60026c014465cf/header.jpg?t=1797272562"
-  },
-  {
     "appId": 5311280,
     "name": "Skuffle Demo",
     "kind": "demo",
@@ -43434,15 +43425,6 @@ export const verifiedGames: Game[] = [
     "description": "A 2D Metroidvania where you control two characters at once. A blind swordsman fights in melee, while a spirit archer provides ranged support. Master parry rhythms and exploit weaknesses using the bestiary. Uncover the secrets of a world built on Asian aesthetics through a stranger's eyes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798200/a38ebbffb6c84e9e16a5dbdb44f8bfcb427ba621/header.jpg?t=1792651416"
-  },
-  {
-    "appId": 5326440,
-    "name": "STELLAR WING Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The STELLAR WING demo. Knock out the enemy carrier's turrets, bring down its shield generators, then break open the core. Play from flight training through the first three campaign missions, a 4v4 carrier assault and a hunt for the Sentinel, a giant mechanical creature.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326440/3594176cef2cb42082a6a2af66e53ff641c1d9fd/header.jpg?t=1795787008"
   },
   {
     "appId": 5344470,
@@ -48683,15 +48665,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513190/c15ff5869701effdb598cd320f9888fad20e6d6f/header.jpg?t=1792265995"
   },
   {
-    "appId": 5326630,
-    "name": "Brain Boost Fit Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Just fit the blocks — yet you won't be able to stop. &quot;Brain Boost Fit&quot; is a genuine block-packing puzzle with 1,500 stages. Drag the pieces and fill the board perfectly to clear. No time limits, no fail states.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326630/099fd8b30b2cbc8cf6dc685e6eebf3f309a642e6/header.jpg?t=1791278222"
-  },
-  {
     "appId": 5325380,
     "name": "Blind Route Demo",
     "kind": "demo",
@@ -53460,15 +53433,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274260/8d8dd923ce96e70991eb973eae56d16366c9eeb1/header.jpg?t=1790845693"
-  },
-  {
-    "appId": 5326570,
-    "name": "Click to Obsolete Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A satirical incremental clicker game. Play as a corporate tech CEO automating all human labor. Build server infrastructure, allocate compute to AI, manufacture robot armies, and lobby politicians to reduce global employment from 8 billion to zero.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326570/fcbe1cd26990f8d1017dc225a46e191e04867d38/header.jpg?t=1794310826"
   },
   {
     "appId": 5303140,
@@ -84850,8 +84814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready for an epic adventure in a magical world filled with wonder and danger. You play as a Teddy Bear who has been summoned to this realm to save it from an impending doom. To do so, you must travel through a series of portals that lead to different parts of this mystical world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166530/header.jpg?t=1730752944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166530/header.jpg?t=1730752944",
+    "coop": false
   },
   {
     "appId": 2554670,
@@ -96344,7 +96308,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Overwrite each other. A story-driven exploration adventure shaped by tragedy. ― I woke up in a research facility. And... someone was already inside me. (I initiated the experiment at this research facility.) (My first—and final—experiment for my sake. I staked everything on it.)",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309800/c5c983807429427c8f15421dec81192a19f6d65f/header.jpg?t=1776191873"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309800/c5c983807429427c8f15421dec81192a19f6d65f/header.jpg?t=1797104916"
   },
   {
     "appId": 2167760,
@@ -97018,8 +96982,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An immersive MMORPG-simulation chatroom based romance visual novel. You are the leader of a raiding guild in the world's hottest MMORPG, Emberfate. Will you lead your guild to success in the newest raid — and perhaps find love along the way among your guildmates?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2164490/header.jpg?t=1794830193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2164490/header.jpg?t=1794830193",
+    "coop": false
   },
   {
     "appId": 2105250,
@@ -99898,8 +99862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The first of seven chapters, which will tell an amazing story about the adventures of a girl and her friends. Colorful landscapes and warm sunny atmosphere. Also, they will find the real door! And take part in the contest! Can you imagine?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163450/header.jpg?t=1740200564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163450/header.jpg?t=1740200564",
+    "coop": false
   },
   {
     "appId": 2196210,
@@ -100627,8 +100591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The King of Rahil is looking for a Summoner to protect the kingdom against Tefo's enormous conspiracy. Explore a vast world with your Monsters by your side in this new Action RPG set in the Summoners War Universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167580/20e402512abeb893ec9bc2a898a006c065fb58ec/header.jpg?t=1777515248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167580/20e402512abeb893ec9bc2a898a006c065fb58ec/header.jpg?t=1777515248",
+    "coop": true
   },
   {
     "appId": 1954100,
@@ -100888,8 +100852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "AevumCore is an action role-playing game that embarks a grand journey with Marcus and his companions. Join them as they fight through a series of challenges and uncover the truth of the world of Eirensia and its existence! They are set in a mission to restore and save the world from its demise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163710/header.jpg?t=1788190603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163710/header.jpg?t=1788190603",
+    "coop": false
   },
   {
     "appId": 1475330,
@@ -101032,8 +100996,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The opening act of Ankora: Lost Days. Discover the beginning of this adventure and explore freely around this mysterious world full of promise and danger. Craft different tools, build structures and terraform yourself a new home in the opening act of this cute-as-heck survival game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165370/header.jpg?t=1726136557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165370/header.jpg?t=1726136557",
+    "coop": false
   },
   {
     "appId": 2089520,
@@ -101077,8 +101041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Shadow People is a retro point and click horror adventure game with a minimalistic aesthetic. As a student cramming for finals, you drive all the way to school, sit through class, and try to slog your way back home. But fatigue sets in, and dark creatures dance in the edge of your eyesight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166610/header.jpg?t=1709425162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166610/header.jpg?t=1709425162",
+    "coop": false
   },
   {
     "appId": 1840480,
@@ -101176,8 +101140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Steal a little and they'll put you in jail, steal a lot and they'll make you #1. Thief City is a low poly, indie, cross-platform multiplayer, casual &amp; action game. Select your community, battle it out, and climb to the top of the leaderboard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166720/header.jpg?t=1665845920"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166720/header.jpg?t=1665845920",
+    "coop": true
   },
   {
     "appId": 2164280,
@@ -101185,8 +101149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Choose from one of four Sorcerers and engage in third-person magical duels as you tame volatile lightning, contort space and time, meld spells with alchemy, or employ a flock of spectral phoenixes across eight unique locations in this local, split-screen fighter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2164280/header.jpg?t=1670245534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2164280/header.jpg?t=1670245534",
+    "coop": true
   },
   {
     "appId": 2163000,
@@ -101311,8 +101275,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "World Zero is a simple easy to pick up turn based rpg. You play as Shouta Kitano, a boy who fell from an alternate universe thanks to his missing father's watch. Now he is tasked to deliver the core and save the world from the Black Mist to return home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166170/2c554bdb2fa2af382895ede092481975d0a32647/header.jpg?t=1789471941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166170/2c554bdb2fa2af382895ede092481975d0a32647/header.jpg?t=1789471941",
+    "coop": false
   },
   {
     "appId": 2147730,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Feel the rhythm of the music in the story, and witness their stories in the game!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687160/header.jpg?t=1793927167",
+    "coop": false
+  },
+  {
+    "appId": 4952510,
+    "name": "Super Kickmen Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952510/40c725ce14eacecc78709d94d9c94c0515f251f3/header.jpg?t=1788916198",
+    "coop": false
+  },
+  {
+    "appId": 5189360,
+    "name": "水迎え星 Where Stella Meets Water Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A boy who trusts only what can be proven notices his childhood friend vanishing from photos and memories, one by one, in a small lakeside town. Where Stella Meets Water is a single-path youth romance visual novel with anime-style CG, no voice acting, and a 6-10 hours story that turns bittersweet.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189360/7371ba04fd9885e1c4187e0c1a1b5194ba633d93/header.jpg?t=1789341500",
+    "coop": false
+  },
+  {
+    "appId": 5217860,
+    "name": "Holon Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217860/bd65197988d50ead81eb438298b6d175d6c0c928/header.jpg?t=1788908759",
+    "coop": false
+  },
+  {
+    "appId": 5119110,
+    "name": "Super Piotr Deluxe Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dive into the complete gameplay loop of Super Piotr Deluxe: Explore the first level theme, master procedural runs, and unleash six different weapons against enemy hordes precision platforming meets neon bullet-heaven chaos!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119110/b05cc6a250f9d310d8b224a335d5d0ee3a01f3cf/header.jpg?t=1794710223",
     "coop": false
   }
 ];
