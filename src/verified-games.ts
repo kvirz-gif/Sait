@@ -5056,8 +5056,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Climb, struggle, and cooperate your way to the summit—solo or chained to your friends. Collect items that attach to your chain and make the climb even harder. Face dangerous obstacles, solve challenging puzzles, and try not to drag your friends down. Can you and your friends reach the top?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1795883128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1795883128",
+    "coop": true
   },
   {
     "appId": 5682720,
@@ -20334,7 +20334,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5305040,
-    "name": "Core0 Demo",
+    "name": "One Core Still Answers Demo",
     "kind": "demo",
     "genre": "Casual",
     "description": "Core0 blends incremental defense with auto-battling combat. Deploy units, combine automatic weapons, and turn each run into permanent upgrades. Experiment with builds and withstand increasingly fierce attacks.",
@@ -53021,15 +53021,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330740/dbedb3199768639f70cb647cfd40fde50d6858ce/header.jpg?t=1790956875"
   },
   {
-    "appId": 5304710,
-    "name": "STACKPUNK Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "STACKPUNK is a steampunk falling-block roguelite. Stack bricks, clear lines, and choose powerful reward cards to shape your run. Then face bosses who keep changing the rules of the job. Familiar pieces. Unreasonable management.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304710/09e7e5e972a9ae373dde1bdfe03bd1a23eacdd63/header.jpg?t=1790955700"
-  },
-  {
     "appId": 5257390,
     "name": "Colorsong Demo",
     "kind": "demo",
@@ -57240,15 +57231,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310580/b179970fc5abea1b7f4e66fe4061e03f88fd35d3/header.jpg?t=1793024329"
-  },
-  {
-    "appId": 5304880,
-    "name": "Ascend Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1790724256"
   },
   {
     "appId": 4782760,
@@ -80773,8 +80755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soulbound is a 2D PvP platformer where one player races as a ninja while the other possesses enemies to try and steal their body. Dash, slash, and slide to maintain control of the ninja and leave your opponent in the dust in this fast-paced showdown!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093060/cb4840e090e36f6e61ee1bdab3212a362b8c5d55/header.jpg?t=1796743833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093060/cb4840e090e36f6e61ee1bdab3212a362b8c5d55/header.jpg?t=1796743833",
+    "coop": true
   },
   {
     "appId": 2743080,
@@ -81800,7 +81782,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An action roguelite that blends personalized hero customization with high-speed hack-and-slash. Create your own unique hero and fight your way through endless hordes of monsters! Every run brings new upgrades, new gear, new possibilities — what kind of combat experience will you create?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/4810d262492ad073fb2bc9cd77a84154bdb96b96/header.jpg?t=1794127104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/4810d262492ad073fb2bc9cd77a84154bdb96b96/header.jpg?t=1797154984"
   },
   {
     "appId": 5059070,
@@ -81926,7 +81908,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this skill-based platformer you have to climb your way up into the sky by balancing, jumping and swinging yourself from platform to platform until you reach your goal! Time your jumps, manage your strength, grab onto ledges, and use the platforms' unique mechanics to reach the top.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4040620/aa3ba303cc69ac27081e0bcaa684e30151ca883d/header.jpg?t=1791890869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4040620/aa3ba303cc69ac27081e0bcaa684e30151ca883d/header.jpg?t=1797008657"
   },
   {
     "appId": 4435940,
@@ -82088,7 +82070,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "TowOrbs is an incremental tower defense game where where you face down hordes of wolves. Master unique tower paths, unlock powerful permanent upgrades and slice through your foes with spinning orbs of destruction!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049650/3f4e05c0de859dc4cfa550ae7583c0f947220874/header.jpg?t=1794779117"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049650/3f4e05c0de859dc4cfa550ae7583c0f947220874/header.jpg?t=1796971922"
   },
   {
     "appId": 4860280,
@@ -82142,7 +82124,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Run a night-shift bakery inside a quarantine zone. Every customer looks human at first. Check their symptoms, fill the report, and make the call — bread, medicine, or the knife. Keep your supplies stocked and beware what waits outside the glass.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693200/2eda2f92f3d514ec7cbbb9e6cccdf61d97141689/header.jpg?t=1786528359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693200/2eda2f92f3d514ec7cbbb9e6cccdf61d97141689/header.jpg?t=1796727349"
   },
   {
     "appId": 5032080,
@@ -100762,8 +100744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Click, build, ascend, collect. Mine Bitcoin, Ethereum and Litecoin in a free idle game with offline earnings, a 43-upgrade ascension tree, timed Contracts and optional block puzzles—no ads or energy timers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092040/8b26f2bedad0f71a8fe5ebf1f4a53e0c191a8ec7/header_alt_assets_0.jpg?t=1796073938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092040/16b00ea74288560d7c0b86a96cf7037947a5d61b/header.jpg?t=1796073938",
+    "coop": false
   },
   {
     "appId": 2154840,
@@ -103975,8 +103957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Klaystar is a 2D precision platformer, where the player controls Klay, a talented boy with the ability to turn into a bouncy ball, along with his friend Malo. Experience the mysteriously wonderful world of the Pillar, as you follow two boys seeking to join the honorable Vanguard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091880/header.jpg?t=1688755865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091880/header.jpg?t=1688755865",
+    "coop": false
   },
   {
     "appId": 1705410,
@@ -104434,8 +104416,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TRAFFIC is an Atmospheric First-Person Psychological Horror game about a troubled child in a home where he must deal with both internal and external stresses. You will communicate with your parents, do your chores, and stay out of the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091510/header.jpg?t=1792069244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091510/header.jpg?t=1792069244",
+    "coop": false
   },
   {
     "appId": 2103160,
@@ -104506,8 +104488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nekomancy is a Magic roguelite looter shooter! Craft spells and vanquish evil creatures! Grab their loot and craft better spells! Make progress in the skill tree! Only the best synergies pass the test!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093760/header.jpg?t=1700823871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093760/header.jpg?t=1700823871",
+    "coop": false
   },
   {
     "appId": 1091740,
@@ -104722,8 +104704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Two idiots are hungry for cookies after playing some games! and for some screw-up reason, you have to go through a whole puzzle to get that. Will these 2 idiots get to eat their cookies and enjoy their afternoon?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092750/header.jpg?t=1686325897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092750/header.jpg?t=1686325897",
+    "coop": false
   },
   {
     "appId": 2057170,
@@ -104821,8 +104803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project: Swap is just a simple, casual, non-competetive 1st person shooter that you can play with your friends. Find sessions or host them for your friends to join via steam. When you kill a person you teleport. Thats the basic idea of the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091980/header.jpg?t=1660818099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091980/header.jpg?t=1660818099",
+    "coop": true
   },
   {
     "appId": 1784180,
@@ -104965,8 +104947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into a deep Open World that rewards exploration. Solve clever puzzles with lateral thinking, and engage in unique, story-driven boss battles. Then take a break. Furnish your home, fish a little, and chill with your eccentric neighbors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092130/header.jpg?t=1763091517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092130/header.jpg?t=1763091517",
+    "coop": false
   },
   {
     "appId": 2010240,
@@ -105037,8 +105019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Psychological and fun game with lots of game modes for a big group of friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093330/header.jpg?t=1662121098"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093330/header.jpg?t=1662121098",
+    "coop": true
   },
   {
     "appId": 1893350,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pixel Puzzles Musical, listen to your favorite bands as you puzzle.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1005230/header.jpg?t=1714060120",
+    "coop": false
+  },
+  {
+    "appId": 5242560,
+    "name": "Baby Peak Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Baby Peak is a chaotic, physics-based multiplayer platform game where four babies race at the same time, and where reflexes and strategy collide. Your goal is simple: jump, climb, sabotage your rivals, and be the first to reach the golden pacifier. Explore the party modes and different levels.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242560/b0f85e2e5f50374cf1897e8718897027023789a3/header.jpg?t=1789508307",
+    "coop": true
+  },
+  {
+    "appId": 4681730,
+    "name": "Agebound Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A fast-paced farming idle game where each year lasts under a minute. Plant crops, automate production with workers, and advance through Ages to build a thriving, high-yield farm.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681730/1f38aa835b348555a831ae8f8fe4fcc66c044106/header.jpg?t=1789507564",
     "coop": false
   }
 ];
