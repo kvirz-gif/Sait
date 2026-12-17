@@ -29496,15 +29496,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193080/061ec5fb37520b5bc9028d83d0ac3c49e9e44761/header.jpg?t=1793612515"
   },
   {
-    "appId": 5336860,
-    "name": "Crops & Coops Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the whole first season of Crops &amp; Coops for free: build a small island farm alone or in online co-op with up to three friends, grow crops, fish, raise hens and hire helpers. Your demo farm carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336860/4f33026e95015bff3b50f7ed8ffb66a1d998d9b3/header.jpg?t=1792362299"
-  },
-  {
     "appId": 5375280,
     "name": "Together in Pieces: Jigsaw Puzzles Demo",
     "kind": "demo",
@@ -50813,8 +50804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A steampunk roguelike with a unique fighting mechanic. Master the piloting of giant mechanical worms, lay waste to all that stand in your way and reclaim your rightful place on the throne.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198030/header.jpg?t=1744181351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198030/header.jpg?t=1744181351",
+    "coop": true
   },
   {
     "appId": 3578220,
@@ -70145,8 +70136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Constructo is a tool that turns your imagination into reality. A virtual tabletop that packs a set of tools for your favorite tabletop RPG! Say goodbye to those unappealing last-second sketches and instead see maps with your own eyes in an incredible pulsating 3D full of life. FREE for players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199560/header.jpg?t=1728144853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199560/header.jpg?t=1728144853",
+    "coop": true
   },
   {
     "appId": 3066830,
@@ -83951,8 +83942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Close your eyes. Step into a world filled with nothing but darkness and terror, where everything wants to destroy you. Your time has come to fight the shrieking darkness, be brave and don't look back or you won't make it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199750/header.jpg?t=1792613893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199750/header.jpg?t=1792613893",
+    "coop": false
   },
   {
     "appId": 2625030,
@@ -96011,8 +96002,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A sudden outbreak of anomalies all over the world. It is invisible to others, but you can see it. Only you can solve this situation. Go to the suspected source and listen to the request of the client. It's hard to figure out the location of the monsters, so you have to be strong and go.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197840/header.jpg?t=1677555767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197840/header.jpg?t=1677555767",
+    "coop": false
   },
   {
     "appId": 2286110,
@@ -99098,8 +99089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A full on street fighter for a single player and multiplayer 3 on 3 versus CPU or controlled. You play as one of the 16 street disciple apostles to beat the evil master Super Hansoon and be master of the Streets Disciple's.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198170/header.jpg?t=1765626407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198170/header.jpg?t=1765626407",
+    "coop": false
   },
   {
     "appId": 2178010,
@@ -99251,8 +99242,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "White Mourning: Museum In Pale is a fan game of Disco Elysium, based on White Mourning (the DE fanart book). You can wander around as a pixel RPG character. Meet with familiar people, review your familiar past, and collect all kinds of artwork.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197490/header.jpg?t=1770630475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197490/header.jpg?t=1770630475",
+    "coop": false
   },
   {
     "appId": 2237980,
@@ -99836,8 +99827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Life can change in an instant, sometimes in the wrong way. After losing someone close, a mysterious person shows up to help you get your life back together. Overcome the stages of grief in this intriguing puzzle-centric, dialogue experience and see how the story unfolds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199760/header.jpg?t=1789507500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199760/header.jpg?t=1789507500",
+    "coop": false
   },
   {
     "appId": 1932730,
@@ -99872,8 +99863,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "We are the first virtual reality streaming platform that improves the relationship between streamers and their audience. We connect streamers with super fans who want to have a more direct, immersive and exclusive relationship than the current one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197540/header.jpg?t=1669760630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197540/header.jpg?t=1669760630",
+    "coop": false
   },
   {
     "appId": 2154640,
@@ -99998,8 +99989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Utopia is a 2D top-down view barrage shooting RPG game played alone. The protagonist sets out on a journey to face various threats that befall the utopia world. Fight against a variety of incoming enemies and save the utopia world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199250/header.jpg?t=1669292887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199250/header.jpg?t=1669292887",
+    "coop": false
   },
   {
     "appId": 2211660,
@@ -100133,8 +100124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Castle of Secrets — a game with a deep and mysterious storyline, beautiful 3D graphics, unique gameplay and mechanics, will immerse you in a fairy tale of reality and mystery. How will this fairy tale end? It's your call.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197160/header.jpg?t=1744551256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197160/header.jpg?t=1744551256",
+    "coop": false
   },
   {
     "appId": 2183530,
@@ -128973,15 +128964,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5336950,
-    "name": "Grid & Guilt Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A unique 7x7 grid-based turn-based puzzle roguelike! Defeating monsters spawns lava, and collecting items spawns spike traps on the next floor. Climb the tower of 'Guilt' with 4 unique classes where your own choices shape the dangerous terrain ahead!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336950/be6733dd30c1a84ef2f7ab25a64066e336bcdd4a/header.jpg?t=1791840131",
-    "coop": false
-  },
-  {
     "appId": 4741090,
     "name": "Hero's Guild Demo",
     "kind": "demo",
@@ -129654,15 +129636,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330110/7e1b12abae2466c0ca5b97e3f1ab70ec9a3932f8/header.jpg?t=1792954209",
-    "coop": false
-  },
-  {
-    "appId": 5337820,
-    "name": "Tiny Airline Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337820/873ffb73741458b62b42f33dbc21ee17cd2090c6/header.jpg?t=1791498620",
     "coop": false
   },
   {
@@ -134856,6 +134829,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A narrative psychological horror adventure set during Christmas. Explore a nightmare, follow the clues, and find a way to escape.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189760/1b06d9fad125cf766fafcecdfee98815b2f28c44/header.jpg?t=1793672451",
+    "coop": false
+  },
+  {
+    "appId": 2736910,
+    "name": "Beer Run",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Beer Run is an Indie game created to steal beers from supermarkets.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736910/header.jpg?t=1704298900",
+    "coop": false
+  },
+  {
+    "appId": 2669080,
+    "name": "Mannerheim's Saloon Car",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore Mannerheim’s historical train carriage from World War II using this educational VR application.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669080/header.jpg?t=1704266050",
+    "coop": false
+  },
+  {
+    "appId": 2710260,
+    "name": "TVS Sample Box",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "An evolving app with random surprising updates.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710260/e88d833c8f6c3b3bcc3747ec4c496fa20a793005/header.jpg?t=1789754919",
     "coop": false
   }
 ];
