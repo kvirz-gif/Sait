@@ -34949,15 +34949,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387030/1ca7d611dd54cb2c47266d78b3136ebf56b733b6/header.jpg?t=1792015108"
   },
   {
-    "appId": 5311210,
-    "name": "Joint Liability Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311210/f7c29461f6662cb31b6f0666ec20bb003bfe6a69/header.jpg?t=1793592164"
-  },
-  {
     "appId": 4806840,
     "name": "Little Frontier Demo",
     "kind": "demo",
@@ -43090,8 +43081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Recruit Swordsmen, Archers, and Templars, then watch your pixel squad auto-battle across the screen. Crush the enemy base before its ever-tougher waves crush you in an endlessly escalating tug-of-war!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113500/3f170da03fd86798206bc1701ab5a9f703655648/header.jpg?t=1752380596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113500/3f170da03fd86798206bc1701ab5a9f703655648/header.jpg?t=1752380596",
+    "coop": false
   },
   {
     "appId": 3631250,
@@ -49059,15 +49050,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339920/dfb820938ef1f62771491fcb10b5a846bab2217d/header.jpg?t=1791248337"
-  },
-  {
-    "appId": 5311110,
-    "name": "MovingLog Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Three of you carry one log to the flag.Sounds simple. Steer the LogThe log runs on plain, honest physics. One person walks left, the log tilts left. When three people have three different ideas, the log faithfully reflects all three and goes absolutely nowhere. Start shouting. That's the control scheme.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311110/c58bda17e4bca82ad9238470ba845986cf1781a3/header.jpg?t=1791247003"
   },
   {
     "appId": 5193440,
@@ -57314,15 +57296,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270560/3bf2c63b8a88ea8fdf1ef8da46d412a604d75431/header.jpg?t=1794935459"
   },
   {
-    "appId": 5310800,
-    "name": "Match & Ruin Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Plan the flow of cards across three mercenaries' hands in a roguelike card battler. Match ranks or suits to set up the next attack, defense, or skill. Reshape the shared deck and combine relics to fight through fallen kingdoms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310800/b09fd4ea9676008ac0a5a6e9d3d7ed640d535abd/header.jpg?t=1790664788"
-  },
-  {
     "appId": 5292430,
     "name": "Uyar Party Demo",
     "kind": "demo",
@@ -65014,8 +64987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free online multiplayer RPG that tells the tale of a realm whose history was lost to time! Battle through hoards of monsters, join up with other players you meet along the journey, and compete in enjoyable mini-games to rank in the leaderboards!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116380/header.jpg?t=1749153645"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116380/header.jpg?t=1749153645",
+    "coop": true
   },
   {
     "appId": 2361390,
@@ -84697,8 +84670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shape your own student wizard in this cozy character editor of Spells &amp; Secret. Dive into a treasure trove of customization choices and get your character ready for the wizard Academy of Greifenstein.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114580/header.jpg?t=1739979915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114580/header.jpg?t=1739979915",
+    "coop": false
   },
   {
     "appId": 2448540,
@@ -86822,7 +86795,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "The Rift has swallowed the kingdom. Grow one archer’s carriage into a 16-carriage war-train that auto-battles endless hordes. Place troops beside supports for synergy, upgrade a deep skill tree, chase each boss through town and free the kingdom village by village.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972060/f61ec550fb91909018cc397c26e422bd542bc4a2/header.jpg?t=1794988980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972060/d7c28188d8167d4a0819d3477c8d9f81f5ce3cc0/header.jpg?t=1797299293"
   },
   {
     "appId": 3063850,
@@ -97027,8 +97000,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "LoD is an action rhythm shooter set in a dream, where music and thoughts merge into a single harmony. The environment and missions are shaped by the favorite track you choose. With every stage you complete, the game changes its rules…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116280/c9451f3430a1036c132b8a225780ebe833a90c4b/header.jpg?t=1791526184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116280/c9451f3430a1036c132b8a225780ebe833a90c4b/header.jpg?t=1791526184",
+    "coop": false
   },
   {
     "appId": 2302640,
@@ -100393,8 +100366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ascend Reborn is an old-school, 3rd person action RPG. Wage war as a brutal Caos warrior on your journey to Ascension. The reign of the Titans has come to an end. The New Gods have risen to claim ultimate power and need a champion. Will you rise to the challenge?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113570/header.jpg?t=1715983053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113570/header.jpg?t=1715983053",
+    "coop": true
   },
   {
     "appId": 2218950,
@@ -103318,8 +103291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play with up to 4 players as a group of conspiracy addict farmers as you defend farmlands built on haunted land from the cursed vegetables that rise during the harvest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113630/header.jpg?t=1666983589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113630/header.jpg?t=1666983589",
+    "coop": true
   },
   {
     "appId": 2147080,
@@ -103552,8 +103525,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive as long as possible in Fried Panic! Buy weapons, abilities, and even donut producing machines. Fight through waves of eggs, lemons, chicken drumsticks, and much more, all in a top down pixel art style.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116520/header.jpg?t=1794551812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2116520/header.jpg?t=1794551812",
+    "coop": false
   },
   {
     "appId": 2150560,
@@ -103678,8 +103651,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help make the world a better place while carrying the weight of your studies and 3 jobs on your shoulders! Experience the reality of thousands of young immigrants in the United States, seeking to improve themselves and help the growth of this great nation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114820/header.jpg?t=1727884266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114820/header.jpg?t=1727884266",
+    "coop": false
   },
   {
     "appId": 2120750,
@@ -104254,8 +104227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Haven't had enough of Mr.Addon in Sulpicius Gallus M? Well now, in this fantastic second part, you will be able to create your own levels! Create your own adventure in Mr.Addon Game Maker!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114980/header.jpg?t=1692450037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114980/header.jpg?t=1692450037",
+    "coop": false
   },
   {
     "appId": 2123000,
@@ -104407,8 +104380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Shan Hai Chang Ge is a war strategy tower defense game based on the battle of the deer. The Chiyou army is about to attack your city, you need to continuously improve the army lineup, use the recruitment order reasonably, and help the Yellow Emperor defeat Chiyou.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113990/header.jpg?t=1663328941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113990/header.jpg?t=1663328941",
+    "coop": false
   },
   {
     "appId": 1964220,
@@ -128891,15 +128864,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5311130,
-    "name": "Barn Rush Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311130/8d8927b66d06f7ee4d645349d76e0873aaeb1d2f/header.jpg?t=1792867562",
-    "coop": false
-  },
-  {
     "appId": 5387600,
     "name": "DATUM: Rescue One Demo",
     "kind": "demo",
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Sollervir, a loop-defense game of random summons and on-field unit fusion. Play chapters 1-3: grow nine basic units, master physical, magic, and pierce matchups, and battle through wild events. The full game adds 20 chapters, Endless Mode, and 171 achievements.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105600/ede940610bd7bdb808cfba54a18faddba396475b/header.jpg?t=1789348887",
+    "coop": false
+  },
+  {
+    "appId": 2520570,
+    "name": "Gumbowl's Adventure",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You play as the main character Gumbowl and have to get your missing gumballs.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520570/header.jpg?t=1716845627",
+    "coop": false
+  },
+  {
+    "appId": 2870510,
+    "name": "No Bugs On My Windshield",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Don't let them touch your windshield!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870510/header.jpg?t=1755026571",
+    "coop": false
+  },
+  {
+    "appId": 2841200,
+    "name": "The Bright Star Of Seraph-Katis-",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《The Bright Star Of Seraph-Katis-》is a short text adventure game. This game combines a visual novel and an &quot;adventure mode&quot;.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841200/header.jpg?t=1711752703",
+    "coop": false
+  },
+  {
+    "appId": 2865360,
+    "name": "Inline: Out of Time",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Complete your delivery routes as fast as possible to appease your corporate overlord while still finding time to enjoy the sights of the retro-futuristic city and your banging tunes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865360/header.jpg?t=1711741084",
     "coop": false
   }
 ];
