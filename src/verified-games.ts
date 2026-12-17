@@ -10055,15 +10055,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5309850,
-    "name": "Bio Inc. Total Defense Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Bio Inc. Total Defense is an incremental tower defense game set inside your body. Command your immune system against massive hordes of viruses, bacteria, and other pathogens. Upgrade your defenses, place them wisely, and fight for every inch of your body.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309850/eb6e58c451b24b729216e694fcd2e8c12a3b84e8/header.jpg?t=1794506245"
-  },
-  {
     "appId": 5499110,
     "name": "The Orphaned House Teaser Demo",
     "kind": "demo",
@@ -44435,15 +44426,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192670/69bf962ee90b347c75fa24c14770af5c3e015dda/header.jpg?t=1791409275"
   },
   {
-    "appId": 5309640,
-    "name": "Octodefense Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Commandeer the galaxy's defense in OctoDefense, a sci-fi tower defense with 10+ hours of tactical action. Master shifting tentacle paths, level up your turrets, and crush colossal cosmic bosses to an epic synth soundtrack across campaign and survival bonus modes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309640/38f6854905d25584488fd7397c425f382a323ca0/header.jpg?t=1791409152"
-  },
-  {
     "appId": 5371510,
     "name": "TAJRISH 1994 Demo",
     "kind": "demo",
@@ -53928,15 +53910,6 @@ export const verifiedGames: Game[] = [
     "description": "Starfall Samurai blends slash-based action with incremental progression. Drag the mouse to aim your slash, then release as asteroids cluster together. Clear the screen in one strike, collect carrots, hone your sword techniques, and venture ever deeper into space.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972360/e8e9f5d4bc23bfca1d1331cf3fb617153a504365/header.jpg?t=1797325972"
-  },
-  {
-    "appId": 5309450,
-    "name": "Merge Day: Office Girls Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "[Merge Day: Office Girls] is a bishoujo puzzle game where you merge items to blast through a mountain of work. As a rookie in a secret department, get tangled up with 4 unique heroines. Merge items to finish your tasks, and merge your bonds to spark a thrilling office romance!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309450/bf453907127c7235ac433bbc2d705567954eda7d/header.jpg?t=1792583137"
   },
   {
     "appId": 5267290,
@@ -64438,8 +64411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BlockUrbs is a small city builder game where you can place a variety of structures and roads on tiles to create tiny, detailed and beautiful city sections without worrying about any goals or scores.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106290/header.jpg?t=1727110840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106290/header.jpg?t=1727110840",
+    "coop": false
   },
   {
     "appId": 3025910,
@@ -80746,8 +80719,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Dive into the heart of aviation mysteries in &quot;Plane Accident: Prologue.&quot; Explore realistic crash sites, analyze evidence, and solve puzzles. Unveil the truth in this thrilling prelude to the full &quot;Plane Accident&quot; experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104670/header.jpg?t=1728891548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104670/header.jpg?t=1728891548",
+    "coop": false
   },
   {
     "appId": 2367650,
@@ -85373,7 +85346,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The Ultimate Hardcore Engineering Game",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693930/27ad26375db123f68b538c130b2eae0652f09b42/header.jpg?t=1796008814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693930/27ad26375db123f68b538c130b2eae0652f09b42/header.jpg?t=1796928038"
   },
   {
     "appId": 5427310,
@@ -85391,7 +85364,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The original New RTS. One race, many styles, no limit. Play head-to-head, enjoy the co-op Adventure, or seek the leader board, battling to become the King of the Hill in an endless spectator-friendly five player revolving struggle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043860/7e0c1c16fe13909061d6796cd0379ae7b727ba60/header.jpg?t=1795508080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043860/7e0c1c16fe13909061d6796cd0379ae7b727ba60/header.jpg?t=1797408583"
   },
   {
     "appId": 2582880,
@@ -85498,7 +85471,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Run a cozy carpet shop in an Istanbul-style bazaar. Buy rugs, wash away dirt, scrub grime, dry the fibers, and restore faded patterns. Unfold your finds for customers, match their tastes, and turn careful restoration into a thriving little showroom.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435490/39ac1919cfe17517f5eb6becbc761c866c7d69f8/header.jpg?t=1794494672",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435490/39ac1919cfe17517f5eb6becbc761c866c7d69f8/header.jpg?t=1796720879",
     "coop": false
   },
   {
@@ -85516,7 +85489,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Strategy",
     "description": "Build squads of complementary mechs. Conquer the map node by node and occupy resources to upgrade your mechs and unlock new parts and abilities. Above all, guard your supply lines and cut the enemy's! An overextended squad without supply runs out of ammo and power, unless you relieve it in time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523240/930e881d5a9b949d75a63de521d66d45d9c2caeb/header.jpg?t=1796038135",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523240/930e881d5a9b949d75a63de521d66d45d9c2caeb/header.jpg?t=1796814203",
     "coop": false
   },
   {
@@ -85535,7 +85508,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Play the free eight-week Crown Trial in this turn-based fantasy strategy board game. Conquer cities, build armies, and watch real-time 3D battles. Choose from six factions and play solo or take turns on one PC with up to six players.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/be20b2fceb5382e08567cb40c86844b7c53a6a1f/header.jpg?t=1796668538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/d3e18d7039916cf7a2a419aaf48c33f99ac2baa1/header.jpg?t=1797349825"
   },
   {
     "appId": 4965930,
@@ -85544,7 +85517,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "※ feed the shrines [▰▰▰▱▱] ※ BLIGHTFALL is a fast-moving 1–4 player first-person roguelike horde shooter. Hold the zone, dash-reap the wounded, stack loot into broken builds, breach the rift, and kill what answers. Loop the realms. Time feeds the horde. Every loop raises the threat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/69be927bfe8d28027365cb5b6194140cdb855def/header.jpg?t=1795648817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/69be927bfe8d28027365cb5b6194140cdb855def/header.jpg?t=1796797497"
   },
   {
     "appId": 4984000,
@@ -85553,7 +85526,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "XENOFALL Demo — a single-player sci-fi anime action roguelite. Choose between 2 hunters, slash and shoot through 2 alien-infested maps, collect build-defining gear, and take down 2 colossal bosses. Play free, then wishlist the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984000/f31495803ead7ddcc379e3a8120b684b45d1fbbd/header.jpg?t=1792316554"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984000/cd78c35f818f79347ca391aec896d4b2580e09fc/header.jpg?t=1797138377"
   },
   {
     "appId": 4928140,
@@ -85706,7 +85679,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Abandoned on the Outer Rim with four ships, you name an empire and fight back. Play the opening half of Sector 1 in this gridless space tactics roguelite: fight behind asteroid cover, steal enemy hulls, build on captured worlds, and keep your fleet when a run ends.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958020/f32334ac43385801be6dfb18e4e212e877ecaef4/header.jpg?t=1795336902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958020/0c467b3d366dd612f9cebd352ce3451092333d88/header.jpg?t=1797447929"
   },
   {
     "appId": 4523750,
@@ -85778,7 +85751,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In Christopher Ledger, you play as an auditor investigating companies with something to hide. Interrogate executives, collect evidence, and correct misstatements one contradiction at a time.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013210/2e9524a4d09f37e05da508c01de61e8842fd0b1d/header.jpg?t=1796118476"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013210/2e9524a4d09f37e05da508c01de61e8842fd0b1d/header.jpg?t=1797420953"
   },
   {
     "appId": 4960870,
@@ -85913,7 +85886,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Step into the opening chapter of The Taking, a retro-inspired survival horror game inspired by 90s classics. Explore a deserted British town, solve environmental puzzles, and survive encounters with the horrors that stalk the streets.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006980/f19ea48668438d24704c1ea70cb3b1305d407968/header.jpg?t=1795875959"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006980/bf173ec4c634599c69cfabc23109d94ff7b251e7/header.jpg?t=1796846525"
   },
   {
     "appId": 4136920,
@@ -95317,8 +95290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Let the Heist shenanigans begin! Slip on your shades, get your stealth on and get ready to sneak your way past your friends. Use the environment and cheeky dodges to complete daring heists and surprise other players in the online multiplayer competitive game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106110/header.jpg?t=1685184524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106110/header.jpg?t=1685184524",
+    "coop": true
   },
   {
     "appId": 2089590,
@@ -95569,8 +95542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Uncover a vast land filled with secrets, monsters, and ancient myth in BEYOND THE MOUNTAINS, a top-down action RPG about a lost soul who uncovers a mysterious secret. Stranded in a foreign land and armed only with your wits and curiosity, you will collect items, unlock secrets, and fight monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2107170/header.jpg?t=1791592027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2107170/header.jpg?t=1791592027",
+    "coop": false
   },
   {
     "appId": 2349550,
@@ -96262,8 +96235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Lovebirb is a rhythm-based dating game about finding love one date at a time. Swipe right, chat on Bumbird, and impress your dates by playing all the right words to the rhythm of the music. 🎶🐤",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105990/header.jpg?t=1678848973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105990/header.jpg?t=1678848973",
+    "coop": false
   },
   {
     "appId": 1907350,
@@ -97468,8 +97441,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A doll falls into a dark world inside an interactive full length film. You can JUMP from any scene in the film to an interactive 3d version of the scene and back! Experience a film in an entirely new way. Available in DVD++ and VHS++",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105250/header.jpg?t=1674708616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105250/header.jpg?t=1674708616",
+    "coop": false
   },
   {
     "appId": 2184440,
@@ -100114,8 +100087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "时空旅法师是一款西欧魔幻题材的CCG卡牌游戏，游戏是1v1的对战游戏，玩家带5张手牌进战斗，轮流出牌，通过游戏简单又有趣的机制获取胜利。对局时间不长，但有很深的策略。游戏的卡牌是根据环境来更新迭代，并且每一个环境都会引入全新的玩法和机制，因此游戏一直有新的内容可以玩，百玩不腻！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2108110/header.jpg?t=1671100314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2108110/header.jpg?t=1671100314",
+    "coop": true
   },
   {
     "appId": 1936710,
@@ -103966,8 +103939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hello there traveller. Are you going into that maze? I must warn you, it's an awfully dreadful place there. Full of monsters and the like. You won't find many torches in there, you'll be in the darkness. But if you insist, go right on ahead. Farewell traveler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105690/header.jpg?t=1738213289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105690/header.jpg?t=1738213289",
+    "coop": false
   },
   {
     "appId": 2134300,
@@ -104047,8 +104020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Synthalaxy is a top-down tactical shooter where the enemies have a series of weak points rather than traditional health. Manipulate enemies in order to complete complex puzzles. Traverse worlds, take aim, and solve puzzles to save the Synthalaxy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105940/header.jpg?t=1670245640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2105940/header.jpg?t=1670245640",
+    "coop": false
   },
   {
     "appId": 1839540,
@@ -104434,8 +104407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "LAZ3RZ is a fast paced, free to play arena shooter. Master the art of wall running and ricocheting lazerz to obliterate your enemies with style!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2107280/header.jpg?t=1708492316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2107280/header.jpg?t=1708492316",
+    "coop": true
   },
   {
     "appId": 2112730,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4662630/97d24b428d7fe8e5e128ab28e8c2217d14723943/header.jpg?t=1789404958",
+    "coop": false
+  },
+  {
+    "appId": 2860510,
+    "name": "Frayed",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A free survival horror game set in a cornfield. Sneak around on the farm, solve puzzles and uncover the mysteries of the past! Try not to get lost in the corn...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860510/header.jpg?t=1769004571",
+    "coop": false
+  },
+  {
+    "appId": 2883210,
+    "name": "RATKING CHAPTER ZERO",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Become The Salary Man. Unleash ZA BLADE. Save Your Boss. Experience a life OFF ZA CLOCK. a Uniquely Surreal Action Combat, Player Choice Fueled, Point &amp; Click Adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883210/header.jpg?t=1782265433",
+    "coop": false
+  },
+  {
+    "appId": 2889490,
+    "name": "Clue For Your Thoughts",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sift through the evidence to find out who did it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889490/header.jpg?t=1733687477",
     "coop": false
   }
 ];
