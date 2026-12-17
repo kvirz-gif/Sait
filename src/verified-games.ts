@@ -24442,8 +24442,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a digital version of the Danish tabletop game Matador. It's very much like Monopoly, but in Denmark this is the mainstream of this game type. It was originally developed by Curt Drechsler in 1936.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176920/header.jpg?t=1794995885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176920/header.jpg?t=1794995885",
+    "coop": true
   },
   {
     "appId": 5381750,
@@ -49061,15 +49061,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218420/48102f6ab50ecc36306a7196ce1cc09168dab201/header.jpg?t=1793179194"
   },
   {
-    "appId": 5330170,
-    "name": "Shark Tales: Reef Rogues Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Ten waves. Two dangerous regions. One gloriously odd crew. Try this underwater survival roguelite solo or with up to four local players: build a ridiculous arsenal, brave two boss battles and see how far your fins can carry you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330170/6e5fe9c1088248e4ed356fe636369cf13965e18b/header.jpg?t=1791212569"
-  },
-  {
     "appId": 4735510,
     "name": "Croak Tales: Deep Dungeons Demo",
     "kind": "demo",
@@ -53586,15 +53577,6 @@ export const verifiedGames: Game[] = [
     "description": "From movie star to music icon, you run the show in Celebria. Guide your entertainer through landing roles, releasing music, touring the world, climbing global charts, chasing prestigious awards, and running a celebrity brand, all while navigating the pressures of fame.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292160/5d57fc9dd96323b02d0a6a5bdeb702afe31beb06/header.jpg?t=1793189442"
-  },
-  {
-    "appId": 5329720,
-    "name": "Fleets of Valor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fleets of Valor is a single-player WWII naval real-time tactics game. In this free demo, command cruisers and destroyers during the training mission to sink enemy ships. Then defend Pearl Harbor with the 40mm Bofors gun, escort bombers and engage in dogfights.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329720/591e6e0ba6c46fffceceea84b0f9c65231843478/header.jpg?t=1790818569"
   },
   {
     "appId": 5197840,
@@ -68209,8 +68191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tales of Fablecraft is a virtual tabletop RPG. It’s easy for GMs and players to learn, whether you've slain many dragons or are completely new to the genre. Fablecraft features its own system, gorgeous human-made art, pre-built campaigns that eliminate prep, and a growing list of homebrew tools.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176900/header.jpg?t=1749146951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176900/header.jpg?t=1749146951",
+    "coop": true
   },
   {
     "appId": 3069990,
@@ -84409,8 +84391,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as one of the legendary captains in the world of ARGH! Compete against 6 other players in an arena and become the greatest threat to the Seven Seas. Prepare your arsenal by looting nearby islands, sink your opponents, and brave the Oblivion to win and sweep the board!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2175150/header.jpg?t=1700917745"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2175150/header.jpg?t=1700917745",
+    "coop": true
   },
   {
     "appId": 2589540,
@@ -98369,7 +98351,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Plant flowers and deploy tech from orbit in this roguelike deckbuilder! Terraform tiny hex grid islands as advanced space Bees. Contend with fickle weather, strange creatures, mysterious artifacts and meddling bosses as you reclaim Earth for all Bee-Kind!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809440/a0754a86042a6093ce19f8be944064ed1a7396f4/header.jpg?t=1795781253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809440/a0754a86042a6093ce19f8be944064ed1a7396f4/header.jpg?t=1796985406"
   },
   {
     "appId": 4566720,
@@ -98423,7 +98405,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play the first stretch of Moorhaven: Cozy Canal Life for free. Moor up at Willowbank and Berry Grove, make your narrowboat a home, carry the post, fish, forage and meet the neighbours and one very needy cat. Your save carries on in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/68bb2698c6c0c1713c694e2931766279affe8f6e/header.jpg?t=1796655954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/fe39adf0c13ca3d0382aafe574246392f71724e1/header.jpg?t=1797160789"
   },
   {
     "appId": 4646490,
@@ -98459,7 +98441,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Welcome to the place where the smell of coffee meets chaos! Play solo or co-op with up to 4 players. Run your own cafe and work together with your friends to grow your business. Take orders, prepare coffees, serve customers, and increase your earnings.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826950/97fffc1498e2e0ee3c25bcb3eac6afb41369aa28/header.jpg?t=1781522724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826950/17b6259de9ec93513842d7ab25eb524b3eecb674/header.jpg?t=1797334015"
   },
   {
     "appId": 4737750,
@@ -99142,8 +99124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a cyberpunk world where giant corporations take advantage of their power, only those with the ability to enter the human mind can stop corruption at its source. You are a mind assassin called Miles and this mind-bending first-person action-adventure is your story of revenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176310/header.jpg?t=1672577149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176310/header.jpg?t=1672577149",
+    "coop": false
   },
   {
     "appId": 2200270,
@@ -100231,8 +100213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Taking place in a highly magical and steampunk-esque world on the verge of all-out war. This follows four heroes as they join up in the &quot;Unnamed Guild&quot; to complete tasks for the High King which will put all of their skills, loyalties, and abilities to the test.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174160/header.jpg?t=1669179638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174160/header.jpg?t=1669179638",
+    "coop": false
   },
   {
     "appId": 2080950,
@@ -100438,8 +100420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sabotage a cult and their schemes in this Mystery, Horror, FPS. Explore a mansion while massacring the creepy followers and their foul abominations. Find various weapons to slay your enemies with and uncover the cruel secrets of the organization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177030/header.jpg?t=1668365856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177030/header.jpg?t=1668365856",
+    "coop": false
   },
   {
     "appId": 2178180,
@@ -100483,8 +100465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "First-person escape adventure game. Solve riddles of a reclusive alchemist that trapped you in his workshop. Brew potions and overcome challenges as he laughs at your failures and makes light of your successes...But what if things are not what they seem?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176190/header.jpg?t=1748252098"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176190/header.jpg?t=1748252098",
+    "coop": false
   },
   {
     "appId": 2191670,
@@ -100546,8 +100528,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Agelast is a horror game set in Korea, played from the perspective of a student in a difficult situation. Find a way out and interact as you progress through the story. There are no puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174620/header.jpg?t=1668336429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174620/header.jpg?t=1668336429",
+    "coop": false
   },
   {
     "appId": 2167580,
@@ -100645,8 +100627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Cozy Corner is a task manager desktop app that is meant to help you get started with your tasks and bring you into the flow state. It also gives you a cozy place to rest and be productive without any distractions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177320/header.jpg?t=1667724924"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177320/header.jpg?t=1667724924",
+    "coop": false
   },
   {
     "appId": 2099030,
@@ -100780,8 +100762,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A dark fantasy roguelike shoot-em-up with lots of bullet hell featuring cute pixel art, visual novel interludes, and story-driven gameplay. Join Shirley in her journey to learn magic and survive Redwood Academy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174600/header.jpg?t=1667307354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174600/header.jpg?t=1667307354",
+    "coop": false
   },
   {
     "appId": 2187740,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Grow one small village into a large settlement, manage resources, find riches, overpower enemies and get holy upgrades in this incremental idler game!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215140/fcb607d373580911c160b627a413e3aa2c44ff77/header.jpg?t=1793525043",
+    "coop": false
+  },
+  {
+    "appId": 2723140,
+    "name": "Divine Twins",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Dual roles, open world adventure，be both hero and spouse.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2723140/header.jpg?t=1745978582",
+    "coop": false
+  },
+  {
+    "appId": 1916320,
+    "name": "Bionic Rebirth",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Classic arcade first person shooter, survive the depths of a overrun facility controlled by power AI. Can you escape?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916320/header.jpg?t=1706794478",
     "coop": false
   }
 ];
