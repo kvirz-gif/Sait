@@ -25850,15 +25850,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062580/a22bd3de46849153762ba2247cb280ba30d1d75a/header.jpg?t=1792422017"
   },
   {
-    "appId": 5321840,
-    "name": "Whimpact! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321840/ad05f446720567a483fe5976761986baa1eb147c/header.jpg?t=1792422252"
-  },
-  {
     "appId": 5414690,
     "name": "Illegourmet Demo",
     "kind": "demo",
@@ -38610,15 +38601,6 @@ export const verifiedGames: Game[] = [
     "description": "A free-to-play card battler where five rival campus cliques settle every argument with cards. Pick one of 15 Leaders, build a deck from 242 cards and outplay the AI, your friends and ranked rivals in fast, tactical duels. Every card can be earned just by playing.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975050/80517eef5c7075d961790365e5dc16429c5721a2/header.jpg?t=1794764832"
-  },
-  {
-    "appId": 5321460,
-    "name": "CURE - A Hospital Simulator FREE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The town of Mercy is getting a new ER doctor - It's you! Manage your night-time emergency room, solo or with friends. Heal patients, organize the ER and grow your staff before the apocalypse begins. This chaotic no-time-limit demo let's you play through the first 3 levels of medical emergencies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321460/b7873f88a7cd7b0c074a58877f05b53a956533f0/header.jpg?t=1794418385"
   },
   {
     "appId": 5263380,
@@ -68497,8 +68479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Havoc is an arcade tactical first-person shooter with semi-destructible environments. It offers a variety of game modes, including Bomb Defusal, Team Deathmatch, Free for All, and Gun Game, along with extensive options to customize lobby settings to your preferences.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149290/header.jpg?t=1758304707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149290/header.jpg?t=1758304707",
+    "coop": true
   },
   {
     "appId": 3009600,
@@ -87802,8 +87784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Celtique is a high-speed rhythm driving game set on a hostile alien world where music is your only navigation system.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150900/c63c8bad00a57be3c384b98b0449118c9c8fe202/header.jpg?t=1772674676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150900/c63c8bad00a57be3c384b98b0449118c9c8fe202/header.jpg?t=1772674676",
+    "coop": true
   },
   {
     "appId": 2533180,
@@ -93320,7 +93302,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "UnderForged is a chaotic co-op crafting game where you play as a team of fantasy blacksmiths. Mine, smelt, and forge raw iron into legendary equipment. Expand your workshop, upgrade your tools, and most importantly fulfil your contracts. Inspired by PlateUp! and OverCooked with a Rogue-Like Twist!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949460/1ffd95574250bf7f499f3e5a4124f3ee9408884e/header.jpg?t=1796739034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949460/1ffd95574250bf7f499f3e5a4124f3ee9408884e/header.jpg?t=1797357690"
   },
   {
     "appId": 4807880,
@@ -93689,7 +93671,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lay tracks through the fog of the White Alkali Flats in this tower defense roguelite. Your turrets ride the rails, defending the extraction rig from every side. The floating city of Skyspine runs on the Source Fluid you extract there.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/0da84f7fc99fddfdeb0ab6becc4e67878d8ffa59/header_alt_assets_0.jpg?t=1796699966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/0da84f7fc99fddfdeb0ab6becc4e67878d8ffa59/header_alt_assets_0.jpg?t=1797419426"
   },
   {
     "appId": 4605790,
@@ -93797,7 +93779,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Stigmata is a classic survival horror experience where you must fight, explore, and manage your resources to survive. A man finds himself alone in a city where reality is beginning to unfold. Step into the confession booth and face the one who watches. Does judgement await you or something else?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884870/582599c3669eaf5343cb3c20a1878b0401b177bc/header.jpg?t=1782866128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884870/5940428b1b9aa3cd1906a166d2abfb07098470b7/header.jpg?t=1797282920"
   },
   {
     "appId": 4789020,
@@ -99187,8 +99169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Voice of the Wizard is a 100% voice recognition controlled adventure game. Explore an open world of forests, fields, and shorelines. Learn spells, solve mysteries, and defeat enemies. It's up to you to be the Voice of the Wizard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151950/header.jpg?t=1685457181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151950/header.jpg?t=1685457181",
+    "coop": false
   },
   {
     "appId": 1253410,
@@ -101023,8 +101005,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather the Pages, Mend the Book, and harvest the innocent to defy The Reaper. A retro stealth-adventure. Collect Keys to progress and avoid enemies while you explore the town and search for the missing pages that Fredley needs to fix his book and bring his friend back to life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151830/header.jpg?t=1695728094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151830/header.jpg?t=1695728094",
+    "coop": false
   },
   {
     "appId": 2159720,
@@ -101221,8 +101203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Horror Hotel is a top-down, 2D shooter which pits you against increasingly difficult foes. Defeat your demonic enemies with a combination of spells and your Rune Stone. To be victorious you must take the fight to your enemies by traveling to Hell and destroying twelve demon generals in boss battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149530/header.jpg?t=1666486898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149530/header.jpg?t=1666486898",
+    "coop": false
   },
   {
     "appId": 2103690,
@@ -101365,8 +101347,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dusk Hollow is a horror hack-and-slash game that follows a miner braving the depths of an underground cave system, to rescue his friends who have seemingly been taken by the cave itself. Using what tools he finds around him, the protagonist has to fight against monsters inhabiting the cavern.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151310/header.jpg?t=1665785753"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2151310/header.jpg?t=1665785753",
+    "coop": false
   },
   {
     "appId": 2168610,
@@ -101392,8 +101374,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Side-Scrolling fighter set within the future. Fight your way through a small, yet growing, roster of hero's and defeat your opponents!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149400/header.jpg?t=1665601578"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149400/header.jpg?t=1665601578",
+    "coop": true
   },
   {
     "appId": 2142530,
@@ -103066,8 +103048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A wanted criminal trying to outrun the robots. Robots that are trying to put a stop to her escape. How long could you last in this cyberpunk universe? Run into the cyberpunk to find out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150370/header.jpg?t=1664784148"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150370/header.jpg?t=1664784148",
+    "coop": false
   },
   {
     "appId": 2152000,
@@ -103255,8 +103237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "QuentBlast is a cool indie RPG, where you bowl to attack! In this thrilling game of chance, the renowned Dr. Quent Blast has taken you on as his apprentice. As he shows you the art and science behind bowling, enjoy snappy, witty dialogue.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149690/header.jpg?t=1664853559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149690/header.jpg?t=1664853559",
+    "coop": false
   },
   {
     "appId": 2082540,
@@ -103291,8 +103273,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are an artist with motor paint machine in a cool beach enviroment with some old walls to put your art into, the police and their dogs just want to stop the fun! make them happy with some tasty donuts, paint the walls and make colorfull creations. This is a game made for chilling and painting!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150560/header.jpg?t=1763822384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150560/header.jpg?t=1763822384",
+    "coop": false
   },
   {
     "appId": 2074700,
@@ -134855,6 +134837,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "箱庭感覚の駅伝シミュレーションゲームです。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835070/header.jpg?t=1731061466",
+    "coop": false
+  },
+  {
+    "appId": 5049280,
+    "name": "Classroom in Sora DEMO",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049280/65ca01f8b3204868fee27fffaa156fed338f08e5/header.jpg?t=1790212182",
+    "coop": false
+  },
+  {
+    "appId": 5017320,
+    "name": "Satelital Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A short rule-discovery puzzle game where you place alien symbols on a grid. Uncover their logic as you journey through an atmospheric solar system.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017320/c1d1058c5e9ae451a96fd20a1a90532a7b7450fa/header.jpg?t=1796279914",
     "coop": false
   }
 ];
