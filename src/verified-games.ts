@@ -87956,8 +87956,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Extreme Tag! is a casual party game for all! Run from tagged players to stay alive. Last one standing wins!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207750/header.jpg?t=1730376787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207750/header.jpg?t=1730376787",
+    "coop": true
   },
   {
     "appId": 2504460,
@@ -92618,8 +92618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Unlock the ultimate power as you combine artifacts to create even more powerful ones in this turn-based roguelike adventure. Collect over 1000 weapons, armor pieces, and artifacts as you vanquish your foes and rise to the top as the ultimate soul.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207630/header.jpg?t=1724235647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207630/header.jpg?t=1724235647",
+    "coop": false
   },
   {
     "appId": 2314110,
@@ -95363,8 +95363,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the prologue of Above Snakes, you awake in a destroyed settlement and help the survivors rebuild it. After that, expand the world with world pieces, craft, farm, hunt, build a base, and fight to find out more about what happened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209150/header.jpg?t=1779723094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209150/header.jpg?t=1779723094",
+    "coop": false
   },
   {
     "appId": 2083380,
@@ -96164,8 +96164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Create the character you really want, and explore the alchemy world with the help of &quot;YOME&quot;!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208530/header.jpg?t=1721956350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208530/header.jpg?t=1721956350",
+    "coop": true
   },
   {
     "appId": 2126010,
@@ -99161,8 +99161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The adventure begins by navigating your way through the Sanctuary of the Orbs. A mysterious quest, the elemental orbs lying in wait for the ranger to claim and an ancient map to be remade. The Sanctuary of the Orbs is no ordinary building as the corridors twist and turn like a maze.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208000/header.jpg?t=1671555564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208000/header.jpg?t=1671555564",
+    "coop": false
   },
   {
     "appId": 2194760,
@@ -99755,8 +99755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "What mysteries and keys to historical secrets are hidden underground? In this interactive VR game, you will explore the roles of modern archaeologists, restoration experts and re-enactors. Discover dozens of unique artifacts dating back to the Battle of Kulikovo on this thrilling expedition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209990/header.jpg?t=1669831389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209990/header.jpg?t=1669831389",
+    "coop": false
   },
   {
     "appId": 2157110,
@@ -99782,8 +99782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Strix STG&quot; is a &quot;Communication-Synchronized Bullet-Hell Casual Vertical-Scrolling Shooting-Game&quot;. Let's aim to capture all 5 stages. The best feature of this game is the ability to play two-player co-op online. A simple chat using two types of fixed phrases is prepared for role sharing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207600/header.jpg?t=1669820638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207600/header.jpg?t=1669820638",
+    "coop": true
   },
   {
     "appId": 2096680,
@@ -99980,8 +99980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pages of Time: Prologue is a 2D platformer puzzle game. Play as the witch who controls the magic of time, in a beautiful and magnificent magic academy, utilize the skills of recording and rewinding time, solve all kinds of puzzles, and look forward to the adventure of the future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207540/header.jpg?t=1697308843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207540/header.jpg?t=1697308843",
+    "coop": false
   },
   {
     "appId": 2209910,
@@ -99989,8 +99989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Some teenagers have gone camping in the woods far out of town after hearing an old folks tale about a monster lurking within the woods. The monster surrounds its habitat with horrifying and distorted siren noises.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209910/header.jpg?t=1729794377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209910/header.jpg?t=1729794377",
+    "coop": false
   },
   {
     "appId": 2167880,
@@ -106262,7 +106262,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fadeout: Underground is a classic-style Third-Person online multiplayer shooter.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306570/header.jpg?t=1767939818",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306570/header.jpg?t=1797196523",
     "coop": true
   },
   {
@@ -129522,15 +129522,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5341100,
-    "name": "STAR CIPHER Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341100/7900ba3376e275c37627beb5810043c1cfffb76b/header.jpg?t=1791520470",
-    "coop": false
-  },
-  {
     "appId": 5368250,
     "name": "Fortune Tree Demo",
     "kind": "demo",
@@ -134857,5 +134848,14 @@ export const verifiedGames: Game[] = [
     "description": "Dream Team Basketball combines traditional CCG gameplay with innovative mechanics inspired from the game of basketball. Explore over 300 player cards and 400 traits and skills to create your team and engage in a competitive environment.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152630/header.jpg?t=1706822396",
     "coop": true
+  },
+  {
+    "appId": 4974530,
+    "name": "完美酒保 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974530/101af9004eee2db7686884cab5f8dfac72429b9b/header.jpg?t=1788879106",
+    "coop": false
   }
 ];
