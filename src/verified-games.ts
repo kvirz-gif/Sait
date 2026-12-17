@@ -36908,8 +36908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A retro shooter inspired by classics like Wolfenstein and Doom. Think of it as a tribute, a love letter to the games that defined a generation, with a few modern touches of my own. It’s tough, fast, and demands skill, just the way those old-school shooters did.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195910/header.jpg?t=1792144860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195910/header.jpg?t=1797501209",
+    "coop": false
   },
   {
     "appId": 3299830,
@@ -38908,15 +38908,6 @@ export const verifiedGames: Game[] = [
     "description": "Buy time to harvest resources in this incremental tower defense game where you defend your core from the native species that want you off their home! Play actively and unleash your abilities, or idle and let your turrets take care of the pests.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392250/6120fdf5b2ada833968cf386ab7d9ff6f2953ccf/header.jpg?t=1791682688"
-  },
-  {
-    "appId": 5336560,
-    "name": "Ballseye Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336560/b0232a4e4f5bb348c4e050063f7557835a9c5b0e/header.jpg?t=1797172899"
   },
   {
     "appId": 5388010,
@@ -43120,15 +43111,6 @@ export const verifiedGames: Game[] = [
     "description": "STONEFEATHER is an atmospheric flying adventure where you fly as a stone-born bird across silent ruins. Ride updrafts, build momentum, and restore the vanished wind on a mystical journey.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4669910/0e22c4b50a1fb6b559b401e0e72bf9dbbc04d3a8/header.jpg?t=1795529950"
-  },
-  {
-    "appId": 5336570,
-    "name": "Arcane Abyss（アーケイン・アビス） Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A pixel-art, turn-based roguelite deckbuilder where your cards are swords, axes and spears, and you throw them. Thrown weapons stay on the board: hit one with another to trigger Resonance, a combo attack that chains to nearby weapons. Synthesis moves abilities between weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336570/8a3287ee934bcca20f66bf9e13f9696b47e0028a/header.jpg?t=1796631437"
   },
   {
     "appId": 5331840,
@@ -48187,15 +48169,6 @@ export const verifiedGames: Game[] = [
     "description": "This is an arcade-style vertical scrolling shmup.Players choose from three pilots to control, board a fighter jet, and defeat enemies. The game follows classic shmup mechanics: fire shots to defeat enemies and avoid bullets, making it a simple yet addictive game.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128600/5ab01e1e9ff048551315d58e2996025f537e01c0/header.jpg?t=1791325460"
-  },
-  {
-    "appId": 5336680,
-    "name": "Phantom Fleet Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Command Hollow King in a naval action roguelite. Sink ships, harvest souls, and recruit a ghost fleet. Shape your build with upgrade cards and five automatic skill slots. Break blockades across ten seas, then rise stronger after sinking with permanent shipyard upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336680/4b344ea27f39db72ff415bcd8973c63ae44639a3/header.jpg?t=1796083556"
   },
   {
     "appId": 5365690,
@@ -63080,8 +63053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your favorite racing MMO is back with amazing tracks, more entertaining physics, and much more! Enjoy multiplayer racing action more intensely than ever before!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196640/header.jpg?t=1728393468"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196640/header.jpg?t=1728393468",
+    "coop": true
   },
   {
     "appId": 3167410,
@@ -67148,8 +67121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Journey with your friends in the free to play world of Ferromon Together and take on the 10 towers with over 140 Ferromon to save the world's inhabitants from the Tainted!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194880/header.jpg?t=1751661196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194880/header.jpg?t=1751661196",
+    "coop": true
   },
   {
     "appId": 3091940,
@@ -70910,8 +70883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the free prologue of Koboo: The Tree Spirit! An action rogue-lite platformer where you battle against towering hunters as a tiny spirit. Forge powerful synergies, battle seemingly gigantic bosses and rebuild your home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194820/header.jpg?t=1724857323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194820/header.jpg?t=1724857323",
+    "coop": false
   },
   {
     "appId": 2707380,
@@ -76688,8 +76661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Destroy the dark warriors with your sword at the rythm of heavy metal and see epic cinematics while you master the complex combat system to humilliate your rivals online or offline, here you will find fun, satire, and war created and combined like never before by his developer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895300/33a2362f7b9b7e64875816a86abc7b3b933c4c46/header.jpg?t=1793037611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895300/33a2362f7b9b7e64875816a86abc7b3b933c4c46/header.jpg?t=1793037611",
+    "coop": true
   },
   {
     "appId": 4926310,
@@ -84581,8 +84554,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Open world, multiplayer online tower defense confrontation game. Fight with teammates to upgrade your heroes, build bases, produce your own troops, command troops to form formations, and defend or attack enemy positions. Come and build your online fortress together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196700/header.jpg?t=1703340798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196700/header.jpg?t=1703340798",
+    "coop": true
   },
   {
     "appId": 2561210,
@@ -91592,8 +91565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive, with a smile on your face! Fight your way through the scribbles, as you power up and become stronger. Vibe with the tornadoes and get a useless pet. Increase your sucking and suck away!!!!!!?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197030/header.jpg?t=1794651165"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2197030/header.jpg?t=1794651165",
+    "coop": false
   },
   {
     "appId": 2321430,
@@ -95687,8 +95660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A horde survival and tower defense mashup. Guard your traveling castle from an imperial army trying to hunt you down. Combine elemental bending styles and theorycraft the perfect set of game-breaking ability chains.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194980/header.jpg?t=1719616456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194980/header.jpg?t=1719616456",
+    "coop": true
   },
   {
     "appId": 2227990,
@@ -99197,8 +99170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ESCAPE!! is an endless runner through a haunted forest. Jump, slide, kick and close your eyes to survive. Beautiful handmade pixel art, with frightening monsters and a terrified survivor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196570/header.jpg?t=1671596225"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196570/header.jpg?t=1671596225",
+    "coop": false
   },
   {
     "appId": 1879340,
@@ -99683,8 +99656,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Orbit is a Multiplayer Platformer game. Customise your own character and battle other Players and/or AI controlled Bots across a variety of randomly generated planets. Gain the advantage by earning XP and looting each Planet before your opponents do!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196210/8f1b7158bfa45ff44bc12589d6264e4d9abec461/header.jpg?t=1749120780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196210/8f1b7158bfa45ff44bc12589d6264e4d9abec461/header.jpg?t=1749120780",
+    "coop": true
   },
   {
     "appId": 2163430,
@@ -100214,8 +100187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hallowed Pumpkins is a simple survival light-horror with shooting and hiding mechanics. For the best experience this game is recommended to be played in multiplayer mode with your friends to fight with or against each other.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195560/header.jpg?t=1736776963"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195560/header.jpg?t=1736776963",
+    "coop": true
   },
   {
     "appId": 1887930,
@@ -113671,15 +113644,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318880/00b26160146016011867d152a71af89710f6d42d/header.jpg?t=1792660809"
-  },
-  {
-    "appId": 5336710,
-    "name": "Hack And Slash Fury 2: Lancelot Betrayal Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336710/5c4c056758c3b9d3a87362243134500f57a06b7c/header.jpg?t=1791209701"
   },
   {
     "appId": 5336120,
@@ -134856,6 +134820,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "DOLL EYE: CHAPTER ONE is the first part of a dialogue-based, story-driven psychological horror game made in RPG Maker MZ.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2575360/header.jpg?t=1750721938",
+    "coop": false
+  },
+  {
+    "appId": 4542690,
+    "name": "Roam Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542690/6c0ce0aa6c1f4182bba997de92b68ad098a0f29e/header.jpg?t=1788555103",
+    "coop": false
+  },
+  {
+    "appId": 5196430,
+    "name": "PlayCard Football Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196430/6c8de3c36f43f88c5fbab40e5f47af30cf94e16f/header.jpg?t=1788553850",
+    "coop": false
+  },
+  {
+    "appId": 5109130,
+    "name": "Eredian Stronghold Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dive into this fast-paced ARPG where you push lanes, capture buildings, manage your economy and find legendary loot. Create your own builds and become a God of Eredian Stronghold!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109130/83feacdcb489555dbd597cad2c72751263ee4efb/header.jpg?t=1792192450",
+    "coop": false
+  },
+  {
+    "appId": 5189760,
+    "name": "Shadows of Christmas Eve Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A narrative psychological horror adventure set during Christmas. Explore a nightmare, follow the clues, and find a way to escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189760/1b06d9fad125cf766fafcecdfee98815b2f28c44/header.jpg?t=1793672451",
     "coop": false
   }
 ];
