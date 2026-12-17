@@ -39377,15 +39377,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349510/cfc287a305cfa8b1387958cd000a143ffcbd5acb/header.jpg?t=1797111445"
   },
   {
-    "appId": 5324980,
-    "name": "RAID VR Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A co-op VR sci-fi shooter where you inspect interstellar cargo ships, hunt smugglers, and raid hostile spacecraft. Scan trucks, board enemy ships, upgrade outrageous weapons, and choose between protocol or profit in solo or 2-player co-op action (4 players planned in full release).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324980/4bcfec74289075b0993df08ffb9bf31ab13554e4/header.jpg?t=1791587335"
-  },
-  {
     "appId": 5394420,
     "name": "Roadside Burger Shack Demo",
     "kind": "demo",
@@ -39618,15 +39609,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Akari: Lovely Moments with You&quot; is a healing desktop companion game where players experience precious moments with elder sister Akari from Yuki's perspective. By gathering &quot;Inspiration&quot; from pomodoro timer, you can unlock more outfits, accessories, desktop wallpapers, BGM, and more story about her.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331420/f03576dc81e06ab7ff2ec07413bcb2e32813f0a2/header_alt_assets_0.jpg?t=1796433697"
-  },
-  {
-    "appId": 5324960,
-    "name": "Rise of the Merchants Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Rise of the Merchants is a medieval city-building, economic, political, and trade simulation set in a persistent online world. Start with a small settlement in your county, develop it into an influential city, and establish a trade network that extends far beyond its borders.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324960/9f3275474864540378dfdad80bec1ad68dc46e0b/header.jpg?t=1793290960"
   },
   {
     "appId": 5205990,
@@ -39906,15 +39888,6 @@ export const verifiedGames: Game[] = [
     "description": "glitch.exe is a free-to-play hacking horror game where you infiltrate corrupted systems, uncover hidden secrets and piece together a story that was never meant to be found. Explore a unsettling digital world full of mystery, tension and things that should not exist.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381580/fb6088ace450fee76fe8e9badd71661d55fc9923/header.jpg?t=1791522341"
-  },
-  {
-    "appId": 5323450,
-    "name": "Scope Creep: The Board Game Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323450/47827b9c570210f70905f6721ebd6c1ce99b2ba3/header.jpg?t=1794396957"
   },
   {
     "appId": 5089850,
@@ -91177,8 +91150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on an unplanned expedition as Ethan, a sailor on a quest to find his lost twin Thomas. Navigate the Alaskan archipelago, survive the harsh weather, and unravel the mystery of Iris d'Enfer. The Archipelago Promise is a FREE Survival Game made by Students from Breda University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163210/header.jpg?t=1687448022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163210/header.jpg?t=1687448022",
+    "coop": false
   },
   {
     "appId": 2431830,
@@ -91222,8 +91195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fly through the slums of futuristic Mumbai and complete various missions as Kyra - a member of the Nandaka gang. Transport illegal tech and mechanical enhancements, fight off rival gangs, chase down foes and explore hidden areas as you uncover the secrets of the metropolis",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163100/header.jpg?t=1687349954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163100/header.jpg?t=1687349954",
+    "coop": false
   },
   {
     "appId": 2395760,
@@ -99628,8 +99601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Handyman Corporation you become the owner of a business where you handle a variety of jobs in cleaning, maintenance, design, and construction. Accept contracts, play minigames to perform every task required. Then expand your company – buy spare parts, tools, train skills, and manage employees.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159780/header.jpg?t=1704407572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159780/header.jpg?t=1704407572",
+    "coop": false
   },
   {
     "appId": 1638670,
@@ -99763,8 +99736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an exciting journey with a group of bandits who have been having a lot of bad luck lately... Shootouts, duels, diversions and the atmosphere of the wild but beautiful west await you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163190/header.jpg?t=1683354936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163190/header.jpg?t=1683354936",
+    "coop": false
   },
   {
     "appId": 2200420,
@@ -99943,8 +99916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Narrative: Drift through the city, dodging cars and other things alike! Drifting: Control your car in various ways to maneuver through traffic! Customize your car: Choose from a variety of car body's, colors, and tires!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163430/header.jpg?t=1670445668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163430/header.jpg?t=1670445668",
+    "coop": false
   },
   {
     "appId": 2226080,
@@ -100672,8 +100645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Tower is a casual-action style game with various levels and a final boss level. In this game, one must find or craft new weapons to defeat your foes, the chicken army. Along with enemy chickens, the Chicken Elder has also set up various traps and obstacles that block your way to him. Good luck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162390/header.jpg?t=1667966015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162390/header.jpg?t=1667966015",
+    "coop": false
   },
   {
     "appId": 2135380,
@@ -100960,8 +100933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "New free novel game &quot;Will you become a vtuber too?&quot; One day, you came to the virtual world Return to the real world? Or... would you make another choice? ―――A story that changes depending on your choices",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159720/header.jpg?t=1667206245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159720/header.jpg?t=1667206245",
+    "coop": false
   },
   {
     "appId": 425260,
@@ -101167,8 +101140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A story about a girl named Lizzy living in a miserable world and her journey to its darkest depths. A free atmospheric horror visual novel where you navigate life-or-death situations. SEEK PARADISE OR DIE TRYING",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162960/cceb1f4bccdfb2d5fda4ddd006b2f119f17c54e4/header.jpg?t=1764499315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162960/cceb1f4bccdfb2d5fda4ddd006b2f119f17c54e4/header.jpg?t=1764499315",
+    "coop": false
   },
   {
     "appId": 1314230,
@@ -101221,8 +101194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Silence Coffee Shop is a JRPG game inspired by SCP and 规则类怪谈（creepy rule）.In this game，you'll act as a regular customer，unveil the truth of Silence Coffee Shop behind it conflicting rules.Of cause，you are not the only one attracted by this abnormal shop...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163000/01570415ee802d5fc4051356094c02779ee3abd7/header.jpg?t=1754233577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163000/01570415ee802d5fc4051356094c02779ee3abd7/header.jpg?t=1754233577",
+    "coop": false
   },
   {
     "appId": 2159590,
@@ -101239,8 +101212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiverse Mercenaries is a pixel art roguelike that will allow you to defy death by jumping from obstacle to obstacle in 2D, devastate your deadly foes with a sword or arm cannon as a mercenary, and buy items to supercharge your character all In diverse dimensions in the Multiverse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161190/header.jpg?t=1665763236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161190/header.jpg?t=1665763236",
+    "coop": false
   },
   {
     "appId": 1926190,
@@ -116379,15 +116352,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore a mysterious island, find adorable dogs, and collect as many as you can! Soon you'll have a whole pack following you around… and that's when things start getting really silly.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093980/d0839e5a8e8f9dc640099b5c96a5475ce62b9818/header.jpg?t=1796695985"
-  },
-  {
-    "appId": 5324720,
-    "name": "GeomSurf Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324720/5ad95ff67ad9a5e3a09d213be0849d53d47578ae/header.jpg?t=1794294093"
   },
   {
     "appId": 5230690,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197520/8dc94f10aed1df0c3e502320e66ab9846f8c789e/header.jpg?t=1788963264",
+    "coop": false
+  },
+  {
+    "appId": 2805130,
+    "name": "Folgore",
+    "kind": "free",
+    "genre": "Action",
+    "description": "1959 - Olimpia, South Italy. Play as Giove Scadenza and save your fiancée from the Inferna mafia with your newfound powers. Can you survive the Folgore ?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805130/header.jpg?t=1707930872",
+    "coop": false
+  },
+  {
+    "appId": 2759910,
+    "name": "Devilish League",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Swing, hit, and bounce! Blast enemies with your heavy bat in this hilarious cartoon roguelike!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2759910/header.jpg?t=1707922991",
+    "coop": false
+  },
+  {
+    "appId": 2699780,
+    "name": "Synthetic Fantasy;",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A &quot;Visual Novel Play&quot; about the nature of love and relationships! Caught between his fiance and an android, Dan Garland must make a choice that will change lives forever.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699780/header.jpg?t=1764264455",
+    "coop": false
+  },
+  {
+    "appId": 2687160,
+    "name": "Notanote",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Feel the rhythm of the music in the story, and witness their stories in the game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687160/header.jpg?t=1793927167",
     "coop": false
   }
 ];
