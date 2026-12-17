@@ -34121,15 +34121,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180910/ade0d6e7654ae325e91d6a34c4ae6790546b038c/header.jpg?t=1795451369"
   },
   {
-    "appId": 5322030,
-    "name": "DEVILS : THE BORUTA REVENGE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DEVILS is an arcade-logic game with rpg elements created in the retro atmosphere of Commodore 64 computers. It was created using 16 colors known from C64.  The game is available in two language versions: English, Polish and Chinese.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322030/6ca4083fadce5fb9a61b89aea73b2329dbc6c45b/header.jpg?t=1796659008"
-  },
-  {
     "appId": 4900690,
     "name": "Banana Airways Demo",
     "kind": "demo",
@@ -40786,8 +40777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "First Glimpse on Steam Next: Build, Configure, and Manage every aspect of your own Starship. An FTL-esque game in a MMO setting. Pre bundled with deep strategy, exploration, PVP, market economy, trading, mining. Basically everything a star captain wants to do after a day at the office :)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154270/bb0bd453e20057f002dc33a9ff7f74313f20ff90/header.jpg?t=1781620388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154270/bb0bd453e20057f002dc33a9ff7f74313f20ff90/header.jpg?t=1781620388",
+    "coop": true
   },
   {
     "appId": 3909690,
@@ -43758,15 +43749,6 @@ export const verifiedGames: Game[] = [
     "description": "MYRIORAMA is a top-down action-adventure game with a twist: solve puzzles and complete dungeons by rearranging the rooms of the dungeons themselves! Use reality-altering powers to reveal, reshape, and rebuild a stop-motion world full of beguiling mysteries and head-scratching puzzles.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692320/08ef3e2c216fe2e7855a25967fd18c7822a358f8/header.jpg?t=1791447156"
-  },
-  {
-    "appId": 5322570,
-    "name": "Public Faucet Hunt Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dive into Public Faucet Hunt, an action arcade demo by Van Isle Games! Test your reflexes across a tutorial level, 3 showcase stages, and full difficulty settings. Master the mechanics now before taking on the 15+ levels of the full game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322570/a71888d42a0480ba5ca0e1f18678645acd0af6b4/header.jpg?t=1791444663"
   },
   {
     "appId": 4988920,
@@ -87964,8 +87946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《幻世九州》是一款承袭国韵传说的MMORPG，问道于乱世莽荒恢弘遗迹，多线修炼突破经脉转生，结盟爽战史诗猛兽，重炼极品法宝武器，御灵宠幻化坐骑随性，邂逅正缘传功双修，上古九州由你谱写！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153640/header.jpg?t=1702015303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153640/header.jpg?t=1702015303",
+    "coop": true
   },
   {
     "appId": 2257680,
@@ -91069,8 +91051,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Western Fantasy is an independent game based on cowboys and post-modern science fiction. The story takes place in A.D2573, players will play the protagonist &quot;River*Clint&quot; and embark on exciting adventures in the overhead world called the western continent.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153390/header.jpg?t=1730054154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153390/header.jpg?t=1730054154",
+    "coop": false
   },
   {
     "appId": 2003060,
@@ -91258,8 +91240,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a fantastical world designed by visual artist Gabriel Massan &amp; collaborators that draws on their experience of Brazil’s colonial legacy. This art-game is an experiment in non-linear storytelling and collaborative world-building that invites you to open your mind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154250/header.jpg?t=1724938673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154250/header.jpg?t=1724938673",
+    "coop": false
   },
   {
     "appId": 2112090,
@@ -91879,8 +91861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Just Another Life is a narrative-driven &quot;life simulation&quot; visual novel mixed with adventure game puzzle elements. Play as John Doe, just another life in the little town of Hope. Help John learn the stories of the various characters of Hope, and help him overcome the hurdles to his own happiness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153140/header.jpg?t=1685545197"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153140/header.jpg?t=1685545197",
+    "coop": false
   },
   {
     "appId": 620620,
@@ -94364,7 +94346,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An Item-Building 2D Bullet Hell Shooter Has Arrived! The unique “ENEMY ATTACK SELECT” system can turn the tide of battle in an instant. To overcome the disadvantages you face, you’ll need to make smart choices and build the best loadout possible from limited resources.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828150/56aa2f011541b9df2a2bd1ec3be9bb29d7183a17/header.jpg?t=1794986489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828150/56aa2f011541b9df2a2bd1ec3be9bb29d7183a17/header.jpg?t=1797049037"
   },
   {
     "appId": 4867200,
@@ -94481,7 +94463,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/9fc72349fe5fcb07a0cd0b6a7aace3bced19cc8b/header.jpg?t=1796459659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/bfbe9fe810a9843c0f88f4809cf6fe739a522ff0/header.jpg?t=1797268195"
   },
   {
     "appId": 4856740,
@@ -95956,8 +95938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Miniland: Prologue is just part of the gameplay that awaits you in the full game. Your task is to build your world and fight against your enemies. The world doesn't generate itself - you do it, shape the world as you wish! Start with nothing, and build dream houses for goblins and yourself!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152460/header.jpg?t=1717746950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152460/header.jpg?t=1717746950",
+    "coop": false
   },
   {
     "appId": 2314270,
@@ -96199,8 +96181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action-packed 2D multiplayer top-down shooter. Play as a human or dinosaur with hundreds of weapons, game modes, and maps!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152990/header.jpg?t=1757267889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152990/header.jpg?t=1757267889",
+    "coop": true
   },
   {
     "appId": 1932590,
@@ -100186,8 +100168,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Ricky Raccoon and Box Man defeat the evil Mouse King! Use box man to boost the height of your jumps, throw trash at the Mouse King's soldiers, and make it through each level as you continue your journey to save the park!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154630/header.jpg?t=1700181509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154630/header.jpg?t=1700181509",
+    "coop": false
   },
   {
     "appId": 2185470,
@@ -103057,8 +103039,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "How do you like your English words? Scrambled? Then you're going to love this one. Save the generic fantasy setting from scrambled word monsters using the best weapon you have -- a keyboard. Type words, gain experience, level up, upgrade skills, unlock achievements, and post to leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152000/header.jpg?t=1683766966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152000/header.jpg?t=1683766966",
+    "coop": false
   },
   {
     "appId": 2143140,
@@ -103093,8 +103075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Coordinate, fly, and blast your way through an oversized cartoon world in this 1-4 player co-op adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152050/header.jpg?t=1664566353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2152050/header.jpg?t=1664566353",
+    "coop": true
   },
   {
     "appId": 1979220,
@@ -130187,15 +130169,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5322380,
-    "name": "On the Green: Endless Golf Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322380/68b3709e6c77ab3fb20de9d00f9d155a98ca476f/header.jpg?t=1795959605",
-    "coop": false
-  },
-  {
     "appId": 4813640,
     "name": "Bad Magpie Demo",
     "kind": "demo",
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A short rule-discovery puzzle game where you place alien symbols on a grid. Uncover their logic as you journey through an atmospheric solar system.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017320/c1d1058c5e9ae451a96fd20a1a90532a7b7450fa/header.jpg?t=1796279914",
+    "coop": false
+  },
+  {
+    "appId": 2641000,
+    "name": "Spider-Guy: Trapped in the Cheese Place",
+    "kind": "free",
+    "genre": "Action",
+    "description": "take the role of spider guy and escape the cheese place!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641000/header.jpg?t=1708553232",
+    "coop": false
+  },
+  {
+    "appId": 2820680,
+    "name": "Pogo-Gogo",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A game about pogoing up skyscrapers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820680/header.jpg?t=1781454871",
+    "coop": false
+  },
+  {
+    "appId": 2684120,
+    "name": "Recon Quest",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A top down vehicular shooter, in which the player attempts to accomplish various level goals. There are four specialized vehicles, each one with unique abilities and limitations.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684120/header.jpg?t=1708475072",
     "coop": false
   }
 ];
