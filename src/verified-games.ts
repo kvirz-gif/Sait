@@ -35697,15 +35697,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281090/c91519090200996caf9f38628cb27e13ad8a8e29/header.jpg?t=1791892186"
   },
   {
-    "appId": 5338470,
-    "name": "Abyss Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338470/1e385d50391f2a77740edf5796be90f3d7d935d0/header.jpg?t=1792344776"
-  },
-  {
     "appId": 5302930,
     "name": "Trash & Infinite: Dungeon Card Demo",
     "kind": "demo",
@@ -52768,15 +52759,6 @@ export const verifiedGames: Game[] = [
     "description": "Enter a cyber world in this On-Rails space shooter. You are a lone K.I.L.L.E.R. facing an impossible mission in a decaying dystopian future. Your only edge? Running high-stakes combat simulations through a NEUROVISOR powered by a highly illegal, custom-built Operating System-- HyperpunkOS.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5092270/335149e6d4cac47b7053e2994e3e0ffbf280afe2/header.jpg?t=1790910020"
-  },
-  {
-    "appId": 5339050,
-    "name": "SpudFall Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Blast your way through Level 1 of this real-time potato artillery brawl. Aim, charge and fire all at once against AI spuds or up to 3 friends on the couch, with 3 special weapons and destructible terrain. Can you top the leaderboard?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339050/15b53edb10a5c745d183dd922899317991077847/header.jpg?t=1790909126"
   },
   {
     "appId": 5238280,
@@ -92843,8 +92825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The worlds of light and dark are in danger. Will the creatures of the light be the key to saving your homeland in the dark? Journey with your new companion to discover how you can save the world while fending off those who would harm you and your companion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200030/header.jpg?t=1701649623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200030/header.jpg?t=1701649623",
+    "coop": false
   },
   {
     "appId": 2383860,
@@ -95642,8 +95624,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a VR tour game based on the real picture, which can not only allows players to immerse themselves in the majesty of the Forbidden City, but also to understand the culture and history of the Forbidden City through a mini-game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201880/header.jpg?t=1683762512"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201880/header.jpg?t=1683762512",
+    "coop": false
   },
   {
     "appId": 2194980,
@@ -98639,8 +98621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "IN CELL is a kinetic visual novel (linear, no choices) about the epidemic of sexless, nationless, and friendless men. Gender dynamics are currently not functional, sustainable, or beneficial to either men or women. IN CELL is uncensored conversation between the sexes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201040/header.jpg?t=1732636377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201040/header.jpg?t=1732636377",
+    "coop": false
   },
   {
     "appId": 2141100,
@@ -98693,8 +98675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "«Forge of Destiny» is the first Spanish RPG to combat disinformation through a steampunk dystopia. Create your character, travel through the Node-capital and venture into the ruins of the forgotten world. Live a unique experience of classic style in which discerning the truth will be a challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200670/header.jpg?t=1673305483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200670/header.jpg?t=1673305483",
+    "coop": false
   },
   {
     "appId": 2121360,
@@ -98963,8 +98945,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Velocity Rift is a fast-paced first-person shooter where you shoot orbs to defeat enemies and save the world. The number of orbs is limited and shooting enemies at their weak spots return the orbs faster. Also, the faster you move, the slower the world becomes, so always be on the move!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200270/header.jpg?t=1672466695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200270/header.jpg?t=1672466695",
+    "coop": false
   },
   {
     "appId": 2124390,
@@ -99485,8 +99467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "13 Candles is an atmospheric horror game where you play as Sara, 13 year old girl who wakes up in an abandoned hospital. Find your way to the light switch and wake up from your nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200420/header.jpg?t=1675244559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200420/header.jpg?t=1675244559",
+    "coop": false
   },
   {
     "appId": 2182840,
@@ -99503,8 +99485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The story follows a robot girl named Zoe in a futuristic world. She wakes up in a laboratory, alone with no memory. Zoe goes on a journey to discover her past and protect the last hope for the planet. The adventure explores philosophical themes of self-discovery, and a tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200790/header.jpg?t=1675244429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200790/header.jpg?t=1675244429",
+    "coop": false
   },
   {
     "appId": 2201130,
@@ -99512,8 +99494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Distributor simulator is open world, third person game. Here you have to buy goods al lowest possible price and sell and deliver it to shops for higher price. Price is changing so buy and sell carefully, otherwise you will bankrupt.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201130/header.jpg?t=1674056997"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201130/header.jpg?t=1674056997",
+    "coop": false
   },
   {
     "appId": 2214010,
@@ -99584,8 +99566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fingerbang: All Bullets Pointin' is a fast-paced FPS inspired by both retro and modern FPS games. Fingerbang combines elements from each in order to create a mix of its own, with a scoring system added on top to gauge your performance through the different levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200380/header.jpg?t=1676891395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200380/header.jpg?t=1676891395",
+    "coop": false
   },
   {
     "appId": 2097160,
@@ -100070,8 +100052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "My Little Miniatures is a strategy game combining entertaining auto-battler gameplay with competitive tactics. Fighting in an battle, ration your golds and items sensibly, ponder on the features of various formations, activate powerful synergies with unique builds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200390/header.jpg?t=1680860951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2200390/header.jpg?t=1680860951",
+    "coop": false
   },
   {
     "appId": 2181830,
@@ -105111,7 +105093,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "NOVA WARP is a free multiplayer game with three player factions. Team up against the creatures of deep space, collect resources, master co-op dungeons, level your ship and equip your individual loadout. Dive into massive faction battles and conquer the stars, pilot!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843280/c9dd5c3810847d834dad98cbe04ca80f51e718a6/header.jpg?t=1795018269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843280/c9dd5c3810847d834dad98cbe04ca80f51e718a6/header.jpg?t=1797208665"
   },
   {
     "appId": 4150920,
@@ -105219,7 +105201,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "GET RAMMED is a multiplayer party game with up to 8 players where you play as chaotic goats trying to RAM each other off the stage! Challenge each other with a playful mix of unique maps, power-ups and unexpected events!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804740/e6bbab74927a8bf75723de6217eb18ad624f9852/header.jpg?t=1794926869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804740/e6bbab74927a8bf75723de6217eb18ad624f9852/header.jpg?t=1797170637"
   },
   {
     "appId": 5231660,
@@ -105317,7 +105299,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grandpa wants two ice creams. Grandma is dead and left you 100 kroner. An absurdist Norwegian first-person shooter in PSX style, about getting two ice creams through the bank, the police, Lånekassa and the cashier lady at KJIWI. Nobody comments on any of it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887360/f8a8e8a6a53cb9b913a189168b1c301090d0b97d/header.jpg?t=1791193181",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887360/f8a8e8a6a53cb9b913a189168b1c301090d0b97d/header.jpg?t=1797180148",
     "coop": false
   },
   {
@@ -105372,7 +105354,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A chess-inspired tactical roguelike where every battle becomes a puzzle of sacrifice and manipulation. Evolve chess pieces, build powerful armies, and turn clever sacrifices into devastating synergies.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524620/ef5d098ec8c69a561d036bb222191df66a08cca0/header.jpg?t=1790573791"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524620/ef5d098ec8c69a561d036bb222191df66a08cca0/header.jpg?t=1796932940"
   },
   {
     "appId": 4789810,
@@ -134856,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "An evolving app with random surprising updates.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710260/e88d833c8f6c3b3bcc3747ec4c496fa20a793005/header.jpg?t=1789754919",
+    "coop": false
+  },
+  {
+    "appId": 5099640,
+    "name": "Something Something Spaceship Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099640/b90cfb4e21c4e5e47a6a862128de323550faa136/header.jpg?t=1788521804",
+    "coop": false
+  },
+  {
+    "appId": 5198250,
+    "name": "IT THINKS! - Build Your Own GPU Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Play a focused, shorter version of IT THINKS! Complete 12 contracts, from your first logic gate to an early taste of parallel GPU design, and carry your progress into the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198250/91ff57e0c2c48315d6a81cfa3711b53f6007aeba/header.jpg?t=1794744256",
     "coop": false
   }
 ];
