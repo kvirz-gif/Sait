@@ -12153,15 +12153,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441250/5c8ec1fc6ec3fe4ce42cf53e9654330d167a0e17/header.jpg?t=1795879820"
   },
   {
-    "appId": 5333170,
-    "name": "Multi Purpose Wheel Incremental Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Rotate everything in this new spin on the Incremental genre! Rotate satisfying contraptions to earn interconnected currencies. Upgrade the contraptions to earn more, earn faster, and earn whackier. Unlock new contraptions to expand your rotating horizons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333170/c58f1c62523890777d4c772a9c811a30db325369/header.jpg?t=1794591787"
-  },
-  {
     "appId": 5374960,
     "name": "Can Love Save Me? Demo",
     "kind": "demo",
@@ -39036,15 +39027,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339120/459db976287a638328eda096d2d6633610aaa9a1/header.jpg?t=1791656888"
   },
   {
-    "appId": 5332650,
-    "name": ". . kill ´em all ! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dark psychological FPS that pulls the protagonist through a hostile industrial maze of close-quarters combat and stalking patrols, guided by an AI whose influence blurs the lines between help, manipulation, and truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332650/2dad9accf4184514943365562b72d3b8e8717060/header.jpg?t=1792192605"
-  },
-  {
     "appId": 5025380,
     "name": "Hot Seat Triage Demo",
     "kind": "demo",
@@ -48745,15 +48727,6 @@ export const verifiedGames: Game[] = [
     "description": "You visit an old friend, but Room 305 is empty - and the hallway outside has changed. Explore a shifting apartment through a retro interface, gather clues, and face tabletop RPG–style dice checks. Each time you lose consciousness, the building reshapes itself. Your clues carry over to the next loop.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349380/aef082ed806553f77a9d7936fd122f5aec02ab22/header.jpg?t=1792561639"
-  },
-  {
-    "appId": 5333120,
-    "name": "Frostwake: The Last Ember Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A survival city builder on the ice. Keep the Furnace burning, feed and house the last people on Earth, write the laws that decide what they become, and hold the walls when the Thaw wakes what froze on the slope.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333120/94b4d133fa2b10e2c1ff40f818b0ff86c9912a49/header.jpg?t=1791256243"
   },
   {
     "appId": 5157590,
@@ -59111,8 +59084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A multiplayer turn-based strategy game inspired by Into The Breach, set on a 9x9 board, where you control characters and protect bases. Create a unique deck of ability cards and characters. Eliminate the opponent while fending off a zombie horde. Become a savior of The South Pole!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184470/header.jpg?t=1756104359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184470/header.jpg?t=1756104359",
+    "coop": true
   },
   {
     "appId": 3151710,
@@ -88685,8 +88658,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "RIFF XR is an immersive VR MMORPG where your journey shapes a vast, ever-evolving world. Forge alliances, battle fierce enemies, and uncover hidden treasures in a richly detailed universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182790/header.jpg?t=1724434445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182790/header.jpg?t=1724434445",
+    "coop": true
   },
   {
     "appId": 2322020,
@@ -95759,8 +95732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Casino online slots slot machines keks, start the game and enjoy the exciting process of the game. This application will plunge you into the vibrant world of casinos like lucky jet or aviator and not only. Play as if gaminator or vegas casino vivaro",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185050/header.jpg?t=1678634590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185050/header.jpg?t=1678634590",
+    "coop": false
   },
   {
     "appId": 2201880,
@@ -96902,8 +96875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "The beginning of an exciting MMORPG.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184440/header.jpg?t=1708825719"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184440/header.jpg?t=1708825719",
+    "coop": true
   },
   {
     "appId": 2137740,
@@ -99431,8 +99404,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Of Moons and Mania is an interactive psychotic break, based on lived experience. It uses elements of its design to explain the struggles of psychosis, and tells a personal story about mental illness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185400/header.jpg?t=1693868349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185400/header.jpg?t=1693868349",
+    "coop": false
   },
   {
     "appId": 1937550,
@@ -99620,8 +99593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Giant robots. Technology abusing magic. Conflict between countries. Join a group of fated individuals and liberate the planet of Caelum from the shackles of its people. Discover the mysteries behind their powers, and dwell in their lives in this Sci-fi JRPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182840/header.jpg?t=1788066931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182840/header.jpg?t=1788066931",
+    "coop": false
   },
   {
     "appId": 2200790,
@@ -99881,8 +99854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "MareQuest! A profound experience including Mare customization, procedurally generated mares, rng mare dialogue, and accurate mare friendship simulation! What more could you possibly want?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184130/header.jpg?t=1678328324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2184130/header.jpg?t=1678328324",
+    "coop": false
   },
   {
     "appId": 2113570,
@@ -99980,8 +99953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Chinese characters&quot; is an elimination and puzzle game, put the same three words into the bottom slot to eliminate, eliminate all the words to pass the level, the game should always pay attention to the lower level of the text.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185470/header.jpg?t=1681905815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185470/header.jpg?t=1681905815",
+    "coop": false
   },
   {
     "appId": 2197540,
@@ -100214,8 +100187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "VTuber Connect is a love letter to VTubers as a medium. One that hides nothing, but embraces everything. Whether you’re a VTuber or a viewer, we all form connections in our own way. How will you connect?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185290/header.jpg?t=1727635395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185290/header.jpg?t=1727635395",
+    "coop": false
   },
   {
     "appId": 2205950,
@@ -100259,8 +100232,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Zabawa KARAOKE​ śpiewaj i baw się śpiewając znane przeboje! Darmowa wersja zawiera trzy piosenki. Paczki z innymi piosenkami dostępne są jako dodatki (DLC) do aplikacji. Karaoke to rewelacyjna zabawa muzyczna dla każdego! Świetna na imprezę i spotkanie z przyjaciółmi.​",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183530/header.jpg?t=1732918996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183530/header.jpg?t=1732918996",
+    "coop": false
   },
   {
     "appId": 2191270,
@@ -100763,7 +100736,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive and defend your home or don't it really doesn't matter. What matters is sending those things back to where they came from. Use weapon upgrades, friends or whatever to do this just get it done.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/def0d9e5a8fa26cd059355f496e1cd9f39baf68e/header.jpg?t=1796787516",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475330/def0d9e5a8fa26cd059355f496e1cd9f39baf68e/header.jpg?t=1796790003",
     "coop": true
   },
   {
@@ -131655,15 +131628,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5332580,
-    "name": "Anshi Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332580/1aef34857f4b2ceb1bd3b3a09af8c5956ddf8573/header.jpg?t=1791167063",
-    "coop": false
-  },
-  {
     "appId": 5351220,
     "name": "BLUEBELL Demo",
     "kind": "demo",
@@ -134856,6 +134820,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Explore the amazing corners of a city full of jagged lines and curved outlines. Your goal is to find 100 cats hidden in the most unexpected places!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772430/header.jpg?t=1706216401",
+    "coop": false
+  },
+  {
+    "appId": 4748860,
+    "name": "D.A.M.N! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Try team play with a friend for free, right now, via Steam Remote Play Together — they don't even need to buy the game. Full online co-op with per-player progression awaits in the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748860/05d9b2953b941569b32f095577422c3f2c79a17d/header.jpg?t=1790843125",
+    "coop": true
+  },
+  {
+    "appId": 5194960,
+    "name": "Hexforge Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194960/4970cb1488360e845cbf2fb40be2cae634a8674c/header.jpg?t=1788756445",
+    "coop": false
+  },
+  {
+    "appId": 5192890,
+    "name": "Crypt Survivor Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Crypt Survivors is a dark fantasy survival roguelite where you battle endless demons inside a cursed crypt. Choose your class, survive brutal rooms, collect upgrades, defeat powerful bosses, and awaken ancient crystals to unlock new abilities.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192890/7a4c5d3dfb3b8206798d02b1730d67940be9ad8b/header.jpg?t=1795305091",
+    "coop": false
+  },
+  {
+    "appId": 5174550,
+    "name": "That Cloud Looks Like Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174550/3c94986fb8260f4ed914f23369ae8c8af607d1d4/header.jpg?t=1788743462",
     "coop": false
   }
 ];
