@@ -240,10 +240,10 @@ export const verifiedGames: Game[] = [
     "appId": 2139460,
     "name": "Once Human",
     "kind": "free",
-    "genre": "Выживание · Открытый мир",
-    "description": "Выживайте в странном постапокалиптическом мире.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1796977272"
+    "genre": "Action",
+    "description": "Once Human is a Strange Worlds Survival Game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human. Now, you have the power to remake the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355",
+    "coop": true
   },
   {
     "appId": 2141910,
@@ -3901,8 +3901,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A multiplayer online social deduction game for 7–15 players. Use deception, strategy, and teamwork to find the truth—or get away with murder.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2140510/1d03d42e93f40dc1828d02e9290d4820e8f31340/header.jpg?t=1754334665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2140510/1d03d42e93f40dc1828d02e9290d4820e8f31340/header.jpg?t=1754334665",
+    "coop": true
   },
   {
     "appId": 5366290,
@@ -28393,8 +28393,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Landiscape is a relaxed 1–4 player open-world survival sandbox set on a zombie-infested island. Build bases, scavenge resources, explore dangerous landmarks, grow crops, and survive together — or turn on your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141620/e69582d126a8dec16f96480019dc0ad25c46045e/header.jpg?t=1780668654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141620/e69582d126a8dec16f96480019dc0ad25c46045e/header.jpg?t=1780668654",
+    "coop": true
   },
   {
     "appId": 4311000,
@@ -39710,15 +39710,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205990/00a1f7e66bb8aee0791c501554774865022cabf2/header.jpg?t=1793746256"
   },
   {
-    "appId": 5317760,
-    "name": "Meat Safari Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Meat Safari's Demo is limited to ONLY SOLO play. Multiplayer is available in the full game only.This demo will give you a great TASTE of what the full game has to offer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317760/af0eaf8db84fbe6ae0a1b435b96a74e72f8f0e9a/header.jpg?t=1791557290"
-  },
-  {
     "appId": 5134740,
     "name": "Time Dungeons Demo",
     "kind": "demo",
@@ -43677,15 +43668,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258990/7bbcffe6aa2eca9cb3bbb29738d5c61ddc7a2253/header.jpg?t=1791453657"
-  },
-  {
-    "appId": 5318360,
-    "name": "Idle Purrates Clicker Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a fearless feline crew, plunder treasure-filled shores, flip mysterious coins and upgrade your way to fortune! Conquer each beach, blast enemy ships and become the richest purrate captain the seven seas have ever seen.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318360/f62cfd09e51ebfd902ecf308779a526f489c33d4/header.jpg?t=1791453151"
   },
   {
     "appId": 5339290,
@@ -54036,15 +54018,6 @@ export const verifiedGames: Game[] = [
     "description": "Flick a ball at a pen full of very cute animals. Each hit drains a stamina bar, and an empty bar sends one sailing over the fence to land on its feet. Every landing pays. Spend it on a skill tree, unlock new species, and move to a new arena.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299010/fa9b64eed4cd0b7bf64248ad1e1c6dc7cfcfff73/header.jpg?t=1793045327"
-  },
-  {
-    "appId": 5317210,
-    "name": "Agile Team Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Agile Team is a humorous narrative business management game where you step into the role of a Product Owner. Focus on the human side of software delivery: conflicting priorities, executive misunderstandings, office politics, sprint compromises, and the absurdity of modern software development.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317210/1561ad9be7f672d46211cc7d5e0a656e9dd75c71/header.jpg?t=1792802288"
   },
   {
     "appId": 5322850,
@@ -76975,8 +76948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a challenging 2D action platformer with RPG elements inspired by games like Castlevania and Dark Souls. Skelethrone: The Prey is a free prequel to the main game, setting the stage for the events that will unfold throughout Skelethrone: The Chronicles of Ericona campaign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139870/header.jpg?t=1785498984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139870/header.jpg?t=1785498984",
+    "coop": false
   },
   {
     "appId": 2857940,
@@ -91367,7 +91340,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Raise a settlement, gather an army and hold your ground: the world lives while you sleep.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417990/26fa4a400145cc32359f7633a2d438b78171037b/header.jpg?t=1794508340"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417990/26fa4a400145cc32359f7633a2d438b78171037b/header.jpg?t=1796939043"
   },
   {
     "appId": 2154250,
@@ -97243,8 +97216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape the Exodus, a ship attacked by an encroaching corruption, and embark on a supernatural adventure to explore the various levels of the vessel. Try to survive against dangers and find the solution to challenging puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137740/header.jpg?t=1793895504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137740/header.jpg?t=1793895504",
+    "coop": false
   },
   {
     "appId": 2226800,
@@ -99106,8 +99079,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a simple and highly challenging 2D puzzle game for those who like to think but are too lazy to remember. By sharing stage codes, players can play the same stage even if they have just downloaded the game. Move the boxes in the stage and reach the goal to clear the stage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141100/header.jpg?t=1717597259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141100/header.jpg?t=1717597259",
+    "coop": false
   },
   {
     "appId": 2259270,
@@ -101041,8 +101014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fraim is a fun survival rhythm aim trainer that makes you improve faster by challenging you to your fullest with difficulties and level overrides. Miss too many targets and it's game over! Focused mostly on fast small adjustment shots which are highly relevant to high-skilled FPS.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138290/header.jpg?t=1673881366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138290/header.jpg?t=1673881366",
+    "coop": false
   },
   {
     "appId": 2174600,
@@ -103489,8 +103462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Inspired by the likes of LSD: Dream Emulator and Yume Nikki, explore a liminal, inhuman, and colossal world in this relaxing puzzle platformer. Discover new types of movement as you wander strange yet familiar landscapes, slowly uncovering the story of where you were and where you will be.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137790/header.jpg?t=1663846299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137790/header.jpg?t=1663846299",
+    "coop": false
   },
   {
     "appId": 1966500,
@@ -103534,8 +103507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An exploration game set in a surreal dreamscape full of projections. Piece together past recollections and elusive memories. Make a choice as the reality and dreamed world begins to blur...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136210/header.jpg?t=1795125840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136210/header.jpg?t=1795125840",
+    "coop": false
   },
   {
     "appId": 1886120,
@@ -103561,8 +103534,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Multiplayer ‘couch game’ that can be played up to 4 players. The primary purpose is to defeat others by hitting a ball so that it collides with the target, inflicting damage in the process.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136450/header.jpg?t=1667167452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136450/header.jpg?t=1667167452",
+    "coop": true
   },
   {
     "appId": 2122040,
@@ -132509,15 +132482,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5318760,
-    "name": "Downcave Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318760/f4e7d241d9d6198ad1f456c91ce01670810d0dac/header.jpg?t=1790841524",
-    "coop": false
-  },
-  {
     "appId": 5234180,
     "name": "4 SCREENS, 1 PUTT Demo",
     "kind": "demo",
@@ -132866,15 +132830,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "a short but incredibly touching experience.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165060/header.jpg?t=1766311554",
-    "coop": false
-  },
-  {
-    "appId": 5318100,
-    "name": "KRIS: The Last Good Summer Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5318100/e225273c64a08d40e599d6e86648208126a9a3d7/header.jpg?t=1790750437",
     "coop": false
   },
   {
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Fishcremental is a ridiculously cozy underwater adventure where you catch super cute fish, discover game-changing upgrades, and fill the whole sea with satisfying firework glory.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223070/455fb1309fc100cb25d8ace65e7023884360d5eb/header.jpg?t=1793244222",
+    "coop": false
+  },
+  {
+    "appId": 2610640,
+    "name": "Critical Failure",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This is a horror zombie apocalypse wave based survival game that changes as the show evolves, you get a new experience for each episode of &quot;CRITICAL FAILURE&quot; released on YOUTUBE.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610640/c9251705a2502c07a7994d34d15649cdabba3f77/header.jpg?t=1792425482",
+    "coop": true
+  },
+  {
+    "appId": 2491710,
+    "name": "Asurya's Embers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Asurya’s Embers is a 1st-person, single-player, bow-and-arrow shooter set in an ancient Himalayan village plagued by an environmental disaster. Find safety in the shadows from the blazing heat waves as Dawa, a bow-wielding hero who protects her village from the vengeful sun god, Asurya.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491710/header.jpg?t=1709766155",
+    "coop": false
+  },
+  {
+    "appId": 2835490,
+    "name": "怪異ジャッジ・ラビリンス",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "不思議な世界にとびこむ、探索型カジュアル推理ファンタジー！ ヒントを得るたび主人公の様子がおかしくなっていき…",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835490/header.jpg?t=1709763489",
+    "coop": false
+  },
+  {
+    "appId": 2845260,
+    "name": "100 March Cats",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "🌸🌹🐾100 March Cats - Join the cutest adventure in the lovely themed 🌷🌸🐈 locations full of cats! Explore the charming hand-drawn artwork of the women day places and Cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845260/header.jpg?t=1744908089",
+    "coop": false
+  },
+  {
+    "appId": 2835410,
+    "name": "Pipe Escape",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 2D puzzle game with a spin! Make your way through obstacle courses of pipes, water streams and bats as fast as you can whilst spinning out of control.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835410/header.jpg?t=1744763316",
     "coop": false
   }
 ];
