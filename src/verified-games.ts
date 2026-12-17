@@ -3109,15 +3109,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213740/d5b104a7428b253b7797bc25c1e92e1bc2dcaebb/header.jpg?t=1792944682"
   },
   {
-    "appId": 5308700,
-    "name": "Syncblade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A rhythm game where you can play any song thanks to our advanced music analysis system, or create and share custom levels with players around the world. Play as Akemi, a unique samurai girl, and slash through waves of Zombeats to the beat of the music you love.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308700/0dfc73198b540c30dcd5d67213528d27aaac8038/header.jpg?t=1796485945"
-  },
-  {
     "appId": 5309920,
     "name": "Alien Archeologist Demo",
     "kind": "demo",
@@ -4106,8 +4097,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Idle Clans offers the classic MMORPG grind and experience we all know and love, but in a way that respects your time. Dozens of skills, clans, a player-driven economy, quests, bosses, raids and more. Frequently updated and shaped by the community.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103530/header.jpg?t=1792238953"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103530/header.jpg?t=1792238953",
+    "coop": true
   },
   {
     "appId": 212160,
@@ -39287,15 +39278,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380460/7cc436d2cce7b84ec6646d26df7232237cd84817/header.jpg?t=1795438855"
   },
   {
-    "appId": 5308890,
-    "name": "Everything In Its Place Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy organizing game with a cold draft running through it. Sort, shelve and label the supplies of an abandoned shelter, and every corner you tidy pushes the dark back. Restore the lights, open the sublevels below, and turn somewhere unlivable into a home. Atmospheric horror. No jump scares.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308890/e7ae03b750d0f25d71cd66de190d1b6879d8b81e/header.jpg?t=1791808302"
-  },
-  {
     "appId": 5303910,
     "name": "MusicManiaz Demo",
     "kind": "demo",
@@ -45137,15 +45119,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364090/0815e25f85536ee1ca8349d78dc8ff25fa554ecc/header.jpg?t=1791980455"
   },
   {
-    "appId": 5309330,
-    "name": "Fantorob Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Save Carry♥️Try out Fantorob for FREE and carry your progress to the game once you're done testing it. All progress done in the demo is carried to your save files in the game.Play aroundGrindExploreCraftDEMO ContentThis is a slice of the final game so you can have a taste of the final experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309330/a695bcf29b7c1aaa8c13c13048f8162f0aa675b7/header.jpg?t=1791374174"
-  },
-  {
     "appId": 5192660,
     "name": "Merc Commander Demo",
     "kind": "demo",
@@ -48897,15 +48870,6 @@ export const verifiedGames: Game[] = [
     "description": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321980/0786efa422220668bce4f11d551468888d8fca35/header.jpg?t=1792511058"
-  },
-  {
-    "appId": 5309120,
-    "name": "Grazed - Incremental Arcade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Every kill means brushing past death. Grazed is a skill-based incremental arcade game: graze enemies with your blades, build your combo, and ignite absurd powers. Runs last seconds to minutes. Beat your score, upgrade, repeat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309120/6a391564b691892dbd1001f934ea1420db1bebab/header.jpg?t=1794597354"
   },
   {
     "appId": 5273720,
@@ -57125,15 +57089,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235320/6c9dc2b130af5841644511804a2e8ce586b4c223/header.jpg?t=1793070681"
   },
   {
-    "appId": 5309050,
-    "name": "Chiki Poki: Rush🎉 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The cutest cleanup operation in the world. A fast, hands-on incremental game. Take down the copycat &quot;Chippies&quot;, collect Star Candy, and keep your Ultimate going forever! Grow stronger with every material you gather — until the &quot;Chippy King&quot; falls!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309050/f7016fde214d5e75721ed4251100a8fa7125f702/header.jpg?t=1791441299"
-  },
-  {
     "appId": 5310580,
     "name": "Manikin Mimic Demo",
     "kind": "demo",
@@ -59200,8 +59155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Sculpt your island, design places for other players to explore, and even set traps or create puzzles in the Lost Skies: Island Creator! Each island tells its own story; are you ready to craft yours?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102670/e255bcd0140e1229063e9d6111470136ad1bdce7/header.jpg?t=1793981109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102670/e255bcd0140e1229063e9d6111470136ad1bdce7/header.jpg?t=1793981109",
+    "coop": false
   },
   {
     "appId": 3330390,
@@ -84851,7 +84806,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Face off against your friends with up to 16 players online, in a chill mode or a competitive mode, where each map contains fun hiding spots.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640720/header.jpg?t=1710195885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640720/header.jpg?t=1796936539"
   },
   {
     "appId": 2357760,
@@ -84896,7 +84851,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Three Kingdoms: Battle of Generals is a multi-player online real-time strategy game based on the Three Kingdoms history which recreates realistic landscapes in the world map. Look out for flank attacks and road blocks from your enemies when you explore the open world and build your city.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605780/header.jpg?t=1712823510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605780/header.jpg?t=1796745545"
   },
   {
     "appId": 1710740,
@@ -87496,8 +87451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run through each level as Pep-Pel! a goofy red goblin thing. In this beautifully hand drawn game. play through tons of fast-paced and difficult levels, each with there own challenge to master!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102750/header.jpg?t=1702664228"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102750/header.jpg?t=1702664228",
+    "coop": false
   },
   {
     "appId": 2519880,
@@ -101617,8 +101572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Monstir Iradicator is a game about saving the galaxy of Icoa, Traverse 4 different planets and destroy the Monstirs residing there. This game is based off of games like Asteroids following a similar Shoot 'Em Up style gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103690/header.jpg?t=1666415131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103690/header.jpg?t=1666415131",
+    "coop": false
   },
   {
     "appId": 2162960,
@@ -103948,8 +103903,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pop all balls in the level before you rush to the goal, in under 60 seconds. You need to jump, run, avoid obstacles to successfully clear each level. Make sure to efficiently pop balls or else, you won`t be able to clear levels in time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102410/header.jpg?t=1663145490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102410/header.jpg?t=1663145490",
+    "coop": false
   },
   {
     "appId": 2129000,
@@ -104335,8 +104290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "One of the features of the game is to let you experience the feeling of being an official. As a local official, when faced with the temptation of power and money, it is up to you to decide whether to abide by yourself or be corrupt.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103160/header.jpg?t=1662048056"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103160/header.jpg?t=1662048056",
+    "coop": false
   },
   {
     "appId": 2077460,
@@ -104515,8 +104470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome new warriors looking for their dream weapon, collect the needed resources, craft and sell them their desired weapon. Upgrade your garden so you can collect exotic resources and complete more lucrative recipes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102500/header.jpg?t=1792487237"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102500/header.jpg?t=1792487237",
+    "coop": false
   },
   {
     "appId": 2113990,
@@ -104785,8 +104740,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Super Ball Mania is an action-packed minigame-based party game. Compete against your friends to earn the most points by the end of the game, and become a Super Ball Maniac.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101990/header.jpg?t=1661319456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101990/header.jpg?t=1661319456",
+    "coop": true
   },
   {
     "appId": 1985660,
@@ -104839,8 +104794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Player via different parallel universe to save the human world witch be covered by monsters. Player will express iron universe、copper universe、silver universe、gold universe.Finally,to challenge the boss ”Double Aquamans“，to save the princess and king..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102880/header.jpg?t=1660479820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2102880/header.jpg?t=1660479820",
+    "coop": false
   },
   {
     "appId": 2099440,
@@ -130691,15 +130646,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5309230,
-    "name": "Pre-Warp Age Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309230/1f0acdec26afaa08e413b4a7ae533ac965aef7b5/header.jpg?t=1791475727",
-    "coop": false
-  },
-  {
     "appId": 5090460,
     "name": "FIND KITTENS 12: Pirates Demo",
     "kind": "demo",
@@ -134855,6 +134801,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Escape from the suspicious space by eluding [them].",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875300/header.jpg?t=1739208051",
+    "coop": false
+  },
+  {
+    "appId": 5217310,
+    "name": "Deadzone Cleanup Crew Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "In this incremental game, scavenge scrap, upgrade your base, hire survivors, and clear zombie-infested zones in Deadzone Cleanup Crew, a click-to-clear game with escalating waves, bosses, and big satisfying numbers!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217310/aa95ad9bd54cadca5767c6d82834aa8cac9c8898/header.jpg?t=1794708904",
+    "coop": false
+  },
+  {
+    "appId": 5173020,
+    "name": "PROCEDURE ZERO Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173020/ba486d96282ae97c6a575d2f0d811bec38a9db83/header.jpg?t=1795301654",
+    "coop": false
+  },
+  {
+    "appId": 5211380,
+    "name": "LITA Protocol Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Power on an old computer and meet LITA. Together, you will explore how computer memory works through a series of puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211380/fb3ddd81818e0bf1165bdf3be23830b5a2d639ea/header.jpg?t=1789407040",
+    "coop": false
+  },
+  {
+    "appId": 5225170,
+    "name": "Novo: The Colony Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Experience the first 5 days of Novo: The Colony with full gameplay, no restrictions, straight from the start of your colony's story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225170/2d915ca4edc88caf320574c9e5db43b041d65801/header.jpg?t=1789405384",
+    "coop": false
+  },
+  {
+    "appId": 5168080,
+    "name": "Apprentice of Darkness Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168080/dc2f1090f2e7b6f869c77dd13657da9bb9149ced/header.jpg?t=1792173529",
+    "coop": false
+  },
+  {
+    "appId": 4662630,
+    "name": "ScrapCrew: Running on Fumes Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4662630/97d24b428d7fe8e5e128ab28e8c2217d14723943/header.jpg?t=1789404958",
     "coop": false
   }
 ];
