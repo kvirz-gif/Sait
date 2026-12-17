@@ -4088,8 +4088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Tanks: HEAT is the first ever hero-driven tank action game. Choose your Agent, personalize your tank, and combine skill and strategy to dominate the battlefield.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/ebc855a218b28d4ff5ddebc2766f0ad2427f11c9/header_alt_assets_5.jpg?t=1796736502"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/ebc855a218b28d4ff5ddebc2766f0ad2427f11c9/header_alt_assets_6.jpg?t=1797409162",
+    "coop": true
   },
   {
     "appId": 563560,
@@ -20000,15 +20000,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391110/25b18ee2287cbbc8e3139dc021954cbe85179326/header.jpg?t=1794313689"
   },
   {
-    "appId": 5307590,
-    "name": "Avalon: Legacy Edition Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Try the free demo of Avalon: Legacy Edition. Explore a distant world, face dangerous creatures and discover the first secrets of this classic 2D RPG, faithfully recreated by its original makers for modern systems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307590/e8b04663768a397ee90a086cd615281882306f78/header.jpg?t=1793002122"
-  },
-  {
     "appId": 5448670,
     "name": "Brick by Brick: Build and Play Demo",
     "kind": "demo",
@@ -25319,15 +25310,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129550/d9e11a41b0438b7106831521fd15f74acffce543/header.jpg?t=1792429323"
   },
   {
-    "appId": 5307870,
-    "name": "Pool of Radiance: Ruins of Myth Drannor Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Pool of Radiance: Ruins of Myth Drannor is a turn-based party RPG set in the Forgotten Realms. Build a band of heroes, descend into the haunted elven ruins of Myth Drannor, and use tactical positioning, spellcraft and steel to stop a dracolich from corrupting the realm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307870/9f321b417384e564abad23567ace0d8b3faf528c/header.jpg?t=1793792632"
-  },
-  {
     "appId": 5346090,
     "name": "Mow and Move Demo",
     "kind": "demo",
@@ -25335,24 +25317,6 @@ export const verifiedGames: Game[] = [
     "description": "Take control of M-42 in a relaxed incremental mowing game. Cut through fields of engineered grass, turn each harvest into upgrades, and reach farther with a stronger mower. Recover useful equipment along the way and work at your own pace.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346090/ac6b916e7664f177095cc1d4a40f2e2c3206cd36/header.jpg?t=1794307510"
-  },
-  {
-    "appId": 5307890,
-    "name": "Ecstatica II Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Ecstatica II is a dark fantasy action-adventure built from a one-of-a-kind ellipsoid world. Return as a prince to a kingdom sacked by demons under a blood-red sky. Cast spells and trade blows to restore the shattered Elder Sign and free the sorceress Ecstatica.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307890/2269f392b03001fcc720a4c21f8c4690866217c1/header.jpg?t=1792432125"
-  },
-  {
-    "appId": 5307880,
-    "name": "Ecstatica Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Ecstatica is a pioneering survival-horror adventure set in the demon-cursed medieval village of Tirich. Explore a world rendered entirely from ellipsoids, sneak past or fight off nightmarish creatures, solve puzzles, and lift the curse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307880/1332b3a4ee96aee6b3449fe1faad083136ac1b06/header.jpg?t=1792432069"
   },
   {
     "appId": 4765850,
@@ -80602,8 +80566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Summon Masters&quot; is a fair online turn-based strategy card game, allowing players to formulate their own decks with various cards for free battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100140/header.jpg?t=1708347574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100140/header.jpg?t=1708347574",
+    "coop": true
   },
   {
     "appId": 2690970,
@@ -88792,8 +88756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tiles II is a battle royale in which you must conquer as much territory as possible. Challenge your friends through many game modes and a great customization of gameplay, as well as a map creator to make your own arenas !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100730/header.jpg?t=1705263196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100730/header.jpg?t=1705263196",
+    "coop": true
   },
   {
     "appId": 2311220,
@@ -92599,8 +92563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Metro Manager LA is a strategy simulation game about connecting communities throughout Los Angeles. Manage maintenance, security, wait time, and train capacity as you attempt to keep the riders of Los Angeles happy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099280/header.jpg?t=1745344414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099280/header.jpg?t=1745344414",
+    "coop": false
   },
   {
     "appId": 2286320,
@@ -96118,8 +96082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cut down Thousands of enemies, from the undead to the mysterious creatures of the night to save the world from the impending doom, Rune Break is a Fantasy Rogue-lite where you fight hordes of enemies with casual elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100040/header.jpg?t=1679812310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100040/header.jpg?t=1679812310",
+    "coop": false
   },
   {
     "appId": 2173920,
@@ -101320,8 +101284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dark Maidens is a side scrolling action game where you fight through hordes of enemies to test your metal against the strongest of foes. It has an advanced combat system in which you can light attack, heavy attack, block, fake out, and dodge. Don't expect an easy win as the enemies fight back!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099150/header.jpg?t=1758223261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099150/header.jpg?t=1758223261",
+    "coop": false
   },
   {
     "appId": 2111470,
@@ -101491,8 +101455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race head-to-head against up to 9 friends in BarjiKart! Choose from different Items to aid you in finishing 1st place!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100980/header.jpg?t=1667040313"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100980/header.jpg?t=1667040313",
+    "coop": true
   },
   {
     "appId": 2076840,
@@ -104839,8 +104803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Roguelite Overpowered Wizard Simulator. Slay hundreds of cultists using the power of ancient cards and your magical steampunk arsenal. Choose from a diverse set of cards to create unique, game-breaking builds and shoot down the horde trying to stop you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101600/header.jpg?t=1664130969"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101600/header.jpg?t=1664130969",
+    "coop": false
   },
   {
     "appId": 1930440,
@@ -104884,8 +104848,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's a nice sunny day in Neo-Tartaria and ruthless killer Harry Pippels and his pretend friend Humpty-Ho are guzzling down some sprutzels and racking up a debt at the bar. Their life of luxury is soon interrupted however when the Elder Demon's diabolical crypto schemes threaten the lands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099440/header.jpg?t=1740855941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099440/header.jpg?t=1740855941",
+    "coop": false
   },
   {
     "appId": 2092130,
@@ -104911,8 +104875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Story Walker&quot; is a leisure collection puzzle solving Chinese game. The game tells the story of the new book wizard entering the book world to collect elves.Players need to control the hostess to explore in the scene, and have a small journey with the game characters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101220/header.jpg?t=1661532274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101220/header.jpg?t=1661532274",
+    "coop": false
   },
   {
     "appId": 1952780,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A turn-based bullet-hell JRPG game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082240/8aa9f047fe44c1c868191dce9a6e00b40b1e3a9b/header.jpg?t=1796963735",
+    "coop": false
+  },
+  {
+    "appId": 2789750,
+    "name": "捕鱼大玩咖",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《捕鱼大玩咖》是一款刺激有趣的捕鱼游戏，让您沉浸在海底的奇妙世界中，探索栩栩如生的鱼种，体验精彩刺激的玩法，享受极致的捕鱼乐趣，金币爆屏的爽快体验！亿万金币免费拿，万倍炮台轻松打，问鼎捕鱼榜首，承包整个海洋！游戏不仅保留了经典街机玩法，还增加了核爆战场、摇钱树等全新玩法，爆率更高，福利更多，画面更炫酷。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2789750/header.jpg?t=1712937033",
+    "coop": false
+  },
+  {
+    "appId": 2763430,
+    "name": "Soundelta",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "The spinny triangle rhythm game. Featuring a growing roster of songs, music synced VFX, and a powerful editor for custom maps.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763430/header.jpg?t=1768939017",
+    "coop": false
+  },
+  {
+    "appId": 939970,
+    "name": "Pixel Puzzles Aardman Jigsaws",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Pixel Puzzles Aardman Jigsaws is a traditional style jigsaw puzzle game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939970/header.jpg?t=1713206769",
+    "coop": false
+  },
+  {
+    "appId": 2875300,
+    "name": "The Echo Escape",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Escape from the suspicious space by eluding [them].",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875300/header.jpg?t=1739208051",
     "coop": false
   }
 ];
