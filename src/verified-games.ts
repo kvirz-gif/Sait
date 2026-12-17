@@ -35588,15 +35588,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342620/092bcf5c1f8ba274723bf59f1dd26ba5f728fbf7/header.jpg?t=1795693823"
   },
   {
-    "appId": 5327900,
-    "name": "Red Rising Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Fight for dominance with up to 6 players in the official digital adaptation of the award-winning board game. Assemble a hand of followers, chain together powerful combos, and lead your house to victory in this clash of cards set in the dystopian world of Red Rising.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327900/2e40a13bb45dd63d9efe2343ef702f890734c6da/header.jpg?t=1792648540"
-  },
-  {
     "appId": 5381410,
     "name": "Chad Billionaire Demo",
     "kind": "demo",
@@ -39690,15 +39681,6 @@ export const verifiedGames: Game[] = [
     "description": "A real-time strategy roguelite where your army fights on its own. Deploy heroes, mechs and support down the lanes, take the control points and break the enemy base. Between missions, enemy factions reinforce, counterattack and fight over territory. Campaign solo or co-op.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1796660279"
-  },
-  {
-    "appId": 5327780,
-    "name": "Junkyard Reseller Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Explore abandoned junkyards, discover valuable items, clean and restore them, then sell them for profit. Expand your land, hire workers and delivery drivers, and turn a small resale operation into your own junkyard empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327780/c88a1864c67b9c8100701c8d384dfdc24c39bf62/header.jpg?t=1791552677"
   },
   {
     "appId": 4776550,
@@ -53748,15 +53730,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334090/6dad96f16f453c5dfc2e049c256e8527e745b6ae/header.jpg?t=1790973487"
-  },
-  {
-    "appId": 5328480,
-    "name": "THE GRAVES VIGIL Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The Graves Vigil is an atmospheric psychological horror game with point-and-click elements. Alone in the Graves estate, you must survive until five in the morning: spot anomalies, guard your sanity, and keep the house from sinking into darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328480/41e25842ee4cd4e1eeb94d3a6d76fcf6953868ee/header.jpg?t=1790841382"
   },
   {
     "appId": 5334290,
@@ -75193,8 +75166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "March 2012, Nagano. The brave and clever high school girl, Chio Aozora, is facing a major crisis: she doesn’t have enough money to buy a croquette! Navigate through the streets and alleys of Nagano, interact with a variety of characters, solve complex puzzles, collect 380 yen, and buy a croquette!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167960/a0356eadf036626e2187ee90ede2b46fa85cb115/header.jpg?t=1792140948"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167960/a0356eadf036626e2187ee90ede2b46fa85cb115/header.jpg?t=1792140948",
+    "coop": false
   },
   {
     "appId": 2906350,
@@ -80737,8 +80710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CantEscapeTheBackrooms is a single player horror game. Explore numerous treacherous and dangerous levels, avoid contact with evil entities, and do whatever it takes to find your way out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169140/header.jpg?t=1704225829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169140/header.jpg?t=1704225829",
+    "coop": false
   },
   {
     "appId": 2679430,
@@ -91456,8 +91429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Attic Panic is a 2-4 player top-down supernatural rogue-like shooter where you play as possessed toys that battle each other to entertain the Entity, which grants players unique powers and abilities at the end of each round.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168760/header.jpg?t=1688338761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168760/header.jpg?t=1688338761",
+    "coop": true
   },
   {
     "appId": 1863390,
@@ -96316,8 +96289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "With less pieces and a smaller board size, Shong is the smallest brain board game you'll never play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167760/header.jpg?t=1717362053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167760/header.jpg?t=1717362053",
+    "coop": true
   },
   {
     "appId": 2302870,
@@ -96721,8 +96694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Manage your racing team, driver and a car, prepare setups and strategy for every race, plan your season and budget, analyze race telemetry.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169220/header.jpg?t=1793784451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169220/header.jpg?t=1793784451",
+    "coop": true
   },
   {
     "appId": 2119740,
@@ -97199,7 +97172,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A five-minute heist card game. Flip mugshot cards against a rival crew, ride one shared alarm, and bag it before it blows. Every take you earn comes back graded, slabbed, and Steam-tradable.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278650/8e3deb83990e9d4f3d659bcc973f566a9adbb37c/header.jpg?t=1794492286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278650/8e3deb83990e9d4f3d659bcc973f566a9adbb37c/header.jpg?t=1797448087"
   },
   {
     "appId": 4667790,
@@ -97351,7 +97324,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nazi Zombies is a cooperative survival game where players fend off escalating waves of Nazi zombies, earning points by killing zombies and repairing barriers to buy weapons, upgrades, perks, and unlock new map areas to maximize their survival.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044350/459aa5c8dd39c8f2cfec052233af0970623d269d/header.jpg?t=1794931032",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044350/459aa5c8dd39c8f2cfec052233af0970623d269d/header.jpg?t=1797451924",
     "coop": true
   },
   {
@@ -99592,8 +99565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "錬金術師の女の子「無法ちゃん」と、彼女の錬金術を邪魔する「神獣」。襲ってくる神獣を、音楽のリズムにノリながら撃退する、新感覚「リズム防衛シューティングゲーム」！周囲6方向から襲ってくる神獣を、3方向に撃てる魔法を使って撃退しましょう！ただし、操作はリズムに合わせて！音楽のリズムにノリながら、ノリノリで操作してみましょう！どこから神獣が来るかを見張る「防衛」の忙しさと、音楽のリズムにノる「リズム」の気持ちよさ、それらが合わさり、最高の体験を生み出す新感覚リズムゲーム！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169790/header.jpg?t=1671175418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169790/header.jpg?t=1671175418",
+    "coop": false
   },
   {
     "appId": 1930340,
@@ -100249,8 +100222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 3D platformer like you've never seen before, you must climb a mountain, by controlling a ball with six legs, a key for each leg, jump, roll and fall until you have mastered it. If you seek a challenge, this is it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167880/header.jpg?t=1680536722"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2167880/header.jpg?t=1680536722",
+    "coop": false
   },
   {
     "appId": 2203130,
@@ -100636,8 +100609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Narrative through Interact Button. In The Rural Village of Nagoro is a short, side-scrolling game with minimalist gameplay 'Interact button’ to tell a fate that falls on Nagoro village. Explore and press ‘F' button’ to greet all cheerful neighborhoods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168600/header.jpg?t=1778197215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168600/header.jpg?t=1778197215",
+    "coop": false
   },
   {
     "appId": 1372430,
@@ -101239,8 +101212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A mysterious senpai. A serial murder case that has taken the world by storm. And a giant, shadowy fish swimming at my feet... What if all of them are connected and surround me like a circle? What should I do?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168610/header.jpg?t=1758470433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2168610/header.jpg?t=1758470433",
+    "coop": false
   },
   {
     "appId": 2074530,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Dive into the complete gameplay loop of Super Piotr Deluxe: Explore the first level theme, master procedural runs, and unleash six different weapons against enemy hordes precision platforming meets neon bullet-heaven chaos!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119110/b05cc6a250f9d310d8b224a335d5d0ee3a01f3cf/header.jpg?t=1794710223",
+    "coop": false
+  },
+  {
+    "appId": 2795860,
+    "name": "Looking For Cats In a Badly Drawn Forest",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Look around the house, mountain peaks and forest to find 300 cats hidden in the most unexpected places!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2795860/header.jpg?t=1707430802",
+    "coop": false
+  },
+  {
+    "appId": 493100,
+    "name": "BellyBots",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Ladies and gentlemen. Load your guns!Teleport into our roomscale reimagination of an 80s arcade action game. Warning:You will have to move... A LOT! :D",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493100/header.jpg?t=1744634692",
+    "coop": false
+  },
+  {
+    "appId": 2750680,
+    "name": "타부티(TAVUTI)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "TAVUTI's adventure to regain the power of the Whale God and rescue the kidnapped COCOSI!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2750680/header.jpg?t=1713975908",
     "coop": false
   }
 ];
