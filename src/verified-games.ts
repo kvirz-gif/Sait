@@ -35462,15 +35462,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5385900/fe05fc1bb72af55509691eef3d4ea93e19eb00c9/header.jpg?t=1791939070"
   },
   {
-    "appId": 5314910,
-    "name": "Your Friends Vs Hidebehind Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314910/039864eac08427d049f9377ef23116b564e28c8c/header.jpg?t=1791936683"
-  },
-  {
     "appId": 5400320,
     "name": "HAZPIT Demo",
     "kind": "demo",
@@ -44966,15 +44957,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200340/4526ee7894988dc1db0ddb32b7515b662d3018e9/header.jpg?t=1792822685"
   },
   {
-    "appId": 5314890,
-    "name": "Brush Rush Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Paint your own parkour path to escape in this new &quot;Brush Rush&quot; multiplayer, casual, tag game! Runners try to escape by painting 3D paths around a parkour map to hide from the chasers who get super human movement, a paint shotgun, and a pair of boxing gloves. Public matches and streaming is welcome!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314890/f3b4e63aec83e537939dc6cf5857b3c3407cf140/header.jpg?t=1791378850"
-  },
-  {
     "appId": 4740760,
     "name": "Prime World Legends Demo",
     "kind": "demo",
@@ -49160,15 +49142,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329670/439f4803ad8b610787ef812ebfae35799049e342/header.jpg?t=1791228476"
   },
   {
-    "appId": 5314980,
-    "name": "Tsukumo SNAP! Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314980/f13db67847a6b0c5f9f446628f7a4b31dc69431e/header.jpg?t=1791226878"
-  },
-  {
     "appId": 5338890,
     "name": "Cups and Curses Demo",
     "kind": "demo",
@@ -52758,15 +52731,6 @@ export const verifiedGames: Game[] = [
     "description": "Get hopelessly misunderstood by your two best friends. One of you goes blind, one goes deaf, one loses their voice, and no puzzle here can be solved by one person. Can the three of you work out how to understand each other?",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117640/4055ef0110d22f3275d0a9c7a8d4711a23129ad8/header.jpg?t=1795277552"
-  },
-  {
-    "appId": 5315160,
-    "name": "LET'S GO! PANJANDRUM Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5315160/d83b26d2d4a55b26ba10455608eee6cbda6588ef/header.jpg?t=1790961822"
   },
   {
     "appId": 5254200,
@@ -87883,8 +87847,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Wobble Warriors is a 1-4 player ragdoll fighting couch co-op game. In this dungeon crawler, you and your friends play as some wobbly dragons on a mission to conquer the goblins who stole your gold. Jump, dash, ground pound, and bonk your way to victory by clearing each room.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130080/header.jpg?t=1693000840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130080/header.jpg?t=1693000840",
+    "coop": true
   },
   {
     "appId": 2261680,
@@ -88594,8 +88558,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Discover a post-apocalyptic world Collect resources and manage people Build your colony on the remains of an oil tanker Prepare supplies and vehicles for a dangerous expedition. Complete challenging tasks from the council of elders",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130380/header.jpg?t=1728241360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130380/header.jpg?t=1728241360",
+    "coop": false
   },
   {
     "appId": 2489090,
@@ -89720,7 +89684,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Yokai Idle is a relaxing idle RPG inspired by Japanese folklore. Collect over 50 Yokai, train skills, craft equipment with powerful modifiers, and create unique builds as you progress through the historical Ages of Japan and guide the island of Onigashima into a new era 🎎",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789320/3006e9fe338551fa8a67f2de47449c311aef5a32/header.jpg?t=1796472864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789320/3006e9fe338551fa8a67f2de47449c311aef5a32/header.jpg?t=1797207494"
   },
   {
     "appId": 4881150,
@@ -89828,7 +89792,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Roll dice, command mana, fight on a hex board with up to 6 factions. Five elements — Fire, Water, Earth, Wind, Void — carry unique effects and counters. Read rivals through mana layout, resources, and positioning. Build your Hunter, conquer Challenges, Survival, or Demon &amp; Hero. Tactics and luck.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919990/c24bde3d33432e65d95e5ec26a47ed8cbd71897d/header.jpg?t=1788479157"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919990/c24bde3d33432e65d95e5ec26a47ed8cbd71897d/header.jpg?t=1797045102"
   },
   {
     "appId": 4753440,
@@ -90026,7 +89990,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build a simple team into an unstoppable force and crush waves of monsters in this PvE autobattler roguelike. No two runs feel the same as you make each hero your own with countless combinations and synergies to discover. Play at your own pace, get creative and take risks to beat the rifts",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425970/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1796650450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425970/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1797328258"
   },
   {
     "appId": 4906300,
@@ -90134,7 +90098,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An AI desktop Live-Action companion who truly remembers you. Featuring real conversation memory, smart memo system, emotional, and support for both local offline models and cloud APIs. she learns you grows with you. Choose from multiple beautifully animated characters,each with a unique personality.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875080/f40aacdd89ef53b99bdae7ba5df2ee248f141ea3/header.jpg?t=1784783384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875080/f40aacdd89ef53b99bdae7ba5df2ee248f141ea3/header.jpg?t=1797101986"
   },
   {
     "appId": 4795700,
@@ -90152,7 +90116,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this DEMO, you can enjoy 1 complete level of gameplay, in which you run while a Bear chases you, you can scare it away by waving a torch, while jumping over obstacles, consuming fruit to maintain your energy and discovering collectible medals for achievements, all while escaping.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799900/7f364578a9126c48ca7f13e1bd02da3066faad6f/header.jpg?t=1794419338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799900/ad0208402770430b521c1b57d1345dede9116ffc/header.jpg?t=1797462530"
   },
   {
     "appId": 3883080,
@@ -90170,7 +90134,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A roguelike card crawler where every step is a choice. Descend into dark dungeons, battle monsters, and face various encounters. Choose your gear wisely to survive and go even deeper.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4865310/11cbaaa95ca39b37c94e6a10619d6360b012bb78/header.jpg?t=1796042878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4865310/11cbaaa95ca39b37c94e6a10619d6360b012bb78/header.jpg?t=1797021080"
   },
   {
     "appId": 4456040,
@@ -90314,7 +90278,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Pilot a caged racing drone as you dodge defenses to score goals or knock opponents out of the sky! We wanted to get the core flight simulation into your hands as soon as possible so you can start practicing. Master your skills in single-player modes today and prepare for the full release.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923510/3bd3af71b9a9da61d56e16f2776f33efba451ea9/header.jpg?t=1792350205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923510/84c2ddc64ba920e0c0c54943857cc28817f083e5/header.jpg?t=1797193087"
   },
   {
     "appId": 4912860,
@@ -95605,8 +95569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hilm is a classic 3D runner with a 3rd person view. Play mode - Chapter : Clear to unlock the stage. - Randam board : Earn coins in random missions. - Spike Earn : Great for collecting coins. - Endless runner : End content Shop &amp; Costume You can purchase costumes with the coins you collect.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130740/header.jpg?t=1698410004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130740/header.jpg?t=1698410004",
+    "coop": false
   },
   {
     "appId": 744980,
@@ -100231,8 +100195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "First chapter of Memory Lost. It is a story-driven action shooter, the battles in which are built around the mechanics of mind capturing and moving into the enemy's body. First-aid kits were not delivered, there is only one magazine in the weapon - change the bodies to survive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129490/header.jpg?t=1729169125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129490/header.jpg?t=1729169125",
+    "coop": false
   },
   {
     "appId": 2177680,
@@ -100465,8 +100429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are a researcher working at a Bioweapons R&amp;D company, focusing on national security. The weapons being developed here are usually horrifying beasts that possess many different perks. In your case, one of them has escaped and it's up to you to continue your research or escape the facility.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130500/header.jpg?t=1745491478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130500/header.jpg?t=1745491478",
+    "coop": false
   },
   {
     "appId": 2207160,
@@ -101077,8 +101041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A point-and-click adventure with innovative detective mechanics. Help Ollie, a fledgling reporter on his first day at the Signal &amp; Echo newspaper, to solve the mystery behind a schoolgirl's disappearance. Developed by an ex-journalist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128530/header.jpg?t=1702808951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128530/header.jpg?t=1702808951",
+    "coop": false
   },
   {
     "appId": 1729290,
@@ -103498,8 +103462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gravity Box is a retro-styled score attack game that requires the player to frantically swap gravity in order to avoid hazards. Grab the gems, unlock cool costumes, and see how long you can last!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130230/header.jpg?t=1663955961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130230/header.jpg?t=1663955961",
+    "coop": false
   },
   {
     "appId": 1904820,
@@ -103732,8 +103696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You've been invited to a strange party at Lady Tealwoods' new mansion. It's not long until a sudden murder is revealed, and you must piece together who is lying, and who is the murderer as you uncover the secrets of the different strange guests of Tealwoods Manor.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129000/header.jpg?t=1682868262"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129000/header.jpg?t=1682868262",
+    "coop": false
   },
   {
     "appId": 2079890,
@@ -103822,8 +103786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Can you convince a demon from another realm to spare your life? Chris Isn't Alone is a visual novel horror/comedy game that gives players freedom to choose their own path towards their fate. This is a student project!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129910/header.jpg?t=1662993149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129910/header.jpg?t=1662993149",
+    "coop": false
   },
   {
     "appId": 2130590,
@@ -103831,8 +103795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Punch Fit is the answer to your exercise needs. Follow the example and punch and dodge for an easy and fun workout. Learn various combinations of punches, dodges, and rushes to make your play more exhilarating and pleasant.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130590/header.jpg?t=1740980923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130590/header.jpg?t=1740980923",
+    "coop": false
   },
   {
     "appId": 2088250,
@@ -134855,6 +134819,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A tactical pixel-art roguelite. Manage your Ki up to a lethal limit of 21. Bend the rules of the duel with special cards to alter combat conditions. Risk it all to hit exactly 21 for a Perfect Focus lethal strike. Plan your route and survive. Your strategy is your sharpest weapon.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106790/8932b466f4e0933db3c48fd21bfc97781b5d4be4/header.jpg?t=1790100086",
+    "coop": false
+  },
+  {
+    "appId": 2824230,
+    "name": "last seen online",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Look through someone else’s computer. Inspired by early “escape room” flash games.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824230/header.jpg?t=1790775981",
+    "coop": false
+  },
+  {
+    "appId": 2816920,
+    "name": "退婚后，宗主马甲藏不住",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "三天河东三天河西，莫欺少年穷！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816920/header.jpg?t=1710475794",
+    "coop": false
+  },
+  {
+    "appId": 2712420,
+    "name": "迎夢　茶釜物語",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Do I have to beat the enemy? A gentle 2D action game where you don't have to beat the enemy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712420/header.jpg?t=1710367767",
+    "coop": false
+  },
+  {
+    "appId": 2487000,
+    "name": "Yubu: The Shoeventure",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;Yubu: The Shoeventure&quot; is a 3D platformer with a twist - It let's you build your own playstyle with equipable movesets!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2487000/header.jpg?t=1713184876",
     "coop": false
   }
 ];
