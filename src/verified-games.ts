@@ -4378,7 +4378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A procedural first-person horror adventure. You are on your own after something goes terribly wrong in this top-secret containment facility. Collect items to aid in your escape and try to uncover the truth, as horror lurks behind every door. Can you make it out alive?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178380/efb81a4d472afc2251121c0d4c940d1dec4d70dc/header.jpg?t=1794788043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178380/efb81a4d472afc2251121c0d4c940d1dec4d70dc/header.jpg?t=1794788043",
+    "coop": false
   },
   {
     "appId": 2936310,
@@ -17919,15 +17920,6 @@ export const verifiedGames: Game[] = [
     "description": "A free demo of Things Left Unsaid, a tiny cozy ASMR game. Spend three quiet days piecing five broken antiques back together and finishing them with all five hand tools, then haggle with collectors at the counter, including two rounds of the Curio Gathering.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232430/6ba131af3b6e8dc51f505f13b279d76cc2187d25/header.jpg?t=1796719506"
-  },
-  {
-    "appId": 5331330,
-    "name": "History Experience: Rome Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Explore the daily life of historical Rome with an impressive level of detail and realism. Thanks to next-generation graphics, each space has been faithfully recreated, from the classical architecture of a Roman domus to the martial atmosphere of a castrum.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331330/5061d23a954bf24918930086ea3f6c66551d249e/header.jpg?t=1793181985"
   },
   {
     "appId": 5412780,
@@ -52551,15 +52543,6 @@ export const verifiedGames: Game[] = [
     "description": "Become the slasher in a retro horror-comedy bullet heaven. Hunt campers across Camp Crestwood, unlock nine brutal weapons, weaponize a fully destructible map, and survive an escalating response in this free playable slice of No Survivors. Expect dark humour and ridiculous radio chatter.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148710/5ebc246e36e3f0e222fbfbdceaf551d8d9192e01/header.jpg?t=1794677476"
-  },
-  {
-    "appId": 5330740,
-    "name": "Disconnected Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Step into the shoes of Robex, a streamer trapped in a deadly Urbex. Use your smartphone to solve puzzles, manage a reactive chat, and escape a relentless presence. Disconnected is a photorealistic horror experience designed to be completed in one sitting. Will you survive the stream?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330740/dbedb3199768639f70cb647cfd40fde50d6858ce/header.jpg?t=1790956875"
   },
   {
     "appId": 5257390,
@@ -96469,8 +96452,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "It is a drone sports game that implements the actual drone soccer game system based on VR and multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178430/header.jpg?t=1676880836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178430/header.jpg?t=1676880836",
+    "coop": true
   },
   {
     "appId": 2272070,
@@ -99268,8 +99251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Runeverse redefines the multiplayer card game genre with its innovative, captivating approach. Dive into an awe-inspiring fantasy realm, construct your deck at no cost, master your strategy, and climb to victory! Experience the thrill of a tactical 8-player Card Auto Battler that will challenge you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178010/header.jpg?t=1683056790"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178010/header.jpg?t=1683056790",
+    "coop": true
   },
   {
     "appId": 2228140,
@@ -99889,8 +99872,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "For every movie made, dozens of pictures remain missing forever. In the VR documentary experience MISSING PICTURES: Tsai Ming-Liang, the Taiwanese filmmaker looks back on his childhood in Malaysia in the 1960s.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177680/header.jpg?t=1789483247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177680/header.jpg?t=1789483247",
+    "coop": false
   },
   {
     "appId": 2177730,
@@ -99898,8 +99881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "For every movie made, dozens of pictures remain missing forever. In the VR documentary experience MISSING PICTURES: Naomi Kawase, the famous Japanese filmmaker tells a love story, involving a bicycle road trip and self-acceptance, a project she ended up abandoning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177730/header.jpg?t=1789483170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177730/header.jpg?t=1789483170",
+    "coop": false
   },
   {
     "appId": 2177720,
@@ -99907,8 +99890,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "For every movie made, dozens of pictures remain missing forever. The VR documentary experience MISSING PICTURES: Lee Myung-Se addresses the place of the father figure in Korean culture, based on the personal history of the filmmaker.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177720/header.jpg?t=1669902181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177720/header.jpg?t=1669902181",
+    "coop": false
   },
   {
     "appId": 2177710,
@@ -99916,8 +99899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "For every movie made, dozens of pictures remain missing forever. In the VR documentary experience MISSING PICTURES: Catherine Hardwicke, the American filmmaker tells how she unsuccessfully tried to adapt the cult book &quot;The Monkey Wrench Gang&quot;, a precursor to eco-activism.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177710/header.jpg?t=1789483139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177710/header.jpg?t=1789483139",
+    "coop": false
   },
   {
     "appId": 2184130,
@@ -100429,8 +100412,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help iO defend the dangerous Lava Planet in this first-person VR shooter as hordes of enemies are unleashed in increasingly difficult waves! Use your gun and shield to get to the end and then beat your high score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178180/header.jpg?t=1704823882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178180/header.jpg?t=1704823882",
+    "coop": false
   },
   {
     "appId": 1908730,
@@ -100744,8 +100727,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An online Player v Player battle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178170/header.jpg?t=1672075364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178170/header.jpg?t=1672075364",
+    "coop": true
   },
   {
     "appId": 2138290,
@@ -134855,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Classic arcade first person shooter, survive the depths of a overrun facility controlled by power AI. Can you escape?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916320/header.jpg?t=1706794478",
+    "coop": false
+  },
+  {
+    "appId": 5199470,
+    "name": "PLOW Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Take the PLOW for a Test DrivePLOW Demo is a free playable introduction to a fast side-scrolling action roguelite about driving an armed snowplow through a possessed toy apocalypse. Hold the road against corrupted Christmas toys, intercept their arcing attacks, and turn every opening into a crushing counterattack.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199470/81132e26cdb6835500100eddebccd8e7d674cb3e/header.jpg?t=1788806319",
+    "coop": false
+  },
+  {
+    "appId": 4677690,
+    "name": "Hunt in Oddwick Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Investigate a cursed medieval town as an Inquisitor. Hunt twisted manifestations of everyday objects, survive a creeping demonic miasma, and uncover the truth festering within Oddwick.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4677690/22b5394371e46d2d032bde537e3509343645f0c3/header.jpg?t=1792491400",
     "coop": false
   }
 ];
