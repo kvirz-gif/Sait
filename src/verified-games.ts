@@ -40070,15 +40070,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320990/54be355c696a4240f292a96e49046111c9dfb5d4/header.jpg?t=1791508543"
   },
   {
-    "appId": 5314610,
-    "name": "Neon Impact 360 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314610/0efef3b0cc7976b40cffed29e84e757460df0025/header.jpg?t=1791542745"
-  },
-  {
     "appId": 5370890,
     "name": "ERLIK Demo",
     "kind": "demo",
@@ -49826,15 +49817,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160600/f840b8983a34648ed8fb58883ba528b640a0183c/header.jpg?t=1792760121"
   },
   {
-    "appId": 5314380,
-    "name": "EternalCircuitBoard Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Place chips on a 6×6 board and build circuits that generate energy. Completed circuits stay on the board, generate energy every turn, and can be reused in the next circuit. Connect circuits within a limited number of turns and reach the target score.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314380/6802666dd6042a4f5f19fa4f7510ba144974820f/header.jpg?t=1793707866"
-  },
-  {
     "appId": 5255180,
     "name": "Lost Ball Demo",
     "kind": "demo",
@@ -52787,15 +52769,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5315160/d83b26d2d4a55b26ba10455608eee6cbda6588ef/header.jpg?t=1790961822"
   },
   {
-    "appId": 5314790,
-    "name": "Spot the Difference Stadium Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Find the one that doesn't belong. A board packed with near-identical characters hides a single odd one out — spot it fast, alone or against up to 8 players online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314790/50429c4b61a5a904dfeac88eab047cc18a82e543/header.jpg?t=1790961750"
-  },
-  {
     "appId": 5254200,
     "name": "Immerse Gamepack FINAL FANTASY™ XIV Online Edition Demo",
     "kind": "demo",
@@ -54146,15 +54119,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322850/6bae652b6dd29fcbddb7ebf89bf6df21a7979b97/header.jpg?t=1790785803"
   },
   {
-    "appId": 5314400,
-    "name": "Meteors Are Art Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "These days, destroying planets has become one of the hottest forms of art in the universe. The process is simple. Choose a meteor, attach some parts, and fire it at a planet. You can even choose your own judges. Would you like to join this world of art?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314400/af14bbe9cc6a03bdba3da23b2b93ef9592a01968/header.jpg?t=1790785537"
-  },
-  {
     "appId": 4987280,
     "name": "Desktop Rave Demo",
     "kind": "demo",
@@ -54252,15 +54216,6 @@ export const verifiedGames: Game[] = [
     "description": "Decorate your own elegant plates using a variety of delicious ingredients, from sushi to sweet desserts. Arrange every detail with easy controls, set the cozy atmosphere, and create the perfect presentation. Relax, learn at your own pace, and get into the flow.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288240/7ef9660ff8e76a2dba3367d81b4873799048d7f1/header.jpg?t=1790774789"
-  },
-  {
-    "appId": 5314230,
-    "name": "CASHGRAB Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "CASHGRAB is an arcade time-attack 2D platformer. Play as Joey, a duck who sold the rights to a movie adaptation of his last adventure. He has to run, jump, stomp and dash to defeat enemies and grab the cash as fast as he can because the producers want to complete the movie as fast as possible!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314230/8d0ae0bdb336c22e3cf6e8ebc8fa58066b4e7174/header.jpg?t=1792408100"
   },
   {
     "appId": 4809430,
@@ -96766,8 +96721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soul Guardians is a 2D cross-scroll action RPG game. Hired as a mercenary of the Empire, the protagonist goes on a journey to stop the conspiracy of the Dark Forces Undertaker. Raising unique characters, collecting and combining chain arts to enjoy your own hot action!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126010/header.jpg?t=1684493377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126010/header.jpg?t=1684493377",
+    "coop": true
   },
   {
     "appId": 2266270,
@@ -96820,8 +96775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Explore your warped mind while solving platforming puzzles, in an tale that will unfold the deeper you get. Delve into the suppressed memories and remember how to leave this dream. Escape before the nightmares catch up... If you dream about fruit for long enough it's bound to turn rotten.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126980/header.jpg?t=1676973614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126980/header.jpg?t=1676973614",
+    "coop": false
   },
   {
     "appId": 2308650,
@@ -97468,8 +97423,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Killfest is a fast-paced arcade FPS that fuels your adrenaline rush! Shoot and slice your way through the pit by yourself or with friends! Think fast and coordinate your assault as you progress though waves of unique and challenging foes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127300/header.jpg?t=1674332475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127300/header.jpg?t=1674332475",
+    "coop": true
   },
   {
     "appId": 2241410,
@@ -99421,8 +99376,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One day, Brichi finds a mysterious sword that suddenly transports him to an unknown land. He needs to search every island and dungeon in search of an opportunity to return home. Many dangers and obstacles await him along the way. Embark on this adventure and see it all for yourself!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126590/header.jpg?t=1782905394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126590/header.jpg?t=1782905394",
+    "coop": false
   },
   {
     "appId": 2074460,
@@ -100006,8 +99961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A future-modern arena FPS where Alpha and Bravo fight a covert war across urban zones build your loadout, master positioning, and win fast, lethal firefights.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127310/header.jpg?t=1772375031"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127310/header.jpg?t=1772375031",
+    "coop": true
   },
   {
     "appId": 2207010,
@@ -101086,8 +101041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the adrenaline rush of &quot;Poly Parkour&quot;! Jump, slide, and race through themed maps, avoiding deadly obstacles. Battle friends or challenge yourself for the best time. With no second chances, precision is key. Will you conquer the challenge and emerge victorious?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125880/header.jpg?t=1777639243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125880/header.jpg?t=1777639243",
+    "coop": false
   },
   {
     "appId": 1908240,
@@ -101554,8 +101509,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BATTLE THUNDER FRONT is a unique casual turn-based war game. The background of the game takes the Vietnam War as the theme, and players can fight in the form of small teams or large forces. The game also supports personalized configuration of battle mode for playing",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127820/header.jpg?t=1724696081"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2127820/header.jpg?t=1724696081",
+    "coop": true
   },
   {
     "appId": 2015040,
@@ -103804,8 +103759,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are Mike Goodman, joining a mission to investigate mysterious activity at an arctic base. Text-parser mystery adventure game inspired by classics of the genre, using pixel art in 3D.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128440/header.jpg?t=1729395100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128440/header.jpg?t=1729395100",
+    "coop": false
   },
   {
     "appId": 1259440,
@@ -103858,8 +103813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ice-Cream Killer is an old style platform game that will test your skills. Get ready to face one of the hardest games you've ever played.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128040/header.jpg?t=1668671415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2128040/header.jpg?t=1668671415",
+    "coop": true
   },
   {
     "appId": 2129910,
@@ -104011,8 +103966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Another Fire Emblem Clone, this one has a unique spin, overall I consider this an improved version of the previous 2 Legend of games, the game has 3 modes including the classic permanent death mode, it's slightly harder than the previous 2 Legend games I made, hope you enjoy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126970/header.jpg?t=1675199479"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2126970/header.jpg?t=1675199479",
+    "coop": false
   },
   {
     "appId": 2025750,
@@ -130079,15 +130034,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5314480,
-    "name": "IdleOS Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314480/94ff6961b0e2efc580e9e6bb4b82839541bbfeef/header.jpg?t=1791556461",
-    "coop": false
-  },
-  {
     "appId": 5331010,
     "name": "Today I... Demo",
     "kind": "demo",
@@ -134856,5 +134802,59 @@ export const verifiedGames: Game[] = [
     "description": "Morph is a casual game in which you can transform into a bunch of objects in the world of the game, chasing each other, or hiding quietly, and so on.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791300/header.jpg?t=1711329497",
     "coop": true
+  },
+  {
+    "appId": 5177470,
+    "name": "Three Kingdoms Reimagined Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
+    "coop": false
+  },
+  {
+    "appId": 5230700,
+    "name": "Corridors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230700/1401de09c2f42d5a35d773dc5f6a51e1bd5aa50e/header.jpg?t=1791038213",
+    "coop": false
+  },
+  {
+    "appId": 5204420,
+    "name": "Instar Ecdysis : Protocol Limos Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204420/20cb6001a7fd3eb7bd267edcc8b9f38c0bba0616/header.jpg?t=1792192507",
+    "coop": false
+  },
+  {
+    "appId": 5001420,
+    "name": "LOOPFANG Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001420/db419c6bed1125695625dc9bf1278bff4267658a/header.jpg?t=1789152776",
+    "coop": false
+  },
+  {
+    "appId": 5201240,
+    "name": "Project Oasis Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5201240/8eee801bc9794614df4173781962e1e4a7909c71/header.jpg?t=1792192506",
+    "coop": false
+  },
+  {
+    "appId": 5106790,
+    "name": "Burakku Jakku Samurai Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A tactical pixel-art roguelite. Manage your Ki up to a lethal limit of 21. Bend the rules of the duel with special cards to alter combat conditions. Risk it all to hit exactly 21 for a Perfect Focus lethal strike. Plan your route and survive. Your strategy is your sharpest weapon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106790/8932b466f4e0933db3c48fd21bfc97781b5d4be4/header.jpg?t=1790100086",
+    "coop": false
   }
 ];
