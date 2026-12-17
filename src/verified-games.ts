@@ -38856,15 +38856,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377470/a79400c881a851bc62341136b576e1f090e43ea4/header.jpg?t=1791722565"
   },
   {
-    "appId": 5341680,
-    "name": "Tidy Tech Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Bring a cluttered tech shop back to life, one gadget at a time. Try the opening Stockroom and Peripheral Plaza, sort scattered gear into place, and enjoy a little company from BLIP in this relaxed taste of Tidy Tech.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341680/e3115108ba2338c12da5f391e2fae56e6b9d4e30/header.jpg?t=1791720980"
-  },
-  {
     "appId": 5145380,
     "name": "The Corner's BigYear",
     "kind": "demo",
@@ -45575,8 +45566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A brutal Bullet Hell arcade experience where 20 SECONDS is all you get to WIN. Dodge cows, tentacles &amp; asteroids while grabbing space tokens in pure chaos. Are you ready to complete the most intense space mission ever??",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213990/02f8e64b3c2392a6c3c20812866aef12c2209ab5/header.jpg?t=1764811436"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213990/02f8e64b3c2392a6c3c20812866aef12c2209ab5/header.jpg?t=1764811436",
+    "coop": false
   },
   {
     "appId": 3782030,
@@ -49395,15 +49386,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339430/ef3fe6556ea1399735382c159f84a244213a422c/header.jpg?t=1791044986"
   },
   {
-    "appId": 5341690,
-    "name": "Wildfire Command '98 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A real-time wildfire command sim. You are the air attack supervisor: read the wind, the slope and the fuel, then draw the lines your tankers and helicopters fly. This demo is three complete fires from the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341690/0de3dc0b9a6da626c861e42f0f05cf699d1085b2/header.jpg?t=1793987517"
-  },
-  {
     "appId": 5160600,
     "name": "Pray & Slay Demo",
     "kind": "demo",
@@ -52615,15 +52597,6 @@ export const verifiedGames: Game[] = [
     "description": "Try 14 in-game days of a darkly funny workplace management sim with creeping horror. Plan the workload, clear emails to the beat, and decide who gets the coffee. Keep the CEO happy and your sanity intact. You're on the schedule too.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995990/e1875c23b6802e23406759d8fed7dbf630731fd7/header.jpg?t=1794088239"
-  },
-  {
-    "appId": 5341200,
-    "name": "Deck of Empires Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341200/314d80d3efb4d910503749ea67d2f27c406e91f1/header.jpg?t=1790921552"
   },
   {
     "appId": 5236080,
@@ -61982,8 +61955,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Something's Out There is a micro-horror creature hunting game, featuring multiple unique creatures across multiple maps. Hunters work together using the tools provided at base or found around the map to track down, hunt, and ultimately kill the creature of which only stories claim exist.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211260/header.jpg?t=1777035897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211260/header.jpg?t=1777035897",
+    "coop": true
   },
   {
     "appId": 2812780,
@@ -72656,8 +72629,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play space MMO in early alpha. Enlist with one of three companies, hunt aliens, fight rival pilots in the Danger Sectors, build ships and join a clan. Runs on Space3d, our own game engine written in Rust.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213580/76938e362a2683bb78c55bfe8e8f986076d4c77c/header.jpg?t=1797280404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213580/76938e362a2683bb78c55bfe8e8f986076d4c77c/header.jpg?t=1797280404",
+    "coop": true
   },
   {
     "appId": 5397330,
@@ -92699,8 +92672,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Hellchemist is an intense pve arena shooter where you will fight waves of monsters while random events will alter the way you have to play the game and makes every run unique. The game is heavily inspired by Doom and Quake. Bunny hops, shooting and a whole lot of explosions!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2210300/header.jpg?t=1726831219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2210300/header.jpg?t=1726831219",
+    "coop": false
   },
   {
     "appId": 2383970,
@@ -96794,8 +96767,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Death Swap is a first person online co-op horror game where you are stuck in a secret science facility with a horrific monster! Work as a team to save each other by swapping positions with the creature. Communicate with one another to solve tasks in order to survive and escape the science facility!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213390/header.jpg?t=1674923752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213390/header.jpg?t=1674923752",
+    "coop": true
   },
   {
     "appId": 2263970,
@@ -99440,8 +99413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Skate and roll your way up to glory in Roller Champions™. Discover a free-to-play, team PvP sports game like no other!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211280/header.jpg?t=1680646718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211280/header.jpg?t=1680646718",
+    "coop": true
   },
   {
     "appId": 2163190,
@@ -99494,8 +99467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A survival roguelike where you play a slime wandering a forest. As you eat resources and fight monsters, you evolve and get ever stronger! But as you unbalance the forest and draw attention of stronger opponents, how long can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214010/header.jpg?t=1746014685"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214010/header.jpg?t=1746014685",
+    "coop": false
   },
   {
     "appId": 2214170,
@@ -99503,8 +99476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A group of employees find themselves snowed in to the Wyoming department of defence building as a blizzard covers the state. You'll soon find out your group is not the only thing trapped in the building.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214170/header.jpg?t=1795430955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214170/header.jpg?t=1795430955",
+    "coop": true
   },
   {
     "appId": 2205380,
@@ -99773,8 +99746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A choice-based visual novel game about science, division, and the false ideology of knowledge. Each and every one of your choices will determine whether the disciplines will end in unity or complete division. The key to eternal knowledge is in your hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211970/header.jpg?t=1669824000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211970/header.jpg?t=1669824000",
+    "coop": false
   },
   {
     "appId": 2207600,
@@ -99971,8 +99944,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Did you ever have a dispute with a friend? Finally there is a way to sort out whos Snek is BIGGER!However, in SnekMP bigger does not necessarily mean better! Having a huge C... khm... Snek definitely helps, but you will also need to be quite agile to win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211660/header.jpg?t=1669285582"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211660/header.jpg?t=1669285582",
+    "coop": true
   },
   {
     "appId": 2207540,
@@ -134856,6 +134829,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974530/101af9004eee2db7686884cab5f8dfac72429b9b/header.jpg?t=1788879106",
+    "coop": false
+  },
+  {
+    "appId": 2712930,
+    "name": "在捷南逃",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "在捷南逃是一款2D橫向卷軸、角色扮演、探索的小品遊戲，以台灣捷運與生活事件作為靈感製作。你將在這趟短暫的旅程中遇見形形色色的人事物與由不同小遊戲組成的關卡，嘗試回到日常生活中...*Now the game is only available in Traditional Chinese",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712930/header.jpg?t=1702821629",
+    "coop": false
+  },
+  {
+    "appId": 2079590,
+    "name": "Dark Sun",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Accompany a wanderer through their dying world while they prepare to sacrifice their life to save it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079590/header.jpg?t=1732916523",
+    "coop": false
+  },
+  {
+    "appId": 2707190,
+    "name": "Pigbook",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A short metroidvania platformer game about a small island of pigs drawn into the worldly events of a new world ruled by a Corporation of a Dragon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707190/3efa4002da8e82451b79f7b95069b5207d0db8e4/header.jpg?t=1796303673",
     "coop": false
   }
 ];
