@@ -32723,8 +32723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "CivIdle is an idle/incremental game that allows you to lead your own civilization through thousands of years from ancient times to the modern era. Expand your territory, explore a vast tech tree, build various wonders, and trade with global players: empire must grow and numbers must go up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181940/3760e7ebee6faeb202260deee94508071b0ba09a/header.jpg?t=1780732834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181940/3760e7ebee6faeb202260deee94508071b0ba09a/header.jpg?t=1780732834",
+    "coop": false
   },
   {
     "appId": 2841320,
@@ -37169,8 +37169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Legacy's Allure is a customizable, card-based wargame with no randomness. Command warriors, beasts, and mages on the battlefield to outplay your opponent in this chess-inspired fantasy battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180040/header.jpg?t=1765406602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180040/header.jpg?t=1765406602",
+    "coop": true
   },
   {
     "appId": 4020970,
@@ -40231,15 +40231,6 @@ export const verifiedGames: Game[] = [
     "description": "Take your first steps through the jungle-choked halls of a derelict arkship adrift between the stars. Explore your new surroundings, establish a refuge and forage resources from the skeletal remains of your ancestors. Fashion what weapons you can, for the jungle is alive and hostile…",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248460/e3c4e23566e9649f495c1147295cd0300f53def8/header.jpg?t=1791476795"
-  },
-  {
-    "appId": 5332020,
-    "name": "Dravora Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A narrative roguelite where you lead desperate people across a fractured dark fantasy continent. No combat screens — every choice is made in words and every consequence follows you. Your companions have their own reasons to leave. How you survive reveals who you are.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332020/75cf3831f8171c15ee581c829527ffb1b643d2dd/header.jpg?t=1791476600"
   },
   {
     "appId": 4819270,
@@ -43318,15 +43309,6 @@ export const verifiedGames: Game[] = [
     "description": "Die Meeple is a tactical dice roguelite where every roll can change your fate. Choose your hero, upgrade your dice, collect powerful relics, and battle living chess pieces across a hand-drawn board game world full of risky choices and wild synergies.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059760/38be37061d97ee703f3fa2aa80dd9398da4b8f3c/header.jpg?t=1794517852"
-  },
-  {
-    "appId": 5332000,
-    "name": "The Coast is Clear Demo: Tidy up the Beach!",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Save the turtles and bring the beach back to life! Summer's over, and the visitors have left a mess. Collect and sort litter, upgrade your tools and restore the coral reef in this relaxing cleanup game, solo or with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332000/cb3418e65b81bab73dba2f03426cc7d5f371490a/header.jpg?t=1792572623"
   },
   {
     "appId": 5374480,
@@ -59885,8 +59867,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build the most advanced operating system ever created! Can you master the fictional simulation language of this mind-bending machine? Design circuits, automate UBITS (coloured mobile data blocks), and optimize your system. The Admin is always watching, and he’s not what he seems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180700/header.jpg?t=1742366641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180700/header.jpg?t=1742366641",
+    "coop": false
   },
   {
     "appId": 3306180,
@@ -87708,15 +87690,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455110/header.jpg?t=1692439893"
   },
   {
-    "appId": 2180600,
-    "name": "Heartwood Online",
-    "kind": "free",
-    "genre": "Action",
-    "description": "Heartwood Online is a cross-platform free-to-play MMO. Explore a vast world filled with adventure where you choose your own path. Immerse yourself in crafting, trade, PvP &amp; PvE battles, guilds, politics, and a thriving player economy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180600/header.jpg?t=1797440995"
-  },
-  {
     "appId": 2297360,
     "name": "Deckweaver: Descent Into Chaos",
     "kind": "free",
@@ -90782,8 +90755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "minimalist turn based battle game with a world view of West Fantasy Sword and Magic. The game features simple textual expression but contains a lot of hidden content and information. There are eight major professions to choose from, including 16 basic job transfers and dozens of hidden job transfers",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180210/header.jpg?t=1753288094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180210/header.jpg?t=1753288094",
+    "coop": false
   },
   {
     "appId": 2302990,
@@ -92348,8 +92321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Wheels of WAR is a Warfare Game. The unique way of war Fight between multiple vehicles. Players explore the world and survive with their team. Plenty of game modes are available to play with cross-platform.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180050/header.jpg?t=1685599018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180050/header.jpg?t=1685599018",
+    "coop": true
   },
   {
     "appId": 2051650,
@@ -95687,8 +95660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Around Us is a 2d prop hunt party game. Prop hunt is similar to hide and seek where you can play among your friends up to 8 players, players are randomly selected to be a hunter or a hider. Hiders can switch into Props and finish tasks, and hunters have to hunt them down.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179220/header.jpg?t=1701705657"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179220/header.jpg?t=1701705657",
+    "coop": true
   },
   {
     "appId": 2316950,
@@ -99071,8 +99044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An ever present threat has emerged from the darkness, it is up to you to travel through monster filled galaxies and defeat every single foe in your path. Choose from a range of super upgradeable bird nodes that allow you to unleash multiple attacks on any enemy",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181620/7623339c7da14cbe2548e0208f2fd08b0834f28b/header.jpg?t=1791650898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181620/7623339c7da14cbe2548e0208f2fd08b0834f28b/header.jpg?t=1791650898",
+    "coop": false
   },
   {
     "appId": 1916740,
@@ -100232,8 +100205,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join a thrilling adventure with an Ambassador of the United States &amp; a Hungarian Crown Guard to keep the Hungarian Holy Crown from Nazis and return it to Hungary during the Cold War. You can't trust anyone on this journey; only your wits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181830/header.jpg?t=1669055198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181830/header.jpg?t=1669055198",
+    "coop": false
   },
   {
     "appId": 2185290,
@@ -100314,7 +100287,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Are you ready to conquer and plunder the seas with your fleet?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194670/header.jpg?t=1728410319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194670/header.jpg?t=1796837999"
   },
   {
     "appId": 1998250,
@@ -100808,8 +100781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You find yourself trapped alone in a pyramid, being hunted by an Egyptian God. Break containers to find what you need to survive and escape but stay quiet, Shanubis doesn't like trespassers. Just ask the rest of the research team...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178970/header.jpg?t=1675707087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2178970/header.jpg?t=1675707087",
+    "coop": false
   },
   {
     "appId": 2151830,
@@ -111241,15 +111214,6 @@ export const verifiedGames: Game[] = [
     "description": "A fast-paced and chaotic party card game for 2 or 4 players. Players use unique card abilities to outsmart opponents, make fun tactical choices each round, and turn the match in their favor.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082290/f2e0bee5edca6e7cd30970d591989265d0c068bc/header.jpg?t=1792192431"
-  },
-  {
-    "appId": 5331580,
-    "name": "Are You an Honest Merchant? Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Join the table in this multiplayer card game up to 8 players. Merchants haul goods into town hoping to earn a glorious pile of gold, but one Inspector stands in the way. Bluff, bargain, and pray they do not find the illegal goods hidden in your wagon.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331580/9be59b5e9d04a7ba10df736de387cca7b5ae029f/header.jpg?t=1792576888"
   },
   {
     "appId": 5251270,
@@ -134856,6 +134820,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Investigate a cursed medieval town as an Inquisitor. Hunt twisted manifestations of everyday objects, survive a creeping demonic miasma, and uncover the truth festering within Oddwick.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4677690/22b5394371e46d2d032bde537e3509343645f0c3/header.jpg?t=1792491400",
+    "coop": false
+  },
+  {
+    "appId": 2743320,
+    "name": "Njuma",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Njuma is a 2D narrative driven pixel game with multiple endings. Be the difference your family needs as they draw their final breath.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743320/header.jpg?t=1706256792",
+    "coop": false
+  },
+  {
+    "appId": 2684930,
+    "name": "TRUFFLE",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "TRUFFLE is a minimalist puzzle maze game where touching the walls kills you instantly. It is a high difficulty, patience testing, dexterity game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684930/header.jpg?t=1706257171",
+    "coop": false
+  },
+  {
+    "appId": 2732240,
+    "name": "神魔决之九黎剑EA",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "该游戏是一款独立制作的仙侠风格的战棋角色扮演游戏，游戏的故事围绕一把魔剑展开，神秘人盗走了封印在门派中的魔剑，为了找回魔剑，主角弈剑秋离开门派，途中遇到女主顾梦瑶，随后二人一起展开一段冒险。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732240/header.jpg?t=1716259026",
+    "coop": false
+  },
+  {
+    "appId": 2772430,
+    "name": "Looking For Cats In a Badly Drawn City",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Explore the amazing corners of a city full of jagged lines and curved outlines. Your goal is to find 100 cats hidden in the most unexpected places!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772430/header.jpg?t=1706216401",
     "coop": false
   }
 ];
