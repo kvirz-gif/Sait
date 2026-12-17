@@ -44777,15 +44777,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239640/67cee86bc08eff86928bfe0b99295a6b2a6ec454/header.jpg?t=1791395214"
   },
   {
-    "appId": 5303110,
-    "name": "Let Me Die Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Let Me Die is a short incremental game about a hero trapped in a loop, fighting a monster. Every time you die, you gain the resources needed to push further. Turn death into power. Unlock upgrades, complete quests, create unique builds. Break the loop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303110/b0b4b988af90e073707026d7e4d59df4c9dbdd9f/header.jpg?t=1794948672"
-  },
-  {
     "appId": 5304650,
     "name": "Rotten Rounds Demo",
     "kind": "demo",
@@ -49572,15 +49563,6 @@ export const verifiedGames: Game[] = [
     "description": "Harness the rock-paper-scissors relationship between Red, Blue, and Green attributes as you defeat enemies in this laid-back, roguelite-inspired 2D side-scrolling action game. Young witch Shiroca ventures into a mysterious forest in search of her missing roommate...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165320/617742ef4bdc67cddfb96bfeaa4aaf43167a9d25/header.jpg?t=1791205196"
-  },
-  {
-    "appId": 5303680,
-    "name": "Project Exodus Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303680/85529dd0c471382d6cb9058fbec24874b00adda5/header.jpg?t=1792192583"
   },
   {
     "appId": 5320780,
@@ -57681,15 +57663,6 @@ export const verifiedGames: Game[] = [
     "description": "A fourth-wall-breaking narrative adventure. The Storyteller wants you to kick your nemesis, Charles the Chair, into the lava. It’s the climax of the script. But what if you refuse? Lead a rebellion of fired protagonists and reclaim the story from a narrator who’s lost the plot.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892510/61c18a68e556b1e6861ecd27c00314defc39d244/header.jpg?t=1790643451"
-  },
-  {
-    "appId": 5303630,
-    "name": "Tank Commander: Major FOE Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Command a German tank crew in tactical turn-based battles where armor, range, positioning and crew survival matter. Play through the Condor Legion in Spain and Case White in Poland while developing your crew, commander and vehicles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303630/e260856e3a58e7ad74f2a496e89b6511e8e99ae4/header.jpg?t=1790637830"
   },
   {
     "appId": 5102200,
@@ -81323,7 +81296,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pool, underwater! A billiards game where your cue ball is a probe and the 6 numbered balls are sea mines. Sink them across 14 differently shaped tables, chase pocket multipliers and pick one of 3 captains who each bend the rules. Free, single-player, for all ages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1796583177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1796903970"
   },
   {
     "appId": 2731180,
@@ -92491,8 +92464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A relatively hard 2D Platformer with a relatively high skill Ceiling developed by one guy as a hobby in his free time. You can expect skill-driven movement and action- filled Combat with multiple unique enemies and Bosses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089340/header.jpg?t=1685381698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089340/header.jpg?t=1685381698",
+    "coop": false
   },
   {
     "appId": 2371550,
@@ -95506,8 +95479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "QuantumVR is a virtual reality game that teaches you to solve small quantum algorithms by placing simple quantum gates. In addition, a 2D version is available.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089590/header.jpg?t=1681902361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089590/header.jpg?t=1681902361",
+    "coop": true
   },
   {
     "appId": 2308470,
@@ -101662,8 +101635,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Reimagine connecting people in virtual reality. Reborn is created with love and joy by our vibrant community! Quest:Reborn Discord:http://discord.gg/kFs7h7vtJJ",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089520/header.jpg?t=1704335192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089520/header.jpg?t=1704335192",
+    "coop": true
   },
   {
     "appId": 2171830,
@@ -103903,8 +103876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Immerse yourself in a contrasted emotional journey with delicate visuals! Songs from the Iron Sea is a poetic platformer set in a whimsical aquatic universe. Guided by a kind entity, embody a creature lost in a metal nightmare and escape the foreman's gaze to regain your freedom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091370/header.jpg?t=1780003942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091370/header.jpg?t=1780003942",
+    "coop": false
   },
   {
     "appId": 2137790,
@@ -104875,8 +104848,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This project is the result of a 2 week internal Game Jam done by a small, passionate and dedicated team of devs from Colombia. We used this as an opportunity to challenge ourselves into creating something fun, simple and polished.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090180/header.jpg?t=1691678243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090180/header.jpg?t=1691678243",
+    "coop": true
   },
   {
     "appId": 2066330,
@@ -105307,8 +105280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A short, about an hour long Eastern old-schhool RPG about forbidden lands and broken friendships. Somewhat amusing, somewhat dark, It's about a hero's journey to understand himself and his life long frienemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089000/header.jpg?t=1766968848"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089000/header.jpg?t=1766968848",
+    "coop": false
   },
   {
     "appId": 1802420,
@@ -105325,8 +105298,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The ultra-hardcore, authentic vertical scrolling shooter game comes back to life in the modern age. Dodge, shoot, and destroy. Conquer all six stages and experience the real thrill of vertical scrolling shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088520/header.jpg?t=1664197661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088520/header.jpg?t=1664197661",
+    "coop": false
   },
   {
     "appId": 1703930,
@@ -105424,8 +105397,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Komeiji Koishi, the popular character of Touhou Project, has come to your desktop! This is a cute desktop pet - Desktop Youkai. You can touch her, feed her, chat with her, and set up your own unique interactive response. How will the monster girl from the ground respond to your greetings?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091250/header.jpg?t=1791844520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091250/header.jpg?t=1791844520",
+    "coop": false
   },
   {
     "appId": 1986040,
@@ -105451,8 +105424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Abigor is a third-person action RPG where you play as Alric, a demon hunter at Alastor Academy who must overcome incredible odds to protect his school from demonkind. Combat features traditional melee combat with dodging, but also a magic stance system which changes the players attacks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090170/header.jpg?t=1659378065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2090170/header.jpg?t=1659378065",
+    "coop": false
   },
   {
     "appId": 2070420,
@@ -105568,8 +105541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "再びあばら家に立てこもり、守りを強固に固めた雛ちゃん！ 家やオブジェクトごと吹っ飛ばして勝利を掴もう！ 1対1のオンライン対戦ゲーム！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089490/header.jpg?t=1659137532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2089490/header.jpg?t=1659137532",
+    "coop": true
   },
   {
     "appId": 2006730,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072100/1517a4f68dbafad19ade32a99f3d5fd127d1c8fd/header.jpg?t=1791906121",
+    "coop": false
+  },
+  {
+    "appId": 2934550,
+    "name": "箱庭小駅伝2",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "箱庭感覚の駅伝シミュレーションゲームの第二弾、高校駅伝も加わりました！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934550/header.jpg?t=1793970486",
+    "coop": false
+  },
+  {
+    "appId": 2901310,
+    "name": "奇天烈相談ダイヤル",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "矛盾を見つけ、相談者の悩みを解決する怪異判定アドベンチャー",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2901310/header.jpg?t=1752552179",
+    "coop": false
+  },
+  {
+    "appId": 1005230,
+    "name": "Pixel Puzzles Musical",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Pixel Puzzles Musical, listen to your favorite bands as you puzzle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1005230/header.jpg?t=1714060120",
     "coop": false
   }
 ];
