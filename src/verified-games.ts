@@ -35885,15 +35885,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5141260/86d9bbf247fa85c2f339929ce823dd948a99d2e8/header.jpg?t=1793970557"
   },
   {
-    "appId": 5322720,
-    "name": "Here Comes the Horde Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Here Comes the Horde is an auto-battler incremental game where your loyal soldiers fight against hordes of undead enemies led by a formidable necromancer. Play this demo for the taste of the full experience and try yourself out in the first 7 levels of the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322720/660ba25cbec114093ff8245eeafc64e779518a05/header.jpg?t=1791842867"
-  },
-  {
     "appId": 5159230,
     "name": "ISKRA Demo",
     "kind": "demo",
@@ -49610,15 +49601,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105020/cac7b8d236450638c97937b96653b5a0d2f8c38f/header.jpg?t=1792214878"
   },
   {
-    "appId": 5322860,
-    "name": "Cricket Club President Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A cricket club management game. You are the president. The demo is one full season: pick three sides every week from one squad, keep the captain and the committee onside, then win the AGM vote to stay on. The career you start here carries into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322860/89bc111e4e0ec96ed4ee02a8038caa0538d38fd0/header.jpg?t=1796951352"
-  },
-  {
     "appId": 5334560,
     "name": "Doctor Moore's World of Creatures Demo",
     "kind": "demo",
@@ -52904,15 +52886,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995990/e1875c23b6802e23406759d8fed7dbf630731fd7/header.jpg?t=1794088239"
   },
   {
-    "appId": 5323060,
-    "name": "Backrooms Insane Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Backrooms: Insane is a single-player psychological horror game with a found footage aesthetic. Explore disturbing levels, solve puzzles, find key items, and escape while timers, unpredictable events, and deadly entity hunts turn every objective into a fight for survival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323060/c9d39bd687dd21ed088b8e75a6785e174c0460c4/header.jpg?t=1790924336"
-  },
-  {
     "appId": 5341200,
     "name": "Deck of Empires Demo",
     "kind": "demo",
@@ -53910,15 +53883,6 @@ export const verifiedGames: Game[] = [
     "description": "Flick a ball at a pen full of very cute animals. Each hit drains a stamina bar, and an empty bar sends one sailing over the fence to land on its feet. Every landing pays. Spend it on a skill tree, unlock new species, and move to a new arena.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299010/fa9b64eed4cd0b7bf64248ad1e1c6dc7cfcfff73/header.jpg?t=1793045327"
-  },
-  {
-    "appId": 5322850,
-    "name": "Knightime Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Time is ticking! Survive medieval hordes in this low-poly action rogue-lite bullet heaven. Unlock an army of 27 unique knights bound to their elemental weaponry, master geometric spirals, and break the game before the 15-minute clock runs out. Can you claim a seat at the Hexagonal Table?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322850/6bae652b6dd29fcbddb7ebf89bf6df21a7979b97/header.jpg?t=1790785803"
   },
   {
     "appId": 4987280,
@@ -56365,8 +56329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "SUR5☢️ is deckbuilding card game with a big dream of becoming home for all fans of this genre. We improved the classic formula without sacrificing depth and plan to expand design space even further!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159120/header.jpg?t=1762081104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159120/header.jpg?t=1762081104",
+    "coop": true
   },
   {
     "appId": 3411660,
@@ -75868,8 +75832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Make regrets and lose the rest of your friends in this terrifying card game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2158270/header.jpg?t=1775830286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2158270/header.jpg?t=1775830286",
+    "coop": true
   },
   {
     "appId": 2860580,
@@ -92698,8 +92662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chickens, baseball bats and rockets, need more? Fight other player chickens in a fast-paced platformer fighter where you use the environment to defeat your enemies. Pick up fishing rods, jetpacks, net guns, and even other chickens. Also defeat an evil duck in story mode or create maps in the editor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159470/header.jpg?t=1684181363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159470/header.jpg?t=1684181363",
+    "coop": true
   },
   {
     "appId": 1742020,
@@ -96460,8 +96424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Distant future. You are on a damaged space station with an unknown creature and dozens of panicked people. There are not enough resources for everyone, so you will have to work hard to survive and escape from this place.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155100/header.jpg?t=1677233143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155100/header.jpg?t=1677233143",
+    "coop": true
   },
   {
     "appId": 2232100,
@@ -96901,8 +96865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "An RPG that takes you on a journey through inverted time. Rain falls from below to above, and defeated enemies come back to life. Encounters become partings, and the story moves toward its beginning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154940/header.jpg?t=1675976358"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154940/header.jpg?t=1675976358",
+    "coop": false
   },
   {
     "appId": 2284780,
@@ -100114,8 +100078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Adolf Hitler almost 80 years after his death returns to suffer punishment for the Holocaust and his other crimes by becoming the object of torture for thousands of gamers from around the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2157110/header.jpg?t=1795627016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2157110/header.jpg?t=1795627016",
+    "coop": false
   },
   {
     "appId": 2211970,
@@ -100195,8 +100159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The Khaos Realm Laboratory has been taken over by the creatures from the Realm of Khaos. Shoot the enemies and kill as many as you can! Find the boss at the end... if you are willing to fight him.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154640/header.jpg?t=1669738622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154640/header.jpg?t=1669738622",
+    "coop": false
   },
   {
     "appId": 2053100,
@@ -100240,8 +100204,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "真·春秋戦国戦略SLG―中国史上最もドラマチックな時代が舞台! 名もなき小国の人物から成長し、春秋時代の戦国武将を集め、領土を広げ、他のプレイヤーや味方と同盟を結んで共に戦い、戦略と知恵を駆使して始皇帝の如く天下を制覇しよう! いざ出陣だ！これは、始皇帝へとつながる戦乱！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154840/header.jpg?t=1676260778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154840/header.jpg?t=1676260778",
+    "coop": true
   },
   {
     "appId": 1984140,
@@ -101158,8 +101122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Ultimate Game For Anybody Who Loves Clicking Buttons...Click. That's all. You click for points!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159370/header.jpg?t=1779235100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159370/header.jpg?t=1779235100",
+    "coop": true
   },
   {
     "appId": 2014650,
@@ -101266,8 +101230,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lost in Malul is a community made game following a streamer protagonist. After preparing to start his stream one day, the unexpected happens and his house is taken over by vile beasts. Fight with a flurry of punches and kicks to take back the house from the creatures that wish to make it their own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159590/header.jpg?t=1665767409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2159590/header.jpg?t=1665767409",
+    "coop": false
   },
   {
     "appId": 2161190,
@@ -129476,15 +129440,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5322930,
-    "name": "RE:COPY Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322930/a8fd13f018ff849c482f0265e463794a037e60de/header.jpg?t=1793144004",
-    "coop": false
-  },
-  {
     "appId": 3669330,
     "name": "My Desktop Sister",
     "kind": "free",
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top down vehicular shooter, in which the player attempts to accomplish various level goals. There are four specialized vehicles, each one with unique abilities and limitations.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684120/header.jpg?t=1708475072",
+    "coop": false
+  },
+  {
+    "appId": 4445890,
+    "name": "DRAGON QUEST MONSTERS: The Withered World DEMO",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The free playable demo of DRAGON QUEST MONSTERS: The Withered World allows you to experience the game from the start of the story up to the conclusion of events in Witherwood as you get to grips with recruiting, raising, and synthesizing monsters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4445890/35e661519ea0bd8eab3d771b21dac1d66babba88/header.jpg?t=1795769284",
+    "coop": false
+  },
+  {
+    "appId": 5216660,
+    "name": "Anthill Wars: Ant Colony Sim Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216660/082505128d58aecbc92a53b0ce8ef7713a930cdd/header.jpg?t=1788964950",
+    "coop": false
+  },
+  {
+    "appId": 5142660,
+    "name": "Arx Temporis Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142660/5fdab8290406bf18a8eb16723558d442c333c411/header.jpg?t=1790989785",
+    "coop": false
+  },
+  {
+    "appId": 5198640,
+    "name": "Astrosaurox Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198640/40e1deb28aee7977d18dc2adf09f1a25f3e7bf95/header.jpg?t=1788963828",
+    "coop": true
+  },
+  {
+    "appId": 5197520,
+    "name": "Party Executable Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197520/8dc94f10aed1df0c3e502320e66ab9846f8c789e/header.jpg?t=1788963264",
     "coop": false
   }
 ];
