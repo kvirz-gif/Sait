@@ -9641,15 +9641,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569670/ad4f02c3e6b3bdd064ec4ea16af6bca24dd9612a/header.jpg?t=1794856952"
   },
   {
-    "appId": 5306610,
-    "name": "Learn To Rock - Học Cách Chơi Nhạc Rock (Demo)",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Learn To Rock – Học Cách Chơi Rock is an indie game developed by Trịnh Productions. The game is a mix of Adventure, Action, Rhythm, Simulation, and is set in Vietnam 2026. Playing as Trịnh, players will practice, overcome various challenges and recruit new members to complete his rock band.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306610/efb5f907dffccfdc6a196d07cff1e26b627684fa/header.jpg?t=1795075345"
-  },
-  {
     "appId": 4416360,
     "name": "Bunker Rats",
     "kind": "free",
@@ -18628,8 +18619,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crash &amp; Bump is an online multiplayer shooter... mixed with obstacle courses! Eliminate your opponents while dodging the obstacles and take advantage of the power-ups to get the victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097150/header.jpg?t=1779408555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097150/header.jpg?t=1779408555",
+    "coop": true
   },
   {
     "appId": 4356840,
@@ -20259,15 +20250,6 @@ export const verifiedGames: Game[] = [
     "description": "Smash through relentless waves of enemies as a high-speed Float Bot! Build momentum, grab upgrades, and push your luck for bigger rewards. Extract in time or lose it all as you chase powerful builds and stronger bots.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448620/be47d3173c59a76a446d0106530b923673f85333/header.jpg?t=1792866734"
-  },
-  {
-    "appId": 5307000,
-    "name": "Overarmed Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Defend the Hangar in a mech, solo or with up to three friends online or on one screen. This free arena roguelite demo has 5 mechs and 23 weapon forms, including evolutions. Try a new build and see if it can clear the Hangar on difficulty 3.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307000/4d9b6549758f590d51f68ff1798a4af393fc9fcd/header.jpg?t=1795584068"
   },
   {
     "appId": 5436530,
@@ -26289,15 +26271,6 @@ export const verifiedGames: Game[] = [
     "description": "Greece is starving! Build and manage your god-run tavérna along the road before Hades lures your people into the Underworld with promises of a full belly.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389890/7b9836aca47543748e9637df5465b92e082fe64a/header.jpg?t=1796824460"
-  },
-  {
-    "appId": 5307450,
-    "name": "Goblin Island Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow, water, and harvest your way to riches in this farming incremental game. Create your goblin and walk around a living garden, chase rare mutations, hire goblin companions, and build your farm business from a humble plot into a goblin empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307450/879f3326084f00af653f37b0a52320116e591fb8/header.jpg?t=1792413234"
   },
   {
     "appId": 5300940,
@@ -47167,8 +47140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as the hero of a young child’s imagination and fight your way through a fantasy cardboard adventure in this 3rd person action-adventure. Fight wacky enemies and find treasure to help you as you explore the vast worlds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098450/bcbaf6ae83fded7e2ed9fb1d637db1fe2da7bd48/header.jpg?t=1748701980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098450/bcbaf6ae83fded7e2ed9fb1d637db1fe2da7bd48/header.jpg?t=1748701980",
+    "coop": false
   },
   {
     "appId": 3690630,
@@ -54450,15 +54423,6 @@ export const verifiedGames: Game[] = [
     "description": "(Limited Demo Coming Soon) The year is 2083. Humanity’s long-standing struggle with space pirates is reaching its climax. As a &quot;lapdog of the military,&quot; pilot your mass-produced Metal Frame (MF), crush rival pirate factions, recruit them to your side, and conquer the Pirate War!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314840/2065a722c7399789e052970d33bff8debc94f403/header.jpg?t=1794963415"
-  },
-  {
-    "appId": 5306770,
-    "name": "Florana Defense Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Incremental Mazing Tower Defense game where you do not loose anything, just earn more and more gold to buy upgrades to earn  more gold.This game is about earning gold to create the best tower defense maze that can mow through most and best mobs you can buy for gold.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306770/041740d0d44f7d787053ff464e9269a5cded59a5/header.jpg?t=1790778598"
   },
   {
     "appId": 4933490,
@@ -76318,8 +76282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A collection of old Game Jam projects revamped, remastered, and rebooted for commercial and more playable value! More than a handful of games to play!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097480/header.jpg?t=1779965783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097480/header.jpg?t=1779965783",
+    "coop": true
   },
   {
     "appId": 2786490,
@@ -83231,7 +83195,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Liam FitzRoy kills everyone The game Part Zero is a 2d shooter with enemies that will attack you in their own way while you have dialogues, choose different endings and try to understand why you are shooting at them.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704290/header.jpg?t=1782264504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704290/header.jpg?t=1797377338"
   },
   {
     "appId": 2573610,
@@ -83492,7 +83456,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to Chill Drive, this game can provide a comfortable atmosphere for studying, working, or resting. Plan those long, difficult, or delayed tasks, then complete your goal in an undisturbed environment!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579840/99e135ee2872477c66e0d366e12a1df67e299f61/header.jpg?t=1786456348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579840/99e135ee2872477c66e0d366e12a1df67e299f61/header.jpg?t=1796913230"
   },
   {
     "appId": 2690160,
@@ -83546,7 +83510,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Carsick Carventure is a hyper-casual game where you drive your cute 2D car as far as possible. Discover new places, set new records, and beat your friends! Enjoy infinite levels and different game modes!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658840/header.jpg?t=1703239623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658840/header.jpg?t=1797277459"
   },
   {
     "appId": 2520280,
@@ -85084,8 +85048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Introducing Jewel Run, the ultimate multiplayer action game that puts a hilarious spin on burglary! Join the heist as two teams with distinct gameplay styles go head-to-head: Will the cunning thieves outsmart the magical orchard's vigilant guards, or will the guardians protect their treasures?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097850/header.jpg?t=1705337843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097850/header.jpg?t=1705337843",
+    "coop": true
   },
   {
     "appId": 2578220,
@@ -88171,8 +88135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An adventure card game on witchcraft and magic recipes ! Explore the oppressive real world and the fantastic dream world. Fight colorful characters with your own deck of magic ingredients and monstrous assistants. Solve diverse puzzles to win cards and expand your collection !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098550/header.jpg?t=1721924565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098550/header.jpg?t=1721924565",
+    "coop": false
   },
   {
     "appId": 2130080,
@@ -97747,8 +97711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Jump, transform and triumph over your opponents in an insane climb in Torch the elements platform game !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098940/header.jpg?t=1674297574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098940/header.jpg?t=1674297574",
+    "coop": true
   },
   {
     "appId": 2230170,
@@ -100141,8 +100105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Take control of a test subject tasked with testing out a new device capable of shrinking and enlarging the user. Take on a few tests by changing your size and weight in this short single-player experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098290/header.jpg?t=1737537666"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098290/header.jpg?t=1737537666",
+    "coop": false
   },
   {
     "appId": 2234310,
@@ -100411,8 +100375,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A game of survival and Mystery. 3 - 10 Explorers find themselves deep in the mountains of Transylvania. They must stay in the light or die in the dark for within one of them lies a monster. This was a student project which we plan to slowly complete over the next year.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097160/header.jpg?t=1675359049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097160/header.jpg?t=1675359049",
+    "coop": true
   },
   {
     "appId": 2226960,
@@ -101284,8 +101248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;No men in this house&quot; is a visual novel set in Thailand. This edge-of-your-seat detective story about mysterious deaths on a touristy island will make you suspect everyone, including yourself!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099030/header.jpg?t=1667612021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2099030/header.jpg?t=1667612021",
+    "coop": false
   },
   {
     "appId": 2117420,
@@ -103588,8 +103552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Escape Memoirs: Mini Stories&quot; is a series of co-operative escape-room style puzzle scenarios. Each one is sure to test your wits as you try to overcome the challenges that stand in the way of your escape.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098350/header.jpg?t=1734637579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098350/header.jpg?t=1734637579",
+    "coop": true
   },
   {
     "appId": 1995320,
@@ -114498,15 +114462,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336710/5c4c056758c3b9d3a87362243134500f57a06b7c/header.jpg?t=1791209701"
-  },
-  {
-    "appId": 5306520,
-    "name": "GrindFall Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306520/d9fa2d678768616df486de0b69f76a3f171b3ab4/header.jpg?t=1791009278"
   },
   {
     "appId": 5336120,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "1935年の洋館を舞台に織り成す、レトロな雰囲気の怪異ホラーミステリーアドベンチャー",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2901290/header.jpg?t=1714141562",
+    "coop": false
+  },
+  {
+    "appId": 4914990,
+    "name": "Heroes of Retribution Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A rogue-like RPG set in a ruined world. Take on the role of a tank commander. Discover other heroes and factions. Upgrade your tank, acquire new skills, and find forgotten relics in this devastated world. Choose your side, get stronger and become humanity's savior.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914990/1e6ae6ad93727e5f9a2029a756dafa665782454c/header.jpg?t=1792191418",
+    "coop": false
+  },
+  {
+    "appId": 5205440,
+    "name": "Last Days of Tsufana Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205440/9747a7a54727ced9df299b3946c3fa9968e46693/header.jpg?t=1789462801",
+    "coop": false
+  },
+  {
+    "appId": 5207220,
+    "name": "Will it Stand? Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207220/02b0fa4e3d7de69d88eb153bc505ea9fec9c708f/header.jpg?t=1790306943",
+    "coop": false
+  },
+  {
+    "appId": 5222850,
+    "name": "Pay your Deeds Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222850/c1a4db1c1297dafac790f10effbe6044bde754ce/header.jpg?t=1789454613",
+    "coop": false
+  },
+  {
+    "appId": 5082240,
+    "name": "Bluy Leaves Home Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A turn-based bullet-hell JRPG game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082240/8aa9f047fe44c1c868191dce9a6e00b40b1e3a9b/header.jpg?t=1796963735",
     "coop": false
   }
 ];
