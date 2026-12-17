@@ -29433,15 +29433,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347380/b2f8f201f50798737bebaf0bd5ff27ee3a382d67/header.jpg?t=1792420929"
   },
   {
-    "appId": 5334250,
-    "name": "The Adventurer's Guild Idler Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Manage your adventurer's guild and send your party to the frontlines against demon foot soldiers and powerful commanders. Watch your tank, warrior, mage and ranger battle monsters, collect loot, train, grow stronger and set out again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334250/28e96e4fca56adb8fb0d12f9cfe2e6e593b65b7f/header.jpg?t=1796426196"
-  },
-  {
     "appId": 5200540,
     "name": "Total Shift: Wheeled Rebellion Demo",
     "kind": "demo",
@@ -49458,15 +49449,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105020/cac7b8d236450638c97937b96653b5a0d2f8c38f/header.jpg?t=1792214878"
   },
   {
-    "appId": 5334560,
-    "name": "Doctor Moore's World of Creatures Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334560/8a76cdfabd7883d6384fe9b4ec5aa8be6fbf926a/header.jpg?t=1791058192"
-  },
-  {
     "appId": 5208490,
     "name": "Project Nebula Demo",
     "kind": "demo",
@@ -66464,8 +66446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ninza is a free multiplayer game like no other! Instead of directly attacking your opponents, you crush them by pushing pieces of the level. Embrace chaos and dive into an entirely new level of frenzied and creative gameplay, where the environment itself becomes both your weapon and your enemy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187320/header.jpg?t=1739977384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187320/header.jpg?t=1739977384",
+    "coop": true
   },
   {
     "appId": 3019780,
@@ -83528,8 +83510,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pirate Fighting Simulator is a free multiplayer PVP game where you can fight friends or randoms on an island arena",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186400/ce7e51e6ec35455c6241b201d85b334b087858ec/header.jpg?t=1795623127"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186400/ce7e51e6ec35455c6241b201d85b334b087858ec/header.jpg?t=1795623127",
+    "coop": true
   },
   {
     "appId": 1207090,
@@ -84410,8 +84392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "TELEFORUM is a found-footage-styled horror game exploring the unknown side of media. You’re visiting a widow’s apartment to conduct an interview about her husband's death. But that’s not the main reason why you’re here. It’s all about the tape, isn’t it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186570/header.jpg?t=1777045666"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186570/header.jpg?t=1777045666",
+    "coop": false
   },
   {
     "appId": 2283640,
@@ -87956,8 +87938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Retro nostalgic big voyage game, dream back to the road of great voyage! Exploration, management, trade, piracy and war are constant topics. With wisdom and luck, gradually build a powerful fleet. Set sail, take the Golden Silk Road again, and reproduce the great voyage!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186000/header.jpg?t=1691718688"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186000/header.jpg?t=1691718688",
+    "coop": true
   },
   {
     "appId": 2489510,
@@ -88307,8 +88289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play the first deck of Shapebreaker for free. A fusion of tower defense games and roguelike deckbuilders. Use your cards to build towers and to upgrade them in unique ways. Gain rewards to customize your deck, defense and playstyle. Break the shapes before they break you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186010/header.jpg?t=1690795340"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186010/header.jpg?t=1690795340",
+    "coop": false
   },
   {
     "appId": 2500610,
@@ -92258,8 +92240,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Blindsight: War of the Wardens&quot; is a story-driven brawler where you play as Iggy, a blind martial arts master with echolocation abilities, as he retrieves a stolen family heirloom that may bring unintended consequences to the universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187370/header.jpg?t=1690245738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187370/header.jpg?t=1690245738",
+    "coop": false
   },
   {
     "appId": 2234020,
@@ -99782,8 +99764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Take control of a Real Football Club or create your own club, in Football Club Manager 2023 a fast-paced Football Club Management Game. Download Football Club Manager 2023 now for FREE &amp; start your Football management journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185930/header.jpg?t=1670409634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185930/header.jpg?t=1670409634",
+    "coop": false
   },
   {
     "appId": 2214250,
@@ -100529,8 +100511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a pinball game to recall your childhood. Here, you may find the feeling of squatting in the corner when you were young and playing pinball. Of course, perhaps you will also be as young as when you were a child, so abused by your partners that you can't find the north.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185490/header.jpg?t=1719315677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185490/header.jpg?t=1719315677",
+    "coop": true
   },
   {
     "appId": 2086980,
@@ -100610,8 +100592,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Go on a campaign to dethrone the kaiser! Build an army, strengthen yourself with powerful artefacts and defeat the forces he sends to stop you. Kaiser is a casual roguelike game where you fight thousands of enemies in an attempt to become the new kaiser.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186100/header.jpg?t=1695035648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186100/header.jpg?t=1695035648",
+    "coop": false
   },
   {
     "appId": 2125880,
@@ -101223,7 +101205,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388960/5ee7fe8e9ffa436d99a0d19080a8f83a09e50846/header.jpg?t=1796623671"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388960/5ee7fe8e9ffa436d99a0d19080a8f83a09e50846/header.jpg?t=1797254562"
   },
   {
     "appId": 5241850,
@@ -101619,7 +101601,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "CyberZ: Energy Wars Demo is a fast-paced third-person shooter PvP. Every match drops you into a war zone where two things matter: your aim and your economy. At the start of each round, spend your earned credits on weapons and gear or save up for something devastating next round.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621160/53de2e8a5971668b34264e825230c0ffdd344a78/header.jpg?t=1781785789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621160/064f12da919031753c2c1a95d31efe647cb27991/header.jpg?t=1796907721"
   },
   {
     "appId": 4816360,
@@ -134856,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174550/3c94986fb8260f4ed914f23369ae8c8af607d1d4/header.jpg?t=1788743462",
+    "coop": false
+  },
+  {
+    "appId": 2720430,
+    "name": "Deteriorate.1",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《化鬼 Deteriorate》是一款动物主角题材的横版解谜恐怖游戏，你需要根据关卡提示解开谜题，并在追逐战中躲避反派的追杀，在【死亡交易】中存活下来。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720430/header.jpg?t=1705679137",
+    "coop": false
+  },
+  {
+    "appId": 2667690,
+    "name": "TEST TEST TEST",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Escape a time loop as an overworked office employee by solving cryptic puzzles with alternate reality game elements.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667690/header.jpg?t=1782705946",
     "coop": false
   }
 ];
