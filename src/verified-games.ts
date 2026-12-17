@@ -249,10 +249,10 @@ export const verifiedGames: Game[] = [
     "appId": 2141910,
     "name": "Magic: The Gathering Arena",
     "kind": "free",
-    "genre": "Карточная стратегия",
-    "description": "Собирайте колоды и сражайтесь в карточной стратегии.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141910/894f736356409672add0bfd2b6a1ce13d30120c8/header.jpg?t=1794936786"
+    "genre": "Strategy",
+    "description": "Magic: The Gathering Arena empowers you to discover your strategy, meet the planeswalkers, explore the multiverse, and battle friends around the world. Start playing for free, challenge your friends, unlock cards, and feel the magic of the original fantasy CCG!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141910/894f736356409672add0bfd2b6a1ce13d30120c8/header.jpg?t=1794936786",
+    "coop": true
   },
   {
     "appId": 3513350,
@@ -25832,15 +25832,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284890/d06d581ac7d28a90b295d4f4af85d4e8696b2051/header.jpg?t=1793293882"
   },
   {
-    "appId": 5319370,
-    "name": "Re:Re:Re:Respawn Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Die, respawn, and step on your own corpse. Reiwa Roman’s Kuruma Takahira makes his starring debut in a video game with Re:Re:Re:Respawn, where every death leaves a body — and every body opens a new way forward.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319370/1147ff4f88dc4c5b194467342e9c71746d9055e6/header.jpg?t=1792422151"
-  },
-  {
     "appId": 5396890,
     "name": "Civitas: World Simulator Demo",
     "kind": "demo",
@@ -36295,8 +36286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alquiem is a new Medieval RPG made by a solo-dev in which you will be able to gain strength through numerous classes and talent trees, professions and equipment to face the creatures that inhabit the lands of Odenzur.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142300/1f5ec483d0370b3cae27af6a7386850a5e2c4e60/header.jpg?t=1796467021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142300/1f5ec483d0370b3cae27af6a7386850a5e2c4e60/header.jpg?t=1796467021",
+    "coop": false
   },
   {
     "appId": 3946970,
@@ -39143,15 +39134,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077690/9f583ce38a187652961701be5a799ab63d54b6cd/header.jpg?t=1791651860"
   },
   {
-    "appId": 5319620,
-    "name": "Dawnheart Keepers Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319620/633c692b1bd6999331641f67e83ff9ed791ec60b/header.jpg?t=1791649100"
-  },
-  {
     "appId": 5320430,
     "name": "Genesis: Blue vein Demo",
     "kind": "demo",
@@ -39537,15 +39519,6 @@ export const verifiedGames: Game[] = [
     "description": "Join Nick and Ashley for two busy days on Riggin Farm. Harvest crops, care for animals, forage in the woods, and prepare for the Jasper Farmers Market in this pixel-art farming and business management demo inspired by a real working farm.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388050/4f2b5055fe966e22b069c4c3acf04e993c95d532/header.jpg?t=1795200582"
-  },
-  {
-    "appId": 5319920,
-    "name": "Mobile Phone Seller Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Honor your father's will and save his debt-ridden phone store! In this free demo, sell legendary 2000s keypad phones, master psychological haggling, repair cracked screens, and manage your Level 1 shop before bankruptcy strikes. Add the full game to your Wishlist today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319920/91305de22f0a7e91a329e72cdb42993bdf78ef5c/header.jpg?t=1791566871"
   },
   {
     "appId": 5378130,
@@ -49718,15 +49691,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208490/9435e0032b616239740dd64469963e306d989bfe/header.jpg?t=1791746708"
   },
   {
-    "appId": 5319810,
-    "name": "Hamsuri : Bomb Festival Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Pocket a bomb, outwit your rivals, and spark an instant rematch in this free hamster arena demo. Play solo against CPU or locally with friends across two festival arenas and two rule sets. English interface.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319810/e2e9c53fe27787fbeca129db786b116e5fd2c0e5/header.jpg?t=1791053351"
-  },
-  {
     "appId": 5285450,
     "name": "RushGirl LUCA Demo",
     "kind": "demo",
@@ -53775,15 +53739,6 @@ export const verifiedGames: Game[] = [
     "description": "What would life look like as a florist on Pont Notre-Dame in late 15th-century Paris? Personalize your home and shop, carry on your legacy, and grow flowers using real cultivation principles. The final page of the Guide Book may just be the first page of your real-life botanical journey.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296340/ff82b286af0f1b8564ac0511a89ecdc256d5fdbd/header.jpg?t=1793893941"
-  },
-  {
-    "appId": 5319260,
-    "name": "House of Pips: a Domino Roguelike Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A turn-based domino roguelike where you draft rule-bending perks, combine their effects, and shape your playstyle through a skill tree. Read the board, plan your placements, and adapt to each hand to outwit opponents in single-player or online multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319260/fa44c3a1143dfe558fb6053fd961921a26205e73/header.jpg?t=1791502026"
   },
   {
     "appId": 4840630,
@@ -88531,8 +88486,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Some stories are better left in the dark. But some will find you. In Riese, echoes don’t always answer the same. A narrative FPP/VR experience about a past that refuses to stay silent.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142400/header.jpg?t=1795257397"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142400/header.jpg?t=1795257397",
+    "coop": false
   },
   {
     "appId": 2144080,
@@ -96325,8 +96280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Light of Alariya is an open-world, third-person, exploration puzzle game in which you traverse ancient alien temples and ruins to restore the power of the stars and awaken your sleeping civilization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142840/header.jpg?t=1709307348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142840/header.jpg?t=1709307348",
+    "coop": false
   },
   {
     "appId": 2309640,
@@ -96388,8 +96343,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight an endless horde of evil minions and survive as long as you can. Collect loot and purchase new upgrades and magic abilities. Summon allies to stand along side you and survive the horde!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142630/header.jpg?t=1729506088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142630/header.jpg?t=1729506088",
+    "coop": false
   },
   {
     "appId": 2278390,
@@ -97063,8 +97018,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Conjury Revell is a first-person action game from the students at SMU Guildhall. Use your magical spells and abilities to eliminate waves of faceless oppressors as they attempt to keep you from rebelling against the system.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142850/header.jpg?t=1709307417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142850/header.jpg?t=1709307417",
+    "coop": false
   },
   {
     "appId": 1711600,
@@ -100636,8 +100591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Clency and Livia is a strategy game. You will control a pair of brother and sister who strayed from their father because of a war. They are starving and chased by soldiers. Could you help they through the difficulties?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143620/header.jpg?t=1684935375"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143620/header.jpg?t=1684935375",
+    "coop": false
   },
   {
     "appId": 2193270,
@@ -101473,8 +101428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Learn how to clean a variety of surfaces in the kitchen and living room of your home with MITTIN: Clean Flat Surfaces. MITTIN is a library of dynamic modules that foster the development of independent living skills in the home and community.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142530/header.jpg?t=1675704486"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142530/header.jpg?t=1675704486",
+    "coop": false
   },
   {
     "appId": 2166170,
@@ -103156,8 +103111,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Eyes of Dr Kautzmann is a first-person point-and-click detective game inspired by German expressionist cinema. Solve environmental puzzles to uncover the tragic history and secrets of a doomed town.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143140/header.jpg?t=1664625045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143140/header.jpg?t=1664625045",
+    "coop": false
   },
   {
     "appId": 1701320,
@@ -103444,8 +103399,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Save the Kingdom of Daanco from the curse of Turkzu in Winged Raider! Unlock the story by progressing in this goofy roguelike 2D shooter. Fly around the Winged Castle, find new weapons, unlock abilities with colored wings, kill your enemies, and DIE?! Try not to die.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141710/header.jpg?t=1711690868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2141710/header.jpg?t=1711690868",
+    "coop": false
   },
   {
     "appId": 2091370,
@@ -134855,6 +134810,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A 2D puzzle game with a spin! Make your way through obstacle courses of pipes, water streams and bats as fast as you can whilst spinning out of control.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835410/header.jpg?t=1744763316",
+    "coop": false
+  },
+  {
+    "appId": 4893680,
+    "name": "Ordinary People Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Ordinary People is a game about building a cozy little town that lives at the bottom of your desktop while you work, study, or relax. Expand your town, welcome new residents, and watch your Ordinary People live surprisingly unordinary lives.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893680/ed4c77ef3d037158d9d6dda13c3ad6e7abd7a215/header.jpg?t=1794550900",
+    "coop": false
+  },
+  {
+    "appId": 5187560,
+    "name": "Bottlecappers Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build a bottle-cap factory, automate the line, and survive quarterly reviews from investors who judge you on a single number. A satirical factory-management roguelite: hit their KPI, buy back every share, and show them the door.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187560/df7538dca4a42d0668861e2366b594eeb3717b13/header.jpg?t=1790977270",
+    "coop": false
+  },
+  {
+    "appId": 5223130,
+    "name": "Grimhold Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Demo of Grimhold, a dark-fantasy tower defense roguelike: play the entire first act and command three unique heroes. Hold the wall, reshape every run, and wishlist the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223130/c4a863be8ca12d8f2ddd3e416858c9fd3e15a8c0/header.jpg?t=1792432150",
+    "coop": false
+  },
+  {
+    "appId": 5193850,
+    "name": "Twilight Gallery Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A point-and-click game inspired by early internet flash games. A mysterious company has induced you into a year-long coma and is curating your dreams. Free the trapped souls of artists from their exhibits to escape.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193850/69dea8b67d8f3c524ef5f2943bd31a041053882e/header.jpg?t=1792566293",
+    "coop": false
+  },
+  {
+    "appId": 5199140,
+    "name": "Keepwatch: Idle Kingdom RPG Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199140/1961eb0f07744f24482232f7fa1306d4d5c32ae3/header.jpg?t=1789064415",
     "coop": false
   }
 ];
