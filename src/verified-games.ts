@@ -17179,8 +17179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Eterspire is a cozy old-school MMORPG where skill and dedication define your progression. Grind for gear, explore the vibrant world of Aetera, discover new content every two weeks, and join a growing, welcoming community in a free-to-play MMO with PC and mobile crossplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144600/bd1d58e98a2af567645532f3f4c743891d9f5ccb/header.jpg?t=1796071974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144600/bd1d58e98a2af567645532f3f4c743891d9f5ccb/header.jpg?t=1796071974",
+    "coop": true
   },
   {
     "appId": 4729020,
@@ -35606,15 +35606,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342620/092bcf5c1f8ba274723bf59f1dd26ba5f728fbf7/header.jpg?t=1795693823"
   },
   {
-    "appId": 5320330,
-    "name": "Spray to Grail Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Spray-paint sneakers layer by layer, finish fast orders, and turn a scrappy bootleg studio into a rare-drop machine. Unlock wild grails, upgrade your gear, fill your collection wall, and chase the perfect pair in this juicy incremental game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320330/935321e5a8f59e2c6cb86ba467cf283ecc42288b/header.jpg?t=1792405314"
-  },
-  {
     "appId": 5327900,
     "name": "Red Rising Demo",
     "kind": "demo",
@@ -49304,15 +49295,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165320/617742ef4bdc67cddfb96bfeaa4aaf43167a9d25/header.jpg?t=1791205196"
   },
   {
-    "appId": 5320780,
-    "name": "Wurst and Glory Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320780/8266a7fb12a2f1e99b9fc8a7faf37a394cf217bb/header.jpg?t=1793374087"
-  },
-  {
     "appId": 5151720,
     "name": "Ultakia Demo",
     "kind": "demo",
@@ -53874,15 +53856,6 @@ export const verifiedGames: Game[] = [
     "description": "KILL BREACH is a brutal, fast-paced roguelite FPS where relentless horde shooting meets infinite weapon upgrades. Break into a randomly generated facility where no two runs are the same. Turn yourself into a machine of mass destruction, and RIP apart anything that moves.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229590/79d8879c5d570bc524f822fa016df9c6f31ecddc/header.jpg?t=1790808949"
-  },
-  {
-    "appId": 5320380,
-    "name": "Carve The Cave Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Carve The Cave Together, a co-op incremental game for up to four players. Dig out to the edge of the cave alone or with friends: throw balls that bounce and carve through raw rock, crack open crates and run your ore through the pachinko machine.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320380/e3831e2ccd9ad99f522829743ca2e39bc3e5b6ca/header.jpg?t=1793822850"
   },
   {
     "appId": 5333890,
@@ -87055,8 +87028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Immerse yourself in the beautifully recreated golden age of Hellenic city-states. Builders of Greece: Prologue, being a shortened version of the full game, is a great way to try your hand as a ruler of an ancient Greek city-state, practice your management skills, and learn basic game mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147110/header.jpg?t=1771358189"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147110/header.jpg?t=1771358189",
+    "coop": false
   },
   {
     "appId": 2511040,
@@ -88495,8 +88468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Obliterate a never-ending horde of enemies while you attempt to reach the 30 minute mark. Race to earn XP and level up to gain new items and opportunities for each run to become stronger than the last.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144080/header.jpg?t=1691336068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144080/header.jpg?t=1691336068",
+    "coop": false
   },
   {
     "appId": 2450240,
@@ -97189,8 +97162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Pets Hotel: Prologue is just part of the gameplay that awaits you in the full version of the game. Pets Hotel: Prologue gives you a unique opportunity to build, design, and run a place where pets can feel at home. Cats, dogs, turtles, and many other animals are waiting for you to take care of them!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2148930/header.jpg?t=1743590336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2148930/header.jpg?t=1743590336",
+    "coop": false
   },
   {
     "appId": 2232060,
@@ -99394,8 +99367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bengan Yes is an action-packed arena fighting game designed for livestreaming. Choose to either let your viewers brawl it out or simulate a clash between thousands of bots. Everyone has an equal chance of winning with both the arena and stats of players being randomized.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144390/header.jpg?t=1682452315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144390/header.jpg?t=1682452315",
+    "coop": true
   },
   {
     "appId": 2240100,
@@ -100726,8 +100699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "SPIRITS OF BACIU - PROLOGUE is the enigmatic adventure of a mysterious cat-like spirit who suddenly awakens in the dark forest of Baciu. Join him on this strange journey and meet many spirits that inhabit the forest. Help him to solve puzzles and to find his way through the forest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143930/303ffdff89c95f89ac6635fd5a7536acc919578f/header.jpg?t=1795454051"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143930/303ffdff89c95f89ac6635fd5a7536acc919578f/header.jpg?t=1795454051",
+    "coop": false
   },
   {
     "appId": 1767250,
@@ -100879,8 +100852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The story of you and the immortals begins in a kingdom about to be destroyed by a necromancer. You can give someone mercy, or you can take someone's precious things away. This is an action RPG where you decide the ending of the story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2146040/header.jpg?t=1667721039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2146040/header.jpg?t=1667721039",
+    "coop": false
   },
   {
     "appId": 922620,
@@ -101239,8 +101212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 3D Platformer set in space with 40+ levels and a built-in level editor. Race for the fastest times in campaign or custom levels either by yourself or with your friends online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2148320/header.jpg?t=1666585168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2148320/header.jpg?t=1666585168",
+    "coop": true
   },
   {
     "appId": 2149530,
@@ -101446,8 +101419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turn-based strategy game with different races and heroes",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147730/header.jpg?t=1665495072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147730/header.jpg?t=1665495072",
+    "coop": true
   },
   {
     "appId": 2055600,
@@ -103084,8 +103057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BomberGuys is a multiplayer game made with Unreal Engine. It is played by 2 to 4 players in an arena. Your task is to undermine all opponents. The last one left in the arena wins.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147080/header.jpg?t=1664788408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2147080/header.jpg?t=1664788408",
+    "coop": true
   },
   {
     "appId": 2150370,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199140/1961eb0f07744f24482232f7fa1306d4d5c32ae3/header.jpg?t=1789064415",
+    "coop": false
+  },
+  {
+    "appId": 2335350,
+    "name": "Linxy The Lynx",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Stop Prof.B.Ray's Nature Taker-er before he destroys Mangoberry island and his main course... YOU!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2335350/header.jpg?t=1756002376",
+    "coop": false
+  },
+  {
+    "appId": 2692450,
+    "name": "Kurofune : Descobrimentos Portugueses",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A choose your adventure, resource management and decision-making game focused on Portuguese culture.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692450/header.jpg?t=1709136030",
+    "coop": false
+  },
+  {
+    "appId": 2835070,
+    "name": "箱庭小駅伝",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "箱庭感覚の駅伝シミュレーションゲームです。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835070/header.jpg?t=1731061466",
     "coop": false
   }
 ];
