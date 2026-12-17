@@ -35795,15 +35795,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338470/1e385d50391f2a77740edf5796be90f3d7d935d0/header.jpg?t=1792344776"
   },
   {
-    "appId": 5316090,
-    "name": "Dead Keys Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316090/428437035ea5220e706f34777f0c3d15461f99bf/header.jpg?t=1791887579"
-  },
-  {
     "appId": 5302930,
     "name": "Trash & Infinite: Dungeon Card Demo",
     "kind": "demo",
@@ -42199,8 +42190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Start your new online fishing life! Fishing Online is a multiplayer fishing game where you and your friends explore fishing spots inspired by real places. Catch over 300 species, fill your FishDex, cook, craft, and decorate your own Aquaroom. Available in 15 languages.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131550/b07f25afcfeda6263a546eb0caf56c0ff3f1d32e/header.jpg?t=1789488234"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131550/b07f25afcfeda6263a546eb0caf56c0ff3f1d32e/header.jpg?t=1789488234",
+    "coop": true
   },
   {
     "appId": 3818910,
@@ -52823,15 +52814,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291990/f7e8b88e8557d0c771507980fbe46f6c0c9bb603/header.jpg?t=1792227529"
   },
   {
-    "appId": 5316260,
-    "name": "Merge Command Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316260/d3773b8d6652ff2a232cd81dcb5a827f338c6d08/header.jpg?t=1793650771"
-  },
-  {
     "appId": 5325300,
     "name": "Chimp! Demo",
     "kind": "demo",
@@ -52902,15 +52884,6 @@ export const verifiedGames: Game[] = [
     "description": "After storms and disease leave only nine people aboard a ship bound for the New World, food and water are running low, and illness has taken part of your memory. Get to know the eight remaining crew members again, face conflict and dwindling supplies, and survive the voyage.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144080/3109537b901a4dbb295bfe771825cdf136a909c9/header.jpg?t=1797269526"
-  },
-  {
-    "appId": 5316640,
-    "name": "Fly Chicken Fly Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Run, dodge, and launch your way to freedom! Evade angry farmers, collect scrap components across the farm, and construct a makeshift catapult to propel yourself over the fences before you get caught.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316640/77aade2914fa1ef2d8e4946deae9fc59eca937cc/header.jpg?t=1790941968"
   },
   {
     "appId": 4506460,
@@ -90422,7 +90395,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "A Tarot puzzle adventure where you collect cards, cast spells, and place paths to reshape an ever-shifting Labyrinth. Outsmart the Fates, collect powerful Artifacts, and attempt the impossible—escape Purgatory.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4586150/bf5e51d63b69aa664d59a051c0a440e552ae46df/header.jpg?t=1790173931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4586150/bf5e51d63b69aa664d59a051c0a440e552ae46df/header.jpg?t=1797451874"
   },
   {
     "appId": 4861960,
@@ -90440,7 +90413,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A punishing 3rd-person soulslike action RPG set in a blood-soaked Gothic Horror Victorian world. Step into the armor of a final knight from the Sword of Ace Order, wield your iron sword against terrifying demonic hordes, and fight to survive the grim, mysterious remnants of a fallen civilization.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859410/7bb3b4a3e5f24da134f66de0ac584cf6c99b6040/header.jpg?t=1796024557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859410/7bb3b4a3e5f24da134f66de0ac584cf6c99b6040/header.jpg?t=1796970734"
   },
   {
     "appId": 4901430,
@@ -90494,7 +90467,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In The Voodoo Soldier, your weapons consume your life. Miss your shots, waste your life. Kill enemies to make them drop what keeps you alive. Aggression fuels survival, and high health unlocks your deadliest weapons. Shoot. Heal. Survive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598900/7f643f33df36905c095a50634f78fd9cd2a60d98/header.jpg?t=1795870094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598900/cf098989d361acc0a4234a45838f2e787b6dc184/header.jpg?t=1797349181"
   },
   {
     "appId": 4922140,
@@ -90638,7 +90611,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Hi, down for some bugs and unfinished features? Perfect! Play our community game, craft your world, be part of the development and have fun! We create what we want. Thanks, let's make a cool game together! :)",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/2ed6dea6c9a0e05be28564b3a17547031f1e34fc/header.jpg?t=1796735584"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/aaa7750334b4aa4ee9bc6ae58c6cf00029fc789b/header.jpg?t=1797461699"
   },
   {
     "appId": 4858920,
@@ -90845,7 +90818,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight your friends as clumsy, half-boiled eggs in this fast, chaotic physics-based party game for 1-4 players. Fire your yolk or grab whatever you can to knockout your enemies and scramble your way to victory across compact, hazardous arenas built for short, ridiculous rounds!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791950/3b4c0bef406a2eca42a32a7a797ad86548e49c9c/header.jpg?t=1794954854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791950/3b4c0bef406a2eca42a32a7a797ad86548e49c9c/header.jpg?t=1796909322"
   },
   {
     "appId": 4923670,
@@ -95191,8 +95164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Picma is a cozy collection of puzzle games where you use your logic skills to reveal hidden pictures. It features more than 100,000 puzzles, created and curated since 2009 by our lovely puzzler community.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134030/header.jpg?t=1731420187"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134030/header.jpg?t=1731420187",
+    "coop": false
   },
   {
     "appId": 2317560,
@@ -99745,8 +99718,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wings of The Universe (WoTU) is a free-to-play 2D indie space action MMORPG top-down game developed by a single programmer. WoTU is designed to be co-op heavy, but even a lone wolf can survive with his skills and have fun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131430/header.jpg?t=1793548666"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131430/header.jpg?t=1793548666",
+    "coop": true
   },
   {
     "appId": 2004320,
@@ -100879,8 +100852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a game in development. It has been published just to get feedback from community. We are aware there will be defects and will do weekly updates. Feedback can be sent to contact@metaxseed.io. A shooting RPG game to rescue a kidnapped scientist, Nakamoto Satoshi.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135380/header.jpg?t=1671889275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135380/header.jpg?t=1671889275",
+    "coop": false
   },
   {
     "appId": 2132930,
@@ -100888,8 +100861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Paragonian 3: The Warrior of Light is an ARPG that plays alone. Explore the Oriental World! Gwang, who lost his mind in the fight against Laijin, the god of lightning, is rescued by the chief of the village. He will lose Inner Qi in the fight against Laijin and must regain his strength.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2132930/header.jpg?t=1667877049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2132930/header.jpg?t=1667877049",
+    "coop": false
   },
   {
     "appId": 2168600,
@@ -103345,8 +103318,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "As the ladder gets faster and narrower, can you increase your living space through the upgrade system? Last for 500 seconds, and your gameplay will be different from everyone else's depending on how your skills level up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136090/header.jpg?t=1664443087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2136090/header.jpg?t=1664443087",
+    "coop": false
   },
   {
     "appId": 1332460,
@@ -103741,8 +103714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2tinycowboys is an action-packed western-themed arcade multi-scrolling platformer in 2D, with huge variety, in which you take the role of one of 9 different cowboys, each with his/her own play-style. It has up to 4 players split-screen multiplayer available and quirky game-play and characters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133330/0ae02e0e65d799a6f8bc69848586dbaa1e726516/header.jpg?t=1763672190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133330/0ae02e0e65d799a6f8bc69848586dbaa1e726516/header.jpg?t=1763672190",
+    "coop": true
   },
   {
     "appId": 2105690,
@@ -103759,8 +103732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ParkTo is a simple puzzle game that stops the car at its destination. You don't drive a car yourself. The car just moves forward. Use the given triggers to move the car to its destination.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134300/header.jpg?t=1675259173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134300/header.jpg?t=1675259173",
+    "coop": false
   },
   {
     "appId": 2131620,
@@ -103768,8 +103741,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Trapped in a maze with a beast, you must find five keys and their door to escape. The monster can only smell and hear you, but as long as it hasn't fully caught your scent, you can move freely.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131620/header.jpg?t=1663028388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131620/header.jpg?t=1663028388",
+    "coop": false
   },
   {
     "appId": 2128040,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "&quot;Yubu: The Shoeventure&quot; is a 3D platformer with a twist - It let's you build your own playstyle with equipable movesets!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2487000/header.jpg?t=1713184876",
+    "coop": false
+  },
+  {
+    "appId": 4996730,
+    "name": "恋语彼方 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996730/0a59e7534462974fab0e2f2b6c13055f29e5ca80/header.jpg?t=1789116233",
+    "coop": false
+  },
+  {
+    "appId": 5123080,
+    "name": "CyberRushUasSimulator Demo",
+    "kind": "demo",
+    "genre": "Racing",
+    "description": "专业的无人机仿真模拟训练软件，为新手与进阶飞手提供安全、高效的训练平台。软件内置标准化科目考核体系，覆盖基础操作，训练场景；同时提供多套丰富逼真的训练环境，全方位还原真实飞行体验。软件支持键盘、手柄等多种操作方式，无需实体无人机即可完成从入门到精通的全流程训练，大幅降低学习成本与安全风险。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123080/86d565a544095c3cd28153536559fb3a86bc1f84/header.jpg?t=1789626687",
+    "coop": false
+  },
+  {
+    "appId": 5223070,
+    "name": "Fishcremental Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Fishcremental is a ridiculously cozy underwater adventure where you catch super cute fish, discover game-changing upgrades, and fill the whole sea with satisfying firework glory.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223070/455fb1309fc100cb25d8ace65e7023884360d5eb/header.jpg?t=1793244222",
     "coop": false
   }
 ];
