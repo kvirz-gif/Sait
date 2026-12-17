@@ -21126,15 +21126,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435770/a69a32afe83a52b60a6f19db8fee122558f5c6f5/header.jpg?t=1795109682"
   },
   {
-    "appId": 5335750,
-    "name": "Superposition VR Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Night security at the Plant. Nobody clocks out. Hold the yard against armed intruders until your shift ends, alone, in the rain. A free standalone night shift from Superposition VR, the roguelike shooter in Early Access.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335750/49867cdb07da1ec219ed182a3751b5233e844f30/header.jpg?t=1792609774"
-  },
-  {
     "appId": 5424850,
     "name": "Fishing Trawler Demo",
     "kind": "demo",
@@ -32147,8 +32138,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lantern Light is an action horror puzzle game where you explore a decrepit manor and face twisted monsters. While clinging to the fragile glow of your lantern, the only thing keeping you from madness. Keep the light alive, preserve your sanity, and confront your deepest fears in Lantern Light.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192100/2f4dcc66c0c7e2dcd338848546e4b75b4638e9ec/header.jpg?t=1765897820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192100/2f4dcc66c0c7e2dcd338848546e4b75b4638e9ec/header.jpg?t=1765897820",
+    "coop": false
   },
   {
     "appId": 4212340,
@@ -32732,8 +32723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hive and Seek is a side-scrolling strategy base-building game where you clear space stations infested with monsters. By rallying robots and clearing rooms from all kinds of danger, you will be able to destroy hives and recapture the station piece by piece.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2193110/header.jpg?t=1772140536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2193110/header.jpg?t=1772140536",
+    "coop": false
   },
   {
     "appId": 4174900,
@@ -48000,15 +47991,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207990/54d1e185b688a81c05431a336b5f61cb781ad9a0/header.jpg?t=1791345079"
   },
   {
-    "appId": 5336040,
-    "name": "Idle Abyss Princesses Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try a free desktop idle loot RPG Demo. Choose from four heroines, explore the first two acts up to level 30, combine early skills and gear, and challenge timed rifts. Switch between a full window and a transparent desktop widget while battles run automatically.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336040/1e7670dc52b87c43e8983cde29fd68d2eaa97bef/header.jpg?t=1791343481"
-  },
-  {
     "appId": 5294320,
     "name": "slacking simulator demo",
     "kind": "demo",
@@ -52455,15 +52437,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254930/2f7600a2f652ddec7a7783011761f72ffe959217/header.jpg?t=1791889023"
   },
   {
-    "appId": 5335640,
-    "name": "GuGuGaGa-DeskPet Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The little penguin that shakes its head and makes that goofy &quot;GuGuGaGa&quot; sound – a viral meme across the internet – has now come to your desktop! Different interactions will trigger her unique reactions – after all, she is that very meme penguin with all those expressive emotes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335640/aafd054402c64b6aee35a3d0eed1f8d70c3c8534/header.jpg?t=1793756581"
-  },
-  {
     "appId": 5148710,
     "name": "No Survivors Demo",
     "kind": "demo",
@@ -52660,15 +52633,6 @@ export const verifiedGames: Game[] = [
     "description": "Create your own bakery on your own or with up to 3 of your friends. Unlock new recipes, kitchen furniture, decorations and more. Keep your bakery running as long as you can, the more reputation your bakery gains the more popular it becomes, will you be able to handle the demand? ",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183260/48082acaa4d60331dfdc856a7c72f42c216e68d1/header.jpg?t=1792364581"
-  },
-  {
-    "appId": 5336090,
-    "name": "Kill You Again Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A choice-driven psychological horror visual novel. Wake up as Haru, a streamer trapped in a beautiful fantasy world that resets with every death. Uncover hidden scenes, revisit familiar moments with new memories, and escape an endless death loop alongside the mysterious Elinia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336090/71b0dfa29b65a84bc7f24bacf81a0eaab3d13091/header.jpg?t=1791190560"
   },
   {
     "appId": 5335470,
@@ -82898,8 +82862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "A multiplayer FPS sports game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192350/header.jpg?t=1719264757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192350/header.jpg?t=1719264757",
+    "coop": true
   },
   {
     "appId": 2708710,
@@ -87065,8 +87029,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "《无尽战线 Infinity War》讲述了一个看似熟悉却又不为人知的二战故事以及全新架构故事线，在这个史实与幻想融汇交织成的全新战争世界，你会遇见，无数你能想到的坦克和他们的传奇指挥官，亲身体验和操控无数经典战役，诺曼底登陆，莫斯科保卫战等上百场真实战役场景体验让你一次性过瘾！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191820/header.jpg?t=1694170988"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191820/header.jpg?t=1694170988",
+    "coop": true
   },
   {
     "appId": 1818180,
@@ -91763,8 +91727,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A simple experience designed to capture the scale and essence of Stonehenge in a virtual reality environment. Enjoy strolling through this simulation at the pace of your choosing on an Infinadeck omnidirectional treadmill.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192260/header.jpg?t=1686269001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192260/header.jpg?t=1686269001",
+    "coop": false
   },
   {
     "appId": 1969150,
@@ -99269,8 +99233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Don’t Remember, some things are better left forgotten. Fight your amnesia in this atmospheric, first person psychological horror game. Solve the mystery of the old mansion in 1900’s England through the use of your lantern’s various colors and face its hidden grotesque visage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194760/header.jpg?t=1671548762"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194760/header.jpg?t=1671548762",
+    "coop": false
   },
   {
     "appId": 2231310,
@@ -100227,15 +100191,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341570/header.jpg?t=1712341576"
   },
   {
-    "appId": 2194670,
-    "name": "Naval Battle Online",
-    "kind": "free",
-    "genre": "Action",
-    "description": "Are you ready to conquer and plunder the seas with your fleet?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194670/header.jpg?t=1796837999"
-  },
-  {
     "appId": 1998250,
     "name": "Liminus: The Silent Guard",
     "kind": "free",
@@ -100286,8 +100241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a monumental immersive project that tells the story of Russia’s first circumnavigation by captains Krusenshtern and Lisyansky on board Nadezhda and Neva. Walk in captain’s shoes, recruit a ship crew, secure the Emperor’s backing and sail out on a history-altering journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2193270/header.jpg?t=1680075868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2193270/header.jpg?t=1680075868",
+    "coop": false
   },
   {
     "appId": 2188180,
@@ -100304,8 +100259,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Age of Pyramids is a sandbox city builder and simulator set in Ancient Egypt. You take on the city governor and architect’s mantle to build the most incredible city on Earth. You will have to gather dozens of resources to maintain happiness of your people and prosperity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192750/header.jpg?t=1668509965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2192750/header.jpg?t=1668509965",
+    "coop": false
   },
   {
     "appId": 1931200,
@@ -100349,8 +100304,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PESTICIDE is a raw reflex action FPS that puts a heavy emphasis on total mayhem against nasty humanoid man-eating cockroaches. Exterminate them all through the desolate and filthy city districts, collect trophies and skins, find secrets and save adult actress Pussy Katty from their clutches.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191920/header.jpg?t=1696170488"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191920/header.jpg?t=1696170488",
+    "coop": false
   },
   {
     "appId": 2169800,
@@ -134856,6 +134811,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183170/855d22811e32177c8e2877f951495e6cb98e9545/header.jpg?t=1788621804",
+    "coop": false
+  },
+  {
+    "appId": 2735950,
+    "name": "Necro Rumble",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Master the dark art of necromancy in a 2D top-down strategy game. Unleash and lead your undead legions to defeat and dominate enemy waves in this action-packed adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735950/header.jpg?t=1784345460",
+    "coop": false
+  },
+  {
+    "appId": 2735690,
+    "name": "Gravitia",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Gravitia is an adventure game about manipulating gravity to escape a unique world full of mystery.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735690/header.jpg?t=1784344900",
+    "coop": false
+  },
+  {
+    "appId": 2735620,
+    "name": "BoardLand",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "BoardLand is a turn-based strategy board game where you use the numbers rolled by dice to grow your own board and battle monsters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735620/header.jpg?t=1784343333",
+    "coop": false
+  },
+  {
+    "appId": 1581950,
+    "name": "Buriedbornes2 - Dungeon RPG -",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "&quot;The oldest and most abhorrent Prophecy has become reality. This is endless and merciless warfare for Buriedbornes, army can revive forever.&quot; The long-awaited sequel to the easy-to-play turn-based dungeon RPG series is finally here!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581950/48d2b498d61900dcb9b3ea043b3ea46c852ee7d4/header.jpg?t=1787703701",
+    "coop": false
+  },
+  {
+    "appId": 2575360,
+    "name": "DOLL EYE: CHAPTER ONE",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "DOLL EYE: CHAPTER ONE is the first part of a dialogue-based, story-driven psychological horror game made in RPG Maker MZ.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2575360/header.jpg?t=1750721938",
     "coop": false
   }
 ];
