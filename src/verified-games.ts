@@ -48881,15 +48881,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243250/74a8703cfec51a73f1e84eb57c8df17e17459f80/header.jpg?t=1791235587"
   },
   {
-    "appId": 5329310,
-    "name": "Mind the Clown: Reborn Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A first-person survival horror game set in a cursed circus shaped by childhood memories. Move carefully and hide from the demonic clown stalking you. Explore dangerous attractions and burn circus posters to break the curse and save your life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329310/7121aee8454f03b69476ad3885cb1f05e33c55c6/header.jpg?t=1791244638"
-  },
-  {
     "appId": 5289080,
     "name": "Pouring Pints Demo: First Rounds On Us",
     "kind": "demo",
@@ -62575,8 +62566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BioFusion is a VR co-op multiplayer, PvE, first-person-shooter, tower defense game. Swing on a grappling hook, ride a hovercraft, throw grenades, collect buffs, build towers and traps. Do what you must to keep the mutants from the Spores of Evolution.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170380/header.jpg?t=1744608169"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170380/header.jpg?t=1744608169",
+    "coop": true
   },
   {
     "appId": 3257230,
@@ -95398,8 +95389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lumien is a fast-paced third-person platformer in which you explore the ruins of an ancient civilization and breathe life back into it. On your way past the various defenses, you'll be helped by the Orbs, fueled by the mysterious powers of the civilization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170230/header.jpg?t=1680106023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170230/header.jpg?t=1680106023",
+    "coop": false
   },
   {
     "appId": 2256160,
@@ -95542,8 +95533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Demon's Wrath is a 3D open-world role-playing game. The player explores a vast fantasy world called Crementia and can interact with non-player characters (NPCs) and fight enemies. The game focuses on fighting, exploring, completing quests, building, and talking to NPCs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173920/header.jpg?t=1687148243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173920/header.jpg?t=1687148243",
+    "coop": false
   },
   {
     "appId": 1739800,
@@ -95803,8 +95794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Beer Factory - Prologue is a business simulation and management game. Take the challenge and manage your own beer factory, employees, production lines, as well as the import and export of merchandise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173600/header.jpg?t=1736261926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173600/header.jpg?t=1736261926",
+    "coop": false
   },
   {
     "appId": 2152460,
@@ -96577,8 +96568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Angel Droid is an unfinished experiment that explores a crafting system inspired by Elder Scrolls, Magicka, Vampire Survivors, and many more. This game is rough around the edges, and now exists as a home to the developer's original soundtrack written 15 years before the game's release.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172150/header.jpg?t=1745384701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172150/header.jpg?t=1745384701",
+    "coop": false
   },
   {
     "appId": 1454700,
@@ -97667,7 +97658,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "VoidHue is a top-down puzzle game that fuses classic sokoban mechanics with colorful light mechanics. Mix and match colors to phase through gates, activate light-based mechanisms and solve vibrant puzzles to bring back the color to the world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606310/28ca34ac581aafb5ebf38ae291969f794021591b/header.jpg?t=1782008364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606310/28ca34ac581aafb5ebf38ae291969f794021591b/header.jpg?t=1796852812"
   },
   {
     "appId": 4807710,
@@ -97739,7 +97730,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Newport, 1997. Waterside gang member Henry Gallagher is thrust into a lethal spiral after a failed deal. Trapped between a police crackdown and the Sorvino Mafia, Henry must navigate a city ignited by &quot;Pulse&quot;—a volatile new drug turning every street into a warzone.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1785526287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1797438881"
   },
   {
     "appId": 4821640,
@@ -97838,7 +97829,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the first 14 in-game days of this interactive historical narrative. Follow John Rabe in the Nanjing Safety Zone, respond to requests for help, and see the consequences of your choices in the diary.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774900/f247bf2d13337c121cb4892ca7283b290788afa5/header.jpg?t=1796295414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774900/f247bf2d13337c121cb4892ca7283b290788afa5/header.jpg?t=1796927166"
   },
   {
     "appId": 4822620,
@@ -100177,8 +100168,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When a star falls in a nearby forest, it spurs Po onto a quest to find that light and bring it into their life. Light &amp; Shadow is a shadow puppet platformer where you face your anxieties, push past depression, and seek moments of joy in a grey world. Finding your way isn't always easy, keep going!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171920/header.jpg?t=1779992132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171920/header.jpg?t=1779992132",
+    "coop": false
   },
   {
     "appId": 2199250,
@@ -100483,8 +100474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "One night, &quot;I&quot; noticed that the neighbor was making some noise as usual. Just at this moment, I heard the cry of a girl from Room F. &quot;I&quot; used my superpowers to see what was going on next door. What awaits the &quot;me&quot; will be a heinous and heartbreaking scene.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169800/header.jpg?t=1776920176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169800/header.jpg?t=1776920176",
+    "coop": false
   },
   {
     "appId": 2176190,
@@ -100987,8 +100978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Alone you find yourself stranded in a dark and mysterious norse forest, tasked by the gods to acitvate the forests magical runestones to open the Serpent-Gate. But you are not alone. A vicious creature lurks in the shadows of the misty forest...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171830/header.jpg?t=1764499912"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171830/header.jpg?t=1764499912",
+    "coop": false
   },
   {
     "appId": 2007010,
@@ -101167,8 +101158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Unified is a short, 2,596 word kinetic (linear, no choices) visual novel about universal consciousness. Everything is connected viaa a conscious intelligence that runs the universe. It's about dropping the ego - the idea of being a person itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171970/header.jpg?t=1732637645"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2171970/header.jpg?t=1732637645",
+    "coop": false
   },
   {
     "appId": 1637950,
@@ -131798,15 +131789,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5328700,
-    "name": "Heliobane Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of HELIOBANE: the first three stages of World 1, from the Tharsis Belt to Admiral Husk, with stage 3's secret route. Build your first loadout at the Magpie, learn the Breaker, and see if the Amiga-style shoot 'em up is for you. The demo keeps its own save.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328700/2691686600f764d68c3bcb43f888f415138a6b1a/header.jpg?t=1796699486",
-    "coop": false
-  },
-  {
     "appId": 5257480,
     "name": "Stranding Demo",
     "kind": "demo",
@@ -131912,15 +131894,6 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221090/1daef44bb453c3acb748e7a8da9150659fc64459/header.jpg?t=1795221121",
-    "coop": false
-  },
-  {
-    "appId": 5329100,
-    "name": "Boothill Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329100/4e24c7ae05fc8d51f8d9d8724a8047f67f2dab88/header.jpg?t=1790953934",
     "coop": false
   },
   {
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "TAVUTI's adventure to regain the power of the Whale God and rescue the kidnapped COCOSI!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2750680/header.jpg?t=1713975908",
+    "coop": false
+  },
+  {
+    "appId": 5152340,
+    "name": "Tea Party For 4 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Horror Cozy Anomaly Game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152340/941e7bb728a0e294144d17528dce0ebf9a2ec831/header.jpg?t=1789102705",
+    "coop": false
+  },
+  {
+    "appId": 5183990,
+    "name": "Jack's Achievements Simulator: Dog & Lava Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "⚠️ FREE DEMO: Try 4 intense levels! Please note: Achievements and the rope swing (tarzan) are not active in this demo and will be exclusive to the full game release. Wishlist now!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183990/744e609acd3e43449eb6f30ea3a6ad1de62c66fe/header.jpg?t=1789931054",
+    "coop": false
+  },
+  {
+    "appId": 5215140,
+    "name": "Divinestead Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Grow one small village into a large settlement, manage resources, find riches, overpower enemies and get holy upgrades in this incremental idler game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215140/fcb607d373580911c160b627a413e3aa2c44ff77/header.jpg?t=1793525043",
     "coop": false
   }
 ];
