@@ -41731,8 +41731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TimeLost is a Team-Based PvP Arena Fighter. Master precision combat, customize your playstyle through dual-weapon builds, and climb the ranks in Arenas that transcend space and time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121320/header.jpg?t=1754784960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121320/header.jpg?t=1754784960",
+    "coop": true
   },
   {
     "appId": 3890210,
@@ -44262,15 +44262,6 @@ export const verifiedGames: Game[] = [
     "description": "SeverLink is a retro stealth action, inspired by the console classics of the early 2000s like Splinter Cell, MGS2-3 and Hitman Contracts. With the art direction emulating the distinct look of the Playstation 2 library of games.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199540/b58aa8d96fcfe03ac64d7548804058eecb17c819/header.jpg?t=1791416277"
-  },
-  {
-    "appId": 5312020,
-    "name": "Codename: Operation Go Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Codename: Operation Go is a turn-based strategy game that blends the rules of Go and the playstyle of strategy games. As in Go, players can deploy units directly to any available position on the battlefield, send them into action immediately, and capture enemy forces outright by surrounding them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312020/c43e3680f91e4039b11f631950f3ec5b636b3099/header.jpg?t=1791416186"
   },
   {
     "appId": 5350690,
@@ -53984,15 +53975,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208700/cb83816c4ec7e84138b81ed492911e3e0534bb0d/header.jpg?t=1790813363"
   },
   {
-    "appId": 5312270,
-    "name": "Pixel Pirates Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Set sail as James Flint to rescue your partner Clara from the cursed Captain Blackwood. Battle ruthless pirates, uncover secrets on handcrafted islands, hunt for treasure, and discover powerful relics in this byte-sized high-seas adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312270/55175e7c02145141a17ed06010f792d0433612ff/header.jpg?t=1792192589"
-  },
-  {
     "appId": 3901590,
     "name": "AstroVoids Demo",
     "kind": "demo",
@@ -54198,15 +54180,6 @@ export const verifiedGames: Game[] = [
     "description": "Take charge of a emergency room up to 8 players. Examine patients’ vitals, diagnose their conditions, and choose the right treatment. Prioritize emergencies and keep the shift under control as your patients’ conditions worsen around you.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213930/d224505e3f86c3e06c2fb0fc0080094328f5d691/header.jpg?t=1792740342"
-  },
-  {
-    "appId": 5311680,
-    "name": "The Drowned Table Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The free demo of The Drowned Table, a psychological horror dice roguelike where you cast physical 3D dice across a sinking cabin table to appease a demanding entity. No time limit. Play the first 3 of 8 depths with 80 Common dice and 34 Common Curios, and keep your Madness in check.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311680/5074cc81001fdc941bdb551097bc3f71b330e3ca/header.jpg?t=1795488449"
   },
   {
     "appId": 5200230,
@@ -71881,8 +71854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Create weapons of your dreams from gunpowder pistols to grenade launchers. Craft cartridges by mixing powder ingredients. Melt ore, blow glass, study chemistry, and make explosives. Cut, mine, dig, shoot, build, research, design, craft, explore and more in the Dune deserts!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2118520/header.jpg?t=1728687808"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2118520/header.jpg?t=1728687808",
+    "coop": false
   },
   {
     "appId": 2888420,
@@ -79999,8 +79972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The first intellectually non-discriminatory chess variant. Instead of thinking, just move your pieces in one of the many absurd ways!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121150/header.jpg?t=1795129919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121150/header.jpg?t=1795129919",
+    "coop": true
   },
   {
     "appId": 2782290,
@@ -80971,8 +80944,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Locked and left to your own devices once again! Muster your wits and find a way out of a yet undiscovered part of your recently inherited mansion. The Prologue takes place between the events of Gordian Rooms 1 and 2.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2117290/header.jpg?t=1728807754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2117290/header.jpg?t=1728807754",
+    "coop": false
   },
   {
     "appId": 2689130,
@@ -87559,8 +87532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Quick, seamless, and HIGHLY engaging Spades matches between real people. Play with your friends, enjoy the classic game in immersive 3D with quirky characters. Match up online and climb the leaderboards or just have a chill session with your buddies. There's a table for everyone!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119640/header.jpg?t=1694196433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119640/header.jpg?t=1694196433",
+    "coop": true
   },
   {
     "appId": 2553960,
@@ -88163,7 +88136,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Heartwood Online is a cross-platform free-to-play MMO. Explore a vast world filled with adventure where you choose your own path. Immerse yourself in crafting, trade, PvP &amp; PvE battles, guilds, politics, and a thriving player economy.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180600/header.jpg?t=1692497647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180600/header.jpg?t=1797440995"
   },
   {
     "appId": 2297360,
@@ -97108,8 +97081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Your crew consists of two elite thieves. A client hires you to steal a mysterious item. One handles intel; the other infiltrates. Choose your roles and master the heist in this asymmetric co-op puzzle game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119740/header.jpg?t=1734969484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119740/header.jpg?t=1734969484",
+    "coop": true
   },
   {
     "appId": 2288020,
@@ -101077,8 +101050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A comedic 4v1 8 page horror game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2117420/header.jpg?t=1783906316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2117420/header.jpg?t=1783906316",
+    "coop": true
   },
   {
     "appId": 2082950,
@@ -103417,8 +103390,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "This board game is a mahjong game played by 4 people or computer.learn and play by this App about the [Traditional Chinese Mahjong] and [Japan Riich Mahjong] Game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119440/header.jpg?t=1787012656"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119440/header.jpg?t=1787012656",
+    "coop": true
   },
   {
     "appId": 2020670,
@@ -103435,8 +103408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Brian, a slime who dreams of playing golf - with himself as the ball! Squish, jump, roll, and spin your way to glory by getting Brian to the flag on each hole. Improve your score through the use of strategic powerups and collect hats along the way that can totally change the game experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2120680/header.jpg?t=1664512465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2120680/header.jpg?t=1664512465",
+    "coop": false
   },
   {
     "appId": 1986980,
@@ -103660,8 +103633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore 2 levels, and collect all the required items. The levels are timed, so you can try to beat the levels as fast as possible. Or you can casually take your time and explore around. This project is only meant as a learning project for me. So please do not expect a complete game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2120750/header.jpg?t=1663743829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2120750/header.jpg?t=1663743829",
+    "coop": false
   },
   {
     "appId": 2025330,
@@ -134855,6 +134828,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Complete your delivery routes as fast as possible to appease your corporate overlord while still finding time to enjoy the sights of the retro-futuristic city and your banging tunes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865360/header.jpg?t=1711741084",
+    "coop": false
+  },
+  {
+    "appId": 5157600,
+    "name": "Riftmaw Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157600/02465495b26b933be1d1afc6aa536ecc403ea369/header.jpg?t=1789228739",
+    "coop": false
+  },
+  {
+    "appId": 5232190,
+    "name": "Trampoline to Tomorrow Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232190/2eb7105687b4641a24a5f7249238eb72081168a2/header.jpg?t=1789318124",
+    "coop": false
+  },
+  {
+    "appId": 5202610,
+    "name": "Into The Lumberwoods Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An interdimensional rift just ruined Mothman's peaceful shack life! Into the Lumberwoods is a fast-paced top-down bullet hell roguelite about a very annoyed Mothman defending his woods using anything that isn't nailed down. Venture into the woods and blast weird monsters back to where they belong.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202610/26d34ab0aae14fd8d796aeeeaf5b0f2c5a1fe53f/header.jpg?t=1789214172",
     "coop": false
   }
 ];
