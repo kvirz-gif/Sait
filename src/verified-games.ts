@@ -48684,15 +48684,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186470/30cfa97b32554cee0a358dbcd91fd7293aeb0b61/header.jpg?t=1791263460"
   },
   {
-    "appId": 5334750,
-    "name": "Prisoners Chess Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334750/19129e5924d46df37f16ede086df3f63efc9c5fd/header.jpg?t=1791259994"
-  },
-  {
     "appId": 5286750,
     "name": "Welcome to Hell Resort! DEMO",
     "kind": "demo",
@@ -60209,8 +60200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "VED is a story-driven RPG with a unique turn-based combat system and rogue-lite elements. The free version &quot;Purification&quot; lets you explore the very beginning of VED's narrative and see if its world, art style and music draw you in - and continue where you left off in the full game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190370/header.jpg?t=1789387660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190370/header.jpg?t=1789387660",
+    "coop": false
   },
   {
     "appId": 2791440,
@@ -75176,8 +75167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After helping the Resistance, and infiltrating the train bound for the corporation, you must take control of the situation and fight the enemy from within. Enter the Smiling-X horror game and help the Resistance defeat the evil corporation that is trying to manipulate",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190180/header.jpg?t=1719851196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190180/header.jpg?t=1719851196",
+    "coop": false
   },
   {
     "appId": 2850630,
@@ -88406,8 +88397,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mean Beans is a FREE Battle Royale FPS where being the last bean alive isn't the only way to win! Play multiple rounds and collect points by not only being the last player standing, but killing other players as well! The bean with the most points at the end wins!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2189040/header.jpg?t=1698198503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2189040/header.jpg?t=1698198503",
+    "coop": true
   },
   {
     "appId": 1727020,
@@ -94985,8 +94976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deep within the clouds of a gas giant, supermassive creatures occupy the sky, each exhibiting an ecosystem. Exhibitors is a Factory building game with elements of farming and exploration.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2189970/header.jpg?t=1680968955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2189970/header.jpg?t=1680968955",
+    "coop": true
   },
   {
     "appId": 2220170,
@@ -96704,8 +96695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into inmersive horror experience in the desert of Arizona. Your car broke down after traveling miles. A few meters away is a suspicious abandoned gas station. Crazy kidnapper is on the loose! Search and find ways to escape and survive collecting stuff, shooting guns and solving puzzles",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2188230/header.jpg?t=1769539261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2188230/header.jpg?t=1769539261",
+    "coop": false
   },
   {
     "appId": 2142850,
@@ -96731,8 +96722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As the captain of the pirate ship Sam, you will immerse yourself in the adventure tale of a mystical archipelago full of secrets and treasures. Using pirate skills and ancient artifacts, save the crew members scattered around the different islands and discover the dark secrets of a mysterious temple",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190570/header.jpg?t=1728569524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190570/header.jpg?t=1728569524",
+    "coop": false
   },
   {
     "appId": 2295650,
@@ -100223,8 +100214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I've awaited you, Mr. Archivist...&quot; Bansonic is a falling-note rhythm &amp; pre-battle strategy game. Build idol squads to battle past foes. As Archive Commissioner, join secretary Sonia in complex simulations to unveil the buried mystery of the &quot;Idol Arena&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191270/20478d73ff01764238bd96923ee81e866b1f86bb/header.jpg?t=1786025377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191270/20478d73ff01764238bd96923ee81e866b1f86bb/header.jpg?t=1786025377",
+    "coop": false
   },
   {
     "appId": 341570,
@@ -100304,8 +100295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enjoy this visual novel about Maruja Mallo's life! Help her recovering her artistic souls. Fix her paintings using your mouse to relocate pieces of the painting, interact and explore paintings using your mouse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2188180/header.jpg?t=1668530910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2188180/header.jpg?t=1668530910",
+    "coop": false
   },
   {
     "appId": 2192750,
@@ -100385,8 +100376,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hello, world! Was that a cat I saw? In this game, pre-generated AI artwork will be randomly loaded to help you find your own favorite nekomimi girl variant of Nyanco. Find out what serendipity awaits you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191670/header.jpg?t=1787953881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191670/header.jpg?t=1787953881",
+    "coop": false
   },
   {
     "appId": 1973970,
@@ -100682,8 +100673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Multiple boy-scouts get pushed inside an abandoned house to pass courage challenges. What they don't know though is that Ethel, the girl that organizes the challenges, hides a monstrous secret inside the house.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187740/header.jpg?t=1667827988"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187740/header.jpg?t=1667827988",
+    "coop": false
   },
   {
     "appId": 2125720,
@@ -102105,7 +102096,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Pacebreak is a first-person parkour speedrunning game. Try the demo with 5 official maps and full leaderboard support!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257290/e2cf0c2cf61de857978341b06f3772017c934a53/header.jpg?t=1781019942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257290/247408d9a547750f1c39d394dea98e4eb10e404c/header.jpg?t=1797449332"
   },
   {
     "appId": 4783600,
@@ -102492,7 +102483,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become Hua Tuo and lead legendary officers of the Three Kingdoms, reimagined as women. Play all of Chapter 1: unlock new officers and art, and combine Tales of Three Kingdoms lore with formations to forge a peerless legion. The physician takes the field to heal a land at war!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803080/a9115d5b92fee8eb8ada9f24d9d39f544c30d958/header.jpg?t=1796368366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803080/a9115d5b92fee8eb8ada9f24d9d39f544c30d958/header.jpg?t=1796891483"
   },
   {
     "appId": 4579710,
@@ -102519,7 +102510,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199150/14defb1d1eef4227d5990302b20dded5226ca54a/header.jpg?t=1780848845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199150/86b05886ecadfb3d3fc84f7db16a021904f06345/header.jpg?t=1796838978"
   },
   {
     "appId": 4291690,
@@ -130395,15 +130386,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5334770,
-    "name": "Temple Of The Machine God Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334770/dfae32e2869dcd08cc3521c1dbdb4450a733442c/header.jpg?t=1792507548",
-    "coop": false
-  },
-  {
     "appId": 5230880,
     "name": "Whodunit Sudoku Demo",
     "kind": "demo",
@@ -134856,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Escape a time loop as an overworked office employee by solving cryptic puzzles with alternate reality game elements.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667690/header.jpg?t=1782705946",
+    "coop": false
+  },
+  {
+    "appId": 5003990,
+    "name": "Raging Bullet Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003990/5540cb79ef24753ce7ea80756717028746525602/header.jpg?t=1788622286",
+    "coop": false
+  },
+  {
+    "appId": 5183170,
+    "name": "Keep Shearing Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183170/855d22811e32177c8e2877f951495e6cb98e9545/header.jpg?t=1788621804",
     "coop": false
   }
 ];
