@@ -3270,8 +3270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Dive into a World Where Sorrow Meets Beauty",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302530/header.jpg?t=1743042461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302530/header.jpg?t=1743042461",
+    "coop": true
   },
   {
     "appId": 332950,
@@ -25519,15 +25519,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389810/6183f284df6eb466a16b4f00c5d389f624d59026/header.jpg?t=1792425045"
   },
   {
-    "appId": 5373230,
-    "name": "NOODS Maker Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "Have you ever wanted a personalized desktop companion? Look no further than NOODS Maker, a way to upload your own art and animations to make desktop pets. Want a magical creature or your worst enemy trapped on your screen? Then make it! Make your first free Operator with our demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373230/0bcd77ea55ad4d2dc0a89e4cdfc3e8591689b9e8/header.jpg?t=1792424974"
-  },
-  {
     "appId": 5357430,
     "name": "Xenowave Survivor Demo",
     "kind": "demo",
@@ -35320,15 +35311,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363990/4da0043f8c2aa053d066ff8a8c1bb838f4c5b194/header.jpg?t=1791908489"
   },
   {
-    "appId": 5373180,
-    "name": "Incremental Ants Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Hatch ants. Explore parks. Steal picnic baskets. Incremental Ants is a game about growing an ant colony. Gather food using a variety of ants, upgrade their skills, unlock new species, and expand into territory where no ant has gone before.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373180/e559c8520f31b12d8219a5eed41b2c21f6ab6d2c/header.jpg?t=1795596562"
-  },
-  {
     "appId": 5316520,
     "name": "Grass Demo",
     "kind": "demo",
@@ -43654,15 +43636,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374250/8442eadc08110ee3a655b24315dca9a3fe480f05/header.jpg?t=1792404826"
   },
   {
-    "appId": 5372830,
-    "name": "Nomads Plague Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Lead a band of Nomads through the plague-stricken Manecia in a real-time tactical survival game. Manage scarce resources, choose your routes, and command specialized survivors in brutal battles where wounds persist, death is permanent, and every decision carries forward.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372830/b50959b9793de360cfb2c3077d4e089f6184be0d/header.jpg?t=1791410220"
-  },
-  {
     "appId": 5033010,
     "name": "BLASTARD! Demo",
     "kind": "demo",
@@ -44264,15 +44237,6 @@ export const verifiedGames: Game[] = [
     "description": "For anyone who ever dreamed of being a shonen manga hero. You wake in a strange forest, left with only a tower and one word: “Climb.” Ascendia is a pixel action roguelike where the powers you choose awaken as new skills and hidden secrets as Astras. The path you walk becomes your own ending.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348710/c6f9925910ccc64aeaf5192dfe91dca8d8a1435b/header.jpg?t=1794817716"
-  },
-  {
-    "appId": 5373090,
-    "name": "HACK & BURST Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Connect circuits. Power up turrets. Defend your system. A roguelite action-puzzle game combining falling block-puzzles and tower defense! Align blocks to open circuits, build devastating sub-skills like chain lightning, black holes, and massive lasers, and obliterate incoming cyber threats!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373090/1edf10851b76daaaf00a5c591a8ac0ee2c1bbcc7/header.jpg?t=1791377544"
   },
   {
     "appId": 5301030,
@@ -59229,8 +59193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A social zero gravity combat simulator: Guns, Spaceships and Explosions. Plasma bullets flying everywhere so dodge them! If you find yourself out-gunned.. use your knuckle punchers to eliminate nearby enemy players. Join the vast online world now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301580/header.jpg?t=1731635326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301580/header.jpg?t=1731635326",
+    "coop": true
   },
   {
     "appId": 3306800,
@@ -90018,8 +89982,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Vacuum Warrior is a Free to Play incremental idle game. Listen to the crisp crackle of dust and debris entering your vacuum as you vacuum ridiculous amounts of dust. Upgrade your vacuums, idle gains, and robot vacuums, earn achievements, and explore numerous locations in the Vacuum Warrior universe!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302990/e0122216de27980768d9547b60135654182fbded/header.jpg?t=1787480583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302990/e0122216de27980768d9547b60135654182fbded/header.jpg?t=1787480583",
+    "coop": false
   },
   {
     "appId": 2458800,
@@ -95481,8 +95445,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Amy receives an invitation to a group chat set up by some of her former classmates. Its purpose is to reconnect after all these years. But soon more and more disturbing facts about Amy's classmates are revealed, and Amy begins to fear that the people she's texting with may not be what they seem.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302870/header.jpg?t=1759331861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302870/header.jpg?t=1759331861",
+    "coop": false
   },
   {
     "appId": 2022360,
@@ -95670,8 +95634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Stacks:Space is a space-themed base builder card game with rogue-like elements. Buy booster packs to get new cards, discover craft recipes by stacking cards together, create structures, manufacture drones and droids, defend your base from enemies, visit distant planets, and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302160/header.jpg?t=1733838334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302160/header.jpg?t=1733838334",
+    "coop": false
   },
   {
     "appId": 2178430,
@@ -95697,8 +95661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A desolate and derelict station has been uncovered. You've been tasked with investigating, only to find the station's automated defenses are still active! How is it still... &quot;alive&quot;? Pilot your ship and find out! Can you make it out... &quot;alive&quot;? This helps me get through school! Hope you enjoy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301450/header.jpg?t=1676750440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301450/header.jpg?t=1676750440",
+    "coop": false
   },
   {
     "appId": 2301640,
@@ -95706,8 +95670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Misteri Rumah Pak RT&quot; is a horror-themed action-puzzle multiplayer game where players must explore a mysterious mansion, solve puzzles, and escape by finding keys, either alone against a computer-controlled antagonist or with up to 4 players in co-op mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301640/header.jpg?t=1677841634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301640/header.jpg?t=1677841634",
+    "coop": true
   },
   {
     "appId": 2282820,
@@ -95742,8 +95706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "MMO JRPG with more than 400 Heroes to collect. Was inspired in Retro RPG games. Call your friends and fight in Real-Time CO-OP Battle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301370/header.jpg?t=1745104561"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301370/header.jpg?t=1745104561",
+    "coop": true
   },
   {
     "appId": 2283280,
@@ -95787,8 +95751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;SkyIsland&quot; is made by a group of students in a college, quarter-view action-adventure game. Enjoy the wonderful world and beautiful environments as you help the protagonist, Pino, fix his broken plane and defeat monsters to return home safely.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302640/header.jpg?t=1680489113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302640/header.jpg?t=1680489113",
+    "coop": false
   },
   {
     "appId": 2298330,
@@ -125514,7 +125478,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "**Cultivation: Alchemy Simulator** blends Chinese fantasy, incremental growth, management, and light roguelite elements. Grow spiritual herbs, refine pills, recover lost formulas, cultivate techniques, befriend fellow cultivators, and ascend toward immortality.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1796800967",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1797487197",
     "coop": false
   },
   {
@@ -125640,7 +125604,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Drive Eileen's Ghost tank through waves of enemies across three demo stages: Desert, Twin Bridges and Frostline Railway. Clear Easy to unlock Hard and Nightmare for each stage, and complete all three to see Eileen's ending. Wishlist Armored Raiders for more.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477890/c942b31c67c9d51b9e2e2668722dc50c1a1c1414/header.jpg?t=1794790318",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477890/c942b31c67c9d51b9e2e2668722dc50c1a1c1414/header.jpg?t=1797044020",
     "coop": false
   },
   {
@@ -134857,6 +134821,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this bullet heaven, farming adventure, play as a powerful Warlock who has a side hustle harvesting plants in space.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2563140/header.jpg?t=1695033701",
+    "coop": false
+  },
+  {
+    "appId": 5029090,
+    "name": "Tides of Empires - Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029090/6066da3a5d80ac137050c460c4193b471a9832b0/header.jpg?t=1791634737",
+    "coop": true
+  },
+  {
+    "appId": 4949960,
+    "name": "Ember's Oath Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play as Ember, a fire mage with the unique ability to transform herself into a phoenix. In a world where mages have been hunted to extinction, you must master the synergy between your human spells and phoenix powers in order to defeat your foes in this third-person, combat-focused fantasy adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4949960/7d2f10dbca1581d61bf90c63ff19b4dfb933a741/header.jpg?t=1787681455",
+    "coop": false
+  },
+  {
+    "appId": 5095590,
+    "name": "See the sky Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Sometimes the only way to rewrite the past is to relive it. A visual novel in the genre of detective and psychological thriller, where you do not investigate crimes but the psyche and memories of the main characters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095590/2cf7d3ef46b6d08fa21c525fcf1fd03f85dabf3d/header.jpg?t=1787681301",
+    "coop": false
+  },
+  {
+    "appId": 5097090,
+    "name": "Quarterheart Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097090/56ec02dda9d78512236f8a8db375caa170261839/header.jpg?t=1788678550",
     "coop": false
   }
 ];
