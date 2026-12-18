@@ -699,10 +699,10 @@ export const verifiedGames: Game[] = [
     "appId": 2325290,
     "name": "Sky: Children of the Light",
     "kind": "free",
-    "genre": "Приключение · Кооператив",
-    "description": "Исследуйте небесный мир и помогайте другим игрокам.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325290/758dff11b25ce6163bbcce01b49d3f550218ddc8/header.jpg?t=1791580167"
+    "genre": "Adventure",
+    "description": "A breathtaking open-world adventure awaits! Explore magical realms, restore lost light, and form wordless bonds with players worldwide. Complete quests and solve puzzles in seasonal events that celebrate kindness, discovery, and heartfelt connection.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325290/758dff11b25ce6163bbcce01b49d3f550218ddc8/header.jpg?t=1791580167",
+    "coop": true
   },
   {
     "appId": 961200,
@@ -7524,8 +7524,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "For 200 years, the world has revolved around lies. Charon, the last descendant of Polux, climbs to the ground occupied by the Machine Army to reclaim the stolen Core. Use the materials you gather by defeating enemies to rebuild the forgotten factory and face even stronger foes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380340/43c588e39ad8d65a42ac0af1f9e7558c580120f4/header.jpg?t=1793304972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380340/43c588e39ad8d65a42ac0af1f9e7558c580120f4/header.jpg?t=1793304972",
+    "coop": false
   },
   {
     "appId": 3466220,
@@ -25114,15 +25114,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381730/7d4b8a0f3e92858eceb4a5a2088cec8b9ffdec13/header.jpg?t=1792429379"
   },
   {
-    "appId": 5380690,
-    "name": "PAYDIRT Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "PAYDIRT Trial Shift demo. Smash ore off a conveyor, then pull one lever to pour your haul into a plinko settlement machine. Your probation ends when you buy the B3 copper permit. The full contract continues in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380690/3fa30c810ca4645ef64f2b60c76dd5d7ba615fb7/header.jpg?t=1796000709"
-  },
-  {
     "appId": 5129550,
     "name": "SecondPhase Hero Demo",
     "kind": "demo",
@@ -30163,15 +30154,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087010/f82bdba2c95fa94cb0e5274a782d537d6ef7d874/header.jpg?t=1792225671"
   },
   {
-    "appId": 5381120,
-    "name": "Carpet Daddy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn filthy carpets into satisfying clean stripes in this free first-person cleaning simulator demo. Play the tutorial and your first mission, with a limited selection of tools and upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381120/c0bd3aebe6cb06e32ea8e091e3984e345c8f6aec/header.jpg?t=1796575832"
-  },
-  {
     "appId": 5398070,
     "name": "WoolDown Demo",
     "kind": "demo",
@@ -34438,15 +34420,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316780/9be5ef8e6673e6d17b6583de9ee8fcaf17bb0cc6/header.jpg?t=1792764290"
   },
   {
-    "appId": 5380350,
-    "name": "Karon: Overclock Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "For 200 years, the world has revolved around lies. Charon, the last descendant of Polux, climbs to the ground occupied by the Machine Army to reclaim the stolen Core. Use the materials you gather by defeating enemies to rebuild the forgotten factory and face even stronger foes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380350/43c588e39ad8d65a42ac0af1f9e7558c580120f4/header.jpg?t=1792043829"
-  },
-  {
     "appId": 4957850,
     "name": "Lilac Wave Demo",
     "kind": "demo",
@@ -35237,15 +35210,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149710/469bee2686865073cb76f126225e2d71e311d126/header.jpg?t=1792192474"
-  },
-  {
-    "appId": 5381410,
-    "name": "Chad Billionaire Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Start broke. Work terrible jobs. Put that cash to work in real estate, businesses, and acquisitions until you hit your first million. That's where Chad Millionaire ends and Chad Billionaire begins. Your save carries over. The numbers are exaggerated. The financial logic underneath them isn't.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381410/674ecd16b5eda00792d114d3d39632e85857d4f0/header.jpg?t=1796958375"
   },
   {
     "appId": 5363990,
@@ -39224,15 +39188,6 @@ export const verifiedGames: Game[] = [
     "description": "Expendabots is a 1–4 player co-op horror-extraction game where expendable robots explore ever-changing islands and terrifying dungeons. Outmatched and vulnerable, you’ll need to stay quiet, hide from hostile creatures, survive the horrors, and extract with your squad before the island is lost.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269730/8485bc62dc24739e457fe7562834f3629decb658/header.jpg?t=1791551005"
-  },
-  {
-    "appId": 5380270,
-    "name": "No Away From Keyboard Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An online desktop idle game where every keystroke earns Score. Discover hidden costumes by typing secret words, team up with friends for bonus rewards, avoid going AFK, and climb the global leaderboard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380270/2f825666c36e7e1590f67f985eb7ad1821c4fec5/header.jpg?t=1791549118"
   },
   {
     "appId": 5081090,
@@ -82827,8 +82782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A massively multiplayer online role-playing game (MMORPG) developed in GODOT Engine by a group of friends from Argentina. It was inspired by a game created in 1999 called Argentum Online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324940/header.jpg?t=1744809560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324940/header.jpg?t=1744809560",
+    "coop": true
   },
   {
     "appId": 2569780,
@@ -83187,8 +83142,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is ridiculously difficult and extremely frustrating. Inspired by highly precise games such as Jump King and Getting Over It. For the few that actually play my game, good luck.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2326420/header.jpg?t=1698710464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2326420/header.jpg?t=1698710464",
+    "coop": false
   },
   {
     "appId": 2199750,
@@ -91566,8 +91521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Global Strike is a free FPS game which has more than 300 million faithful players in China. Now the battle is on, there are various modes and weapons for you to explore! Call your friends and join us,get into the battle field now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322660/e88ff2f8985afaf7efc083b3977f2e1e0ac4c67b/header.jpg?t=1786504290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322660/e88ff2f8985afaf7efc083b3977f2e1e0ac4c67b/header.jpg?t=1786504290",
+    "coop": true
   },
   {
     "appId": 1850020,
@@ -91593,8 +91548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Investigate the recently condemned High Rock Hotel in this mystery horror expedition. Solve the disappearance of your father as Lin Wei as she evades parasitic monsters and discovers clues to the truth of what truly transpired in this 1970's hotel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323570/header.jpg?t=1705268876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323570/header.jpg?t=1705268876",
+    "coop": false
   },
   {
     "appId": 2373540,
@@ -94257,8 +94212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Odyssée numérique is an educational game that will allow you to mobilize and develop skills associated with digital competence. To progress in the game, you will have to research, evaluate the reliability or credibility of the information and publish it in the vast digital world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323260/header.jpg?t=1680540526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323260/header.jpg?t=1680540526",
+    "coop": false
   },
   {
     "appId": 1920500,
@@ -94491,8 +94446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play as an unknown organism with different abilities bent on devouring everything in its path. Start as a small blob, rolling around absorbing objects, eating bigger and bigger objects as you go.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323060/header.jpg?t=1768271524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323060/header.jpg?t=1768271524",
+    "coop": false
   },
   {
     "appId": 2271590,
@@ -94689,8 +94644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Bitsy is a 3D stealth puzzle game where you play as a mechanized spider completing contracts in a futuristic world. Climb walls, leap and web sling around tough obstacles, and above all: avoid detection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325070/header.jpg?t=1679586825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325070/header.jpg?t=1679586825",
+    "coop": false
   },
   {
     "appId": 2202710,
@@ -94905,8 +94860,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alpacalypse is a 2.5D action platformer where you control Pancake The Llama, fighting to rescue your wife, The Mrs. Kick and spit your way through hordes of alpacas, collecting coins, and platforming your way to victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325060/header.jpg?t=1678478818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325060/header.jpg?t=1678478818",
+    "coop": false
   },
   {
     "appId": 2290490,
@@ -94923,8 +94878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Do you like feeling motion sick? Well, this is the perfect game for you! No? There is a baby mode don't worry! Feel the thrill of testing your parkour skills as you overcome simulated sickness. Are you ready for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323370/header.jpg?t=1680162173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2323370/header.jpg?t=1680162173",
+    "coop": false
   },
   {
     "appId": 2295370,
@@ -130725,7 +130680,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221090/1daef44bb453c3acb748e7a8da9150659fc64459/header.jpg?t=1795221121",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221090/1daef44bb453c3acb748e7a8da9150659fc64459/header.jpg?t=1797562045",
     "coop": false
   },
   {
@@ -134857,6 +134812,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072290/22d9b12a216ba0acb732cdc90eba4a73744f59f7/header.jpg?t=1794300665",
+    "coop": false
+  },
+  {
+    "appId": 2511960,
+    "name": "我想要你的心",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is a platform jumping game. You can experience happiness in it. If the game often flashes back, you can use Windows Compatibility mode to select Windows 7 to run",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511960/header.jpg?t=1705588497",
+    "coop": false
+  },
+  {
+    "appId": 2525550,
+    "name": "They Linger",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Navigate the narrow hallways in the darkness to find and rescue Jessica and survive the infinite Labyrinth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525550/header.jpg?t=1691550901",
+    "coop": false
+  },
+  {
+    "appId": 2266820,
+    "name": "Lilith Wants to Buy Your Soul",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Take a personality test with a definitely-not-clingy demon girl.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266820/header.jpg?t=1766523893",
+    "coop": false
+  },
+  {
+    "appId": 2283350,
+    "name": "Reborn A Zombie!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A slice-of-life visual novel about the hardships and joys of a trans girl transformed into a zombie.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283350/56365452da9fc944bb5fd717014ddc5bebbe576b/header.jpg?t=1790753770",
+    "coop": false
+  },
+  {
+    "appId": 2488190,
+    "name": "梅洛可奇遇",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "《梅洛可奇遇》是一款2D剧情向探索游戏，在本作中，您将扮演十二岁的小女孩梅洛可，探索这个属于灵的世界，并发掘出真相。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2488190/header.jpg?t=1691405821",
     "coop": false
   }
 ];
