@@ -15060,15 +15060,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554060/d6a424130c55895064ee6866fc5d0fc3d7657c39/header.jpg?t=1795676973"
   },
   {
-    "appId": 5351120,
-    "name": "NGL Biathlon 2027 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351120/1ff74a7ee0d864933bccc4d27a8123b230b4eab6/header.jpg?t=1795758286"
-  },
-  {
     "appId": 5683630,
     "name": "Infinite Fireball Demo",
     "kind": "demo",
@@ -40364,8 +40355,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Land Rush drops you into a persistent 25-grid matrix of fully destructible terrain hiding finite resources. Claim your P.L.O.T., then gather, craft, build, and explore. For 7 days the walls stay up. After that, defend your land from your neighbors and collect Helium-3 to climb the leaderboard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246810/55d88e3436fc43f4f437c274cfc0744ad119e767/header.jpg?t=1796051314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246810/55d88e3436fc43f4f437c274cfc0744ad119e767/header.jpg?t=1796051314",
+    "coop": true
   },
   {
     "appId": 2386340,
@@ -48162,15 +48153,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263860/841380180f8024b20edee2faa49a3288ada38ab2/header.jpg?t=1791308123"
   },
   {
-    "appId": 5351250,
-    "name": "Main Street Operator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You bought a rundown laundromat. Open the doors, clean the floor, fix what you can, set prices and hours, serve real customers, collect the coins, count the cash, and finish your first day as the new owner. The turnaround starts here.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351250/d276d7e4061b458b91f897b1c9c750d6ac41d752/header.jpg?t=1791306218"
-  },
-  {
     "appId": 4880580,
     "name": "Archmage Divine Demo",
     "kind": "demo",
@@ -48250,15 +48232,6 @@ export const verifiedGames: Game[] = [
     "description": "YOU RACE ON THE OUTSIDE OF A PIPE.You’re racing a hovering ship on the outside of a giant pipe. Gravity is always trying to pull you down. Staying on top is the fastest line.Sliding down the side is not a crash. There is no wall unless your too ahead, no reset, no penalty. You can climb back up from anywhere, including underneath.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114170/f2e2e2d00f99040bdb133fc8ee84370d0c8fe1e1/header.jpg?t=1791302769"
-  },
-  {
-    "appId": 5351020,
-    "name": "Ultimate RPS Championship Demo",
-    "kind": "demo",
-    "genre": "Free To Play",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351020/128be79dcf58a40e903563087ce28559346d73f6/header.jpg?t=1791302358"
   },
   {
     "appId": 5162170,
@@ -55241,8 +55214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore Dodd's local museum in this short and sweet, casual and relaxing side-scroller adventure! Visit various exhibits within the museum's four wings and talk to various characters along the way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2247050/header.jpg?t=1794421718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2247050/header.jpg?t=1794421718",
+    "coop": false
   },
   {
     "appId": 3412850,
@@ -70919,8 +70892,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You wake up in a spaceship, you realize that strange things are going on there, you try to get back to civilization. However, this is harder than you think, the encounters will drive you crazy and you will doubt yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248400/header.jpg?t=1734886040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248400/header.jpg?t=1734886040",
+    "coop": false
   },
   {
     "appId": 2480970,
@@ -90377,8 +90350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The three factions fight for the entire area, build your own army and your two opponents to compete for the area and seize the enemy's supplies You can manage the supplies and troops in your own area Use vehicles and military technology to support your troops and obtain victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2245040/header.jpg?t=1752149040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2245040/header.jpg?t=1752149040",
+    "coop": false
   },
   {
     "appId": 2427910,
@@ -94616,8 +94589,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Disaster has befallen you, but hope is not lost. Explore the libraries and learn the ancient incantations to unlock the full power of the Elemental Orbs. Completing your epic quest requires a showdown with the evil Grand Mage Marduk in his magical fortress.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246780/header.jpg?t=1766061153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246780/header.jpg?t=1766061153",
+    "coop": false
   },
   {
     "appId": 2364880,
@@ -95579,8 +95552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I Heard There Are Monsters Here&quot; is a pixel , idle game. The monsters from the beast Land can never be killed forever. At the same time, the Land has countless minerals and wealth. Only when you have courage and wisdom at the same time, can you survive on the beast continent.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/header.jpg?t=1749084885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/header.jpg?t=1749084885",
+    "coop": false
   },
   {
     "appId": 2182110,
@@ -96632,8 +96605,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "数多の星が幾度となく戦乱に明け暮れている中、唯一、平和を維持し続ける星があった。緑豊かな星、ハーデリアである。 魔王の配下に村を襲われ友人を拐われた主人公は、記憶を失ったヒロインと旅に出る。幼く在り続ける少女と好奇心に溢れる少女を仲間に加え、主人公達は魔王に立ち向かう。道中明かされる主人公の生い立ちや魔王の目的は運命をより一層加速させる。彼らが旅路の先に得る真実とは一体＿＿＿ ――――――運命はより一層加速する。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248190/header.jpg?t=1675494288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248190/header.jpg?t=1675494288",
+    "coop": false
   },
   {
     "appId": 2269580,
@@ -98540,8 +98513,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Choose Your Character from a list of The Asylum Members and play as either Emily Elkins, Nepharius, Ethic The God, Lehman, or Maniac and go through each character storyline, explore Mania and uncover the secrets of the Seeking Asylum Universe",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2247450/header.jpg?t=1673215941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2247450/header.jpg?t=1673215941",
+    "coop": false
   },
   {
     "appId": 1727550,
@@ -98765,8 +98738,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Travel back in time to the 1980s and explore a secret printing house of Fighting Solidarity nestled within a residential block on Szybowcowa Street in Wrocław's Gądów district. Immerse yourself in virtual reality and feel the pulse of the underground movement during that tumultuous period.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246650/header.jpg?t=1727878043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246650/header.jpg?t=1727878043",
+    "coop": false
   },
   {
     "appId": 1572320,
@@ -98810,8 +98783,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Entasy Online is a free-to-play 2D Action Mmorpg in top down style. Become a hero by saving Entasy World from creatures!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246290/e7463a6e0c11acb6642919ec4f5f44b1e115a679/header.jpg?t=1759322249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246290/e7463a6e0c11acb6642919ec4f5f44b1e115a679/header.jpg?t=1759322249",
+    "coop": true
   },
   {
     "appId": 1608310,
@@ -130872,15 +130845,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5351050,
-    "name": "Beavertale Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Beavertale demo version",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5351050/0f715b2912b9194089731e0af4b36b499e48cf14/header.jpg?t=1791244344",
-    "coop": false
-  },
-  {
     "appId": 3075070,
     "name": "随缘修仙",
     "kind": "free",
@@ -131013,15 +130977,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096270/8fb2b0c7a8933244b22f708acbca7ac45424e299/header.jpg?t=1791209124",
-    "coop": false
-  },
-  {
-    "appId": 5350850,
-    "name": "Taktiko Maxima Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350850/f44389267ee0137f5d2a8b93c595aee860c7c88a/header.jpg?t=1792192618",
     "coop": false
   },
   {
@@ -134856,6 +134811,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Strategize, combine cakes, and bake your way to victory!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660100/header.jpg?t=1699977957",
+    "coop": false
+  },
+  {
+    "appId": 5212740,
+    "name": "Ultimate RPS Championship",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Ultimate RPS Championship turns Rock, Paper, Scissors into a full-blown 90s arcade combat sport. Build a deck of specialized moves, read your opponents, customize your fighter, conquer the story campaign, and take your strategy into PvP (coming soon).",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212740/7a729def0f2f686f03368fe85662e10b5b67dc03/header.jpg?t=1796105201",
+    "coop": false
+  },
+  {
+    "appId": 4943040,
+    "name": "Clogwork Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "CLOGWORK is a factory automation game. Cut, glue and rotate pieces into the shapes you need. Build conveyor belts and logic circuits, prevent jams, and deliver finished shapes to the Hub. Build in 2D, or switch to 3D at any time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943040/94a8105c4d7d4dec56b052645b4b82775feb3478/header.jpg?t=1794992736",
+    "coop": false
+  },
+  {
+    "appId": 4771810,
+    "name": "Sellsword Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4771810/808295893937ffe740561d50deb606a374a0c786/header.jpg?t=1788199319",
+    "coop": false
+  },
+  {
+    "appId": 4772260,
+    "name": "Interzone Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772260/9ca608ed08f6c191c38a50ce287a301713d04a2f/header.jpg?t=1788199428",
+    "coop": false
+  },
+  {
+    "appId": 3761170,
+    "name": "From The Bunker Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3761170/aed9d732c304608b394d46742c2d9fad2edf904e/header.jpg?t=1788195567",
     "coop": false
   }
 ];
