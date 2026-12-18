@@ -18084,15 +18084,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451430/b9f56e7629765e84c6f44400f00ae3b251221da8/header.jpg?t=1796111364"
   },
   {
-    "appId": 5367190,
-    "name": "Apex Armada Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A spaceship auto battler DEMO where you build a fleet and take on real players. Choose from 6 alien captains to lead your fleet into battle. Spend your gold on ships, guns, shields and other parts. Then watch the battles play out as you climb the ranks to become a Galactic Conqueror.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367190/6e2a4e45baa8280a9a61f8fec07dd97cd9a63a33/header.jpg?t=1794501696"
-  },
-  {
     "appId": 5456090,
     "name": "Anima Trium Demo",
     "kind": "demo",
@@ -33996,15 +33987,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387410/3d7ea5828a769701e5e794007f8e806c77a5473b/header.jpg?t=1792379810"
   },
   {
-    "appId": 5365440,
-    "name": "Stellar Forge Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Feed a cold clump of dust and find out what ignites. The free demo takes you from the first dark proto-mass to your first ignition, with the five lightest elements and room for two bodies. Your save carries over to the full game on the same PC.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365440/928386b321bed74c654f385fc8955fdccd85c098/header.jpg?t=1792094475"
-  },
-  {
     "appId": 5402010,
     "name": "Late Shift Demo",
     "kind": "demo",
@@ -47829,15 +47811,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128600/5ab01e1e9ff048551315d58e2996025f537e01c0/header.jpg?t=1791325460"
   },
   {
-    "appId": 5365690,
-    "name": "Halloween Tidy Up Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Race through a whimsical haunted manor, gather matching clutter into your satchel, return every treasure to its proper place, and banish mischievous spirits before the clock strikes midnight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365690/a78d8002e0879fbaf1d888e03d87f9925b820b87/header.jpg?t=1791325046"
-  },
-  {
     "appId": 5280720,
     "name": "Stepwell Demo",
     "kind": "demo",
@@ -54314,8 +54287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the captivating world of Puzzle Playing Cards, a strategic tabletop card game! Prove your card-matching prowess and challenge opponents to be the first to call Puzzle Playing Cards. Embrace variety by tweaking lobby settings and enjoy endless hours of entertaining gameplay!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286440/471c11c70210b1651c4db6864371d6d305477e2a/header.jpg?t=1788274312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286440/471c11c70210b1651c4db6864371d6d305477e2a/header.jpg?t=1788274312",
+    "coop": true
   },
   {
     "appId": 3479650,
@@ -90278,8 +90251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The prologue arc to the &quot;Garden of Roses&quot; story. A visual novel set in a world where monster girls walk among us. Take the role of Will Getz, a young man with a score to settle after 15 long years of being away from home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286520/header.jpg?t=1697911125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286520/header.jpg?t=1697911125",
+    "coop": false
   },
   {
     "appId": 2403430,
@@ -91358,8 +91331,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a party game that combines trading and action elements. Your goal is to establish good trading &quot;affinities&quot; with planets through trading. Of course, your competitors won't let you easily grab a whole piece of cake. Burning, killing, and snatching...? Perhaps inevitable!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286320/header.jpg?t=1685121522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286320/header.jpg?t=1685121522",
+    "coop": true
   },
   {
     "appId": 2387780,
@@ -91475,8 +91448,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A highly stylized horror adventure game set in the depths of an ancient dungeon. With torch in hand, explore and find a way to escape before falling prey to the unspeakable horror that lurks within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284260/header.jpg?t=1702102637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284260/header.jpg?t=1702102637",
+    "coop": false
   },
   {
     "appId": 2358270,
@@ -94355,8 +94328,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Towers together is a cooperative tower defense game with cards. Combine your cards with your friends’ cards to achieve powerful combo, but get ready to fail and laugh together. Build towers, cast spells, have fun with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285400/header.jpg?t=1682872326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285400/header.jpg?t=1682872326",
+    "coop": true
   },
   {
     "appId": 2246780,
@@ -95237,8 +95210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A challenging and engaging puzzle game that will require you to move colored objects and place them on their respective platforms to explore through a series of increasingly complex levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284900/header.jpg?t=1747087531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284900/header.jpg?t=1747087531",
+    "coop": false
   },
   {
     "appId": 2264970,
@@ -95543,8 +95516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hyper Pop is a frantic action roguelike bullet heaven. Use your mouse cursor to guide and protect your character as it grows to become absurdly overpowered against hordes of cute emojis!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286110/header.jpg?t=1683930191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286110/header.jpg?t=1683930191",
+    "coop": false
   },
   {
     "appId": 2266850,
@@ -95975,8 +95948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In The Pyramid of Bones you will have to kill as many mummies as you can, when feeling overwhelmed you must always extract through a door to keep your score. Become the greatest mummy slayer of them all!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286020/header.jpg?t=1729244369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286020/header.jpg?t=1729244369",
+    "coop": true
   },
   {
     "appId": 2281300,
@@ -96092,8 +96065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relive the fighting of the 'Sakura Arms' with cute animated SD graphics!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285950/header.jpg?t=1784020440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2285950/header.jpg?t=1784020440",
+    "coop": true
   },
   {
     "appId": 1908260,
@@ -96119,8 +96092,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pictorial Pie is a large multi-person online role-playing game in the Xianxia sandbox. With the growth of martial arts, the construction of the Zongmen and the Cave, and the free PVP battle, dangers and opportunities can be seen everywhere.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284780/header.jpg?t=1675935915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284780/header.jpg?t=1675935915",
+    "coop": false
   },
   {
     "appId": 2294790,
@@ -134857,5 +134830,32 @@ export const verifiedGames: Game[] = [
     "description": "One sees but can't walk, the other runs but is blind! Carry your friend in this asymmetric co-op parkour game and overcome deadly obstacles. The seer guides, the blind hears and moves. Lose communication and you both fall! Time to test your friendship.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977770/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1789019651",
     "coop": true
+  },
+  {
+    "appId": 2587630,
+    "name": "Blood Knuckle: Rooftop Of The Impossible Skyscraper",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Use your giant fist to punch, puzzle and scale your way to the top of a tyrannical skyscraper run by an evil sorcerer to rescue your brother!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587630/header.jpg?t=1695850032",
+    "coop": false
+  },
+  {
+    "appId": 2578810,
+    "name": "ReversiBot",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The roles of keyboard and mouse will be reversed",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578810/header.jpg?t=1695713978",
+    "coop": false
+  },
+  {
+    "appId": 2098150,
+    "name": "Orpheus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Revive Orpheus story to save Eurydice",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098150/header.jpg?t=1766175054",
+    "coop": false
   }
 ];
