@@ -13072,15 +13072,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364720/ff670e4deebf8d95936c1f228737a97ac8f5128f/header.jpg?t=1793538354"
   },
   {
-    "appId": 5369980,
-    "name": "边线资本 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your football agency in the TOUCHLINE CAPITAL demo. Scout and sign players, assign agents, and develop promising talent. Balance opportunities with limited resources as you decide which players to back and how to grow your business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369980/70e8257a3d7c1589f01af8c435c5a1f4e18aafab/header.jpg?t=1794032632"
-  },
-  {
     "appId": 4286780,
     "name": "This Is the Peace (Demo)",
     "kind": "demo",
@@ -32067,8 +32058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A chaotic couch multiplayer where you play 3 games at once. Grab your friends and dive into a brain-melting challenge.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298240/da94e2fe6a5013d973e8dacd894f5d4230ef0a2e/header.jpg?t=1796913729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298240/da94e2fe6a5013d973e8dacd894f5d4230ef0a2e/header.jpg?t=1796913729",
+    "coop": true
   },
   {
     "appId": 2786380,
@@ -38677,15 +38668,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301310/c24c809fade1f9cf234d24b2b25f43112135d6bc/header.jpg?t=1792288285"
   },
   {
-    "appId": 5370290,
-    "name": "RUNTIME Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dash through refill chains, flip gravity and slip past lasers in RUNTIME, a precision platformer. Play four selected chapters and race a friend on two courses, with previews of the full game’s Time Trials, level editor and cosmetic collection.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370290/0862625d766f26f4d53e119c046aa8db704296ea/header.jpg?t=1792866989"
-  },
-  {
     "appId": 5309960,
     "name": "Coins Must Be Made Demo",
     "kind": "demo",
@@ -39557,15 +39539,6 @@ export const verifiedGames: Game[] = [
     "description": "Protect a sacred well from 20 waves of undead in this single-player defense demo. Command your warrior, dodge attacks, and build powerful skill combinations between waves. Merge skills, combine alliance bonuses, and face four boss encounters.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320990/54be355c696a4240f292a96e49046111c9dfb5d4/header.jpg?t=1791508543"
-  },
-  {
-    "appId": 5370890,
-    "name": "ERLIK Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A survivors-like rooted in Turkic mythology. Every run drifts between two gods: feed Erlik's corruption for savage power and lifesteal, or rise toward Tengri's light for shields and renewal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370890/85e44e6a15b768249239472f009e2d99910f3631/header.jpg?t=1794237628"
   },
   {
     "appId": 4621760,
@@ -43681,15 +43654,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244610/16fda54ed2ccb243f4f908ad9a5474ed035464ed/header.jpg?t=1794782859"
   },
   {
-    "appId": 5370470,
-    "name": "THE NUGGET Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370470/89b8ce98517eab83bbf579ebd4e4e47aea0667b2/header.jpg?t=1792352603"
-  },
-  {
     "appId": 5243960,
     "name": "Crow Hunts Worms Demo",
     "kind": "demo",
@@ -45774,8 +45738,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gladiators: Survival in Rome is an Action RPG with casual survival game mechanics and active city building. You'll experience a new type of survival game with quests &amp; dungeons, continuous progression, seasonal events and lots of spear poking.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295520/header.jpg?t=1791202154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295520/header.jpg?t=1791202154",
+    "coop": false
   },
   {
     "appId": 2502650,
@@ -71478,8 +71442,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slaughter the adorable without mercy! Choose your fighter, harvest souls, and forge devastating skill builds. Upgrade, adapt, and unleash pure chaos in this fast-paced 2D action frenzy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294950/703ceb61fb491364bd7cc79cd7061139b24405bf/header.jpg?t=1771508633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294950/703ceb61fb491364bd7cc79cd7061139b24405bf/header.jpg?t=1771508633",
+    "coop": false
   },
   {
     "appId": 2944430,
@@ -87030,8 +86994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deckweaver: Descent into Chaos is a first person deckbuilding game where the player crafts their abilities using different cards they find in the environment. Obliterate forces of chaos, fighting through corrupt locations in the world before getting the chance to face and defeat Chaos itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2297360/header.jpg?t=1692554610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2297360/header.jpg?t=1692554610",
+    "coop": false
   },
   {
     "appId": 2434910,
@@ -92259,8 +92223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version of the game. Visit the new beach coast with the largest, biggest ship graveyard in the world, dismantle huge ship parts and collect tons of precious steel. Roll up your sleeves, it's time to get back to the business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295920/header.jpg?t=1741964177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295920/header.jpg?t=1741964177",
+    "coop": false
   },
   {
     "appId": 2353800,
@@ -95148,8 +95112,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Tabletop mafia in a new 1v1 format. There is no communication in the game. You yourself play for the entire mafia team or the entire peaceful team. You have never seen such Mafia!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295370/3daae86343c4e494c9b233c1efbc7b51c17698b1/header.jpg?t=1787949329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295370/3daae86343c4e494c9b233c1efbc7b51c17698b1/header.jpg?t=1787949329",
+    "coop": true
   },
   {
     "appId": 2284900,
@@ -95301,8 +95265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A high-fidelity immersive gallery experience that places you into fully interactive 3D world of modern art, sculptures, and culture as you explore the minimalist environment inspired by Hiroshi Senju's Museum. Experience the future of art with groundbreaking work of Nako Baev.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294990/header.jpg?t=1678048305"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294990/header.jpg?t=1678048305",
+    "coop": false
   },
   {
     "appId": 2152990,
@@ -95490,8 +95454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mr. Mat Hematic is a short, fun, 2D platformer puzzle game where you must use given mathematical operations to alter the environment so you can move around. To complete a level, you need to reach the black door.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295390/header.jpg?t=1741610770"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295390/header.jpg?t=1741610770",
+    "coop": false
   },
   {
     "appId": 2264400,
@@ -95913,8 +95877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It’s an idle game! It’s a battle game! It’s a SPACE GAME! Welcome to the ultimate interstellar road trip. Travel across the cosmos, collect rare and honorable crew, then use them to battle against friends and foes alike in this unique (and oddly addicting) adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294860/header.jpg?t=1677869971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294860/header.jpg?t=1677869971",
+    "coop": true
   },
   {
     "appId": 2253560,
@@ -96111,8 +96075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A collection of old-school retro Citadale games in the style of various systems released in the mid 1980s to early 1990s. Each game has its own unique look, sound, gameplay style and feel and yet they are all distinctly Citadale.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295650/header.jpg?t=1781885398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295650/header.jpg?t=1781885398",
+    "coop": false
   },
   {
     "appId": 2273550,
@@ -123912,7 +123876,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Classic free-to-play open-world MMORPG with grind, PvP, and a risky upgrade system up to +10. Level 1–100 with no resets. 33 maps. Crossplay for PC &amp; mobile (Android beta).",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191330/d102d8863083c1058bb9d68a189235691cd2b29d/header.jpg?t=1787307931",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191330/d102d8863083c1058bb9d68a189235691cd2b29d/header.jpg?t=1797552334",
     "coop": true
   },
   {
@@ -123984,7 +123948,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A creative building-like game, where the objective is to throw physics enabled objects to create structures to allow the objective of the level to be completed. Can be a very challenging puzzler or an easy, sit back and relax game. Includes built in Level Editor and extensive Multiplayer functionality.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054370/header.jpg?t=1619614737",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054370/header.jpg?t=1797153067",
     "coop": true
   },
   {
@@ -134857,6 +134821,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Top-down 3D action shooter. Fight against swarms of rogue AI machines and survive as long as you can!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339970/header.jpg?t=1694832583",
+    "coop": false
+  },
+  {
+    "appId": 5136360,
+    "name": "Dead Extraction Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136360/22fcb01c7638741c335d5fc862c3244c79410f3f/header.jpg?t=1787735958",
+    "coop": false
+  },
+  {
+    "appId": 4533640,
+    "name": "Veil of Remorse Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A retro inspired roguelike bullethell where you battle against hordes of enemies and against rising corruption, and multiple game modes. Can you manage to survive and make it to the end?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4533640/16c7ef519c91b98a964dd1992ddcdab0be40c2c4/header.jpg?t=1787735689",
+    "coop": false
+  },
+  {
+    "appId": 4988870,
+    "name": "Mowties Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Mowties is a combo-crafting roguelite taking place on weird boards! Build unique properties and arrange them into combo cascades to beat an ever-growing payment. Manipulate dice rolls, break the game rules with legendary items, gain a tactical advantage with secret cards - and win another run!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988870/39988103eb6d55a3d337b7688716addfdeeb5590/header.jpg?t=1792856143",
+    "coop": false
+  },
+  {
+    "appId": 5139690,
+    "name": "Aspiren Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Experience a glimpse of the life of a wandering adventurer in Aspiren. Take on a dangerous guild mission, explore a Dark Region overrun by monsters, hunt for valuable core crystals, and face a deadly mini-boss.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139690/76e1595472f63f32f2fb135c7af50f1cf369a3dc/header.jpg?t=1787733443",
     "coop": false
   }
 ];
