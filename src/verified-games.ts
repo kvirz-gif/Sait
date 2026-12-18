@@ -26185,15 +26185,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114440/10c30192a6b66ffd75ece7bac0458fd3e9477ff9/header.jpg?t=1792400778"
   },
   {
-    "appId": 5387420,
-    "name": "Smash & Stash Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the opening of Smash &amp; Stash: slam face-down caps, flip them over, fill your first sets and face the first rivals who come knocking. About an hour of play, and everything you collect carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387420/876e7b1c7839a48ebea53c7d7b4b01b9f576c9d2/header.jpg?t=1792400555"
-  },
-  {
     "appId": 5208880,
     "name": "Extreme Cleaning Simulator Demo",
     "kind": "demo",
@@ -31671,8 +31662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Imagine a virtual world where you can create or be anything you ever wanted. PoligonVR is a powerful community driven sandbox where we give you the necessary tools to turn your dreams into virtual reality.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336430/header.jpg?t=1766167353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336430/header.jpg?t=1766167353",
+    "coop": true
   },
   {
     "appId": 4193840,
@@ -33853,15 +33844,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397000/9606710d9431dd7444acbb2865898700f170800a/header.jpg?t=1794560089"
   },
   {
-    "appId": 5387410,
-    "name": "Infinigon Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Two triangles make a square. Cultivate a living field of neon polygons that fuse when they touch and split when they break. Socket facets into your own polygon lens, chain breaks into melodies, and climb from triangle to the circle. It keeps growing while you're away, too.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387410/3d7ea5828a769701e5e794007f8e806c77a5473b/header.jpg?t=1792379810"
-  },
-  {
     "appId": 5402010,
     "name": "Late Shift Demo",
     "kind": "demo",
@@ -34553,15 +34535,6 @@ export const verifiedGames: Game[] = [
     "description": "Step into the arena in the free demo of Ram Fights! Take control of a fierce mountain ram, master tactical headbutts, and team up with your friends in Co-op mode. Send your enemies flying with hilarious ragdoll physics in this wild animal brawler.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4717320/a7da4830ab0a3d95cef3ac69d6c565277e3ff4fd/header.jpg?t=1794634779"
-  },
-  {
-    "appId": 5386680,
-    "name": "Ashen of Thrones Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Ashen of Thrones for free. Play the first missions of each civilization's campaign, command your army in skirmishes with up to 4 factions and survive 10 waves of enemies in this 2D real-time strategy game. - Skirmish: battles with up to 4 factions. - Survival: hold out through 10 waves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386680/c77469f4aadabafe40dd6fbb3ad803b987f4bc0f/header.jpg?t=1792004346"
   },
   {
     "appId": 5374290,
@@ -57771,8 +57744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play as a group of underground workers who fight in the dark, and stage a treacherous spy war story in Nanjing during World War II. How will you respond to identity crises, betrayals, and collapsed beliefs? Loyalty or betrayal, abandon others or be abandoned...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339610/header.jpg?t=1733978529"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339610/header.jpg?t=1733978529",
+    "coop": false
   },
   {
     "appId": 3359560,
@@ -59085,8 +59058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game adopts a real-time combat system, allowing players to choose to join the navy or pirate guild, presenting a legendary life of the navy fighting against pirates. The game has a rich trading system.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337170/header.jpg?t=1731382096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337170/header.jpg?t=1731382096",
+    "coop": true
   },
   {
     "appId": 3249540,
@@ -77526,8 +77499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Taka Taka is a Japanese-folklore-inspired rhythm game. Play as Tengu and Oni, an unlikely pair attempting to survive a world of Yokai. Match the characters with their colorized notes and face increasingly more conniving enemies in order to progress through the world of Yokai.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336840/header.jpg?t=1758739595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336840/header.jpg?t=1758739595",
+    "coop": false
   },
   {
     "appId": 2477130,
@@ -79515,8 +79488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Airborne is a combination of 2D Platformers, Rage Games, Parkour, while also being packed with Action. You need to get to the end of the level by dodging Spikes, Bullets, Turrets, Lasers and more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2338070/header.jpg?t=1774021863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2338070/header.jpg?t=1774021863",
+    "coop": false
   },
   {
     "appId": 2117290,
@@ -81720,8 +81693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a 1V1 game, including round system, war chess, and strategy play. You can freely match your deck, command heroes, summon monsters, and release spells! Compete with game friends or strangers!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2338950/header.jpg?t=1768816696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2338950/header.jpg?t=1768816696",
+    "coop": true
   },
   {
     "appId": 2672130,
@@ -82188,8 +82161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Get ready to tilt into terror. The new horror-inspired pinball platform for fearless players. Prove your skills on the most sinister, gory, and badass tables ever brought to life.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337640/cffcf5c074323b18eadaf69902767b47be7bc9fd/header.jpg?t=1782985549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337640/cffcf5c074323b18eadaf69902767b47be7bc9fd/header.jpg?t=1782985549",
+    "coop": true
   },
   {
     "appId": 2687540,
@@ -90216,8 +90189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Third-Person shooting game but you are not a person. You are a BALL! Imagine a pool ball, a shotgun and football mechanics mashed together! You said you can't? Neither do I! Just shoot everything you see and pray if the black ball goes in!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2335720/header.jpg?t=1713618521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2335720/header.jpg?t=1713618521",
+    "coop": true
   },
   {
     "appId": 2455180,
@@ -94491,8 +94464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the plains of eternal dissent, fight honourable wars in this micro focused action RTS. Compete against other players in 1v1 skirmishes on the tracks towards GLORY.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337610/header.jpg?t=1679684314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2337610/header.jpg?t=1679684314",
+    "coop": true
   },
   {
     "appId": 2316480,
@@ -94617,8 +94590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Avoid all incoming obstacles while managing your HP! There are only 2 ways to die. One, is be hit by an obstacle, and two, when your HP is 0. Try to get as many points as possible to renew your high score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339160/header.jpg?t=1679388160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339160/header.jpg?t=1679388160",
+    "coop": false
   },
   {
     "appId": 2342860,
@@ -133596,7 +133569,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Take the PLOW for a Test DrivePLOW Demo is a free playable introduction to a fast side-scrolling action roguelite about driving an armed snowplow through a possessed toy apocalypse. Hold the road against corrupted Christmas toys, intercept their arcing attacks, and turn every opening into a crushing counterattack.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199470/81132e26cdb6835500100eddebccd8e7d674cb3e/header.jpg?t=1788806319",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199470/81132e26cdb6835500100eddebccd8e7d674cb3e/header.jpg?t=1797558097",
     "coop": false
   },
   {
@@ -134857,6 +134830,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Experience the geometric chaos of Circulo for free. Survive increasingly intense waves, collect resources, upgrade your character and experience persistent progression in this limited version of the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052",
+    "coop": false
+  },
+  {
+    "appId": 2006990,
+    "name": "Railroads & Catacombs: Prologue",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Start your training in Railroads &amp; Catacombs! Learn how to build your cards in the most effective way. Test your deck against the first boss and master your strategy for the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2006990/header.jpg?t=1729049405",
+    "coop": false
+  },
+  {
+    "appId": 1887760,
+    "name": "Epicenter VR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Save the last survivors after a deadly zombie virus has taken over your island home. Protect those closest to you at all costs and evacuate before supplies run out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887760/header.jpg?t=1702680123",
+    "coop": false
+  },
+  {
+    "appId": 2281170,
+    "name": "V-Art- VR Painting Studio",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A casual VR painting simulation. It's free. And goofy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281170/header.jpg?t=1691810609",
     "coop": false
   }
 ];
