@@ -1210,12 +1210,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 2281730,
-    "name": "Combat Master",
+    "name": "Combat Master: Season 5",
     "kind": "free",
-    "genre": "Шутер",
-    "description": "Быстрые онлайн-сражения.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281730/da2e159469ce4cfef4c74da3ca9e48a08e27bae5/header.jpg?t=1761428433"
+    "genre": "Action",
+    "description": "Join fast-paced action-packed combat. Play Combat Master -- AAA experience on any hardware. Best-in-class multiplayer gunfight. Next-level extreme performance. Lightning-speed loading time and a whole lot more.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281730/da2e159469ce4cfef4c74da3ca9e48a08e27bae5/header.jpg?t=1761428433",
+    "coop": true
   },
   {
     "appId": 3393110,
@@ -26265,15 +26265,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336470/07f562654c1d2ec939154ba40d5103f51b4a2c59/header.jpg?t=1792401201"
   },
   {
-    "appId": 5364550,
-    "name": "Hold My Cargo Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the single-player demo of Hold My Cargo, a first-person space smuggling sim. Carry physical cargo, explore ports in the first galaxy and face customs aboard the starter ship SPAWN. A small operation can still get you into trouble.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364550/b419190ad09786e353b7c2593cc85ab368a97221/header.jpg?t=1792401146"
-  },
-  {
     "appId": 5114440,
     "name": "Kingdom Isles Demo",
     "kind": "demo",
@@ -34464,15 +34455,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274370/7e536f5337217af1e19af549ea8746d541e9fbf2/header.jpg?t=1792761594"
   },
   {
-    "appId": 5364610,
-    "name": "Gridlock Alchemy Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364610/9b0415ab54aa0977977fcce5f6168c9a5ff4086a/header.jpg?t=1792060909"
-  },
-  {
     "appId": 4898640,
     "name": "Project Betrayal: Midnight Terror Demo",
     "kind": "demo",
@@ -39837,15 +39819,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4683850/9bbd1298d8231749d30ebb057641c5fc38eae404/header.jpg?t=1792231302"
   },
   {
-    "appId": 5364690,
-    "name": "Abyssal Guardians Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A 1-4 player fps co-op set in a dystopian future, where you are hired to take an elevator down multiple layers to eliminate hostile anomalies and gather resources for the Abyssal Company. Explore ever enlarging floors, gather items, make money, kill kill kill. How far will you go for glory?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364690/2a2087401425270ace5261051037ecb93694dc63/header.jpg?t=1793101464"
-  },
-  {
     "appId": 5333450,
     "name": "GuildWright Demo",
     "kind": "demo",
@@ -44481,15 +44454,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289430/9d84e3a8055c0e7c36411c41856fd81cc251dad8/header.jpg?t=1791377166"
   },
   {
-    "appId": 5364090,
-    "name": "Glow Arcade Racer Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play 3 tracks for up to 4 players in the free demo",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364090/0815e25f85536ee1ca8349d78dc8ff25fa554ecc/header.jpg?t=1791980455"
-  },
-  {
     "appId": 5192660,
     "name": "Merc Commander Demo",
     "kind": "demo",
@@ -47656,15 +47620,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189290/eb7174009d76c3ec56cbadfd7569f041b7476339/header.jpg?t=1791346949"
-  },
-  {
-    "appId": 5364680,
-    "name": "PALE ANIMUS Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "PALE ANIMUS is a Lovecraftian-inspired, Survival Horror RPG. Thomas Cassian seeks help from the infamous Witch, Keziah Mason, to learn how to access the physical realm of mind and dreams, known as the Pale.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364680/cbba0c9e7cc99207a296eeef342ca15b54484a5d/header.jpg?t=1791345911"
   },
   {
     "appId": 5207990,
@@ -78056,8 +78011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Just keep climbing. Avoid falling rocks, climb cliffs and reach the goal. This game is a time attack type 3D action game that challenges you to reach the goal as fast as possible with simple controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281550/header.jpg?t=1709542980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281550/header.jpg?t=1709542980",
+    "coop": false
   },
   {
     "appId": 2824810,
@@ -83906,8 +83861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The year is 1440, and you are a priest that was brave enough to travel to the village of Rosenwood to cleanse the evil spirit (demon) that has been lurking there. . .",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283640/header.jpg?t=1700024484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283640/header.jpg?t=1700024484",
+    "coop": true
   },
   {
     "appId": 2311260,
@@ -86597,8 +86552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Experience a city-building game, where the citizens are fully simulated and every decision you make impacts their lives. From the Stone Age to the Iron Age and beyond, watch your civilization evolve and progress under your guidance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282020/header.jpg?t=1739696246"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282020/header.jpg?t=1739696246",
+    "coop": false
   },
   {
     "appId": 2556100,
@@ -91061,8 +91016,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mythrel: Trading Card Game. A multiplayer online trading card game! Build your collection and decks, battle your friends, trade cards, and dominate the weekly Leagues!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283950/header.jpg?t=1734308724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283950/header.jpg?t=1734308724",
+    "coop": true
   },
   {
     "appId": 2423320,
@@ -94886,8 +94841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A minimalistic, turn-based wargame without randomness that puts emphasis on outmanouvering and striking the enemy with diverse unit types. Fight in the field, besiege forts or hunt down enemy king in local or streamed PvP. Illustrated with digitized, centuries-old copperplates.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282110/header.jpg?t=1679934412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282110/header.jpg?t=1679934412",
+    "coop": true
   },
   {
     "appId": 1836850,
@@ -95912,8 +95867,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Can't get off the smarthone? Be careful because your every interaction will affect your emotions and if they become too intense they could turn into real demons, which you will be forced to face when display turns off. Can you survive long enough?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282820/header.jpg?t=1702764615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282820/header.jpg?t=1702764615",
+    "coop": false
   },
   {
     "appId": 2084940,
@@ -95948,8 +95903,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "MiniBob is a 2D side view puzzle game, focused on exploring the enviroment, and getting to know the characters. Almost every object has something to tell, some times nothing important, but other times…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283280/header.jpg?t=1676554222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2283280/header.jpg?t=1676554222",
+    "coop": false
   },
   {
     "appId": 2172150,
@@ -96029,8 +95984,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《沃瑞尔(Warrior)：荒境 》是3D Rogue Like动作游戏。玩家化身勇者追寻着传说中英雄们的足迹，在破碎的诺达尼尔大陆上不断探索死亡、轮回，去各个地方寻找遗落的宝物和祝福，还有关于时序奥秘的只言片语，想办法寻找到斩断时序轮回、击败隐藏在大陆深处的黑暗。 在游戏中，玩家每次关卡体验都是随机的，每一次开启新的挑战篇章，你可以在游戏中组合不同的战斗技能、流传之物、宝物，选择不同的地图策略来获取崭新的游戏体验与战斗节奏。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281300/header.jpg?t=1676702599"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281300/header.jpg?t=1676702599",
+    "coop": false
   },
   {
     "appId": 2294860,
@@ -96281,8 +96236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Duelyst is a unique hybrid 1v1 card game where you play your units and spells onto a 9x5 board where you can position them to your advantage. You can pick from different generals with unique Bloodbound spells. All 800+ cards are unlocked so you can play anything you want from the start.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281860/header.jpg?t=1674892988"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281860/header.jpg?t=1674892988",
+    "coop": true
   },
   {
     "appId": 2056220,
@@ -120698,7 +120653,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race. Do not crash. Trap your enemies. Enter the maze. Dominate the zone. DO NOT CRASH.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306180/header.jpg?t=1796159611",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306180/header.jpg?t=1796945647",
     "coop": true
   },
   {
@@ -120923,7 +120878,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this short first-person adventure game, you have to bring your friends over to the other mountain by using a tramway car. But beware! Each friend has their own agenda. You have to talk to them to decide which order they should be moved in. Based on a classic riddle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339580/header.jpg?t=1795349712",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1339580/header.jpg?t=1797178934",
     "coop": false
   },
   {
@@ -126714,15 +126669,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5364250,
-    "name": "PAPERWORKS Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Scan books, shred the originals, and burn humanity's knowledge for cash in this first-person incremental game. Upgrade machines and automate your work—but why is the office empty, and who's giving orders through the terminals? Uncover the conspiracy before humanity burns.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364250/275314e4fdbd347996c9091f7b01e669c87d1ce8/header.jpg?t=1793909887",
-    "coop": false
-  },
-  {
     "appId": 5256910,
     "name": "Cardfight: Conspiracy Demo",
     "kind": "demo",
@@ -129222,15 +129168,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377590/1e489f49aeeff15803e5178a74cdcfcfb970f7c4/header.jpg?t=1791485325",
-    "coop": false
-  },
-  {
-    "appId": 5364200,
-    "name": "YoYo Blade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364200/51fac8e7691f5f1832d2a025d720581b11d6e1b5/header.jpg?t=1791485104",
     "coop": false
   },
   {
@@ -134857,5 +134794,68 @@ export const verifiedGames: Game[] = [
     "description": "Guardians of Gaia: Guardians 8 is an introduction to the combat and game mechanics of Guardians of Gaia. Are you ready to take up the challenge?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590720/header.jpg?t=1697644268",
     "coop": false
+  },
+  {
+    "appId": 4776260,
+    "name": "HEXHOLD: SIX FORMATIONS Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Hex-grid tower defense set in the Three Kingdoms. Build your deck, summon legendary heroes, and hold the last stronghold through 20 waves of endless night.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776260/b2dbcaa2612a5d675c2f17f2c631e584e1e05af5/header.jpg?t=1787840482",
+    "coop": false
+  },
+  {
+    "appId": 5114630,
+    "name": "Ghostlock Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114630/0059a103e1503e8c516a832478447aeb603b67c0/header.jpg?t=1787839940",
+    "coop": false
+  },
+  {
+    "appId": 5113850,
+    "name": "Suixun 01: The Last Customer Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113850/e0cb042a50a58ecc4bbba4d88e9f557f791706ff/header.jpg?t=1792074457",
+    "coop": false
+  },
+  {
+    "appId": 4948130,
+    "name": "雀神 Sparrow God Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948130/a172761e90ad08b3bd1485cefa54ffb34e2e2a39/header.jpg?t=1787836871",
+    "coop": false
+  },
+  {
+    "appId": 4615390,
+    "name": "Blind Phobia Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are blind and trapped in an infinite hospital corridor. Use your guide cane and other senses to detect anomalies, question illusions, and find a way out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4615390/13f040a8dd40831c7b7c48feed9d021eb4663c76/header.jpg?t=1787836015",
+    "coop": false
+  },
+  {
+    "appId": 5039250,
+    "name": "Spell Unbound Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The free demo of Spell Unbound, a pixel-art roguelite where your only spell is the circle you draw. Bind your way down the whole descent, five acts and five bosses, and find the way into a secret area.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039250/25ca9972e315abe03bb5d8c4261937839c4aa877/header.jpg?t=1792420515",
+    "coop": false
+  },
+  {
+    "appId": 4977770,
+    "name": "HalfyHalfy Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "One sees but can't walk, the other runs but is blind! Carry your friend in this asymmetric co-op parkour game and overcome deadly obstacles. The seer guides, the blind hears and moves. Lose communication and you both fall! Time to test your friendship.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977770/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1789019651",
+    "coop": true
   }
 ];
