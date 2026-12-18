@@ -35185,15 +35185,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348840/2719a1ef4b2c170065285006a807a5e433f6b100/header.jpg?t=1792666538"
   },
   {
-    "appId": 5388730,
-    "name": "Hearsay Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A free taste of Hearsay. Fourteen recordings, from hundred-year-old records to country, rock and video game music, cut into 59 unlabeled tapes and scattered around a basement archive. No titles, no search. Fill each row by ear and make each one whole again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388730/3bcf5116a20039c2dbb86419c5fd7a300f6ed38c/header.jpg?t=1792475152"
-  },
-  {
     "appId": 5331730,
     "name": "Red Timewarp: Beyond Reality Demo",
     "kind": "demo",
@@ -87597,8 +87588,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Epochrypha calls you and your friends to hack and slash through time as you work together to unscramble it. Choose from a band of unique warriors as you play hot-potato with unstable relics, fight through fast paced combat, and restore order to the timeline.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339980/header.jpg?t=1689534881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339980/header.jpg?t=1689534881",
+    "coop": true
   },
   {
     "appId": 2429260,
@@ -91017,8 +91008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Have you ever felt like, in a single step, the world around you changed, and you didn't notice until it was too late? Explore a collection of alternate realities in an attempt to get Marcel back to the reality he belongs in.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340300/header.jpg?t=1771223059"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340300/header.jpg?t=1771223059",
+    "coop": false
   },
   {
     "appId": 2430300,
@@ -91224,8 +91215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a cyberpunk action-adventure in zero-gravity as brother Mailcom, on a mission to uncover dark conspiracies and determine the fate of Zion space station. Enjoy physics-based movement, environmental puzzles, emergent combat, all set to a mighty dub soundtrack.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2342480/header.jpg?t=1684064895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2342480/header.jpg?t=1684064895",
+    "coop": true
   },
   {
     "appId": 2395410,
@@ -93825,8 +93816,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as either an angel of Darkness or an Angel of Light. A war between Angels from the distant past is reimagined in a Medieval Mindset. Rival factions battle it out in an attempt to commit iconoclast against each other. The choice is yours which side you affiliate with.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340180/header.jpg?t=1708932096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340180/header.jpg?t=1708932096",
+    "coop": true
   },
   {
     "appId": 2267930,
@@ -94284,8 +94275,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Manic Archers is the very first topdown Zelda-type versus game ever! It features simplistic and on-the-point gameplay with amazing game mechanics and lovely arcade style pixelart-details. It is playable with up to 4 players simultaneously on one screen in several variants.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339820/header.jpg?t=1682104173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339820/header.jpg?t=1682104173",
+    "coop": true
   },
   {
     "appId": 2170230,
@@ -94392,8 +94383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play as Inspector Barrett Foster in this exciting and immersive enigma game that mixes mystery and suspense at the same time. The expression &quot;The devil is in the details&quot; takes on its full meaning in this game that will make you think and certainly more...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2341420/header.jpg?t=1680637917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2341420/header.jpg?t=1680637917",
+    "coop": false
   },
   {
     "appId": 2282110,
@@ -134857,6 +134848,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A casual VR painting simulation. It's free. And goofy.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281170/header.jpg?t=1691810609",
+    "coop": false
+  },
+  {
+    "appId": 5089420,
+    "name": "Painted Legend: Knights of Ink & Paper Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089420/5df159f898155bf7a65e47d78ded056edbc0d4d6/header.jpg?t=1787232676",
     "coop": false
   }
 ];
