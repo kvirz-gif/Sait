@@ -53738,8 +53738,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Game of Rollink is a PvP card game with auto-battler made with CliCli, where you play as a medieval lord to outwit sinister opponents on the gaming table and seize the supreme throne. Bet wisely because gold and countless lives of loyal soldiers are at stake.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220730/header.jpg?t=1741142009"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220730/header.jpg?t=1741142009",
+    "coop": true
   },
   {
     "appId": 3112010,
@@ -79568,8 +79568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Paper Lily is an RPG horror game in which you can solve puzzles in different ways. Explore a hidden world, meet strange characters, and guide Lacie as she attempts to find answers about her unusual condition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220360/header.jpg?t=1732154443"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220360/header.jpg?t=1732154443",
+    "coop": false
   },
   {
     "appId": 2755870,
@@ -83735,8 +83735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Work together with a partner to solve a series of non-Euclidean Escape Room puzzles to uncover the mystery behind the vanished crew of Outpost Rhea, a deep-space research facility experiencing strange spatial anomalies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220420/header.jpg?t=1743507490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220420/header.jpg?t=1743507490",
+    "coop": true
   },
   {
     "appId": 2598070,
@@ -91430,8 +91430,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Kairos is an RTS game set in a medieval fantasy world consumed by Corruption. As a last bastion of life, you must build bases and lead your armies to fight the endless hunger. Discover new magics to purify the land and reclaim what was lost. At the end of times, will you win? Or you will die trying?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224090/header.jpg?t=1685568069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224090/header.jpg?t=1685568069",
+    "coop": false
   },
   {
     "appId": 640160,
@@ -91763,8 +91763,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Spherum Volumetric Player metaverse! A whole VR-city, Volumetric avatars, free movement, interactive live objects,  and more. Spherum Volumetric Player metaverse enable users to curate, discover, and explore meaningful interactions on the metaverse in a way that was not possible before metaverse!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223230/header.jpg?t=1706775538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223230/header.jpg?t=1706775538",
+    "coop": false
   },
   {
     "appId": 378760,
@@ -94823,8 +94823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Продолжение, которое никто не ждал и не просил! Встречайте - 2D Dawg 2! Ну если кто не понял, это типа сиквел той самой первой новеллы, где Макс с Тайхеем вместе... спит.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220170/header.jpg?t=1680879744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220170/header.jpg?t=1680879744",
+    "coop": false
   },
   {
     "appId": 2286560,
@@ -98711,8 +98711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EMPTY SHELL: PROLOGUE will throw you in a dark industrial environment, a secret facility on a japanese island. Each volunteer has signed a contract for a &quot;recovery operation&quot; without being privy to too many details. A tense roguelite survival horror with a top down perspective.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224850/header.jpg?t=1770339843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224850/header.jpg?t=1770339843",
+    "coop": false
   },
   {
     "appId": 2257360,
@@ -99197,8 +99197,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Turn-based strategy, artillery, action and comedy game, featuring the antics of pink hedgehogs with attitude as they battle from the depths of hell to the depths of space.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223810/header.jpg?t=1700249227"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223810/header.jpg?t=1700249227",
+    "coop": true
   },
   {
     "appId": 2222310,
@@ -99206,8 +99206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Disavowed is a Metroidvania that allows the player to freeze time and set up pinpoint shots to stun enemies. It is set in a world of plush and cute creatures where the player has been cast out and needs to go on a journey to gather more strength and get back at his creator for tossing him out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2222310/header.jpg?t=1688258106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2222310/header.jpg?t=1688258106",
+    "coop": false
   },
   {
     "appId": 2185400,
@@ -99314,8 +99314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An idle game about Buying Slaves!!!!!Created Since 2022 [Now This Is The Steam Version]Hurry up!!, collect money and buy slaves, they will protect you from being burned and cursed by Anubis!!🔥🔥Click Fast or You Will Die💀💀",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225030/header.jpg?t=1796330576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225030/header.jpg?t=1796330576",
+    "coop": false
   },
   {
     "appId": 2108110,
@@ -108647,7 +108647,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Strategy",
     "description": "The Warcaste TCG is a tactical sci-fi digital trading card game where battlefield positioning matters. Choose a Doctrine, command your fleet, and outmaneuver your enemy across a 3 zone battlefield. Play in story mode, solo play, or join the wishlist to battle in multiplayer.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531600/7d0c0d339d587da8342628685b6572eee51a95d8/header.jpg?t=1796157297",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531600/7d0c0d339d587da8342628685b6572eee51a95d8/header.jpg?t=1797287398",
     "coop": false
   },
   {
@@ -130530,15 +130530,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5344160,
-    "name": "Abyssal Elevator: Idle Breaker Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344160/6ec6c3fe3acd6006cef8102c1c0d12397f403f99/header.jpg?t=1791387583",
-    "coop": false
-  },
-  {
     "appId": 3488800,
     "name": "Juggling",
     "kind": "free",
@@ -134856,6 +134847,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161470/5382bafd46ac03d422bf3782fe47da8f0c43b62c/header.jpg?t=1788399944",
+    "coop": false
+  },
+  {
+    "appId": 2686810,
+    "name": "Dimlight Dungeon",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A dark fantasy dungeon crawler where the player controls a reptilian brawler and travels within the ruins of a once mighty heroic fortress.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686810/header.jpg?t=1710033851",
     "coop": false
   }
 ];
