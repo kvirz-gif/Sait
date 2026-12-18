@@ -1782,8 +1782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "RAID: Shadow Legends is a free-to-play collection RPG with 800+ playable Champions and 8 game modes. Heed the Arbiter's call and defend the dark fantasy world of Teleria.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333480/header.jpg?t=1786388458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333480/header.jpg?t=1786388458",
+    "coop": true
   },
   {
     "appId": 4128400,
@@ -5319,8 +5319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action roguelite, solo or co-op with up to 10 players. Face endless hordes, combine 52 weapons and 161 items into devastating evolutions, unions and synergies, and hold on until the end as the Void awakens beyond the map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331930/76a4f953111e45b9800a1d336fa488a970ec5122/header.jpg?t=1795717383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331930/76a4f953111e45b9800a1d336fa488a970ec5122/header.jpg?t=1795717383",
+    "coop": true
   },
   {
     "appId": 5518570,
@@ -38479,15 +38479,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273300/af62eeaa87bfb036f42dd8e9684f9ea997ebce65/header.jpg?t=1793322352"
   },
   {
-    "appId": 5386260,
-    "name": "DuckTape Inc. Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386260/ce8ce281a7313d2e58dfb43ba9d522bcbd955680/header.jpg?t=1791676138"
-  },
-  {
     "appId": 5389040,
     "name": "Infinite Night 2 Demo",
     "kind": "demo",
@@ -38873,15 +38864,6 @@ export const verifiedGames: Game[] = [
     "description": "Searching for your missing sister, you arrive in Bermuda and descend into the deep in a bathysphere. Find the unseen enemy before it sinks you. Gather clues through endlessly repeating battles and close in on the truth behind the time loop.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327310/bca9bc2ed8ac3858b538488c7220f70286b556e6/header.jpg?t=1796228423"
-  },
-  {
-    "appId": 5385660,
-    "name": "Wizard School Dropout Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You left wizard school in disgrace, and now have only one option to pay off your student loans: crime. Wizard School Dropout is a magic-focused, turn-based RPG and wizard simulator featuring heavy environmental interactions and spell combinations for a wide variety of playstyles. Be Mage Do Crime!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5385660/59cd2aa7849b60bdf6a2493816e66bda57de0621/header.jpg?t=1792192633"
   },
   {
     "appId": 5387120,
@@ -58464,8 +58446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Will YOU control Congress, the Supreme Court, or the Presidency? In Battle for the Hill, a real-time multiplayer political strategy game, you’ll pass laws, shape the economy, and fight for power. Build alliances, manipulate the system, or dominate the market—every decision changes history.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331860/55702ae7c342b3900d5b36efaca7ad5e038191e6/header.jpg?t=1784398489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331860/55702ae7c342b3900d5b36efaca7ad5e038191e6/header.jpg?t=1784398489",
+    "coop": true
   },
   {
     "appId": 3303250,
@@ -78336,8 +78318,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mini Sports is an online game with various exciting 1vs1 mini-games. Play against players from all over the world or invite your friends to compete against you and find out who's the better player.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2335250/header.jpg?t=1740838151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2335250/header.jpg?t=1740838151",
+    "coop": true
   },
   {
     "appId": 2757850,
@@ -81495,8 +81477,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hack-n-slash your way through the evil brewing in the Outer Realm! Stop the ominous Overlords in their tracks, but tread lightly, for every corner hosts a monster in waiting!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332210/b9911996c45547c1d34d60588b4fb8f0c9e7b28d/header.jpg?t=1785260533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332210/b9911996c45547c1d34d60588b4fb8f0c9e7b28d/header.jpg?t=1785260533",
+    "coop": true
   },
   {
     "appId": 2456330,
@@ -91908,8 +91890,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pandamonium is a single-player psychological horror game. You have been taken. The only way out is through three eerie mazes where roaming panda-suited strangers are on the hunt. Escape them, or become them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332170/header.jpg?t=1682531422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332170/header.jpg?t=1682531422",
+    "coop": false
   },
   {
     "appId": 2343240,
@@ -94374,8 +94356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gorilla Tag meets FPS. It's that easy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2334680/header.jpg?t=1680012972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2334680/header.jpg?t=1680012972",
+    "coop": true
   },
   {
     "appId": 2291980,
@@ -94500,8 +94482,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Push battle Royal is a battle royale game that challenges players to survive and eliminate other players while navigating through shrinking zones on a hostile island.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331780/header.jpg?t=1679737661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331780/header.jpg?t=1679737661",
+    "coop": true
   },
   {
     "appId": 2337610,
@@ -94581,8 +94563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Can you save magic before the clock strikes midnight on New Year’s Eve? Life After Magic is a queer, retro visual novel that follows jaded ex-magical girls as they reconnect, deal with young adulthood, and face off against one last threat before Y2K hits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332130/header.jpg?t=1679587256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2332130/header.jpg?t=1679587256",
+    "coop": false
   },
   {
     "appId": 2325070,
@@ -134857,6 +134839,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "It's a cat puzzle game that solves using the direction of gravity.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517860/header.jpg?t=1762532475",
+    "coop": false
+  },
+  {
+    "appId": 5041340,
+    "name": "Long Rescue Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041340/38cb365ee7d36961e657c751c0e42fbc14ebab85/header.jpg?t=1787304382",
+    "coop": true
+  },
+  {
+    "appId": 5121800,
+    "name": "Circulo Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Experience the geometric chaos of Circulo for free. Survive increasingly intense waves, collect resources, upgrade your character and experience persistent progression in this limited version of the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052",
     "coop": false
   }
 ];
