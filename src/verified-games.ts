@@ -35643,15 +35643,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389190/3bb83ed70c761f7579d65b6caab6f979e92cbfeb/header.jpg?t=1796136569"
   },
   {
-    "appId": 5356990,
-    "name": "Coma Dreams Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Guide a wounded Marine through a nightmare born of his own coma, facing the horrors of war, scarce ammunition, puzzles, and dark labyrinths. Evade a colossal, relentless pursuer, overcome manifestations of his deepest psychological traumas at every stage, and help him wake up and return to reality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356990/02d8435046001a265e2ba80b77d15faf9091c9e8/header.jpg?t=1793884730"
-  },
-  {
     "appId": 5374890,
     "name": "Korean Noodle House Demo",
     "kind": "demo",
@@ -39295,15 +39286,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258560/05ac56197830c91ff11c59b887810648b368fd21/header.jpg?t=1791561860"
-  },
-  {
-    "appId": 5356970,
-    "name": "Rasen Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Strike with precision, time your deflects and fight flawlessly to your own rhythm. Step into atmospheric PvP or PvE arena duels and fast-paced clashes with a variety of lethal characters. Featuring GGPO-style rollback netcode for responsive online matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356970/402d837a00acc9fba18b3acbfc2ea0e0e5e667b8/header.jpg?t=1792270882"
   },
   {
     "appId": 5307910,
@@ -48160,15 +48142,6 @@ export const verifiedGames: Game[] = [
     "description": "The first chapter of Nova, free and complete. Twelve hand built levels of fast, minimalist real-time strategy, played with one mouse. Every world you hold grows forces, so fling them at the next one. Learn the loop the whole game is built on, then see what eleven more chapters do with it.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336200/07eb86ff517706c80c59c915aef4805127e3c70a/header.jpg?t=1793565211"
-  },
-  {
-    "appId": 5356980,
-    "name": "Drawmi: Creature Collector Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356980/5d57ce65819732b69688c422daa0b6bf86b81e5e/header.jpg?t=1791303125"
   },
   {
     "appId": 5358000,
@@ -62828,8 +62801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Stack just wanted to take a nap – when grumbles start falling from the sky! … Dodge them, weave them, and swerve to grab some coins as you find the source of your sleeping debacle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257110/ba5d3ca960251631af9c12646bb2a46de1316963/header.jpg?t=1782047587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257110/ba5d3ca960251631af9c12646bb2a46de1316963/header.jpg?t=1782047587",
+    "coop": true
   },
   {
     "appId": 3107680,
@@ -66293,8 +66266,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced FPS where precision and movement decide every fight. Choose your weapons, master maps, and challenge other players and/or bots in casual or competitive matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257910/872ce6b5df226c8577bb3bee577a1e258521de04/header.jpg?t=1796721786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257910/872ce6b5df226c8577bb3bee577a1e258521de04/header.jpg?t=1796721786",
+    "coop": true
   },
   {
     "appId": 3109990,
@@ -74114,8 +74087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "In the far future, people build a base on a strange planet they don't know about to protect their limited resources. Protect your base from the incessant invasion of extraterrestrial beings!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258510/header.jpg?t=1725934376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2258510/header.jpg?t=1725934376",
+    "coop": false
   },
   {
     "appId": 2540270,
@@ -87317,8 +87290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Controller is a light Tower Control simulator. Use a simplified instruction system to manage movements of planes around an Airfield. Dynamic hazards will keep on you your toes and force you to alter your plans on the fly. Do you have what it takes to manage the busiest airports in the world?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257680/header.jpg?t=1692302711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257680/header.jpg?t=1692302711",
+    "coop": false
   },
   {
     "appId": 1840330,
@@ -90989,8 +90962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TPS/RTS You are an avatar whose soul can leave the body on a mission to resolve a conflict shrouded in mystery. Discover your purpose as you fight the enemy with 2 perspectives and different units at your disposal in a human war created by specters and demons.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257940/header.jpg?t=1726273887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257940/header.jpg?t=1726273887",
+    "coop": true
   },
   {
     "appId": 2429760,
@@ -95669,8 +95642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The dark power of the devil comes, and the ancient land is in danger! Gather heroes from the five camps, establish the shackles of heroes, build a strong team, and unite allies around the world to march towards the abyss!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259060/header.jpg?t=1677662220"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259060/header.jpg?t=1677662220",
+    "coop": true
   },
   {
     "appId": 2197840,
@@ -95912,8 +95885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Take on the role of Tieface - a dream figment, whose goal is to prevent his dreamer from waking up - if he wakes up, you die! Acquire abilities, outsmart your enemies, and most importantly... Don't Wake God.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259340/header.jpg?t=1677735481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259340/header.jpg?t=1677735481",
+    "coop": false
   },
   {
     "appId": 1871990,
@@ -98333,8 +98306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a role-playing game, which mainly focuses on casual gameplay, such as construction, farming, fishing, and farming, and integrates a variety of combat elements and systems.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259270/header.jpg?t=1679236664"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259270/header.jpg?t=1679236664",
+    "coop": true
   },
   {
     "appId": 1612520,
@@ -98396,8 +98369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A neo-noir point&amp;click thriller about a delivery service for illegal goods. Play as a Courier who—after hours—has to solve the mystery of his friend's disappearance. Visit various locations, collect clues, navigate branching dialogue options, and hurry as time is not on your side.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259180/header.jpg?t=1758661531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2259180/header.jpg?t=1758661531",
+    "coop": false
   },
   {
     "appId": 2260230,
@@ -98486,8 +98459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "As a lone girl who has awoken after a long slumber, travel through a broken world to remember just what happened, and where all of your friends have gone in this short, post-apocalyptic fantasy Visual Novel/JRPG with tabletop inspired elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257360/header.jpg?t=1672982134"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257360/header.jpg?t=1672982134",
+    "coop": false
   },
   {
     "appId": 2232950,
@@ -130548,15 +130521,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5357110,
-    "name": "Ultra Auto Gotchimon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357110/3930be89ff2213c56b8b9a34bfccf3fb4ee350d3/header.jpg?t=1791312935",
-    "coop": false
-  },
-  {
     "appId": 5331370,
     "name": "STOP The Escape Demo",
     "kind": "demo",
@@ -134856,6 +134820,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "《王侯将相》是一款三国题材的Q版卡牌收集养成游戏。游戏主角在神秘的三国世界闯荡，会遭遇一系列的神秘关卡和各种强大的敌人。本作包含激情炫酷的战斗，个性鲜明的三国名将，史诗感炸裂的三国城池攻防战，横扫千军的武将战技以及造型各异的绝世神兵和各种奇珍异兽等。随着在不断探索深入，主角终会终会拼杀出属于自己的道路，最终带领自己组建的部队登临顶峰。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569240/header.jpg?t=1698390674",
+    "coop": false
+  },
+  {
+    "appId": 4767120,
+    "name": "SwingByByBy Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767120/c7aca736bb8fb54c0fe36b5be98ca438ae64ae02/header.jpg?t=1787997057",
+    "coop": false
+  },
+  {
+    "appId": 5105930,
+    "name": "GALLERY OF LIES Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105930/1829ca2699e14986cc03fab77835ab21c3d1e65e/header.jpg?t=1792147300",
+    "coop": false
+  },
+  {
+    "appId": 5131550,
+    "name": "Confidence Man Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Promise impossible returns. Pay yesterday's investors with today's money. In this 1920s deckbuilding roguelike, every month you choose: raise the rate and grow the lie, or take the case and run. The scheme always collapses — the only question is whether you're still holding it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131550/9d498a4936042786dec6d51403dc61ca9dd10d6d/header.jpg?t=1791099278",
+    "coop": false
+  },
+  {
+    "appId": 5112060,
+    "name": "TavernMan Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112060/19ef1c41f20924688f4945d221fe47b6bd052d86/header.jpg?t=1787993767",
     "coop": false
   }
 ];
