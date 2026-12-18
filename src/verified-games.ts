@@ -30469,15 +30469,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342940/8ad644a1065a0670a25dc9c5988caa60b8c82314/header.jpg?t=1792172084"
   },
   {
-    "appId": 5374320,
-    "name": "A Game About Picking Fruits Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Picking apples, eating berries - remember those summer days? Maybe you did it as a summer job, or helped out in Grandpa's orchard. Now you can go back and relive those days. Pick dozens of different fruits, berries, and grapes, and pack them into boxes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374320/efd0c2b5300c5c5e447649250d9b1bafb3e74c95/header.jpg?t=1792171500"
-  },
-  {
     "appId": 5383710,
     "name": "The Grander Demo",
     "kind": "demo",
@@ -38684,15 +38675,6 @@ export const verifiedGames: Game[] = [
     "description": "Triage is easy until your own brain starts lying to you. Pick patients from a crowded ER, question them under time pressure, and call NOW, SOON or WAIT before their aura fades. Every case hides a cognitive bias built to fool you. Made by an emergency physician.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025380/d6f19845c04db9d0fb93c59b75748c90dc5d186b/header.jpg?t=1792360472"
-  },
-  {
-    "appId": 5374130,
-    "name": "TRONADO Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Cause chaos as a kid or keep the house under control as Dad in INFERKIDS. Collect candy, escape the monster, and rescue your friends in SCREAMKIDS. Discover TRONADO's asymmetric party gameplay online with 2-10 players, in split-screen, or solo with bots.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374130/289190ebf28e3080b5e54973e7630fc197f7937f/header.jpg?t=1791652768"
   },
   {
     "appId": 5077690,
@@ -75456,8 +75438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This lighthearted visual novel lets you meet four quirky young women. A fun and highly interactive story taking you back in time – to the 1990s and a castle full of science, mysteries and – perhaps – romance...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309230/header.jpg?t=1714359108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309230/header.jpg?t=1714359108",
+    "coop": false
   },
   {
     "appId": 2872890,
@@ -82854,8 +82836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Create your own card game or dive straight into playing a variety of community-made games! The goal is to have the best editor for creating card games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307260/header.jpg?t=1727974133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307260/header.jpg?t=1727974133",
+    "coop": true
   },
   {
     "appId": 2644490,
@@ -84071,15 +84053,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224080/b2efcc913ab5c5f48d2eea9d88858dc431bb6bd1/header.jpg?t=1792515918"
-  },
-  {
-    "appId": 5373310,
-    "name": "Geostrategy Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373310/3acd06f26f2d27ff5ea3a112a0fe9e3b71ee6217/header.jpg?t=1795114551"
   },
   {
     "appId": 5425260,
@@ -86796,8 +86769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project Chaos Is A High Octane, Manic &amp; Chaotic, Multiplayer First Person Shooter. Set In 2098, A Team Of Rebels, Activists &amp; Terrorists Band Together With One Goal: To Incite Change. Their Method Of Choice? Chaos!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2304790/header.jpg?t=1692869014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2304790/header.jpg?t=1692869014",
+    "coop": true
   },
   {
     "appId": 2150900,
@@ -91422,8 +91395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Thalassic is a VR underwater horror survival game where you explore a planet a few thousand years after its evacuation. Explore the depths of this new world ocean with your capsule communicator George. Encounter different creatures as you go deeper and find what lurks down in the depths.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2304450/header.jpg?t=1684222267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2304450/header.jpg?t=1684222267",
+    "coop": false
   },
   {
     "appId": 2350030,
@@ -93978,8 +93951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Ready for a challenge? Test your strategy skills in an intense real-time battle with friends. With just enough units and buildings to keep it exciting, you can jump into online multiplayer games the moment that perfect Steam invite arrives!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308470/header.jpg?t=1723227269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308470/header.jpg?t=1723227269",
+    "coop": true
   },
   {
     "appId": 2365570,
@@ -95229,8 +95202,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced maze action game where you play as an unknown speedster hiding under a skull who is in pursuit to recover his stolen lands and is about to deal with a lot of EXPLOSIONS! Get ready to RESET everything!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307370/header.jpg?t=1752011425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307370/header.jpg?t=1752011425",
+    "coop": false
   },
   {
     "appId": 2142840,
@@ -95247,8 +95220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A young shrine maiden and her friend got lost in her dreaming world on Brahmanism. According to Manusmriti, no woman is permitted into four Varnas. A woman is born to be in the same class as the untouchable class. But her destiny helps her with trying to deny the irrational black magic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309640/header.jpg?t=1677676337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309640/header.jpg?t=1677676337",
+    "coop": false
   },
   {
     "appId": 2309270,
@@ -95256,8 +95229,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A humorous and wholesome anime-style dating simulator based on personified University of California schools + more ( ͡° ͜ʖ ͡°)! Romance 2D-girls (or guys) with 3D personalities in a cute and funny visual novel format! There are various locations to visit, minigames to play, and secrets to find!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309270/header.jpg?t=1677706917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309270/header.jpg?t=1677706917",
+    "coop": false
   },
   {
     "appId": 1941750,
@@ -95319,8 +95292,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A peaceful kingdom is frozen by the curse of the ice witch Kione. The mysterious girl &quot;Laila&quot; who appeared from somewhere and the mysterious spirit &quot;Flara&quot; who appeared from somewhere head to the kingdom to solve the curse of the kingdom together!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308220/header.jpg?t=1706175162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308220/header.jpg?t=1706175162",
+    "coop": false
   },
   {
     "appId": 2313260,
@@ -95607,8 +95580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Dare to explore the most haunted vicinity in all of England? You will leave no stone unturned as you walk along the eerie grounds of the Black Waters Station and uncover the horror that lies within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308650/header.jpg?t=1677053741"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308650/header.jpg?t=1677053741",
+    "coop": false
   },
   {
     "appId": 2204870,
@@ -126054,7 +126027,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free-to-play first-person tag at 300 km/h. Grab the Elyr and run: up to 4 players hunt each other through a vertical city with two grappling hooks, wall-runs and shots that knock you out of the sky. Bots, solo speedrun, LAN and ranked online. No pay-to-win.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694040/5d2b1a1b54fe8769495970ae1afabcedb5d559f6/header_alt_assets_0.jpg?t=1796239261",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694040/4f98f20dc69931e804b2db35fb3ec026f0f5e7c6/header.jpg?t=1796239261",
     "coop": true
   },
   {
@@ -126081,7 +126054,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Smash through over 100 brick-packed levels in this fast-paced arcade brick breaker! Collect wild powerups, dodge chaotic curses, and build up FURY to unleash devastating board-clearing strikes. Easy to play, hard to master, and packed with mayhem.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459470/164c1dbbfec4d173eacdb808e2e602a3c868c80f/header_alt_assets_0.jpg?t=1789280112",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459470/b069f67bbce10d7837447f6fc21e5b958fad350d/header.jpg?t=1789280112",
     "coop": false
   },
   {
@@ -126270,7 +126243,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You are trapped in dark, abandoned mines where your only way out is to run. Solve puzzles, avoid deadly traps, and try to survive while a bloodthirsty monster hunts you down in every corner. Can you make it to the light?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401880/36b1df48d2e9a9f81264b32bf280d150a29e5391/header.jpg?t=1795610344",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401880/36b1df48d2e9a9f81264b32bf280d150a29e5391/header.jpg?t=1797422187",
     "coop": false
   },
   {
@@ -130033,15 +130006,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276270/277260a81beb86f5e99a4c70e1bc3411b6cfbf93/header.jpg?t=1791360997",
-    "coop": false
-  },
-  {
-    "appId": 5374120,
-    "name": "MANIC MINER Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374120/765df93a251b52ea82bc5aacc1ad40bed93e4a15/header.jpg?t=1791360964",
     "coop": false
   },
   {
@@ -134858,5 +134822,41 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097090/56ec02dda9d78512236f8a8db375caa170261839/header.jpg?t=1788678550",
     "coop": false
+  },
+  {
+    "appId": 468070,
+    "name": "90 Minute Fever - Online Football (Soccer) Manager",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "90 Minute Fever is an online football management game that offers extremely challenging gameplay where you get to compete against others from all over the world!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/468070/header.jpg?t=1795688723",
+    "coop": false
+  },
+  {
+    "appId": 2022330,
+    "name": "The Riflemen",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Multiplayer first-person shooter with classic WW2 bolt-action rifles. Tight battles between two teams with up to 5 players in each, lots of unique arenas, game-changing weapon drops, different game modes, and lots of customization options. You'd better not miss a shot!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022330/header.jpg?t=1755241839",
+    "coop": true
+  },
+  {
+    "appId": 2469370,
+    "name": "Eggsplosion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Eggsplosion is a free local multiplayer twin-stick arena brawler with fighting chickens, bouncing eggs, tons of power-ups and heaps of fun. Eggcellent for a fun evening with your friends!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2469370/header.jpg?t=1709206786",
+    "coop": true
+  },
+  {
+    "appId": 2502760,
+    "name": "Wolvesville",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Wolvesville is a multiplayer game for up to 16 players. Each game has different teams such as villagers or werewolves all fighting to be the last team standing. Use special abilities to uncover the roles of other players and convince your fellow players to work with you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502760/header.jpg?t=1781010378",
+    "coop": true
   }
 ];
