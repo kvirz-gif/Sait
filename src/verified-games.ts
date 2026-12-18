@@ -24681,15 +24681,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414530/8a2e096c9100a95c8b3248ea24d2c122f568d55f/header.jpg?t=1792471041"
   },
   {
-    "appId": 5349880,
-    "name": "Hammer and Hoard Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A 3D tower defense game about smashing piggy banks, collecting coins, and paying the next bill. Build roaming hammers and ranged towers, choose cards and skills, and adapt as enemy routes change. Every target that slips through takes its reward with it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349880/a4aced114169bfb08c3405491eb6f9f026215052/header.jpg?t=1794552666"
-  },
-  {
     "appId": 5245610,
     "name": "Iron Grave : Planet 9 Demo",
     "kind": "demo",
@@ -25327,15 +25318,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311730/8bd26abdba47ca167f6680a92ae910fe6435b7e7/header.jpg?t=1792562536"
-  },
-  {
-    "appId": 5350000,
-    "name": "PROJECT M.E.D.S. Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The body is under attack. Hordes of infectious germs are spreading rapidly, overwhelming its natural defenses. As the last line of defense, you'll battle through massive waves of pathogens, unlock powerful medical weapons, and fight to keep your host alive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350000/dff7e297aee1bd948f4dd430074557ac3706cb95/header.jpg?t=1792428131"
   },
   {
     "appId": 5359280,
@@ -66122,8 +66104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Gensokyo Orb&quot; is a game blending unique gameplay and beautiful girl strategy. Engage in online play, solo adventures, or team up against tough foes. Lead Gensokyo's diverse, skilled girls with creative tactics and their unique powers to win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2243100/header.jpg?t=1724903688"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2243100/header.jpg?t=1724903688",
+    "coop": true
   },
   {
     "appId": 3092680,
@@ -82799,8 +82781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast paced, highly technical 3D fighting game with an incredibly high skill ceiling and a large amount of freedom for self-expression",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242620/header.jpg?t=1701762175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242620/header.jpg?t=1701762175",
+    "coop": true
   },
   {
     "appId": 2525490,
@@ -91187,8 +91169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Force of Nature 2: Prologue is an introduction to the world of the main game. Explore one of the many worlds and uncover its mystery. This game combines the genres of Survival, Sandbox, Action, Adventure, RPG, Strategy and Resource Management",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244800/header.jpg?t=1749591128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244800/header.jpg?t=1749591128",
+    "coop": false
   },
   {
     "appId": 1969570,
@@ -91979,8 +91961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hang out with your friends and party in this sci-fi music experience! Visit the unique clubs defining Starcade Arcade and enjoy the casual multiplayer party games in each room.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240690/header.jpg?t=1728841169"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240690/header.jpg?t=1728841169",
+    "coop": true
   },
   {
     "appId": 2389250,
@@ -95732,8 +95714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wandering is a pixel-style sandbox action-adventure where you play as a drifting desert island adventurer trying to survive on a pristine desert island. You can explore unknown islands on a raft and get unique resources and treasures. Conquer powerful enemies and acquire rare equipment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241250/header.jpg?t=1719341682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241250/header.jpg?t=1719341682",
+    "coop": false
   },
   {
     "appId": 2094350,
@@ -96488,8 +96470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Players will play as five different characters and experience five environmental theme scenes relating to sustainable palm oil, orangutan conservation, rainforest protection, etc. Players need to make a variety of choices through their own understanding, and reach different story endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244320/header.jpg?t=1679295857"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244320/header.jpg?t=1679295857",
+    "coop": false
   },
   {
     "appId": 1790770,
@@ -96713,8 +96695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chex is a strategic board game currently based on Gliński's hexagonal variant of chess. Players must use their pieces to capture their opponent's king. The hexagonal board introduces new challenges and opportunities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241410/header.jpg?t=1674323155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241410/header.jpg?t=1674323155",
+    "coop": false
   },
   {
     "appId": 2239820,
@@ -98801,8 +98783,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "explore dungeons, collect powerful relics, defeat monsters. Hoards of unique monsters with speciel abilities are guarding the dungeons from you. Use and combine a ton of diffrent relics and weapons to get stronger and cut through them and their bosses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242890/header.jpg?t=1785154174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242890/header.jpg?t=1785154174",
+    "coop": false
   },
   {
     "appId": 2144390,
@@ -98855,8 +98837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The purpose of this game is to travel through various platforms to the last island. Run to the stable on the last island. Depending on which platform you step on, the speed of movement and jumping power will vary. Don't forget to save your progress by pressing the 'E' key on the island's landmark.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242980/header.jpg?t=1762871034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2242980/header.jpg?t=1762871034",
+    "coop": false
   },
   {
     "appId": 2240430,
@@ -98864,8 +98846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Restt is an addictive game, which will test how well can you handle your anger and stress. The game is in hand-made graphics with a retro touch. The whole game is inspired by Slovak streamer resttpowered.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240430/header.jpg?t=1677942727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240430/header.jpg?t=1677942727",
+    "coop": false
   },
   {
     "appId": 1402020,
@@ -134856,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060360/54439f5a219476ba90067210b456600f5c7d147e/header.jpg?t=1788247428",
+    "coop": false
+  },
+  {
+    "appId": 2660750,
+    "name": "Teku",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Place hexagonal tiles to form islands across a selection of varied levels. Teku is a peaceful game where the goal is to achieve the highest possible score.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660750/header.jpg?t=1700028661",
+    "coop": false
+  },
+  {
+    "appId": 2660100,
+    "name": "Cake Game",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Strategize, combine cakes, and bake your way to victory!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660100/header.jpg?t=1699977957",
     "coop": false
   }
 ];
