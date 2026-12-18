@@ -4203,7 +4203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Idle Cave Miner is an idle game about crafting items, mining gems, and building your team of miners. Prestige, craft, and travel to other mines to increase your strength to dig deeper, and find what lurks below.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2289450/header.jpg?t=1749109775"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2289450/header.jpg?t=1749109775",
+    "coop": false
   },
   {
     "appId": 1241100,
@@ -17197,9 +17198,9 @@ export const verifiedGames: Game[] = [
     "name": "Farm RPG",
     "kind": "free",
     "genre": "Casual",
-    "description": "Farm RPG is a menu based farming RPG/MMO. Build your farm, grow crops, fish, craft, and explore. Unlock a variety of exciting daily activities as you progress. Engage with helpful townsfolk and collaborate with fellow players in a vibrant community for trading and teamwork.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287550/922ec3bf78ecc705e6e5cfb03b68c34735b6aac3/header.jpg?t=1797022964"
+    "description": "Farm RPG is a free-to-play, ad-free, cozy farming MMO with deep RPG progression. Grow crops, fish, mine, craft, explore, collect rare items, and complete quests. Build your farm, trade with a friendly community, and discover a growing world at your own pace.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287550/922ec3bf78ecc705e6e5cfb03b68c34735b6aac3/header.jpg?t=1797022964",
+    "coop": true
   },
   {
     "appId": 4688740,
@@ -24949,15 +24950,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience the first two days of Quiet Time, an atmospheric survival crafting game where every sound matters. Explore, gather, craft, and use music to awaken the world, influence creatures, and survive.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417690/fe6ff927e2bdcb882244489020c43aae9b5e140a/header.jpg?t=1792476478"
-  },
-  {
-    "appId": 5367360,
-    "name": "Plucked Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Up to 12 players, one pond. A top-down bullet-heaven roguelite where you merge your guns into increasingly stupid firepower, then find out how much of it one duck can hold. Survive the waves, outlive the swarm, quack responsibly.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367360/9efd4e19d63a12d46be70a3625489dc010ccd22e/header.jpg?t=1792440452"
   },
   {
     "appId": 5396840,
@@ -34534,15 +34526,6 @@ export const verifiedGames: Game[] = [
     "description": "Combine a toolbox of enemies, hazards, items and objects to build dungeons filled with puzzles, traps, and combat. Alternatively, cartwheel into levels created by other players, or ready your weapon and explore the story mode, in this retro-inspired 3D Dungeon Maker.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316780/9be5ef8e6673e6d17b6583de9ee8fcaf17bb0cc6/header.jpg?t=1792764290"
-  },
-  {
-    "appId": 5368040,
-    "name": "Goblin Smasher Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Goblin Smasher is an incremental game where you hover to smash. Wave the hammer over the horde, scoop up the gold, buy 500+ upgrades, forge 10 hammers and free 8 lands. One goblin becomes thousands. No clicking. Just smashing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368040/aa844855e6458332b174e28a6e88b0fbb3b8c66d/header.jpg?t=1796111670"
   },
   {
     "appId": 5380350,
@@ -45395,8 +45378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sneaky Pirates is a fast-paced online multiplayer social deduction game for 4 players. Hide among ships, steal from rivals, and use power-ups to escape or fight back. Play it safe or go all-in—no winner is safe until the last second! Customize your ship and be the king of pirates! 🏴‍☠️",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290520/header.jpg?t=1750285283"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290520/header.jpg?t=1750285283",
+    "coop": true
   },
   {
     "appId": 3272200,
@@ -92096,8 +92079,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Be Frugal is a bus stop design simulation for a growing city. Draw lines between stops and run buses. As new stops open, redraw your lines to keep them active. Decide carefully where you will use your limited resources.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288280/header.jpg?t=1725027343"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288280/header.jpg?t=1725027343",
+    "coop": false
   },
   {
     "appId": 2225210,
@@ -94427,8 +94410,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Forgotten Guardians returned to save humanity from a demonic invasion. Battle of Guardians, is a real-time online multiplayer PVP and PVE free-to-play fighting game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286560/header.jpg?t=1693508450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286560/header.jpg?t=1693508450",
+    "coop": true
   },
   {
     "appId": 951480,
@@ -95183,8 +95166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the heat of deserted lands, a child and their mother weakened by sickness try to survive a harsh world. Through a kid’s perspective, take action and explore the remains of a lost past. Protect yourself from the sun’s deadly intensity and help your family get back on the road.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290490/header.jpg?t=1698691017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290490/header.jpg?t=1698691017",
+    "coop": false
   },
   {
     "appId": 2323370,
@@ -95273,8 +95256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Anabasis &amp; Co. welcomes you to the family - we’re so glad to have you here! Your mandate as part of this research project will be to monitor and document a new energy form: the [REDACTED]. To begin, let’s review your perso- oh? We’re detecting some anomalies near you… care to investigate?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290480/header.jpg?t=1698691031"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290480/header.jpg?t=1698691031",
+    "coop": false
   },
   {
     "appId": 2230820,
@@ -95561,8 +95544,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play an early version of the first level for free! Work together to solve the puzzles and escape a desert island in this multiplayer co-op adventure. Success requires more than just you and your partner thinking alike - you'll have to communicate and stay In Sink to overcome the challenges ahead.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2289970/header.jpg?t=1731428113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2289970/header.jpg?t=1731428113",
+    "coop": true
   },
   {
     "appId": 1375020,
@@ -96020,8 +96003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Operate the tank to fire bullets! Defeat your opponents and claim victory! Choose your favorite skill and conquer the field!A pop and simple shooting game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288020/header.jpg?t=1676218946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288020/header.jpg?t=1676218946",
+    "coop": true
   },
   {
     "appId": 2301060,
@@ -134857,5 +134840,23 @@ export const verifiedGames: Game[] = [
     "description": "Revive Orpheus story to save Eurydice",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098150/header.jpg?t=1766175054",
     "coop": false
+  },
+  {
+    "appId": 5072590,
+    "name": "Spooky Tales Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Spooky Tales is a horror anthology featuring four unique tales, blending 1920s pulp dread, Japanese body horror, found footage, and 80s VHS charm in one package.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072590/928673372c269d4e997587f7b7e58482922be984/header.jpg?t=1787796055",
+    "coop": false
+  },
+  {
+    "appId": 5117500,
+    "name": "Outposters Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "OUTPOSTERS is a 1-4 player co-op zombie shooter with a rogue-lite core. Hold the line against escalating waves, then push into the dead city to scavenge weapons and upgrades before the next assault lands. This demo is the first eight waves - solo or online with friends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117500/8a45526217ea3282fc73406f6782b874f70637e8/header.jpg?t=1796079832",
+    "coop": true
   }
 ];
