@@ -20164,15 +20164,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458700/16ac1eb4b4a04f7d4c49a9f9a5226258fb5c0adc/header.jpg?t=1794080495"
   },
   {
-    "appId": 5376560,
-    "name": "Dragon Kingdom Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Restore a forgotten farm, raise a Baby Dragon, grow crops, face changing weather, explore the mine, and begin bringing the kingdom back to life in this focused demo of Dragon Kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376560/ec3bd45f82380b5bba6524d0556a05209d96d04c/header.jpg?t=1794337206"
-  },
-  {
     "appId": 5439740,
     "name": "Framed Demo",
     "kind": "demo",
@@ -33979,15 +33970,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213520/6be0d5c30a87cc052527615061a189e4ec3f6a83/header.jpg?t=1795684890"
   },
   {
-    "appId": 5376270,
-    "name": "Bad Bunnies - Beyond Brackenridge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Join Brenda the Bad Bunny as she hops around an exciting dreamscape collecting carrots and avoiding myriad dangers! Experience the thrill of being a bouncing bunny as she zooms about a quirky, curious environment leaping towards her next carrot to meet the quota.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376270/468fb0b9f9ffbce8f8ada83fbf3bdf34e4946221/header.jpg?t=1792091178"
-  },
-  {
     "appId": 5160190,
     "name": "Don't Read It Demo",
     "kind": "demo",
@@ -43940,15 +43922,6 @@ export const verifiedGames: Game[] = [
     "description": "Shape placement meets turn-based roguelike deckbuilding. Rotate and deploy protocols to contest cells and limit rivals. Chain effects within limited turns to raise your tactical score and turn a lead into damage. Collect protocols, components and supplies on random routes to build around your mech.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200720/c7971e1f53318970797fd87a259478554b8d62b2/header.jpg?t=1792639756"
-  },
-  {
-    "appId": 5375810,
-    "name": "MOTHERSHIP: The Last Stand Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Hollow have come for the Reach. Take command of CNS Keystone, the Concord's only fleet station that can jump: aim its Prime Battery, build defences under fire and break flagship after flagship across a war of 24 systems. Alone or with a friend in online co-op.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375810/91c3bd43ecff41c6b08069b4c1440153f9f3e4d4/header.jpg?t=1796671048"
   },
   {
     "appId": 5201610,
@@ -83583,8 +83556,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gear up for battle in XBattleCar PVP! Choose your vehicle and join your teammates in a real-time battle against other players. Strategize with your team and use your unique vehicle abilities to take down enemy vehicles and secure victory. So get behind the wheel and start your engines!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311310/header.jpg?t=1705321146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311310/header.jpg?t=1705321146",
+    "coop": true
   },
   {
     "appId": 2575060,
@@ -87795,8 +87768,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You play as Marshmallow, the cute little pet of a girl named Ava who wants to become a heroine and save her village from the Nightmares. To protect her you use magical bullets, tarot-cards and try to find your very own playstyle to unlock the story and get the highest score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311950/header.jpg?t=1695657744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311950/header.jpg?t=1695657744",
+    "coop": false
   },
   {
     "appId": 1668710,
@@ -91053,8 +91026,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Digging deep into the root of his world, you play as the hallucinations of a man struggling with psychotic depression. Puzzling your way through the darkness of alcoholism and the fear of losing loved ones, it is up to you to root connect this man’s life back together again!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315620/header.jpg?t=1685060782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315620/header.jpg?t=1685060782",
+    "coop": false
   },
   {
     "appId": 1938800,
@@ -91728,8 +91701,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Little Bo Peep's sleepiness has led to all of her sheep being killed! Take revenge using powers of necromancy to summon undead flocks of sheep to defeat your foes. Each different flock can assist in your movement or your battles to defeat your foes in an untold number of ways!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315940/header.jpg?t=1704268843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315940/header.jpg?t=1704268843",
+    "coop": false
   },
   {
     "appId": 2250160,
@@ -91962,8 +91935,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Shutter you play as Keith, a new employee that has arrived at the mysterious research center L.I.E. (Learn, Investigate and Exploit). Explore and solve puzzles with a camera that modifies objects using perspective. All in a space-age inspired setting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314110/header.jpg?t=1682697498"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314110/header.jpg?t=1682697498",
+    "coop": false
   },
   {
     "appId": 2327130,
@@ -92016,8 +91989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;L/Right Reflection&quot; is an RPG game in which the player fights by reflecting enemy attacks. Choose the appropriate magic for each situation, detect the enemy attacks, and face a variety of enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2312040/header.jpg?t=1693052769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2312040/header.jpg?t=1693052769",
+    "coop": false
   },
   {
     "appId": 2386710,
@@ -94194,8 +94167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A totally free reimagining of the classic Jetpac in a sandbox world with All Vs All or Team Match with unique real-time terraforming played over the surface of a planetoid created exclusively to test key components for the upcoming Me Igigu.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2312110/header.jpg?t=1681222265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2312110/header.jpg?t=1681222265",
+    "coop": true
   },
   {
     "appId": 2319620,
@@ -94932,8 +94905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A saga continua. O universo de Jump By Coronho é expandido com novos personagens, mecânicas e histórias em Jump: Chapter 2. O jogador ao longo da gameplay vai pegando itens que o auxiliam na experiência, como gancho e a capacidade de construção.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314270/header.jpg?t=1740529870"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314270/header.jpg?t=1740529870",
+    "coop": false
   },
   {
     "appId": 2185050,
@@ -95292,8 +95265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Out of the fog, zombies, aliens, ghosts, monsters and many other creatures are trying to eat you. Shoot them with your pistols! Power up after every wave! Don't die! Made with the Godot Engine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313260/header.jpg?t=1677571909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313260/header.jpg?t=1677571909",
+    "coop": false
   },
   {
     "appId": 2259060,
@@ -95796,8 +95769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control the hero to defeat enemies with devastating blows. Become a hero with your unique fighting style in this beat 'em up action game. HEROIC.The true peace, brought by the hero, awaits at the end of victory! Grasp peace!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314340/header.jpg?t=1676330783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2314340/header.jpg?t=1676330783",
+    "coop": false
   },
   {
     "appId": 2169220,
@@ -127206,7 +127179,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "《方寸三国》是一款融合了征战模式的自走棋策略游戏。你将掌控三国时期的一方势力，组建属于你的强力队伍，攻城掠地，逐步实现天下一统的宏图伟业。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/84f12861dc5a0f4593f22eb4999c7cae87f5d091/header.jpg?t=1796985438",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/56a09e79bd787ede5991bfe5d8c9ccf22f9e131c/header.jpg?t=1797058811",
     "coop": false
   },
   {
@@ -128395,15 +128368,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169460/8cf7369d295986f21462eb02cba2eeb68a72f530/header.jpg?t=1791742283",
-    "coop": false
-  },
-  {
-    "appId": 5376470,
-    "name": "ハムスタイピング！ Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376470/42513df4773344dba571d083aaccb8a9ce55ee03/header.jpg?t=1791741052",
     "coop": false
   },
   {
@@ -134857,6 +134821,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134660/4c99026e100226edfeb9281f8cb5aa0a18adb407/header.jpg?t=1787618235",
+    "coop": false
+  },
+  {
+    "appId": 2169000,
+    "name": "TRACHI – ANARCHY",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Fictional dreams for fictional people. A character-driven, hub-based role-playing game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2169000/header.jpg?t=1797376969",
+    "coop": false
+  },
+  {
+    "appId": 2549680,
+    "name": "Raddoll",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A ragdoll physics infinite runner",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549680/header.jpg?t=1698261026",
+    "coop": false
+  },
+  {
+    "appId": 2495050,
+    "name": "Merge Adventure: Magic Puzzles",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Merge creatures and solve magical puzzles in this exciting merge game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2495050/header.jpg?t=1796473895",
+    "coop": false
+  },
+  {
+    "appId": 2548370,
+    "name": "White Middle Class Guy Simulator",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The most boring game ever made.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548370/header.jpg?t=1693122945",
     "coop": false
   }
 ];
