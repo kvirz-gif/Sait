@@ -90000,8 +90000,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play this indie arcade pixelated mini derby game! Destroy the cars that want to destroy you with a powerful gun and missiles in a battle arena. Avoid the chickens and destroy the giant worm from the aliens! loot the destroyed cars and stay alive this fun mini game for windows with Gamepad support",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316860/header.jpg?t=1769636755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316860/header.jpg?t=1769636755",
+    "coop": false
   },
   {
     "appId": 2153390,
@@ -91773,8 +91773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A strange incident turns the life of an ordinary young man upside down when, having fallen asleep on a regular train commute, he wakes up in another country... in a body of a Japanese student! An unforgettable summer adventure awaits, promising many fateful meetings and momentous occasions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316340/header.jpg?t=1729061803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316340/header.jpg?t=1729061803",
+    "coop": false
   },
   {
     "appId": 2397380,
@@ -92043,8 +92043,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rudra: A Tale of Time is an action RPG inspired by Hindu scriptures. Embark on a journey of self-discovery by unlocking chakras and using mantras to save the universe from the forces of evil. Are you ready to unleash your inner warrior and restore balance to the universe?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316820/header.jpg?t=1682970727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316820/header.jpg?t=1682970727",
+    "coop": false
   },
   {
     "appId": 2332170,
@@ -94284,8 +94284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Fight the army of the Shogun in this free version of Shogun Showdown, a turn-based combat game with rogue-like and deck-building elements. Position yourself and attack at the right time, upgrade your tiles and combo them to get ready to face the Shogun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316330/header.jpg?t=1781491931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316330/header.jpg?t=1781491931",
+    "coop": false
   },
   {
     "appId": 2326450,
@@ -94662,8 +94662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a race against time game, in this game, you can collect gold to restore your health and improve your combat ability, the time to defeat the boss is limited, if you don't beat the boss in the allotted time, the challenge will fail",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316480/header.jpg?t=1682598637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316480/header.jpg?t=1682598637",
+    "coop": false
   },
   {
     "appId": 2209150,
@@ -94824,8 +94824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Monster Battle&quot; is a cute and charming roguelike deck builder featuring adorable monsters. Journey through a randomly generated world, build an army of monsters and defeat foes with strategic deckbuilding.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316950/header.jpg?t=1678854384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316950/header.jpg?t=1678854384",
+    "coop": false
   },
   {
     "appId": 2278550,
@@ -95022,8 +95022,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slay hordes of terrifying monsters in this horde survival roguelite. Descend into the Halls of Torment where the Lords of the underworld await you. Treasures, magical trinkets, and a growing cast of heroes will grant you the power to vanquish these horrors from beyond. How long can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316660/header.jpg?t=1729238290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316660/header.jpg?t=1729238290",
+    "coop": false
   },
   {
     "appId": 2229160,
@@ -95094,8 +95094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Save Wilson Toys Inc. from the villainous robot ACTO and be a hero. Rabbi-T is a running action game that pursues destruction and speed. Destroy obstacles to run faster. Reach the boss's weakness as fast as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317340/header.jpg?t=1678175505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317340/header.jpg?t=1678175505",
+    "coop": false
   },
   {
     "appId": 2012820,
@@ -95112,8 +95112,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "本产品是一款自由打宝PK的3D角色扮演类游戏，通过击杀怪物，适当的任务来提升等级，击杀BOSS有较高机率获得不错的装备，击杀小怪也有一定机率拿到极品装备，感兴趣的朋友可以一起来玩 官方群：①群:284393189, ②群:789941488, ③群:132860214",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316010/header.jpg?t=1679908250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316010/header.jpg?t=1679908250",
+    "coop": true
   },
   {
     "appId": 1574360,
@@ -128286,7 +128286,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Welcome to Spice &amp; Grill, a cozy restaurant that lives at the bottom of your screen. Build and decorate your own dining space, set up the best kitchen, and train the best chefs to serve customers all year round.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461550/213d4c150c96b33d2715e68fbfbcb5f78c3c3448/header.jpg?t=1791821227",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461550/8874db92ddae0cd7d4da8e159df52228787e2a50/header.jpg?t=1797348086",
     "coop": false
   },
   {
@@ -128340,7 +128340,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build your hero party in a fantasy idle auto battler packed with loot and progression. Collect powerful artifacts, unlock more than 200 upgrades, automate your runs, and take on new challenges.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796749305",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1797437992",
     "coop": false
   },
   {
@@ -128430,7 +128430,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Roll, Score and Bend Luck. A dice-builder roguelike of cartridges, challenges and Yahtzee.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381140/f6a0fad3ae0defcbfb5faed7d41114be20721f66/header.jpg?t=1793822338",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381140/1ab27ae3e30f8cb60c24b4c9246c06d227c2fa9a/header.jpg?t=1797528780",
     "coop": false
   },
   {
@@ -128899,15 +128899,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383600/4fac335d56fa473400632260e5a75a50b99b9c8e/header.jpg?t=1791485546",
-    "coop": false
-  },
-  {
-    "appId": 5377590,
-    "name": "Monsters Can Cook Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377590/1e489f49aeeff15803e5178a74cdcfcfb970f7c4/header.jpg?t=1791485325",
     "coop": false
   },
   {
@@ -134857,6 +134848,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The most boring game ever made.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548370/header.jpg?t=1693122945",
+    "coop": false
+  },
+  {
+    "appId": 5059060,
+    "name": "Apocalypse Elysium Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059060/dcea7e1a31b650ef94a9c13f607b9d60273878f4/header.jpg?t=1787580135",
     "coop": false
   }
 ];
