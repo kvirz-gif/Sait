@@ -11061,8 +11061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dungeon Dash is a fast paced puzzle arcade where you &quot;Dash&quot; your way through dungeons and maps. Customize your character, unlock new armor. Small windowed mode so you can play at your pace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300330/header.jpg?t=1785527854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300330/header.jpg?t=1785527854",
+    "coop": false
   },
   {
     "appId": 2932480,
@@ -38569,15 +38569,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4267350/b32d1606602f0e168e985f0ea1432148c9b1e516/header.jpg?t=1793198104"
   },
   {
-    "appId": 5371860,
-    "name": "Amateur Football Together Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371860/700cf58393e2e4e97cb8ca885e3de745ea21cbb8/header.jpg?t=1791726127"
-  },
-  {
     "appId": 5375710,
     "name": "Flingkeep Demo",
     "kind": "demo",
@@ -39262,15 +39253,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306840/45be607cce40d99816a10b8094773da49598eeea/header.jpg?t=1792996413"
   },
   {
-    "appId": 5371620,
-    "name": "StackLoad Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Stack swinging building blocks into precarious towers in this physics stacking demo. Take turns with friends in Build Together or compete in Tower Race, with up to four players online, seven environments, risky drops and spectacular collapses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371620/60419ba632ca6b0d2d44f7bde39e9691c58472cd/header.jpg?t=1793482845"
-  },
-  {
     "appId": 5375800,
     "name": "Priority One Demo",
     "kind": "demo",
@@ -39332,15 +39314,6 @@ export const verifiedGames: Game[] = [
     "description": "Expendabots is a 1–4 player co-op horror-extraction game where expendable robots explore ever-changing islands and terrifying dungeons. Outmatched and vulnerable, you’ll need to stay quiet, hide from hostile creatures, survive the horrors, and extract with your squad before the island is lost.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269730/8485bc62dc24739e457fe7562834f3629decb658/header.jpg?t=1791551005"
-  },
-  {
-    "appId": 5371470,
-    "name": "Inside Job Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371470/a69bef1f323ffff78da2a153ac36d670f9d03589/header.jpg?t=1794736327"
   },
   {
     "appId": 5380270,
@@ -39692,15 +39665,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930860/d311ed09ad4d84bf5c085c941059bb6944ef9dda/header.jpg?t=1792955404"
-  },
-  {
-    "appId": 5371480,
-    "name": "Mycelarium Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Grow your own living mycelium network beneath a peaceful forest. Explore the underground, gather resources, unlock upgrades, and grow new mushrooms in this limited demo of Mycelarium.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371480/d320158dfd2a7fb65c7d1ad2ba7514588404bf20/header.jpg?t=1791482362"
   },
   {
     "appId": 5313830,
@@ -62316,8 +62280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tales of Rein Ravine is an indie horse game that aims to challenge its players with unique real-life inspired riding, as well as tell an intriguing equestrian story to a young adult audience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299740/header.jpg?t=1728689915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299740/header.jpg?t=1728689915",
+    "coop": false
   },
   {
     "appId": 2968870,
@@ -83925,8 +83889,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Duckball is an action-packed battle royale game where up to 100 players compete to be the last duck standing. Play with friends online and collect wacky items to knock your opponents off the stage in an ever changing 3D environment. Do you have what it takes to be truly glorious?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299230/header.jpg?t=1697131048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299230/header.jpg?t=1697131048",
+    "coop": true
   },
   {
     "appId": 2607150,
@@ -90720,8 +90684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《天羽传奇Online》是一款Q版仿3D即时战斗类MMORPG，温馨可爱的东方武侠画风，丰富的纸娃娃变装，发型、头饰、衣服、背饰、尾巴自由DIY自己喜欢的造型，超萌宠物、骑宠设计，充满温馨的门派、部落，仿3D即时战斗、队伍群P、部落战争……",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300370/header.jpg?t=1708354860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300370/header.jpg?t=1708354860",
+    "coop": true
   },
   {
     "appId": 2257940,
@@ -91809,8 +91773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready to ragdoll in RagBrawl! Compete as a floppy Tuffling toy with up to 12 players online and show them your stuff in this chaotic party game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300280/header.jpg?t=1683323355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300280/header.jpg?t=1683323355",
+    "coop": true
   },
   {
     "appId": 2382600,
@@ -92097,8 +92061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Step into a dark world where cyberdemons haunt humankind. When mutilated bodies start appearing all over this sleepy town in the Mississippi inaka, Sawyer, ex-AGENCY operative; now unemployed shut-in, must exorcise the demon perpetrator in this story-rich, PC-98 style adventure game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299040/34e9ea27b4173fa1a09dbd9398cf3f8851932359/header.jpg?t=1775049533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299040/34e9ea27b4173fa1a09dbd9398cf3f8851932359/header.jpg?t=1775049533",
+    "coop": false
   },
   {
     "appId": 1869590,
@@ -95292,8 +95256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Choose your favorite vehicle from an infinite number of possibilities. Have fun crashing into objects to collect resources and build your own world. Show your friends what you've built and do stunts with them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299920/header.jpg?t=1726573149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2299920/header.jpg?t=1726573149",
+    "coop": false
   },
   {
     "appId": 2307370,
@@ -95490,8 +95454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a Rubber Ducky in this 3rd Person Arena Shooter! Utilize squirt guns and water abilities and sink your opponents to become top duck of the tub! Battle it out in the Bubble Bath Battlefield or the Stormy Sandbox. Customize your ducky to make sure the lobby knows who's the Smack Down King!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300400/header.jpg?t=1677344372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300400/header.jpg?t=1677344372",
+    "coop": true
   },
   {
     "appId": 2309800,
@@ -95832,8 +95796,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Go to save the world from HellFurnace. HellFurnace is a 2D boss rush game in which the protagonist, who has fallen into another world, defeats the boss. Avoid enemy attacks to collect beads and create weapons to defeat the boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298330/header.jpg?t=1676742409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2298330/header.jpg?t=1676742409",
+    "coop": false
   },
   {
     "appId": 1967520,
@@ -95940,8 +95904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Hand2Hand project is a fighting game... OF HANDS ! Use everyday object in everyday places out of boredom in epic battles between... yourself.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301060/f26c18e005a6887c4aec9528d2cdea30240335eb/header.jpg?t=1784617674"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2301060/f26c18e005a6887c4aec9528d2cdea30240335eb/header.jpg?t=1784617674",
+    "coop": true
   },
   {
     "appId": 2255140,
@@ -134857,6 +134821,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Experience a glimpse of the life of a wandering adventurer in Aspiren. Take on a dangerous guild mission, explore a Dark Region overrun by monsters, hunt for valuable core crystals, and face a deadly mini-boss.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139690/76e1595472f63f32f2fb135c7af50f1cf369a3dc/header.jpg?t=1787733443",
+    "coop": false
+  },
+  {
+    "appId": 1913980,
+    "name": "GHARP",
+    "kind": "free",
+    "genre": "Action",
+    "description": "GHARP is a stealth-focused first person shooter game about sneaking into a terrorist organisation to prevent an attack.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913980/header.jpg?t=1694453457",
+    "coop": false
+  },
+  {
+    "appId": 2563300,
+    "name": "Dream #46",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Chill exploration, contemplative ride game with a boat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2563300/header.jpg?t=1694383256",
+    "coop": false
+  },
+  {
+    "appId": 2561280,
+    "name": "Farm Garden Simulator",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Farm Garden Simulator is a farm simulator game where you can grow a lot of crops and raise animals.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561280/header.jpg?t=1694246222",
+    "coop": false
+  },
+  {
+    "appId": 2563140,
+    "name": "Star Farmer: Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this bullet heaven, farming adventure, play as a powerful Warlock who has a side hustle harvesting plants in space.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2563140/header.jpg?t=1695033701",
     "coop": false
   }
 ];
