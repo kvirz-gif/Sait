@@ -25140,15 +25140,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369760/dc6da241274183bc0d97eb76776a4615bc198eac/header.jpg?t=1795902166"
   },
   {
-    "appId": 5347720,
-    "name": "Chest & Blade Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Your hero fights on its own; the decisions are yours. Pick Warrior, Mage or Barbarian and play through all six acts and three dungeons. Crack chests, drop bosses, forge gear, and build your own run with skills, runes and augment cards. The demo caps at level 36.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347720/0529d0a5462a1c70fca54a01afe3d86f4087bb2c/header.jpg?t=1793482484"
-  },
-  {
     "appId": 4953080,
     "name": "Spell Cage Demo",
     "kind": "demo",
@@ -34183,15 +34174,6 @@ export const verifiedGames: Game[] = [
     "description": "Keep your eyes open and find the anomalies! &quot;WHO CHANGED IT?&quot; is a next-gen online anomaly game for 1-8 players. But there's a catch: the anomaly creator is one of you! Objects can move, disappear, or duplicate. Snap photos of anomalies in different game modes and beat your opponents!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357130/affd88dad57296998b2af423ef786ca3290ab7b9/header.jpg?t=1792507587"
-  },
-  {
-    "appId": 5347420,
-    "name": "MEATRASH Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "In this city, implant contracts outlive their owners. In an underground processing facility, dissolve the &quot;waste&quot; delivered each morning and recover the implants buried inside. A first-person work sim. Deliver them for pay, or borrow a few for yourself and others?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347420/0133580695bc4f297c715858aed9fb0c82ca8aee/header.jpg?t=1792089887"
   },
   {
     "appId": 5340420,
@@ -44067,15 +44049,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190100/c839c81bb4cc5c20c91903dc2ae0d079a77b6977/header.jpg?t=1791408668"
   },
   {
-    "appId": 5347430,
-    "name": "Iron & Arrow Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fight through a fallen kingdom in this dark fantasy action roguelite demo. Build your weapons, defeat the undead, protect a caravan, hold the last defensive line, and storm a castle across four connected missions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347430/9bffaabb4666bfa18845c590aa1e84e80ecd2570/header.jpg?t=1791421251"
-  },
-  {
     "appId": 3905020,
     "name": "Mulerun - Retro Bootlegger Simulator Free Game",
     "kind": "demo",
@@ -52293,15 +52266,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254200/77977d688ac0804b5a7cf2eb48eb1600c6f09984/header.jpg?t=1790961005"
   },
   {
-    "appId": 5346890,
-    "name": "Fleshbound Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Experience the opening chapter of FLESHBOUND in this atmospheric first-person horror demo. Explore a mysterious house during a violent storm and uncover the first signs of its dark secret.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346890/4cb8e699d8a89e086be805b9eb70ab6e009ec63f/header.jpg?t=1792868674"
-  },
-  {
     "appId": 5254930,
     "name": "Clickore Station Demo",
     "kind": "demo",
@@ -55097,8 +55061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Co-op &quot;Horror&quot; game about running a delivery service with your friends! B̵̨̦͓͖̹̪̥̮͛̀̏̈́̐̔̉Ę̴̤̦̤͓̰̤́͗̚ ̵̨̺͓̱̞͔͉͙̀̂͂͋͠͠Ç̸̫͈̋͋͆̋̾̑̕͜Ä̴̛̟͑͛͋͂̌̕͜͝R̵̛͎̮̜̒̽̈́͂̓̒͘Ę̸͉̙̎̀͐͆Ḟ̶̼͖̭͇̗U̸̡̫͇̤̭̪̦̣̔Ḷ̶̛͖̙͗̋̈̇̕ ̷̡̢͕̦̜͚̌̎̃̔Ā̷̧͇͎̳͔̩̜̤̗͊̋Ţ̸̭̩͚̮͖͇̹̬̾ ̷͍̞̰͈̻̣͚̂̾ͅN̵̛̤͒̏̒͝Ḯ̵̡̘͇̖̏͘Ģ̸̛͙̥̞̽̀͒͜H̶̲̜̺̐̄͋͊̍̈́͘͜T̴̯̲̳̪͚̜̼̈͠",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231300/header.jpg?t=1749052981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231300/header.jpg?t=1749052981",
+    "coop": true
   },
   {
     "appId": 3323310,
@@ -88163,8 +88127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this first-person puzzle-solving game, you're a robot with a mission on a space station. And like any great robot, you're going to have to explore, teleport and ricochet your way around the base, in which each room and corridor is a puzzle to solve.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230990/header.jpg?t=1690527810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230990/header.jpg?t=1690527810",
+    "coop": false
   },
   {
     "appId": 2364970,
@@ -95669,8 +95633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;The sands have no pity.&quot; The inhabitants of Zetta-115 often say that. The same they instill in their children from an early age. And this is what they whisper about, sitting in their dilapidated shacks, waiting for the impending storm...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230820/header.jpg?t=1678208865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230820/header.jpg?t=1678208865",
+    "coop": false
   },
   {
     "appId": 2321970,
@@ -96038,8 +96002,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the Rift and discover the various mysteries it holds. Between mystical creatures and legendary artifacts, you will have to be strategic on this expedition. Die, pass the torch to another explorer and head into the unknown.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232100/header.jpg?t=1677608937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232100/header.jpg?t=1677608937",
+    "coop": false
   },
   {
     "appId": 2231790,
@@ -96047,8 +96011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pan'orama is a relaxing and soothing puzzle simulation game in which you create amazing landscapes using different types of tiles, but most of all by discovering the connections between them and finding unique combinations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231790/header.jpg?t=1696422515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231790/header.jpg?t=1696422515",
+    "coop": false
   },
   {
     "appId": 2227220,
@@ -96173,8 +96137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You will answer a series of questions that will reveal things from deep within. Some will be uncomfortable, but with great knowledge comes great sacrifice. Can you make it all the way through The Test, and are you SURE you want the answers you seek? For it is time to unlock &quot;Secrets of the Soul...&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231890/header.jpg?t=1751133854"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231890/header.jpg?t=1751133854",
+    "coop": false
   },
   {
     "appId": 2302160,
@@ -96704,8 +96668,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Desktop Dungeons: Rewind - Daily Demo is a new, procedurally generated challenge, designed to rack the strongest minds…DAILY! So grab your sword, embark on this brain-teasing roguelike adventure, explore dangerous dungeons, and prepare for the full game! Do you have what it takes to be the GOAT?!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232060/header.jpg?t=1681724696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232060/header.jpg?t=1681724696",
+    "coop": false
   },
   {
     "appId": 2213390,
@@ -96830,8 +96794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Cenozoic Era is a realistic animal survival game taking place during the rise of mammals, take control of a variety of animals and fight to survive among other players to reach the top of the food chain. Death, Destruction, Survival, Scavenge, Nature, Thrive, Conquer, Hunt. The Cenozoic Era",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230170/header.jpg?t=1740591044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230170/header.jpg?t=1740591044",
+    "coop": true
   },
   {
     "appId": 2219580,
@@ -98675,8 +98639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter Banban's Kindergarten, and you're sure to make some friends. Explore the mysterious establishment and don't lose your life and sanity. Uncover the horrifying truth behind the place, but be careful, as you are far from alone…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232840/2801bf370ff16d2995a1e015159837a9d3cfaa13/header.jpg?t=1784296804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232840/2801bf370ff16d2995a1e015159837a9d3cfaa13/header.jpg?t=1784296804",
+    "coop": false
   },
   {
     "appId": 2234000,
@@ -99098,8 +99062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Epic Dragon is an arcade-style game in which the player controls the Dragon Faby (Endless Game) , which moves persistently to the right. The player is tasked with navigating Faby through pairs of pipes that have equally sized gaps placed at random heights.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231310/header.jpg?t=1796330159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231310/header.jpg?t=1796330159",
+    "coop": false
   },
   {
     "appId": 1385680,
@@ -110717,7 +110681,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Want to assert your dominance with other robots? Why not try pushing them off a giant floating platform! RoboSquare is a quick action-packed PVP game, where you strive to become number one! Jump in and start throwing others around!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427760/header.jpg?t=1790195960",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1427760/header.jpg?t=1797147867",
     "coop": true
   },
   {
@@ -111060,7 +111024,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377260/24bba136a144c3daaaf3d6452bc6bfab8698b9f8/header.jpg?t=1795608637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377260/70508f4dd1a0dad973e1239814a4334a3ec9d2d7/header.jpg?t=1797270350"
   },
   {
     "appId": 5189490,
@@ -134856,6 +134820,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Climb to the top and try to defeat Mister Mysterious! Be careful not to fall!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542010/header.jpg?t=1757567042",
+    "coop": false
+  },
+  {
+    "appId": 5170640,
+    "name": "BWAG Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Blast through a ridiculous pixel-art Wild West in BWAG, a fast-paced vertical-scrolling arcade shooter. Dodge bullets, gun down angry vegetables, chase high scores, hit Cheekpoints, and get a taste of the crude comedy and chaos of the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170640/d8c977b41d9d3bb2629d15f424515ab6597de936/header.jpg?t=1788284851",
+    "coop": false
+  },
+  {
+    "appId": 5000160,
+    "name": "ToadPonds Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000160/c3fd45a0723f5de82ced2d3c81d314fb65963d77/header.jpg?t=1788284766",
+    "coop": false
+  },
+  {
+    "appId": 5103560,
+    "name": "Spurfall Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103560/28ed192fd45988bc2cf9b0d049b15f507ec73cd6/header.jpg?t=1788284304",
+    "coop": false
+  },
+  {
+    "appId": 4423720,
+    "name": "The Earth Is Flat Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Teddy is a 40-year-old conspiracy addict who decides to prove the Earth is flat after getting dumped. This demo includes the first level, a chaotic glimpse into the madness, dark humor, and bizarre challenges that await in the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4423720/3a0de1e899faca8671d3ee3c31deddf6b6105240/header.jpg?t=1788281247",
     "coop": false
   }
 ];
