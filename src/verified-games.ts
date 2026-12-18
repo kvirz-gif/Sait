@@ -48297,15 +48297,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363090/701fcaf832d26d5bd261d868f23cf2cafbb68ed9/header.jpg?t=1791305208"
   },
   {
-    "appId": 5346200,
-    "name": "Towers of Babble Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Word Game Tower Defense. Spell AXE to harvest wood. Spell FORT to make an armored tower. Every word you spell becomes a tower with unique stats and powers. Every word is also a unique level with procedural challenges. 121,683 levels. Together we must clear them all to reach paradise.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346200/e2b60dc0b345633bf42d9a09d896cbf9a13208ac/header.jpg?t=1792381201"
-  },
-  {
     "appId": 5235480,
     "name": "Skewered Up! Demo",
     "kind": "demo",
@@ -92159,8 +92150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The return of classic MMORPG ! Global Direct Operations!Rich gameplays and multiple updates. Ride adorable alpaca and start your adventure with players worldwide!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2229260/header.jpg?t=1789737205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2229260/header.jpg?t=1789737205",
+    "coop": true
   },
   {
     "appId": 2391400,
@@ -95561,8 +95552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gear up! Become a prestige master in weapons or master a skill - join thousands of other players in this massive 2D adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227990/header.jpg?t=1678488847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227990/header.jpg?t=1678488847",
+    "coop": true
   },
   {
     "appId": 2325060,
@@ -95651,8 +95642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Party MMO with real-world impact. Hang out with your friends and play dozens of action-packed multiplayer games. Team up and unlock impact items to be moved into real world impact such as planted trees and carbon removed from the atmosphere!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2229160/header.jpg?t=1707900437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2229160/header.jpg?t=1707900437",
+    "coop": true
   },
   {
     "appId": 1813420,
@@ -96065,8 +96056,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Animal Ball is a local party game, where 2 to 4 animal balls fight against each other...Use your bouncy belly to bounce others away!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227220/header.jpg?t=1677165212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227220/header.jpg?t=1677165212",
+    "coop": true
   },
   {
     "appId": 2251420,
@@ -96695,8 +96686,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A secret scientific research on life’s final terrene days. Your consciousness serves as a vessel gathering information on a future period they dubbed Eon of the Green. Slowly but surely it takes hold of your mind and the only human factor is that colleague on the intercom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226800/header.jpg?t=1759139541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226800/header.jpg?t=1759139541",
+    "coop": false
   },
   {
     "appId": 2148930,
@@ -98801,8 +98792,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The concept of &quot;DO OR DIE – Hunt To Survive&quot; revolves around intense player elimination, diverse weaponry, and buffs, with a primary objective of achieving high scores within a given time limit. The game features three distinct game modes, each offering a unique gameplay experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227830/header.jpg?t=1723030470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2227830/header.jpg?t=1723030470",
+    "coop": true
   },
   {
     "appId": 2226030,
@@ -98945,8 +98936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape an ever-shrinking cave tunnel in this tense spelunking horror. As the stone walls transform into flesh, you'll face perilous claustrophobic spaces, flooded passages, and twisted inhuman creatures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2228830/header.jpg?t=1737846514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2228830/header.jpg?t=1737846514",
+    "coop": false
   },
   {
     "appId": 2242980,
@@ -99008,8 +98999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "NOX: Chapter 1 is a first-person puzzle game, where the player has to make use of gravity changes, gravity shifts and portals to explore the dreams and nightmares of a child. All this, in a world inspired by the work of Escher.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2228140/header.jpg?t=1740507504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2228140/header.jpg?t=1740507504",
+    "coop": false
   },
   {
     "appId": 2239320,
@@ -99053,8 +99044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Investigate the origins of the literary debut of Adam Mickiewicz, a XIX century-famous Polish poet. In an immersive visual novel, discover the secret of his love, friendship, and artistic inspirations!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230080/header.jpg?t=1702641902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230080/header.jpg?t=1702641902",
+    "coop": false
   },
   {
     "appId": 2196570,
@@ -99503,8 +99494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dissolved is the disastrous story of a girl trying to escape the real world by playing video games, to the point where they become her whole reality. The game's humor is as dark as it is silly, and each level has an original gameplay parodying retro games, in surprising and challenging ways.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226960/fea25d170002947d74deaf03d76ed4cac4a6f2ee/header.jpg?t=1767995252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226960/fea25d170002947d74deaf03d76ed4cac4a6f2ee/header.jpg?t=1767995252",
+    "coop": true
   },
   {
     "appId": 1837400,
@@ -129540,24 +129531,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5345350,
-    "name": "Dusted Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345350/7aea3f6f942d1599039e5d05015d955e23e21536/header.jpg?t=1796724995",
-    "coop": false
-  },
-  {
-    "appId": 5346080,
-    "name": "Let It Melt Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346080/2cdfe0a0ffe97708fd2fd6064b583547dd9df6ff/header.jpg?t=1791485916",
-    "coop": false
-  },
-  {
     "appId": 5383600,
     "name": "Chaos Trigger Demo",
     "kind": "demo",
@@ -134856,6 +134829,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185390/ff069bf04cc071a441702ffe23d50d36b24bf348/header.jpg?t=1792137831",
+    "coop": false
+  },
+  {
+    "appId": 2692960,
+    "name": "Void Guard",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Follow the Void Guardian as she inspects a space station after receiving a distress beacon from it and help her vanquish the hidden evil.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692960/c8e50561c2edc37e0da7eea46195b40dc456c59b/header.jpg?t=1760627726",
+    "coop": false
+  },
+  {
+    "appId": 2430760,
+    "name": "Family Arcade",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "With our Holiday Games Bundle, you'll get access to an insane variety of fun and festive games that are perfect for getting everyone into the Christmas spirit. 🎄",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430760/header.jpg?t=1701425801",
+    "coop": false
+  },
+  {
+    "appId": 2542010,
+    "name": "Only Wish",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Climb to the top and try to defeat Mister Mysterious! Be careful not to fall!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542010/header.jpg?t=1757567042",
     "coop": false
   }
 ];
