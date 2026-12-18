@@ -58904,8 +58904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A one-of-a-kind drag racing game. Sprint duels that will determine the greatest racer of all time.Think your car can win? Show it!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249600/3c6a1a22a3a5b6df6f754c61f619b719780cfaca/header.jpg?t=1794213763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249600/3c6a1a22a3a5b6df6f754c61f619b719780cfaca/header.jpg?t=1794213763",
+    "coop": true
   },
   {
     "appId": 3306280,
@@ -62324,8 +62324,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "SkyStrikers is a fast-paced, high-skill VR competition where every move counts. With physics-driven mechanics and real-time positioning, you'll need precision and teamwork to succeed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250690/header.jpg?t=1729264109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250690/header.jpg?t=1729264109",
+    "coop": true
   },
   {
     "appId": 3162060,
@@ -62369,8 +62369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "woxinjianghu A massively multiplayer online game (MMORPG) independently developed by me is also a continuation of a childhood dream, I hope it can make everyone feel happy and communicate with each other! I also hope that all game lovers will give me more advice, and I will try my best to improve...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250670/header.jpg?t=1762356410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250670/header.jpg?t=1762356410",
+    "coop": true
   },
   {
     "appId": 3254440,
@@ -79613,8 +79613,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Take control of a Soviet locomotive and embark on a dangerous journey along the world's longest railway line. Face mafia rivals, bandits, wild animals, constant breakdowns, severe frosts, hunger, and... a hangover. How far will you get before your supplies run out?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248950/header.jpg?t=1794825208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248950/header.jpg?t=1794825208",
+    "coop": false
   },
   {
     "appId": 2643210,
@@ -88509,15 +88509,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714620/a5a9525f1afa5632d2f5437d9b34df4aaf1cfb46/header.jpg?t=1792389559"
   },
   {
-    "appId": 5352420,
-    "name": "Chrono Cards Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352420/689309cf0ecace6559c1b284ca25aa144ece687d/header.jpg?t=1792387601"
-  },
-  {
     "appId": 5441310,
     "name": "Plague Inc: The Board Game: The Video Game Demo",
     "kind": "demo",
@@ -91178,8 +91169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An unknow evil has come to disturb the fragile balance of the land of Yahouna. Only a clever and pure being can save them all...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251320/header.jpg?t=1744827624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251320/header.jpg?t=1744827624",
+    "coop": true
   },
   {
     "appId": 2269450,
@@ -91538,8 +91529,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-flow action-adventure game with varied realms to travel through. The player will have to defeat powerful bosses and take on dangerous environments in order to obtain the all-powerful elements to take back the Nith.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249950/header.jpg?t=1689153352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249950/header.jpg?t=1689153352",
+    "coop": false
   },
   {
     "appId": 1506850,
@@ -91781,8 +91772,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spear your friends in this 4-player 2D spear-throwing arena deathmatch! Players will compete by collecting various spears and taking aim to throw them at your enemies until only one player or team-colour is left standing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249510/header.jpg?t=1684377970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249510/header.jpg?t=1684377970",
+    "coop": true
   },
   {
     "appId": 2013130,
@@ -92186,8 +92177,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dead Pedal is a 3rd person, action, open world driving game set in a fictional version of the Mojave desert, where your goal is to cause as much chaos and destruction as possible. Go out and explore the world's threats to get revenge for your fallen friend, Ted.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250160/header.jpg?t=1683296400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250160/header.jpg?t=1683296400",
+    "coop": false
   },
   {
     "appId": 2388890,
@@ -98648,8 +98639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "We combined a self-moving chess game with an RTS game to create a multiplayer strategy game with legion battles. Match and combine the cards of your choice, build your army from nothing to the cool feeling of thousands of troops, then crush your opponent, and finally eat chicken to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249550/header.jpg?t=1684171981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249550/header.jpg?t=1684171981",
+    "coop": true
   },
   {
     "appId": 2227830,
@@ -98702,8 +98693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A third person action game where you are sick and tired of working your BS job for your BS boss. You have officially lost your mind and are ready to cause absolute mayhem and chaos in your workplace. Turn ordinary office supplies into weapons of mass destruction and destroy your colleagues!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250210/header.jpg?t=1736290148"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250210/header.jpg?t=1736290148",
+    "coop": false
   },
   {
     "appId": 2176310,
@@ -134856,6 +134847,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3761170/aed9d732c304608b394d46742c2d9fad2edf904e/header.jpg?t=1788195567",
+    "coop": false
+  },
+  {
+    "appId": 2212440,
+    "name": "懐旧ノ絵詞",
+    "kind": "free",
+    "genre": "Action",
+    "description": "ドットかわいいキャラクター達が紡ぐ、 レトロなシューティングアクションゲーム。 失われた神器をめぐって世界を駆けろ！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212440/header.jpg?t=1788389672",
     "coop": false
   }
 ];
