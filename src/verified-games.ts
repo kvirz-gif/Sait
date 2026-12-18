@@ -5889,15 +5889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511820/25d67f598fd57abfd44dc6fdf59fc3fba97aa341/header.jpg?t=1795692378"
   },
   {
-    "appId": 5362540,
-    "name": "Bakery Simulator Online Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Open your own bakery and manage every part of the working day. Prepare dough, bake a variety of goods, stock your displays and serve customers. Play Bakery Simulator solo or team up with friends in online co-op for up to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362540/e06b1813e8f720342a00a41f3a78d000ae089c21/header.jpg?t=1796285000"
-  },
-  {
     "appId": 5194360,
     "name": "Super Plants",
     "kind": "free",
@@ -16766,8 +16757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Грустная и поучительная история о раннем детстве, его мечтах и страхах, посвящённая тем, кто рос в «нулевые», познал всю прелесть постсоветских дворов и не мог заснуть без любимой игрушки.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2279130/514ea0a5b40b7e2844d1661cbde99b5b11ebd1f9/header.jpg?t=1781162810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2279130/514ea0a5b40b7e2844d1661cbde99b5b11ebd1f9/header.jpg?t=1781162810",
+    "coop": false
   },
   {
     "appId": 4683710,
@@ -39540,15 +39531,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331100/80e9b7ae92394bd137a8462e8b81d13ef7bf65bd/header.jpg?t=1793704446"
   },
   {
-    "appId": 5362430,
-    "name": "Lane Rider: Highway Runner Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Lane Rider: Highway Runner is not a simulator. It is a fast, accessible and addictive arcade driving experience built around exploration and the thrill of squeezing through traffic at high speed. Lane Rider is fun on any screen, but VR puts you right in the middle of the action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362430/d3972836d5715de06b8431ff934f8b759abfc23d/header.jpg?t=1793288301"
-  },
-  {
     "appId": 5283970,
     "name": "Nightmare Delivery Demo",
     "kind": "demo",
@@ -48070,15 +48052,6 @@ export const verifiedGames: Game[] = [
     "description": "Bake Until Done is a baking-themed, turn-based roguelite. Take control of a muffin as you battle devious desserts to break the spell of a magical bakery that is endangering your town. Fight back with your muffin’s morsels, but be careful not to lose too much…",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689460/8a47406aa048b8662d47b8e616b6e9f6203c3911/header.jpg?t=1791305674"
-  },
-  {
-    "appId": 5363090,
-    "name": "RULEBALL Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Choose the rules, then watch football discs put your plan to the test. This free demo includes one complete 5-match roguelite season, 12 rule cards, the Daily Cup and the Rule Lab. Every rule affects both teams.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363090/701fcaf832d26d5bd261d868f23cf2cafbb68ed9/header.jpg?t=1791305208"
   },
   {
     "appId": 5235480,
@@ -94364,8 +94337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "With Music Store Simulator Prologue you can lead a musical instruments manufacturing company. Create, sell, earn and reinvest improving and developing your business. Expand your Brand and climb to success in order to become the world's largest manufacturer of musical instruments!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273470/header.jpg?t=1713991644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273470/header.jpg?t=1713991644",
+    "coop": false
   },
   {
     "appId": 1994170,
@@ -94715,8 +94688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Spiritual Successor to our NES classic, Exit-Loop. Its the NEW most Fun-Zaniest, Insaneist, Death-Loopiest, Crypt-Pillageist experience ever! Now with power-ups, masks, Multiplayer AND ON PC! (...Multiplayer coming soon!!!)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2275350/header.jpg?t=1680295573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2275350/header.jpg?t=1680295573",
+    "coop": false
   },
   {
     "appId": 2070280,
@@ -95084,8 +95057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take part in a number of marksmanship challenges while you explore Bang Bang Land an abandoned theme park designed by a Gun Nut that had to be closed down due to serious Health &amp; Safety concerns! Can you help it to reopen?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2276550/header.jpg?t=1688133770"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2276550/header.jpg?t=1688133770",
+    "coop": false
   },
   {
     "appId": 1981350,
@@ -95156,8 +95129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Deck of the Dead&quot; is a thrilling roguelike deckbuilder game set in a dark, mysterious world of vampires. Players will take on the role of a powerful vampire on a quest for ultimate power as they build their deck, defeat enemies, and explore a randomly generated world filled with danger and secrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278550/header.jpg?t=1682420105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278550/header.jpg?t=1682420105",
+    "coop": false
   },
   {
     "appId": 2105990,
@@ -95570,8 +95543,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A sandbox game where you can explore the ♱MAGICAL♱ world of Subculturarials®️.⋆𝜗𝜚。 Create, discover and study ⑅ALIEN⑅ Realms of Ynithia^ and much more: yayfully emotinal fantasy, colorful amazing miracle challenges and achievements of Subculturarial living in Ypony^ ⋆꙳✴︎☽⛤✮⋆♱ ★ ^",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278390/3378ba2c302ab8c38e3dd1b00f6460aa91ac6fe8/header.jpg?t=1794130515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278390/3378ba2c302ab8c38e3dd1b00f6460aa91ac6fe8/header.jpg?t=1794130515",
+    "coop": false
   },
   {
     "appId": 2308220,
@@ -95822,8 +95795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dream Bright is an unique story-driven game that blends exploration, platforming and stealth into a short journey. Dive into the imagination of Lucy while she creates her own adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2280200/header.jpg?t=1695294626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2280200/header.jpg?t=1695294626",
+    "coop": false
   },
   {
     "appId": 2293620,
@@ -96272,8 +96245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join Postmouse on their very first journey to deliver mail in a treacherous world unfit for a tiny mouse. Explore the ruins, meet charming characters and solve puzzles on your way through an abandoned mansion in this free, student-made adventure - all in one small mouse-sized package! ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273550/header.jpg?t=1675079404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273550/header.jpg?t=1675079404",
+    "coop": false
   },
   {
     "appId": 2069220,
@@ -96326,8 +96299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "1-16 Player COMBAT ZONE &amp; 1-4 Player COOP Zombie Wave Survival in Comic style. Singleplayer and Multiplayer Playthrough. Get ready for GUNWATCH: Conflict Survival!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2280220/header.jpg?t=1696425861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2280220/header.jpg?t=1696425861",
+    "coop": true
   },
   {
     "appId": 2267800,
@@ -96353,8 +96326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DoDodge is a game about dodging the music notes playing with Youtube video. Also, there is basic NCS songs for who that wants to try this game simple. Control is very simple, press left arrow or right arrow to dodge the notes. You can play all kinds of music with youtube play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277790/header.jpg?t=1681212457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277790/header.jpg?t=1681212457",
+    "coop": false
   },
   {
     "appId": 2164490,
@@ -120338,7 +120311,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jelly Brawl: Classic is a FREE sticky and destructive multiplayer party game where you gotta jiggle, flop, and pop your way to the top! Fight alone or against friends for freedom from a mad king across tons of stages, mini games, and modes as you wrestle to be the last jelly standing!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386040/header.jpg?t=1751419881",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386040/header.jpg?t=1796945429",
     "coop": true
   },
   {
@@ -120483,7 +120456,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Adventures await in a world brought to life by realistic graphics! Experience genuine adventures in the grand world of Rebirth Online. Battle, craft, explore, and combine different types of equipment and abilities to create your own style of play.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1261180/header.jpg?t=1599074468"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1261180/header.jpg?t=1797062359"
   },
   {
     "appId": 723410,
@@ -120627,7 +120600,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Deal spells and six-shooters across a seven-lane frontier. Goblins &amp; Gunslingers is a western-fantasy card duel where gunpowder meets magic — draft 8 outlaw factions, hire deputies, flip Gnomes into Golems, and outdraw rivals in ranked play or a roguelike Frontier Run.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4557390/da5a98df3d2085b08bedaa499c332ccf2df7e425/header.jpg?t=1790317372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4557390/1c79d8063c06e2c920e00386e8aca9cabb8b03bb/header.jpg?t=1797495890"
   },
   {
     "appId": 5175440,
@@ -134856,6 +134829,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562060/53b4d63b5d477adda5b6ca79ded41e368bbfaffb/header.jpg?t=1787917877",
+    "coop": false
+  },
+  {
+    "appId": 2602050,
+    "name": "schoolLife 东洋中学之异闻录",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Satirize some educational systems",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602050/header.jpg?t=1749966773",
+    "coop": false
+  },
+  {
+    "appId": 2598940,
+    "name": "Armchair Commander",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "A turn-based strategy game where you can experience WWII campaigns and explore alternate history scenarios made by the community.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598940/header.jpg?t=1696567122",
+    "coop": true
+  },
+  {
+    "appId": 2590720,
+    "name": "Guardians Of Gaia: Guardians 8",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Guardians of Gaia: Guardians 8 is an introduction to the combat and game mechanics of Guardians of Gaia. Are you ready to take up the challenge?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590720/header.jpg?t=1697644268",
     "coop": false
   }
 ];
