@@ -17877,15 +17877,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469330/1102ffbcd961d47d01d4f0b389fc1b8a8207653a/header.jpg?t=1793188518"
   },
   {
-    "appId": 5354770,
-    "name": "Shelf Happens Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You (alone or with friends) need to place scattered vinyl records on the right genre crates in a retro record store. Complete crates and earn XP to unlock abilities that improve your efficiency. Use your skills and strategies to sort hundreds of records by genre fast!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354770/7f09f699e43cdb30b116f022a4e5f75b0af09a32/header.jpg?t=1793186205"
-  },
-  {
     "appId": 5232430,
     "name": "Things Left Unsaid Demo",
     "kind": "demo",
@@ -22409,8 +22400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ecto is a goofy lil game about jumping around in randomly generated nature worlds. Complete movement challenges, pick up frogs, unlock goofy items, or set time trial records against your friends. Play singleplayer or multiplayer up to 8 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256970/9c20341368c8e328eed1879efc24b4e396e31fac/header.jpg?t=1779992466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256970/9c20341368c8e328eed1879efc24b4e396e31fac/header.jpg?t=1779992466",
+    "coop": true
   },
   {
     "appId": 4416840,
@@ -30178,15 +30169,6 @@ export const verifiedGames: Game[] = [
     "description": "LAMINA BRUISE is a narrative-driven, first-person adventure set in a surreal sci-fi world. A tense yet meditative experience, paced by thoughtful puzzles. Play the demo for an introduction to the story and mechanics.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275270/2e26804029dd4e3c0d6b8037ccae1dd86eed8da9/header.jpg?t=1795342347"
-  },
-  {
-    "appId": 5354410,
-    "name": "Undying Knights Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Undying Knights is a couch and online party game that fuses strategy and reflexes. Enjoy quick rounds with unique weapons and deadly traps.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354410/68e0c9fb47353e296476a55fabb2877225445f98/header.jpg?t=1792435367"
   },
   {
     "appId": 5300930,
@@ -44337,15 +44319,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797294970"
   },
   {
-    "appId": 5355720,
-    "name": "Kart League Manager Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Manage a Division 4 kart team and lead your drivers to the title. Raise six drivers, ban and pick maps, set your 4v4 grid and karts, then watch bumps, drafts and last-lap boosts turn the race around. Climb to Division 1, or let each driver shine in the Winter Solo Cup. Multiplayer in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355720/54888c66723422cf873a9f3a3adf83460c75a429/header.jpg?t=1793800322"
-  },
-  {
     "appId": 5088330,
     "name": "Good Night Demo",
     "kind": "demo",
@@ -48556,24 +48529,6 @@ export const verifiedGames: Game[] = [
     "description": "A factory automation game where you are the mind of a self-replicating interstellar probe. Turn barren rock and ocean into sprawling industry that feeds the data centers you run on. Launch copies of yourself until they fill the sky. No enemies. Build at your own pace.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322660/07ba91a6729fcdad1b565624c60d8cbaee0eb59c/header.jpg?t=1791230311"
-  },
-  {
-    "appId": 5355630,
-    "name": "Yakiniku!!! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355630/9eec768c23de95d997612114c88746a9b490bf7b/header.jpg?t=1791446986"
-  },
-  {
-    "appId": 5354260,
-    "name": "Motive Power Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Take charge of BR's diesel fleet from 1968 to 1976. Twelve classes, from the 08 shunters to the Deltics, and every locomotive an individual. Nine years of the real railway: the Westerns and Deltics in their prime, the Hymeks and Warships running down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354260/44e1be0fce88f7be4a7f102e8b88e49c0f811332/header.jpg?t=1797285224"
   },
   {
     "appId": 4856730,
@@ -55727,8 +55682,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Forge your destiny in the Blacksmith Simulator Prologue! Craft weapons and tools, manage your workshop, and mine for resources. Serve diverse clients, grow your reputation, and master medieval craftsmanship in this free introduction to the full game. Your journey as a blacksmith begins here!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254410/header.jpg?t=1737506691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254410/header.jpg?t=1737506691",
+    "coop": false
   },
   {
     "appId": 3373400,
@@ -83834,8 +83789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play against your friends on one device in this action packed game! Available for up to 4 players on one device.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256200/header.jpg?t=1712220894"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256200/header.jpg?t=1712220894",
+    "coop": true
   },
   {
     "appId": 2640720,
@@ -90872,8 +90827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take on the role of a Taxi Copter driver. Pick up passengers and drive them to their destination, avoid pigeons, earn money, get stars and unlock more levels. Fight against the gravity, be gentle, it's a helicopter, not a tank! A city full of passengers (and pigeons!) is waiting for you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255550/header.jpg?t=1727687522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255550/header.jpg?t=1727687522",
+    "coop": false
   },
   {
     "appId": 2417400,
@@ -91952,8 +91907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Work together with your friends in this stressful 4-player couch co-op game as you defend against hordes of enemies trying to destroy your base. Manage both your time and your resources in an effort to balance all the needs of your base. Are you and your friends up for the task?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254140/header.jpg?t=1709839489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254140/header.jpg?t=1709839489",
+    "coop": true
   },
   {
     "appId": 2310720,
@@ -94679,8 +94634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An army of contraptions swarm the skies, and it is up to you, a lone sorcerer to defend the castle wall. LET NONE PASS! Move quickly, dash quicker, and bam, boom, blast them out of the skies with your magic. See how long you can last in this simple and stylish score attack game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255630/header.jpg?t=1680712252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255630/header.jpg?t=1680712252",
+    "coop": false
   },
   {
     "appId": 1936860,
@@ -94931,8 +94886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this thrilling top-down roguelite survival game, you'll face off against hordes of creatures in a desperate battle for survival. You'll need to collect energy to unlock new skills and upgrade existing ones, and every moment counts as you fight your way through waves of monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256160/header.jpg?t=1717778558"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256160/header.jpg?t=1717778558",
+    "coop": false
   },
   {
     "appId": 2061040,
@@ -96254,8 +96209,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An online social deduction party game for 2-16 players where you need to find and kill your friends that hide among a group of NPC's.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255140/header.jpg?t=1677850072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255140/header.jpg?t=1677850072",
+    "coop": true
   },
   {
     "appId": 2216750,
@@ -98405,8 +98360,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Detective Alex got the case to check Viper mansion. When her owner was alive he kept there ordinary people to mutate them. Can you find out how many alive people you can find? Be sure to check every corner!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256760/header.jpg?t=1731248747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2256760/header.jpg?t=1731248747",
+    "coop": false
   },
   {
     "appId": 2200670,
@@ -98495,8 +98450,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Starving Tournament will be a Multiplayer Survival Game, loosely based on the &quot;The Hunger Games&quot; movies. The open alpha version is already available for public access. Try our open alpha, report bugs or give us your ideas to make it the best game it can be.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255300/header.jpg?t=1694606184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255300/header.jpg?t=1694606184",
+    "coop": true
   },
   {
     "appId": 2232840,
@@ -115767,7 +115722,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight through floors, build a deck from 146 cards, and take on 6 bosses in Le Shampoo War II, a roguelike deck builder. Beat the final portals gauntlet and the terror at the end to discover what controls the universe.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077960/8a26c45f41ea8f9b4694129a40569387e7102959/header.jpg?t=1796859784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077960/8a26c45f41ea8f9b4694129a40569387e7102959/header.jpg?t=1797434270"
   },
   {
     "appId": 3020100,
@@ -134856,6 +134811,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Control a living warrior on wheels in a procedural off-road RPG: fight, choose, uncover the hidden, and survive in the beautiful yet brutal Dead World.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131260/d563f70e21b90abf4e3460ef4e4eec0e0603fa59/header.jpg?t=1794812268",
+    "coop": false
+  },
+  {
+    "appId": 2637190,
+    "name": "District XiLin - 西林区",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is a first-person open-world game similar to a walking simulator.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2637190/header.jpg?t=1758163288",
+    "coop": false
+  },
+  {
+    "appId": 2569320,
+    "name": "Tiny Candy Guardian 御菓子島の魔法使い",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A cute and exciting VR shooting game. Become a wizard guarding Candy Island, use candy magic to feed various mouthy fantasy creatures and repel them all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569320/header.jpg?t=1729214828",
+    "coop": false
+  },
+  {
+    "appId": 2595880,
+    "name": "Stagelands – eternal defense",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Defend your lands from crowds of enemies! Create a unique multi-floor defense of your kingdom! Arrange your troops wisely, use ancient magic, repel the onslaught of the enemy!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595880/header.jpg?t=1699478622",
+    "coop": false
+  },
+  {
+    "appId": 2638680,
+    "name": "FairiTeller",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A story-based retro RPG: built upon impactful decisions, intense battles and challenging puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638680/header.jpg?t=1698415301",
+    "coop": false
+  },
+  {
+    "appId": 2569240,
+    "name": "王侯将相-充一返三（三倍返利版）",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《王侯将相》是一款三国题材的Q版卡牌收集养成游戏。游戏主角在神秘的三国世界闯荡，会遭遇一系列的神秘关卡和各种强大的敌人。本作包含激情炫酷的战斗，个性鲜明的三国名将，史诗感炸裂的三国城池攻防战，横扫千军的武将战技以及造型各异的绝世神兵和各种奇珍异兽等。随着在不断探索深入，主角终会终会拼杀出属于自己的道路，最终带领自己组建的部队登临顶峰。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569240/header.jpg?t=1698390674",
     "coop": false
   }
 ];
