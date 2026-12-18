@@ -20091,15 +20091,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272040/1f16bb8477e8f0e603f8618a83bb59781e701457/header.jpg?t=1792928292"
   },
   {
-    "appId": 5348180,
-    "name": "Twisted Childhood Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Remember the fairy tales you grew up with? Start corrupting them. This demo opens five tales, five different games, and Wishes to bend their rules. Criquet is already waiting for you...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348180/5411a1087274f9ab216198f0ffd3ea37f75ca494/header.jpg?t=1793393820"
-  },
-  {
     "appId": 5436330,
     "name": "LimeFlesh Demo",
     "kind": "demo",
@@ -43257,15 +43248,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344470/9aa635c7b4886bec3841b3ec754b56b3875ebec3/header.jpg?t=1792180811"
   },
   {
-    "appId": 5348790,
-    "name": "PHANTOM GAMBIT｜CORE HEIST ARENA Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "PHANTOM GAMBIT｜CORE HEIST ARENA is a simultaneous-planning online board game of prediction, traps, and STEAL. Spend limited Gold, chain hidden traps, hold the Core for 3 turns to score, and be first to 3 points. Time your STEAL to turn the match around.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348790/9280395c0e819d6dbd85be7c89ddbdc8df38ea2e/header.jpg?t=1791458803"
-  },
-  {
     "appId": 5242500,
     "name": "Debuilders Demo",
     "kind": "demo",
@@ -44110,15 +44092,6 @@ export const verifiedGames: Game[] = [
     "description": "Sent to investigate a medical facility gone dark, a private military contractor discovers a nightmare of death and mutation. Explore, survive, and uncover the truth behind a cancer cure that created something far worse.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244300/417b755824aa695d1e3adad7fd1230b5f5c4cc8a/header.jpg?t=1791404716"
-  },
-  {
-    "appId": 5347750,
-    "name": "BALLRENA Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "BALLRENA Demo is a physics-driven build-crafting auto-battler roguelite. Choose a Core, buy, rotate, and merge oddly shaped parts, then fit them into a tight 5×5 grid. Send your custom ball into the arena and watch every collision, weapon trigger, and chain reaction put your decisions to the test.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347750/71b074acaf25bb75d19941a2b9e605de8e0151e7/header.jpg?t=1792431716"
   },
   {
     "appId": 5254010,
@@ -51623,8 +51596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Parsec you pilot a spaceship through a field of asteroids trying to destroy as many as possible before they destroy you. You have three different weapons that can be picked up around the world. Health can also be picked up from random spawns and sometimes dropped by asteroids.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234230/b3ba70a96e5e3d72f00b9705402a2f116bb16882/header.jpg?t=1742614057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234230/b3ba70a96e5e3d72f00b9705402a2f116bb16882/header.jpg?t=1742614057",
+    "coop": false
   },
   {
     "appId": 3428800,
@@ -92024,8 +91997,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Iso Racer is a top-down multiplayer racing game focusing on realistic driving physics combined with drifting. It contains a variety of tracks, cars and the ability to personalize vehicles. It's a great experience for casual and hardcore racing fans.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234020/header.jpg?t=1711471425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234020/header.jpg?t=1711471425",
+    "coop": true
   },
   {
     "appId": 2240690,
@@ -92168,8 +92141,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build a team of Elite Secret Agents, and send them on dangerous missions around the globe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233980/header.jpg?t=1786899649"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233980/header.jpg?t=1786899649",
+    "coop": true
   },
   {
     "appId": 1387900,
@@ -98603,8 +98576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A fractured family, a lonely little girl, a mystery beyond the walls of dreams... Something is happening, and it doesn't seem to be good. Explore Molly Eleonor's nightmares, find the truth and, more importantly, do not die. Enjoy this new and scary adventure, you won't sleep again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234400/header.jpg?t=1694950159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234400/header.jpg?t=1694950159",
+    "coop": false
   },
   {
     "appId": 2247450,
@@ -98648,8 +98621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A medium-length visual novel set in a fantasy world where magic exists. The encounter between a boy living in a rural farming village and a girl who is a dark wizard leads to the revelation of truths that were never meant to be revealed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234000/header.jpg?t=1682343060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234000/header.jpg?t=1682343060",
+    "coop": false
   },
   {
     "appId": 2224850,
@@ -98675,8 +98648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this Marioid styled game you can help little cat Bobo. Jump on enemies, run, scratch and spit furballs to fight your way back home. Bobo feels completely powerless and struggles to get in shape at first, but he constantly learns new mechanics and abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232950/header.jpg?t=1693974391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2232950/header.jpg?t=1693974391",
+    "coop": false
   },
   {
     "appId": 2151950,
@@ -98702,8 +98675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An immersive short story walking simulator. Find diary pages to uncover the narrative behind a man who discovers a new channel on his TV. A melancholy story about the grey etiquette of technology.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235620/header.jpg?t=1672951106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235620/header.jpg?t=1672951106",
+    "coop": false
   },
   {
     "appId": 2126590,
@@ -98981,8 +98954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a Free to play Third Person Shooter Game Set for Henna to challenge and Liberate Nexirus. It is designed to create a challenge between role playing weapons and Sci-fi weapons. Dive into Henna's world and set yourself on a deliverance quest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234250/header.jpg?t=1671983796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234250/header.jpg?t=1671983796",
+    "coop": false
   },
   {
     "appId": 2125250,
@@ -99188,8 +99161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Online Multiplayer Fun Stunt Racing Game To Play With Your Friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234310/header.jpg?t=1748527040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2234310/header.jpg?t=1748527040",
+    "coop": true
   },
   {
     "appId": 2159780,
@@ -99215,8 +99188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Remember Super Mario Bros? Okay so this is game is pretty like the same, but with a twist. Hope you'll find a way out of this place...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233040/header.jpg?t=1714725989"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233040/header.jpg?t=1714725989",
+    "coop": true
   },
   {
     "appId": 2169790,
@@ -127308,15 +127281,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5347970,
-    "name": "Proper Football Boss Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Remember when football was proper? Let us take you back 40 years — to when naming two subs was still a luxury and the only seven-figure salaries were in Italian lira. The demo allows you to play one full season. Your save game will be compatible with the full release. ",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347970/5905a083eac0feb76a1fb5a16b06f8d21872c25a/header.jpg?t=1796045623",
-    "coop": false
-  },
-  {
     "appId": 4056360,
     "name": "古惑仔：風雲再起",
     "kind": "free",
@@ -134857,5 +134821,41 @@ export const verifiedGames: Game[] = [
     "description": "Teddy is a 40-year-old conspiracy addict who decides to prove the Earth is flat after getting dumped. This demo includes the first level, a chaotic glimpse into the madness, dark humor, and bizarre challenges that await in the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4423720/3a0de1e899faca8671d3ee3c31deddf6b6105240/header.jpg?t=1788281247",
     "coop": false
+  },
+  {
+    "appId": 2670580,
+    "name": "ArenaWar",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "FPS Arena Competitive multiplayer",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670580/header.jpg?t=1763990033",
+    "coop": true
+  },
+  {
+    "appId": 2670920,
+    "name": "Nut City Blues",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A comedy-mystery visual novel about Captain Fox, Detective Raccoon and the danger of pineapple pizza.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670920/header.jpg?t=1749723657",
+    "coop": false
+  },
+  {
+    "appId": 2633300,
+    "name": "拯救公主:勇者之约",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "勇者斗恶龙世界观的短篇冒险故事",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633300/header.jpg?t=1720934509",
+    "coop": false
+  },
+  {
+    "appId": 2407900,
+    "name": "B-B0 The Delivery Bot",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 2D puzzle platformer where you play as a robot whose sole purpose is delivering packages on time! Your package is your only means of defense and attack, use it wisely to navigate levels and reach your goal, like a good little delivery bot :)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407900/header.jpg?t=1700770390",
+    "coop": true
   }
 ];
