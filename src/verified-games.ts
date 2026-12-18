@@ -20353,15 +20353,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453650/682cf911b82d8ac8031ea5257cc84c44933c3e90/header.jpg?t=1794782777"
   },
   {
-    "appId": 5382000,
-    "name": "Gridbound Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "GRIDBOUND is a co-op arcade action game on a shifting LED floor. Dodge red hazards, activate blue objectives, and reach green safe tiles. Coordinate with your teammates, react fast, and stay alive as the grid changes around you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382000/cfa129c0cd963d289e566bfc583dccb0bb3ec641/header.jpg?t=1792789024"
-  },
-  {
     "appId": 5410350,
     "name": "Down to Floor Zero Demo",
     "kind": "demo",
@@ -34402,15 +34393,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202170/e04242dba7d7236aaf81861e0d071b3f28d31d45/header.jpg?t=1792047677"
   },
   {
-    "appId": 5382630,
-    "name": "Yukinite Depths Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Dig. Mine. Upgrade. Repeat. Launch expeditions in this relaxing pixel-art strategy and incremental game, gather rare resources, earn prestige ...and fight the bosses lurking in the depths.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382630/77b888598ae2f2584df8d561285f23aae64284b8/header.jpg?t=1792045226"
-  },
-  {
     "appId": 5316780,
     "name": "Veriventure Demo",
     "kind": "demo",
@@ -44379,8 +44361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Pyrite Tycoon, watch Pyrite the Goldfish go to work for you, mining minerals and selling them. Want to earn faster? Add more Pyrites and her friends to crank up the chaos. Still not rich enough? Catch creatures and take their valuable treasure for yourself. You monster!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327050/header.jpg?t=1757955103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327050/header.jpg?t=1757955103",
+    "coop": false
   },
   {
     "appId": 3766170,
@@ -77436,8 +77418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "ChessSoul is a horizontal board flying shooting game that incorporates a card and cultivation system based on STG. The protagonist you play unexpectedly obtains electronic equipment and uses it to shuttle through spacecraft for interstellar battles",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327030/header.jpg?t=1725267309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327030/header.jpg?t=1725267309",
+    "coop": false
   },
   {
     "appId": 2754830,
@@ -79461,8 +79443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Santa's going high-tech with the Present Launcher 1225! Join the jolly ride, rescue reindeer, and blast presents down chimneys in this holly, jolly, fast paced shoot 'em up. Make every shot count and save Christmas in a dash!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327340/header.jpg?t=1705023432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327340/header.jpg?t=1705023432",
+    "coop": false
   },
   {
     "appId": 2707860,
@@ -82467,8 +82449,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot aliens in the coolest way possible using classic weapons and your grappling hook!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327260/header.jpg?t=1700199250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327260/header.jpg?t=1700199250",
+    "coop": true
   },
   {
     "appId": 2503740,
@@ -86022,8 +86004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this casual sci-fi side scrolling space shooter, you are the last human and decide to make a final trip to the Andromeda galaxy before saying your final goodbye to the universe. Conquer enemies, experience the story, and find out what awaits you in Andromeda.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327330/header.jpg?t=1699406023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327330/header.jpg?t=1699406023",
+    "coop": false
   },
   {
     "appId": 2553290,
@@ -91854,8 +91836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Xenon-Runner is a fast paced speedrunning parkour FPS where you compete against yourself, your friends, and the world. Utilize grappling, power sliding, recoil knockback, and wallrunning to complete the levels as fast as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327130/header.jpg?t=1682630184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327130/header.jpg?t=1682630184",
+    "coop": false
   },
   {
     "appId": 2344820,
@@ -94203,8 +94185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ball Drop is a puzzle platformer game. The ball rolls down using gravity and you must use the mouse to move platforms to guide the ball to the goal line. The objects in the game rotate following the mouse and you can use them to solve puzzles and navigate around hazards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2326450/header.jpg?t=1680572915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2326450/header.jpg?t=1680572915",
+    "coop": false
   },
   {
     "appId": 2323260,
@@ -134857,6 +134839,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "《梅洛可奇遇》是一款2D剧情向探索游戏，在本作中，您将扮演十二岁的小女孩梅洛可，探索这个属于灵的世界，并发掘出真相。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2488190/header.jpg?t=1691405821",
+    "coop": false
+  },
+  {
+    "appId": 5060500,
+    "name": "Mine Collector Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Mine Collector is a casual collection game inspired by Gold Miner.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060500/884a0ea46e8457c15ec7ec1737b3f173601e2868/header.jpg?t=1787347049",
+    "coop": false
+  },
+  {
+    "appId": 4964910,
+    "name": "Incremental RTS Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Grow your army from single scouts to floods of tanks, artillery, and engineered mega units. Build factories, choose upgrades and watch hundreds of units collide in wild auto-battles. Hold the line against relentless enemy surges and scale fast enough to survive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964910/7c229dcffed8dae6f42ebf72f326ae66665bfa58/header.jpg?t=1787346396",
     "coop": false
   }
 ];
