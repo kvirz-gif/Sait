@@ -30117,15 +30117,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258250/f7f2b52817048c307c0d0e701c200622d9ec8234/header.jpg?t=1796390641"
   },
   {
-    "appId": 5359520,
-    "name": "Recycle Rivals Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A multiplayer junkyard game for 1 to 4 players, as a team or as rivals. Smash junk with a sledgehammer, sort it, bale it and sell it in town. Invent machines and vehicles, build a line that runs itself, and turn a pile of scrap into a machine empire",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359520/a1b8ae9e93620450d9eb992cb464ca928f2223c3/header.jpg?t=1796393255"
-  },
-  {
     "appId": 5221630,
     "name": "Wild Wheels Demo",
     "kind": "demo",
@@ -91655,8 +91646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scavenge for weapons, ambush your friends, die trying. A Special Place In Hell is an 8-man fast-paced top-down battle royale-lite inspired by 4-bit games of the Atari 2600 era.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266370/header.jpg?t=1687014112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266370/header.jpg?t=1687014112",
+    "coop": true
   },
   {
     "appId": 2249510,
@@ -94427,8 +94418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "experience boring life in simulator game and this will just is it finland corruption simulator and then you can just play it nothing intresting so do what ever you want in game what you will can so basically nothing",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266190/header.jpg?t=1784123065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266190/header.jpg?t=1784123065",
+    "coop": true
   },
   {
     "appId": 1913870,
@@ -95354,8 +95345,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Zombie World is a free placement strategy game. You will lead your hero team to search for materials, explore secret places, fight against foreign enemies and build your own hero base in the dangerous end times.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2264970/header.jpg?t=1688352344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2264970/header.jpg?t=1688352344",
+    "coop": true
   },
   {
     "appId": 1071620,
@@ -95660,8 +95651,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Senpai Puzzle: Waifu Summer - The free swapping puzzle game with stunning 4K Waifus, 10 free Waifus, beautiful Waifu gallery, chill lofi music, and customizable settings. Experience the sizzling allure of Waifu Summer today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266850/header.jpg?t=1782891311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266850/header.jpg?t=1782891311",
+    "coop": false
   },
   {
     "appId": 1748170,
@@ -95687,8 +95678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You're an average-joe in a 1950's like aesthetic, working at a diner while taking out the trash. Each night has different events as you play through, so keep your eyes open for anything... off...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2264400/header.jpg?t=1747831932"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2264400/header.jpg?t=1747831932",
+    "coop": false
   },
   {
     "appId": 2289970,
@@ -95849,8 +95840,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rhythm Taichi XR is a physical dancing mixed reality rhythm game that turns your smartphone into a motion camera. It is compatible with most custom songs on beatsaver, and requires no specialized hardware. It is also available as a second screen for your phone or as a standalone VR game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266270/header.jpg?t=1677031049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2266270/header.jpg?t=1677031049",
+    "coop": false
   },
   {
     "appId": 2280200,
@@ -96371,8 +96362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From the Creators who brought you the Multi-Award Winning Swordy Quest, comes RPG Fitness VR! Imagine waking up with no name, food or supplies. Where are you? It doesn't matter now. Set in a Fantasy and Living World, your goal is clear: Save humanity. Can you unlock the secrets of RPG Fitness VR?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267800/header.jpg?t=1692079750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267800/header.jpg?t=1692079750",
+    "coop": false
   },
   {
     "appId": 2272090,
@@ -96470,8 +96461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The purpose of Dot is to ascend to the next world in the least number of actions possible. You can play as a dot, heart, cat, penguin or union. Enjoy this game as a free experience. Relax and calmly navigate these worlds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2263970/header.jpg?t=1674636196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2263970/header.jpg?t=1674636196",
+    "coop": false
   },
   {
     "appId": 1395330,
@@ -96596,8 +96587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Stewart the Fox on an epic adventure through four challenging levels filled with obstacles, enemies, and two boss battles. As you collect hidden items to help Stewart emerge victorious in this action-packed platformer game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267870/dd173fba60d638129888f2ce46ceae90733a983a/header.jpg?t=1784816590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267870/dd173fba60d638129888f2ce46ceae90733a983a/header.jpg?t=1784816590",
+    "coop": true
   },
   {
     "appId": 4952950,
@@ -118205,7 +118196,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Behind every great fortune, lies a great crime! Sell drugs, attack with your gang, gamble your CrimeCoins away and hope, that you get that rare item, finally. Free-to-play. Offline Progression. No Microtransactions except 2 optional DLCs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/84ab94e51a9a64e9657f820483e7894fdabefe3e/header.jpg?t=1796902856",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/84ab94e51a9a64e9657f820483e7894fdabefe3e/header.jpg?t=1797559941",
     "coop": false
   },
   {
@@ -118251,7 +118242,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Altaria Online to klasyczne MMORPG 2D z otwartym światem fantasy. Odkrywaj nowe lokacje, walcz z potworami i bossami, rozwijaj swoją postać, handluj z innymi graczami i wspólnie przeżywaj przygody online.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4463710/66d12df34ab543ac02e9006aaed9bd0c3d0b17a9/header.jpg?t=1796166064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4463710/66d12df34ab543ac02e9006aaed9bd0c3d0b17a9/header.jpg?t=1797549120"
   },
   {
     "appId": 5248190,
@@ -118296,7 +118287,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Design, simulate, ride and render your own realistic roller coasters in a 3D theme-park editor, on your own or online with up to 8 friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1796484756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1797549901"
   },
   {
     "appId": 4825990,
@@ -134857,5 +134848,14 @@ export const verifiedGames: Game[] = [
     "description": "The Prologue to an Erotic RPG Game with a story about magical girls, elves, and a bisexual sorceress.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2229490/header.jpg?t=1705529155",
     "coop": false
+  },
+  {
+    "appId": 5121700,
+    "name": "Build & Bail Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121700/e56cfa6a6203d0c30916e8c828695f2d0b3577c5/header.jpg?t=1787940446",
+    "coop": true
   }
 ];
