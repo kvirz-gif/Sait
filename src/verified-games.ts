@@ -9417,15 +9417,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5342980,
-    "name": "Psst! Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342980/8ed866cbbff48087f7f980102704c8f5d0380a92/header.jpg?t=1796289646",
-    "coop": true
-  },
-  {
     "appId": 5543480,
     "name": "DEEP FORTRESS Demo",
     "kind": "demo",
@@ -25509,15 +25500,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801820/5bffe45d5e1f5186b8373cbcff92c4a465c9fe33/header.jpg?t=1792427974"
   },
   {
-    "appId": 5343560,
-    "name": "Bunker Hill Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343560/79331d82b98e7d0fd21fc1de478de01d69dde92f/header.jpg?t=1792432363"
-  },
-  {
     "appId": 5301350,
     "name": "Press Me Up Demo",
     "kind": "demo",
@@ -35533,15 +35515,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149710/469bee2686865073cb76f126225e2d71e311d126/header.jpg?t=1792192474"
-  },
-  {
-    "appId": 5342620,
-    "name": "Cure The Dead Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Run a Pharmacy for the infected, brew and mix cures and protect your inventory. Scavenge for resources, stock up the shelves and improve your store. You might have a cure but that doesn't mean you're safe from looters and hungry zombies. Grow your team to protect your store.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342620/092bcf5c1f8ba274723bf59f1dd26ba5f728fbf7/header.jpg?t=1795693823"
   },
   {
     "appId": 5381410,
@@ -48169,15 +48142,6 @@ export const verifiedGames: Game[] = [
     "description": "An arcade incremental where you break glucose, trigger explosive chain reactions, and turn ATP into powerful upgrades. Experiment with different builds, discover powerful combinations, and push a retro-futuristic cell simulation to its limits.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341140/0f2446fcb6f956cb3efe918eb605b7a6dbf31e61/header.jpg?t=1792130714"
-  },
-  {
-    "appId": 5343200,
-    "name": "Guns & Gambits Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Guns &amp; Gambits Demo is a high-octane chess horde-survival roguelite. Command sentient chess companions, wield devastating firearms, unlock game-breaking gambits, and blast through relentless waves of rogue chess pieces to checkmate the dark monarch in bullet-heaven action.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343200/7dc6dc263a6c8f27d0b5a6e3a44c9a8f1da41461/header.jpg?t=1792943763"
   },
   {
     "appId": 5342500,
@@ -91124,8 +91088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become the king of Edemn, take part in the battles of the skeletons that have risen thanks to ancient magic. Dynamic Online 3D Shooter that will drag you out for a long time!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219660/header.jpg?t=1687378097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219660/header.jpg?t=1687378097",
+    "coop": true
   },
   {
     "appId": 2410690,
@@ -91421,8 +91385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A patient person, who uses his hands to adjust the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219180/header.jpg?t=1757673570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219180/header.jpg?t=1757673570",
+    "coop": true
   },
   {
     "appId": 2283950,
@@ -91601,8 +91565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dominator Idle is the ultimate idle game for world domination. Train troops and purchase magical upgrades in order to takeover the entirety of earth. With a powerful prestige system you can grow your power to unfathomable standards allowing you to conquer stronger versions of Earth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219690/header.jpg?t=1700090777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219690/header.jpg?t=1700090777",
+    "coop": false
   },
   {
     "appId": 2419330,
@@ -95219,8 +95183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ZaBaTa! is an online multiplayer game where you must find human players hidden among AI NPCs. Blend in, complete missions, and most importantly - don't get caught! Play ZaBaTa! with friends for even more fun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216090/header.jpg?t=1684930266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216090/header.jpg?t=1684930266",
+    "coop": true
   },
   {
     "appId": 1808210,
@@ -96488,8 +96452,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The war rages on, choose to side with the Mercenaries, the Undead, the Angels, and more! Play through the single-player campaign, unifying the factions. Fight against other players and AI in the battleground's mode! Or strive for a conquest that takes you through the ages in war mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216750/header.jpg?t=1676058768"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216750/header.jpg?t=1676058768",
+    "coop": true
   },
   {
     "appId": 1943060,
@@ -96893,8 +96857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Spaceflight: Prologue is an Automation and Base Building game with some survival game mechanics.During this prologue, You will lead a small colony of human remnants. Help them to survive, expand and gather enough resources to leave Earth for their new home planet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219580/header.jpg?t=1727013077"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219580/header.jpg?t=1727013077",
+    "coop": false
   },
   {
     "appId": 2267870,
@@ -99494,8 +99458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ricky’s Rockin’ Arcade allows in person hangouts to gain a digital dimension giving you a virtual arcade to hang out in, and turn an ordinary game night into something unforgettable!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219830/header.jpg?t=1715687675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2219830/header.jpg?t=1715687675",
+    "coop": true
   },
   {
     "appId": 2085910,
@@ -99638,8 +99602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join a long lineage of Hunters as you run and gun through the Wild West in this action rogue-like. Take on Bounties, Unlock powerful weapons, and come face-to-face with a gallery of terrifying monsters. Developed by Voyager Softworks, as a part of our final year at University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214250/header.jpg?t=1719577939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214250/header.jpg?t=1719577939",
+    "coop": false
   },
   {
     "appId": 776270,
@@ -99719,8 +99683,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A first-person horror mystery adventure game. Find a way to avoid your captors and escape a nightmarish dungeon in an original world, and first video game, created by Anatolio, an independent developer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218950/header.jpg?t=1717073272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2218950/header.jpg?t=1717073272",
+    "coop": false
   },
   {
     "appId": 2209990,
@@ -128838,15 +128802,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5342660,
-    "name": "Mazehold Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342660/92fa15b66d7f9a7bf79b6fa2490c4bc1872df029/header.jpg?t=1791879132",
-    "coop": false
-  },
-  {
     "appId": 5137300,
     "name": "BUZZ or DIE Demo",
     "kind": "demo",
@@ -134856,6 +134811,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A short metroidvania platformer game about a small island of pigs drawn into the worldly events of a new world ruled by a Corporation of a Dragon.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707190/3efa4002da8e82451b79f7b95069b5207d0db8e4/header.jpg?t=1796303673",
+    "coop": false
+  },
+  {
+    "appId": 4807020,
+    "name": "Boom Boom No Guess Minesweeper DEMO",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Classic MineSweeper meets intense dungeon combat! Explore mysterious magic towers, encounter bizarre monsters, and collect powerful items. Featuring unique mine-sweeping battle mechanics, every step of deduction is crucial!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807020/510bf062a890a5bd52186742b64b18976dc00f7c/header.jpg?t=1788405068",
+    "coop": false
+  },
+  {
+    "appId": 5076150,
+    "name": "世外桃源 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "这是一款夜店模拟经营游戏，但是无需对店铺进行管理，而是着重于满足顾客的需求。每个顾客有需求和偏好，只有满足需求的员工才可以接待这名顾客，如果满足了偏好则可以获得额外的打赏。 商业竞争：和其它夜店进行PK，获胜可获得新员工和服装。 丰富的服装：每个员工都有漂亮的服装，可随时更换，同时顾客偏好也有服装，穿着相应的服装可以获得打赏。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076150/0f61aaaadb8362bb860e4f0e1c5bf72c3270282d/header.jpg?t=1788404449",
+    "coop": false
+  },
+  {
+    "appId": 5096880,
+    "name": "RLG:Origins Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096880/984c7ff21108d18cde65364647b94faada5e1c37/header.jpg?t=1792192442",
+    "coop": false
+  },
+  {
+    "appId": 4973670,
+    "name": "Bato Battle Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Bato Battle is a chaotic submarine party combat game for 2-8 players. Pilot a whale, ram a shark, dive like a dolphin, and torpedo your friends across a pile of ridiculous gamemodes and maps!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973670/2ce8943f295d19ceaddf483c8300fb8996d94632/header.jpg?t=1792309555",
+    "coop": true
+  },
+  {
+    "appId": 5161470,
+    "name": "Digital Druid Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161470/5382bafd46ac03d422bf3782fe47da8f0c43b62c/header.jpg?t=1788399944",
     "coop": false
   }
 ];
