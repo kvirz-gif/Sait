@@ -35517,15 +35517,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088640/389850c421ba284765e5f3213248bef0e5cb1be6/header.jpg?t=1791895976"
   },
   {
-    "appId": 5360910,
-    "name": "Pawtings! Hidden Dogs Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Find hidden dogs in real museum paintings. Explore dozens of artworks, spot the hand-drawn dogs hiding in the details, and watch the color come back into each canvas. Play solo or hunt with up to three friends in a split screen or online. Enjoy a relaxing hidden-object game set to classical music.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360910/13ff288237477bbd82135681fe939742ea26932d/header.jpg?t=1793873490"
-  },
-  {
     "appId": 5346860,
     "name": "SHEEP HAPPENS Demo",
     "kind": "demo",
@@ -39187,15 +39178,6 @@ export const verifiedGames: Game[] = [
     "description": "Icebreaker is a co-op action roguelike for 1-3 players. Keep a watchful eye on the actions of your PROWLER units, as they deploy to complete endless missions in ever-changing and very hostile facilities.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376310/b81aaa7bdcd4a69231a9dd89d6889d28cca89df7/header.jpg?t=1792586924"
-  },
-  {
-    "appId": 5359650,
-    "name": "Slitherlink: Line Logic Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A relaxing logic puzzle about connecting dots into one loop using available numbers as clues. Every puzzle has exactly one answer you can reach with logic alone, no guessing. Play the daily puzzle or choose from thousands more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359650/d8850676b08b9363d4e70c3b3984301425472dc2/header.jpg?t=1791603016"
   },
   {
     "appId": 5302970,
@@ -62477,8 +62459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Dive into the bizarre land of Artovya in a thrilling CCG! Master five distinct factions—Fantasy, Alien, Futuristic, Horror, and Interdimensional. Forge your strategy with unique mechanics and thrilling battles across fantastical realms. Unleash your creativity, build your deck, and dominate!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270400/header.jpg?t=1728881296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270400/header.jpg?t=1728881296",
+    "coop": true
   },
   {
     "appId": 2587400,
@@ -63863,8 +63845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prepare for intense action, heart-pounding combat, and a fight for survival where every corner of the dungeon could be your last. Will you have what it takes to reclaim your lawn from the clutches of these parasitic fiends? The challenge is set, and the lawn is yours to protect!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270570/header.jpg?t=1726357529"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270570/header.jpg?t=1726357529",
+    "coop": false
   },
   {
     "appId": 3047680,
@@ -71792,8 +71774,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first person shooter where players see who can survive to be the last one alive as the flood below them rises.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269650/header.jpg?t=1753306982"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269650/header.jpg?t=1753306982",
+    "coop": true
   },
   {
     "appId": 2987480,
@@ -75419,8 +75401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as a godly figure, guiding a line of adorable creatures called Wobbles across a landscape that you manipulate using various gadgets. As you do this, you progress the Wobbles civilization through the eras and advancing their technology, ultimately unlocking new gadgets for you to use.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270370/header.jpg?t=1712330652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270370/header.jpg?t=1712330652",
+    "coop": false
   },
   {
     "appId": 2861560,
@@ -91061,8 +91043,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a mission to unveil the truth behind a missing daughter case. Utilize the search engine to gather clues and uncover the dark secrets of TempleTech. Experience a suspenseful journey through the eyes of Hazel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269450/header.jpg?t=1685739285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269450/header.jpg?t=1685739285",
+    "coop": false
   },
   {
     "appId": 2389770,
@@ -92240,8 +92222,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Farmburgh is a point-and-click idle farming sim game that offers a fresh take on the classic genre. Grow crops, raise animals, craft goods, and decorate your farm. Suitable for hardcore optimizers and casual fans alike. Become the ultimate virtual farmer in Farmburgh!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270410/header.jpg?t=1702098350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270410/header.jpg?t=1702098350",
+    "coop": false
   },
   {
     "appId": 2387100,
@@ -94373,8 +94355,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MITE is a horror game, with some difficulty, in which you play a hiker who has lost his family in a cursed forest... find your family and escape, while strange creatures from Japanese folklore chase you, orient yourself .",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267930/header.jpg?t=1728531093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267930/header.jpg?t=1728531093",
+    "coop": false
   },
   {
     "appId": 2380240,
@@ -94805,8 +94787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crush the cult of Astaroth and vanquish her hellspawn, make them squeal and hide where they came from. Enjoy a Fresh Look &amp; Old Fun in this arcade horror FPS game inspired by the legends of the 90s.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270130/header.jpg?t=1726695775"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270130/header.jpg?t=1726695775",
+    "coop": false
   },
   {
     "appId": 2343120,
@@ -96488,8 +96470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Metal March, is the ultimate fusion of CHESS-inspired turn-based strategy and card game mechanics (CCG)! Create a force that fits your strategy &amp; style and generate powerful synergies by using cards and relics to complete your expedition! Gather your troops and get ready to March your Metals!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269580/header.jpg?t=1727115737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269580/header.jpg?t=1727115737",
+    "coop": false
   },
   {
     "appId": 2272710,
@@ -118637,7 +118619,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lynium is a rhythm game built for the way YOU play, with deeply configurable gameplay and a powerful skin editor. Combine melody and rhythm in Standard mode, create beatmaps, or climb the rankings. Find your next favorite beatmap with in-game previews and suggestions.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1792573855",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1797400590",
     "coop": true
   },
   {
@@ -119015,7 +118997,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short story-driven game about two inquisitors, Arun and Quila, investigating a murder. During the game you'll control both, each having their own set of skills you'll need to solve the mystery.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402400/875ccc7c427bb17773d4f381435f3a5171ebd8ca/header.jpg?t=1796292032",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1402400/875ccc7c427bb17773d4f381435f3a5171ebd8ca/header.jpg?t=1797198272",
     "coop": false
   },
   {
@@ -134857,5 +134839,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121700/e56cfa6a6203d0c30916e8c828695f2d0b3577c5/header.jpg?t=1787940446",
     "coop": true
+  },
+  {
+    "appId": 2586330,
+    "name": "Degradation: Kyomu's Fury - 劣化：キョムの怒り",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fight viruses, survive insane waves of rays and bullets, and find out more about the inhabitants of the Network in this mix of exploration and 3D bullet-hell/FPS game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2586330/header.jpg?t=1697196491",
+    "coop": false
+  },
+  {
+    "appId": 2583760,
+    "name": "Louma",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Louma is a Roguelike Dungeon Crawler. Fight through the procedural generated floors and save the World of Louma.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583760/header.jpg?t=1724866123",
+    "coop": false
   }
 ];
