@@ -1711,8 +1711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Trackmania – the unique racing game that combines precision and creativity. Play for free across five stunning environments, race on the best player-made tracks every week, and climb your regional rankings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225070/7f7b095f71d8e3b54612927c0bb4b9f0713eac21/header.jpg?t=1790944433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225070/7f7b095f71d8e3b54612927c0bb4b9f0713eac21/header.jpg?t=1797441879",
+    "coop": true
   },
   {
     "appId": 2471100,
@@ -3821,8 +3821,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join BAPBAP, the Roguelike Party game where no two matches are ever the same. Round up your homies, pick a character, and build a giga-unfair build that'll make them hate you - then do it all over again!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226280/02658c8c0de61231dbdd4044ee58cb8cbc947607/header.jpg?t=1775195204"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226280/02658c8c0de61231dbdd4044ee58cb8cbc947607/header.jpg?t=1775195204",
+    "coop": true
   },
   {
     "appId": 1520470,
@@ -34588,15 +34588,6 @@ export const verifiedGames: Game[] = [
     "description": "Embrace the strength of the full moon and hunt down the explorers as the Wereworlf in the first haunt, Midnight Terror.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898640/346ef118a754f0e3c72d2951e0cb76343fb27927/header.jpg?t=1792148089"
-  },
-  {
-    "appId": 5344820,
-    "name": "Islandry Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn a wild island into a thriving, self-running production network. Gather resources, build farms and machines, automate with drones and conveyor belts, process goods, manage interconnected production, earn profits from trading, and ship your products across the sea in this cozy automation game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344820/678843cf72392d8cf59eb198b83f04cf264c58a2/header.jpg?t=1792059298"
   },
   {
     "appId": 4950960,
@@ -87263,8 +87254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Challenge your logic and strategy in new ways in this deductive tile-placement puzzle game. Master a rich system of logical rules where you must arrange blocks within a grid to make everything add up perfectly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226610/header.jpg?t=1712663606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226610/header.jpg?t=1712663606",
+    "coop": false
   },
   {
     "appId": 2098550,
@@ -92510,8 +92501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A friendly but competitive couch party game for all ages! Play as tropical birds competing to splash pedestrians with your team’s juice in this match-based party game. Bounce around a tropical metropolis, gather fruit and recyclables, craft juicy drinks, and splash the people of Grape Juice City!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225210/header.jpg?t=1683147904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225210/header.jpg?t=1683147904",
+    "coop": true
   },
   {
     "appId": 2270410,
@@ -95066,8 +95057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "TEMANAVA is an Adventure/Exploration game where you play as a co-pilot who survived a crash. You will have to learn an unknown language in order to communicate with strange islanders and use your mysterious powers to find your commander!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226000/header.jpg?t=1700733444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226000/header.jpg?t=1700733444",
+    "coop": false
   },
   {
     "appId": 2353410,
@@ -95201,8 +95192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Redumption is an action adventure game where you explore a town consumed by the waste. Fight bosses and retrieve precious items to save your friends from the witch's curse. Can you clean up the town and achieve redumption?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226550/header.jpg?t=1679945933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226550/header.jpg?t=1679945933",
+    "coop": false
   },
   {
     "appId": 2341420,
@@ -98819,8 +98810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Out of Three is a local multiplayer Boss Rush game that can be played with 3 players. The goal: defeat the Boss Gorgone by cooperating with your team members. You and your 2 faithful comrades find yourselves in an unknown dungeon, face to face with a giant medusa. Your fate seems inevitable!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226030/header.jpg?t=1700733972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226030/header.jpg?t=1700733972",
+    "coop": true
   },
   {
     "appId": 2181620,
@@ -99485,8 +99476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump Dash Soar is a frenetic, fast, and fun movement-based FPS. Build incredible speed with a powerful dash mechanic combined with rocket jumping, strafe running, slope jumps, and bounce pads!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225080/header.jpg?t=1725376699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225080/header.jpg?t=1725376699",
+    "coop": false
   },
   {
     "appId": 2200380,
@@ -99575,8 +99566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action-packed turn-based RPG. Every decision you make shapes the world around you. 24 Playable classes! A unique crafting system. Test your might in the monster arena! A rich and driven story that will keep you on the edge of your seat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226080/header.jpg?t=1708125000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226080/header.jpg?t=1708125000",
+    "coop": false
   },
   {
     "appId": 2226780,
@@ -99584,8 +99575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The long war between Ulstania and Kostakovia was interrupted when a cyberweapon went catastrophically out of control. Follow the stories of the survivors as they fight and navigate through the fallout. [NOTE: please read game description below]",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226780/header.jpg?t=1758137403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226780/header.jpg?t=1758137403",
+    "coop": false
   },
   {
     "appId": 2185930,
@@ -127335,15 +127326,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5344700,
-    "name": "Click to Medieval Roguelite Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A fast strategic clicker medieval roguelite game. Click to grow and expand your medieval hamlet to a village or kingdom, then sell it for gold! Start another medieval hamlet with upgrades! Click to wear the crown today",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344700/1d3173ab92c8a91f47b23c21a05cc7fa8bc1e054/header.jpg?t=1792407100",
-    "coop": false
-  },
-  {
     "appId": 5004460,
     "name": "Dreadlight Demo",
     "kind": "demo",
@@ -134856,6 +134838,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A dark fantasy dungeon crawler where the player controls a reptilian brawler and travels within the ruins of a once mighty heroic fortress.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686810/header.jpg?t=1710033851",
+    "coop": false
+  },
+  {
+    "appId": 5186930,
+    "name": "Soul Link - End and Rebirth Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186930/a1a2b7ca288574d23a1ab4c0c3ec225e6f35ce42/header.jpg?t=1788357920",
+    "coop": false
+  },
+  {
+    "appId": 5185390,
+    "name": "Clawstral Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185390/ff069bf04cc071a441702ffe23d50d36b24bf348/header.jpg?t=1792137831",
     "coop": false
   }
 ];
