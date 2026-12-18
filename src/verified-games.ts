@@ -24709,15 +24709,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241340/d56b76e3489b0779744ee464eba56da40d58733f/header.jpg?t=1792455727"
   },
   {
-    "appId": 5378360,
-    "name": "Futbolero: Football Career Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Futbolero for free: 1 vs 1 Express Ranked against real people, a whole career in 3 minutes in Quick Mode, the Express career up to age 25 and the Legend mode beta, starting at age 8 in your neighbourhood. Your progress carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378360/099506acc0b29f72e9cccf0b329558467df2cd02/header.jpg?t=1793894088"
-  },
-  {
     "appId": 5409510,
     "name": "Crown Cribbage Demo",
     "kind": "demo",
@@ -43330,15 +43321,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761680/03d37a466e779e055fa37e7b4d325856e9fee5b7/header.jpg?t=1791466311"
   },
   {
-    "appId": 5378040,
-    "name": "Tavern: Tidy Up Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Warm, handcrafted-looking environments with a medieval atmosphere Barrels, bread, goblets, meat, pots, and many other diverse items Relaxing room-to-room gameplay An inn that expands and unlocks new areas as you clean Character upgrades Pressure-free and stress-free gaming experience",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378040/f892f2d3624bb9fc57fa22d76de74214b900d02f/header.jpg?t=1796655535"
-  },
-  {
     "appId": 4762400,
     "name": "Myth-OS Demo",
     "kind": "demo",
@@ -45927,8 +45909,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Introductory demonstration version. An interactive movie that combines a psychiatrist simulator, a detective story and unique fight sequences. Take on the role of a psychiatrist, encounter various psychiatric diagnoses, and investigate disappearances of various people.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318610/header.jpg?t=1749084754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318610/header.jpg?t=1749084754",
+    "coop": false
   },
   {
     "appId": 3500010,
@@ -53595,8 +53577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In The Bean Trials, join your friends in competing to see who is the best! Play in over 20 different minigames all while trying to top the Leaderboards! Talk in text or voice chat with other beans while you complete challenges, win to earn coins, and unlock over 100 unique items for your bean!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319490/header.jpg?t=1740243613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319490/header.jpg?t=1740243613",
+    "coop": true
   },
   {
     "appId": 3438730,
@@ -67806,8 +67788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a role-playing turn-based game. In the game, you will play a captain and lead your team to explore the ocean and find the treasure! You need to sail in the ocean, explore different islands, sometimes encounter sea monsters. You will find new partners, expand your team and adventure with them",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317540/header.jpg?t=1721029211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317540/header.jpg?t=1721029211",
+    "coop": false
   },
   {
     "appId": 3060300,
@@ -77643,8 +77625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pixel-art monster MMO with real players all around you. Catch wild Evo, shape each one through its skill tree and win real-time duels, 1v1 or 2v2. Solve co-op puzzles with friends, fish, surf, join a clan, climb the weekly league and enter tournaments. Free to play, no ads.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319160/header.jpg?t=1795695883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319160/header.jpg?t=1795695883",
+    "coop": true
   },
   {
     "appId": 2793820,
@@ -78138,8 +78120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tales of the Magic Ball is a puzzle platformer where you'll experience an adventure in a fantasy world. Explore, puzzle, experience a story, fight and overcome obstacles. Solve the tasks given to you in an interesting and fun way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318100/header.jpg?t=1708373784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318100/header.jpg?t=1708373784",
+    "coop": false
   },
   {
     "appId": 2645580,
@@ -78417,8 +78399,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Vemari Worlds is your place for fostering fulfilling interactions and meeting people in your online community.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319330/088f91b6f4cc9febe1af421ce2ebdeb5c1f4dc9f/header.jpg?t=1741833252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319330/088f91b6f4cc9febe1af421ce2ebdeb5c1f4dc9f/header.jpg?t=1741833252",
+    "coop": true
   },
   {
     "appId": 2083800,
@@ -91827,8 +91809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In the School Booster, you will play the role of being a parent raising your girl to an adult (18). her grow-up journey will come from heaven, baby, kid, teenager, these four sages. And each stage has slightly different playing mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318590/header.jpg?t=1683162259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318590/header.jpg?t=1683162259",
+    "coop": false
   },
   {
     "appId": 2291950,
@@ -93996,8 +93978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "3 Days War is a unique multiplayer strategy war game. Integrating the mechanics of RTS+4X, it allows dozens of players to engage in a three-day real-time strategy competitionon. Commanders, use your skills, strategies, games and even deception to become the ultimate winner!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317560/header.jpg?t=1724642878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317560/header.jpg?t=1724642878",
+    "coop": true
   },
   {
     "appId": 1941780,
@@ -94752,8 +94734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cozy farming and life MMO. Grow crops, raise animals, tame creatures, fish, ride over 30 mounts, fight bosses with friends and join festivals through four seasons, all in one shared world. Free to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319240/13bcc7ecdcfb1b0f2f99a3801a36e8d08a72a2dd/header.jpg?t=1795801364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319240/13bcc7ecdcfb1b0f2f99a3801a36e8d08a72a2dd/header.jpg?t=1795801364",
+    "coop": true
   },
   {
     "appId": 2276550,
@@ -94878,8 +94860,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join legendary warrior Yondu in this interactive fmv adventure as he battles for survival in hostile territory. With his cunning, strength, and unwavering spirit, Yondu rises above adversity in this epic tale of survival and adventure. Get ready for an unforgettable journey with Yondu the Fearless!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318020/header.jpg?t=1678732906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2318020/header.jpg?t=1678732906",
+    "coop": false
   },
   {
     "appId": 2173600,
@@ -129006,7 +128988,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WORLD EATER is a bossfight game about an underpaid astronaut fighting a giant worm in space. Fight your way through varying planets and defeat the colossal worm!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609130/header.jpg?t=1748623286",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609130/header.jpg?t=1797414622",
     "coop": false
   },
   {
@@ -134857,6 +134839,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059060/dcea7e1a31b650ef94a9c13f607b9d60273878f4/header.jpg?t=1787580135",
+    "coop": false
+  },
+  {
+    "appId": 2532310,
+    "name": "Line Link",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Line Link is a logical puzzle game, perfect for relaxing or while your computer is loading another game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2532310/header.jpg?t=1752077687",
+    "coop": false
+  },
+  {
+    "appId": 2508870,
+    "name": "Last Broadcast",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An experimental narrative game set at a radio station at the end of the world. Host your last show as the sun turns red and the world burns down.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508870/header.jpg?t=1692474146",
     "coop": false
   }
 ];
