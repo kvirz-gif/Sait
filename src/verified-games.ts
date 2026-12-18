@@ -20731,15 +20731,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340140/e9cb92fb6b213ccdf27cb66a1409936ddbfd9fa3/header.jpg?t=1793723087"
   },
   {
-    "appId": 5379300,
-    "name": "Eternal Swordsmith Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Forge magic swords as an undying elven smith. Run your shop for one in-game year, choose who receives each blade, then advance time to witness their fate. Continue in the full game on the same PC with the same people, swords and funds. A free demo of Eternal Swordsmith.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379300/43de031151a719ada4469eaa6d5d031ba11afb66/header.jpg?t=1793456684"
-  },
-  {
     "appId": 5066350,
     "name": "Hotel Stardust Demo",
     "kind": "demo",
@@ -29873,15 +29864,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4420460/4ef993abd5585f0a171aaaa0e2ab9e0c0070182d/header.jpg?t=1792277022"
-  },
-  {
-    "appId": 5378700,
-    "name": "SuperStore Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run your own store in this three-day demo of SuperStore Simulator. Stock shelves, set prices, serve customers at the checkout, and track your earnings. Experience the daily challenges of managing a neighborhood market.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378700/357bfc026df2b4173008caf77e1ded1112120a01/header.jpg?t=1792272178"
   },
   {
     "appId": 5350780,
@@ -51030,8 +51012,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Annihilate grotesque eyeball monsters in this top-down, roguelike, bullet purgatory, twin-stick shooter. Survive a full day raging on the dance floor by blasting baddies using unique builds combos on each frantic run to nab a spot on the online leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320890/header.jpg?t=1742659215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320890/header.jpg?t=1742659215",
+    "coop": false
   },
   {
     "appId": 3416680,
@@ -59553,8 +59535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump into fast-paced team battle royale action, where unique armial toys clash for survival! Explore, strategize, and dominate the battlefield to become the ultimate champion! Join the fluffiest battle in the world now and become the last animal toy standing!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319940/header.jpg?t=1748321146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319940/header.jpg?t=1748321146",
+    "coop": true
   },
   {
     "appId": 3251130,
@@ -63832,15 +63814,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481710/e84947fdcc2d6af1c779d76b8788cb8e6d3079eb/header.jpg?t=1794701260"
   },
   {
-    "appId": 5379210,
-    "name": "City Services Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A co-op comedy for 1–6 players. You're the town's under-qualified public works crew: fix potholes, fallen trees and escaped livestock before the clock runs out, while every dent you put in the town comes out of your paycheck. Try not to run over the townsfolk.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379210/b1aa9c93162edf1be3c632d0e94265e0d8bde00e/header.jpg?t=1793913318"
-  },
-  {
     "appId": 5387790,
     "name": "Gnome Dome",
     "kind": "free",
@@ -67419,8 +67392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "1st chapter of &quot;Zefyr: A Thief's Melody&quot;. In a colorful archipelago, play as a young thief studying at the Guild. Investigate kidnappings, steer clear of roaming pirates or fight them. Sail the ocean on a cute turtle and climb on every island. Cure sick animals and reveal the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320250/header.jpg?t=1767175758"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320250/header.jpg?t=1767175758",
+    "coop": false
   },
   {
     "appId": 2149290,
@@ -87840,8 +87813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "SeaFeud is an underwater arcade racing game where players ride on a variety of fast fish. Swap fish mid-race to dynamically change your abilities, items, and stats. With eight different characters and three different courses to select from, players can have endless fun racing the seas.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322020/header.jpg?t=1709307260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322020/header.jpg?t=1709307260",
+    "coop": true
   },
   {
     "appId": 2433320,
@@ -89721,8 +89694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "「天羽Online」是一款 2D 奇幻 MMORPG 遊戲，免費開玩。 寵物養成：捕抓怪物為寵物，並培養牠們成長，助您徵戰沙場。 自由換裝：自由 DIY 角色外觀，隨心所欲設計髮型、頭飾、衣服、背飾和尾巴。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321290/56343f5bba62cc421f2b0ef4679dae17a37744c5/header.jpg?t=1777657324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321290/56343f5bba62cc421f2b0ef4679dae17a37744c5/header.jpg?t=1777657324",
+    "coop": true
   },
   {
     "appId": 2432470,
@@ -90828,8 +90801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "歷經20年的感動，給你最原汁原味的《三國群英傳M》",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321430/header.jpg?t=1784707314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321430/header.jpg?t=1784707314",
+    "coop": true
   },
   {
     "appId": 1380410,
@@ -91062,8 +91035,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "We embody the spirit of The Dagda, king of the Celtic gods, with the objective of liberating his territory from the corruption of the goddess Morrigan in a 2D roguelike platformer full of intensity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321770/header.jpg?t=1701394323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321770/header.jpg?t=1701394323",
+    "coop": false
   },
   {
     "appId": 1949370,
@@ -94077,8 +94050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An ironic adventure with cyberpunk aesthetics set in a world where humans have been replaced by dinosaurs. Become a top-notch repair shop mechanic: fix gadgets, have heart-to-heart talks, and offer drinks to your customers — everything to fulfill your ultimate dream.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321460/header.jpg?t=1729061270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321460/header.jpg?t=1729061270",
+    "coop": false
   },
   {
     "appId": 2285400,
@@ -94158,8 +94131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Want to learn the Korean alphabet on the Meta Quest? Hop into Kore VR where you get to learn the alphabet in an interactive orb and shoot away letters in an interactive arena to win ingredients for delicious Korean dishes. Get those letters right or you will get roasted in Korean!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319620/header.jpg?t=1723557945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319620/header.jpg?t=1723557945",
+    "coop": false
   },
   {
     "appId": 2189970,
@@ -95049,8 +95022,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Navigate a local princess through the pages of a hand-crafted fairy tale and help her solve the mystery of a golden ring in this narrative-driven point-and-click adventure game with multiple endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321970/header.jpg?t=1704739428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321970/header.jpg?t=1704739428",
+    "coop": false
   },
   {
     "appId": 2248250,
@@ -129987,7 +129960,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Sports",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376660/850ef718a04c935c56e60797d129f8d01441ad20/header.jpg?t=1796635131",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376660/850ef718a04c935c56e60797d129f8d01441ad20/header.jpg?t=1797254219",
     "coop": true
   },
   {
@@ -134857,6 +134830,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An experimental narrative game set at a radio station at the end of the world. Host your last show as the sun turns red and the world burns down.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508870/header.jpg?t=1692474146",
+    "coop": false
+  },
+  {
+    "appId": 5087340,
+    "name": "Hide Your Cash From Broke Roommates Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The free demo of Hide Your Cash From Broke Roommates Your roommate is broke. Hide your cash so they can't see where, then find your broke roommate's last cash. Most cash wins. A 1–4 player party game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087340/0c9ad1304078b4d7adc906299b215bde8d322689/header.jpg?t=1795345916",
+    "coop": true
+  },
+  {
+    "appId": 5102080,
+    "name": "Space Carrier Zero Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102080/3b7d66a1b053144efebd350d507aea1a65fc7d01/header.jpg?t=1787422404",
+    "coop": false
+  },
+  {
+    "appId": 5072290,
+    "name": "the Cellarer Demo - the foundation",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072290/22d9b12a216ba0acb732cdc90eba4a73744f59f7/header.jpg?t=1794300665",
     "coop": false
   }
 ];
