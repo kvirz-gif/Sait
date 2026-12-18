@@ -2367,8 +2367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grapples Galore is a fast-paced online multiplayer arena shooter with physics-based grappling hook movement, active ragdolls, and thrilling gunplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239140/header.jpg?t=1739020779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239140/header.jpg?t=1739020779",
+    "coop": true
   },
   {
     "appId": 1977530,
@@ -29244,15 +29244,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411290/b51975dbe3879d334a5b9c08c22395203e030cfb/header.jpg?t=1792381562"
   },
   {
-    "appId": 5349720,
-    "name": "Lots of Axos Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Breed, raise and care for axolotls in a cozy aquarium. Discover rare colors and gills through genetics, hatch eggs, feed your axolotls and decorate the swamp with over 170 items. This is the Lots of Axos demo!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349720/59dddf408e764c661c70d2e3dd88eecebf7d70d4/header.jpg?t=1792638274"
-  },
-  {
     "appId": 5184370,
     "name": "Tumbal 1985 Demo",
     "kind": "demo",
@@ -31526,8 +31517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Never Immortal is a fast-paced topdown shooter playable solo or in online co-op. Survive the never-ending horde of zombies and bosses in Wave Survival gamemode, or face off against your friends in the Zombie Mystery gamemode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239930/165a474a876b7c79d7f06fe52bf9d6e14a353054/header.jpg?t=1768099447"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239930/165a474a876b7c79d7f06fe52bf9d6e14a353054/header.jpg?t=1768099447",
+    "coop": true
   },
   {
     "appId": 4107970,
@@ -34597,15 +34588,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore an abandoned research facility as Cynthia, a young girl who fights terrifying creatures using the powers of Belial, a parasitic lifeform within her. This free demo of Shadow Mate offers a taste of its world, exploration, combat, and dragon-like transformation.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268090/22061d77059ecd990a1e99aa480c9e712892976e/header.jpg?t=1792560119"
-  },
-  {
-    "appId": 5349730,
-    "name": "EchoMon: Pack & Stack! Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Transform a chaotic store into a pristine collector's haven. EchoMon is a cozy first-person shop simulator where you organize an incredible 3,600 elemental trading cards. Upgrade your skills, unleash magical sorting abilities, and experience the pure satisfaction of a perfect shelf.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349730/0e58d52ea84f35f3aedfd799d305875f6edf16fa/header.jpg?t=1794483323"
   },
   {
     "appId": 5368350,
@@ -39268,15 +39250,6 @@ export const verifiedGames: Game[] = [
     "description": "Your family computer has been infected! In this survivor-like roguelite, battle through hordes of viruses using your desktop applications as weapons. Recover corrupted data to level up, then upgrade your apps and drivers to purge the infection for good.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387120/473d8daac0343c1a54d1a028dcb32a4b23d17e68/header.jpg?t=1792657132"
-  },
-  {
-    "appId": 5349570,
-    "name": "The Frog Prince: Unfrogged Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Once a prince, but turned into a frog by the witch. Lash your tongue to collect insects, feed the witch’s cauldron, and turn catches into magical essence. Upgrade your skills, survive nasty bugs to restore your prince status in this cozy incremental clicker.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349570/cf4a56be3fad67eb41133fc5e7b7db6f934d7a35/header.jpg?t=1791978233"
   },
   {
     "appId": 5376310,
@@ -78488,8 +78461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Rule a tribe of tiny undead weirdos in a swampy mix of RTS and god game. Feed them, arm them, fling spells and weapons through physics-based brawls, and conquer rival ghoul tribes. Dancing is optional. Technically.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240300/header.jpg?t=1796659521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240300/0a4d31e1452b03da727eeb9efc03a634df8cd398/header.jpg?t=1797089386",
+    "coop": false
   },
   {
     "appId": 2824500,
@@ -82061,8 +82034,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battlemon is an action-fighting game where you take control of small, cute character and battle in various different arenas. There are many vibrant and powerful different characters to choose from.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236220/955d52e46dbbd8c5d751652a430dc461dea70264/header.jpg?t=1775430980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236220/955d52e46dbbd8c5d751652a430dc461dea70264/header.jpg?t=1775430980",
+    "coop": true
   },
   {
     "appId": 2701730,
@@ -82223,8 +82196,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this not so ordinary psychological horror your soul is bound from birth to fufil a singular purpose. Suffering a loss that has kicked in motion the bindings of your destiny, enter Ordinary Day.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240220/header.jpg?t=1722626406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240220/header.jpg?t=1722626406",
+    "coop": false
   },
   {
     "appId": 2700090,
@@ -88064,8 +88037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to Virtual Museum for Virtual Art! It is a freely accessible museum, which exclusively exhibits virtual art. The museum has five main rooms, with four of them following the ”white cube” format. In the main hall visitors can get orientations about the current exhibition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236930/header.jpg?t=1690563966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236930/header.jpg?t=1690563966",
+    "coop": false
   },
   {
     "appId": 2434020,
@@ -96749,8 +96722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An ancient evil has descended upon the rural town of Rabbit Hole. Now Shaun Turner not only has to untangle a twisted web of supernatural events and mysteries to save his family but also escape from the hellish remains of his hometown.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239820/header.jpg?t=1726319069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239820/header.jpg?t=1726319069",
+    "coop": false
   },
   {
     "appId": 2098940,
@@ -98846,8 +98819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a one-player horror game in which you must defeat the ghosts that lurk in the field. Search for invisible ghosts by relying on sound, and defeat them without being found by the ghosts. If the ghost finds you・・・",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240100/header.jpg?t=1682760702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240100/header.jpg?t=1682760702",
+    "coop": false
   },
   {
     "appId": 2246290,
@@ -98945,8 +98918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In 'The Visitor' you will play as an author named Rachel. Your goal is to complete your book chapter by chapter before the deadline that is coming up. The longer you sit and type, the more you will slip into a schizophrenia state of mind. Complete the chapters and return to a normal average life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239320/header.jpg?t=1672957603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239320/header.jpg?t=1672957603",
+    "coop": false
   },
   {
     "appId": 2234250,
@@ -99080,8 +99053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Outpath: First Journey is a prologue chapter of the main game, Outpath. An experimental clicker base building game. Craft, gather &amp; manage resources, build your base and buy more islands to exploit and expand!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2237980/header.jpg?t=1795371510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2237980/header.jpg?t=1795371510",
+    "coop": false
   },
   {
     "appId": 2131430,
@@ -134857,5 +134830,32 @@ export const verifiedGames: Game[] = [
     "description": "A 2D puzzle platformer where you play as a robot whose sole purpose is delivering packages on time! Your package is your only means of defense and attack, use it wisely to navigate levels and reach your goal, like a good little delivery bot :)",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407900/header.jpg?t=1700770390",
     "coop": true
+  },
+  {
+    "appId": 5136850,
+    "name": "import robots Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136850/d035d43e27bc8322839512a1ae1b0c0c41b2a0e9/header.jpg?t=1788249935",
+    "coop": false
+  },
+  {
+    "appId": 4551160,
+    "name": "Priestess’s Delusions Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "﻿She turned my summer into a mystical tale — a delusion that melts away like snow the moment I close my eyes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551160/239b872c81fe9777edd8e157197d9d540a361312/header.jpg?t=1790318584",
+    "coop": false
+  },
+  {
+    "appId": 5060360,
+    "name": "The Deep Calls Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060360/54439f5a219476ba90067210b456600f5c7d147e/header.jpg?t=1788247428",
+    "coop": false
   }
 ];
