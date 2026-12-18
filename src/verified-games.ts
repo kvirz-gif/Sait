@@ -108,7 +108,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Выживание",
     "description": "Защищайте деревню, развивайте ферму и переживайте атаки монстров.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/f31b0c88007231dfa44be23fdbc714dd4fd7936c/header.jpg?t=1796655925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/8de57b24ef5140ca5247f7d4eb0a33879583f064/header.jpg?t=1797374761"
   },
   {
     "appId": 4126500,
@@ -135,7 +135,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Dig the garden down to 15 meters, smash stones, find ore and catch 7 kinds of worms. The full game has 24 layers, a mine with a mine cart, an old ship, quests and strange finds. Solo or with friends — CO-OP MULTIPLAYER. Free.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569890/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1796417141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569890/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1797329160"
   },
   {
     "appId": 5559950,
@@ -19948,15 +19948,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414700/d3bec3920f3ffa8be40052a65aa44f58e32c463b/header.jpg?t=1792976350"
   },
   {
-    "appId": 5390050,
-    "name": "Shhh, IT! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390050/ad21e41ee7397a376a309a2d47fb6ff5e0c64358/header.jpg?t=1792966825"
-  },
-  {
     "appId": 5421090,
     "name": "Physical Yut Demo",
     "kind": "demo",
@@ -25456,15 +25447,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367750/cd7ebb82a32f4350fe2c4b4c8d5912b62cd3273e/header.jpg?t=1792429715"
   },
   {
-    "appId": 5389810,
-    "name": "Rocket.io Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389810/6183f284df6eb466a16b4f00c5d389f624d59026/header.jpg?t=1792425045"
-  },
-  {
     "appId": 5357430,
     "name": "Xenowave Survivor Demo",
     "kind": "demo",
@@ -25967,15 +25949,6 @@ export const verifiedGames: Game[] = [
     "description": "The Eternal Experiment is a first-person horror game set in a collapsing futuristic lab. A deadly creature hunts in total darkness. Survive by managing your inventory, crafting, and creative problem-solving as you navigate the lab and fight to escape with your life.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378010/c18d6631bc70f5360eceb30c5de951a383ceaf98/header.jpg?t=1792413512"
-  },
-  {
-    "appId": 5389890,
-    "name": "Kitchen of Gods Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Greece is starving! Build and manage your god-run tavérna along the road before Hades lures your people into the Underworld with promises of a full belly.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389890/7b9836aca47543748e9637df5465b92e082fe64a/header.jpg?t=1796824460"
   },
   {
     "appId": 5300940,
@@ -34114,15 +34087,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374740/98e919691fb064e465ee92f847c4a962016e1039/header.jpg?t=1792511422"
   },
   {
-    "appId": 5389270,
-    "name": "Glooky: Cursors in the City Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389270/68071b41fefabb21d8d33fef875fef99b92bbf78/header.jpg?t=1792076798"
-  },
-  {
     "appId": 5398260,
     "name": "荒山诡宿 Demo",
     "kind": "demo",
@@ -38441,15 +38405,6 @@ export const verifiedGames: Game[] = [
     "description": "SNAPTIC is a retro 3D platformer featuring physics-based puzzles and platforming, implementing unique mechanics such as magnetization and Anon's surreptitious ability to turn himself into a marble. ",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273300/af62eeaa87bfb036f42dd8e9684f9ea997ebce65/header.jpg?t=1793322352"
-  },
-  {
-    "appId": 5389040,
-    "name": "Infinite Night 2 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play as Kael through the first three stages for free in this single-player demo. Evade the surrounding horde, break out with well-timed skills, test gear, orbs, and mastery nodes, and challenge the first stage's mid-boss and final boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389040/32f14a81369b6908f92328aeac3e64b4c540d9b3/header.jpg?t=1796001410"
   },
   {
     "appId": 5301310,
@@ -83286,8 +83241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Destroy your friends in SKIRMISH! This Local-Multiplayer Top-Down Space Shooter is a blast! Be the last ship in one piece to be victorious!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343550/header.jpg?t=1734375498"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343550/header.jpg?t=1734375498",
+    "coop": true
   },
   {
     "appId": 2590600,
@@ -83691,8 +83646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the cosmos with your furry friend and collect antimatter to open portals to different celestial worlds. Use gravity and momentum to navigate through planets, asteroids, and comets while avoiding black holes and space debris.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2345570/header.jpg?t=1696896130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2345570/header.jpg?t=1696896130",
+    "coop": false
   },
   {
     "appId": 2412650,
@@ -86769,8 +86724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Forge your own destiny! Choose your character, equip your best spells and sail from island to island in quest of fortune and glory. Level up your hero and your strategy in this free-to-play tactical multiplayer RPG with unique colorful graphics.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343650/header.jpg?t=1790668129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343650/header.jpg?t=1790668129",
+    "coop": true
   },
   {
     "appId": 1581680,
@@ -86985,8 +86940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's a murderous adventure filled with whimsy, grotesque ghosts and high-powered weapons. Find your AI teammates and form a powerful fighting squad. Draw your cards to get powerful props and skills. Collect all kinds of materials and fight against the tide of monsters hunting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343350/header.jpg?t=1724346129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343350/header.jpg?t=1724346129",
+    "coop": false
   },
   {
     "appId": 2464630,
@@ -91755,8 +91710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Save Fairyland from the SoloGro™ Bros in this cozy co-op MMO from the creators of Puzzle Pirates! Adventure with friends to earn loot, furniture and clothes. Build and decorate your village and join a Wizards' Guild to help restore the world. Play cross-platform on Steam, iOS and Android.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344820/header.jpg?t=1716241232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344820/header.jpg?t=1716241232",
+    "coop": true
   },
   {
     "appId": 2299040,
@@ -91863,8 +91818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Sam and fish to your hearts content, sell fish you've caught, collect better gear, and use it to explore the depths of the mysterious lake, but be warned as no one knows what lies at the bottom. Wretched Depths is a PSX-style horror fishing game created by students at the University of Utah.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343240/header.jpg?t=1695338622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343240/header.jpg?t=1695338622",
+    "coop": false
   },
   {
     "appId": 2376030,
@@ -93690,8 +93645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash your inner fighter in Rainbowcore Hypernova, the explosively fun and free fighting game featuring vibrant characters, easy controls, and dynamic battles",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2346510/header.jpg?t=1681963605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2346510/header.jpg?t=1681963605",
+    "coop": true
   },
   {
     "appId": 2106110,
@@ -94266,8 +94221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deep Space Scoundrel is a rogue-like space adventure where you use a variety of classic arcade mechanics to explore the universe, customize your ship, land at spaceports, and fraternize with other aliens and low-lives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343120/header.jpg?t=1680189349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343120/header.jpg?t=1680189349",
+    "coop": false
   },
   {
     "appId": 2339820,
@@ -94509,8 +94464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the ultimate adrenaline-fueled rush with Final Gun - the fast-paced, multiplayer top-down shooter game where you engage in an epic arms race up to 4 players as you fight for the title of the ultimate gun master.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2346180/header.jpg?t=1726261791"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2346180/header.jpg?t=1726261791",
+    "coop": true
   },
   {
     "appId": 2330410,
@@ -94590,8 +94545,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This adventure is about you waking up in this world named Twell. The only thing you can do now is explore what this world has to offer. Explore 8 unique dungeons, discover many secrets and visit many locations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2342860/header.jpg?t=1787235355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2342860/header.jpg?t=1787235355",
+    "coop": false
   },
   {
     "appId": 2328500,
@@ -127750,15 +127705,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5390060,
-    "name": "Take This Thing Out Of Me Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390060/2c29234100b12ef761cb530809d3c04692c27468/header.jpg?t=1791969066",
-    "coop": false
-  },
-  {
     "appId": 5344850,
     "name": "Tix and Claw Demo",
     "kind": "demo",
@@ -134858,5 +134804,59 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089420/5df159f898155bf7a65e47d78ded056edbc0d4d6/header.jpg?t=1787232676",
     "coop": false
+  },
+  {
+    "appId": 2483950,
+    "name": "Under Pressure",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Flee or hunt? It’s up to you! Under Pressure is an asymmetric card game! To win you will need to strategize and guess.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483950/header.jpg?t=1710079068",
+    "coop": false
+  },
+  {
+    "appId": 2485620,
+    "name": "Astrality",
+    "kind": "free",
+    "genre": "Action",
+    "description": "After a training simulation gone wrong, a bounty hunter embarks on a journey to find treasures and adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485620/header.jpg?t=1689349663",
+    "coop": false
+  },
+  {
+    "appId": 2310180,
+    "name": "Tales of: Sena (Legacy)",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "What does a lonely soul do, beyond the life that we know? Does it move on? Does it stay? Or does it enter the afterlife?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310180/b92ea916cdcc921db7e37722229e9025eaa94dd0/header.jpg?t=1787601696",
+    "coop": false
+  },
+  {
+    "appId": 2477200,
+    "name": "ZOMBIE ARENA SURVIVAL",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Survive in an arena where more and more zombies appear and try to kill you. Kill as many zombies as possible before they kill you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477200/header.jpg?t=1689315430",
+    "coop": false
+  },
+  {
+    "appId": 2324070,
+    "name": "文字遊戯 第零章(日本語版)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Word game is literally a game of words. Player controls &quot;I&quot; to find clues between lines, delete words to change the meaning of sentences, or shift words to rewrite facts. “I” must be wise and brave enough complete the mission of words. May the best &quot;I” win!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324070/header.jpg?t=1754614693",
+    "coop": false
+  },
+  {
+    "appId": 2303910,
+    "name": "Chrono Rift",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join the Breach Hunter Guild in Chrono Rift, a multiplayer online coop game of fantasy, action and roguelike elements. Defend the world from monster invasions caused by mysterious breaches and uncover the truth behind the phenomenon. Play now!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303910/header.jpg?t=1689282772",
+    "coop": true
   }
 ];
