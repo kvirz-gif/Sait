@@ -39217,15 +39217,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306840/45be607cce40d99816a10b8094773da49598eeea/header.jpg?t=1792996413"
   },
   {
-    "appId": 5375800,
-    "name": "Priority One Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Demo For Priority One",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375800/f40d0a4eab19564c6c209993dd78f5d4ce947baa/header.jpg?t=1791555108"
-  },
-  {
     "appId": 5289460,
     "name": "Magnavale: Eternal Soul Demo",
     "kind": "demo",
@@ -53676,8 +53667,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Adventure Gamebook: Dive into an interactive experience where you can create, play, and share your own unique stories. Use the intuitive story editor to craft narratives without coding, explore them solo or in co-op with friends, and share them on the Workshop for everyone to enjoy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310150/78548ad644f183ad050b8b93cd2c4db0b57144dd/header.jpg?t=1786535621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310150/78548ad644f183ad050b8b93cd2c4db0b57144dd/header.jpg?t=1786535621",
+    "coop": true
   },
   {
     "appId": 3480760,
@@ -58356,8 +58347,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cryspace is a fresh visual novel with a nostalgic flavor. Talk to your friends online, meet with them in-person, and allow your friend group to grow in numbers, or fall into despair through your own decision-making and discretion. Experience the first few dates with Sam for FREE.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310440/header.jpg?t=1762739464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310440/header.jpg?t=1762739464",
+    "coop": false
   },
   {
     "appId": 3330530,
@@ -83664,8 +83655,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "&quot;Soul Academy&quot; is an academy simulator with automatic battle MOBA. You will manage a shabby soul academy, recruiting and training students. Your ultimate goal is to challenge various academies across the continent and reach the top.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311260/header.jpg?t=1787226285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311260/header.jpg?t=1787226285",
+    "coop": false
   },
   {
     "appId": 2594560,
@@ -87201,8 +87192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get lost in the musical madness of Ortheo's Interdimensional Jam Session. Groove to unique beats, create custom levels with drag &amp; drop or play-through charting, and share your creations with Gamebanana support. Experience trippy visuals, challenging gameplay, and endless fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310500/header.jpg?t=1705268733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310500/header.jpg?t=1705268733",
+    "coop": false
   },
   {
     "appId": 2531760,
@@ -87345,8 +87336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Maybe Tomorrow&quot; is a casual game in which the player drags the stars in the night sky with a mouse and brighten up the sky. Form constellations with stars and learn about Andrew, who has a habit of saying &quot;maybe tomorrow&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311220/header.jpg?t=1697466818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311220/header.jpg?t=1697466818",
+    "coop": false
   },
   {
     "appId": 1419640,
@@ -91557,8 +91548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an original slot-style mini-game set in the future where you've hit the ultra-high-speed, high-purity increase, endless ART just one minute before closing! Try to collect as much as possible before time runs out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310720/header.jpg?t=1726893845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310720/header.jpg?t=1726893845",
+    "coop": false
   },
   {
     "appId": 1230170,
@@ -94167,8 +94158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Solve text-based puzzles by interacting with a computer you've found and uncover Vessel Blue's secrets. You are bound to your chair, so defending yourself against unwanted guests is difficult.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310610/header.jpg?t=1731928024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310610/header.jpg?t=1731928024",
+    "coop": false
   },
   {
     "appId": 1550280,
@@ -95400,8 +95391,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Overwrite each other. A story-driven exploration adventure shaped by tragedy. ― I woke up in a research facility. And... someone was already inside me. (I initiated the experiment at this research facility.) (My first—and final—experiment for my sake. I staked everything on it.)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309800/c5c983807429427c8f15421dec81192a19f6d65f/header.jpg?t=1797104916"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309800/c5c983807429427c8f15421dec81192a19f6d65f/header.jpg?t=1797104916",
+    "coop": false
   },
   {
     "appId": 2167760,
@@ -126396,7 +126387,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The goats are back and they have hired a bull. Grab, hurl, and outrun the herd in this updated version of Ranch Attack Classic: a fast, funny arcade runner with two farmers, a barn full of unlockables, and the original prototype as a bonus.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426440/2433c391c2fc2b3c16022087893f60ff5d6aa559/header.jpg?t=1796159341",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426440/2433c391c2fc2b3c16022087893f60ff5d6aa559/header.jpg?t=1797009358",
     "coop": false
   },
   {
@@ -126549,7 +126540,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "TRAUMATA Demo - just a Clicker, no more! Click, click &amp; click! ...and one more click! ...Or is it? The full game drops the casual facade and hits you with pure, unadulterated action on steroids!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1796709758",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1797421733",
     "coop": false
   },
   {
@@ -126747,7 +126738,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Run an airline in Tokyo, New York, or London from 1950 to 1960. Open routes, negotiate airport slots, buy aircraft, and set fares. Three campaigns let you grow your headquarters while keeping the airline solvent in this turn-based management demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1792406669",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1797320216",
     "coop": false
   },
   {
@@ -134858,5 +134849,14 @@ export const verifiedGames: Game[] = [
     "description": "Wolvesville is a multiplayer game for up to 16 players. Each game has different teams such as villagers or werewolves all fighting to be the last team standing. Use special abilities to uncover the roles of other players and convince your fellow players to work with you.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502760/header.jpg?t=1781010378",
     "coop": true
+  },
+  {
+    "appId": 5134660,
+    "name": "Ducktile Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134660/4c99026e100226edfeb9281f8cb5aa0a18adb407/header.jpg?t=1787618235",
+    "coop": false
   }
 ];
