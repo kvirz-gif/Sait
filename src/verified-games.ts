@@ -21549,15 +21549,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400740/31224c540c0524982dbe915b36e86963e567e00e/header.jpg?t=1792524146"
   },
   {
-    "appId": 5352640,
-    "name": "RailBlaster Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Play all of Act 1: ride three worlds that pulse with the music, Short Fuse, Skimline and Overdrive, then face THE PYRE. Build combos, slow time and blast ghosts and blinkers. Play on a monitor or in VR, or with friends in local split-screen.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352640/852100d172d92ac3389d11900d8cc081b8a2145e/header.jpg?t=1792522851"
-  },
-  {
     "appId": 5392750,
     "name": "Talaire Demo",
     "kind": "demo",
@@ -43140,15 +43131,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021500/7f0d441eab0452d042506986f93543e0702bd7f7/header.jpg?t=1796294597"
   },
   {
-    "appId": 5352820,
-    "name": "Duckpool Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A rubber duck. Lasers. Bathroom chaos. Dive into this challenging top-down shooter, blast bizarre enemies, beat two bosses, and escape with your soap. Unlock 30 ducks, uncover a hidden mystery, and chase 15 achievements in the Duckpool demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352820/0e4e5c56e92f3ac6cd1824b8b73d82830424ef53/header.jpg?t=1791461277"
-  },
-  {
     "appId": 5000200,
     "name": "Genesis: From Water to Stars Demo",
     "kind": "demo",
@@ -52075,15 +52057,6 @@ export const verifiedGames: Game[] = [
     "description": "Quick online 1v1 dodgeball with charged throws, dashing, catching, blocking and active parries. Outsmart your opponent across two arenas with two ball types in this demo of DODGE(Y)BALL.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355350/8c6da8de315c7e9c7651cd7eaebecf301cf0a7f5/header.jpg?t=1790980392"
-  },
-  {
-    "appId": 5353770,
-    "name": "CarSim Racing Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "CarSim Racing is a racing game where you start from the very bottom with regular cars and work your way up to supercars, competing against the best racers!The game features more than 45 cars across different classes. Each vehicle is unique and has its own strengths and weaknesses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353770/03398a1d94ebf1e030b4b4084419858ec600a047/header.jpg?t=1790974895"
   },
   {
     "appId": 5243380,
@@ -74276,8 +74249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Amelia defeat Elizabeth Bathory's henchmen in this amazing Tower Defense game. Enter a bizarre daydream world in co-op or solo mode. Gather resources, build defense towers, and manage your classmates. Take up the challenge and defeat the incoming enemies!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2252360/header.jpg?t=1728899612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2252360/header.jpg?t=1728899612",
+    "coop": true
   },
   {
     "appId": 2796590,
@@ -75725,8 +75698,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Realtime Action Combat MMORPG. Battle Foes and Complete Quests to Level up your Skills and Equipment. Prepare to face the most Mythic of Enemies. Swap between different Skill Sets whilst playing the Same Character. Craft and Discover New Items of Increasing Rarity. Open World - No Instances.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253160/header.jpg?t=1726741568"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253160/header.jpg?t=1726741568",
+    "coop": false
   },
   {
     "appId": 2891200,
@@ -86075,8 +86048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tribe Dash is a Stone Age time management simulator! Hunt, collect resources, and search for treasure on lost islands playing as the leader of a Stone Age tribe in this exciting adventure game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254030/header.jpg?t=1726051539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254030/header.jpg?t=1726051539",
+    "coop": false
   },
   {
     "appId": 2538780,
@@ -91664,8 +91637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "”BRIGHT TRACER&quot; is a high-speed running game to. Dash through a cyberspace world being invaded by a viruse. You stylishly advance through the stages stylishly using various actions such as wall-run and wire-hook. Run, jump, dodge enemies and obstacles through the world to get to the viruses’ boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253460/header.jpg?t=1684582265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253460/header.jpg?t=1684582265",
+    "coop": false
   },
   {
     "appId": 2340300,
@@ -94976,8 +94949,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Outfit, crew and command your submarine to save what's left of humanity beneath the seas of a ruined earth. Man your sub's systems and take aim in this real-time strategy epic! Inspired by FTL, this subnautic student project serves as our first 2-semester release.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251660/header.jpg?t=1680021304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251660/header.jpg?t=1680021304",
+    "coop": false
   },
   {
     "appId": 2334680,
@@ -95165,8 +95138,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Punch, kick, bombard, and lead your team to victory or be the last one standing! Meet opponents worldwide, compete, and prove that you're the champion! PunchMan Online is a multiplayer battle arena that supports cross-platform-play and cross-progression via your PunchMan Online Account.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251850/header.jpg?t=1685518684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251850/header.jpg?t=1685518684",
+    "coop": true
   },
   {
     "appId": 2346180,
@@ -95921,8 +95894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Have a taste of managing your own Cruise Ship in this free version of Cruise Ship Manager! Maintain your vessel and sell tickets to the wealthiest of passengers. Issue orders to your crew and keep their morale high. Choose the layout of your ship and the kind of amenities you want to offer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251420/header.jpg?t=1725010949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251420/header.jpg?t=1725010949",
+    "coop": false
   },
   {
     "appId": 1552510,
@@ -96218,8 +96191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mow down thousands of Monsters and survive until dawn! Terix Survivors is a gothic horror casual game With Many Visible Powers . That Help You To Fight where your Character choices can allow you to quickly snowball against the hundreds of monsters that get thrown at Are you a Hero or a Noob! Show Us",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253560/header.jpg?t=1796330229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253560/header.jpg?t=1796330229",
+    "coop": false
   },
   {
     "appId": 2293830,
@@ -98630,8 +98603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A country that has been at war for over 70 years, Korea. There are countless battles that the country has fought, some famous, but others forgotten. The Korean War Memorial is a metaverse memorial hall established to publicize forgotten battles and forgotten battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2252190/header.jpg?t=1672897615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2252190/header.jpg?t=1672897615",
+    "coop": false
   },
   {
     "appId": 2249550,
@@ -114929,7 +114902,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Mainframe Defenders: Meltdown - Prologue is a free version of the turn-based tactical game Mainframe Defenders with a focus on interesting items and customization. Combine upgrades and collected loot to protect the Stargazer complex.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1789421589",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1797150491",
     "coop": false
   },
   {
@@ -134856,6 +134829,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "ドットかわいいキャラクター達が紡ぐ、 レトロなシューティングアクションゲーム。 失われた神器をめぐって世界を駆けろ！",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212440/header.jpg?t=1788389672",
+    "coop": false
+  },
+  {
+    "appId": 5100800,
+    "name": "Tiny Knight and the Corrupted Crystal Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Your master got pulled into a crystal, so go get him back. A simple, chunky survivor roguelite where your knight swings on his own and you decide what he swings with. Blend fire, frost and lightning into every hit and fight through five biomes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100800/34568f12a57137195019d3eb0b641134605d6454/header.jpg?t=1792348490",
+    "coop": false
+  },
+  {
+    "appId": 5013260,
+    "name": "Darcnia Monster Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013260/28f51ef59fa46349b1b85d3a72de29ad5e0484a1/header.jpg?t=1788098584",
+    "coop": true
+  },
+  {
+    "appId": 5131260,
+    "name": "Lone Lines: RPG Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Control a living warrior on wheels in a procedural off-road RPG: fight, choose, uncover the hidden, and survive in the beautiful yet brutal Dead World.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131260/d563f70e21b90abf4e3460ef4e4eec0e0603fa59/header.jpg?t=1794812268",
     "coop": false
   }
 ];
