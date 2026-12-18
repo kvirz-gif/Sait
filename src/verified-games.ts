@@ -35364,15 +35364,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394200/0b12a0bfca7caeef55b4bfa5b79f03bb46dba298/header.jpg?t=1795993855"
   },
   {
-    "appId": 5361950,
-    "name": "Hearty Haven: Amalgamated Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Hearty Henrys back and he's stronger than ever along with his pals Moody Moo and Silly Sam! An upgraded magnet watch and so much more! Fight your way down to the depths of this facility while trying to keep your body in one piece. Nearly 4 times longer than the first game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361950/b9c4967f0a5eada26de7360d8fc1b00d99877ac8/header.jpg?t=1791917972"
-  },
-  {
     "appId": 5169800,
     "name": "Pandora's Lantern Demo",
     "kind": "demo",
@@ -55061,8 +55052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action-rpg multiplayer with rogue-like influences, in a post-apocalyptic world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271540/header.jpg?t=1738018858"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271540/header.jpg?t=1738018858",
+    "coop": true
   },
   {
     "appId": 3294610,
@@ -86525,8 +86516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This all-new video game musical centers around a bubble tea shop with a secret: their boba actually brings happiness to its customers! When the boys need a new employee after their last crew member mysteriously disappears, boba won't be the only thing you fall in love with.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271760/header.jpg?t=1694448742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271760/header.jpg?t=1694448742",
+    "coop": false
   },
   {
     "appId": 2411760,
@@ -86885,8 +86876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Glass Wings is a fast paced third-person parkour platformer. Explore a stunning minimalist world in a series of linear courses in which your only objective is to complete the level. No combat, no story - just run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271520/header.jpg?t=1781717065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271520/header.jpg?t=1781717065",
+    "coop": false
   },
   {
     "appId": 2530680,
@@ -92195,8 +92186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tired of political exploitation? Join me and let's rebuild our thieving business together! Let's steal cars, radios, and TVs - anything that catches your eye can be yours! Recall what it's like to be a thief in Thief Simulator 2: Prologue!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272420/header.jpg?t=1791371549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272420/header.jpg?t=1791371549",
+    "coop": false
   },
   {
     "appId": 2288280,
@@ -94301,8 +94292,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience real-world live performances in unique virtual venues with Studio 5, powered by Condense. Attend live events as an avatar and interact with performers and other fans in-game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271140/header.jpg?t=1682075931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271140/header.jpg?t=1682075931",
+    "coop": true
   },
   {
     "appId": 2359950,
@@ -94562,8 +94553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "这是一款东方特色修仙类开放世界游戏；虚幻4制作、7056平方公里无缝大地图、海陆空战斗冒险探索、高自由度角色养成、大地图据点占领门派经营等等；版本里同时包括单人模式及多人在线模式等玩法。（付费点卡）",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270590/header.jpg?t=1688985790"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270590/header.jpg?t=1688985790",
+    "coop": true
   },
   {
     "appId": 2255630,
@@ -94877,8 +94868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Open-world illustrated text-based RPG. Inspired by classic role-playing video games and fantasy gamebooks, the secret of darkwoods is a free game, a non-linear standalone adventure with side quests in a vast world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271590/header.jpg?t=1729068657"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271590/header.jpg?t=1729068657",
+    "coop": false
   },
   {
     "appId": 2216090,
@@ -95921,8 +95912,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An oasis island originally rich in resources, due to the attack of the virus, everyone was infected with the mutated virus, and the whole island was full of the breath of death... How do you defeat these zombies when you are the only survivor on the dead island? Can you survive?...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272070/header.jpg?t=1678095045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272070/header.jpg?t=1678095045",
+    "coop": false
   },
   {
     "appId": 2301450,
@@ -96353,8 +96344,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A quick atmospheric 2D precision platformer taking place in Medieval India where the player must take back the throne. Repeatedly dying and finding game breaking exploits is heavily encouraged in this short indie title.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272090/header.jpg?t=1674810491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272090/header.jpg?t=1674810491",
+    "coop": false
   },
   {
     "appId": 2277790,
@@ -96479,8 +96470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Get ready to challenge your skills with this isometric puzzle game! Each level presents a new hexagon grid and selection of colored shapes to fit together. With a relaxing yet challenging gameplay experience, this game is perfect for puzzle fans of all levels. Exercise your brain and have fun today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272710/81532b6d6382a598d6021bdf97a4438b54e1222b/header.jpg?t=1796137548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272710/81532b6d6382a598d6021bdf97a4438b54e1222b/header.jpg?t=1796137548",
+    "coop": false
   },
   {
     "appId": 1175210,
@@ -119430,7 +119421,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In 1935, Yonezo Okita left his home in Japan and began a new life in Canada. Then war and state-sanctioned racism changed everything—he became the enemy. His grandson leads us on an interactive virtual pilgrimage through an emotional geography of immigration and family to recover what was lost.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245640/header.jpg?t=1715006929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245640/90b591367fc4500b548ff1e833d376555d0bd0cb/header.jpg?t=1797537251"
   },
   {
     "appId": 1419100,
@@ -134856,6 +134847,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Louma is a Roguelike Dungeon Crawler. Fight through the procedural generated floors and save the World of Louma.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583760/header.jpg?t=1724866123",
+    "coop": false
+  },
+  {
+    "appId": 3562060,
+    "name": "Alien's Fridge Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562060/53b4d63b5d477adda5b6ca79ded41e368bbfaffb/header.jpg?t=1787917877",
     "coop": false
   }
 ];
