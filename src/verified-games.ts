@@ -2269,8 +2269,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Pinball FX is digital pinball evolved. Get the highest score on tables inspired by the biggest brands in entertainment. New tables arrive frequently!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/95a4add587fac74ba92f63151591ab6a1e2da5f6/header.jpg?t=1796918569"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/95a4add587fac74ba92f63151591ab6a1e2da5f6/header.jpg?t=1796918569",
+    "coop": true
   },
   {
     "appId": 886250,
@@ -15898,15 +15898,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476670/daf15e0052f474305e6ab67b639617c077e3ebcc/header.jpg?t=1793274104"
   },
   {
-    "appId": 5383340,
-    "name": "DesktopKins Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is a Free Demo version of Desktopkins a Desktop Companion Engine with a unique twist! Control your avatar companions, they can interact with windows, icons and screen borders. You can also Customize the DesktopKins model within the app. This demo features limited functionality of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383340/db1f7ee8419a853a01b86b632584cb8c18a3cd1f/header.jpg?t=1794158035"
-  },
-  {
     "appId": 5475430,
     "name": "The Car Dealer Demo",
     "kind": "demo",
@@ -23661,8 +23652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nocturnal Quest is a Semi-Idle Adventure RPG with 100s of spells &amp; effects, 6 classes, 12 specializations, and countless builds. Have your teams grind gear and progress through an infinity of levels!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330930/f2cf9bb1ddba46140f44ef9ab472caf597d65952/header.jpg?t=1796827678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330930/f2cf9bb1ddba46140f44ef9ab472caf597d65952/header.jpg?t=1796827678",
+    "coop": false
   },
   {
     "appId": 1548340,
@@ -30407,7 +30398,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5383710,
-    "name": "The Grander Demo",
+    "name": "The Grander: Adventures of a Newborn God Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Settle a 10,000 year war in this comedic Top Down Action RPG where God is just a guy in jeans. Gather powerful weapons and even more powerful allies as you dash, slice, shoot, and bomb your way through a war-torn world.",
@@ -33790,15 +33781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284610/1d988bf06149cf576a672d9e02920ce51caf1c9f/header.jpg?t=1796698083"
   },
   {
-    "appId": 5383390,
-    "name": "Forty Depths Beneath Knossos: The Minotaur's Maze Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Daedalus built the Labyrinth. Now he's sealed inside it with the bull. Play the first ten depths of a handcrafted maze adventure beneath Minoan Knossos, and reach Icarus before the dark does. Your progress carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383390/0fbc423419877940a803eb302abbf2ba4af7a6ab/header.jpg?t=1792164022"
-  },
-  {
     "appId": 5397230,
     "name": "Survive the Squallies: Prologue",
     "kind": "demo",
@@ -35489,15 +35471,6 @@ export const verifiedGames: Game[] = [
     "description": "Get rich or get eaten. Build underground factories, automate production and defend against parasites in this 1-3 player co-op roguelite.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313380/78d6eadaaf57b11b08f36bcf9219a647a67e1a69/header.jpg?t=1794478754"
-  },
-  {
-    "appId": 5383450,
-    "name": "Risk it Little Biscuit Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Risk it, little biscuit! Crunch through endless hordes of sugar-crazed sweets in this bite-sized bullet-heaven roguelite. Pick a hero from the pantry, stack absurd snack weapons, evolve them into pure kitchen chaos and topple crowned bosses, one crumbly run at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383450/25e8876b9a8cb55d7e3567fe6f9e5cf62b0788d3/header.jpg?t=1791820650"
   },
   {
     "appId": 4050930,
@@ -54576,8 +54549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This story is one of the rare accounts we've managed to document a tale from the few who have encountered UFOs and lived to tell the tale. Dave considers himself lucky, and maybe you will be too, if you dare to face the unknown and survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328450/header.jpg?t=1781186705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328450/header.jpg?t=1781186705",
+    "coop": false
   },
   {
     "appId": 2461270,
@@ -74160,8 +74133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the arena! a fast-paced 2D top-down shooter allows up to 6 players to battle across diverse maps and unique heroes, each equipped with deadly weapons. Are you up for the challenge to rise to the top and become the ultimate hero?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327700/header.jpg?t=1739999312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2327700/header.jpg?t=1739999312",
+    "coop": true
   },
   {
     "appId": 2167960,
@@ -83857,15 +83830,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156550/f1212fe668fe2e1ed0cd18b374e5ff5c1bc3f5bc/header.jpg?t=1793945985"
   },
   {
-    "appId": 5383120,
-    "name": "Puzzles Are Better Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the free demo of Puzzles Are Better Together, a cozy 3D jigsaw game for solo play and online co-op. Relax with calming music and satisfying piece placement, then wishlist the full game to follow its release.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383120/726bbcd9aa1c39f60c37bdb5e39df3c050b095f5/header.jpg?t=1796348842"
-  },
-  {
     "appId": 3693930,
     "name": "Skies End",
     "kind": "free",
@@ -85428,8 +85392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bad Dreams is a Solo VR Horror game with immersive gameplay based on real gesture. A unique experience, where nightmares become reality.Fight, Run, Jump, Wipe your eyes, Cover your ears... while avoiding the game's traps and puzzles, you won't come out unscathed!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331260/header.jpg?t=1734650348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331260/header.jpg?t=1734650348",
+    "coop": false
   },
   {
     "appId": 2406550,
@@ -94311,8 +94275,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kill Your Shapes is a third-person shooter roguelike set in a world where reality and creation has been simplified down to shapes. Kill the enemy shapes and get new items and abilities. There are several levels and bosses to beat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2329950/header.jpg?t=1709937342"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2329950/header.jpg?t=1709937342",
+    "coop": true
   },
   {
     "appId": 2070060,
@@ -94500,8 +94464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "While searching for an exit in an old cave mine, the scrapper Kiro meets a small, broken robot who asks for his help to get to the exit of the mine. During this adventure, however, he discovers far more than he could ever imagine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2329980/header.jpg?t=1684840744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2329980/header.jpg?t=1684840744",
+    "coop": false
   },
   {
     "appId": 2100040,
@@ -94608,8 +94572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ein klassisches Rollenspiel, reduziert auf den Zauber des alten Genres: Wortgewaltige Sprache. Fordernde Kämpfe. Drei, die einen Drachen töten – und was sie dazu führen mag. [German language only]",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330410/header.jpg?t=1784664347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330410/header.jpg?t=1784664347",
+    "coop": false
   },
   {
     "appId": 2332130,
@@ -94689,8 +94653,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Aquaphobia is a short, first-person poetic artwork by Jakob Kudsk Steensen. It connects inner psychological landscapes to exterior ecosystems. Told in parallel to a break-up story, each environment explores a stage of treatment for aquaphobia, within the wider context of global rising water levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328500/header.jpg?t=1763075698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328500/header.jpg?t=1763075698",
+    "coop": false
   },
   {
     "appId": 1909450,
@@ -94752,8 +94716,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Aniballs is a racing game where you control small animals in balls and race. Players roll through unique 2D circuits with a side camera and can throw objects such as spears, bombs, or time stops at each other!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328910/header.jpg?t=1685541947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328910/header.jpg?t=1685541947",
+    "coop": true
   },
   {
     "appId": 2009310,
@@ -131760,7 +131724,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "An active incremental about running an AI data center. Sweep your cursor through swarms of data packets to turn them into cash, then pour it into racks, GPUs, drones and more. Keep it cool, keep it powered, and grow your company from one laptop into AGI.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148350/e51f8655cd41cd2f7e28cebcde7c8f381a53d3e5/header.jpg?t=1796560984",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148350/e51f8655cd41cd2f7e28cebcde7c8f381a53d3e5/header.jpg?t=1797370068",
     "coop": false
   },
   {
@@ -134857,6 +134821,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Grow your army from single scouts to floods of tanks, artillery, and engineered mega units. Build factories, choose upgrades and watch hundreds of units collide in wild auto-battles. Hold the line against relentless enemy surges and scale fast enough to survive.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964910/7c229dcffed8dae6f42ebf72f326ae66665bfa58/header.jpg?t=1787346396",
+    "coop": false
+  },
+  {
+    "appId": 4036370,
+    "name": "Risk it Little Biscuit",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Risk it, little biscuit! Crunch through endless hordes of sugar-crazed sweets in this bite-sized bullet-heaven roguelite. Pick a hero from the pantry, stack absurd snack weapons, evolve them into pure kitchen chaos and topple crowned bosses, one crumbly run at a time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4036370/25e8876b9a8cb55d7e3567fe6f9e5cf62b0788d3/header.jpg?t=1792665042",
+    "coop": false
+  },
+  {
+    "appId": 2433730,
+    "name": "Unsorted Horror",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "A collection of 5 short first-person horror games, that revolve around detailed machinery and dread.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433730/header.jpg?t=1710285432",
+    "coop": false
+  },
+  {
+    "appId": 2486750,
+    "name": "Beecarbonize",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Do you have what it takes to save the planet? Beecarbonize is an environmental card strategy game with climate change as your opponent.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486750/header.jpg?t=1730723247",
+    "coop": false
+  },
+  {
+    "appId": 2517860,
+    "name": "JustWatchMyCat",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "It's a cat puzzle game that solves using the direction of gravity.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517860/header.jpg?t=1762532475",
     "coop": false
   }
 ];
