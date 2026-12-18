@@ -30388,15 +30388,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193630/3f2e492d4d8aa70c9e6dd1cd34fe5a7b49569407/header.jpg?t=1792179599"
   },
   {
-    "appId": 5368620,
-    "name": "Cluttermancer: Tidy Up the Nightmare Alley Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy first-person tidying sim set in a bustling alley: 5 magical shops and 6,666 items to sort. Every shop on this street is chaos, every shelf has a rule, and every misplaced wand is your problem now.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368620/4a052f2bf97516d14bffbee986d962c7b51c0010/header.jpg?t=1794408751"
-  },
-  {
     "appId": 5371910,
     "name": "Duoshift Demo",
     "kind": "demo",
@@ -34472,15 +34463,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore an abandoned research facility as Cynthia, a young girl who fights terrifying creatures using the powers of Belial, a parasitic lifeform within her. This free demo of Shadow Mate offers a taste of its world, exploration, combat, and dragon-like transformation.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268090/22061d77059ecd990a1e99aa480c9e712892976e/header.jpg?t=1792560119"
-  },
-  {
-    "appId": 5368350,
-    "name": "Delivery Today Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A package delivery game where you control an autonomous delivery drone. Manage your time well and use abilities to boost your chances, and remember; we promise Delivery Today!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368350/5b0ed43d479e9679441433670cd92f7429c1f29c/header.jpg?t=1792051589"
   },
   {
     "appId": 5243830,
@@ -43186,15 +43168,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121000/4589c5d19c84f9345954e5b96bd84605d39fd79f/header.jpg?t=1791447679"
   },
   {
-    "appId": 5368900,
-    "name": "Last Stop Horror Hospital Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Avoid Mister Giggles a former mental patient who was obsessed with evil clowns and violent behavior. He feeds on illusion, traps, puzzles, and torment. Investigators in hazmat suits attack you and are under the influence of Mister Giggles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368900/d75c979002d996697aaa72bae612a5309ae017d8/header.jpg?t=1791447671"
-  },
-  {
     "appId": 5321530,
     "name": "Dorifto! Demo",
     "kind": "demo",
@@ -43940,15 +43913,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191060/432271c8138c23adf2a51ae64a93d1b573f262e6/header.jpg?t=1791399184"
-  },
-  {
-    "appId": 5368640,
-    "name": "Doc Tommy: The Vig Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Doc Tommy: The Vig. You owe the Doc ten grand: answer questions about Our Business to pay it down. Twenty questions from the real board, all six categories, every difficulty, in High Stakes or Open Play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368640/c6ae04949455fdadcf784a08dd15db944375aa5e/header.jpg?t=1796681106"
   },
   {
     "appId": 5328680,
@@ -50922,8 +50886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play mythological fantasy MMORPG set in the mysterious world of Arasina, where you battle against the dark forces rising once more. Choose your side and fight legendary creatures! Uncover the secret of the demons.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2292370/29e0a310b2b3958f2ec78eff9a5364d3ea9b309a/header.jpg?t=1788453347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2292370/29e0a310b2b3958f2ec78eff9a5364d3ea9b309a/header.jpg?t=1797540382",
+    "coop": true
   },
   {
     "appId": 3471760,
@@ -82044,8 +82008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "LastRo is a top-down shooter roguelike where you play robot, which mission is to clear up a lot of floors against different enemies. Your enemies are &quot;evolving&quot;, which means they become stronger with each floor and difficulty you beat. Try out different weapons, abilities and upgrades to beat them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294330/header.jpg?t=1702292515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294330/header.jpg?t=1702292515",
+    "coop": false
   },
   {
     "appId": 2685410,
@@ -83502,8 +83466,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Reunite with your best friends, unravel the secrets of a haunted house, and assist a cute little ghost in this heartwarming adventure where every puzzle brings you closer to the mysteries within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291130/84c77e23b1bd73e4ea964b1fa6740f7b39b08c00/header.jpg?t=1761498545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291130/84c77e23b1bd73e4ea964b1fa6740f7b39b08c00/header.jpg?t=1761498545",
+    "coop": false
   },
   {
     "appId": 2613610,
@@ -92043,8 +92007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Transported back in time, you must help Tiki, an ancient mech beetle, escape the apocalypse. Your puzzle solving skills will be put to the test as you attempt to collect the fragmented pieces of his tablet which will empower him with the ability to stop any and all world-ending events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291950/header.jpg?t=1685023248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291950/header.jpg?t=1685023248",
+    "coop": false
   },
   {
     "appId": 2010380,
@@ -94734,8 +94698,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pencil Plus: The Wrath of the Spankster is an interactive novel style choose your own adventure game in which players take the role of Conner, a normal high school kid that gains a very unique super power: the ability to pull limitless pencils out of his pockets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291980/header.jpg?t=1680010242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291980/header.jpg?t=1680010242",
+    "coop": false
   },
   {
     "appId": 2323060,
@@ -95715,8 +95679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A space ship game that you destroy asteroids make money gain xp and level up. Earn upgrades to improve your ship. And destroy the multiple bosses including a centipede monster and the spike ship. Arcade style vibe with unique mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293620/header.jpg?t=1677005844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293620/header.jpg?t=1677005844",
+    "coop": false
   },
   {
     "appId": 2259340,
@@ -95841,8 +95805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Last Pawn is a shooter platformer where you play as the last hope of your kingdom. In your journey across the land, you will find yourself dealing with multiple enemy types, boss battles and 21 different levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293510/header.jpg?t=1697199618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293510/header.jpg?t=1697199618",
+    "coop": false
   },
   {
     "appId": 2301370,
@@ -95967,8 +95931,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "This is a sample game that uses &quot;FES Resource Pack&quot;. Only Japanese is supported. The play time is about 1 to 2 hours. The story is simple and short, but full of RPG charms, such as the dialogue between characters and the story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293830/header.jpg?t=1676335567"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2293830/header.jpg?t=1676335567",
+    "coop": false
   },
   {
     "appId": 2314340,
@@ -96084,8 +96048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In minigame Vivat Sloboda, players will experience the period of the Velvet Revolution from the point of view of a taxi driver of the state taxi service, who accepts orders from staunch party officials, but also from students demanding change. Players will thus hear vastly different opinions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294790/header.jpg?t=1764101314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2294790/header.jpg?t=1764101314",
+    "coop": false
   },
   {
     "appId": 2290650,
@@ -96093,8 +96057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Enjoy an introduction to the upcoming charming adventure game, Spirit of Midnight. Play as a house cat who gains the ability to leave home and embark on a supernatural adventure after encountering a strange spirit. Befriend a badger and restore balance to the forest while uncovering its mysteries!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290650/eee96480e673e8d0ad7fcff6b815a3037c8611a5/header.jpg?t=1788466672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290650/eee96480e673e8d0ad7fcff6b815a3037c8611a5/header.jpg?t=1788466672",
+    "coop": false
   },
   {
     "appId": 1714270,
@@ -123013,7 +122977,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Cat Warfare is a multiplayer first person shooter that lets you take the place of a cat out for revenge, blood and glory.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/923370/header.jpg?t=1793678417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/923370/2d5fb8bbf8728922d540b1a34c92d579bea34c44/header.jpg?t=1797351791"
   },
   {
     "appId": 1229090,
@@ -129334,15 +129298,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5368080,
-    "name": "Re+pray Signals: Echoes Still Wait Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5368080/23a70553c2af49b1e8174f1ea790a9af69072847/header.jpg?t=1791491415",
-    "coop": false
-  },
-  {
     "appId": 3306050,
     "name": "Potion Problems",
     "kind": "free",
@@ -134858,5 +134813,50 @@ export const verifiedGames: Game[] = [
     "description": "OUTPOSTERS is a 1-4 player co-op zombie shooter with a rogue-lite core. Hold the line against escalating waves, then push into the dead city to scavenge weapons and upgrades before the next assault lands. This demo is the first eight waves - solo or online with friends.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117500/8a45526217ea3282fc73406f6782b874f70637e8/header.jpg?t=1796079832",
     "coop": true
+  },
+  {
+    "appId": 2564940,
+    "name": "sun-rise.exe",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Adventure through bizarre and intricately made levels in this 2D platformer game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564940/header.jpg?t=1695163419",
+    "coop": false
+  },
+  {
+    "appId": 2564260,
+    "name": "Blue Cradle -signifie-",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A novel game with a fully voiced story about everyday or extraordinary stories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564260/header.jpg?t=1695107066",
+    "coop": false
+  },
+  {
+    "appId": 2445660,
+    "name": "Shipping Manager",
+    "kind": "free",
+    "genre": "Simulation",
+    "description": "Create and manage your own shipping empire. Control every aspect from route creation to marketing to staff handling and beat other managers to top the leaderboards.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445660/header.jpg?t=1731067304",
+    "coop": false
+  },
+  {
+    "appId": 2569520,
+    "name": "Naturpark Lillebælt VR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dive into VR missions at Naturpark Lillebælt. Plant eelgrass, catch fish, clean trash, and learn about biodiversity. Restore the ocean's balance in this educational adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569520/dc71d25040a3bf7621b43ad065a72f66ee8b6dc0/header.jpg?t=1795770318",
+    "coop": false
+  },
+  {
+    "appId": 2339970,
+    "name": "RoboHunters",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Top-down 3D action shooter. Fight against swarms of rogue AI machines and survive as long as you can!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2339970/header.jpg?t=1694832583",
+    "coop": false
   }
 ];
