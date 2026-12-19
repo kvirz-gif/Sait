@@ -5789,7 +5789,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free desktop buddy with 13 characters from Eldon the Unemployed. Click them, drag them around and let them interrupt your day. Play pinball, PeeBitties Mania and the online text adventure Legend of the Red Droar. Human voice actors, original music and plenty of bad company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230330/96688395e253a57204900fe9f16bf0b8cd994339/header.jpg?t=1796390458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230330/96688395e253a57204900fe9f16bf0b8cd994339/header.jpg?t=1797184437"
   },
   {
     "appId": 2269500,
@@ -5833,7 +5833,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing match-3 that floats in a corner of your screen with a transparent background. Match coffee mugs, folders and sticky notes while you work, without leaving what you're doing.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026430/0bfc8c00e5e049538f5f25efbce881e31a984851/header.jpg?t=1795410934",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026430/0bfc8c00e5e049538f5f25efbce881e31a984851/header.jpg?t=1797299856",
     "coop": false
   },
   {
@@ -5915,7 +5915,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Build a five-spell loadout and outplay rival wizards in a free-to-play online arena for up to eight players. Aim your casts, dodge incoming magic, and combine 40+ spells across free-for-all, team battles, and Deathmatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222880/eec2f65d95402cf8e8ff0b24595f43a49cdb6196/header.jpg?t=1796149069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222880/eec2f65d95402cf8e8ff0b24595f43a49cdb6196/header.jpg?t=1797461974"
   },
   {
     "appId": 5520310,
@@ -5995,7 +5995,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The demo of a pixel-art hack-and-slash: build your circuit, automate the fight, then let her grow stronger while you idle. Arrange glowing cubes to decide how Yura moves, which skills she casts and when. Play Acts 1 and 2 of a dreamlike, bittersweet story, and the rift down to depth 19.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1796000814",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1797140519",
     "coop": false
   },
   {
@@ -6022,7 +6022,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play the first 10 waves of Soul Savior for free! Blast monster hordes with elemental spells, lay traps between waves and protect your gold in this action roguelite tower defense. Save villagers' souls or sacrifice them for power. Online co-op is in the full game only.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663000/945391ffee015a774d9f67b768470b4903ba484f/header.jpg?t=1796154206",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663000/945391ffee015a774d9f67b768470b4903ba484f/header.jpg?t=1797095874",
     "coop": false
   },
   {
@@ -6050,7 +6050,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "In this incremental game, you fling peasants at giant bosses for fun! Yeet animals for meat, feed your peasants until they become gloriously chonky, unlock new units with gold, and build a ridiculous army capable of smashing even bigger bosses.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350160/d2da579fffeba2cd93ab232e6705a98a4708dd7b/header.jpg?t=1795738142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350160/fbf1431dc14a99266cd9cc9e626b4712620ef920/header.jpg?t=1797438231"
   },
   {
     "appId": 5517830,
@@ -6059,7 +6059,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Turn-based roguelike. Every creature carries a trait you can only claim by sacrificing it at the altar. Stack traits into a build, watch your team shrink, and reach the final fight with nothing left to spend. Power is always subtraction.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517830/27b168956e901d4710e583bd3dfcaeba13750602/header.jpg?t=1795629226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517830/27b168956e901d4710e583bd3dfcaeba13750602/header.jpg?t=1797608776"
   },
   {
     "appId": 5570620,
@@ -6068,7 +6068,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Survive five in-game days in a first-person sandbox set in 1980s America. Fight zombies and hostile survivors, tear through a fully destructible world, build homes and repair bridges in a county that keeps changing without you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570620/c2344afa08dc4a56c64f154114ed159bff1eda1c/header.jpg?t=1795628992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570620/c2344afa08dc4a56c64f154114ed159bff1eda1c/header.jpg?t=1797222536"
   },
   {
     "appId": 5646130,
@@ -6095,7 +6095,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Okey Online is Free to Play: online Okey and Okey 101 in cozy 3D rooms. Sit as your own avatar behind a custom ıstaka, play with friends and bots, and chat by voice.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1796163734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1797078160"
   },
   {
     "appId": 4604010,
@@ -6166,7 +6166,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Land of the Valiant blends RPG, survival, and life simulation in a multiplayer medieval world. Build, produce, trade, and survive in a player-driven economy where Khalendor becomes what its inhabitants make of it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/def7e298ac659914a01fc423963f1ce6afdc2189/header.jpg?t=1796995115",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/0e09e45adc0b38dceb2bb8221f6fd867f9a6021c/header.jpg?t=1797456063",
     "coop": true
   },
   {
@@ -6320,7 +6320,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A retro pixel desktop idle RPG. Warrior, Mage, and Taoist. Auto-combat, offline gains, and it can hide on your desktop.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173540/8fcc24f124906ac78f5ef1e39c9e794df193b27b/header.jpg?t=1795043031"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173540/8fcc24f124906ac78f5ef1e39c9e794df193b27b/header.jpg?t=1797392364"
   },
   {
     "appId": 4833750,
@@ -6329,7 +6329,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&lt;仙途有约&gt;是一款MMORPG动作仙侠游戏巨作，游戏拥有唯美的场景，精良的画面，悠长的故事，难尽的情缘。海市楼台，雾漫灵山，完美诠释国风神韵。宏大背景，曲折剧情，凄美再现仙侠长歌。",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1796954493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1797065261"
   },
   {
     "appId": 5423320,
@@ -6338,7 +6338,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "无套路! 无强制消费! 耐玩性佳：海量特色玩法持续更新，长久陪伴乐趣无穷！ 匠心巨制：团队潜心一年重磅打造，热血体验诚意奉上！ 人气保障：专注打造火爆大服，激情永不落幕！",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423320/4b13e1acb3352b3e0ff29ece950d6aabf7047d62/header.jpg?t=1794647847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423320/4b13e1acb3352b3e0ff29ece950d6aabf7047d62/header.jpg?t=1797218914"
   },
   {
     "appId": 5205880,
@@ -6437,7 +6437,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591390/12723eda3ed51be6b39fc83f98db9c22330099ac/header.jpg?t=1795538609"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591390/44af2cacee58163417bf8a5d09678057ce66b80d/header.jpg?t=1797424612"
   },
   {
     "appId": 5554750,
@@ -6473,7 +6473,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Relax with 80 free pixel art pictures in this cozy color by number game. Paint them in four styles, from classic pixels to mosaics, toy bricks and sparkling jewels. No timers, no pressure. Just color at your own pace.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478680/b2f0967f5174776100f6c9fc47b154487097c2bc/header.jpg?t=1796307417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478680/b2f0967f5174776100f6c9fc47b154487097c2bc/header.jpg?t=1797064287"
   },
   {
     "appId": 5198770,
@@ -34752,15 +34752,6 @@ export const verifiedGames: Game[] = [
     "description": "Run a tavern in the Old West in this first-person demo. Pour drinks, serve customers, restock supplies and hire your first employees. Unlock whisky, improve your tavern and learn to defend it. Keep playing after completing the demo's missions.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376220/4ebaa5fe4a6fc262bfd8cb793bfd1c68167e32d1/header.jpg?t=1794910374"
-  },
-  {
-    "appId": 5402300,
-    "name": "Giblings Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402300/6f911ee6dbee8d2b4b4ce26ee69f92852e146bce/header.jpg?t=1793664559"
   },
   {
     "appId": 5376760,
@@ -78382,8 +78373,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fitting-In is a single player puzzle game where you perform movement combos to jump over, through, and inside obstacles! There are walls, pause blocks, break blocks, and move blocks that all require creativity to overcome!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371110/861649cb70a44786b16cbf01ce9945329836965a/header.jpg?t=1769914491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371110/861649cb70a44786b16cbf01ce9945329836965a/header.jpg?t=1769914491",
+    "coop": false
   },
   {
     "appId": 1160750,
@@ -81343,8 +81334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A crazy, explosive fighting game with an expressive combo system and a diverse character roster! Play as superhumans, skeletons, aliens, and even stick figures! Battle dangerous foes, take part in lots of exciting singleplayer modes, throw your opponents into the sun, and so much more!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371130/header.jpg?t=1784421733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371130/header.jpg?t=1784421733",
+    "coop": true
   },
   {
     "appId": 1079300,
@@ -85987,8 +85978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Witchcraft: Candy Hunt is an old-school shooter game with charming pixel art graphics that will take you on a Halloween adventure. Fly on a broomstick and battle your way through three exciting levels, each one featuring unique spooky creatures such as pumpkin monsters, evil crows and ghosts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373360/header.jpg?t=1693937628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373360/header.jpg?t=1693937628",
+    "coop": false
   },
   {
     "appId": 2560590,
@@ -86356,8 +86347,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Aim to conquer Aincrad with Kirito and Asuna",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371630/header.jpg?t=1779209604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371630/header.jpg?t=1779209604",
+    "coop": true
   },
   {
     "appId": 2539420,
@@ -87328,8 +87319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The player is equiped with advanced movement mechanics in order to clear levels by avoiding obstacles, killing enemies and eventually obtaining a key which will be used to access the next level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371410/header.jpg?t=1723473179"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371410/header.jpg?t=1723473179",
+    "coop": false
   },
   {
     "appId": 2311950,
@@ -89614,8 +89605,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore enchanting landscapes with unique pixel art graphics. Join a guild for thrilling adventures and epic battles. Cooperate to conquer dungeons and dragons. Trade in the Open Market, master professions, and create your build. Forge friendships and shape your destiny in our immersive RPG world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373440/header.jpg?t=1771500911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373440/header.jpg?t=1771500911",
+    "coop": true
   },
   {
     "appId": 2446030,
@@ -90469,8 +90460,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "we are doing this game for a project at &quot;univercity&quot;. we hope you enjoy this game that we made. we have everything you would want, a main character who totally does not look like Pedro Pascal, a dragon, a run for your life and just some good old egg puns. - Ms Maddy of Breakfast Crew",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371550/header.jpg?t=1685344153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2371550/header.jpg?t=1685344153",
+    "coop": false
   },
   {
     "appId": 2430360,
@@ -90739,8 +90730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Situation TARFU is a simple get to the top arcade game with multiple playable characters each with their own stats!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2374210/header.jpg?t=1756002353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2374210/header.jpg?t=1756002353",
+    "coop": true
   },
   {
     "appId": 2420050,
@@ -91216,8 +91207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Year 500 is a third-person, hack-n-slash adventure game featuring swordplay, magic casting, and an engaging story set in a fantasy world. Reclaim your memory, oppose and defeat evil, and save the kingdom by any means necessary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373540/header.jpg?t=1705270393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373540/header.jpg?t=1705270393",
+    "coop": false
   },
   {
     "appId": 2159470,
@@ -134858,6 +134849,15 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "《飞仙诀(福利版)》上线送V15+万元真充+无限抽奖 礼包一：元宝*2,000、百炼精铁*50、强化石*200…； 礼包二：元宝*5,000、符文密钥*100、精铁*1000…; 礼包三：元宝*3,000、装备密钥*50、强化石*1000… 更多免费礼包请通过下方联系方式添加客服领取。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440970/header.jpg?t=1697214077",
+    "coop": false
+  },
+  {
+    "appId": 5017380,
+    "name": "Gorgeous Baby Bella Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017380/1d066f14c398413e8b15ce7c2546aead6f88c49e/header.jpg?t=1786858204",
     "coop": false
   }
 ];
