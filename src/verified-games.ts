@@ -15374,7 +15374,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Reincarnate and cultivate your way to immortality. Train, break through to higher realms, explore and fight, forge treasures, and combine abilities. Carry materials and treasures into your next life, building on what came before.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382460/1c1900c1362e32288f2c029e9dda410b3f4b78fd/header.jpg?t=1794444471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382460/5b75d0a128993e28b75cea96b197967f020d7c1d/header.jpg?t=1797144352"
   },
   {
     "appId": 5308300,
@@ -15383,7 +15383,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A casual strategy game combining block-placement combat, roguelite module builds, and interactive stories for a female audience. Explore an anomalous network and conquer personalities who watch, respond to, and may even sense the real “you” as you claim your permissions.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308300/86fb8735758fdb47c1d72f48f76840d56f58b5d6/header.jpg?t=1796279252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308300/86fb8735758fdb47c1d72f48f76840d56f58b5d6/header.jpg?t=1797580780"
   },
   {
     "appId": 5452510,
@@ -15608,7 +15608,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "recovery_sewers.vid is a first-person horror game with a found-footage aesthetic. On Halloween night, a game of hide-and-seek in the town's abandoned sewers turns into a nightmare when something else joins the game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328570/947269b07b97ec9eb82a63d34ebe378988f62c8f/header.jpg?t=1796439122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328570/947269b07b97ec9eb82a63d34ebe378988f62c8f/header.jpg?t=1797600297"
   },
   {
     "appId": 5452330,
@@ -15779,7 +15779,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Gobble Inn is a no-stress roguelite all about digging! Use powerful tools to dig deep for delicious, rare foodstuffs. Eat dishes to power up. Experiment with builds and gadgets that help you explore the Chasm. Fill your pack with food and cursèd trinkets, and keep the inn supplied with ingredients!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224160/ff09815d1ce7916dacc37339538899ff8d4a4164/header.jpg?t=1795633806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224160/ff09815d1ce7916dacc37339538899ff8d4a4164/header.jpg?t=1797608181"
   },
   {
     "appId": 5466840,
@@ -20379,15 +20379,6 @@ export const verifiedGames: Game[] = [
     "description": "Theseus followed Ariadne’s thread, slew the Minotaur, and became a legend. A century later, monsters have returned to the night roads of Crete. Lead a hero and one companion into the ancient maze, solve its puzzles, survive its battles, and uncover the truth buried beneath a forgotten legend.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303020/40ff62ae2b0adbae995ff4c8fb83d72eb00fe552/header.jpg?t=1792751743"
-  },
-  {
-    "appId": 5423590,
-    "name": "SEAMARK Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Chart your own course in SEAMARK, a maritime adventure of sailing, trading, and naval combat. Visit port towns, buy and sell goods, and command your ship in battle. Discover the world and core gameplay in this demo featuring a portion of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423590/3814966f69cb90dbaa9cb061daea763e4a90c28e/header.jpg?t=1793902075"
   },
   {
     "appId": 5439640,
@@ -71294,15 +71285,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473870/b8e1e6d9932f6744e4120825951ce6b1168e2b45/header.jpg?t=1793235379"
   },
   {
-    "appId": 5423710,
-    "name": "Bonkaboo Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423710/29a20fe9d2a397568f6cf955f0edfa5c9475e0d3/header.jpg?t=1793234289"
-  },
-  {
     "appId": 5410710,
     "name": "Mad Friday Demo",
     "kind": "demo",
@@ -78184,8 +78166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version of the game. El Dorado - Prologue is a strategy city-building game in which you plan, build and develop your settlement to conquer Jukatan and earn the title of The Golden City. Become a leader, whom even Gods will bow to.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410890/header.jpg?t=1721811977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410890/header.jpg?t=1721811977",
+    "coop": false
   },
   {
     "appId": 2722860,
@@ -82099,8 +82081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Prologue is just part of the gameplay that awaits you in the full game. Disco Simulator: Prologue is a game where you play the role of the owner and manager of a music club. Buy equipment, sound system, lighting and decide on the appearance of your club. Make money and have fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2412410/header.jpg?t=1755796671"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2412410/header.jpg?t=1755796671",
+    "coop": false
   },
   {
     "appId": 2638830,
@@ -83233,8 +83215,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A graphic adventure set 200 years in the future in the flooded city of Worcester. Who were the humans? Why did they have to leave? Where are they now? Guide a swan and a duck as they attempt to find out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2412650/header.jpg?t=1696872813"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2412650/header.jpg?t=1696872813",
+    "coop": false
   },
   {
     "appId": 2166530,
@@ -85537,8 +85519,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is just a handful of mini-games that I created as I learn how to use and just play around with my RPGMaker. I created these just for fun, but was happy enough with the results that I wanted to let them be played by people to get their opinions, or any advice they may have.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411760/header.jpg?t=1750966062"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411760/header.jpg?t=1750966062",
+    "coop": false
   },
   {
     "appId": 2398550,
@@ -89596,8 +89578,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Save your beloved from the clutches of the God of the Dead! Symphony of Souls is a rhythm-based platformer about the Greek myth of Orpheus. Traverse the Underworld attempting to reach your goal to the beats of the music. Your performance also affects it, unlocking more elements the better you play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413160/header.jpg?t=1687212083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413160/header.jpg?t=1687212083",
+    "coop": false
   },
   {
     "appId": 2411950,
@@ -89605,8 +89587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control the tank to search the maze for your enemies. Obstacles block the field of view, which you can use to hide, or destroy to create a better view and direction of fire. While firing a cannon can also give away your position, it can also be used properly as bait to attract a target.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411950/header.jpg?t=1698988014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411950/header.jpg?t=1698988014",
+    "coop": true
   },
   {
     "appId": 2437910,
@@ -89650,8 +89632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A fast-paced arena fighter where animal toys seek to recycle each other in a world of plastic and raining buckets. Throw buckets on the heads of other players, push them off a ledge and be the last toy standing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413660/header.jpg?t=1699364014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413660/header.jpg?t=1699364014",
+    "coop": true
   },
   {
     "appId": 2429250,
@@ -90244,8 +90226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Iris, a light spirit, tends to the color of her world with a prismatic mask. One day, darkness envelops the skies and it begins to vacuum away the colors of her beloved Eden. Set out on a journey together to restore this world by dispersing the iridescence that can be found within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411830/header.jpg?t=1685263815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411830/header.jpg?t=1685263815",
+    "coop": false
   },
   {
     "appId": 1683400,
@@ -90586,8 +90568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A friendly crash course in Japanese American history, culture, and community! Inspired by the real stories of the three historic Japantowns of California: San Francisco, San Jose, and Los Angeles's Little Tokyo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413310/header.jpg?t=1684432544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413310/header.jpg?t=1684432544",
+    "coop": false
   },
   {
     "appId": 2403570,
@@ -90658,8 +90640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Step into the shoes of a medieval physicist studying the theory of time travel in &quot;Titor's Time Traveling Tales,&quot; the VR escape room game. While conducting experiments on a strange artifact, you accidentally activate it and find yourself transported to a server room in the distant future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413140/header.jpg?t=1684326697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413140/header.jpg?t=1684326697",
+    "coop": false
   },
   {
     "appId": 705040,
@@ -134859,5 +134841,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008280/8b82bdf999d9f0d5afa4d207bcbc79011b62df27/header.jpg?t=1786379923",
     "coop": false
+  },
+  {
+    "appId": 1814920,
+    "name": "Bombyx",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Psychedelic shmup zones with Gravatar &amp; ZeroG! Fast, fluid, comfortable movement. Challenging enemies, met with powerful weapons. Sandbox gameplay at your own pace. With colorful graphics, interactive music, VR &amp; Controller support.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1814920/header.jpg?t=1682525795",
+    "coop": false
+  },
+  {
+    "appId": 2376310,
+    "name": "Castle War",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this real time strategy game, defeat your friends by destroying their castle. The last player with their castle still standing wins! Players must manage their economy, build their base and defenses, while producing and upgrading their units.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376310/68ba465d680ae0ee2ceea65f22df1e7642516071/header.jpg?t=1746819490",
+    "coop": true
   }
 ];
