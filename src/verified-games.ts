@@ -4457,7 +4457,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Tongue-grapple and pinball-bounce the frog prince across levels to reach the Witch’s Banquet in this hand-drawn 2D platformer. Each whimsical world has its own wacky boss, hidden collectibles, and a unique traversal ability. Grit your teeth! You're gonna CROAK.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4408590/4ffd838cad190760eb15bc91907b93d085da152b/header.jpg?t=1793204483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4408590/4ffd838cad190760eb15bc91907b93d085da152b/header.jpg?t=1797446511"
   },
   {
     "appId": 4634780,
@@ -4596,7 +4596,8 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Set in the depths of the Red Seas, Magnavis is a 1-4 player co-op submarine horror survival game. Manually operate grotesque ship systems powered by living organs, weld catastrophic leaks, and survive with your crew in an abyss where unknown terrors lurk in the absolute dark.",
-    "coop": true
+    "coop": true,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3641260/e6dc52911f7f38b008ed93096ccb5e4de725c3d1/header.jpg?t=1797347221"
   },
   {
     "appId": 3641540,
@@ -4780,7 +4781,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bulgasari: Blocks &amp; Bullets is a multitasking action roguelike where combat and block puzzle happen at the same time. Devour scrap to grow stronger, create your own build, and survive against endless machine hordes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1796888426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1797077929"
   },
   {
     "appId": 5566520,
@@ -4789,7 +4790,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Monster-collecting auto-battler desktop companion. Assemble, customize, strategize elemental synergies, craft powerful skill loadouts, and conquer regions as your squad fights autonomously in fast-paced real-time combat at the edge of your screen while you work, study, or play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566520/7a0ee4bdc06e49d6e09ceca0dd070796b1f1b5ab/header.jpg?t=1796565306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566520/7a0ee4bdc06e49d6e09ceca0dd070796b1f1b5ab/header.jpg?t=1797614887"
   },
   {
     "appId": 5655760,
@@ -4798,7 +4799,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Krakonoš’s elite squadron has vanished, and detective Gustav Mlha is on the case! Explore 10 locations, from a bus stop and timber cottage to a pub and the mayor’s office, in this free demo of a humorous pixel-art point-and-click adventure.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655760/10ab976ca8be36db6d4ae3b89bb6fc4b8e38c295/header.jpg?t=1796048423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655760/10ab976ca8be36db6d4ae3b89bb6fc4b8e38c295/header.jpg?t=1797254075"
   },
   {
     "appId": 5558010,
@@ -4816,7 +4817,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Master the four elements in this incremental bullet heaven. Defeat waves of monsters before an arcane defense system floods the dungeon, and uncover what’s causing chaos in your village.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1796740110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1797642200"
   },
   {
     "appId": 5530640,
@@ -4834,7 +4835,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533940/e6b4196600dbde9f3554e87f158723c9c997d180/header.jpg?t=1796912109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533940/e6b4196600dbde9f3554e87f158723c9c997d180/header.jpg?t=1797098385"
   },
   {
     "appId": 5404300,
@@ -4843,7 +4844,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sail a bluewater cruising yacht through real currents and tides. Plot your course on the chart, then take the helm yourself or engage the autopilot. Dock to resupply and rest before setting sail again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1796389819"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1797310202"
   },
   {
     "appId": 5536390,
@@ -4852,7 +4853,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Glyphwild is a 3D bullet-heaven roguelite where runes combine. Socket a fireball under a lightning rune and fireballs rain on shocked foes. Wire wild rune chains, carve through thousands of creatures and towering bosses across 6 living vales, alone or in online co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1796814845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1797070446"
   },
   {
     "appId": 4633650,
@@ -4870,7 +4871,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A retro-style math RPG where students battle monsters by solving math problems. Explore an epic story, level up your character, and master math. Used by 100,000+ students and teachers.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/9b426d6b7e701e1e305729db62fceb33fa29e853/header.jpg?t=1796055710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/9b426d6b7e701e1e305729db62fceb33fa29e853/header.jpg?t=1797231243"
   },
   {
     "appId": 5099900,
@@ -4879,7 +4880,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A Pomodoro timer, desktop companion, and Steam Inventory game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/09a521417ff804c6e79abf1969ee02b7c1fcf894/header.jpg?t=1796635272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/09a521417ff804c6e79abf1969ee02b7c1fcf894/header.jpg?t=1797557331"
   },
   {
     "appId": 5513350,
@@ -29182,15 +29183,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300740/16c334d762cda9ac164ff2da6c6ac78fa25a3d70/header.jpg?t=1792367494"
   },
   {
-    "appId": 5398860,
-    "name": "Trash Inc. Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn a bankrupt recycling yard into a smooth-running operation in this relaxing incremental management game. Open bags and sort waste by hand, hire a crew, install processing machines, and automate the journey from truck delivery to valuable recycled goods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5398860/2b85fdd2617a07cb3d11230769c7d2e22b960c27/header.jpg?t=1795526105"
-  },
-  {
     "appId": 3146240,
     "name": "Staring Time Demo",
     "kind": "demo",
@@ -30431,15 +30423,6 @@ export const verifiedGames: Game[] = [
     "description": "An asymmetric FPP/TPP shooter with two different game modes. In PvE, hunt ducks solo or in co-op, earn money, and upgrade your gear. In PvP, switch roles and play as a duck against hunters in chaotic 4v4 battles!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348890/296d05403e337394b83686661f8223e294ee6ca1/header.jpg?t=1795105944"
-  },
-  {
-    "appId": 5399280,
-    "name": "Relic Recoil Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cute looks. Serious firepower! Join Ain and Granma in a survivor-style action game with persistent base upgrades. Blast through hordes in machine ruins with guns and drones, bring resources home, and upgrade your favorite weapons and abilities as you push deeper with every expedition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399280/3028886a87d0c9409196ea54a706fe92b45947ef/header.jpg?t=1792313069"
   },
   {
     "appId": 5335140,
@@ -79191,8 +79174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Last Veggies is a 2d top-down shooter roguelite where you play as a farmer or his friends fighting hordes of monsters while trying to save humanity by delivering fresh veggies. Play different maps with different characters and an always changing set of Items and Upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365250/header.jpg?t=1732978803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365250/header.jpg?t=1732978803",
+    "coop": false
   },
   {
     "appId": 2669550,
@@ -82224,8 +82207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to cosmic chaos. This non-stop action arcade will test you to see if you are truly worthy of space travel. The full use of 3d space, five classes of weapons, and upgrades based on alien technology and alternative dimensions make for the most competitive and mind-expanding game out there.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366400/header.jpg?t=1710931018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366400/header.jpg?t=1710931018",
+    "coop": true
   },
   {
     "appId": 2559250,
@@ -85644,8 +85627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is an indie 2D hand-drawn platformer game which takes place in fantasy environment set in Czechia. You will embody a creature consumed by hatred and get revenge on your enemies in this short game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367420/header.jpg?t=1768937025"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367420/header.jpg?t=1768937025",
+    "coop": false
   },
   {
     "appId": 1854400,
@@ -90396,8 +90379,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chrono Crystal is a tower defense game. Spanning across 5 major regions with the Prince and facing numerous challenges, an unprecedented great war is about to break out. Build your towers, upgrade your heroes, and defend your crystal against waves of enemies—until the countdown timer runs out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367500/header.jpg?t=1685643079"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367500/header.jpg?t=1685643079",
+    "coop": false
   },
   {
     "appId": 2347200,
@@ -91170,8 +91153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Michi: a unique blend of Slay the Spire, Teamfight Tactics &amp; Super Auto Pets. Build your Aibo team, climb a 20-floor tower, evolve creatures, and battle rivals. Face the ultimate boss &amp; claim victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366910/header.jpg?t=1683739110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366910/header.jpg?t=1683739110",
+    "coop": false
   },
   {
     "appId": 2396320,
@@ -91431,8 +91414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Here, you will start from scratch and meet like-minded comrades. With wisdom and courage, you set out on a journey to conquer and unite the lands. Use the Strategy system and deploy Frontline, Center, and Rearguard units to fight your opponents in small-scale skirmishes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366000/header.jpg?t=1683283355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366000/header.jpg?t=1683283355",
+    "coop": true
   },
   {
     "appId": 2318590,
@@ -93537,8 +93520,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Echoes of a swashbuckling and treacherous past reverberate through a vast and untamed sea, brimming with riches and danger. In this action-packed adventure RPG, you'll set sail on a journey inspired by the modern classic Hyper Light Drifter, but with a salty, scurvy twist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365570/header.jpg?t=1681848122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365570/header.jpg?t=1681848122",
+    "coop": false
   },
   {
     "appId": 1861090,
@@ -134857,6 +134840,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Join Lynn, a descendant of a long line of whip-wielding warriors, in a 2D adventure through a perilous, abandoned castle filled with treasure.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459460/header.jpg?t=1689989588",
+    "coop": false
+  },
+  {
+    "appId": 5044600,
+    "name": "No More Ground Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Keep climbing higher and higher across the city's rooftops. A high-risk, high-pressure action game where one fall means starting again from the beginning. Tackle obstacles using a variety of parkour techniques, such as wall kicks and wall jumps, and aim for the goal high in the sky.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044600/3b83d198dd60fdb4f1ebb70c5918ae95d0a6407b/header.jpg?t=1786979202",
+    "coop": false
+  },
+  {
+    "appId": 5040530,
+    "name": "Dice'n'Go Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Dice’n’Go is a chaotic multiplayer board game where luck starts the turn - but players decide how it ends. Sabotage your opponents, pull off clever ability combos, and turn terrible rolls into game-winning plays. Expect backstabs, dramatic comebacks, and last-turn twists.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040530/763dba1a2dddce5d57e66cadb1d0501e2a075d34/header.jpg?t=1790881246",
     "coop": false
   }
 ];
