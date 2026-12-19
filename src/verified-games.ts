@@ -1827,8 +1827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "STRAFTAT is a 1v1/2v2 ONLINE first person SHOOTER with quick rounds in over 350 MAPS ; Including all WEAPONS, proximity chat and 4 players FFA.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386720/ea002b484a1346a95d2c28f9bd932285e352f3c6/header.jpg?t=1764157677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386720/ea002b484a1346a95d2c28f9bd932285e352f3c6/header.jpg?t=1764157677",
+    "coop": true
   },
   {
     "appId": 3174070,
@@ -8840,7 +8840,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源，成为传奇战士的最终王者。",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063020/61a29c2c95ea09ca53fda8872734da76eb88cd08/header.jpg?t=1790916476"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063020/61a29c2c95ea09ca53fda8872734da76eb88cd08/header.jpg?t=1797488225"
   },
   {
     "appId": 5026630,
@@ -8975,7 +8975,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396000/019ee21b80dbf1b727b342f5d15b851bcff55fb6/header.jpg?t=1794889403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396000/c03b5d4d8a0b43b22d41f3675f14993a689e409d/header.jpg?t=1797134079"
   },
   {
     "appId": 5226040,
@@ -9055,7 +9055,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Welcome to the world of controlled burning! A casual puzzle game about controlled burning: setting fire to grassland before spring, so the dead grass burns away and the field never turns into forest. You are the one trusted to do it. This demo includes 10 stages, tutorial included. Enjoy!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513500/9295cfc94fd57e779f574d7b15075a04a2d91df4/header.jpg?t=1796965558",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513500/e64fa23209bf9bbdcd20418b28b6ae3bd018050d/header.jpg?t=1797572470",
     "coop": false
   },
   {
@@ -9235,7 +9235,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your mic or type: SAY ANYTHING—the robots understand! In this sci-fi adventure, talk to characters in your own words and command them to manipulate the world as you hunt a spy. Explore a tropical island where machines have real personalities and emotions. Total conversational freedom.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1796689528",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1797625426",
     "coop": false
   },
   {
@@ -9290,7 +9290,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "LASTHIT is an original indie game that blends tactical strategy, roguelike elements, and deck-building. As the commander, you defend against monster invasions by positioning your troops and increasing your combat power—striking with the last hit to eliminate enemies before they go berserk.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533970/4be0c6069ceba04ddaff4949ab559ab3dac2126b/header.jpg?t=1797050029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533970/4be0c6069ceba04ddaff4949ab559ab3dac2126b/header.jpg?t=1797593425"
   },
   {
     "appId": 5288310,
@@ -29433,15 +29433,6 @@ export const verifiedGames: Game[] = [
     "description": "Gradually uncover the world, discover new cities, connect them with roads, and turn a humble settlement into a prosperous kingdom. Develop your economy, unlock new mechanics, and explore the map at your own pace — with no combat and no unnecessary stress.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312940/22d908b2b87cd2c4c5d68b956894f1f20b090fe2/header.jpg?t=1792339828"
-  },
-  {
-    "appId": 5407960,
-    "name": "Pump And Dump Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "It's 1987 and you start in the mailroom. You have eight weeks to get your name on the door. Trade stocks, pump the ones you own, sell to dentists over the phone and keep the SEC off your back. A trading roguelite with scheme cards, a crew to hire and a new run every time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407960/6c4cda548eaf24de2c7f241d9e64693ccab12997/header.jpg?t=1794452206"
   },
   {
     "appId": 5016910,
@@ -77554,8 +77545,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Operation Space Force, a free-to-play team-based shooter that takes place in space. Explore weapon customization and different heroes, your base, fight against enemies, and experience different game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387280/header.jpg?t=1708569992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387280/header.jpg?t=1708569992",
+    "coop": true
   },
   {
     "appId": 2799320,
@@ -78391,8 +78382,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are a banana with a gun! Blast your way through hordes of evil cooks and machines in this survivors-like, action rogue-lite. Collect loot, unlock powerful skills, rally your food allies, and lead them to victory! If you fail, upgrade your character and skills, and rise stronger for the next run!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386560/header.jpg?t=1736518219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386560/header.jpg?t=1736518219",
+    "coop": false
   },
   {
     "appId": 882590,
@@ -86320,8 +86311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project Hardline is a party first person shooter game where two teams fight to capture an uplink station. This uplink station contains vital intel and must not fall into the wrong hands. With every round a team faces, they will come back with better gear. This game is perfect for a party of friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386580/header.jpg?t=1692628528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386580/header.jpg?t=1692628528",
+    "coop": true
   },
   {
     "appId": 2542380,
@@ -91306,8 +91297,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A complete compilation of all four freely released games in the PENS series, each featuring drastically different gameplay styles. Action, comedy, drama and pure ridiculousness await in this cartoony story!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387770/header.jpg?t=1683175620"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387770/header.jpg?t=1683175620",
+    "coop": false
   },
   {
     "appId": 2351770,
@@ -91405,8 +91396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash your primal roar! Conquer the different stages in Adventure Mode, where different enemies will try to stop you. Or test your limits in Endless Mode, where the sky is literally falling! Meteors are crashing down, and the action never stops. Can you beat your highscore?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387100/header.jpg?t=1727954306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387100/header.jpg?t=1727954306",
+    "coop": true
   },
   {
     "appId": 2386610,
@@ -91414,8 +91405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Navigate through the Sky Lands and uncover its secrets to restore their lost harmony. In this first person platformer, use your abilities to reach the end of each level. Observation and skill are the keys to success !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386610/header.jpg?t=1715077219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386610/header.jpg?t=1715077219",
+    "coop": false
   },
   {
     "appId": 2391120,
@@ -91504,8 +91495,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "A greedy AAA game company rules the world with an iron fist. You must join a faction of independent rebels and defeat the tyranny of Everlasting Abundance. Can you succeed? Is it all just a pointless dream?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386710/header.jpg?t=1682606655"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386710/header.jpg?t=1682606655",
+    "coop": false
   },
   {
     "appId": 2210300,
@@ -134858,6 +134849,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Go through the Persistent Realm of your character. As they get deeper and deeper into the artificial dream, things start to go wrong.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420690/header.jpg?t=1791765948",
+    "coop": false
+  },
+  {
+    "appId": 5036890,
+    "name": "FlashTrainer Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "FlashTrainer is a standalone utility designed to build FPS anti-flash muscle memory and reactions. By overlaying a transparent, top-most window on your screen, it simulates incoming flashbang throws and detonations. Currently supports most mainstream FPS games running in borderless or windowed mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036890/d576259870dd3b4d68aeedebd8e6fdc4228e2091/header.jpg?t=1786759428",
     "coop": false
   }
 ];
