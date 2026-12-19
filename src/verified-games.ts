@@ -206,7 +206,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join now and take part in major battles on land, in the air, and at sea.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
     "coop": true
   },
   {
@@ -269,7 +269,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "As the Executive Manager of Limbus Company, lead your group of twelve Sinners, venture into the buried facilities of Lobotomy Corporation, and lay claim on the Golden Boughs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
     "coop": false
   },
   {
@@ -315,7 +315,7 @@ export const verifiedGames: Game[] = [
     "genre": "Командный шутер",
     "description": "Командный геройский шутер с уникальными персонажами.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1796928729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/32426bd27ad8b76d17a19452ffb56f327a1b7fec/header_alt_assets_24.jpg?t=1797461827"
   },
   {
     "appId": 1284210,
@@ -342,7 +342,7 @@ export const verifiedGames: Game[] = [
     "genre": "Тактический шутер",
     "description": "Масштабные тактические операции и командные бои.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/a74c1a427d87ea2bc4ae1988ae7ba2a29cc2bfe8/header_alt_assets_15.jpg?t=1796177710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480"
   },
   {
     "appId": 9900,
@@ -405,7 +405,7 @@ export const verifiedGames: Game[] = [
     "genre": "MOBA · Экшен",
     "description": "Сражайтесь богами мифов в командной MOBA.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437170/951b5662a25aa747ec53d93a4944efbf6f56eb73/header_alt_assets_31.jpg?t=1796126602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437170/header.jpg?t=1797336577"
   },
   {
     "appId": 2429640,
@@ -422,7 +422,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the ranks of the Spiral Knights. Stranded on an alien world, you must explore the ever-changing Clockworks beneath its surface.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/99900/header.jpg?t=1789593263",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/99900/header.jpg?t=1797532818",
     "coop": true
   },
   {
@@ -440,7 +440,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Feel the excitement of flying the Su-25T &quot;Frogfoot&quot; attack jet and the TF-51D &quot;Mustang&quot; in the free-to-play Digital Combat Simulator World!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223750/header.jpg?t=1795693998",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223750/header.jpg?t=1797611872",
     "coop": true
   },
   {
@@ -486,7 +486,7 @@ export const verifiedGames: Game[] = [
     "genre": "Инди · Симулятор",
     "description": "Попробуйте демоверсию необычной космической игры.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541510/07efe4ed569154a0681a02b8fb476c36c23137fb/header.jpg?t=1795366326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541510/98bddd2f516967af087f4dfc2518cabf590ff6d9/header.jpg?t=1797334112"
   },
   {
     "appId": 5208630,
@@ -585,7 +585,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Приключение",
     "description": "Попробуйте демоверсию фэнтезийного приключения.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153840/a533e8d4e50471999633380e3f8d3023f275f8a1/header.jpg?t=1794645963"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153840/a533e8d4e50471999633380e3f8d3023f275f8a1/header.jpg?t=1797325785"
   },
   {
     "appId": 5115550,
@@ -603,7 +603,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Градостроительство",
     "description": "Постройте поселение в демоверсии стратегии.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1796744608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1797516222"
   },
   {
     "appId": 216150,
@@ -692,7 +692,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Fishing Planet® is a highly realistic first-person online multiplayer fishing simulator. Developed by avid fishing enthusiasts to bring you the full thrill of actual angling on your PC. Free-to-Play and just a download away!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/header.jpg?t=1795295743",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/7fb05c7345e028dfdfec90b07fd43dc0c19a7114/header_alt_assets_21.jpg?t=1797364012",
     "coop": true
   },
   {
@@ -710,7 +710,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The tactical depth and iconic heroes of a hardcore MOBA meets the explosive verticality of a 5v5 3D shooter.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/3b33db4543cae4bd3edf720b3a3a5cab3808eea8/header.jpg?t=1793810136",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/6fe96c50fc8e4bc6f001219761ca2b39784b99df/header.jpg?t=1797330296",
     "coop": true
   },
   {
@@ -737,7 +737,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blow off steam and tank turrets in a free-to-play online 7v7 tank shooter! Drive hundreds of tanks, from museum classics to &quot;did-that-ever-exist?&quot; specials, in quick 5 to 7-minute brawls packed with metal mayhem. Play solo or team up with a friend and enjoy smooth action even on modest hardware!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444200/bd64dd64069d31a55e803ca181f4e1b6df7c9ae5/header.jpg?t=1796147274",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444200/9146297248ea533e5b7bfd90ddaa1972cec54354/header_alt_assets_23.jpg?t=1797028220",
     "coop": true
   },
   {
@@ -746,7 +746,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Robots is an online third-person 6v6 PvP shooter—we’re talking dozens of combat robots, hundreds of weapons combinations, and heated clan battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/acbef6f1eb00a8b589dba0c9752f582991608846/header.jpg?t=1796990741",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/acbef6f1eb00a8b589dba0c9752f582991608846/header.jpg?t=1797255600",
     "coop": true
   },
   {
@@ -755,7 +755,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Tanks is a tactical action game with very different gameplay depending on the vehicle type and role. Aside from regular PvP, there are competitive and clan-based modes, special PvE and PvPvE events, and much more. Whether you play to dominate or just enjoy the ride, you'll fit right in.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796832693",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1797596666",
     "coop": true
   },
   {
@@ -764,7 +764,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crossout Remastered - the postapocalyptic MMO action game where you can create a unique design for an armoured vehicle from dozens of parts and then drive it into multiplayer battles raging on land and in the skies alike.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386180/bb6ed52294d8461622661e69785db1005fda02d3/header.jpg?t=1796916160",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386180/bb6ed52294d8461622661e69785db1005fda02d3/header.jpg?t=1797515870",
     "coop": true
   },
   {
@@ -818,7 +818,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Neverwinter is a free, action MMORPG based on the acclaimed Dungeons &amp; Dragons fantasy roleplaying game. Epic stories, action combat and classic roleplaying await those heroes courageous enough to enter the fantastic world of Neverwinter!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg?t=1796254322",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/109600/28fd6a5784a39ce367733a0e66036e160f0ea18a/header.jpg?t=1797353011",
     "coop": true
   },
   {
@@ -854,7 +854,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Goose Goose Duck is a game of social deduction for up to 16 players. Players are separated into different groups that are each assigned a different objective. Complete your team’s objective to win!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/header.jpg?t=1778102536",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568590/header.jpg?t=1797366731",
     "coop": true
   },
   {
@@ -29452,15 +29452,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081760/eccc41a2a774b56dc0e480044740fe098638aeff/header.jpg?t=1794228278"
   },
   {
-    "appId": 5391680,
-    "name": "Windowed Realms Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the kingdom that lives on your desktop for free: pawns that gather on their own, village invasions, the Lair and expeditions through three realms. The demo goes up to tier I, and your save carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391680/a0bcab88742280d4459e6e4b6d8ba372e3fc045a/header.jpg?t=1796165600"
-  },
-  {
     "appId": 5294110,
     "name": "Absolute Dap Demo",
     "kind": "demo",
@@ -57591,8 +57582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Seal: WHAT the FUN&quot; is an omniverse multiplayer party royale game that allows up to 10 players to enjoy a range of compact plays in 10 minutes. Players can customize their characters with variety of effects and features, making the game more interactive and unpredictable.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347910/header.jpg?t=1734054777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347910/header.jpg?t=1734054777",
+    "coop": true
   },
   {
     "appId": 3058190,
@@ -63063,8 +63054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "《异侠传：侠义九州》是一款非常有自己特色的传统MMO即时战斗武侠独立手游。 我们只想干干净净的做点自己想做的玩法，用于致敬这个伟大的游戏时代，在中国游戏的崛起之路上，贡献自己的一份赤诚！ 说实话，我也不知道怎么用简单的话来描述这款游戏，因为我们想拥有好玩独特的内容实在太多！不如我来简单说说“异侠的江湖”里没有点什么吧！ ①没有一键自动 ②没有内购商城充值及一切点卡，月卡，会员卡 ③没有玩家与玩家的任何“交易限制” ④没有上班打卡“一条龙” ⑤没有战力 ⑥没有任务设定“卡进度” ⑦没有职业 ⑧没有坐骑，没有任何现代元素，没有大翅膀也没有宝宝！ ⑨没有等级 ⑩没有数值挖坑",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348070/header.jpg?t=1726715453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348070/header.jpg?t=1726715453",
+    "coop": false
   },
   {
     "appId": 2938830,
@@ -82161,8 +82152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use Capri's gravity manipulation to slingshot across the universe as she embarks on a mission to liberate a forgotten dimension from the clutches of an all-powerful being. Solve puzzles, uncover mysteries, and shatter space-time itself in this snappy sci-fi action platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347350/header.jpg?t=1701302267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347350/header.jpg?t=1701302267",
+    "coop": false
   },
   {
     "appId": 2456860,
@@ -90549,8 +90540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CETERIS Paribus is an educational point&amp;click game aimed at providing basic economics literacy to players 13 and up. Kai is in need of last-minute help with their Economics homework and Pavlos teaches them concepts, terms and events through hidden-object and drag-and-drop mini-games.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347200/header.jpg?t=1795093158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2347200/header.jpg?t=1795093158",
+    "coop": false
   },
   {
     "appId": 2224090,
@@ -93708,8 +93699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Techbrawlogy: Into the RoboDome is a multiplayer split-screen beat 'em up with cartoon-styled characters. Players can cooperate with their team to fight robots, charging up their super meters to perform powerful attacks while doing so.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349460/header.jpg?t=1682463580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349460/header.jpg?t=1682463580",
+    "coop": true
   },
   {
     "appId": 2351820,
@@ -93915,8 +93906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You will answer questions that will reveal things deep within. Some will be uncomfortable, but with great knowledge comes great sacrifice. Can you make it all the way through The Test, and are you SURE you want the answers you seek? For it is time to once again unlock &quot;Secrets of the Soul...&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349550/header.jpg?t=1751133867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2349550/header.jpg?t=1751133867",
+    "coop": false
   },
   {
     "appId": 2312110,
@@ -94140,8 +94131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Something is wrong in the Kaguraverse. An anomaly is creating tears in space-time and causing parallel worlds to converge! It falls upon Kagura-chan, the vessel of the Goddess's will, to get to the bottom of this crisis and return order to the various universes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348120/header.jpg?t=1749282347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348120/header.jpg?t=1749282347",
+    "coop": false
   },
   {
     "appId": 2275350,
@@ -134858,5 +134849,14 @@ export const verifiedGames: Game[] = [
     "description": "Join the Breach Hunter Guild in Chrono Rift, a multiplayer online coop game of fantasy, action and roguelike elements. Defend the world from monster invasions caused by mysterious breaches and uncover the truth behind the phenomenon. Play now!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303910/header.jpg?t=1689282772",
     "coop": true
+  },
+  {
+    "appId": 5034580,
+    "name": "Dive Log: A Focus Voyage Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034580/0d95c3ed77c97600200ca2ede5f042a330624dbc/header.jpg?t=1787158123",
+    "coop": false
   }
 ];
