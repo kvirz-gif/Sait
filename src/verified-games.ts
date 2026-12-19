@@ -28032,15 +28032,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300950/c2eb79a1e0664edf7cbe3a1d7cd147a1538f731a/header.jpg?t=1794875333"
   },
   {
-    "appId": 5465780,
-    "name": "Vape Empire Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run your own vape shop for five days. Stock the shelves, set your prices against a moving market, serve customers at the till and grow your reputation. Your shop is saved, so you can carry on from day six in the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465780/0718f550674ce2450ba03414ad28472f6854005a/header.jpg?t=1794873968"
-  },
-  {
     "appId": 5580930,
     "name": "Raisin Universe Demo",
     "kind": "demo",
@@ -31044,7 +31035,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Crystal Conquest is a free-to-play VR game where you control the elements and battle for victory. Harness the power of fire, water, earth, and air in epic 3v3 MOBA-inspired combat or intense dueling modes!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1796498741"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1797536168"
   },
   {
     "appId": 4191440,
@@ -69824,8 +69815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Collect all of the rarest Bungites and level them up so you can show them off to your friends! Gather Bungcoin to get rarer Bungites, debate them, and watch their stats grow to infinity!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2466520/header.jpg?t=1717633039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2466520/header.jpg?t=1717633039",
+    "coop": false
   },
   {
     "appId": 2717710,
@@ -77735,8 +77726,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Blue Squid Theme Parks presents the VR simulator of their most popular ride The Dark Zone. No need for long trips, now you can experience this iconic ride from the comfort of your own home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467510/header.jpg?t=1707528938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467510/header.jpg?t=1707528938",
+    "coop": false
   },
   {
     "appId": 2527360,
@@ -80822,8 +80813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you ready?! Make some noise (and some enemies) in this action-packed party shooter for 4! Utilize your unique energy shots, power-up your attacks with an array of pick-ups, and get set to take down the competition!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467410/header.jpg?t=1763467304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467410/header.jpg?t=1763467304",
+    "coop": true
   },
   {
     "appId": 2467400,
@@ -80831,8 +80822,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PARRY ROBOT is a 3D action game where you play as a tiny but agile robot, “PAR 12-H”. Using the game’s “Parry System”, you are tasked with overcoming the mysterious, hulking “TB 001-L”…a massive automaton who’s set its eyes on your metallic hide!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467400/header.jpg?t=1763467411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467400/header.jpg?t=1763467411",
+    "coop": false
   },
   {
     "appId": 2192350,
@@ -81173,8 +81164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your parents left for the night, and you stayed at home alone, you were bored and you decided to call the Jester (Joker), but something went wrong... It looks like you succeeded, now the jester wants to play with you, hide and don't let him catch you, find a way to call the jester away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467790/header.jpg?t=1732459839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467790/header.jpg?t=1732459839",
+    "coop": false
   },
   {
     "appId": 2679760,
@@ -81506,8 +81497,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dreamscape Abyss is a game where you explore the ever-changing and surreal worlds inside of your dreams. Collect items to help you discover even more obscure areas as you delve deeper into your dream world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467830/header.jpg?t=1699640365"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467830/header.jpg?t=1699640365",
+    "coop": false
   },
   {
     "appId": 2307260,
@@ -85160,8 +85151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A chaotic educational game set in ancient Greece!Become the fictional philosopher Epistemonos and defeat the scholars who stand in your way!Drag blocks to merge them and defeat the enemies.Immerse yourself in a topsy-turvy story set in ancient Greece, with a focus on the Acropolis.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467720/header.jpg?t=1697100841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467720/header.jpg?t=1697100841",
+    "coop": false
   },
   {
     "appId": 2494370,
@@ -85889,8 +85880,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FREE PROLOGUE! Robin Hood - Sherwood Builders is an action-adventure RPG with base-building elements, where you take on the role of a classic hero who stands up to the tyranny and injustice that haunts Sherwood. Fight, craft, steal, and of course help the local people grow and prosper.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2465830/header.jpg?t=1740572164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2465830/header.jpg?t=1740572164",
+    "coop": false
   },
   {
     "appId": 2524490,
@@ -86393,8 +86384,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Kebab Simulator: Prologue is the perfect experience for running your dream restaurant and cooking delicious foods! Take the first steps of a perfect restaurant businness! Experience main game mechanics and be ready for the full version!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2466680/b8c53d1e1ff6456f70a62a8d3a9793e75bb1d727/header.jpg?t=1780676834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2466680/b8c53d1e1ff6456f70a62a8d3a9793e75bb1d727/header.jpg?t=1780676834",
+    "coop": false
   },
   {
     "appId": 2349760,
@@ -86519,8 +86510,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slimegeon is a 3D third-person roguelike dungeon-crawler game where the player runs through dungeons and possesses defeated enemies to use their abilities and takedown bosses to continue to the next floor. Through the dungeon, the player can level up the unique skill trees for each enemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468120/header.jpg?t=1689393146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468120/header.jpg?t=1689393146",
+    "coop": false
   },
   {
     "appId": 2182790,
@@ -134859,6 +134850,15 @@ export const verifiedGames: Game[] = [
     "genre": "Racing",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977240/40f7219281dd641092f9b5ee3b76325436186463/header.jpg?t=1785217942",
+    "coop": false
+  },
+  {
+    "appId": 2163730,
+    "name": "Color Zone",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Protect your Color Zone against other people!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163730/header.jpg?t=1688058813",
     "coop": false
   }
 ];
