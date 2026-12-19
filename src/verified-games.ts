@@ -10410,15 +10410,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541590/ae7914636c0fc7507229a778fffb782667679693/header.jpg?t=1794387486"
   },
   {
-    "appId": 5428350,
-    "name": "Mojo Is Loved Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Free demo. Mojo invites his ex and an old friend to hear his new EP. Their kindness is real... until the room starts rewriting every sign of rejection. A short psychological horror visual novel about love, reassurance, and the cost of demanding certainty.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428350/6b8b98da3288f3488607f8bca0e2a77ed06a1d96/header.jpg?t=1796712475"
-  },
-  {
     "appId": 4084350,
     "name": "The Lurid Age",
     "kind": "free",
@@ -15315,15 +15306,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410040/65d5a7b4af74e45c064f3c70dc28080b1e1c7bc1/header.jpg?t=1793363661"
   },
   {
-    "appId": 5428480,
-    "name": "Making Room? Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Free demo. An unpaid-rent argument leads Var to a house book that changes her housemates whenever they cross the kitchen threshold. A short psychological horror visual novel about living together, resentment, and making other people easier to bear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428480/f6b9953e4b4ed2038f36c089f1836ca384b161be/header.jpg?t=1796712474"
-  },
-  {
     "appId": 5436140,
     "name": "西部打打 Demo",
     "kind": "demo",
@@ -17328,7 +17310,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Your uncle Jeff left you his game shop, and it's been ransacked. Put over 25,000 things back where they belong in this first-person physics sim. Dig through the heaps, unlock rooms, upgrade your tools, and tidy up alone or with up to 3 friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582260/8a468d1125da2de373967a8c981e8aa9867c963b/header.jpg?t=1795549965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582260/8a468d1125da2de373967a8c981e8aa9867c963b/header.jpg?t=1797204195"
   },
   {
     "appId": 5576350,
@@ -17436,7 +17418,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Nailong Battle is a lighthearted 2D survival shooter. Your round Nailong auto-fires at endless waves while you dodge, growing stronger with gold and XP. Pick two of five active skills, then take on bosses and Steam leaderboards.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533560/ad419e53c37a8a6f7d97fa2b732ceff27c9237e4/header.jpg?t=1795486607"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533560/ad419e53c37a8a6f7d97fa2b732ceff27c9237e4/header.jpg?t=1797325793"
   },
   {
     "appId": 3441590,
@@ -17463,7 +17445,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670040/08d249a6afda48113e61bb4d4aa138e42fc8b19c/header.jpg?t=1795468629"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670040/08d249a6afda48113e61bb4d4aa138e42fc8b19c/header.jpg?t=1797122488"
   },
   {
     "appId": 5664880,
@@ -17472,7 +17454,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664880/f21c66ea4bf52a5c1c82df37b7aca270b3dc65fd/header.jpg?t=1796646100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664880/5ff484fbfe82032451123907593fed8aa96e0ea4/header.jpg?t=1797404119"
   },
   {
     "appId": 5669310,
@@ -17769,7 +17751,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331290/1b1ca7222fd8a744dbb7413d07ef777eefde4b85/header.jpg?t=1793963347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331290/53f1e80fe804419c1c073200fafadde649af6ccc/header.jpg?t=1797621394"
   },
   {
     "appId": 5477990,
@@ -17805,7 +17787,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free demo of Things Left Unsaid, a tiny cozy ASMR game. Spend three quiet days piecing five broken antiques back together and finishing them with all five hand tools, then haggle with collectors at the counter, including two rounds of the Curio Gathering.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232430/6ba131af3b6e8dc51f505f13b279d76cc2187d25/header.jpg?t=1796719506"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232430/6ba131af3b6e8dc51f505f13b279d76cc2187d25/header.jpg?t=1797493716"
   },
   {
     "appId": 5412780,
@@ -17832,7 +17814,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A cute neon bullet-heaven roguelite. One cat, one catnip trip, ten thousand mice. Auto-fire weapons that mutate at Lv10 and Lv20, two bosses from the cat's dream, and a SSS combo to chase. Play the first chapter free — your wishlist unlocks the rest.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437050/96c2945b20df5e7c1700690f9bd3ebd6abdbaea5/header.jpg?t=1793169439"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437050/96c2945b20df5e7c1700690f9bd3ebd6abdbaea5/header.jpg?t=1797205665"
   },
   {
     "appId": 5423680,
@@ -17850,7 +17832,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The demo of The Hero's Road: the first two acts in full. 140 relics, 146 encounters, 100 foes, 40 origins. The fight plays itself - what you carry, where you walk and which tactic you pick decide the outcome.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228360/3c190415fc849df9e56d5c162297635bde244ee9/header.jpg?t=1793160415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228360/9948c3aa7ce3516189202093aea0b059d44ee49f/header.jpg?t=1797524260"
   },
   {
     "appId": 5472480,
@@ -20596,15 +20578,6 @@ export const verifiedGames: Game[] = [
     "description": "Would you like to win $1,000,000? Survive the night at the Hotel Stardust, capture every anomaly on camera, and the prize is yours. Be careful, some anomalies aren't very friendly.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066350/7f255519797b223bb897cf91728a969c0c48cfa6/header.jpg?t=1794848170"
-  },
-  {
-    "appId": 5428170,
-    "name": "Retro Game Collector Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Start your collection in this free five-day demo. Open second-hand game lots, inspect your finds, fill your shelves and connect old consoles by hand. Try the built-in minigames on the CRT and discover the stories tucked inside old boxes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428170/d2d604fb75830e852710c39987b16695d59a9ca0/header.jpg?t=1796882441"
   },
   {
     "appId": 5308060,
@@ -70400,8 +70373,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Saloon Simulator Prologue lets you restore an abandoned Saloon and discover that managing it isn't just about creating drinks and meals. Clean up, organize, and choose the right friends - all to become the most recognizable business in the Wild West!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419710/6dadf4837fd04fa0fa924fc51e7c58f795778ca4/header.jpg?t=1757331420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419710/6dadf4837fd04fa0fa924fc51e7c58f795778ca4/header.jpg?t=1757331420",
+    "coop": false
   },
   {
     "appId": 1843050,
@@ -81749,8 +81722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Universo is a platform that allows companies to create projects virtually, using our technology. With Universo, it is possible to rent virtual spaces for projects, parties, events, concerts, meetings and much more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420290/header.jpg?t=1700359871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420290/header.jpg?t=1700359871",
+    "coop": true
   },
   {
     "appId": 2556740,
@@ -82442,8 +82415,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "How does one confront the unfathomable horror of knowing too much, of peering into the abyss and finding a reflection of their own insignificance? Story-driven point-and-click adventure game with tons of lore and intriguing concepts about the universe, bio-experiments, and life itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420860/header.jpg?t=1756155091"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420860/header.jpg?t=1756155091",
+    "coop": false
   },
   {
     "appId": 2618880,
@@ -82964,8 +82937,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Featuring a blend of 2D adventure and visual novel. Chapter 1 is the very beginning of the grim tale about a village inhabited only by children who follow savage pagan traditions. A young witch Kyrphel, along with her sisters, are bound to perform a macabre Ritual in order to save their village.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420330/header.jpg?t=1795206055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420330/header.jpg?t=1795206055",
+    "coop": false
   },
   {
     "appId": 2484340,
@@ -83236,15 +83209,6 @@ export const verifiedGames: Game[] = [
     "description": "The Ultimate Hardcore Engineering Game",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693930/27ad26375db123f68b538c130b2eae0652f09b42/header.jpg?t=1796928038"
-  },
-  {
-    "appId": 5427310,
-    "name": "ROTORORA Drone Racing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The shortest route is not always the fastest! Try two colorful courses in this 8-drone racing demo. Climb, dive, take boost detours and battle with missiles, rapid fire and barriers. Race CPU rivals or play online using your Steam account.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427310/579c8291f7750beceb086b404ffdd9bb8273de3e/header.jpg?t=1792549797"
   },
   {
     "appId": 5043860,
@@ -90416,8 +90380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Butterflies is a video game about inline skating and graffiti. Apparently some people did that before, but they don't seem like they'll be doing it anymore.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420050/header.jpg?t=1747871241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420050/header.jpg?t=1747871241",
+    "coop": true
   },
   {
     "appId": 2382730,
@@ -134859,6 +134823,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "o7 is an infinite vertical scroller where the floor is Lava, you have to go up as fast as possible and try to stay alive.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2372620/header.jpg?t=1738058464",
+    "coop": false
+  },
+  {
+    "appId": 4983690,
+    "name": "Homicide Desk Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983690/1e3effd7f0099784b5f2d03af60f464e904ece18/header.jpg?t=1786372672",
+    "coop": false
+  },
+  {
+    "appId": 4997540,
+    "name": "Blokkit Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997540/fde2722d4ee197a7aacf8aad01b117b4d9e9543b/header.jpg?t=1786091126",
+    "coop": false
+  },
+  {
+    "appId": 4039920,
+    "name": "碧海六重奏 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "You are a hero who saved the world, but you were killed by your own bride. Who is the mastermind behind the six girls surrounding you? Survival &amp; Love Suspense AVG!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039920/5c94858eb0f3fd3ecde93e6c6b344ba2b54ba196/header.jpg?t=1792421898",
+    "coop": false
+  },
+  {
+    "appId": 4990810,
+    "name": "1930: Farm Manager Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990810/0a672447d3e165383e704410e5ce41279bb1d1cb/header.jpg?t=1786090237",
     "coop": false
   }
 ];
