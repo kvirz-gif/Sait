@@ -13038,15 +13038,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503560/521f494cee4c4f466293c5d4c92c666c39e0c445/header.jpg?t=1797617634"
   },
   {
-    "appId": 5464300,
-    "name": "AMIDA Q Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "AMIDA Q is a high-difficulty amidakuji (ladder lottery) puzzle game. Place pieces to complete the ladder and guide the balls flowing in from the left to their lanes, in the specified order. New gimmicks keep appearing as you progress, making the ladder ever more complex. Dynamic and dramatic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464300/f64d26d15a4d447eb77b520c50ae21499e89a49c/header.jpg?t=1793492666"
-  },
-  {
     "appId": 5338910,
     "name": "Grace Demo",
     "kind": "demo",
@@ -13216,15 +13207,6 @@ export const verifiedGames: Game[] = [
     "description": "Pick a cat and a place, and a slow stroll begins. Wander through gently changing scenery as your cat grows, little by little, into a shape all its own. Keep it in a small window on your desktop while you work, or walk together with your Steam friends.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425050/791e873741dcd68bf521a2e2c557aa61712b2ed6/header.jpg?t=1793455256"
-  },
-  {
-    "appId": 5465420,
-    "name": "Tidyspell Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tidyspell is a cozy first person magic tidying game. Lift and place every object with your wand, catch invisible thieving spirits, fly on your broom, brew potions and step through doors into rooms that are bigger on the inside.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465420/2f37109b43bf937955624b09f92cdf906b45e559/header.jpg?t=1793454195"
   },
   {
     "appId": 5493040,
@@ -17745,15 +17727,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349250/1869ffeee2d74bef7a4471ccfcf2c53c57e1b556/header.jpg?t=1793719414"
   },
   {
-    "appId": 5465020,
-    "name": "One More Shake Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Shake vending machines, collect cans, earn money and scrap, buy upgrades and automate your progress in this colorful incremental idle game. Keep improving your setup and make every shake count.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465020/f9b7b84615022cdf7b7497d7dc9a3cbd71241c40/header.jpg?t=1793173614"
-  },
-  {
     "appId": 5309430,
     "name": "Time O'clock: The Mask of Crime Demo",
     "kind": "demo",
@@ -19300,15 +19273,6 @@ export const verifiedGames: Game[] = [
     "description": "A Strange School: multi‑perspective horror puzzle‑RPG. You are Kaishiniang, trapped in a weird other‑dimensional school. Flee ghosts, avoid traps, solve puzzles. Uncover dark campus legend secrets. Survive and escape the nightmare.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548410/e3590c9c48b079af7b32382ac4311d214a7ac445/header.jpg?t=1793066992"
-  },
-  {
-    "appId": 5465460,
-    "name": "Crossroads: Forgotten Paths Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A light-hearted adventure that whisks you around the micro-fantasy land of Bargvia, join The Mages guild, meet The First Mage, explore The Undercroft, engage with colourful locals and grind in enemy-filled Micro-Dungeons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465460/d4852a88850d550fcc8d2a665a42997ef2a6a8ea/header.jpg?t=1793063978"
   },
   {
     "appId": 5409650,
@@ -30504,7 +30468,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Multiplayer Cyberpunk Card Battler &amp; Incremental Hub. 33+ factions, 1,200+ cards. New Roguelite game modes: Raid Boss, Chaos Brawl, Auto Battle, Draft Arena &amp; Gauntlet. Includes Dark Web, Souls &amp; Star Power Idle Games. Sell your soul in the Glitch Arcade. Fight online or go dark. Play Solo offline.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4233260/d58304a987cf6f958db5ee9a79b849ee8fdb45c5/header.jpg?t=1795408126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4233260/d58304a987cf6f958db5ee9a79b849ee8fdb45c5/header.jpg?t=1797378291"
   },
   {
     "appId": 3697860,
@@ -30828,7 +30792,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Maestro Level Editor is a Virtual Symphony Orchestra Simulator and the Level Editor for Maestro VR. Build your orchestra, mix real audio, bring musicians to life with MIDI and MusicXML, add the full score and share your levels on Steam Workshop.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294210/ed6af659a6166f402dd89d317ebf92f28e7dfefc/header.jpg?t=1793346224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294210/ed6af659a6166f402dd89d317ebf92f28e7dfefc/header.jpg?t=1797286113"
   },
   {
     "appId": 4222290,
@@ -30918,7 +30882,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Race through three colourful circuits in BrownDog Rush, the arcade racer in BrownDogGames. Take on AI or Steam friends, chase three-lap times, then use the included Creator and RigLab tools to customise sounds, drivers and level decorations.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200550/1a62fd6647b7366c84d1929b14fa4b58c10a2263/header.jpg?t=1796302682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200550/1a62fd6647b7366c84d1929b14fa4b58c10a2263/header.jpg?t=1797286017"
   },
   {
     "appId": 2725230,
@@ -54303,15 +54267,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490430/dceadaa545e5f12a91580a77ac6358fa1201e619/header.jpg?t=1793825620"
   },
   {
-    "appId": 5464360,
-    "name": "Hellobnb Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the opening chapter of HelloBnb Simulator: renovate a run-down house on a Greek island, turn it into a vacation rental, welcome guests and start your beach business. Wishlist the full game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464360/5f280e1bf4c006a2da9b2f9a492b37096fbdc98e/header.jpg?t=1793955654"
-  },
-  {
     "appId": 5487870,
     "name": "Refracted Demo",
     "kind": "demo",
@@ -74679,15 +74634,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089050/a288275ce72aeafa4b487e5f2679e3085070f5c7/header.jpg?t=1793097956"
   },
   {
-    "appId": 5463840,
-    "name": "Mines and Magic Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Try Mines and Magic, a fantasy strategy game about building an army, developing your economy, and defending your castle. The demo includes the first three levels of the campaign and multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463840/f100494fb207c832a920e09be5e335af9bfbd8d5/header.jpg?t=1793609429"
-  },
-  {
     "appId": 5227450,
     "name": "Shrooms Demo",
     "kind": "demo",
@@ -77465,8 +77411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "inFINIte Robotics is a visual novel game that is set in a fantasy world filled with modern technology. The premise of the game is to find out the mystery of the world and learn about electronics by solving puzzles!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464980/header.jpg?t=1706866809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464980/header.jpg?t=1706866809",
+    "coop": false
   },
   {
     "appId": 2121150,
@@ -85925,8 +85871,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lusófona Games Collection 2023 is a selection of four distinct experiences, ranging from puzzle and exploration games to more action oriented ones. These experiences summarise the diverse work produced by our students, during their project based classes while attending the Video Games degree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464630/header.jpg?t=1691587192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464630/header.jpg?t=1691587192",
+    "coop": false
   },
   {
     "appId": 1104920,
@@ -88526,8 +88472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Be sure to become the King of the Kingdom of Jerusalem!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2463830/header.jpg?t=1689840025"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2463830/header.jpg?t=1689840025",
+    "coop": true
   },
   {
     "appId": 1401500,
@@ -134859,6 +134805,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this retro action game, the player controls a mysterious ronin, navigating the rooftops and alleys of a rainy city as they are hunted by a team of elite assassins.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2055090/header.jpg?t=1673571117",
+    "coop": false
+  },
+  {
+    "appId": 4971150,
+    "name": "CLUTCHED! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4971150/35f3b04251ad7a435c66454d3dfd4a203e819817/header.jpg?t=1785932529",
+    "coop": false
+  },
+  {
+    "appId": 4782670,
+    "name": "AstroSki Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Astro Ski is a VR Arcade game that takes players to race on skis in different planetary environments, with unique features for each planet!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782670/6babf2d59ed96fc3b3f511b76f4cd6b2a6d38208/header.jpg?t=1785246261",
+    "coop": false
+  },
+  {
+    "appId": 4948910,
+    "name": "Senti Metrica Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948910/4fc118fcaa239dc84ab36b0859775d5aa783c971/header.jpg?t=1788553410",
+    "coop": false
+  },
+  {
+    "appId": 4435910,
+    "name": "Possessed Kingdom Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "A turn-based roguelike deckbuilder. Play cards to balance your economy, defenses and army. Read the enemy, draw your army’s route, and choose when to strike.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435910/247f90474f8bfbc2846721fe418d0caf14b57cda/header.jpg?t=1792577672",
+    "coop": false
+  },
+  {
+    "appId": 4959680,
+    "name": "Deckrage Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959680/0aed75f7f6764188435e49f501f8728049359bf5/header.jpg?t=1785222371",
+    "coop": false
+  },
+  {
+    "appId": 4977240,
+    "name": "cargame123 Demo",
+    "kind": "demo",
+    "genre": "Racing",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977240/40f7219281dd641092f9b5ee3b76325436186463/header.jpg?t=1785217942",
     "coop": false
   }
 ];
