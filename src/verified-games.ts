@@ -1720,7 +1720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Destroy endless waves of alien ships that have all but wiped out humanity in this long form, unfolding, sci-fi idle game. Customize your ship with different weapons and defenses to defeat specific enemy types and utilize a ton of different systems to increase your overall power.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471100/header.jpg?t=1795723525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471100/header.jpg?t=1795723525",
+    "coop": false
   },
   {
     "appId": 200210,
@@ -13434,15 +13435,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497260/418841198b46c6711b2d774398574c336093cd7a/header.jpg?t=1793664017"
   },
   {
-    "appId": 5466880,
-    "name": "Punch Your Way Out Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A free taste of Punch Your Way Out, the first person digging game for 1 to 4 players. Punch through the first 10 metres or so, vacuum the rubble, sell it and buy your first upgrade. Your run carries over into the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466880/f6835f68ce073d1d527593e6ff5758813b424df8/header.jpg?t=1794333293"
-  },
-  {
     "appId": 5450870,
     "name": "Drifteo Demo",
     "kind": "demo",
@@ -17482,15 +17474,6 @@ export const verifiedGames: Game[] = [
     "description": "A cosy management game on a hidden magical train, where you build rooms and workshops for goblins, witches, fairies, ghosts and vampires. Keep the Five Houses happy and spend the Veil wisely: the same magic that powers your train and keeps it hidden.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469510/03f6f0862be39a172fd72e8cbb4ec2972a97b5dd/header.jpg?t=1793199352"
-  },
-  {
-    "appId": 5467160,
-    "name": "Dark And Me Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Dark and Me, a dark, wordless puzzle-platformer in black and white. Guide a small creature with glowing eyes through a deadly forest: push crates, pull levers, swing on ropes, ride a raft over tar and escape a giant spider. Two and a half chapters, 54 rooms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467160/5fbf5a290183f6b71d32b952d3426d48a1fd89ed/header.jpg?t=1794166420"
   },
   {
     "appId": 5426100,
@@ -31907,7 +31890,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build a unique team, where each character has a random weapon, race and class. Strong combinations of heroes, enhanced by the ballad creation system and jelly dwarfs, will capture your adventure in history!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803580/header.jpg?t=1764336617",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803580/header.jpg?t=1797492744",
     "coop": false
   },
   {
@@ -32385,7 +32368,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Draw toward 20. Turn the tables with + cards. TWENTY+ is a head-to-head card game with a shared deck numbered 1 to 11. Draw, stand, or change the target itself. Read your opponent's hidden card and time your + cards to swing the match. Play online or against the CPU.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242160/6d303f01f1b8a038be6fc685571c1388f665c86c/header.jpg?t=1795445759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242160/6d303f01f1b8a038be6fc685571c1388f665c86c/header.jpg?t=1797314088"
   },
   {
     "appId": 5550010,
@@ -32412,7 +32395,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A free online 1v1 tactics game combining chess-inspired movement with deckbuilding. Build a 24-card deck, move your pieces, and use cards to outmaneuver your opponent. Contest river chests, adapt to spreading danger zones, and defeat the enemy commander. All battle cards are unlocked.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403440/44f5e8194f8f78c9159abad31df466f0c6f41c1d/header.jpg?t=1794641905"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403440/9f9057b5b296b995ef4094ccfc649214d7e09586/header.jpg?t=1797690696"
   },
   {
     "appId": 5558800,
@@ -65477,8 +65460,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Uncover the secrets of a world created and destroyed by Runes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2469990/header.jpg?t=1728030840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2469990/header.jpg?t=1728030840",
+    "coop": true
   },
   {
     "appId": 2802350,
@@ -80903,8 +80886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pirates of Rectangular is a small indie game in which you fight against pirates in the Rectangular Seas on behalf of the Shape Alliance. Maneuver your ship as skillfully as possible and sink your opponents to end the discussions about the best shape of the geometric world once and for all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470420/header.jpg?t=1701453755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470420/header.jpg?t=1701453755",
+    "coop": false
   },
   {
     "appId": 2684790,
@@ -84566,8 +84549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take the title for the fastest Jumpah alive, and in the process make your friends hate their lives! Parkour, Spleef, Rage, anger, frustration, despair, depression, and lots of colors! What more could you ask for? New maps and game modes coming soon :)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470690/header.jpg?t=1702840086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470690/header.jpg?t=1702840086",
+    "coop": true
   },
   {
     "appId": 2096220,
@@ -86213,8 +86196,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A squad-based strategy RPG set in an alternate old west. Build your crew and manage their skills and equipment as you fight your way through bandits and beasts alike in a procedurally-generated valley to reach the promised land of WestHalla.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468440/header.jpg?t=1767451568"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2468440/header.jpg?t=1767451568",
+    "coop": false
   },
   {
     "appId": 1728980,
@@ -86267,8 +86250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle royale game with realistic world maps and characters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470740/header.jpg?t=1690293776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470740/header.jpg?t=1690293776",
+    "coop": true
   },
   {
     "appId": 2491360,
@@ -134859,6 +134842,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Protect your Color Zone against other people!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163730/header.jpg?t=1688058813",
+    "coop": false
+  },
+  {
+    "appId": 4749480,
+    "name": "A Possum's Favorite Game: A Weapon? A Monster? A Child.",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "After a receiving a distress call from a young male, officer Miriam Kelly is tasked to tend to the caller's residence to further investigate the reasoning behind it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749480/79f9c4eba5b7221e93575674326e23c1088a5533/header.jpg?t=1793375740",
+    "coop": false
+  },
+  {
+    "appId": 4811450,
+    "name": "FABLED Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811450/17f02f79edc1fa9bcb16c5ebd9e8d20b2bda9b5f/header.jpg?t=1785073751",
     "coop": false
   }
 ];
