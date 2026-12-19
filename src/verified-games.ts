@@ -19869,15 +19869,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395880/c2d584a5ec2a7b52761be88ebf82284e3734d52b/header.jpg?t=1792961169"
   },
   {
-    "appId": 5435440,
-    "name": "Hypernet Explorer Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Roguelike immersive sim set in esoteric post Y2K Europe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435440/cd22a7c716c27803f3b2e08d63b2e12938adbe00/header.jpg?t=1792959115"
-  },
-  {
     "appId": 5427320,
     "name": "Dajimo Arena: Team Showdown Demo",
     "kind": "demo",
@@ -20937,7 +20928,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "This demo contains Act 1 of A Cultivator's Death. It involves a few hours of gameplay, as well as every aspect of the game and 4 bosses. The full game will consist of three Acts.---Do you ever wonder how YOU would fare if Earth was suddenly overrun by monsters? This is your chance to find out!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371230/3c2e45dbdae23f45fbb590ff8883cdbfcd05a979/header.jpg?t=1792775072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371230/3c2e45dbdae23f45fbb590ff8883cdbfcd05a979/header.jpg?t=1797332972"
   },
   {
     "appId": 5344370,
@@ -21072,7 +21063,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Grow a living ant colony in this free demo. Click to gather, recruit six ant castes with their own jobs, and watch them carry food, brood and soil through a cross-section nest. No time limit, and your colony can carry into the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436790/dab21a8964e6e41865695d53df95a62e51026242/header.jpg?t=1793128188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436790/dab21a8964e6e41865695d53df95a62e51026242/header.jpg?t=1797352315"
   },
   {
     "appId": 5427030,
@@ -21090,7 +21081,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Hungry Ghosts is a wild tower defense roguelike where you exorcise hungry ghosts with magical desserts and drinks! Play as a fearless witch and her various companions with unique powers, upgrade your dishes, and unleash powerful synergies to survive haunted waves and defeat bosses.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430890/773854b0b1e761dbefe84a75eed10d44e74dac0d/header.jpg?t=1793278308"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430890/7d6ba3790070c7d9c0e6f61a8d14617731a3c9ad/header.jpg?t=1797336340"
   },
   {
     "appId": 5436170,
@@ -21099,7 +21090,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try REFLECT89, a fast-paced arcade roguelite, for free. Choose CORE or AURA, reflect enemy projectiles and chain Perfect Reflections. Clear the waves, defeat the 1980 boss, beat your high score and compete on the global Steam leaderboard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/db9e223313e3b620347abc2fde60696d8b1b4857/header.jpg?t=1796232249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/db9e223313e3b620347abc2fde60696d8b1b4857/header.jpg?t=1797447846"
   },
   {
     "appId": 5425500,
@@ -21108,7 +21099,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A turn-based world-conquest strategy game on a ruined Earth. Recruit heroes sponsored by spirits of history and myth, unify your region, then fight across the world in 3x3 formation battles where every unit is led by a hero.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1796894043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1797538437"
   },
   {
     "appId": 5430290,
@@ -22124,8 +22115,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "They have been gone for millions of years, and have returned to reclaim our home! Make your way to emergency bunkers to survive, while avoiding these dangerous creatures, who will find you if you don't move quick!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431380/52f8d0b3b25f7fb48d3e6e1f6c0f18730bf1f12e/header.jpg?t=1778036746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431380/52f8d0b3b25f7fb48d3e6e1f6c0f18730bf1f12e/header.jpg?t=1778036746",
+    "coop": false
   },
   {
     "appId": 3892820,
@@ -74198,8 +74189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;Chaos Sea&quot; is an easy real-time strategy development game, where you play a land floating in chaotic waters. Build your base, recruit your heroes, defeat and capture monsters, match traits and equipment, and reach the depths of the sea.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430860/header.jpg?t=1717008236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430860/header.jpg?t=1717008236",
+    "coop": false
   },
   {
     "appId": 1133580,
@@ -78149,8 +78140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Stranded for unknown reasons in the lower orbit of a purple gas giant, you are kind of just chilling out. You should probably get on with your mission. There's still plenty of time, though.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431130/header.jpg?t=1723462835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431130/header.jpg?t=1723462835",
+    "coop": false
   },
   {
     "appId": 1958140,
@@ -79004,8 +78995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "BlueSuburbia is a haunted world where you explore poems through immersive environments. Seek out dark secrets, confront your demons, and delve deeper into a dream that dances between beautiful and terrible. Explore forgotten dreamscapes and open worlds on your quest to find hope.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431510/header.jpg?t=1704998370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431510/header.jpg?t=1704998370",
+    "coop": false
   },
   {
     "appId": 2406030,
@@ -82883,8 +82874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Buckle up! Bumper Arena is a party game in which you drive a bumper car through a series of arenas featuring different mini-games. Bump and bounce your opponents off the walls, earn the most points during the round and try to win the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431850/header.jpg?t=1727696145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431850/header.jpg?t=1727696145",
+    "coop": true
   },
   {
     "appId": 1999850,
@@ -85196,8 +85187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Strongblade is a match-3 puzzle game where you play as Sean the Mouse. Travel through a captivating world filled with puzzles, outsmart cunning villains, befriend charming animals, and build unique camps.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430830/header.jpg?t=1794564629"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430830/header.jpg?t=1794564629",
+    "coop": false
   },
   {
     "appId": 2530670,
@@ -89291,8 +89282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The Dark Climb is a challenging, third person, resource-based, stealth game in which you try to reach the end of a dark and dangerous map. You are equipped with a light source, which is directly bound to your life in the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431830/header.jpg?t=1687385412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431830/header.jpg?t=1687385412",
+    "coop": false
   },
   {
     "appId": 2417990,
@@ -134859,6 +134850,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "On the night of the full moon, a handful of children have seemingly disappeared in the sleepy seaside town of Mistyvale Oaks. Solve word search puzzles to track down leads, uncover clues, and solve the mystery of the ghost ship in this narrative puzzle adventure game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022450/2fa226ae1529507dab2347126eaa3f7ccf2049f6/header.jpg?t=1785940415",
+    "coop": false
+  },
+  {
+    "appId": 753970,
+    "name": "Mafia Clicker: City Builder",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Run a Mafia Crew and Build up your City! Try to turn your entire City into a Mafia Empire!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753970/header.jpg?t=1685573080",
     "coop": false
   }
 ];
