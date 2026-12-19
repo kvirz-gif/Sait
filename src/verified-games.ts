@@ -7265,7 +7265,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo! Throw a blade and cut falling stuff exactly in half. Climb the tower one floor at a time, each with one little rule, take down an elite and the Pumpkin King, race the whole world in RUSH 60, or just chill and cut in ZEN.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373450/10f08ae75de82a152142383d6332c86da0c8fb89/header.jpg?t=1795516234"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373450/10f08ae75de82a152142383d6332c86da0c8fb89/header.jpg?t=1797651204"
   },
   {
     "appId": 5628340,
@@ -7274,7 +7274,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the first episode of Butt Out!, an arcade wave-defense game where food becomes ammo. Mix products, control a flexible pipe, and hold back the neighbours. Includes online campaign co-op and prestige.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628340/d50a3e02900fd0c89bf30e34f51fd9cc942be523/header.jpg?t=1795578576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628340/d50a3e02900fd0c89bf30e34f51fd9cc942be523/header.jpg?t=1797212104"
   },
   {
     "appId": 5326340,
@@ -7490,7 +7490,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635980/435bb54fa37f63bd7f6b3f1b70e842a018afb764/header.jpg?t=1796753414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635980/435bb54fa37f63bd7f6b3f1b70e842a018afb764/header.jpg?t=1797330438"
   },
   {
     "appId": 5646190,
@@ -7544,7 +7544,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Playing card games (Spades, Hearts, Solitaire, Freecell, more coming) with your friends, vs bots, or solo. Make a table, share a code or link, and play between any devices. Bots fill empty seats, choose rule sets or adjust individual options.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322620/ae51c32e930c84f367170f68924b72af10ec836a/header.jpg?t=1793159424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322620/ae51c32e930c84f367170f68924b72af10ec836a/header.jpg?t=1797381306"
   },
   {
     "appId": 4903830,
@@ -7715,7 +7715,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/1f846d0e37c6234efd9ed3ef1917a864a1791e48/header.jpg?t=1795168094"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/2210fcedfe8c7f81aa62774e0500e301f2acef8c/header.jpg?t=1797625504"
   },
   {
     "appId": 5582440,
@@ -12342,15 +12342,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502110/11942ec3d5c49f8ee28bd66d3bbea2cb06fdfa7f/header.jpg?t=1794871805"
-  },
-  {
-    "appId": 5404440,
-    "name": "Perfectly Folded Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Perfectly Folded is a cozy organizing game in a clothing store the cats have wrecked. Fold, hang and shelve every shirt, hat and shoe, catch the cats hiding in plain sight, then hire them to help you tidy up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404440/ff1923849d2999ce691a04d7ed9d288b64eed4ee/header.jpg?t=1796825199"
   },
   {
     "appId": 5466140,
@@ -21117,15 +21108,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434760/ddaf83db6dd6cd5c67a080bf03aadcdf5e001c04/header.jpg?t=1794674491"
-  },
-  {
-    "appId": 5404680,
-    "name": "Intercept Line Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You command Ukraine's air defense. Every night — missiles and drone swarms, and always fewer interceptors than targets. By day it's your turn: deep strikes past enemy radars. And when orders aren't enough — take the stick yourself.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404680/4e9bf84f7c5a7357634d0061df07d6bff77f8e56/header.jpg?t=1792589787"
   },
   {
     "appId": 5434270,
@@ -32383,8 +32365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Airship is a multiplayer game platform in early development! Play Catch a Fish and other indie games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381730/e319c518c2f25f5b65116abf5c93f0d67e29e20b/header.jpg?t=1792296841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381730/e319c518c2f25f5b65116abf5c93f0d67e29e20b/header.jpg?t=1792296841",
+    "coop": true
   },
   {
     "appId": 4137640,
@@ -74431,8 +74413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "stranded on a island with friends, what will be your adventure?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380560/header.jpg?t=1712844535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380560/header.jpg?t=1712844535",
+    "coop": true
   },
   {
     "appId": 2556450,
@@ -85474,8 +85456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Write letters with your typewriter on behalf of others in this cozy single-player game. Compose everything from simple hellos to theater scripts and love letters, express each client’s emotions, and find your own meaning to letter writing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379720/header.jpg?t=1767646460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379720/header.jpg?t=1767646460",
+    "coop": false
   },
   {
     "appId": 2455500,
@@ -86068,8 +86050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Servant robot Led reboots in the stern of the ship Dream Chaser, only to find he's broken and malfunctioning. His memory drives have been corrupted. He has no idea what's going on. And he needs your help to find out what happened to himself, the ship, and to his master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381670/header.jpg?t=1705275097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381670/header.jpg?t=1705275097",
+    "coop": false
   },
   {
     "appId": 2543610,
@@ -89965,8 +89947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Genting Party is a VR social hub， loaded with a variety of free VR games, continually updated and ever-expanding!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379680/header.jpg?t=1695284120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379680/header.jpg?t=1695284120",
+    "coop": true
   },
   {
     "appId": 2255550,
@@ -90082,8 +90064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot your way to vengeance as the infamous undead gunslinger Quinn del Ramo. In this weird wild west, experience a story-driven action-packed adventure with bullets, magic, and betrayal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381010/header.jpg?t=1686522776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2381010/header.jpg?t=1686522776",
+    "coop": false
   },
   {
     "appId": 2437890,
@@ -90406,8 +90388,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Duel Timers is a split screen, local multiplayer FPS platformer. Choose your Weapon and Power-Up and begin the fight! On a vertical map, jump from tile to tile to get to or away from the enemy, or to collect ammo and health!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380830/header.jpg?t=1685479631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380830/header.jpg?t=1685479631",
+    "coop": true
   },
   {
     "appId": 2426890,
@@ -90946,8 +90928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Xenosis is a thrilling metroidvania where you traverse an ancient temple that has been overrun by alien creatures. Armed with your blaster, you must combat a variety of challenging enemies and upgrade your weapon to escape",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382570/header.jpg?t=1684110633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382570/header.jpg?t=1684110633",
+    "coop": false
   },
   {
     "appId": 2342480,
@@ -93574,8 +93556,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore an abandoned children's recreational camp and uncover the dark secrets covered up by its founders. Find clues and apply specific commands in the Discord channel to find out what truly happened. But be careful: Sparky has been activated and the monster inside of it never sleeps…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380240/header.jpg?t=1690193039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380240/header.jpg?t=1690193039",
+    "coop": false
   },
   {
     "appId": 2273470,
@@ -124997,15 +124979,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5405120,
-    "name": "Lyra Mahjong manager",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "&quot;Lyra Mahjong Manager&quot; is a career simulation game for professional mahjong players. Players will oversee a mahjong team, and a mahjong players, experiencing the full spectrum of mahjong league matches.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405120/0783a9d4df3f7d0df00d2dd27e64e3440d8f614c/header.jpg?t=1793505865",
-    "coop": false
-  },
-  {
     "appId": 5410110,
     "name": "MEOWBOUND LEGENDS Demo",
     "kind": "demo",
@@ -125399,15 +125372,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the first two acts of Gloamfall, a pixel-art dark-fantasy roguelike with twin-stick combat and action-RPG loot. Three heroes, four biomes and four lords to topple, with a new arsenal every run.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/160d8056847bd4c5db82c42415c2652a336682f0/header.jpg?t=1795554816",
-    "coop": false
-  },
-  {
-    "appId": 5404770,
-    "name": "Outbreak Checkpoint Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Outbreak Checkpoint Demo is a survival defense game where your inventory shapes your firepower. Arrange weapons, merge upgrades, and fit attachments into a limited grid. Combine four elements to unleash powerful reactions and hold the line against growing enemy hordes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404770/135a3f185ba34a73e5b6155d142a04372251d181/header.jpg?t=1793244737",
     "coop": false
   },
   {
@@ -134858,6 +134822,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Roll Dice, Draw Cards, Get Points",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238180/header.jpg?t=1685624959",
+    "coop": false
+  },
+  {
+    "appId": 5079780,
+    "name": "MythiCorp Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079780/a781a07cd208851fc3e31546c4452b677a327c60/header.jpg?t=1786943525",
+    "coop": false
+  },
+  {
+    "appId": 5073750,
+    "name": "kowareta Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "this is the free demo for kowareta. Experience the first half hour of the game and get a first look at its world, story, and combat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073750/5f41b4c7eb6cc1314baa46bb191739b441b4c38a/header.jpg?t=1794269744",
+    "coop": false
+  },
+  {
+    "appId": 5056430,
+    "name": "Shrike Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Pickpocket rival birds to build a deck. A turn-based roguelike deckbuilder about a tiny bird's grim migration north through a wretched medieval kingdom. Steal abilities, chart your migratory route, survive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056430/fc31c216dcfe6e8ed49050cb97ddef3c71088b24/header.jpg?t=1795104118",
+    "coop": false
+  },
+  {
+    "appId": 5024490,
+    "name": "Solspire Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Travel the long and arduous journey to reach the Solspire, alone or with friends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024490/b2a20aea7322dc21343504c470dd5387a6ec1140/header.jpg?t=1786730874",
     "coop": false
   }
 ];
