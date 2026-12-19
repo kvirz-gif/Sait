@@ -12277,7 +12277,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Work together to complete one million levels, one player at a time. Continue where the previous left off. Chat with others while you wait for your turn. How long will it take?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257200/989e148f3c5a42443b00f9352fbede25a4c99c71/header.jpg?t=1796466289",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257200/989e148f3c5a42443b00f9352fbede25a4c99c71/header.jpg?t=1797425430",
     "coop": true
   },
   {
@@ -12395,7 +12395,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build an underground base, assign survivors to produce resources, and deploy firepower on the surface to hold back ever-stronger zombie hordes. Collect Crystal Cores, research new technologies, and rebuild stronger with each run. Protect your survivors and push for higher waves.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311860/61d7dcb684e40b94b530d7687622b0e5f491762d/header.jpg?t=1796825890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5311860/61d7dcb684e40b94b530d7687622b0e5f491762d/header.jpg?t=1797346556"
   },
   {
     "appId": 5464830,
@@ -12458,7 +12458,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play your first week as a regional First Officer in Pilot Tycoon, a pilot career RPG. Bid for your schedule by seniority, handle in-flight emergencies through quick-time events, and manage money, stress and reputation. The full game takes your career all the way to mainline Captain.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392650/2d3529da2d7c5ad31d17c355101b4fa6d12b9606/header.jpg?t=1796679847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392650/2d3529da2d7c5ad31d17c355101b4fa6d12b9606/header.jpg?t=1797451444"
   },
   {
     "appId": 5431470,
@@ -12620,7 +12620,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A civilian survival sim in a collapsing dynasty. Chop wood, break rocks, pick herbs, farm — but this is no cozy farming game. Fight tooth and nail for every grain of food. Villagers aren't there to be befriended: only barter, deceit, robbery. To survive, will you do wrong — or stay human?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250740/34932c515f0140fb6da127549649b587da15f9c5/header.jpg?t=1795922464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250740/cffcf5f5ce3ca519302c4a00d2d0cf42de128649/header.jpg?t=1797405761"
   },
   {
     "appId": 5473460,
@@ -12845,7 +12845,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A document inspection sim in a fantasy republic gripped by reform. Check papers from humans, elves, orcs, trolls, and beastfolk against rules that change every day. Follow the law, or your conscience? Every issuance has a cost.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/c46faecdc8aa4c84a7f2d60ad0ff8eb8cbb4988e/header.jpg?t=1797052593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/c46faecdc8aa4c84a7f2d60ad0ff8eb8cbb4988e/header.jpg?t=1797239174"
   },
   {
     "appId": 5184470,
@@ -15789,15 +15789,6 @@ export const verifiedGames: Game[] = [
     "description": "Gobble Inn is a no-stress roguelite all about digging! Use powerful tools to dig deep for delicious, rare foodstuffs. Eat dishes to power up. Experiment with builds and gadgets that help you explore the Chasm. Fill your pack with food and cursèd trinkets, and keep the inn supplied with ingredients!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224160/ff09815d1ce7916dacc37339538899ff8d4a4164/header.jpg?t=1795633806"
-  },
-  {
-    "appId": 5414290,
-    "name": "Mowed Down Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Prop hunt, but the hunter drives a lawnmower. Disguise yourself as anything from a safety cone to a giant toilet, hold still, and hope they don't look twice. Get caught and come back as a mower or a ghost. Free demo: two maps, online lobbies of up to 6, and solo vs AI.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414290/6fc1928f6b51514dd3eef4197520a8d1a0445e00/header.jpg?t=1793725767"
   },
   {
     "appId": 5466840,
@@ -24521,15 +24512,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378140/2c5d4fa02d8860e7e20694284dda94016e80bec6/header.jpg?t=1792472933"
   },
   {
-    "appId": 5414530,
-    "name": "Fish With Friends Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414530/8a2e096c9100a95c8b3248ea24d2c122f568d55f/header.jpg?t=1792471041"
-  },
-  {
     "appId": 5245610,
     "name": "Iron Grave : Planet 9 Demo",
     "kind": "demo",
@@ -29606,15 +29588,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416640/14334a3eea4cee9449cf8a483d64ab68ad51d727/header.jpg?t=1792293234"
   },
   {
-    "appId": 5415680,
-    "name": "Booty Battler Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "AI-FREE! Limitless builds of buccaneers await your orders! Plunder and blunder your way through the seas, battling for booty at every stop along the way. Booty Battler offers a chill autobattling experience focused on unique builds and endless runs in a roguelike setting. Enjoy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415680/ed2ca57aa1191374ac6bf29959593777eb7b6924/header.jpg?t=1792562494"
-  },
-  {
     "appId": 4634310,
     "name": "Tuanbot Demo",
     "kind": "demo",
@@ -29685,15 +29658,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420240/8788b9cbfc6dcba8daa80fb2fadf5974f03167f5/header.jpg?t=1793341840"
-  },
-  {
-    "appId": 5414490,
-    "name": "Hunt The Ducks Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the entire first chapter of Hunt The Ducks. Shoot the ducks, grab the cash, upgrade, repeat: grow The Farm's hunting map, face its bosses, charge your ultimate and clear the sky in the final hunt.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414490/fae2aa8ea8a38bbe066d6df915a63e90241cc474/header.jpg?t=1795282872"
   },
   {
     "appId": 5368740,
@@ -54667,8 +54631,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Antoine is a tavern owner who privately conducts her own secret research. Due to an accident, a little girl enters her life and her once-quiet existence is forever changed. Antoine is forced to take risks involuntarily, and bit by bit the truth of the world is revealed to her again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403340/header.jpg?t=1737302327"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403340/header.jpg?t=1737302327",
+    "coop": false
   },
   {
     "appId": 3174480,
@@ -74098,8 +74062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "SolForge Fusion is a collectible card-battler where you are a mighty Forgeborn. Command fierce creatures, cast powerful spells, level up your cards, and crush your foes to earn glorious rewards. Created by Richard Garfield (Magic: The Gathering) and Justin Gary (Ascension).",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400960/header.jpg?t=1753197505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400960/header.jpg?t=1753197505",
+    "coop": true
   },
   {
     "appId": 2839290,
@@ -77527,8 +77491,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Avenger Sharks is a retro twin-stick shooter. Featuring sharks. OUT FOR VENGEANCE. Save your fishy friends! Destroy the evils of the deep! Collect power-ups, health potions and upgrades! Invoke the sheer fury of FISH FRENZY or your dinosaur friends to even the odds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398980/header.jpg?t=1709503082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398980/header.jpg?t=1709503082",
+    "coop": false
   },
   {
     "appId": 2825210,
@@ -78499,8 +78463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zero Grounds is a free-to-play, fast-paced online multiplayer FPS featuring intense battles in antigravity zones. Engage in fast-paced firefights, progress through ranks, customize your loadouts, and enjoy the game's low-poly aesthetics.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402450/header.jpg?t=1729182572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402450/header.jpg?t=1729182572",
+    "coop": true
   },
   {
     "appId": 2747740,
@@ -78787,8 +78751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sentinels is a free-to-play hero shooter game created by ClearSky Studio. Master the powerful abilities of the various agent characters in the game and experience tactical squad play, fast-paced hero shooting and team deathmatch.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399040/header.jpg?t=1784020437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399040/header.jpg?t=1784020437",
+    "coop": true
   },
   {
     "appId": 2726560,
@@ -89479,8 +89443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A game about soccer, made by people who suck at playing soccer. Guide your team of nerds to victory in this tight, tactical soccer game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403430/header.jpg?t=1687876398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403430/header.jpg?t=1687876398",
+    "coop": true
   },
   {
     "appId": 2373440,
@@ -90442,8 +90406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "“I should have...died...”Opened eyes again, he found himself in a bustling museum!Players need to take on the role of a raven specimen boy &quot;Gregorio&quot; to explore the Byakuya Museum. Your mission is to plumb the secrets of Time Town, uncover  your own past, and escape from the museum.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399910/header.jpg?t=1772296850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399910/header.jpg?t=1772296850",
+    "coop": false
   },
   {
     "appId": 2406990,
@@ -90820,8 +90784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You play as a stray black cat, abandoned in a dark alleyway. Your goal is to find and untangle the mysteries of several lost spirits in order to fulfill their journey into the afterlife.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402790/header.jpg?t=1771917428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402790/header.jpg?t=1771917428",
+    "coop": false
   },
   {
     "appId": 2355750,
@@ -90838,8 +90802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hololive Room Visitor is a fan-made game allowing players to visit the 3D background rooms/environments used in Hololive 3D streams. Visit your favorite members' environments that were showcased in their 3D streams!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402820/header.jpg?t=1740494879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402820/header.jpg?t=1740494879",
+    "coop": false
   },
   {
     "appId": 2382570,
@@ -134859,5 +134823,41 @@ export const verifiedGames: Game[] = [
     "description": "An action RPG set in an infinitely expanding open-world, randomly generated world where you collect monsters and enjoy boss rush battles Collect monsters to complete your encyclopedia and build your own farm while raising them",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014860/778d66bb1bf822c7421a03188dc8d872bac96d56/header.jpg?t=1794397780",
     "coop": false
+  },
+  {
+    "appId": 2284510,
+    "name": "イーシャの魔法図書室",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A rogue-like dungeon game where you fight using magic! Make full use of the spell book with the wizard Isha Let's capture the dungeon!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284510/header.jpg?t=1685274342",
+    "coop": false
+  },
+  {
+    "appId": 2331360,
+    "name": "Pigeon Strike",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "This cute casual game is offering you the chance to relax and get some lazy revenge while you test your reflexes and expand your poop reign.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331360/header.jpg?t=1683008888",
+    "coop": false
+  },
+  {
+    "appId": 2382620,
+    "name": "The Stoevi Curse",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Unravel the mystery of The Stoevi Curse, a first-person survival horror game set in rural post-Communist Bulgaria. Protect your farm, save your family.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382620/header.jpg?t=1683240503",
+    "coop": false
+  },
+  {
+    "appId": 1819240,
+    "name": "Short Circuit",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Unique PvP flying arena fighter set around macro electronics",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1819240/header.jpg?t=1793016388",
+    "coop": true
   }
 ];
