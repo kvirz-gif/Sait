@@ -17781,15 +17781,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5461420/f2e67d665baba3e1e5f3d62ae18c5b979afbebc5/header.jpg?t=1793169673"
   },
   {
-    "appId": 5437050,
-    "name": "Star Purr Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A cute neon bullet-heaven roguelite. One cat, one catnip trip, ten thousand mice. Auto-fire weapons that mutate at Lv10 and Lv20, two bosses from the cat's dream, and a SSS combo to chase. Play the first chapter free — your wishlist unlocks the rest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437050/96c2945b20df5e7c1700690f9bd3ebd6abdbaea5/header.jpg?t=1797205665"
-  },
-  {
     "appId": 5423680,
     "name": "九幽卷 Demo",
     "kind": "demo",
@@ -19527,15 +19518,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4728880/8087c0b4edba14394ac52abcfa72b3ab8b7153fc/header.jpg?t=1793052735"
   },
   {
-    "appId": 5437230,
-    "name": "Gambit Grid Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Gambit Grid demo: the full Act I, The Paved Courtyard. Eight floors of battles, elites, merchants and mysteries, ending at the Gatekeeper. One life, every synergy, augments, relics and Crowns. Your Sanctum progress carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437230/96a4fe9d723e628aed102b997a5c76c3541afb60/header.jpg?t=1793052076"
-  },
-  {
     "appId": 5433070,
     "name": "Better Together Demo",
     "kind": "demo",
@@ -19660,15 +19642,6 @@ export const verifiedGames: Game[] = [
     "description": "An impossible parking lot. A recurring anomaly. A greeting that could change everything. Explore, observe, and interact with Wavie Wavie in a first-person symbolic horror experience where every loop hides new secrets.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265020/e611c93809f40279aca8c983580fc0a0a26ac4ba/header.jpg?t=1793036377"
-  },
-  {
-    "appId": 5436630,
-    "name": "Endless Shift: Haunted House Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of a cozy Halloween restaurant game. You're the ghost waiter of a haunted hotel: play the entire first hall, seat vampires and mummies, serve potions and monstrous dishes, and keep your progress in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436630/2970961174f83d7f804ff94d4b8c4504ff1ee36d/header.jpg?t=1793053920"
   },
   {
     "appId": 5049140,
@@ -21057,15 +21030,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416980/5263c7ab02dee68d1f5c0d13f67bbf753cc6b044/header.jpg?t=1792536309"
   },
   {
-    "appId": 5436790,
-    "name": "Ant Clicker Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow a living ant colony in this free demo. Click to gather, recruit six ant castes with their own jobs, and watch them carry food, brood and soil through a cross-section nest. No time limit, and your colony can carry into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436790/dab21a8964e6e41865695d53df95a62e51026242/header.jpg?t=1797352315"
-  },
-  {
     "appId": 5427030,
     "name": "Survivecraft Demo",
     "kind": "demo",
@@ -22143,7 +22107,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You crossed a portal to survive, but what will you become on the other side? Explore dangerous regions, recruit mecha maidens, craft gear, and fight endless waves of monsters and bosses in this epic Idle RPG. Play solo or with others, grow steadily, and see how strong you can become.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327940/ddcb452bcfd846b5960d6af377e90f5f7cb178c4/header.jpg?t=1790580308"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327940/ddcb452bcfd846b5960d6af377e90f5f7cb178c4/header.jpg?t=1797324529"
   },
   {
     "appId": 3921630,
@@ -22170,7 +22134,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "RPG Rush is a dark fantasy trading card game where every card matters beyond battle. Build 30-card decks, roll enchanted dice for mana, fight fast tactical 1v1 matches, grow your kingdom, and now brave Dungeon Mode with party drafting, room progression, relics, XP, and risk-based rewards.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579650/9941cd16aab004e5a43b365405f1af91e75e6609/header.jpg?t=1791388543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579650/2a48491f8753157f894d912907cb9728c6d931b3/header.jpg?t=1797591223"
   },
   {
     "appId": 2801290,
@@ -22233,7 +22197,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Punch, Shoot, Or Explode your friends to be the last toy standing in this fast paced physics PVP party game!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014830/70ab2c92960ec98fcdc3c0ba97df38f40314b599/header.jpg?t=1777046426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014830/70ab2c92960ec98fcdc3c0ba97df38f40314b599/header.jpg?t=1797466506"
   },
   {
     "appId": 4545120,
@@ -22305,7 +22269,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Study together in a cozy 3D virtual library. Set a Pomodoro timer, listen to lo-fi radio, manage your to-do list and journal, and stay focused alongside up to 120 students worldwide — completely free.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985980/cde14feb3cdd12195df4a749a6840f91fd1be5fe/header.jpg?t=1795969907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985980/98e6bef96bd2951d50f571e0543f9727cc97f41a/header.jpg?t=1797540871"
   },
   {
     "appId": 4353340,
@@ -39818,8 +39782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Luffi is returning home from time away at Hartfer's Art Academy. Explore, collect memories and make new friends along the way! Relax and enjoy a wholesome cozy experience as you journey home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433160/aa12a79c219b7247057fb2c7f1f840fac92e326a/header.jpg?t=1755645061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433160/aa12a79c219b7247057fb2c7f1f840fac92e326a/header.jpg?t=1755645061",
+    "coop": false
   },
   {
     "appId": 3431490,
@@ -52931,8 +52895,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fall of the stick knights is based on physics-controlled characters to play with friends up to 4 people. The game features has skin customization, nice fun hook mechanic and the clumsy characters, providing a lot of fun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433950/header.jpg?t=1739988350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433950/header.jpg?t=1739988350",
+    "coop": true
   },
   {
     "appId": 3499530,
@@ -82739,8 +82703,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Immerse yourself in a pixel-art visual novel that blends thrilling crime, romantic comedy, and the pursuit of love. This game depicts the story of a new employee pursuing his female boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434340/header.jpg?t=1766861330"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434340/header.jpg?t=1766861330",
+    "coop": false
   },
   {
     "appId": 2549350,
@@ -86645,8 +86609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "If you had a plot of land, what would you build on it? In &quot;I Am The Landlord,&quot; you'll play as a landlord who owns an apartment building in the city center, starting from an empty plot and using your design skills and creativity to construct unique apartments.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434020/header.jpg?t=1731148817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434020/header.jpg?t=1731148817",
+    "coop": false
   },
   {
     "appId": 2468440,
@@ -86915,8 +86879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Project Teddy, the ultimate multiplayer game that promises endless fun and thrilling shootouts with your friends. Get ready to explore a game that was partially inspired by the popular games Garry’s Mod and Half-Life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432770/header.jpg?t=1774365416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432770/header.jpg?t=1774365416",
+    "coop": false
   },
   {
     "appId": 2477100,
@@ -86978,8 +86942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mage Mayhem is a roguelike featuring unique magic with hundreds of different styles to explore. Customize your experience through a variety of abilities and upgrades. Enjoy alongside your friends, then battle them in various other PvP game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433320/header.jpg?t=1746024249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2433320/header.jpg?t=1746024249",
+    "coop": true
   },
   {
     "appId": 1961020,
@@ -88850,8 +88814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ordon’s armies have invaded Hailstone and are plundering their resources. Become Andara, the tyrant’s daughter, in this frenetic third-person shooter. Engage enemy weak points and move fast in a brief yet intense single-player campaign. Rise for rebellion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432470/header.jpg?t=1740059602"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432470/header.jpg?t=1740059602",
+    "coop": false
   },
   {
     "appId": 2392660,
@@ -89471,8 +89435,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an epic journey in The Stranded Traveler, a 2D side-scrolling action-adventure game where you take on the role of a traveler stranded on a mysterious island. Explore dangerous environments, fight fierce enemies, and defeat challenging bosses!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432010/header.jpg?t=1728741091"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432010/header.jpg?t=1728741091",
+    "coop": false
   },
   {
     "appId": 2335720,
@@ -134859,6 +134823,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Run a Mafia Crew and Build up your City! Try to turn your entire City into a Mafia Empire!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753970/header.jpg?t=1685573080",
+    "coop": false
+  },
+  {
+    "appId": 4890300,
+    "name": "Mining Away! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Mining Away! is a short incremental game in which you mine ores, collect resources, progress through the vast skill tree, find rare relics, and unlock powerful pickaxes!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890300/b1ea405094a45ad4055664855ebef2f765e2758e/header.jpg?t=1785855543",
+    "coop": false
+  },
+  {
+    "appId": 4839980,
+    "name": "Starving Shadows Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Starving Shadows is a dark fantasy rpg where you must devour your enemies, but every meal changes you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839980/132eeb3784b4cc7a3b3921fa3c3ac0e299b8f726/header.jpg?t=1785918629",
+    "coop": false
+  },
+  {
+    "appId": 5023040,
+    "name": "Journey to Echo Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023040/c54701ff6bc171cd56d7798b425c832307f5511a/header.jpg?t=1789460670",
+    "coop": false
+  },
+  {
+    "appId": 4970090,
+    "name": "Hexzen Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A hexagonal logic puzzle game set against shifting skies. Play the first region of the handmade campaign and come back for a daily puzzle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970090/dcc9c36ffa591e0a1daaf575f2559e0cde51988b/header.jpg?t=1785849232",
     "coop": false
   }
 ];
