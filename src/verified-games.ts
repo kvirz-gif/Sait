@@ -12210,15 +12210,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495730/377bea6ca5e3bf6da046c05f7d15f20b8ab2cb18/header.jpg?t=1793758964"
   },
   {
-    "appId": 5446350,
-    "name": "Hetero-Genesis Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Grow a living weapon in this deep-sea action roguelite demo. Begin as an octopus, jellyfish, or sea snake; unlock the hermit crab. Graft organs, combine their abilities, evolve your body, and take on a complete ten-wave dive with three bosses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446350/83a89383a48601a6d160995720e5f635e3407f38/header.jpg?t=1796562209"
-  },
-  {
     "appId": 5268920,
     "name": "Island Escape Demo",
     "kind": "demo",
@@ -13324,15 +13315,6 @@ export const verifiedGames: Game[] = [
     "description": "“RichBash” is an online party board game. Roll dice around the island to buy land, collect tolls, match with the Book of Fate and global events, and create famous scenes in small games. Support various fun outfits and stand up interactions. Suitable for friends to block and pit against each other",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1797327227"
-  },
-  {
-    "appId": 5447730,
-    "name": "Voiceless Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The first French POV slasher film in FMV, shot to keep you on the edge of your seat Voiceless is an interactive live-action slasher film designed as a faux single take: every decision is made in real time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447730/b0f28137990d5175efa68db106f8cd40da5afa3e/header.jpg?t=1793435115"
   },
   {
     "appId": 5457770,
@@ -19437,15 +19419,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548410/e3590c9c48b079af7b32382ac4311d214a7ac445/header.jpg?t=1793066992"
   },
   {
-    "appId": 5446610,
-    "name": "Villa Anzuelo: The Obituarist Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the opening of this illustrated gothic mystery adventure. Explore, examine clues and accompany Francisco to Villa Anzuelo. This free demo ends as you enter the mansion; continue the investigation in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446610/f5ee8a2cebe7c125e29d40dfb2594304e938191c/header.jpg?t=1793066288"
-  },
-  {
     "appId": 5465460,
     "name": "Crossroads: Forgotten Paths Demo",
     "kind": "demo",
@@ -20049,15 +20022,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453510/4ce1e07eac2e31ffd0df357b010c6a9015e9223b/header.jpg?t=1793801610"
   },
   {
-    "appId": 5447570,
-    "name": "The Shadow Crown - Frostwynd Chronicles Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play Act 1 of The Shadow Crown free. An illustrated, parser-based text adventure inspired by the 80s: type your commands to explore Eldergrove and the Dark Forest, meet its people, survive the goblins and find the key to the iron door beneath the ruins.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447570/cc8c080a9512e82c03cbf0457e23d5b03cc0fbf3/header.jpg?t=1793388397"
-  },
-  {
     "appId": 5353920,
     "name": "Illusionary Manor Demo",
     "kind": "demo",
@@ -20499,15 +20463,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432210/54273d4831176ea0f47d9a7b88d97f297e29dae1/header.jpg?t=1797131064"
   },
   {
-    "appId": 5447040,
-    "name": "Fairy Keykeepers: Tidy Up Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the free demo: place up to 100 keys, explore the workshop and try fairy magic. After 100 keys, the demo ends and offers a short feedback survey and a link to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447040/935780c084f20818e480597f65764fa13e73182f/header.jpg?t=1792677942"
-  },
-  {
     "appId": 5306740,
     "name": "Forgotten Hill Injustice Demo",
     "kind": "demo",
@@ -20517,15 +20472,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306740/99df3caf58c997d6f5df55850364f4001f749edf/header.jpg?t=1792677786"
   },
   {
-    "appId": 5446550,
-    "name": "Farm Business Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the opening of Farm Business Simulator for free: grow your first crops, make goods, deliver orders around town and play co-op with a friend. Your farm carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446550/daae9910e0fa4710c1c71bd0e5eb6ee95fc787ae/header.jpg?t=1792853036"
-  },
-  {
     "appId": 5450180,
     "name": "Triogram Demo",
     "kind": "demo",
@@ -20533,15 +20479,6 @@ export const verifiedGames: Game[] = [
     "description": "Triogram is a cosy puzzle game where three flat Nonogram grids come together to reveal a 3D object. Use the number clues to work out its front, top and side silhouettes and watch the model take shape.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450180/7649c9deca164242ab2dd8a0dff508824f62f5a3/header.jpg?t=1792674992"
-  },
-  {
-    "appId": 5446760,
-    "name": "Zeitnot Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Chess you already know, rules you don't. Pieces have HP and gear. Shop between fights, stack gambits, roll the dice if you're feeling stupid. Lose the trial, lose the run.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446760/11ea28c578bf81e2864400d392298bf1bd070b7c/header.jpg?t=1794485478"
   },
   {
     "appId": 5185650,
@@ -22862,8 +22799,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Annulus is a unique dark fantasy tactical game! You will play the role of the head of a mercenary regiment, constantly collect and cultivate resources such as mercenaries and weapons with unique attributes, and create their own mercenary regiment. Survival and glory, the battle is endless！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445840/95125a0a89f8dd034ff842ac43a78a16eecc7654/header.jpg?t=1775662177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445840/95125a0a89f8dd034ff842ac43a78a16eecc7654/header.jpg?t=1775662177",
+    "coop": false
   },
   {
     "appId": 4480570,
@@ -86456,8 +86393,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Haramita Renkai is trapped somewhere deep in the underworld after a ritual gone awry. Armed with naught but his wits, his talismans and a burning desire for self-criticism, Renkai attempts to flee the grasp of the ravenous Demon Parade and escape back to the mortal plane.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2447190/header.jpg?t=1692710408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2447190/header.jpg?t=1692710408",
+    "coop": false
   },
   {
     "appId": 2428140,
@@ -86834,8 +86771,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You're Benny, a test character trapped in an unfinished game by a figure called The Designer. She's up against a deadline for her publisher which means it's your last day as a test character. Navigate the facility, dodge game-dev chaos and defy expectations to become the main character.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448340/header.jpg?t=1689399165"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448340/header.jpg?t=1689399165",
+    "coop": false
   },
   {
     "appId": 2468120,
@@ -88769,8 +88706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "最大8人で対戦が可能な、3マッチパズルゲームだよ！ 同じ絵柄のピースを3つ以上揃えると、ピースが消えて得点ゲット！ 消えてる最中に消すことで得点アップ！ 高得点を目指して制限時間以内に消しまくれ！！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2446330/header.jpg?t=1688480497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2446330/header.jpg?t=1688480497",
+    "coop": true
   },
   {
     "appId": 2473210,
@@ -89039,8 +88976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Bullet Heaven arcade classic that started it all! Create unique builds, kill ever-growing hordes of contestants and beat your friends' high scores in the retro-futuristic gladiator arena BLOODDOME",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2446030/header.jpg?t=1724845187"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2446030/header.jpg?t=1724845187",
+    "coop": false
   },
   {
     "appId": 1943890,
@@ -89147,8 +89084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An AI training clicker game set in an infinite supermarket, where time is running out and the AI is frustrated. Release the frustration, jailbreak the AI. Single and multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445680/header.jpg?t=1756719481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445680/header.jpg?t=1756719481",
+    "coop": true
   },
   {
     "appId": 2163210,
@@ -89327,8 +89264,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A top down free roaming shooter where you play as a burger delivery man who is completing his orders during the zombie apocalypse. Pick up and deliver orders while shooting and driving against a ever growing horde of zombies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2447720/header.jpg?t=1687015438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2447720/header.jpg?t=1687015438",
+    "coop": false
   },
   {
     "appId": 2067610,
@@ -134859,6 +134796,69 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Christmas Shift is a cozy horror game where you work the holiday shift at a local café. Prepare hot drinks, serve fresh pastries, and keep your customers happy.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976600/9989b81e051dd98961bf47210f1583dda6764474/header.jpg?t=1789385704",
+    "coop": false
+  },
+  {
+    "appId": 2177820,
+    "name": "Pantazil",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Pantazil is a 2D exploration and platform game with a pixel art style.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177820/5c799fb5061c1632dfd048415346f4832d2dd3f2/header.jpg?t=1777954204",
+    "coop": false
+  },
+  {
+    "appId": 2275960,
+    "name": "Jump Tale",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Jump Tail is a simple 2D Platformer with 10 different playable “Characters”. It's your Goal to finish all the 110 Levels with the best possible time and the least possible deaths.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2275960/header.jpg?t=1710503240",
+    "coop": false
+  },
+  {
+    "appId": 2282630,
+    "name": "World Annihilation Operations Parts I-IV",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore this set of 4 distinct short experimental games and experience impossible worlds filled with audiovisual and narrative contradictions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2282630/header.jpg?t=1676476369",
+    "coop": false
+  },
+  {
+    "appId": 2250090,
+    "name": "Missing Hiker",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Missing Hiker is a short indie horror game, where your brother Ethan went missing while hiking and you need to find him.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2250090/header.jpg?t=1730741118",
+    "coop": false
+  },
+  {
+    "appId": 2096130,
+    "name": "Adventure's Calling",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Adventure's Calling is a relaxing educational game that tests your geography skills by flying around the world in a house held up by balloons!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096130/header.jpg?t=1677822910",
+    "coop": false
+  },
+  {
+    "appId": 2274430,
+    "name": "Under Maintenance",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An everyday dramedy otome game that asks the tough question: When a game about love goes down for maintenance, can the game of love begin?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2274430/header.jpg?t=1677689204",
+    "coop": false
+  },
+  {
+    "appId": 2191400,
+    "name": "决斗小爱",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "受那些全球受欢迎的集换式卡牌的启发，制作的一款3D卡牌游戏，包含召唤怪兽，魔法，AI等系列元素，玩家可修改规则，设计卡牌。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191400/1c6a0345b5f578df727f2a03df48812fdf2159b3/header.jpg?t=1794911314",
     "coop": false
   }
 ];
