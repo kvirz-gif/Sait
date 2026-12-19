@@ -1451,8 +1451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A global hit RPG that captured the Summoners all around the world! Jump into the Sky Arena, a world under battle over the vital resource: Mana Crystals. Design your own deck and strategy using 1,000 Monsters to claim victory. Go on an epic adventure with your Monsters!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426960/aff09e5b6524828ef6902009f5de3d78bd79c443/header.jpg?t=1794017117"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426960/aff09e5b6524828ef6902009f5de3d78bd79c443/header.jpg?t=1794017117",
+    "coop": true
   },
   {
     "appId": 3679080,
@@ -17520,15 +17520,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423520/772b0d9add9f692593d7878d87014f3157419335/header.jpg?t=1793217495"
   },
   {
-    "appId": 5431020,
-    "name": "Montone Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Montone is a story horror exit game, where you walk your way though a seemingly never ending apartment and industrial building. Stay hidden and move with care, you might have to face your biggest fears. And always look for an exit, it is your only chance of survival. Good luck on your journey!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431020/1b558aa4e6739ae6c24d2184566eb435f94e7528/header.jpg?t=1793402479"
-  },
-  {
     "appId": 5454700,
     "name": "Kick4Two Demo",
     "kind": "demo",
@@ -18777,7 +18768,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Party Link is a collection of Russian party games for groups. Launch on a big screen, connect friends from their phones via QR, and pick a show — drawing, bluffing, and guessing games. Original modes with Russian voice-over — ready in a minute, no installs on phones.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087470/0f79355d4d3876114ccab5f77f91505a8e363fbf/header.jpg?t=1795246621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087470/537ae0b2a961299e5b7f98e1f04996dcb9ff87f2/header.jpg?t=1797511266"
   },
   {
     "appId": 4671660,
@@ -18893,7 +18884,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Roxy sets the terms. Bianca can’t get into her own boutique. Tom came to the seaside to flirt and somehow he’s running errands. Play both women’s stories from start to finish in this free demo of a cheeky ’90s-style point-and-click adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537860/2c566e00f2cba5069a59c28b5b51fa9e973b8dd6/header.jpg?t=1796899536",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537860/2c566e00f2cba5069a59c28b5b51fa9e973b8dd6/header.jpg?t=1797282447",
     "coop": false
   },
   {
@@ -19091,7 +19082,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take back a world overrun by machines, room by room. Laryen 2.0 is a free-to-play action RPG: pick Breaker, Seeker or Conduit, clear Incursion runs with up to 4 friends, keep the gear you find and duel in the Arena. Built for desktop: WASD, mouse and keys.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142990/b56972e64dd913ca33e4a47aaf5144df8c8ea48f/header.jpg?t=1796980619",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142990/b56972e64dd913ca33e4a47aaf5144df8c8ea48f/header.jpg?t=1797579408",
     "coop": true
   },
   {
@@ -19218,7 +19209,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An idle tycoon about the fuel trade. Set your price per litre against the pump down the road, buy out his chain when you win, and work back up the supply chain until you own the refinery and the oil field. Seventy markets, each with its own map. Your stations keep running while you are away.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303830/eb5c2d0e5aa06cdd120fc720c5a0c2f09955c5fc/header.jpg?t=1795012538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303830/eb5c2d0e5aa06cdd120fc720c5a0c2f09955c5fc/header.jpg?t=1797351742"
   },
   {
     "appId": 5629160,
@@ -19379,7 +19370,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1796438873",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1797461161",
     "coop": false
   },
   {
@@ -21192,15 +21183,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432230/ec428776eb8f69b0dadce2cf56e6a7ebe9aeff00/header.jpg?t=1792525580"
   },
   {
-    "appId": 5430550,
-    "name": "AL-Mafia Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try AL-Mafia offline against bots. Press &quot;-&quot; to spawn bots and test hidden roles, night actions, voting, eliminations, maps, and the core gameplay before the full online multiplayer release.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430550/b49ee0e69fd3d757e6f86c8a37f64b531a63198e/header.jpg?t=1792601322"
-  },
-  {
     "appId": 5432880,
     "name": "Phobopetra Demo",
     "kind": "demo",
@@ -21235,15 +21217,6 @@ export const verifiedGames: Game[] = [
     "description": "Descend a cursed dungeon where every victory leaves a scar. Dethrone the boss, and your legend rises as the next guardian — an echo that waits in the dark. Roguelike permadeath, shifting floors, and optional ranked play against other players’ legacies.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307440/bb598c68df9c9d7d5e0bd48ea14178fd975512de/header.jpg?t=1792524716"
-  },
-  {
-    "appId": 5430930,
-    "name": "Kingdom.py Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Kingdom.py, a town builder you play in real Python. Write the scripts your heroes run: build houses, farm, bake bread, collect taxes, serve merchant ships, hire more heroes and fight off the first bandits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430930/c1e91a87be5851030321cf4d1b816252456ff1f1/header.jpg?t=1792779043"
   },
   {
     "appId": 5400740,
@@ -39413,8 +39386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blind Bullet is a &quot;blind&quot; 2D action shooting game. The player cannot see but can perceive their surroundings through echolocation generated by footsteps. Shoot down unknown enemies with a shotgun, investigate the area with companions, and uncover the truth behind what has happened to them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425320/header.jpg?t=1767796479"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425320/header.jpg?t=1767796479",
+    "coop": false
   },
   {
     "appId": 283720,
@@ -66197,8 +66170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Heroes of Noname: A casual, open-world fantasy RPG. Explore forests, ruins, and caves in search of treasures, using them to defeat powerful enemies and uncover every mystery of the world of Noname.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427310/header.jpg?t=1738407926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427310/header.jpg?t=1738407926",
+    "coop": false
   },
   {
     "appId": 3067050,
@@ -77969,8 +77942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "EX VITRO is a dark sci-fi 2D platformer where you delve into the ruins of a military research facility and discover the horrors within. Whether machine, creature, or something else entirely, you’ll face the violent legacy of the last survivors of humanity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425580/header.jpg?t=1751413515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425580/header.jpg?t=1751413515",
+    "coop": false
   },
   {
     "appId": 2739600,
@@ -82550,8 +82523,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DRAGOT is a fast paced bullet hell dungeon crawler in which you live or die by the mysterious items you find hidden in each room; Fizzle out early or snowball your newly acquired powers to fight through all six areas and finally defeat the dragon that pursues you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426840/header.jpg?t=1793101177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426840/header.jpg?t=1793101177",
+    "coop": false
   },
   {
     "appId": 2614700,
@@ -90047,8 +90020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The story of the game is about the player traveling back to the childhood campus. Players are required to complete all kinds of tasks, so as to collect the memory points to be able to return to the original world. Let's have a childhood journey together!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426890/header.jpg?t=1685463163"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426890/header.jpg?t=1685463163",
+    "coop": false
   },
   {
     "appId": 2417300,
@@ -134860,5 +134833,32 @@ export const verifiedGames: Game[] = [
     "description": "A turn-based infernal dungeon crawler.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2260050/header.jpg?t=1694543573",
     "coop": false
+  },
+  {
+    "appId": 4127390,
+    "name": "Montone",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Montone is a story horror exit game, where you walk your way though a seemingly never ending apartment and industrial building. Stay hidden and move with care, you might have to face your biggest fears. And always look for an exit, it is your only chance of survival. Good luck on your journey!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4127390/c3e78735019c98d115a352d426564e373cb5f524/header.jpg?t=1795635082",
+    "coop": false
+  },
+  {
+    "appId": 5027130,
+    "name": "Naughty Nurse Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A moody nurse is hunting you. Grab ten overdue medical bills and get out, alone or with up to 3 friends. Get caught and she injects you with something random: a flipped screen, a gibberish HUD, hiccups that give away your hiding spot. Hide, jam the doors, tase her, banish her.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027130/d899fc1b6bf42d5cd4d51b1643236253eec244eb/header.jpg?t=1797437035",
+    "coop": false
+  },
+  {
+    "appId": 5017420,
+    "name": "Beekeeper Simulator Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Beekeeper Simulator puts you in the shoes of a dedicated beekeeper, where you'll care for buzzing hives, harvest a variety of honey types, and expand your operations to build a thriving beekeeping empire. Nurture your bees, optimize your apiary, and turn your passion into profit!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017420/e3216eeabd57d283c577db2737080cf20cb5bfb2/header.jpg?t=1792430165",
+    "coop": true
   }
 ];
