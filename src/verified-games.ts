@@ -3633,7 +3633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fight against &amp; romance the one hunting for your soul in A Date with Death, a romance chat simulator where you date(?) the Grim Reaper himself. Create your own character, decorate your apartment, and chat away with the charming yet dangerous Grim Reaper through text and video calls.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415010/header.jpg?t=1771278803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415010/header.jpg?t=1771278803",
+    "coop": false
   },
   {
     "appId": 1138190,
@@ -6094,8 +6095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Okey Online is Free to Play: online Okey and Okey 101 in cozy 3D rooms. Sit as your own avatar behind a custom ıstaka, play with friends and bots, and chat by voice.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1797078160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1797078160",
+    "coop": true
   },
   {
     "appId": 4604010,
@@ -12416,15 +12417,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487900/8a9bb73df39fc5f5c0655918350213579bc30edf/header.jpg?t=1793724781"
   },
   {
-    "appId": 5424340,
-    "name": "THREADMILL Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Write one program for every worker. Grow a robot workforce, share jobs and keep it working through changing supply and power outages. This Demo includes the opening Campaign, The Pipeline and replayable Challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424340/c29fcc57a7162fd524871c49e19668b4f7be2675/header.jpg?t=1796158740"
-  },
-  {
     "appId": 5499890,
     "name": "Just Be Alive Demo",
     "kind": "demo",
@@ -15932,7 +15924,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run a pirate tavern in this hectic but cozy time management game where everything you do is a minigame. Pour grog, grill your catch, fire kegs out to ships and throw out rowdy drunks.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487700/bd7e233e88e0738939e9070d0f4cacac12e9921c/header.jpg?t=1794348138"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487700/bd7e233e88e0738939e9070d0f4cacac12e9921c/header.jpg?t=1797547798"
   },
   {
     "appId": 5435390,
@@ -15995,7 +15987,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Lumina Veil, a horror game with a modern twist! Step into the shoes of a popular streamer on a journey into a strange new game. As you dive deeper, you'll find yourself escaping the isolation of your own world, only to discover that the lines between fantasy and reality are beginning to blur.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840000/header.jpg?t=1793542839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840000/header.jpg?t=1797523161"
   },
   {
     "appId": 4565910,
@@ -16148,7 +16140,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A frantic word puzzle where letter tiles rise, the board falls, and golden keys must be rescued. Spell fast, trigger orb powers, chase combos, unlock achievements and earn high-scores.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654770/197eabc57a9806a13519b985d4d5333914d48c0b/header.jpg?t=1796889782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654770/197eabc57a9806a13519b985d4d5333914d48c0b/header.jpg?t=1797361474"
   },
   {
     "appId": 4781090,
@@ -16220,7 +16212,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Dive into a beautiful yet deadly pixel deep sea and track unknown signals from the abyss. Manage oxygen, pressure, currents, and creatures while exploring. Capture life with a harpoon, find relics and chests, upgrade gear, and face hidden giants. The deeper you go, the greater the risk.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777880/80cbf2ad64ec33c91b619375041c20367152a60d/header.jpg?t=1796033498"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777880/80cbf2ad64ec33c91b619375041c20367152a60d/header.jpg?t=1797217673"
   },
   {
     "appId": 4018020,
@@ -16391,7 +16383,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Doom Party is a fast-paced parkour and mini-games experience featuring vertical challenges, obstacle gameplay, climbing mechanics, and stylized environments with more content coming soon.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935190/19a372d13b44017eccee2195619b65f10e7a5d87/header.jpg?t=1781985181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935190/871e8e8b238eb7cad94ef5186714c29931c81e79/header.jpg?t=1797433000"
   },
   {
     "appId": 2391770,
@@ -19832,15 +19824,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424540/bf08d597518d507b5e698ae19b52daecf1b496c0/header.jpg?t=1796826496"
   },
   {
-    "appId": 5423980,
-    "name": "Munshi Meadows Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423980/d91d6aefb6141821d82c8b7d87e31d01b0ed1b8a/header.jpg?t=1794585033"
-  },
-  {
     "appId": 5291800,
     "name": "Beelionair Demo",
     "kind": "demo",
@@ -20426,15 +20409,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445700/99eef4ebccdc45712a87e930b94cdc5211308bdf/header.jpg?t=1792732551"
   },
   {
-    "appId": 5424460,
-    "name": "Goblin And Glory Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your goblin crew, upgrade your sword, and fight through 10 dungeons! Goblin &amp; Glory is a pixel-art clicker game with auto-attacking helpers, relic choices, and 60-second boss battles. Earn prestige, unlock permanent abilities, and return stronger with every run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424460/c78c945209470c238459045f24cdaa6632b6fcb4/header.jpg?t=1792732237"
-  },
-  {
     "appId": 5425610,
     "name": "Soul Gathering Demo",
     "kind": "demo",
@@ -20451,15 +20425,6 @@ export const verifiedGames: Game[] = [
     "description": "Grandpa’s potion went horribly wrong, animals act like humans, and humans became animals. He’s gone, so find a potion, put it in the tea stall to calm the chaos for a while, and take Bonky along.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158180/d6cf79f9b75ee4428e74da5f92f678952fc5b7b5/header.jpg?t=1795957007"
-  },
-  {
-    "appId": 5424510,
-    "name": "記帳戦隊 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The demo of Kichou Sentai. Play Episode 1, &quot;The Back Alley,&quot; all the way through. As Tsukasa, field commander of the evil Chojirikai, get a feel for a turn-based tactics game where every move enters the ledger. Episodes 2 and 3 continue in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424510/21a6cee4e8570dd110cda944bde448ce262a0458/header.jpg?t=1792719921"
   },
   {
     "appId": 5448850,
@@ -20937,15 +20902,6 @@ export const verifiedGames: Game[] = [
     "description": "Outthink your opponent in brutal 1v1 turn-based firefights. Lead a six-unit SWAT team or criminal crew, blast through walls, destroy cover, and attack from unexpected angles. Hone your tactics in a challenging single-player operation, then settle the score in PvP.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435770/a69a32afe83a52b60a6f19db8fee122558f5c6f5/header.jpg?t=1795109682"
-  },
-  {
-    "appId": 5424850,
-    "name": "Fishing Trawler Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424850/68451705643f7e68025b467955a777767d636dde/header.jpg?t=1792609073"
   },
   {
     "appId": 5429550,
@@ -65575,8 +65531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mages of Osmea is a top down spellslinging RPG where you create your own spells to defeat corrupted monsters. Fight through waves of monsters and bosses, completing objectives in singleplayer or with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415650/header.jpg?t=1723745206"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415650/header.jpg?t=1723745206",
+    "coop": true
   },
   {
     "appId": 2515030,
@@ -81280,8 +81236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version. Garage Flipper: Prologue is a game where you get to be a builder and renovator of garages and car repair shops. Your task is to complete jobs and build up your empire by buying and restoring old facilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414010/header.jpg?t=1743590326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414010/header.jpg?t=1743590326",
+    "coop": false
   },
   {
     "appId": 2579000,
@@ -81595,8 +81551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soulknight Survivor is a topdown action-roguelite game. Survive the waves of enemies to unlock new areas. Level up your character and loot equipment to gain power. Craft new powerful equipment and upgrade the buildings of your hometown. Follow your way to become the Soulknight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414900/header.jpg?t=1791213150"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414900/header.jpg?t=1791213150",
+    "coop": false
   },
   {
     "appId": 2679690,
@@ -89209,8 +89165,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Princess Biana of the Fraensius Empire decided to send her trusted courtiers Celine and Allea, as well as Connecticut, as foreign aid to rescue the Vampir prostitutes who were secretly imprisoned in the Aubzan Abbey and played for the nobles, And try to find a larger dark network behind it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414530/header.jpg?t=1688086844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414530/header.jpg?t=1688086844",
+    "coop": false
   },
   {
     "appId": 2180210,
@@ -90352,8 +90308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the world of fantastic parties with CREAM SODA! In this universe, suggested by the ideas of the band, you are the promoter of the club where their new album is premiering. The success of the party is in your hands — arrange a complete soldout!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413930/header.jpg?t=1686052062"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413930/header.jpg?t=1686052062",
+    "coop": false
   },
   {
     "appId": 2396620,
@@ -134859,5 +134815,50 @@ export const verifiedGames: Game[] = [
     "description": "In this real time strategy game, defeat your friends by destroying their castle. The last player with their castle still standing wins! Players must manage their economy, build their base and defenses, while producing and upgrading their units.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376310/68ba465d680ae0ee2ceea65f22df1e7642516071/header.jpg?t=1746819490",
     "coop": true
+  },
+  {
+    "appId": 5020680,
+    "name": "Late Night Manifest Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020680/0a9f581308a9ba4af420d0aa8d10c8f278d84e66/header.jpg?t=1792051284",
+    "coop": false
+  },
+  {
+    "appId": 5017690,
+    "name": "Pest Protocol Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017690/73fbb73442b63f26c20e76a97aa8f9690e7d541a/header.jpg?t=1795179531",
+    "coop": false
+  },
+  {
+    "appId": 4928660,
+    "name": "Carrier Wing Ypsilon Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928660/d87c7bfd82a9056af91bf5b025ef2a9bb3577a71/header.jpg?t=1790260440",
+    "coop": false
+  },
+  {
+    "appId": 4980150,
+    "name": "Pixel Motion Studio Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980150/6a38fea6faeae610b38369a1ce5e394e625f2bd4/header.jpg?t=1787441817",
+    "coop": false
+  },
+  {
+    "appId": 4919600,
+    "name": "VOXSHIFT Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Want to game, stream, or chat with players worldwide without losing your voice? VoxShift translates your speech in real time and plays it back in your own voice — not a robot's. Works with Discord, game chat, and OBS. 10 languages, noise cancellation, and soundboard included. One-time purchase.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919600/96c11ff3227fe3fa6dd0dd86eddb148765ed82cf/header.jpg?t=1792995669",
+    "coop": false
   }
 ];
