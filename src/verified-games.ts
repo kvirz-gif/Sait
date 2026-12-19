@@ -402,10 +402,10 @@ export const verifiedGames: Game[] = [
     "appId": 2437170,
     "name": "SMITE 2",
     "kind": "free",
-    "genre": "MOBA · Экшен",
-    "description": "Сражайтесь богами мифов в командной MOBA.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437170/header.jpg?t=1797336577"
+    "genre": "Action",
+    "description": "Become a god and wage war in SMITE 2, the free-to-play Unreal Engine 5-powered sequel to the legendary third-person action MOBA. If you love challenging competition, intense action, ability-driven combat, rewarding teamwork, or godly mythology, you’ll see why 40+ million players love SMITE.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437170/header.jpg?t=1797336577",
+    "coop": true
   },
   {
     "appId": 2429640,
@@ -20661,15 +20661,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4373610/fe95950becb3b29480cad14b02d5b6d77ca10859/header.jpg?t=1792635483"
   },
   {
-    "appId": 5441660,
-    "name": "她的下一页 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy sticker game about finding your place after graduation. Arrange little objects to build street corners, a rented room, and a dream garden full of cats. Follow a young woman's next chapter, one sticker and one small kindness at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441660/6be690f19fd780da9913352930c218d693adc5af/header.jpg?t=1792631913"
-  },
-  {
     "appId": 5438510,
     "name": "接力閃躲 Demo",
     "kind": "demo",
@@ -20695,15 +20686,6 @@ export const verifiedGames: Game[] = [
     "description": "A co-op, physics-driven burglary game about an alien crew stranded in the suburbs after a crash. Steal the parts you need to rebuild your ship. Work together, stay quiet, and watch out for the homeowners who aren’t exactly human.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231950/ea0f55cfc8743b0abbac040f46250bee2a28d7e8/header.jpg?t=1793066441"
-  },
-  {
-    "appId": 5441530,
-    "name": "APEX: Black Monday Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Free demo of a turn-based Wall Street trading sim, played at a 1985 terminal. Trade and short through Two Weeks to Black Monday, earn your book in Act I of the campaign, and race the whole world on the Daily Tape. The full game adds the decade-long war against APEX Holdings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441530/e695d216a6487c3dd4d39dc1f0c80007b137f98b/header.jpg?t=1792629348"
   },
   {
     "appId": 5439800,
@@ -23475,7 +23457,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Card game following the rules of the Russian card game Durak",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249930/72e8d1c4b4f903dddd9e5f13f5b834e62ba14f88/header.jpg?t=1793395202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249930/f7bdc1a1055f5b5e1a8d827f02f4a3bed94730a9/header.jpg?t=1797677088"
   },
   {
     "appId": 4451970,
@@ -49124,8 +49106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The ancient island beckons in this open-world, stealth horror game. Search for your missing daughter while avoiding dangerous phantom creatures. Restore power across the island to access the lab in the island's depths where you’ll discover the fate of your missing daughter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437490/header.jpg?t=1781535083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437490/header.jpg?t=1781535083",
+    "coop": false
   },
   {
     "appId": 3606030,
@@ -60401,8 +60383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Landfall is a thrilling low-poly co-op dungeon crawler and extraction game. Build and upgrade your base, trade with vendors, and team up to explore diverse maps, complete quests, gather loot, and defeat bosses. Gear up, survive, and thrive together in this unique low-poly PvE adventure.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438270/header.jpg?t=1755204420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438270/header.jpg?t=1755204420",
+    "coop": true
   },
   {
     "appId": 3229210,
@@ -73154,8 +73136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World War Armies is the ultimate PvP real-time strategy game. Command advanced war machines and compete for free against other players worldwide. Revolutionary mechanics reduce downtime and focus on direct engagement with the enemy, you get to the fun parts of RTS faster.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438160/header.jpg?t=1782468490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438160/header.jpg?t=1782468490",
+    "coop": true
   },
   {
     "appId": 2936380,
@@ -84791,8 +84773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《桌球大比拼》是全新的3D真实模拟台球游戏。游戏能让玩家体验到推杆、高杆、低杆、旋转、翻袋、K球等技巧，是台球爱好者的首选。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438230/header.jpg?t=1733457626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438230/header.jpg?t=1733457626",
+    "coop": true
   },
   {
     "appId": 2096380,
@@ -87108,15 +87090,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714620/a5a9525f1afa5632d2f5437d9b34df4aaf1cfb46/header.jpg?t=1792389559"
   },
   {
-    "appId": 5441310,
-    "name": "Plague Inc: The Board Game: The Video Game Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441310/349b30416046a0f3228749b564b02159f16b368b/header.jpg?t=1793954953"
-  },
-  {
     "appId": 5344740,
     "name": "Starherald Demo",
     "kind": "demo",
@@ -88895,8 +88868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;FireRun - 逃生門&quot; offers a thrilling 2D adventure in an ordinary 3D world. Break through obstacles, survive, and showcase your sprinting skills. Prepare for heart-pounding challenges and unleash your courage in this exhilarating game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438490/header.jpg?t=1688124112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438490/header.jpg?t=1688124112",
+    "coop": false
   },
   {
     "appId": 2260800,
@@ -88913,8 +88886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Swing, dash, slide and slice your way through this retro style 2D side scrolling platformer! Blast, hack and slash your opponents or bounce off their heads! Power up Fantastic Fania to finally confront the Phantom of Zana!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437560/header.jpg?t=1694228459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437560/header.jpg?t=1694228459",
+    "coop": false
   },
   {
     "appId": 1997110,
@@ -89345,8 +89318,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a co-op puzzle game centered around time control and object manipulation. Player 1, Sofia, has the ability to control time. Player 2, Thirteen, can alter objects using their energy, and even transforming themselves into energy to access unique abilities.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437910/header.jpg?t=1687131013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437910/header.jpg?t=1687131013",
+    "coop": true
   },
   {
     "appId": 2405450,
@@ -89606,8 +89579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Find yourself on a mission exploring the depth of an ominous forgotten mine. You arrive barehanded but quickly find the tools needed to go deeper. Destroy the infected living parts of the mine and face the final threat and complete your mission.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437890/header.jpg?t=1686514651"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2437890/header.jpg?t=1686514651",
+    "coop": false
   },
   {
     "appId": 1978380,
@@ -134859,6 +134832,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Get the Supporter Edition of Drift Experience Japan and enhance your experience with new maps and extra content!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322410/header.jpg?t=1797464643",
+    "coop": false
+  },
+  {
+    "appId": 5013960,
+    "name": "Strato Alto Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Strato Alto - High Flying Rogue-Lite with Classic Round Survival and Journey Campaign modes. Take to the Skies with a Variety of Aircraft, Weaponry, Special Abilities, and Zap, Blast or Smash your way to Victory! Upgrade, Repair and Outfit your Aircraft to Master the Stratosphere in Strato Alto!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013960/213dff079d0e3fb5dd35d4e4eef2e2fcc37554a6/header.jpg?t=1797402189",
+    "coop": false
+  },
+  {
+    "appId": 4610200,
+    "name": "Angel Guardian Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Angel Guardian is a sci-fi side-scrolling action shooter set in a space station under attack. Play as Kita, a warrior guardian on a mission to rescue the young prince while fighting hostile enemies. Use shooting, stealth and hacking to face powerful bosses and prove yourself as a true guardian.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610200/3f8e4fcb920a4b041513d3df8e33ece801e62309/header.jpg?t=1797521145",
+    "coop": false
+  },
+  {
+    "appId": 4923320,
+    "name": "Impossible Wonders Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Oversee a horde of tiny imps as they haphazardly build monuments in the imp lords honor. A cute and short arcade style game with a global leaderboard.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923320/3c7097f7f1e452f5fdf3746e273457be9f18b1b3/header.jpg?t=1794805410",
     "coop": false
   }
 ];
