@@ -18309,7 +18309,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy pixel pasture &amp; typing deskpet living at the edge of your screen! Pixel academic chicks sync with your real keystrokes &amp; mouse, ignite combo fire VFX, act out hilarious shift-handover skits, bonk a wooden fish, collect 40 relics &amp; hatch 40 eggs—100% local privacy, Steam-free autostart.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145110/27bff2905b31fb1ba65c51eb969e98a1c4949035/header.jpg?t=1797054762"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145110/27bff2905b31fb1ba65c51eb969e98a1c4949035/header.jpg?t=1797502559"
   },
   {
     "appId": 4706510,
@@ -18633,7 +18633,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "UniversiaTCG is a strategy game, based around a digital trading card game with solo campaigns, and casual or ranked 1v1, 2v2, and 4 player free-for-all game modes.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043790/8c01e427a60eb7f78bf8a68eed79aa1aa8140f31/header.jpg?t=1795306277"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043790/8c01e427a60eb7f78bf8a68eed79aa1aa8140f31/header.jpg?t=1797439979"
   },
   {
     "appId": 5646860,
@@ -20859,15 +20859,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435770/a69a32afe83a52b60a6f19db8fee122558f5c6f5/header.jpg?t=1795109682"
   },
   {
-    "appId": 5429550,
-    "name": "After Troy Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "After Troy is a turn-based deckbuilding game set in Greek mythology. Explore a hex map, fight enemies, recruit companions and capture cities. Each card has multiple uses. Build your deck with new actions, spells and relics, and combine their effects.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429550/c2324257b215a8bb39a45f37cdec7596c3fa4e47/header.jpg?t=1792608516"
-  },
-  {
     "appId": 5391870,
     "name": "Hammer of the Gods Classic Demo",
     "kind": "demo",
@@ -21172,15 +21163,6 @@ export const verifiedGames: Game[] = [
     "description": "Run your own motorbike dealership in the heart of the city. Order bikes and riding gear, stock your showroom, set prices and haggle with buyers at the counter. Grow from a small garage into the city's top dealer with licenses, expansions and staff.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430290/285b05fe4d372b887fd9c9b0f92cf328753004e9/header.jpg?t=1792526698"
-  },
-  {
-    "appId": 5430270,
-    "name": "Console Repair Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the first three days of Console Repair Simulator. Open your uncle's dusty console shop on a Tokyo back street, sell new hardware, haggle for used consoles, then unscrew, diagnose and repair them on the repair mat. The demo ends with the Game Saloon's grand opening.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430270/d2eb933a512ba49d4bca0628db04f6968b108c03/header.jpg?t=1792526594"
   },
   {
     "appId": 5183460,
@@ -49799,8 +49781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Simplistic roguelike shooter, Blast your way through countless enemies while earning powerful upgrades which turn you into a shape obliterating machine! 50+ upgrades with countless synergies and stacking effects!, Unique enemies which have unique abilities",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421480/header.jpg?t=1743501823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421480/header.jpg?t=1743501823",
+    "coop": false
   },
   {
     "appId": 3590400,
@@ -78779,8 +78761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot, slice, and shred your way through hordes of the undead in Cryptis, a retro-inspired boomer shooter combining modern visuals with '90s gameplay. Embrace the chaos, slaughter your enemies, and leave nothing left standing!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421370/29bbcc59fae315fe9520f52352df191cde751ee4/header.jpg?t=1796163668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421370/29bbcc59fae315fe9520f52352df191cde751ee4/header.jpg?t=1796163668",
+    "coop": false
   },
   {
     "appId": 2327340,
@@ -78941,8 +78923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Weapon Party is a game that combines traditional Battle Royale with RPG, MOBA. Inspired by Vietnam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421290/header.jpg?t=1704342372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421290/header.jpg?t=1704342372",
+    "coop": true
   },
   {
     "appId": 2700970,
@@ -81524,8 +81506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bronzebeard's Tavern is a goofy and playful restaurant manager sim where 1-8 players can work as a team with multiplayer co-op. Fulfill a number of different roles, serve a diverse range of customers and cook up delicious dwarven cuisine.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422870/22be35c0a55e08caf2865d28f1e024a63780c506/header.jpg?t=1780976759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422870/22be35c0a55e08caf2865d28f1e024a63780c506/header.jpg?t=1780976759",
+    "coop": true
   },
   {
     "appId": 2242620,
@@ -83236,15 +83218,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224080/b2efcc913ab5c5f48d2eea9d88858dc431bb6bd1/header.jpg?t=1792515918"
-  },
-  {
-    "appId": 5429860,
-    "name": "Aetas Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429860/7752e0ede057060418c7dca54716da34a8d029ae/header.jpg?t=1792508256"
   },
   {
     "appId": 5388210,
@@ -85808,8 +85781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You find yourself lost in a strange, eerie forest with no memory of how you got there. Equipped only with a flashlight and a cassette player, you must survive and recover fragments of your memory. But beware—the trees are watching you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422170/header.jpg?t=1731671337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422170/header.jpg?t=1731671337",
+    "coop": false
   },
   {
     "appId": 480500,
@@ -87104,8 +87077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Become the ruler of the entire Galaxy: colonize planets, extract resources, build defenses and fight in planetary battles!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421430/1d5f0214688389d48174403c3bc4db2c604e96af/header.jpg?t=1796213753"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421430/1d5f0214688389d48174403c3bc4db2c604e96af/header.jpg?t=1796213753",
+    "coop": true
   },
   {
     "appId": 5401940,
@@ -89516,8 +89489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Hit the race track and improve your racing skills or take a sunday drive in a beautiful scenery. Vroom Vroom Valley offers a safe driving experience for the rookies but can also challenge the most seasoned veterans.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421830/header.jpg?t=1687020341"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421830/header.jpg?t=1687020341",
+    "coop": false
   },
   {
     "appId": 2413660,
@@ -89858,8 +89831,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's a nice sunny day in Dubai, and you decide to wander into the shady clinic of Dr. Carlos PhD. Once inside, you are tasked with answering questions that will reveal your true nature...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423590/header.jpg?t=1686285596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423590/header.jpg?t=1686285596",
+    "coop": false
   },
   {
     "appId": 2244800,
@@ -89975,8 +89948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Homicipher is a female-targeted language deciphering and exploration ADV based on the concept of &quot;romance with horror men.&quot; The protagonist, who has wandered into another world, interacts with non-human beings to decipher their language while striving to escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423320/header.jpg?t=1756255425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423320/header.jpg?t=1756255425",
+    "coop": false
   },
   {
     "appId": 2367500,
@@ -90164,8 +90137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Legendary Hoplite: Ajax's Trial is the prologue version of Legendary Hoplite, a game that combines Tower Defense and Action RPG genres. In this game, you'll need to build fortifications, upgrade your army, and create your own unique strategy to fight off hordes of monsters across 7 levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422080/header.jpg?t=1743024286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2422080/header.jpg?t=1743024286",
+    "coop": false
   },
   {
     "appId": 2192260,
@@ -134859,6 +134832,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990810/0a672447d3e165383e704410e5ce41279bb1d1cb/header.jpg?t=1786090237",
+    "coop": false
+  },
+  {
+    "appId": 2308520,
+    "name": "PoPuP",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Puzzle Flatformer Game Adventures Over Obstacles at a Paper Amusement Park",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2308520/header.jpg?t=1680352281",
+    "coop": false
+  },
+  {
+    "appId": 2324650,
+    "name": "The Murder of Sonic the Hedgehog",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sonic the Hedgehog...was murdered!? Get to the bottom of the mystery in this brand-new adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324650/header.jpg?t=1762752959",
+    "coop": false
+  },
+  {
+    "appId": 2260050,
+    "name": "Baalzebub",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A turn-based infernal dungeon crawler.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2260050/header.jpg?t=1694543573",
     "coop": false
   }
 ];
