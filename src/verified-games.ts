@@ -1925,8 +1925,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Squad up in Mecha BREAK, a multiplayer third-person shooter offering three intense game modes filled with ground and aerial combat. Pilot your Striker into the breach and neutralize enemies. Are you ready for the ultimate showdown?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452280/b0f7a13ab9fe3984ffdb1ce951bf155dd4639c69/header.jpg?t=1795512303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452280/b0f7a13ab9fe3984ffdb1ce951bf155dd4639c69/header.jpg?t=1795512303",
+    "coop": true
   },
   {
     "appId": 2526380,
@@ -20103,15 +20103,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410350/19c3448740e5485574718d5089de82e2567089a5/header.jpg?t=1792788371"
   },
   {
-    "appId": 5451450,
-    "name": "Ouka Exorcists: Night Parade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Ouka Exorcists: Night Parade. Play 4 exorcist girls, all 20 waves of Stage 1 with the Nine-Tails final boss, the prologue, each heroine's first episode and the shrine hub. Your progress carries over to the full version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451450/c70f3bb747764887625fea27fc69619ffb17fa23/header.jpg?t=1793214202"
-  },
-  {
     "appId": 4918560,
     "name": "Saltwater Bodies Demo",
     "kind": "demo",
@@ -26913,7 +26904,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The ultimate teamwork multiplayer FPS. Heal your teammates by shooting them. Boost them. Build your defense together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870600/d86cbc39f7e0731b2ff197b2ec11e2ebb5f1c998/header.jpg?t=1779825405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870600/6d539110e46c95e6c754fccfff847a8dbe1c0a1f/header.jpg?t=1797349629"
   },
   {
     "appId": 4216710,
@@ -27093,7 +27084,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A psychological horror interactive fiction focused on atmosphere, investigation, and player choices. Explore an unsettling environment where every decision shapes the story and the truth behind a disturbing presence.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262090/a851022d479d3cfc4a5c07e074dd59bdbf97cd1d/header.jpg?t=1790169076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262090/f8e7af9bdfe2fcee16c18d6c9e7ed70bc3202ea2/header.jpg?t=1797619522"
   },
   {
     "appId": 3718760,
@@ -32510,8 +32501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A thrilling retro-styled shooter with survival-horror elements, inspired by the design of Resident Evil and the atmosphere of Bioshock. Spend an hour delving deep into a seaside bunker in an uncanny land, uncovering its secrets and surviving against the cosmic terrors which dwell within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450040/dc05cf824dffb6f45d2964519d3d3ba5a0d2bc49/header.jpg?t=1781415948"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450040/dc05cf824dffb6f45d2964519d3d3ba5a0d2bc49/header.jpg?t=1781415948",
+    "coop": false
   },
   {
     "appId": 4099110,
@@ -39215,8 +39206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "VR without the headset. Games without visuals. Each player gets one of the VR controllers, no headset needed. All included games only use vibrations and sound to convey the game, while you play in the real world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2449320/header.jpg?t=1793548526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2449320/header.jpg?t=1793548526",
+    "coop": true
   },
   {
     "appId": 3838260,
@@ -77186,8 +77177,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WarSphere is a fast-paced, roguelike top-down shooter. As a spherical death robot, you blast, dash and loot your way through procedurally generated worlds. It's all about the pew pew.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451530/header.jpg?t=1713710078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451530/header.jpg?t=1713710078",
+    "coop": false
   },
   {
     "appId": 2692570,
@@ -77861,8 +77852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Okashi Towers is a Real Time Strategy game with Tower Defense elements. Gather candy resources to build tower units or go on offense and summon creatures to attack other player bases. Join with up to 8 players and choose one of the four factions that fits your play style best",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450360/header.jpg?t=1765606919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450360/header.jpg?t=1765606919",
+    "coop": true
   },
   {
     "appId": 2687500,
@@ -80759,8 +80750,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Delve into a devilishly delightful world of mysticism and mystery as Harold Ludicael, the disgraced demonologist. After the untimely demise of a famous illustrator, you’re tasked with solving their murder in this point-and-click visual novel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451730/header.jpg?t=1776004794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451730/header.jpg?t=1776004794",
+    "coop": false
   },
   {
     "appId": 2701100,
@@ -84998,8 +84989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The stage is the fairy tale &quot;Little Red Riding Hood&quot; Two players work together and aim to escape from the forest by controlling &quot;Little Red Riding Hood&quot; and &quot;Wolf&quot;, each with different actions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452070/header.jpg?t=1707629167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452070/header.jpg?t=1707629167",
+    "coop": false
   },
   {
     "appId": 2572340,
@@ -86312,8 +86303,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trans Ops, Fun, Fast Paced, Third Person, Tactical Shooter with 9 different Game Modes, and 11 All Original Maps!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450240/header.jpg?t=1725152914"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450240/header.jpg?t=1725152914",
+    "coop": true
   },
   {
     "appId": 2457610,
@@ -89039,8 +89030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Desktop Mark is a simple minigame-centric idler revolving around the silly character of Mark, a smiley that bounces all around your screen. Every so often, Mark hits the corner and prompts you to procrastinate &amp; have some fun with Mark.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452240/header.jpg?t=1775109186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452240/header.jpg?t=1775109186",
+    "coop": false
   },
   {
     "appId": 2445680,
@@ -89192,8 +89183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "LabyrInk is the result of a 5-day Game Jam. It's an exciting third person shooter where the environment starts out completely invisible. You and other Goblinks must paint it up in order to reveal a path to your opponents. Features two distinct game modes: Last One Standing and Deathmatch.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450030/header.jpg?t=1687020933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2450030/header.jpg?t=1687020933",
+    "coop": true
   },
   {
     "appId": 2421830,
@@ -124791,15 +124782,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5451860,
-    "name": "The Prometheus Saga Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "An unknown fleet is approaching, and only one ship can still leave. Build a colony, hold out against the waves in real time, unlock the secrets of xeno technology, then retake the twelve systems of the Road Home one by one, all the way to the homeworld of those who hunt you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451860/c21f9a31946dbfc6af04518e6aa1616b311d89ec/header.jpg?t=1793081978",
-    "coop": false
-  },
-  {
     "appId": 4399780,
     "name": "Treeternal Demo",
     "kind": "demo",
@@ -134859,6 +134841,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fully Automated is a fast paced action roguelite. Destroy or demoralize your foes, and shape the future of your world ! Face relentless waves of enemies and choose from a variety of upgrades and traits to create the perfect style. Will you be a force for peace or a demon of war?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934410/6f6875ff206af5b57b9d14629ed7e164b953a341/header.jpg?t=1796740046",
+    "coop": false
+  },
+  {
+    "appId": 2202340,
+    "name": "Stories From the Cores",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In this entertaining and educational game, players analyze evidence from under the ocean floor to unlock dramatic stories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2202340/header.jpg?t=1682455946",
+    "coop": false
+  },
+  {
+    "appId": 2284810,
+    "name": "Through time",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Do you like challenging platform games? Then this game is for you!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284810/header.jpg?t=1755638388",
     "coop": false
   }
 ];
