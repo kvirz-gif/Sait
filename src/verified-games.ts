@@ -19761,15 +19761,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361350/0ab48ab4cac1bc0890f4fe7cdc11d16b5ae15222/header.jpg?t=1795615049"
   },
   {
-    "appId": 5453570,
-    "name": "Put It Away Please Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "“Some Day”: a standalone day made just for the demo. Put the groceries away exactly as the note says, flip the labels to check the dates, and turn around when you hear footsteps behind you. In the full game: five special days of summer break.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453570/ba7310c7d50169b28ca8f483ede3c2d8ec0f9dcc/header.jpg?t=1792940480"
-  },
-  {
     "appId": 5366760,
     "name": "Tamagong Demo",
     "kind": "demo",
@@ -19860,15 +19851,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423540/0098e91350832bcb43efc3618ff256bc98375269/header.jpg?t=1797074349"
   },
   {
-    "appId": 5455170,
-    "name": "Candy Factory Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a candy factory on a cake island floating in the clouds. Mould candies, flavour them, top them and send them by road to the Candy Carousel. Chain 59 works into ever sweeter recipes, spin the reward machine, weather gumball storms and sugar quakes, and finish the carousel in five ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455170/6fdbbc9235a94fb411568f10d9ba990b44ccb194/header.jpg?t=1792868748"
-  },
-  {
     "appId": 5448620,
     "name": "Super Pilot Yolk Bot Demo",
     "kind": "demo",
@@ -19957,15 +19939,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446100/1e312bc574cae1e2b28e749ab562890da8be875a/header.jpg?t=1792825668"
-  },
-  {
-    "appId": 5453510,
-    "name": "DEGUL DEGUL 999 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Can you solve these rolling puzzles? Try 10 introductory stages from the 999 campaign. Plan your route and landing faces, undo freely, and discover how a simple roll can change your next move. Continue the challenge in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453510/4ce1e07eac2e31ffd0df357b010c6a9015e9223b/header.jpg?t=1793801610"
   },
   {
     "appId": 5353920,
@@ -28182,7 +28155,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Powered by Football Manager ™, featuring more than 5,000 real player data from FIFPRO™. Allowing you to compete in J League, K League, and more! Become the manager of your club and bring your team to global superstars.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/41c406ab72be47f3ffb00ba5fdf101a35a5184ef/header.jpg?t=1795573113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/a1209fa44db7fc57b3876427c7eb6223cb29540c/header.jpg?t=1797394113"
   },
   {
     "appId": 5300950,
@@ -28272,7 +28245,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Witness the birth of a new God of Gamblers! A casino sim + strategy-building online co-op game for 1-4 players. Team up, share goals, build synergies, and beat 5-minute floors to win big. Can you become the God of Gamblers?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466970/e56297485808a61f46a668f2bd37c32c90298064/header.jpg?t=1794842997"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466970/e56297485808a61f46a668f2bd37c32c90298064/header.jpg?t=1797343494"
   },
   {
     "appId": 5489760,
@@ -28308,7 +28281,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Zombie Train is a roguelite survival defense game. Fight endless zombie hordes, defend your base camp, and cooperate or compete with other survivors. Combine weapons and cards to build your ultimate armored train. Every choice matters!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538010/2d6f5066587e31ff1d32d543c900401d056e4c8e/header.jpg?t=1796697730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538010/2d6f5066587e31ff1d32d543c900401d056e4c8e/header.jpg?t=1797269075"
   },
   {
     "appId": 5417660,
@@ -28379,7 +28352,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Pomodoro timer &amp; calendar app where a character you made cheers you on and even chats with you via AI whenever you need to focus. Freely customize everything from Pomodoro backgrounds to to-do management, alarms, and stickers, then share your cheer packs and alarm packs with others on the Workshop",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940360/5e86cdbf0cf55820d4b0b4b31cd5b547465623ae/header.jpg?t=1794928900",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940360/5e86cdbf0cf55820d4b0b4b31cd5b547465623ae/header.jpg?t=1797640788",
     "coop": false
   },
   {
@@ -28488,7 +28461,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274180/2e3eb0f9d358ea109c1fa59782e01c6574db2bd2/header.jpg?t=1792377671"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274180/2e3eb0f9d358ea109c1fa59782e01c6574db2bd2/header.jpg?t=1797613938"
   },
   {
     "appId": 5403640,
@@ -28560,7 +28533,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A bullet hell roguelite about a lonely worker drinking alone in space on Christmas Eve. Survive waves of cosmic chaos, get a cold beer, and face five massive bosses inspired by real space calamities.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399210/d0642847a30ec61ed57b6b32f4fd1f69c7dcd82d/header.jpg?t=1792370613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399210/d0642847a30ec61ed57b6b32f4fd1f69c7dcd82d/header.jpg?t=1797217731"
   },
   {
     "appId": 5402490,
@@ -28722,7 +28695,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Fast Food Fortune is a simulation management game. Hire and train your crew. Upgrade and maintain your equipment. Unlock upgrades that will help you on your way. You are graded on how well you do and profits are multiplied. In order to be profitable you will have to lock in when you clock in!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122620/e44093d7b43dc51220e8ce40f80460bd116236a9/header.jpg?t=1797113203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122620/e44093d7b43dc51220e8ce40f80460bd116236a9/header.jpg?t=1797311209"
   },
   {
     "appId": 5403680,
@@ -40619,8 +40592,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Gradient Flow Is A Free-to-Play Minimalist Racing Game.Choose from single-player time attack or online multiplayer modes to challenge your skills.Create and share your own racetracks with the community!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457200/header.jpg?t=1794974345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457200/header.jpg?t=1794974345",
+    "coop": true
   },
   {
     "appId": 3496510,
@@ -65297,8 +65270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO sidecar racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456090/header.jpg?t=1728393707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456090/header.jpg?t=1728393707",
+    "coop": true
   },
   {
     "appId": 3037000,
@@ -70166,8 +70139,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO formula racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456080/header.jpg?t=1728393683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456080/header.jpg?t=1728393683",
+    "coop": true
   },
   {
     "appId": 2866410,
@@ -74531,8 +74504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO motorbike racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456070/header.jpg?t=1728393681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456070/header.jpg?t=1728393681",
+    "coop": true
   },
   {
     "appId": 2805210,
@@ -80534,8 +80507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bloompunk is an immersive, rogue-like, first-person shooter set in a vibrant world of nature. Players must grow and evolve their living arsenal of abilities to fight back against an invasive technological corruption before it consumes the forest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456330/header.jpg?t=1702678919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456330/header.jpg?t=1702678919",
+    "coop": false
   },
   {
     "appId": 2593070,
@@ -81299,8 +81272,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the barren wasteland on the brink of extinction, the last Train departs, supposedly carrying its passengers in search of a place where they can survive. A creature named Eilf boards the Train, determined to travel to Spring - the station that has been said to have vanished.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456860/header.jpg?t=1765885841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456860/header.jpg?t=1765885841",
+    "coop": false
   },
   {
     "appId": 2017590,
@@ -81794,8 +81767,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "【汉末霸业】免费版是在全面继承单机版游戏系统基础上，引入了一些网游的常见体系和规则，重点打造武将整体升级体系和技能自由加点系统，给武将培养带来了全新的玩法，并与之配套的增加了局外培养和继承的系统，有别于单机版通关再开从零开始的模式，让玩家可以通过反复通关来不断积累和提高自己的武将核心价值，在新的开局中处于更有利的位置，最大限度保障玩家的游戏体验时长利益。期待所有喜欢三国单机游戏的玩家都来体验一下我们全新打造【汉末霸业~免费版】！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456300/header.jpg?t=1720158067"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456300/header.jpg?t=1720158067",
+    "coop": false
   },
   {
     "appId": 2578270,
@@ -86150,8 +86123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cervus Blade is an enchanting third-person action adventure game that takes players on an epic journey through a deer-worship desert world. Engage in high-octane combat, testing your skills in challenging encounters, unleash the power of the Blade and become a legend in this captivating adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456320/header.jpg?t=1747456048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456320/header.jpg?t=1747456048",
+    "coop": false
   },
   {
     "appId": 2100730,
@@ -86276,8 +86249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ember: ReIgnition is a local multiplayer competitive fighting game in which you and your friends play as a lost knight and his spectral adversary, engaging in combat to determine the final survivor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457610/header.jpg?t=1690918099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457610/header.jpg?t=1690918099",
+    "coop": true
   },
   {
     "appId": 2408890,
@@ -86438,8 +86411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "玩家在游戏中可以收集到聊斋作品中的灵将作为自己的战斗伙伴，通过操控这些灵将在聊斋世界中闯关战斗，既体验了聊斋作品，又深入了解灵将背后的故事。在游戏中玩家可将各种灵将进行搭配、思考如何利用灵将的特性有效闯关。《聊斋搜神记》会更加的突出灵将的表现效果和性格特色，多达百个不同的特点的灵将也极大地丰富了游戏的可玩性。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2458080/header.jpg?t=1690443555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2458080/header.jpg?t=1690443555",
+    "coop": true
   },
   {
     "appId": 2497310,
@@ -134859,6 +134832,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Every line you draw stays on the page forever — and becomes solid ground. DEADLINE is a hand-inked precision puzzle-platformer about routing one elegant stroke, outsmarting the Red Pen, and never walling yourself in. The shortest line wins gold. The page remembers everything.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000480/f017aa1fde3c722de0426f34366511f60b2c1957/header.jpg?t=1788267444",
+    "coop": false
+  },
+  {
+    "appId": 2209020,
+    "name": "Gemstones",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Casual Arcade-Puzzle game, where you move gems around to pair them together! Relax and get the highest score possible, earning cosmetics along the way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209020/header.jpg?t=1674579523",
+    "coop": false
+  },
+  {
+    "appId": 2267810,
+    "name": "Locke(d)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An algorithm decided to show you this. What now?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2267810/header.jpg?t=1768039636",
+    "coop": false
+  },
+  {
+    "appId": 2182160,
+    "name": "LingerToAlive",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A TPS survival game with a pixel level stream. There is no archiving system. Let's fight for a lifetime to pass! And you can also customize a battle!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182160/header.jpg?t=1677412771",
     "coop": false
   }
 ];
