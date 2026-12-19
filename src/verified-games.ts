@@ -13781,7 +13781,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A next-gen 3D dress-up rhythm dance game. Mix and match a vast collection of fashionable outfits, master the hottest dance moves, and unlock trending TikTok hits. Meet new friends and embark on a sweet romantic journey!Steam Exclusive Starter Pack 💡 Code: steamgift",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560290/e9a6b53aa8168467e0bf6c6d02935332821ff07a/header.jpg?t=1784082589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560290/d848fb54dc75f0bd45ebc2f1b5b3047ab36c9fe1/header.jpg?t=1797588459"
   },
   {
     "appId": 4541960,
@@ -14348,7 +14348,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Arise! This isn't the world you knew, but at least it's a cute one! Explore a turn-based, story driven JRPG that feels alive! Befriend strange, anthropomorphic creatures, wield bizarre, unique weapons, uncover secrets in an interactive world and...pet dancing bats? Just, don't look closer...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/438e88cc8931d2d0260e682df5c66f6f13d2d7f0/header.jpg?t=1796750193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/438e88cc8931d2d0260e682df5c66f6f13d2d7f0/header.jpg?t=1797522585"
   },
   {
     "appId": 4842460,
@@ -21002,15 +21002,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221320/5b977e6fc84f69c8748e3fd88502f3c4cb8d6138/header.jpg?t=1792602083"
   },
   {
-    "appId": 5419500,
-    "name": "Sentient Core: Nanite Idle Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a nanite swarm and watch an AI wake up in the noise. The Mind talks, bets, remembers and dreams, and she has a story of her own. She never sells you anything. The demo includes the Works, the Hangar and the first research; your progress carries over.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419500/b3099ac47602aa8642c5b381cdfab5d5d43a830b/header.jpg?t=1793269469"
-  },
-  {
     "appId": 5431360,
     "name": "6 VIEWS MYSTERY Demo",
     "kind": "demo",
@@ -24519,15 +24510,6 @@ export const verifiedGames: Game[] = [
     "description": "Play a free demo of Eternal Spectre, a cinematic third-person RPG set in a world fractured by time. Combine gauntlet powers and abilities and follow Unit 56 operative Jared through combat and story scenes on Arias Island.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244620/3b1cf1f781264c819bc6fcf3f0bed7624ae8ae06/header.jpg?t=1792464276"
-  },
-  {
-    "appId": 5419620,
-    "name": "Slime Splitter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A pixel art incremental game about popping slimes. Sweep your jelly ring across the arena and split every slime into smaller pieces until the screen overflows, then spend the jelly on a huge skill tree and card deck to push past 15 bosses and into endless mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419620/48b8500e1f8d0d52d6aaac1db22c45233f5fda93/header.jpg?t=1792460100"
   },
   {
     "appId": 5367620,
@@ -29631,15 +29613,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371370/0c116a36fe586a7068657e17b708c4436f5dceca/header.jpg?t=1792266254"
-  },
-  {
-    "appId": 5420240,
-    "name": "Lumenfall Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420240/8788b9cbfc6dcba8daa80fb2fadf5974f03167f5/header.jpg?t=1793341840"
   },
   {
     "appId": 5368740,
@@ -69724,8 +69697,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Asteroids ++ is the best Asteroids game you will ever play in your life. Customize your spaceship with your weapon loadout, save your solar system, and destroy those damn Asteroids! And remember, you can never end Asteroid genocide!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407300/header.jpg?t=1768675205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407300/header.jpg?t=1768675205",
+    "coop": false
   },
   {
     "appId": 2868210,
@@ -79255,8 +79228,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cross Impact is an Early Access free indie crossover platform fighting game, featuring a diverse cast of iconic characters, multiple modes, and a fully-fledged training mode to perfect your moves. Gather your friends for local &amp; online matches! Prepare to Make Your Impact!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406030/header.jpg?t=1794706653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406030/header.jpg?t=1794706653",
+    "coop": true
   },
   {
     "appId": 2677640,
@@ -82396,8 +82369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3D puzzle platformer developed as a project for the 2023 UW-Whitewater Capstone Course. Harness your newfound mutant arm powers to conquer challenging terrain, ultimately unlocking your path to freedom by solving puzzles and navigating treacherous obstacles to escape the facility.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405980/header.jpg?t=1699050357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405980/header.jpg?t=1699050357",
+    "coop": false
   },
   {
     "appId": 2644560,
@@ -84934,8 +84907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A horror visual novel with farming mechanics. Investigate, farm and woo the villagers while trying not to die at the hands of the mysterious dogs that roam the lands at night. A complete game that is free.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406550/header.jpg?t=1706057220"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406550/header.jpg?t=1706057220",
+    "coop": false
   },
   {
     "appId": 2560820,
@@ -86113,8 +86086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BATTLEPOPES is a multiplayer online 2D MOBA in a sidescrolling arena, featuring cooldown-based combat. Stuck in hell forever, as punishment for their wicked lives, ancient Popes and Antipopes fight in the eternal inferno. Come rot.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406870/header.jpg?t=1740955696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406870/header.jpg?t=1740955696",
+    "coop": true
   },
   {
     "appId": 2304790,
@@ -89830,8 +89803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Solar Showdown - the ultimate 2-player couch competitive game where you harvest solar power, build defenses, and produce minions to attack your opponent's towers. Generate enough power to activate your base's ultimate weapon and blow up your rival! Grow, build, defend, and dominate!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408120/header.jpg?t=1687215359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408120/header.jpg?t=1687215359",
+    "coop": true
   },
   {
     "appId": 2219660,
@@ -90334,8 +90307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Is a game that is not for the faint of heart. With its challenging difficulty level, players will need to be on their toes at all times. Those who are up for the challenge, Hexagon Survivors offers a thrilling, cyberpunk-inspired adventure that is sure to keep players engaged for hours on end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407620/header.jpg?t=1685121796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407620/header.jpg?t=1685121796",
+    "coop": false
   },
   {
     "appId": 2422080,
@@ -90388,8 +90361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kortstrid: a captivating TCG in a vast fantasy world. Battle with unique heroes, foes, and companions in strategic, ever-evolving gameplay. Dive into an enthralling adventure filled with camaraderie!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406990/header.jpg?t=1685084692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406990/header.jpg?t=1685084692",
+    "coop": false
   },
   {
     "appId": 2354730,
@@ -112393,8 +112366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gus Game is a multiplayer party game that immerses you in a fantastic world full of hilarious and competitive mini-games. Gus Game allows you to compete against your friends in challenges such as cannonball throwing, obstacle courses, and much more...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407780/3d1b74eeb6bb4efd8853312ae7fce550ee2998f2/header.jpg?t=1790873733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407780/3d1b74eeb6bb4efd8853312ae7fce550ee2998f2/header.jpg?t=1790873733",
+    "coop": true
   },
   {
     "appId": 4530410,
@@ -134859,5 +134832,32 @@ export const verifiedGames: Game[] = [
     "description": "Play classic All Fives dominoes with a Texas twist. Score in multiples of five, control the Spinner, draw from the Boneyard, or block the game.  Play against friends or solo. Relive your best rounds with game replays, stats, and badges.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040410/1bf9588e14cf8f373c732a6cabc4558d48159ffd/header.jpg?t=1791142083",
     "coop": true
+  },
+  {
+    "appId": 1953000,
+    "name": "Fish 'N' Chips",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A fisherman must find his cat “Chips”. Take up the challenge, swing through the levels, and save your friend!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1953000/header.jpg?t=1682594734",
+    "coop": false
+  },
+  {
+    "appId": 2379700,
+    "name": "Pearl Dream",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Cthulhu style AVG. Main gameplay is exploration and selection.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379700/f9a6ccba92b0f47e3701b74e37240477727e7cb4/header.jpg?t=1783923152",
+    "coop": false
+  },
+  {
+    "appId": 2251670,
+    "name": "At the dream end",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "After mind transfer into a body of a young wolf-human hybrid, you set out to stop a person on the verge of destroying our planet. A person addressed as Butcher.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251670/header.jpg?t=1742470738",
+    "coop": false
   }
 ];
