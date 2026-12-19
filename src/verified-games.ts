@@ -3669,7 +3669,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Jump into this free‑to‑play looter‑shooter RPG featuring tactical combat, deep progression, and an exclusive canon storyline, playable solo or with friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749720/12fc147a7c441d488c708693e64fc4f30e57d8e4/header_alt_assets_0.jpg?t=1796114901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749720/12fc147a7c441d488c708693e64fc4f30e57d8e4/header_alt_assets_1.jpg?t=1796114901"
   },
   {
     "appId": 1182020,
@@ -3732,7 +3732,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "DOOMSDAY IS COMING",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439510/af940feaf7bbc774e307d6a771bd16a3a519fc65/header.jpg?t=1794896831"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439510/af940feaf7bbc774e307d6a771bd16a3a519fc65/header.jpg?t=1797315557"
   },
   {
     "appId": 528740,
@@ -3911,7 +3911,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "▣ Stylish Sci-Fi Action RPG ▣ ■ Switch combat suits and classes in real time. ■ Master parries, perfect dodges, and powerful combos. ■ Battle massive enemies across vast battlefields with other Guardians.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366290/136ef556fb08468b867ed0d81179630ed016db11/header.jpg?t=1796813649"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366290/d800209a9b8281d09329ecf7d6dd789dbe10d0d4/header.jpg?t=1797406467"
   },
   {
     "appId": 1949740,
@@ -3963,7 +3963,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Skillshot City is a chaotic battle royale with roguelite skill builds and infinite revives. Level up fast, create ridiculous skill combos on the fly, and unleash them on cops, cars and other players. If you die, keep fighting outside the circle and try to revive before the final showdown!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/a996842f7ae2b8abb769548653b2ef8e318409ab/header.jpg?t=1795518026",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/a996842f7ae2b8abb769548653b2ef8e318409ab/header.jpg?t=1797594712",
     "coop": true
   },
   {
@@ -4008,7 +4008,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Electoral Carnage is an absurd 2D fighting game featuring America's most famous (and infamous) politicians. If you don't download it you hate America. Also JFK can assassinate himself. What more do you need to know?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3706810/8f4e6bedab211fc744baae8b44886c7362cdb4c1/header.jpg?t=1791997305"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3706810/8f4e6bedab211fc744baae8b44886c7362cdb4c1/header.jpg?t=1797378716"
   },
   {
     "appId": 234330,
@@ -20416,15 +20416,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878820/9b675188ccd7fc7732b800e4228ce6bad9e32cd0/header.jpg?t=1792760303"
   },
   {
-    "appId": 5397340,
-    "name": "HOSHIKUI Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the free demo of HOSHIKUI, an action roguelite with no attack button. You are a dying star: ramming other stars is how you attack, heal, move, and grow. Steal their heat and outrun the heat death of the universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397340/369adf40004f86911b867569fce4188cea674f28/header.jpg?t=1795552470"
-  },
-  {
     "appId": 5303020,
     "name": "Maze Heroes Demo",
     "kind": "demo",
@@ -25598,15 +25589,6 @@ export const verifiedGames: Game[] = [
     "description": "Play hide and seek in a chaotic toy store! Hide among dozens of toys, but don't stay still too long or you'll start glowing on the Seeker's thermal scanner! Scramble, blend in, and survive with 2–10 players in fast-paced online matches.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284890/d06d581ac7d28a90b295d4f4af85d4e8696b2051/header.jpg?t=1793293882"
-  },
-  {
-    "appId": 5396890,
-    "name": "Civitas: World Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Civitas: World Simulator Demo gives the player the ability to experience 1936 to 1945! In this game, we model internal forces like ethnicity, culture, language, and other internal political struggles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396890/41223605d2827c3d8227635cfb8a516d2bb0684d/header.jpg?t=1792422149"
   },
   {
     "appId": 5062580,
@@ -33700,15 +33682,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5284610/1d988bf06149cf576a672d9e02920ce51caf1c9f/header.jpg?t=1796698083"
   },
   {
-    "appId": 5397230,
-    "name": "Survive the Squallies: Prologue",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You are Nicole Holt, living with your husband in a quiet house in the woods of Golden Gate Estates, Florida. A realtor keeps coming by. Tonight, something else does. A free, short first-person horror prologue about listening, hiding and getting out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397230/ff864bdab979986710c85569271c36858e4df6d9/header.jpg?t=1796243920"
-  },
-  {
     "appId": 5230560,
     "name": "Project: YGG Demo",
     "kind": "demo",
@@ -33761,15 +33734,6 @@ export const verifiedGames: Game[] = [
     "description": "2-4 players run an amusement park by hand. Please Stay Seated is an online co-op physics comedy: carry your customers to the rides, strap them in, and crank the throttle for cash without flinging them into orbit. Hit the day's quota or start over. You're the crew, not the tycoon.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358600/0dd6fead2d1be5389206cfb8f5906f35dbe85ddc/header.jpg?t=1792096110"
-  },
-  {
-    "appId": 5397000,
-    "name": "Shadowlight Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A turn-based stealth roguelike with classic ASCII graphics where light and shadow decide who lives. Slip through procedurally generated dungeons as a thief who strikes from the dark for triple damage, dodges torch-carrying guards, and loots a manor heist — or dies in the light..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397000/9606710d9431dd7444acbb2865898700f170800a/header.jpg?t=1794560089"
   },
   {
     "appId": 5402010,
@@ -34868,15 +34832,6 @@ export const verifiedGames: Game[] = [
     "description": "2034 is a near-future dystopian narrative adventure set in a paper-crafted world. Players explore idyllic towns, solve puzzles, and uncover deep conspiracies. Its signature origami art blends bright visuals with a cold dystopian core, and your choices shape the story and characters’ fates.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306900/343e2e8c2f22d4174472c4748ca769816155a8f3/header.jpg?t=1791947016"
-  },
-  {
-    "appId": 5397310,
-    "name": "打検士 -DAKENSHI- Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Demo: can you tell by sound alone? On a cannery inspection line, tap each passing can with your inspection rod and listen for the tiny pitch difference that gives away spoiled food, then knock it down the chute. Headphones or earbuds strongly recommended.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397310/f8d0fee2b1e916c6e967ca932cac0a438dd4dbc2/header.jpg?t=1791945170"
   },
   {
     "appId": 5251830,
@@ -45189,8 +45144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Welcome to Embervale, the ultimate idle fantasy RPG on Twitch and Steam! Dive into a magical world, strive to be the strongest player, and uncover unique treasures. Thrive in Adventures, where your strategic decisions with streamers and viewers determine your success and lead to victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364430/604952ac59d3ef723463b9fb0aa22a5ba38500cf/header.jpg?t=1765994225"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364430/604952ac59d3ef723463b9fb0aa22a5ba38500cf/header.jpg?t=1765994225",
+    "coop": true
   },
   {
     "appId": 3365910,
@@ -77427,8 +77382,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "H.I.A: Horror Investigation Agency is a fun multiplayer horror game in which you and co-players have to investigate exciting horror cases. Among finding victims and evidence of the horror event that has taken place, you will be faced with jumpscares and scary monsters along your investigation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2363590/header.jpg?t=1770311261"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2363590/header.jpg?t=1770311261",
+    "coop": true
   },
   {
     "appId": 2281550,
@@ -77463,8 +77418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Color Summoner&quot; is a card game in which players play cards simultaneously on the same turn. Defeat your opponents by reading their actions!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364830/header.jpg?t=1709111008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364830/header.jpg?t=1709111008",
+    "coop": true
   },
   {
     "appId": 2825730,
@@ -86895,8 +86850,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "'Escape Memoirs: Questionable Side Stories' is a humorous co-operative escape room game where you are a henchman who has to make his way through variety of puzzles to make it to a job interview on time. Can you solve all of the puzzles that stand in the way of your employment?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2363730/header.jpg?t=1734637739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2363730/header.jpg?t=1734637739",
+    "coop": true
   },
   {
     "appId": 2370660,
@@ -87228,8 +87183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Platform game with a gloomy artistic style. Challenging levels with many traps and enemies. Use all your skills to avoid dangerous traps. Destroy all opponents on your way to revenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364970/header.jpg?t=1700200612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364970/header.jpg?t=1700200612",
+    "coop": false
   },
   {
     "appId": 2458080,
@@ -89739,8 +89694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "One day, all of a sudden, Sora finds out that the elevator is connected to her room On her usual way to work. She tries to find a way to escape this endless Loop. Your choices will be a matter",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365200/header.jpg?t=1687694516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365200/header.jpg?t=1687694516",
+    "coop": false
   },
   {
     "appId": 2455940,
@@ -91395,8 +91350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Aphotic Descent, you play as a diver whose submarine crashed at the bottom of the ocean. With no other option for survival, you must make your way to a nearby underwater research facility facing terrifying creatures, all while descending deeper and deeper...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364090/header.jpg?t=1778961116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364090/header.jpg?t=1778961116",
+    "coop": false
   },
   {
     "appId": 2370070,
@@ -93600,8 +93555,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Kingsblade has been called, and you've answered! Leap across peril! Deal with dastardly rats! Break the bones of cowardly skeletons! Save the Princess in this Hack 'n Slash platformer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362840/header.jpg?t=1681948972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362840/header.jpg?t=1681948972",
+    "coop": false
   },
   {
     "appId": 2349460,
@@ -93780,8 +93735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is the ABC story of Hee-chan's encounter with Brahmanism. Because Hee-chan is a girl who has a strong sense of justice, she is easy to lose her temper. Brahmana knows such a person's feature very well and he smells cinders from Hee-chan. Where does the smell of future comes from?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364880/header.jpg?t=1681218399"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2364880/header.jpg?t=1681218399",
+    "coop": false
   },
   {
     "appId": 2310610,
@@ -93879,8 +93834,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Traveller: Prologue is an adventure and exploration game with combat at its core. The player takes on the role of an adventurer who is about to embark on a journey through a trial level to qualify as an alien traveler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362930/header.jpg?t=1706069110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362930/header.jpg?t=1706069110",
+    "coop": false
   },
   {
     "appId": 2270590,
@@ -134857,6 +134812,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Pin-Finite Demo Is a 2D Rougelike deck-builder pinball game where you collect unique and powerful pinballs to progress through rooms, each one scaling in difficulty.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941120/477e90963098c8c4a064eda135b9cf672034e340/header.jpg?t=1787071149",
+    "coop": false
+  },
+  {
+    "appId": 2163220,
+    "name": "S.P.L.I.C.E.D.",
+    "kind": "free",
+    "genre": "Action",
+    "description": "S.P.L.I.C.E.D. is a FREE Metroidvania made by students from Breda University of Applied Sciences. Traverse a Biopunk Chinatown with high mobility and difficult combat encounters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163220/header.jpg?t=1687350306",
+    "coop": false
+  },
+  {
+    "appId": 1477460,
+    "name": "Angels Pact: Reversal World",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Angels Pact: Reversal World — The league has fractured. Unite angels, reclaim the pact in an epic idle MMORPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477460/aa20b443276c4a22e6a7b8a45891a16443409c35/header.jpg?t=1777367463",
+    "coop": false
+  },
+  {
+    "appId": 2410750,
+    "name": "Chronicles of Vipers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Chronicles of Vipers is a remake-demake first-person shooter inspired by old 8-bit and 16-bit console games, as well as VHS-era movies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410750/header.jpg?t=1730725874",
+    "coop": false
+  },
+  {
+    "appId": 2331660,
+    "name": "词影",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A Chinese idiom guessing game that combines pictograms with Wordle guessing",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331660/header.jpg?t=1687075131",
+    "coop": false
+  },
+  {
+    "appId": 2459460,
+    "name": "Grapplania",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join Lynn, a descendant of a long line of whip-wielding warriors, in a 2D adventure through a perilous, abandoned castle filled with treasure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459460/header.jpg?t=1689989588",
     "coop": false
   }
 ];
