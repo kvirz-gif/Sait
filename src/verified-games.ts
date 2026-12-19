@@ -10892,7 +10892,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Humanity has fallen under alien control. Every mind but yours is under their influence. Alone and immune, you must gather resources, build robots, and fortify your base against ever-larger nighttime assaults. Grow strong enough to strike back at the purple fortress looming over Neo Roma.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901850/ec19c90ea04af18bc4ed132bd6d170bb61fa70db/header.jpg?t=1797029411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4901850/ec19c90ea04af18bc4ed132bd6d170bb61fa70db/header.jpg?t=1797547777"
   },
   {
     "appId": 5075110,
@@ -11098,7 +11098,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The fighter jet prize is no joke. This cola company actually delivers. Crack open colas, rack up points, and fight with powerful prizes. The ultimate goal: a fighter jet. A top-down shooter incremental where you grow endlessly stronger and collect dangerous prizes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587390/9838eb496f461ad5a2bed91796280c11b1f5ed6b/header.jpg?t=1795155788",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587390/9838eb496f461ad5a2bed91796280c11b1f5ed6b/header.jpg?t=1797344480",
     "coop": false
   },
   {
@@ -11216,7 +11216,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The sunken sea-beast Snugfang is waking and its tide is rising. 1–4 players — solo brings AI Chums along to scramble for the ONE buoy above the flood; it holds two. Betray for the last seat and go under laughing. A physics party-brawl where who drowns last wins. Couch or online.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878610/9d27f4e8c3c56df4cfda1e58562391aa29fef70d/header.jpg?t=1786558016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878610/9d27f4e8c3c56df4cfda1e58562391aa29fef70d/header.jpg?t=1797364535"
   },
   {
     "appId": 4808240,
@@ -11324,7 +11324,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A first-person volleyball game built around physical ball contact and teamwork. Receive, set, spike and block in online 2v2, 3v3 and 6v6 matches, or practice in solo matches and training. Position yourself, time your swing and keep the rally alive.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600420/9be0fcf88e82211f4c51e44e78cf4d561e81ab3c/header.jpg?t=1796030580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600420/9be0fcf88e82211f4c51e44e78cf4d561e81ab3c/header.jpg?t=1797461315"
   },
   {
     "appId": 4963800,
@@ -11377,7 +11377,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action-shooter reminiscent of 90s PlayStation titles —casual and free to play! Experience the thrill of defeating enemies or knocking them off the stage! Can you conquer all 10 stages plus the hidden level?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230380/069b40edd108a21f832cbbbe012f0c0a087259c5/header.jpg?t=1791799047",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230380/069b40edd108a21f832cbbbe012f0c0a087259c5/header.jpg?t=1797199797",
     "coop": false
   },
   {
@@ -11495,7 +11495,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The free demo of Climb &amp; Punishment, a physics-throw roguelite fought from the top of a wall. Rain bouncing rocks on the climbing horde, chain kills into slow-mo, stack artifacts, and chase the Steam leaderboard - solo or in local co-op.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399000/607a21a6755dd136c9e3a5f6ff12f17e5cf02ce0/header.jpg?t=1796858018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399000/805b6be3fcfda604e2e8188a0d6c154ec1a9a6e9/header.jpg?t=1797452315"
   },
   {
     "appId": 5416310,
@@ -11522,7 +11522,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Historical novel with RPG-elements about the Origins of the Rus’ state. Four knyazzes. Four lives. The only mystery. Your decisions influence on who you are going to become, and who you are in the new circle.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445060/dbd53e2252536b5afe7ca72b37ca270e16b56518/header.jpg?t=1796911881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445060/dbd53e2252536b5afe7ca72b37ca270e16b56518/header.jpg?t=1797158642"
   },
   {
     "appId": 4291130,
@@ -11531,7 +11531,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Transform simple ingredients into delicious dishes in Professional Chef. Buy, cook, sell, upgrade, and unlock new recipes. Optimize your processes, master every detail, and rise to culinary excellence in this engaging idle cooking experience!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291130/d7d5329d1732a6fd37cd351389b6cea76dff37eb/header.jpg?t=1793897417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291130/d7d5329d1732a6fd37cd351389b6cea76dff37eb/header.jpg?t=1797540518"
   },
   {
     "appId": 4339240,
@@ -29966,15 +29966,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4857640/3624b8c74c20fb336340e8dc0367e023f7a112cf/header.jpg?t=1792217100"
   },
   {
-    "appId": 5411510,
-    "name": "Luckforge Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411510/9987012b71f8bce3c1116fb3693a4b71f47d6935/header.jpg?t=1793173798"
-  },
-  {
     "appId": 5344750,
     "name": "Gun Garden Demo",
     "kind": "demo",
@@ -41617,8 +41608,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Byte Wars is a strategic top-down rocket shooter where every shot counts. Take control of a spacecraft, rotate to aim, and launch a single rocket at a time, carefully navigating the pull of nearby planets that warp your trajectory in real time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396170/header.jpg?t=1753182270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396170/header.jpg?t=1753182270",
+    "coop": true
   },
   {
     "appId": 3630110,
@@ -44857,8 +44848,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ready, Set, Slumberparty! Play as one of the many pajama-clad characters as they try to wake up on time for school!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393790/3c5bc1ad2c98c9b5d047a98964929db54eecb9f4/header.jpg?t=1750126195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393790/3c5bc1ad2c98c9b5d047a98964929db54eecb9f4/header.jpg?t=1750126195",
+    "coop": true
   },
   {
     "appId": 3599220,
@@ -86149,8 +86140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "You have woken up inside of an escape room, however, you are not by yourself in here, for a demon lies inside of these rooms waiting for your arrival. Can you escape? 5 rooms, 1 escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394870/header.jpg?t=1692979487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394870/header.jpg?t=1692979487",
+    "coop": false
   },
   {
     "appId": 2512860,
@@ -89596,8 +89587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "If you don't work, you will eat dirt! To pay off your loans, you will take on various jobs. Make pancakes, perform archery, and operate a space drone! Enjoy a changeable work experience in your busy life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396300/header.jpg?t=1687503233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396300/header.jpg?t=1687503233",
+    "coop": false
   },
   {
     "appId": 2435890,
@@ -89686,8 +89677,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MagicCraft is a massive multiplayer PvP online MOBA game. Prepare to embark on a thrilling adventure in a world of magic and wonder. Cast spells, brew potions, and team up with other players to take on epic quests and battles. With regular updates and events, the excitement never ends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395760/header.jpg?t=1745946767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395760/header.jpg?t=1745946767",
+    "coop": true
   },
   {
     "appId": 1209790,
@@ -89866,8 +89857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Story Of Infinity: Xia&quot; is A martial arts style Roguelike adventure A·RPG standalone game. The background of the story is set for the martial arts, the internal force martial repair system was born soon. Allow you to explore the uplifting changes in the world of Reiki in a pleasant blow.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393900/header.jpg?t=1719316022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393900/header.jpg?t=1719316022",
+    "coop": false
   },
   {
     "appId": 2440730,
@@ -89947,8 +89938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "FFFL: Brutalball Manager is a Franchise Management Simulation game, based mostly on American Football in a Fantasy setting. Take full control of the entire league. Tons of customization, deep stat tracking and unique rules.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393810/header.jpg?t=1723467432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393810/header.jpg?t=1723467432",
+    "coop": true
   },
   {
     "appId": 2436480,
@@ -90613,8 +90604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "In NeoFuturistTown, anarchy reigns. The underworld barons have taken control and are fighting for territory. To put an end to these confrontations, a brilliant inventor proposed to settle the conflicts by triad matches. A sport created by this man of science.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394240/header.jpg?t=1717333596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394240/header.jpg?t=1717333596",
+    "coop": true
   },
   {
     "appId": 2071720,
@@ -90883,8 +90874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sol: Last Light is a third-person, action-adventure RPG set in a post-apocalyptic world. Learn to control your newly discovered power to harness energy from the sun and battle against robots on your journey up the mountain to find your captured sister. Made by students at Full Sail University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395410/header.jpg?t=1684020613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395410/header.jpg?t=1684020613",
+    "coop": false
   },
   {
     "appId": 1882750,
@@ -91153,8 +91144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use an extendable slime arm to “dissolve”, punch, grab, and throw enemies in order to save your slime brethren and navigate through the decrepit insides of an ancient Worm in this top-down hoard battler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395360/header.jpg?t=1683298144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395360/header.jpg?t=1683298144",
+    "coop": false
   },
   {
     "appId": 2315940,
@@ -124916,15 +124907,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5410110,
-    "name": "MEOWBOUND LEGENDS Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "MEOWBOUND LEGENDS is an idle RPG starring a cast of adventurous cats! A group of cats finds themselves transported to another world, where they build a village of their own. They'll head out to fight monsters, collect equipment, and grow stronger—all on their own.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410110/8b1ad74c3c94de1cf3de4b7ba90d730e0b24d507/header.jpg?t=1794641364",
-    "coop": false
-  },
-  {
     "appId": 4672860,
     "name": "Donut Smash",
     "kind": "free",
@@ -125273,15 +125255,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An interactive horror-comedy adventure where you play as a cameraman trapped in a surreal nightmare. React to quick-time events, make life-or-death choices, and survive AI-generated terror in this cinematic FMV experience.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581410/26dca9f0096e50f5543557fc28eb66c7586576b6/header.jpg?t=1778687688",
-    "coop": false
-  },
-  {
-    "appId": 5410620,
-    "name": "SCROLLS: Tidy up the Library of Olympus! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Restore order to a divine library by sorting 3,048 scattered scrolls, reuniting ancient collections, and unlocking powers worthy of Olympus. Read the markings, gather the volumes, and give the wisdom of the gods its rightful place in solo or co-op!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410620/adbef95f4113af803b56bf931d908fa6b80aa8ab/header.jpg?t=1795709218",
     "coop": false
   },
   {
@@ -134859,5 +134832,32 @@ export const verifiedGames: Game[] = [
     "description": "Grow exponentially stronger as you survive hordes of monsters across 9 different worlds. Gather resources, level up, build your skill tree, and parkour your way out of chaos!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066300/fd2ef71b9537f3fff25f47e9ec5ea92ae290b7b8/header.jpg?t=1792604144",
     "coop": true
+  },
+  {
+    "appId": 2330400,
+    "name": "I Have No Nose and I Must Climb",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Work with your hands to help Wally reach the top of the world to retrieve something dear to them.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330400/header.jpg?t=1686077314",
+    "coop": false
+  },
+  {
+    "appId": 2372440,
+    "name": "Aphelion Headhunters",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Aphelion Headhunters is a Third-Person PVE Hero Shooter featuring two unique player characters, each with their own distinct playstyle, abilities and suite of selectable upgrades.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2372440/header.jpg?t=1683576291",
+    "coop": false
+  },
+  {
+    "appId": 2400740,
+    "name": "PIGBLUE",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A stranger arrives at a quiet and isolated town... PIGBLUE.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400740/header.jpg?t=1683529967",
+    "coop": false
   }
 ];
