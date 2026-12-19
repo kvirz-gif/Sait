@@ -1853,9 +1853,9 @@ export const verifiedGames: Game[] = [
     "name": "Tyr",
     "kind": "free",
     "genre": "Action",
-    "description": "Tyr is a multiplayer tank shooter. Pilot heavy-armored vehicles with unique capabilities and upgrade them as you battle for victory with your team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/381f681e57a1194031ce63113cfcf27f111fe294/header_alt_assets_3.jpg?t=1797525902"
+    "description": "Don’t hold W. Tyr is a multiplayer tank shooter where positioning, trigger discipline, and the right build are what’s needed to win.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/381f681e57a1194031ce63113cfcf27f111fe294/header_alt_assets_3.jpg?t=1797525902",
+    "coop": true
   },
   {
     "appId": 4125930,
@@ -11509,7 +11509,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5445060,
-    "name": "Rus: source Demo",
+    "name": "Rus: Source Demo",
     "kind": "demo",
     "genre": "Adventure",
     "description": "Historical novel with RPG-elements about the Origins of the Rus’ state. Four knyazzes. Four lives. The only mystery. Your decisions influence on who you are going to become, and who you are in the new circle.",
@@ -13585,15 +13585,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496410/42b4753d4c3ea20014b11ee5acf6bba4cfaa592a/header.jpg?t=1793382744"
-  },
-  {
-    "appId": 5445970,
-    "name": "The Restoration Studio: Masterpiece Nonograms Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Restore the colors of masterpieces by solving nonograms. Learn the rules with a practice puzzle, then restore The Milkmaid and Wanderer above the Sea of Fog across 21 puzzles in this free demo of The Restoration Studio.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445970/bcebb278c409dc07f0bb294a1cc41ab8ec586bbc/header.jpg?t=1793381982"
   },
   {
     "appId": 5489440,
@@ -15916,15 +15907,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience liminal horror in Liminal Descent, a psychological horror game inspired by the Backrooms. Explore eerie environments and face the unknown in this free demo featuring 1 playable map.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469070/0649e4d6cb1c71d1349b803264db72798f19bc85/header.jpg?t=1793226054"
-  },
-  {
-    "appId": 5445410,
-    "name": "Territory Battle Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445410/4fde9613a0c38e60e174f7f76ff9a4b66f72db94/header.jpg?t=1793577597"
   },
   {
     "appId": 5455950,
@@ -24573,7 +24555,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "SKULL CRUSHER is a retro/PSX-style round-based survival FPS. Face endless waves of skeletons, earn money to open new paths and upgrade your arsenal, and stay standing for as long as you can. Become the terror other skeletons fear.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369760/dc6da241274183bc0d97eb76776a4615bc198eac/header.jpg?t=1795902166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369760/dc6da241274183bc0d97eb76776a4615bc198eac/header.jpg?t=1797355310"
   },
   {
     "appId": 4953080,
@@ -24843,7 +24825,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Play Day 1 of Aster Initiative: navigate a huge mid-90s internet and use a variety of programs on your work computer to take down the pharmaceutical company you work for without getting caught.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310610/336eaab438fbc517f844fb5ba6009ccf0b0a8a25/header.jpg?t=1792814580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310610/336eaab438fbc517f844fb5ba6009ccf0b0a8a25/header.jpg?t=1797485993"
   },
   {
     "appId": 4729570,
@@ -24879,7 +24861,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Magic meets physics, and the world is yours to mess with! Battle or race with up to 8 players in real time. Lob spells with your choice of elements and projectile behaviors, swing on ropes, and destroy or create terrain. Win your own way. Play dirty, but don't let it backfire!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229010/83c0f39867e0ab6f5282c717f789bc304b4d51d4/header.jpg?t=1795187384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229010/83c0f39867e0ab6f5282c717f789bc304b4d51d4/header.jpg?t=1797519668"
   },
   {
     "appId": 4937710,
@@ -24888,7 +24870,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You live alone. At least, you’re supposed to. Go live. Explore your apartment. Talk to your viewers. Everything seems normal—until little things stop making sense. A first-person psychological horror about identity, isolation, and the terrifying price of confronting the truth.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937710/1c86322768bd59ee3a60337c3d69c3a45ace20e8/header.jpg?t=1795799042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937710/1c86322768bd59ee3a60337c3d69c3a45ace20e8/header.jpg?t=1797516820"
   },
   {
     "appId": 5351470,
@@ -25149,7 +25131,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A mystical psychological thriller set in the quiet village of Klavishne. Talk to the locals, learn stories, enjoy the atmosphere, pick up the pieces. But find out: who is the woman in the portrait and what happened to her?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360870/b41f68f6e6b03a9b0dd5f0a43c0a4a7f2f5ef5e3/header.jpg?t=1792478182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360870/b41f68f6e6b03a9b0dd5f0a43c0a4a7f2f5ef5e3/header.jpg?t=1797361530"
   },
   {
     "appId": 5348440,
@@ -25194,7 +25176,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414690/b220c957864de6b0288f400db63b687d3a8e5521/header.jpg?t=1793340562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414690/0c754c4a1add3bcc6041359863bdc33a0e93cbcc/header.jpg?t=1797404705"
   },
   {
     "appId": 5310170,
@@ -43580,8 +43562,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a story with illustrations. You have to choose your destiny. You are obsessed with the idea of creating an ideal society. One day you come up with a genius idea, and you create a society that could live forever, BUT HOW IS THIS POSSIBLE!!?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443820/2a5353aeb617540bf5a17a3eb6ad67856f09e6b3/header.jpg?t=1751549687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443820/2a5353aeb617540bf5a17a3eb6ad67856f09e6b3/header.jpg?t=1751549687",
+    "coop": false
   },
   {
     "appId": 3821160,
@@ -86726,8 +86708,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Forklift Racer is a brand new arcade forklift experience. With realistic handling, and online multiplayer, Forklift Racer offers an experience like no other. Customize your Forklift, play with friends, and race to the finish line!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443760/header.jpg?t=1694978773"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443760/header.jpg?t=1694978773",
+    "coop": true
   },
   {
     "appId": 2466680,
@@ -89255,8 +89237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You awaken with the worst of hangovers in a nuclear bunker with supplies running low, the only chance of survival is to scavenge for tinned goods in the robot infested nuclear wasteland above before the town is nuked again",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442880/header.jpg?t=1687273232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442880/header.jpg?t=1687273232",
+    "coop": false
   },
   {
     "appId": 2430380,
@@ -89570,8 +89552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A space launch operations and automation simulator. Become the Launch Director for a commercial space transportation company. Can you configure these reusable rockets for a successful launch, ascent and landing?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444890/header.jpg?t=1789242628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444890/header.jpg?t=1789242628",
+    "coop": false
   },
   {
     "appId": 2436280,
@@ -134859,6 +134841,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A comic-style narrative-oriented game based on the Christmas Eve Truce during World War I.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226640/header.jpg?t=1747920036",
+    "coop": false
+  },
+  {
+    "appId": 4939070,
+    "name": "Space Cadets: Engineering Corps Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939070/05f5915d14534a1114056b970712680a40c663ad/header.jpg?t=1787223797",
+    "coop": false
+  },
+  {
+    "appId": 4976600,
+    "name": "The Christmas Shift Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "The Christmas Shift is a cozy horror game where you work the holiday shift at a local café. Prepare hot drinks, serve fresh pastries, and keep your customers happy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976600/9989b81e051dd98961bf47210f1583dda6764474/header.jpg?t=1789385704",
     "coop": false
   }
 ];
