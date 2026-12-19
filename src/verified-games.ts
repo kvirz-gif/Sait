@@ -10752,15 +10752,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466720/bd9fa6f1d5b2d0a4e6c6c9b21ca52b5a6fce3649/header.jpg?t=1794368411"
   },
   {
-    "appId": 5456440,
-    "name": "Bullet Glory Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play Bullet Glory’s Circuit with the Arrow: three neon stages, their bosses and every difficulty. Your progress carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456440/0dc1222c394f460cba1d84b55dc2c81b281d2201/header.jpg?t=1795533377"
-  },
-  {
     "appId": 5122060,
     "name": "Genetic Survivors Demo",
     "kind": "demo",
@@ -12300,15 +12291,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466140/3fdf75965b696a1047c5798bd8ad0a42f060e46d/header.jpg?t=1795186125"
   },
   {
-    "appId": 5458790,
-    "name": "Hairpin legends Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Play the free demo of Deslot Legends, a tabletop slot racing game where every millimeter matters. Master one-button driving, stay in the slot, push your car to the limit on three circuits, compete in your first Career cups, and carry your progress over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458790/4921c284011e7f666129dc13a7cbe245873f5775/header.jpg?t=1793730157"
-  },
-  {
     "appId": 5431230,
     "name": "Mombasa Conspiracy Demo",
     "kind": "demo",
@@ -13290,15 +13272,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1797327227"
   },
   {
-    "appId": 5457770,
-    "name": "Sauna Grudge Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Step into the Finnish Sauna Tournament in this playable taste of Sauna Grudge, a single-player turn-based deckbuilding roguelite. Play as Pekka and tackle the first three stops: Helsinki, Kerava and Lahti. Build your hand, manage Action Points, switch benches, and outlast your rivals by wearing down their Sisu or Hapy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457770/cf5afd8bc04668f3473bc2874c08a11a05266cd8/header.jpg?t=1793434713"
-  },
-  {
     "appId": 5480790,
     "name": "World Estate Demo",
     "kind": "demo",
@@ -13378,15 +13351,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507880/90ec59ad9d1d9163d70ff83f7a8a7517f65bb528/header.jpg?t=1793423044"
-  },
-  {
-    "appId": 5456710,
-    "name": "Service, please Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Manage and decorate your hotel, cook for your guests, clean their rooms, park their vehicles, and carry out mafia assignments while paying off your debts to them. Do you think you can handle it all? Featuring Music by Matthew Pablo",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456710/9aa4f0a4f0f8fce7437ccbcfbaa461d333c99f4f/header.jpg?t=1793420211"
   },
   {
     "appId": 5503660,
@@ -17788,15 +17752,6 @@ export const verifiedGames: Game[] = [
     "description": "Emma is forced to clear a horrifying parasite-infested airport as she fights to save her brother. In this 90s style Retro Survival Horror, you’ll have the option to save or leave behind fellow survivors during your adventure. However, your choices will have consequences...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809190/18d4a1a7bf13d9d9d12d5b350a46652238a124aa/header.jpg?t=1795081963"
-  },
-  {
-    "appId": 5458390,
-    "name": "Beach Side Chaos Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try two complete levels of this British seaside beat ’em up as Chavvy Colin. Punch, kick, grab weapons and unleash specials across the Seaside Strip and the Bird Lady’s Beach. A free single-player demo with no time limit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458390/a1e5b961d3b7c11050d599fa5ada98574e0bd1ee/header.jpg?t=1793131663"
   },
   {
     "appId": 5407860,
@@ -29262,7 +29217,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet a tiny planet at the corner of your desktop. Every keystroke and click while you work restores blue oceans, lush forests, and warm days and nights to barren stars. Collect uniquely shaped worlds and decorate your mini-monitor with cute plushies and frames!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084120/77b2c5d4c0cf644b44d42a83385e29769089589b/header.jpg?t=1796132985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084120/77b2c5d4c0cf644b44d42a83385e29769089589b/header.jpg?t=1797384861"
   },
   {
     "appId": 5275270,
@@ -50033,8 +49988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Light Bearers 2 is a fast paced hide and seek, asymmetrical multiplayer horror game. A Shadow is trying to corrupt all Light Bears. The Light Bears must use their movement and cunning. To keep each other from becoming corrupted by darkness.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459530/72bcd6055aa450a6b6110c17c65fffda12032b94/header.jpg?t=1742571017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459530/72bcd6055aa450a6b6110c17c65fffda12032b94/header.jpg?t=1742571017",
+    "coop": true
   },
   {
     "appId": 3514410,
@@ -66404,8 +66359,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Track the flight of our brave hero across three unique and surprising worlds, working alone or with friends to build a map of the slowly unfolding terrain—or simply kick back, relax, and enjoy the ride.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2460350/header.jpg?t=1721498637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2460350/header.jpg?t=1721498637",
+    "coop": true
   },
   {
     "appId": 3077280,
@@ -77546,8 +77501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you tired of solving your arguments the diplomatic way. Grab your Opponent and throw things at each other just like your primate would!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459610/header.jpg?t=1706849886"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459610/header.jpg?t=1706849886",
+    "coop": true
   },
   {
     "appId": 2599420,
@@ -88742,8 +88697,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Enjoy the charm of one of the UK’s oldest and most enchanting railways from the best available viewpoint – the driver’s seat! Hammer through urban sprawl, rolling fields and famous tunnels at 90 MPH in all weathers and at any time of your choosing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2458800/header.jpg?t=1711287325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2458800/header.jpg?t=1711287325",
+    "coop": false
   },
   {
     "appId": 2471900,
@@ -89057,8 +89012,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your mother didn't let you watch TV at night... and even after her death, she still won't let you... Don't let her catch you watching that damn horror movie you just bought... Cover yourself with the blanket!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459450/header.jpg?t=1728586438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459450/header.jpg?t=1728586438",
+    "coop": false
   },
   {
     "appId": 2442880,
@@ -134859,6 +134814,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A TPS survival game with a pixel level stream. There is no archiving system. Let's fight for a lifetime to pass! And you can also customize a battle!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182160/header.jpg?t=1677412771",
+    "coop": false
+  },
+  {
+    "appId": 4980320,
+    "name": "Kagenazo Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Arrange cubes, match the shadows, and solve relaxing 3D spatial puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980320/2c9c66d482cc36219a6c741ac56a892eb5041e3a/header.jpg?t=1786095793",
+    "coop": false
+  },
+  {
+    "appId": 4991740,
+    "name": "Combo Break Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Combo Break fuses the hypnotic pull of a peg-bouncer with roguelite deckbuilding. Load your board with special pegs, chain their effects into screen-filling combos, and watch the payouts explode. One more ball. One bigger combo. One perfect board.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991740/bfd8d6f3ad6b1749d6fbb4ccbb36bccdb652dc44/header.jpg?t=1785353375",
+    "coop": false
+  },
+  {
+    "appId": 4987070,
+    "name": "EggOS: Incremental Game Dev Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The bank wants a million dollars or your house. Boot up EggOS, a playable fake desktop, and make games to pay it back: coding, dart-throwing, slot machines, mini-games, and a deep prestige tree. Beat the bank, then do it all again, faster.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987070/8432f0441afeb36cd0c778b3ba702da32f55861f/header.jpg?t=1785351674",
+    "coop": false
+  },
+  {
+    "appId": 4953650,
+    "name": "War In The Dark Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953650/5c89264ac3b02d69a585e7a5e80989cd201153d7/header.jpg?t=1794907157",
+    "coop": false
+  },
+  {
+    "appId": 4972630,
+    "name": "L4MB Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972630/9f16460e30c3fe0e9e23a812a29b9026608abb4c/header.jpg?t=1796564165",
     "coop": false
   }
 ];
