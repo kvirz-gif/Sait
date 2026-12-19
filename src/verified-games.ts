@@ -3014,7 +3014,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Catch a train to Cat Isle! In this cozy pixel art management game, build restaurants, expand and decorate the town. Figure out your cats needs as they dine, shop, explore and turn the island into their purfect home.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344670/32dc9f89b81a2dd21a74e313cbfbe249982c0555/header.jpg?t=1793282996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344670/32dc9f89b81a2dd21a74e313cbfbe249982c0555/header.jpg?t=1797368044"
   },
   {
     "appId": 4626900,
@@ -3288,7 +3288,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Caliber is a team-based online shooter focused on special forces units from all over the world. More than 70 operators with unique abilities and weapons as well as various game modes and maps are waiting for you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/496d7351b9c6a4400e9e4f0f7e75f70d24cdaf33/header_alt_assets_4.jpg?t=1796298367",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/c5ca8e2794436388f94f6abc8f338f0cb404ca9b/header.jpg?t=1796298367",
     "coop": true
   },
   {
@@ -3385,7 +3385,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Get in on the casual party card game where every hand is a chance to roast your friends! Slap them down with the higher cards, blast them with mocking stickers, or drop emotes they won’t forget. Dress to impress and make your way to the crown. Who’s the real king now?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703520/bf682b6b4543d40495b96fa28d2f9610de3bbd91/header.jpg?t=1791279916"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703520/bf682b6b4543d40495b96fa28d2f9610de3bbd91/header.jpg?t=1797323999"
   },
   {
     "appId": 1623660,
@@ -3439,7 +3439,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Race against other players to explore Valhalla and conquer Midgard!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819520/a3be7e5a1aa3afe6a04b16f5155540221e19b46e/header.jpg?t=1790749968"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819520/9a78787da5f7feee4ee0431556a74315db268ccf/header.jpg?t=1797402819"
   },
   {
     "appId": 4214820,
@@ -3456,7 +3456,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tiny cats have moved into your desktop. They pad around the screen, bat at your cursor, curl up to sleep somewhere, and suddenly break into a sprint in the middle of the night. Dote on their delightfully cat-like antics. Adopt two cats for free.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/cf2126ccdcc3a0e322cfa784547eefe1004f4ad0/header.jpg?t=1792512951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/cf2126ccdcc3a0e322cfa784547eefe1004f4ad0/header.jpg?t=1797441120"
   },
   {
     "appId": 3446920,
@@ -3499,7 +3499,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A.V.A is a classic FPS shooter game featuring various types game Modes. Depending on the battlefield, you can choose Pointman, Rifleman, and Sniper and enjoy strategic team play.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1473480/header.jpg?t=1792648439",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1473480/header.jpg?t=1797473433",
     "coop": true
   },
   {
@@ -3599,7 +3599,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Fantasy comes alive in this vast yet cozy free-to-play MMORPG! Choose between 4 classes and 8 subclasses, explore hundreds of locations, thousands of quests, dive into varied PvE and PvP modes, enter the unique vibrant world, and trade with other players. Play, explore, fight and be victorious!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/1be53249b213823057ca11ae02a07a17bf09cbd9/header.jpg?t=1790670978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/216ed73556b1145893cd6f2e3cf1d609c7117c6b/header_alt_assets_7.jpg?t=1797319730"
   },
   {
     "appId": 705210,
@@ -63387,8 +63387,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "《全球戒备》是一款硬核的军事战棋策略游戏。外星太空舰队坠落地球，世界各国政府都想抢先得到残骸，研究外星技术。你将代表某个国家，带领4人小分队前往坠落点侦查情报。真实还原的世界地图、潜行战斗场景与各类枪支弹药；多兵种组合策略，与玩家实时对抗，尽显军事才能。指挥官，请指示！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361390/header.jpg?t=1725555247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361390/header.jpg?t=1725555247",
+    "coop": true
   },
   {
     "appId": 2566140,
@@ -71599,15 +71599,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842570/header.jpg?t=1751728751"
   },
   {
-    "appId": 5396350,
-    "name": "Terafom Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396350/4590f4be4fdd4be28c807aa544c8f267334e52e0/header.jpg?t=1793846123"
-  },
-  {
     "appId": 5473870,
     "name": "Unhex Demo",
     "kind": "demo",
@@ -79209,8 +79200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tenshen Print is a fantasy single-player role-playing game by Emeng Shanhai Studio, which uses a 2D perspective rarely seen in fantasy RPGS. In the course of the game, the player will set foot on the journey of cultivating the immortal as the spirited young &quot;Qin Xiao&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361240/header.jpg?t=1706712229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361240/header.jpg?t=1706712229",
+    "coop": false
   },
   {
     "appId": 2421370,
@@ -86679,8 +86670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pandora is a third-person action-adventure hack n slash game that combines teleportation and combat abilities. Take on the role of Phase, a cyber-enhanced super-soldier detained by their creator, Sai-Corp. Escape the orbital testing facility and earn the freedom they stole from you long ago.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362540/header.jpg?t=1775362320"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362540/header.jpg?t=1775362320",
+    "coop": false
   },
   {
     "appId": 2531540,
@@ -87012,8 +87003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Use your intellect to clear a pathway to the door. Push and pull boxes out of your way, and deactivate electrical barriers. Over 200 levels of brain-busting challenges. Give it a try. See if you can complete them all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2359910/header.jpg?t=1690990940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2359910/header.jpg?t=1690990940",
+    "coop": false
   },
   {
     "appId": 1264200,
@@ -93645,8 +93636,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Wander, jump, and fly upon the clouds, collects stars to grow your energy, help guffy villagers with their wishes, and finally rerun the abandoned ferris wheel. Life is not of great goals or loud slogans but of negligible yet sparkling wishes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2359950/header.jpg?t=1681723005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2359950/header.jpg?t=1681723005",
+    "coop": false
   },
   {
     "appId": 2134030,
@@ -93924,8 +93915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A girl abandoned in the basement of a hospital for some reason. Escape the hospital avoiding the doctor who abandoned the girl in the basement! Complete the story through hidden foreshadowings and various devices throughout the map and find out why the doctor abandoned the girl in the basement.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362150/header.jpg?t=1680692781"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362150/header.jpg?t=1680692781",
+    "coop": false
   },
   {
     "appId": 2018870,
@@ -94014,8 +94005,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In a stage where swords, machines, and ponytails appear in modern society A school love-comedy visual novel in which you can enjoy an exciting and thrilling love story This is the second installment of the Gekko series. In this work, you can enjoy the love story of Amelia, a tsundere police girl.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361930/header.jpg?t=1741384454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361930/header.jpg?t=1741384454",
+    "coop": false
   },
   {
     "appId": 2362740,
@@ -94023,8 +94014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "APRIL FOOLS 2023ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ Don't let the title fool you, this isn't a battle royale game. Maybe this isn't even a game at all... well, just download now and figure it out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362740/header.jpg?t=1723667398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362740/header.jpg?t=1723667398",
+    "coop": false
   },
   {
     "appId": 2130740,
@@ -126634,15 +126625,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5396570,
-    "name": "猫咪之家 CatHome Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396570/948bdaee85ea768ceb8d8d0b3c10f7f12be2d0e6/header.jpg?t=1792342607",
-    "coop": false
-  },
-  {
     "appId": 5331710,
     "name": "Afterwork Apocalypse Demo",
     "kind": "demo",
@@ -134857,6 +134839,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play a space cowboy as he travels to an alien-filled arena, traversing the various game rooms to achieve the highest possible score and challenge the ultimate Dust and Aliens enemy!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190230/header.jpg?t=1697807315",
+    "coop": false
+  },
+  {
+    "appId": 5024310,
+    "name": "HYPER TITAN Demo",
+    "kind": "demo",
+    "genre": "Massively Multiplayer",
+    "description": "Try HYPER TITAN for up to one hour. Play through Stage 30 in Stage Mode and Defense Stage 30 in Defense Mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024310/5732ea1a47f7c7cfe7c0272345758f103d9620f6/header.jpg?t=1797466095",
+    "coop": false
+  },
+  {
+    "appId": 4941120,
+    "name": "Pin-Finite Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Pin-Finite Demo Is a 2D Rougelike deck-builder pinball game where you collect unique and powerful pinballs to progress through rooms, each one scaling in difficulty.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941120/477e90963098c8c4a064eda135b9cf672034e340/header.jpg?t=1787071149",
     "coop": false
   }
 ];
