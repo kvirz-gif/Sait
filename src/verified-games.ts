@@ -3728,12 +3728,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 2439510,
-    "name": "Doomsday: LS x Dune: Part 3",
+    "name": "Doomsday: LS x Dune: Part 3 ",
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "DOOMSDAY IS COMING",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439510/af940feaf7bbc774e307d6a771bd16a3a519fc65/header.jpg?t=1797315557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439510/af940feaf7bbc774e307d6a771bd16a3a519fc65/header.jpg?t=1797315557",
+    "coop": true
   },
   {
     "appId": 528740,
@@ -17592,15 +17592,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476470/bc3aaf5270e720d78ec56252e4570fd928b30245/header.jpg?t=1793206580"
   },
   {
-    "appId": 5444090,
-    "name": "Ore Express Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Ore Express is a 2D physics sandbox about turning a landslide of ore into cash. Mine raw materials move them with belts, elevators, cannons, fans, spring pads, process them with furnaces and sorters. Box them, package and wrap the precious ore and deliver them to your Trucks. Watch hundreds of chunks tumble, bounce and (usually) arrive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5444090/9ffba908801a430b15233e6733f47c26d176098e/header.jpg?t=1794931761"
-  },
-  {
     "appId": 5475770,
     "name": "OneBody: Together Demo",
     "kind": "demo",
@@ -17878,15 +17869,6 @@ export const verifiedGames: Game[] = [
     "description": "Try two complete levels of this British seaside beat ’em up as Chavvy Colin. Punch, kick, grab weapons and unleash specials across the Seaside Strip and the Bird Lady’s Beach. A free single-player demo with no time limit.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458390/a1e5b961d3b7c11050d599fa5ada98574e0bd1ee/header.jpg?t=1793131663"
-  },
-  {
-    "appId": 5442410,
-    "name": "Pipe or Die Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442410/11743f2448b9d9a2df7f4601523342937df4d6d6/header.jpg?t=1793130301"
   },
   {
     "appId": 5407860,
@@ -20128,15 +20110,6 @@ export const verifiedGames: Game[] = [
     "description": "SLASH//SYNC is a rhythm action game where your mouse movement becomes the blade. Slice notes racing down five lanes from the indicated direction. Chase high scores and full combos as every slash bursts into light, and experience the thrill of perfect synchronization—all with a mouse.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456890/87d86a6a5cfabf9cf4ae8f20ef0167519abdc0a7/header.jpg?t=1792805893"
-  },
-  {
-    "appId": 5443850,
-    "name": "No One Left To Die Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443850/09c7e20fa804239b198a66bbd8e712a4e5a70aaf/header.jpg?t=1792800164"
   },
   {
     "appId": 5311360,
@@ -23988,7 +23961,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580170/3fefdb21f96941b4059527cdba44a53707d8d042/header.jpg?t=1794959012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580170/3fefdb21f96941b4059527cdba44a53707d8d042/header.jpg?t=1797263689"
   },
   {
     "appId": 5584760,
@@ -24015,7 +23988,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A laid-back, satisfying roguelike autobattler where you rig magic dice, stack game-breaking synergies, and trigger absurd chain combos to take on a cursed dungeon or other players in async PvP.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590450/f2cc2d9e4dffa696072266b0f483e8ad637f0335/header.jpg?t=1796962186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590450/e5e297d32e9fcf3036e86ce31f9fa5ace27119ad/header.jpg?t=1797693495"
   },
   {
     "appId": 5044490,
@@ -24033,7 +24006,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466780/858bbafc2a09b47cd3bfca066ca84f7ea905b66d/header.jpg?t=1794938248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466780/3f6f00157a8d2ce340508473edc07c7d81d431ae/header.jpg?t=1797349672"
   },
   {
     "appId": 5519070,
@@ -24042,7 +24015,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519070/68c5fc7fab004af1bf2a98245b88080a93f33e7a/header.jpg?t=1795822839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519070/68c5fc7fab004af1bf2a98245b88080a93f33e7a/header.jpg?t=1797637979"
   },
   {
     "appId": 5580110,
@@ -24321,7 +24294,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Follow a bamboo path into a shared temple. Sweep leaves, meditate, strike a wooden fish, or count prayer beads. Earn incense and wish slips through practice, then light a stick or write a wish by hand as other players pass through the courtyard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379150/f5621d6f022edd862fc0575f1f7d0a068f2b7da6/header.jpg?t=1797155016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379150/f5621d6f022edd862fc0575f1f7d0a068f2b7da6/header.jpg?t=1797222196"
   },
   {
     "appId": 5405530,
@@ -39008,8 +38981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Event Race is the ultimate local multiplayer racing game, accommodating up to 30 players. Use your smartphone as an additional controller, gather friends and family, and immerse yourself in a fun, chaotic, and unforgettable racing competition.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441260/header.jpg?t=1756994477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441260/header.jpg?t=1756994477",
+    "coop": true
   },
   {
     "appId": 2904690,
@@ -77816,8 +77789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the thrill of guiding Brutus, a courageous Siberian Husky, across treacherous frozen lakes, hazardous cliffsides, and dark caverns of the Alaskan wilderness as you help him reunite with his team of sled dogs in Lost Beacon, the breathtaking 3D puzzle platformer from Black Banshee Studios.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440210/header.jpg?t=1708044168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440210/header.jpg?t=1708044168",
+    "coop": false
   },
   {
     "appId": 1374580,
@@ -84854,8 +84827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Follow Luna's vengeance journey to defeat the sheriff and bring back the forest balance. Accompanied by the Druid, explore and fight the world of the Wild West in the name of your fallen brothers and sisters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439740/header.jpg?t=1695334909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439740/header.jpg?t=1695334909",
+    "coop": false
   },
   {
     "appId": 2530500,
@@ -86789,8 +86762,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome aboard EOS-503! As a professional DATA Agent, it's up to YOU to help the community resolve interpersonal disputes, navigate delicate political situations, and persuade fellow space travelers of new and different solutions to their problems. The future of humanity depends on it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438760/header.jpg?t=1689606624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438760/header.jpg?t=1689606624",
+    "coop": false
   },
   {
     "appId": 2353730,
@@ -89129,8 +89102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the Trauma Squad and get rid of client's trauma deep inside! You will be the junior of the trauma care company. Meeting client's and talk with them, when you find out their trauma, you will get into their mind to release them from trauma. Take care and try not to be eaten by their trauma!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441200/header.jpg?t=1687573154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441200/header.jpg?t=1687573154",
+    "coop": false
   },
   {
     "appId": 2430220,
@@ -89444,8 +89417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bring back color to the wonderful planet Ayries! Together with Snoody and his friend Picke go on an exciting adventure to other planets. Explore distant worlds, study elemental magic, collect crystals and defeat monsters! Save the people of ayrie and find out, who is responsible for their troubles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440730/header.jpg?t=1686827796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440730/header.jpg?t=1686827796",
+    "coop": false
   },
   {
     "appId": 2379680,
@@ -89561,8 +89534,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Debug Quest is a single-player game on an adventure to heal a bugged game world. Use blocks, items, and plugins to heal the game world and complete missions! Explore the map and connect the road with blocks!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441610/header.jpg?t=1686581546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441610/header.jpg?t=1686581546",
+    "coop": false
   },
   {
     "appId": 2381010,
@@ -89714,8 +89687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Edmund and Eliza is a medieval action adventure game about a knight named Edmund Dantes who ventures into a mysterious village in search of a merchant's missing daughter named Eliza Bonteri. Edmund and Eliza is a senior design capstone project for California State University of Northridge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442050/header.jpg?t=1686173690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442050/header.jpg?t=1686173690",
+    "coop": false
   },
   {
     "appId": 2388360,
@@ -134859,6 +134832,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Oversee a horde of tiny imps as they haphazardly build monuments in the imp lords honor. A cute and short arcade style game with a global leaderboard.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923320/3c7097f7f1e452f5fdf3746e273457be9f18b1b3/header.jpg?t=1794805410",
+    "coop": false
+  },
+  {
+    "appId": 2309040,
+    "name": "Snow Mountain",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Try to record the high score as much as possible",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2309040/header.jpg?t=1677244548",
+    "coop": false
+  },
+  {
+    "appId": 2304200,
+    "name": "OWLMAN",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The following is a series of tapes recovered near the Overlook National Park where four people were recently reported missing- a family of three and one motorist.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2304200/header.jpg?t=1681239188",
+    "coop": false
+  },
+  {
+    "appId": 2226640,
+    "name": "December 1914",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A comic-style narrative-oriented game based on the Christmas Eve Truce during World War I.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226640/header.jpg?t=1747920036",
     "coop": false
   }
 ];
