@@ -20814,15 +20814,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431360/73f9e76116de714977b6d52d901cff01dd5f9a07/header.jpg?t=1792601559"
   },
   {
-    "appId": 5439950,
-    "name": "Gravity Miner Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A PS1-style first-person mining roguelite inside a floating cube of a million blocks. Shift gravity to walk on any wall, dig for ore before your oxygen runs out, dodge buried bombs and hatching monsters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439950/03dee143cf0258d4724788ce3659fcbc46ac93bb/header.jpg?t=1792599460"
-  },
-  {
     "appId": 5392630,
     "name": "MALMORT Demo",
     "kind": "demo",
@@ -22404,7 +22395,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free arena FPS with rapid respawns: Team Deathmatch up to 4v4 and Free-for-All. Ranked rounds have a 5-minute timer. Bots can fill empty slots in unranked matches. Ranked uses the same arsenal for everyone.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568780/27612585ceaf532ae0355303bafcd5bd99de58a3/header.jpg?t=1795703518"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568780/27612585ceaf532ae0355303bafcd5bd99de58a3/header.jpg?t=1797228598"
   },
   {
     "appId": 3053130,
@@ -22449,7 +22440,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "You are the 100th challenger. In a world marked by the legacy of 99 predecessors, wield patents as your weapon, build your company, and uncover the hidden truth. Fight through invention, patent filings, licensing, and litigation in this free-to-play business simulation with boss battles and a story.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154200/a2584322ecadd2ffdde3c0cd17e141aace44bba9/header.jpg?t=1783240644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154200/a2584322ecadd2ffdde3c0cd17e141aace44bba9/header.jpg?t=1797470452"
   },
   {
     "appId": 4563320,
@@ -45722,8 +45713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a chilling journey in King of Silence, a first-person horror game where silence is survival. Trapped in a dark, abandoned temple, you must quietly uncover its secrets and the eerie legend of the King of Silence to find your escape. Make a sound, and it may be your last.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434440/header.jpg?t=1756760706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434440/header.jpg?t=1756760706",
+    "coop": false
   },
   {
     "appId": 2890980,
@@ -66665,8 +66656,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Players play as cute food astronauts in a co-op party game. Different ship's roles like pilot, gunner, shielder, and gatherer. 'Dark Hotpot,' a new team from the 'Space Academy,' faces a colossal jellyfish alien devouring their planet. They must defeat it and say their plant.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435980/header.jpg?t=1721478427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435980/header.jpg?t=1721478427",
+    "coop": true
   },
   {
     "appId": 2896990,
@@ -85943,8 +85934,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Nontraditional, eccentric, art game experience. 10 - 15 minutes, nonlinear free roam. This immersive experience aims to help destigmatize mental illness by allowing the user to journey through the mind of an individual with bipolar disorder.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434910/header.jpg?t=1734565789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434910/header.jpg?t=1734565789",
+    "coop": false
   },
   {
     "appId": 2497390,
@@ -86744,8 +86735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump, climb, crawl, push and knock enemies unconscious in this fantasy dungeon extravaganza! Players must meticulously outsmart their foes, or succumb to their brute force power. Can you escape the dungeon?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436240/header.jpg?t=1689701338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436240/header.jpg?t=1689701338",
+    "coop": false
   },
   {
     "appId": 1515640,
@@ -89210,8 +89201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Welcome to Mr Snotty's Sewer! Stealthy explore an abandoned sewer, collect items and activate the only escape in this small indie horror! Just don't get caught by Mr Snotty or any of his friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435890/header.jpg?t=1774262735"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435890/header.jpg?t=1774262735",
+    "coop": false
   },
   {
     "appId": 2452240,
@@ -89426,8 +89417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight multiples kind of ennemies in fast and fierce fights where only your reflexes will save the day. Discover multiples bonus that will increase your gun and increase your speed in this scifi third person shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435800/header.jpg?t=1703008147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435800/header.jpg?t=1703008147",
+    "coop": false
   },
   {
     "appId": 2432010,
@@ -89561,8 +89552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Iron Armor Storm &quot;is a 3D strategy game based on the theme of World War II Tank War, with the collection of various legendary tanks and tank strategy combinations as the core gameplay, and community-based, camp based cooperation and competition as auxiliary means.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436480/header.jpg?t=1710475104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436480/header.jpg?t=1710475104",
+    "coop": true
   },
   {
     "appId": 1612020,
@@ -89642,8 +89633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bung Ball is a of game the which that if you of in the ball out with it ability then that for other which players to arena off and win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436280/a1b29e88c6b1e27a10a12c20c64e6c5f8cc703e7/header.jpg?t=1756259420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436280/a1b29e88c6b1e27a10a12c20c64e6c5f8cc703e7/header.jpg?t=1756259420",
+    "coop": true
   },
   {
     "appId": 2300370,
@@ -89804,8 +89795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your name is Arlo, Arlo P. Barnaby. Make your escape attempt from this evil moon! Single Player-Action-2D Platformer! Reminiscent of those games that used to be played on those 8 bit consoles of yesteryear! Space Mutants has nine different levels, featuring six different boss fights!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435230/header.jpg?t=1685841882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435230/header.jpg?t=1685841882",
+    "coop": false
   },
   {
     "appId": 2428190,
@@ -134859,6 +134850,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A hexagonal logic puzzle game set against shifting skies. Play the first region of the handmade campaign and come back for a daily puzzle.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970090/dcc9c36ffa591e0a1daaf575f2559e0cde51988b/header.jpg?t=1785849232",
+    "coop": false
+  },
+  {
+    "appId": 2322410,
+    "name": "Drift Experience Japan: Supporter Edition",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Get the Supporter Edition of Drift Experience Japan and enhance your experience with new maps and extra content!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322410/header.jpg?t=1797464643",
     "coop": false
   }
 ];
