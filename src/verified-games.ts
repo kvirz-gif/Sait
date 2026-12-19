@@ -7088,15 +7088,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379200/6d7ace9d61accf689969cc5c59ee47c237d88fc1/header.jpg?t=1796895118"
   },
   {
-    "appId": 5409980,
-    "name": "It's All Ogre Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409980/d1a97d00ed8421cfd833c09ac511850f364613c5/header.jpg?t=1795323312"
-  },
-  {
     "appId": 5594140,
     "name": "Orbit Foundry Demo",
     "kind": "demo",
@@ -10244,7 +10235,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the first three chapters of Refill. Pour, sort, and fill a pill organizer week after week as one woman's life unfolds through the notes and packages that arrive. About 40 minutes. No timers, no pressure.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493630/74da587aee881478061a68fe88e19209c7cfe570/header.jpg?t=1796982848"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493630/74da587aee881478061a68fe88e19209c7cfe570/header.jpg?t=1797561582"
   },
   {
     "appId": 5537800,
@@ -10388,7 +10379,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You are the subject. He is the experiment. Forty-eight rooms of traps designed to test not your reflexes, but your behavior, while a smug narrator comments on every mistake. And when you need a break, there's a whole other game waiting on the computer.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536690/16b8771bf4f954b5f36e4565368161d74e8de56f/header.jpg?t=1796503789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536690/16b8771bf4f954b5f36e4565368161d74e8de56f/header.jpg?t=1797446754"
   },
   {
     "appId": 5533550,
@@ -10667,7 +10658,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Buzzness Tycoon is a cozy idle game where bees drift across a floating meadow, gathering pollen and carrying it home to make honey. Spend honey to upgrade faster bees, bigger grids, and labs, then relax and watch your little world hum along through a full day-night cycle.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980570/d2bbeca31f87b711ec59d4ea5bf5394292b45b03/header.jpg?t=1787716104"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980570/d2bbeca31f87b711ec59d4ea5bf5394292b45b03/header.jpg?t=1797134984"
   },
   {
     "appId": 1758950,
@@ -10747,7 +10738,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Learn Japanese through a cozy study-abroad simulation. Attend guided classes, practice with interactive activities, and complete homework to earn money. Explore Shibuya, recharge at cafés and ramen shops, and build a daily routine around learning something new.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492750/351476dcc3151703c4769912aa82a8dfdbdc6b04/header.jpg?t=1796655423",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492750/351476dcc3151703c4769912aa82a8dfdbdc6b04/header.jpg?t=1797090648",
     "coop": true
   },
   {
@@ -10765,7 +10756,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "RPG",
     "description": "Build a team of four monsters, equip them, and watch them fight. Your opponents are teams built by other players — asynchronous online battles with no matchmaking wait and no disconnects. Over 70 units and 100+ items and augments. No two runs build the same.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559620/78b7236697423ce79196302423709c20762890fa/header.jpg?t=1795193798",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559620/78b7236697423ce79196302423709c20762890fa/header.jpg?t=1797594834",
     "coop": true
   },
   {
@@ -16426,8 +16417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "RAX is a puzzle sandbox about light paths, logic, and modular construction. Place and rotate optical components to control the direction, color, and timing of light, activate targets, and package complex circuits into reusable blueprint chips.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391770/6b74284ef04eccc7b8757b6a15b90a75139772ba/header.jpg?t=1781575566"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391770/6b74284ef04eccc7b8757b6a15b90a75139772ba/header.jpg?t=1781575566",
+    "coop": false
   },
   {
     "appId": 4579750,
@@ -87530,15 +87521,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441310/349b30416046a0f3228749b564b02159f16b368b/header.jpg?t=1793954953"
   },
   {
-    "appId": 5409960,
-    "name": "Haul Yeah! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409960/860d5c33213bccf8ed6086e6b7a93b275f33bd45/header.jpg?t=1792737064"
-  },
-  {
     "appId": 5344740,
     "name": "Starherald Demo",
     "kind": "demo",
@@ -89236,8 +89218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mencia. A never was tale, is a styled rogue-like, 2D platform, in which you will have to face agains an invasion of cute aliens using the properties a magic sword will give you. Let's go!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2392660/header.jpg?t=1688542658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2392660/header.jpg?t=1688542658",
+    "coop": false
   },
   {
     "appId": 2023500,
@@ -89281,8 +89263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "JUMP TO SURVIVE 2 is a new universe where you can do what you want, live unique experiences with friends, create what you want, drive without limits, play classic mode and all this in one place and with friends!!! Enjoy all this totally free. Welcome to the new era of JTS.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393550/header.jpg?t=1771170730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393550/header.jpg?t=1771170730",
+    "coop": false
   },
   {
     "appId": 2463830,
@@ -89596,8 +89578,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Edge of Grief is a 2D action platforming game about restoring a dark world to its former glory. It combines discovering deep emotions and an action platform experience as you become the ‘hero’ unveiling the truth inside as you take another step closer to atonement",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393470/header.jpg?t=1705270833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2393470/header.jpg?t=1705270833",
+    "coop": false
   },
   {
     "appId": 2462150,
@@ -90100,8 +90082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready for the ultimate horror puzzle game! Check into Hotel Manibella for a spine-chilling experience. With a unique art style and secret storyline, journey through the floors of a haunted hotel, with each level becoming scarier and more intense.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391140/header.jpg?t=1726343679"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391140/header.jpg?t=1726343679",
+    "coop": false
   },
   {
     "appId": 1534950,
@@ -91027,8 +91009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game combines the two best sides of gameplay: part from a serious tank simulator and part from exciting and fast arcade battles. Millions of players from all over the world are fighting on the best representatives of tank equipment of the Second World War.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391400/729a524df683348d02a80bfdd08294a2f474408f/header.jpg?t=1769405040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391400/729a524df683348d02a80bfdd08294a2f474408f/header.jpg?t=1769405040",
+    "coop": true
   },
   {
     "appId": 2366910,
@@ -91396,8 +91378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this 2D horror adventure game, play as the protagonist May as she is siphoned into a horrific new world on Halloween night. In a brave feat of love for her cat Matilda, May embarks on a gruesome journey through an otherworldly environment where she must utilize her wits to find her way out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391120/header.jpg?t=1682712267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2391120/header.jpg?t=1682712267",
+    "coop": false
   },
   {
     "appId": 2207630,
@@ -91621,8 +91603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take control of The Antbassador, a giant human finger with a tophat, as he makes his way through a bustling ant colony. You must use your prodigious digit to help the citizens of Antopia without causing an international incident!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2392040/header.jpg?t=1683127478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2392040/header.jpg?t=1683127478",
+    "coop": false
   },
   {
     "appId": 1738710,
@@ -134859,5 +134841,23 @@ export const verifiedGames: Game[] = [
     "description": "A short action game set in a medieval castle with NPCs and enemies appearing in the form of different shapes. You must escape imprisonment and find a way out of the castle.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317110/header.jpg?t=1684307034",
     "coop": false
+  },
+  {
+    "appId": 4939080,
+    "name": "WitchTrial Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939080/a92cb9708854e9816b43e17e23d1ea1535e25bbb/header.jpg?t=1786615417",
+    "coop": false
+  },
+  {
+    "appId": 5066300,
+    "name": "Go Next! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Grow exponentially stronger as you survive hordes of monsters across 9 different worlds. Gather resources, level up, build your skill tree, and parkour your way out of chaos!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066300/fd2ef71b9537f3fff25f47e9ec5ea92ae290b7b8/header.jpg?t=1792604144",
+    "coop": true
   }
 ];
