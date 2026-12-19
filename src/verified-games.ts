@@ -9267,15 +9267,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435730/8fc1b45f628794da0aa0d821df51cc2d97f12856/header.jpg?t=1794896724"
   },
   {
-    "appId": 5452480,
-    "name": "Friendly Pharmacy Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Clock in for a free taste of Friendly Pharmacy, a slapstick pharmacy game for 1–4 players. Fill questionable prescriptions, handle warehouse deliveries and tackle your first printer jam. Includes the first four campaign missions, solo or in online co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452480/a8970989bb1209a8595000b7023b7e35dee291ac/header.jpg?t=1794822326"
-  },
-  {
     "appId": 5533970,
     "name": "最后一击 Demo",
     "kind": "demo",
@@ -13324,15 +13315,6 @@ export const verifiedGames: Game[] = [
     "description": "ENTER THE CAMP. FEED THE MACHINE. BECOME SOMETHING WORSE. Flesh Mill is an incremental horror RPG where prisoners are nothing but fuel for your ascent. Grow stronger, unlock grotesque upgrades, and face increasingly horrific bosses in brutal turn-based combat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500760/c06513d82995fe4cdaffc746741b694b4a6c9434/header.jpg?t=1795079617"
-  },
-  {
-    "appId": 5452840,
-    "name": "Ruinhand Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452840/ec9c2429e1e07a3602f3a73ffad54989f3469b23/header.jpg?t=1793465466"
   },
   {
     "appId": 5198600,
@@ -19842,15 +19824,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352030/28719204a5e52d2f5000ccd1d857a465639d6ea0/header.jpg?t=1796718547"
   },
   {
-    "appId": 5453280,
-    "name": "RAYBREAKER Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453280/ba454422b48d2b5364a988766194621600d5f6a2/header.jpg?t=1793213447"
-  },
-  {
     "appId": 5458330,
     "name": "Raid Sky Demo",
     "kind": "demo",
@@ -19966,15 +19939,6 @@ export const verifiedGames: Game[] = [
     "description": "It's 1978 and Mara Venn cleans the treatment rooms at a private clinic, nights only. The register says Chamber Six is empty. There's someone in the chair. A first-person psychological horror game about a job you can't afford to lose.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451280/a2ca4f0b628b944607be58cb6f1af313a8b78b3d/header.jpg?t=1794208305"
-  },
-  {
-    "appId": 5452680,
-    "name": "Counterplayed Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Online co-op roguelite for 1 to 4 players: swap between five elemental weapons to chain vulnerabilities, send damage soaring with no cap at all and survive 20 waves of machines that adapt to your weapons.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452680/56f0d68452dc33a7fc2e8cbd0a5ccf7c6ab0cbb9/header.jpg?t=1797000084"
   },
   {
     "appId": 5451950,
@@ -23132,8 +23096,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Liekki is a cozy but fast-paced puzzle platformer where you play as a little fire spirit and try to burn as much as possible. Solve levels using different fire related powers and change levels while burning them down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454750/7eb0868fbd71f658b3fea55ddf07bad9eebfe9a0/header.jpg?t=1775017714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454750/7eb0868fbd71f658b3fea55ddf07bad9eebfe9a0/header.jpg?t=1775017714",
+    "coop": false
   },
   {
     "appId": 2587360,
@@ -27534,7 +27498,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Squareg is a color-pattern matching puzzle game where you rotate rows and columns to match a target pattern.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802540/83af219a07f775e5e65b3a0a3f5cb8894f029204/header.jpg?t=1791299992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802540/845ae1bc4ee9d77af5be8f0c2954a02bad1ba4f0/header.jpg?t=1797558981"
   },
   {
     "appId": 4221390,
@@ -73136,8 +73100,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "&quot;雪境公园&quot; is a highly customizable CCG tactical strategy game. You can combine various unique abilities to create your own personalized followers. The game focuses on Roguelike elements and player versus player battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455080/header.jpg?t=1714473662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455080/header.jpg?t=1714473662",
+    "coop": true
   },
   {
     "appId": 2813720,
@@ -77393,8 +77357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Freddy's Archives, an old abandoned warehouse with some of the creepiest legends around! Alex, Steve, and Jesse - investigating paranormal activity, decide to visit this creepy place to find something interesting",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453570/header.jpg?t=1730243711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453570/header.jpg?t=1730243711",
+    "coop": false
   },
   {
     "appId": 2335250,
@@ -84836,8 +84800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free CHAPTER 0 for Time Survivors, the Most Historically Inaccurate Roguelike ever. Slay hordes impersonating Lincoln, Tesla, Cleopatra, and other historic heroes with unique abilities! Collect resources, unlock secrets, and enhance gameplay through skill-tree meta-progression",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455500/header.jpg?t=1728317352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455500/header.jpg?t=1728317352",
+    "coop": false
   },
   {
     "appId": 2505020,
@@ -85745,8 +85709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Strategically position units on a chess-based battlefield, defending territories while earning roguelike upgrade-items for leveling up. Discover over 30 unique equipment pieces that modify units, allowing for exciting customization and ensuring endless excitement and replayability.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455110/header.jpg?t=1692439893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455110/header.jpg?t=1692439893",
+    "coop": false
   },
   {
     "appId": 2297360,
@@ -86627,8 +86591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Land Above Sea Below Prologue is an atmospheric first chapter of the building strategy and puzzle game where you have to build your island from tiles in order to raise its height as much as possible, to avoid it getting flooded by the constantly rising sea level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452850/header.jpg?t=1694628033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452850/header.jpg?t=1694628033",
+    "coop": false
   },
   {
     "appId": 2438760,
@@ -88967,8 +88931,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "If you've ever dreamed of taking on your school teacher with your water gun, After School is for you! Play as a child in his playground in this dynamic third-person shooter!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455940/header.jpg?t=1687616017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455940/header.jpg?t=1687616017",
+    "coop": true
   },
   {
     "appId": 2441200,
@@ -89264,8 +89228,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Moose Lost in the Woods is a cozy 3D platformer without a language barrier. Explore by running, leaping, bouncing, and splashing around in Swedish forest environments, whilst stuffing your backpack with goodies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455180/header.jpg?t=1695502966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455180/header.jpg?t=1695502966",
+    "coop": false
   },
   {
     "appId": 2418290,
@@ -125007,15 +124971,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5452830,
-    "name": "Fallen City Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of an isometric zombie shooter: fight through hordes of the dead, upgrade your guns and burn the crimson out of a blacked-out town. The first 5 chapters of each of the three stories, plus Survival and Night Shift.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452830/d4f838df1282391f3c269b0c40804ee7c2a1e60d/header.jpg?t=1792767535",
-    "coop": false
-  },
-  {
     "appId": 4348290,
     "name": "NULL: INITIATIVE",
     "kind": "free",
@@ -134859,6 +134814,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Do you like challenging platform games? Then this game is for you!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2284810/header.jpg?t=1755638388",
+    "coop": false
+  },
+  {
+    "appId": 4993820,
+    "name": "Out Of Order - A Vending Machine Roguelike Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4993820/9f254af86ddc9e8b75623005f7b4af4eec853d1e/header.jpg?t=1797206487",
+    "coop": false
+  },
+  {
+    "appId": 4962250,
+    "name": "Sweep Protocol Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962250/53682a797c85b4b694efa0a4ba554dff3ed991f4/header.jpg?t=1785447425",
+    "coop": false
+  },
+  {
+    "appId": 5008710,
+    "name": "Kubo Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A sci-fi 3D puzzle game demo, where you place and rotate route cards across the faces of a rotatable cube to connect stars, fill every Kube, and restore a fractured cosmic network level by level.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008710/f1b43961c3caecc120cba732dae8de41df57d131/header.jpg?t=1785442685",
+    "coop": false
+  },
+  {
+    "appId": 4941700,
+    "name": "Organomancer Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "In Arkwright’s underworld, build an organ-trafficking empire! Rush to the aid of patients seeking your help, protect your suppliers’ reputations, evade Commissioner Tyburn and keep the Syndicate happy. In Arkwright, sovereign isn’t the only currency.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941700/993173860ad299c050ebf3bf44506a3bce6ade7c/header.jpg?t=1789416098",
+    "coop": false
+  },
+  {
+    "appId": 5000480,
+    "name": "Deadline Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Every line you draw stays on the page forever — and becomes solid ground. DEADLINE is a hand-inked precision puzzle-platformer about routing one elegant stroke, outsmarting the Red Pen, and never walling yourself in. The shortest line wins gold. The page remembers everything.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000480/f017aa1fde3c722de0426f34366511f60b2c1957/header.jpg?t=1788267444",
     "coop": false
   }
 ];
