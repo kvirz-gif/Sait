@@ -9924,15 +9924,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5449140,
-    "name": "The Curse of Ooty Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You drove her from the city to Ooty. Something followed her into the car. Now she is possessed, and an aghori in the hills will only help if you bring him what he asks for. First-person Indian folk horror.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449140/c5edc98045771b2940dd92c51c6eff4d6f991b8b/header.jpg?t=1794554288"
-  },
-  {
     "appId": 5507960,
     "name": "QSO7 Demo",
     "kind": "demo",
@@ -12622,15 +12613,6 @@ export const verifiedGames: Game[] = [
     "description": "Ultimate Jello Party is a multiplayer party game that combines elements of card, board and minigame battles. Earn coins, plan your strategy and accumulate Jellos to win this chaotic competition full of nostalgic parodies for up to 4 players!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409110/d7bf4c342a0eee749ef3dc1b2187dd2e9b20b97a/header.jpg?t=1794266621"
-  },
-  {
-    "appId": 5448830,
-    "name": "Dungeon Stage Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try a solo tabletop-style RPG with an AI dungeon master. Create your hero, describe your actions, meet companions, and fight tactical battles on an illustrated fantasy stage. Explore the core adventure in this free demo; character leveling is disabled.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448830/57129218afea3471cc2b4cde6db4f41b2d7088c5/header.jpg?t=1793656851"
   },
   {
     "appId": 5341210,
@@ -20472,15 +20454,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306740/99df3caf58c997d6f5df55850364f4001f749edf/header.jpg?t=1792677786"
   },
   {
-    "appId": 5450180,
-    "name": "Triogram Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Triogram is a cosy puzzle game where three flat Nonogram grids come together to reveal a 3D object. Use the number clues to work out its front, top and side silhouettes and watch the model take shape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450180/7649c9deca164242ab2dd8a0dff508824f62f5a3/header.jpg?t=1792674992"
-  },
-  {
     "appId": 5185650,
     "name": "Seam Walker Demo",
     "kind": "demo",
@@ -21152,8 +21125,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gun Glade, is my take on a new Round-Based Battle Royale format. Spawn into The Glade, loot unique weapons, and survive an ever-shrinking zone in classic last-man standing BR. The first team to win 3 rounds wins the entire game. Battle Royale. Another Round. Kill. Die. Repeat. Solo Dev. Alpha 2.2.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448920/3fc629a075de4df9eaf29f4f94317f2e4957bba9/header.jpg?t=1778172940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448920/3fc629a075de4df9eaf29f4f94317f2e4957bba9/header.jpg?t=1778172940",
+    "coop": true
   },
   {
     "appId": 2654490,
@@ -26265,7 +26238,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "UnderRed is a fast-paced team-based FPS featuring intense 5v5 combat and free-for-all modes for up to 8 players. Coordinate with your team, master diverse weapons, and dominate the arena. Free to Play.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4400880/baf0317d72be1a303eb3fee8f11cfaa1a198df05/header.jpg?t=1784218225"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4400880/baf0317d72be1a303eb3fee8f11cfaa1a198df05/header.jpg?t=1797249224"
   },
   {
     "appId": 3818350,
@@ -50565,15 +50538,6 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Recruit soldiers, tanks, artillery and planes into an auto-battling WW2 army of up to 10 slots. Upgrade it and set the formation; it fights on while you're away, or in a desktop mini window as you work. Face 14 themed Bosses, the Infinite Cyber War Tower, 20 vs 20 Grand Army Battles and more.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553460/f75bee1eb4f17e0c88555e3d5a6f1730ba7a8455/header.jpg?t=1794677727",
-    "coop": false
-  },
-  {
-    "appId": 5449070,
-    "name": "Land Reclamation Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a path across the sea, one stone at a time. In this free first-person incremental demo, throw rocks, earn points and grow stronger on a realistic coast. Try stone skipping, lift giant rocks and progress toward Mountain Lift or Super Leap.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449070/8c754240e9c691fe5ee00c5e17b7cec17b9e2846/header.jpg?t=1794670785",
     "coop": false
   },
   {
@@ -82361,8 +82325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Oberak is a third-person Action Adventure RPG and Social School Sim mash-up, set in a Sci-Fantasy world with hip-hop influences. As a powerful Qi warrior, nurture your students, master skills from martial arts to crafting, and defend Ti-an from the deadly rogue clans that are on the rise.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448540/header.jpg?t=1698341919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448540/header.jpg?t=1698341919",
+    "coop": true
   },
   {
     "appId": 2524980,
@@ -124359,15 +124323,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5449810,
-    "name": "Mox Nox Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Unleash Mox Nox's ferocious combat system: precision swordplay, reactive enemy AI, brutal dismemberment, and advanced blood physics. Deflect arrows, command phantom allies, challenge devastating bosses, and become an unstoppable force in Purgatory's endless Gauntlet!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449810/e6ae0df3d887e321de38464f81b89eed92722b69/header.jpg?t=1793639298",
-    "coop": false
-  },
-  {
     "appId": 4661020,
     "name": "H.O.A Simulator",
     "kind": "free",
@@ -134859,6 +134814,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "受那些全球受欢迎的集换式卡牌的启发，制作的一款3D卡牌游戏，包含召唤怪兽，魔法，AI等系列元素，玩家可修改规则，设计卡牌。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191400/1c6a0345b5f578df727f2a03df48812fdf2159b3/header.jpg?t=1794911314",
+    "coop": false
+  },
+  {
+    "appId": 4682820,
+    "name": "ANOMALITH Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682820/e1738658c79907eabffd383ae770de8f2050b197/header.jpg?t=1796694988",
+    "coop": false
+  },
+  {
+    "appId": 5005220,
+    "name": "Duelgrounds Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005220/a6a4d4eb5976033a0ecd3547580a8fd4cd295832/header.jpg?t=1786194442",
+    "coop": true
+  },
+  {
+    "appId": 4929440,
+    "name": "Flagfall Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929440/0332bec59fa52c49f267e46db5541db2f6dd94a1/header.jpg?t=1785509679",
+    "coop": true
+  },
+  {
+    "appId": 4987520,
+    "name": "Zombie Tag Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987520/a8f38c14e9c3d5855c27fb9909db46d35948fcd9/header.jpg?t=1785507954",
+    "coop": true
+  },
+  {
+    "appId": 4934410,
+    "name": "Fully Automated Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fully Automated is a fast paced action roguelite. Destroy or demoralize your foes, and shape the future of your world ! Face relentless waves of enemies and choose from a variety of upgrades and traits to create the perfect style. Will you be a force for peace or a demon of war?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934410/6f6875ff206af5b57b9d14629ed7e164b953a341/header.jpg?t=1796740046",
     "coop": false
   }
 ];
