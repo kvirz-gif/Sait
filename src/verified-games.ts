@@ -8327,7 +8327,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Awaken as Subject 4471 in a research complex controlled by AI. Escape patrolling threats, find cover and take alternate routes through ventilation ducts. Manage scarce supplies, obtain security clearance and uncover your identity in this free single-player sci-fi horror game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982770/e51d5615f0f057243ad171e8631b6a7ea39b2cbf/header.jpg?t=1792404771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982770/e51d5615f0f057243ad171e8631b6a7ea39b2cbf/header.jpg?t=1797528783"
   },
   {
     "appId": 5522380,
@@ -8344,7 +8344,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Racing",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660730/88343b3b66ef97bd584f9d76f562692fc07d4879/header.jpg?t=1796983112",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660730/763f72b9b1cab2ac250f4ea3fff45507885c326b/header.jpg?t=1797172872",
     "coop": true
   },
   {
@@ -8362,7 +8362,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Play the first three battles of the Chu–Han War, three tournament rounds, four lessons and 20 stratagems free, with Sun Tzu as your teacher. Your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1796252041",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1797353251",
     "coop": true
   },
   {
@@ -8390,7 +8390,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Snow. Parcels. Neighbors. A cozy winter week as the new mail carrier on a buried street. Shovel, chip ice, and let Dougie the dog sniff out what's under the drifts. Everyone on the lane needs a favor. Some will even say please.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592390/dd4e272afd8e59772c848f45f39db3bb8720919d/header.jpg?t=1796718222"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592390/dd4e272afd8e59772c848f45f39db3bb8720919d/header.jpg?t=1797417825"
   },
   {
     "appId": 5564490,
@@ -8408,7 +8408,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604900/4c718c4a52d0f0d38ebf8df88da717d16496faec/header.jpg?t=1795880804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604900/7b2407ffcd325fe9e16d302e03487189ae2c5b33/header.jpg?t=1797626117"
   },
   {
     "appId": 5608970,
@@ -8417,7 +8417,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "CUT AND DICE is a grim indie game with dark humor, where a single dice roll costs you a finger. You and your opponent sit at the table. Roll the dice. Whoever gets the lower number loses a finger. Perks help, but they can't buy luck.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608970/7b15486b50f817e0c2cc709546a0eb430684d13e/header.jpg?t=1795403875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608970/7b15486b50f817e0c2cc709546a0eb430684d13e/header.jpg?t=1797560873"
   },
   {
     "appId": 4731030,
@@ -8579,7 +8579,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "One gun from another world changed everything. The wizard became the Demon King, and his dungeon filled with armed monsters. Now four animals give chase. Play solo or in 2-player online co-op. Pick a new path each run, grab powerful weapons and hunt the Demon King deep in the dungeon!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386330/8263d3d8e122de99b691f6e0df3d1c7b93f5e86a/header.jpg?t=1795859185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386330/976f36d53a9b2a60eef9b375f31fd2cafa753cb3/header.jpg?t=1797621780"
   },
   {
     "appId": 5558660,
@@ -8624,7 +8624,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fallgate is a dynamic multiplayer arena FPS inspired by classic arena shooters, featuring advanced movement, projectile-based weapons, wallbangs and competitive PvP combat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1796756267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1797084629"
   },
   {
     "appId": 5230000,
@@ -25997,15 +25997,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079120/b247b7ce6a5f6413d409d22679d74130db8ee2fc/header.jpg?t=1792403185"
   },
   {
-    "appId": 5405380,
-    "name": "Mow The Planet Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Start with Mum's back lawn. End with the planet. Mow ground that STAYS mowed, bolt ridiculous kits onto one growing machine, and build a company that stripes the whole world. No timers, no waiting — everything you earn, you mowed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405380/8a71c4e29cecb0db0f6365cdae2aac5357d018a7/header.jpg?t=1792403159"
-  },
-  {
     "appId": 5200990,
     "name": "Something's Off Demo",
     "kind": "demo",
@@ -29586,15 +29577,6 @@ export const verifiedGames: Game[] = [
     "description": "《侠影痴剑录》是一款以南北朝末期为背景演绎的虚构像素武侠 RPG。本次试用版主要开放游戏前期的一部分剧情与探索内容。目前试用版中已经包含部分正式版的核心玩法与剧情表现，但目前仍处于持续开发阶段。部分美术、场景、战斗特效、角色演出、配音以及界面内容仍会继续调整和完善，因此试玩版中的部分表现并不代表正式版最终品质。在正式版中，我们计划进一步扩充主线与支线剧情，加入更多可探索区域、角色、武学招式、战斗内容以及完整的中文配音。如果您在试玩过程中遇到问题，或者对剧情、战斗、操作与整体体验有任何建议，也欢迎向我们反馈。感谢试玩《侠影痴剑录》。正式版内容，敬请期待。",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5315050/9ef831465a84ab32d0a3d8be7af6b276037cfe18/header.jpg?t=1792329460"
-  },
-  {
-    "appId": 5406370,
-    "name": "Dark Harvest Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dark Harvest is a retro-styled stalker horror inspired by Resident Evil and Signs. Your dog is trapped, and something is stalking you. Explore the manor, solve puzzles, and do everything in your power to survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406370/4f4ab876dcc8bf1a1d8bf98ba84ed086c58d13dd/header.jpg?t=1792327792"
   },
   {
     "appId": 5357610,
@@ -39619,8 +39601,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run your own aquarium and evolve fish into mermaids! Fish Collector is a relaxing aquarium tycoon game that blends fish farming, idle resource production, match-3, and merge gameplay to build your fantasy ocean world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386340/2f0e55803919cfe6b21710dc87fac380d496b433/header.jpg?t=1756499782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386340/2f0e55803919cfe6b21710dc87fac380d496b433/header.jpg?t=1756499782",
+    "coop": true
   },
   {
     "appId": 3810810,
@@ -90712,8 +90694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A minimal-input fighting game to determine who is the greatest Axecutioner of them all! Your huge, unwieldy axe ensures that each of your attacks are slow yet powerful, meaning you need to think and strategize before your next attack to claim victory over your opponent!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382730/header.jpg?t=1684643829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382730/header.jpg?t=1684643829",
+    "coop": true
   },
   {
     "appId": 2253460,
@@ -91108,8 +91090,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Come and build your own three kingdoms!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384290/header.jpg?t=1683594710"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384290/header.jpg?t=1683594710",
+    "coop": true
   },
   {
     "appId": 2233980,
@@ -91207,8 +91189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A serene first-person 3D platformer where you use a magical rope to traverse the body of a dormant ancient colossus in order to heal its wounds and awaken it once again. Embark on a relaxing journey of melancholy to rekindle one of nature's long-lost wonders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382600/header.jpg?t=1683315386"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382600/header.jpg?t=1683315386",
+    "coop": false
   },
   {
     "appId": 2395360,
@@ -91252,8 +91234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Rebound Gun&quot; is an indie game with shooting and bullet rebound as its main theme. In the game, players will play as the protagonist Hyakka, exploring the imaginative world during sleepless nights.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386070/header.jpg?t=1683273861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386070/header.jpg?t=1683273861",
+    "coop": false
   },
   {
     "appId": 2364090,
@@ -91315,8 +91297,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Wander into the carnival of a giant magical dragon lady, where nobody ever leaves unchanged! Answer an extensive list of questions disguised as mini games as you explore the carnival grounds to discover what animal spirit lives inside you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383700/header.jpg?t=1683176446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383700/header.jpg?t=1683176446",
+    "coop": false
   },
   {
     "appId": 2387770,
@@ -91540,8 +91522,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The ultimate VR building game! Build just about anything you can imagine. Build obstacle courses, dungeons, custom npc's. There are many items to choose from that are all customizable. Share and experience other worlds through the Steam Workshop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383970/header.jpg?t=1704309427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383970/header.jpg?t=1704309427",
+    "coop": false
   },
   {
     "appId": 2376280,
@@ -91603,8 +91585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Creeping Deck is a strategic roguelite deck-builder with RPG elements. Build and refine your deck as you progress through each dungeon, facing off against bosses and enemies. Upgrade, and unlock new skills, options, and artifacts to protect all of Egypt!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383190/header.jpg?t=1727710548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383190/header.jpg?t=1727710548",
+    "coop": false
   },
   {
     "appId": 2295920,
@@ -91657,8 +91639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are Octodad, a dapper octopus masquerading as a human, as he goes about a day of his life. His existence is a constant struggle, as he must master mundane tasks with his unwieldy boneless tentacles while simultaneously keeping his cephalopodan nature a secret from his human family!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383860/header.jpg?t=1726315390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383860/header.jpg?t=1726315390",
+    "coop": false
   },
   {
     "appId": 2392040,
@@ -127067,15 +127049,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5405290,
-    "name": "Little Pagan Land Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405290/dc228932767e2a20a9c993292755d4b0793efe5e/header.jpg?t=1794220687",
-    "coop": false
-  },
-  {
     "appId": 4925940,
     "name": "Rats Survivors Demo",
     "kind": "demo",
@@ -134858,6 +134831,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Travel the long and arduous journey to reach the Solspire, alone or with friends.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024490/b2a20aea7322dc21343504c470dd5387a6ec1140/header.jpg?t=1786730874",
+    "coop": false
+  },
+  {
+    "appId": 2328890,
+    "name": "Device of Bakudan",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Explore and destroy levels with magic bombs to get revenge on a corrupted mage in this 2D action platformer!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328890/header.jpg?t=1685448039",
+    "coop": false
+  },
+  {
+    "appId": 2336230,
+    "name": "Super Sonday",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This is a 2D action platformer where you star as Sonday, a young girl who can transform into a powerful tanooki to save the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336230/header.jpg?t=1685037501",
+    "coop": false
+  },
+  {
+    "appId": 2420690,
+    "name": "ATNRPG",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Go through the Persistent Realm of your character. As they get deeper and deeper into the artificial dream, things start to go wrong.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420690/header.jpg?t=1791765948",
     "coop": false
   }
 ];
