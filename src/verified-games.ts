@@ -12444,15 +12444,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392650/2d3529da2d7c5ad31d17c355101b4fa6d12b9606/header.jpg?t=1797451444"
   },
   {
-    "appId": 5431470,
-    "name": "Nexus Wars Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A free demo of the Nexus Wars character creator. Build your commander in a sci-fi space opera of nine warring factions: choose a faction and lineage, pick a portrait, set attributes and origins, cast your destiny, and review your starting fleet and army in 3D. Work is subject to change as EA",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431470/69d5558cf51980a75a6afe5fc684f9cca7669515/header.jpg?t=1793720422"
-  },
-  {
     "appId": 5259290,
     "name": "In the Same Boat Demo",
     "kind": "demo",
@@ -19533,7 +19524,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "**Daifugo × RPG!** **HINEKURE QUEST** is a card-battle RPG that combines the rules of Daifugo with RPG elements. Use the cards in your hand to battle enemies, and make use of equipment and skills as you adventure. Enjoy unexpected twists and turns born from simple rules!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310570/ad467f5b48a56fff9f0917ea6e993c1101682b1a/header.jpg?t=1794028683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310570/ad467f5b48a56fff9f0917ea6e993c1101682b1a/header.jpg?t=1797686006"
   },
   {
     "appId": 4728880,
@@ -19749,7 +19740,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Try the demo of Backrooms Anomaly Project, a first-person anomaly horror game. Explore an endless corridor, spot changes in your surroundings, and decide whether to move forward or turn back. Watch out for what's lurking in the dark.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400510/08250d24fa84f44db2540b7f38add068eacd2e35/header.jpg?t=1795802372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400510/f9ce6683b69faeb2681928e30d8346d40663c5d2/header_alt_assets_0.jpg?t=1795802372"
   },
   {
     "appId": 4979850,
@@ -19785,7 +19776,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Haitland World is a single-player idle RPG that simulates an MMO world. Rule-driven NPCs fight, trade, join guilds and become rivals. Enjoy gear progression, auto-battle and offline rewards. Core gameplay runs locally. Simulated top-ups involve no real money.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410000/26e79731bde3c5190880746fe215c45d806b321f/header.jpg?t=1793011746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410000/26e79731bde3c5190880746fe215c45d806b321f/header.jpg?t=1797407637"
   },
   {
     "appId": 5424540,
@@ -21100,15 +21091,6 @@ export const verifiedGames: Game[] = [
     "description": "Grow a living ant colony in this free demo. Click to gather, recruit six ant castes with their own jobs, and watch them carry food, brood and soil through a cross-section nest. No time limit, and your colony can carry into the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436790/dab21a8964e6e41865695d53df95a62e51026242/header.jpg?t=1793128188"
-  },
-  {
-    "appId": 5431670,
-    "name": "CC: Bianca's Sigils Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "CC: Bianca Shuffle is a compact and stylish color‑placement puzzle game built around the many outfits of Bianca. Arrange the correct Bianca variants onto each colored square, progressing through 120 handcrafted logic challenges that steadily increase in complexity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431670/689765e9f265eaf1c18ce1da9a5c05c7b82e48a7/header.jpg?t=1792533056"
   },
   {
     "appId": 5427030,
@@ -49529,8 +49511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The FREE PROLOGUE version of our tactical squad shooter. In SWAT Commander: Prologue, you join an elite special forces unit. Team up with other operatives, manage your equipment, and most importantly – complete your mission successfully.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428730/de1ea098a1a7ef44184404ae5eb7ed61016cb703/header.jpg?t=1790095138"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428730/de1ea098a1a7ef44184404ae5eb7ed61016cb703/header.jpg?t=1790095138",
+    "coop": true
   },
   {
     "appId": 3521460,
@@ -85529,8 +85511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Magnir Saga is an action adventure game. Which our hero was reincarnated as a magic sword man. He will journey across the planet of Magnir to revenge for his father and save the planet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427540/header.jpg?t=1710034106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427540/header.jpg?t=1710034106",
+    "coop": false
   },
   {
     "appId": 2565340,
@@ -85628,8 +85610,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A garden game where you will explore a calm and peaceful island. Gather some seeds from the vegetation and re-plant them close to each other to get hybrids. Day after day, you will cross-breed the plants to create some new ones, to finally find and restore the ultimate tree: Yggdrasil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428790/590242dff2fbc817a5a0c910141a882a1bdcbe4e/header.jpg?t=1778517686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428790/590242dff2fbc817a5a0c910141a882a1bdcbe4e/header.jpg?t=1778517686",
+    "coop": false
   },
   {
     "appId": 2467720,
@@ -86618,8 +86600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tachyonest is a space third-person shooter about going fast and developing your arsenal by stealing weapons from your dead enemies. Imagine if FTL: Faster Than Light was forcibly mashed with Quake, and that's Tachyonest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428140/7583693f7c4d0424fac29a1c3d31ab1347da2b8d/header.jpg?t=1791744507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428140/7583693f7c4d0424fac29a1c3d31ab1347da2b8d/header.jpg?t=1791744507",
+    "coop": false
   },
   {
     "appId": 1734280,
@@ -86951,8 +86933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Daycare Descent is a co-op shooter inspired by Left 4 Dead. Take control of our four trepid adventurers as they battle toys throughout the daycare in search of snacks. Tighten your diapers, grab your pacifiers, and fill up your water guns. Playtime's just begun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429260/header.jpg?t=1689532134"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429260/header.jpg?t=1689532134",
+    "coop": true
   },
   {
     "appId": 2432770,
@@ -89030,8 +89012,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embrace Onyx, the master of the Black Lotus, in intense first-person hack n' slash combat. Maneuver compact battlegrounds, unleash spatial manipulation, and showcase unmatched agility. How long can you survive the relentless waves? Brace for an adrenaline-pumping test of mettle!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427910/header.jpg?t=1688601633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427910/header.jpg?t=1688601633",
+    "coop": false
   },
   {
     "appId": 2410500,
@@ -89480,8 +89462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A small, third-person, action, tower defense game where you play as a peasant who gets tired of adventurers breaking into his house. Place down towers and fight off waves and waves of &quot;enemies.&quot; Progress through the story and see just how far one man will go to protect his beloved llama.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429250/header.jpg?t=1687020072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429250/header.jpg?t=1687020072",
+    "coop": false
   },
   {
     "appId": 2447720,
@@ -89894,8 +89876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Players will enter the Town of Dusk, built on the eve of Empire of Japan's defeat in World War II, along with other characters. Avoid being killed by other characters! Find the mastermind behind the scenes, unravel all the conspiracies, and uncover the truth! Ultimately escape the Town of Dusk!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428190/header.jpg?t=1686793984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2428190/header.jpg?t=1686793984",
+    "coop": false
   },
   {
     "appId": 2219180,
@@ -134860,5 +134842,23 @@ export const verifiedGames: Game[] = [
     "description": "Beekeeper Simulator puts you in the shoes of a dedicated beekeeper, where you'll care for buzzing hives, harvest a variety of honey types, and expand your operations to build a thriving beekeeping empire. Nurture your bees, optimize your apiary, and turn your passion into profit!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017420/e3216eeabd57d283c577db2737080cf20cb5bfb2/header.jpg?t=1792430165",
     "coop": true
+  },
+  {
+    "appId": 2343570,
+    "name": "Bullet Runner: The First Slaughter",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A clone army is taking over the world. Kill them all in an epic single-player campaign to save humanity, and yourself!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2343570/header.jpg?t=1695042347",
+    "coop": false
+  },
+  {
+    "appId": 2281230,
+    "name": "Endless",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A Horror Adventure Game with Multiple Endings",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281230/header.jpg?t=1679676160",
+    "coop": false
   }
 ];
