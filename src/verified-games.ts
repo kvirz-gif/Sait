@@ -1604,7 +1604,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Reverse: 1999 is a 20th Century Time-Travel Strategic RPG developed by Bluepoch. As the Timekeeper, the observer of eras, you will embark on a journey across time and space, from the Roaring '20s to the turn of the millennium, uncovering the truth about the &quot;Storm&quot; and the mystery of the year 1999.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092660/2c48084780e7f80cb8ee2ebb8d0a06bf3e5cedf7/header.jpg?t=1797004723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092660/2c48084780e7f80cb8ee2ebb8d0a06bf3e5cedf7/header.jpg?t=1797473259"
   },
   {
     "appId": 2584990,
@@ -1630,7 +1630,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "A free-to-play racing simulator. Start with 14 free cars and 6 free tracks, race ranked online against drivers of your level and test-drive every paid car before you buy it. DTM, touring cars, GT3 and historic legends, with physics developed with KW Automotive.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/211500/012ec96f1060dc6dc2cfa123ad073ba41c3bd6fa/header.jpg?t=1796391074",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/211500/012ec96f1060dc6dc2cfa123ad073ba41c3bd6fa/header.jpg?t=1797083287",
     "coop": true
   },
   {
@@ -1639,7 +1639,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spark your competitive soul with Asphalt Legends and feel the collective heartbeat of the road! Join forces with other players to speed through intense arcade races, perform jaw-dropping stunts, and charge towards victory while driving the finest hypercars!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815780/62d97fdca8328c041820e8dfa3cf4997d68881ab/header.jpg?t=1796430900",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1815780/62d97fdca8328c041820e8dfa3cf4997d68881ab/header.jpg?t=1797347796",
     "coop": true
   },
   {
@@ -1667,7 +1667,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "World of Sea Battle is a free-to-play open-world MMO set in the Age of Sail. Catch the wind and fire a broadside before your enemy does. Rise from a schooner to a ship of the line through PvP and PvE battles, trade, explore the Endless Sea and join guild wars for the Archipelago.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948190/831f39f088adb6b5d69af9602b2067041ccc2783/header.jpg?t=1795449316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948190/831f39f088adb6b5d69af9602b2067041ccc2783/header.jpg?t=1797517192"
   },
   {
     "appId": 601510,
@@ -1773,7 +1773,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013320/e5b373eafa5875f0baf153c7253e7c25bbb3007c/header.jpg?t=1796294658",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013320/ccae8333fa2ba83ba9d0a1505ef072a50f7a28e2/header_alt_assets_8.jpg?t=1797522317",
     "coop": false
   },
   {
@@ -1818,7 +1818,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Phantasy Star Online 2 New Genesis is a free-to-play action MMO. Join players around the world to explore the planet Halpha and fight in epic battles as ARKS Defenders! Unleash your imagination with our ultimate character creation experience and creative spaces to create your own phantasy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_21.jpg?t=1796283673",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_22.jpg?t=1796283673",
     "coop": true
   },
   {
@@ -1855,7 +1855,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Tyr is a multiplayer tank shooter. Pilot heavy-armored vehicles with unique capabilities and upgrade them as you battle for victory with your team.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/597667b77e6465ece1dcc5affd0f94e5dc489491/header.jpg?t=1796841617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/381f681e57a1194031ce63113cfcf27f111fe294/header_alt_assets_3.jpg?t=1797525902"
   },
   {
     "appId": 4125930,
@@ -1863,7 +1863,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As the commandant of the Gray Raven squad, you must assemble the most powerful Construct soldiers ever created and lead them into battle. Uncover the dark truths behind the Punishing Virus, push back the Corrupted, and reclaim Earth in this stylish, high-octane action RPG.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/920ecd43c6cdf179ee83203e1a09798f89889528/header.jpg?t=1793846420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/9fef96485b598d7e3db5fcdab4fbcbc6c2643502/header.jpg?t=1797473898"
   },
   {
     "appId": 319630,
@@ -1898,7 +1898,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shakes &amp; Fidget is a hilarious fantasy role-playing satire and at the same time, an award-winning RPG! Sounds crazy? With over 50 million enthusiastic players, it ranks among the most celebrated online role-playing games worldwide!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438040/header.jpg?t=1794392928",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438040/e4c5291ce1d6b39348ffd93ba6cb62763676bd2e/header_alt_assets_1.jpg?t=1797418977",
     "coop": false
   },
   {
@@ -2024,7 +2024,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "FragPunk is a thrilling 5v5 hero shooter where Shard Cards allow you to break the rules of combat and ensure that no two rounds are ever the same. Get ready to unleash your skills!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943650/01250bedebbbe6825d6806a115707b4887452a7e/header.jpg?t=1796030372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943650/01250bedebbbe6825d6806a115707b4887452a7e/header.jpg?t=1797562377"
   },
   {
     "appId": 3983810,
@@ -2059,7 +2059,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle or play whenever and wherever you want. Customize the looking of your favorite Angels. Automatically accumulate resources all the time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1796968910",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1797573605",
     "coop": true
   },
   {
@@ -2087,7 +2087,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Join this free-to-play PvP online naval shooter with fast-paced combat, easy-to-learn gameplay, intuitive controls, and cross-platform play on Steam, console, and mobile. Choose from 600+ warships and 150+ Commanders, and master tactics on diverse maps. Play now and become a legend!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/f24fed2493978ceedae780a4d3923ab95774ad43/header.jpg?t=1796842906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/f24fed2493978ceedae780a4d3923ab95774ad43/header.jpg?t=1797603136"
   },
   {
     "appId": 3028330,
@@ -2166,7 +2166,7 @@ export const verifiedGames: Game[] = [
     "genre": "Sports",
     "description": "Take your rivalries to the next level in MLB 9 Innings Rivals 26!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1796277229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1797386543"
   },
   {
     "appId": 1180320,
@@ -2217,7 +2217,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Adventure awaits in Kathana, a classic MMORPG. Choose from eight distinct classes, complete quests with friends, challenge powerful bosses, explore dangerous dungeons, and compete in guild wars and PvP battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081880/6260d717dcf5720ee4d356e9090f4c0844ad797e/header.jpg?t=1784590299",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2081880/6260d717dcf5720ee4d356e9090f4c0844ad797e/header.jpg?t=1797548617",
     "coop": true
   },
   {
@@ -2226,7 +2226,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Endless Idle Tower Defense with deep strategy and RPG progression and combat mechanics. Recruit, upgrade, and position powerful fantasy heroes, discover game-changing synergies, and survive infinite monster waves. Grow stronger every run with literally millions of upgrades and endless auto battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897580/header.jpg?t=1785757332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897580/header.jpg?t=1797567027"
   },
   {
     "appId": 2951690,
@@ -2253,7 +2253,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Warface is a tactical team-based shooter featuring four classes, 14 PvP modes, and engaging PvE missions. Join millions of players, build and customize your arsenal from over 300 weapons, and claim victory with your team. Fight hard!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/d25747cf41744a14af42062a4414856c2b7b3879/header_alt_assets_6.jpg?t=1796987069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/053130ff106d5a14acf3328aef5475ee71cc7b65/header_alt_assets_7.jpg?t=1797424085"
   },
   {
     "appId": 2923300,
@@ -2278,7 +2278,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "PokerStars presents Vegas Infinite, a world of entertainment with no limits. Leap into VR or PC with no headset required! Take on the house at blackjack and roulette. Light up the dice at craps. Play dazzling slots and challenge real players at authentic poker. Your seat is open.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/886250/138611d5a12b0c64c4b5799ed32f67537be82083/header.jpg?t=1794840053",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/886250/138611d5a12b0c64c4b5799ed32f67537be82083/header.jpg?t=1797284790",
     "coop": true
   },
   {
@@ -26030,15 +26030,6 @@ export const verifiedGames: Game[] = [
     "description": "Accidentally resurrected from the dead, ANU must sprint, scale, swim, and sail across Ancient Egypt. Harness the power of Anubis to defeat undead enemies, uncover hidden secrets, collect the lost fragments of the Emerald Tablet, and stop the sinister Voodoo Vulture in this 3D platforming adventure.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5334720/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1792404019"
-  },
-  {
-    "appId": 5393610,
-    "name": "Horde Lab Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393610/2fa1b1096ac32ad560c57fe944ca952da7f420a9/header.jpg?t=1792403468"
   },
   {
     "appId": 5236340,
@@ -54585,8 +54576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Realm of Simplicity is an indie-developed open world MMORPG set in a medieval fantasy where you will embark on your own adventure. Complete quests, master your skills, trade loot with others or befriend them in a party to conquer the mightiest of monsters!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2354570/header.jpg?t=1760485849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2354570/header.jpg?t=1760485849",
+    "coop": true
   },
   {
     "appId": 3115010,
@@ -74016,8 +74007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Twin paradox is an RPG where you must prepare yourself for the first time travel. Make decisions, explore, and learn real science with the scientists of the &quot;Beyond&quot; laboratory. It's up to you to make the journey a success.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355220/header.jpg?t=1714253376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355220/header.jpg?t=1714253376",
+    "coop": false
   },
   {
     "appId": 2759820,
@@ -85842,8 +85833,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free multiplayer 2D ghost hunting game that you can play with friends created by a small game dev team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356460/header.jpg?t=1708646878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356460/header.jpg?t=1708646878",
+    "coop": true
   },
   {
     "appId": 1864190,
@@ -87462,8 +87453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Space Expedition is a 2D sci-fi platformer where you play as an astronaut who is sent to a space station to collect samples of mysterious dark matter. Space Expedition combines puzzle platforming, pixel art, and atmospheric adventures set in the style of 1980s sci-fi horror films.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353730/header.jpg?t=1724973669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353730/header.jpg?t=1724973669",
+    "coop": false
   },
   {
     "appId": 2371410,
@@ -90729,8 +90720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this last city of mankind, an isolated paradise in the ocean, your choices and dices will lead it to Utopia or Distopia. You will help the magistrate AI to investigate the AI-worship religious group, illicit drugs, those who were resurrected, and those who are neither android nor mankind…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2354730/header.jpg?t=1689417238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2354730/header.jpg?t=1689417238",
+    "coop": false
   },
   {
     "appId": 2315620,
@@ -91098,8 +91089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "As Mikołaj Fern I have been travelling and experiencing many adventures along the way. I was considered an antagonist by most of people from that era. Over five hundred years have passed until I came back to live as Dan Tern. As him I will lead a certain story that never reached its definitive end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355750/header.jpg?t=1758224908"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355750/header.jpg?t=1758224908",
+    "coop": false
   },
   {
     "appId": 2402820,
@@ -91341,8 +91332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Join forces with your best friend and embark on a thrilling adventure as the two-headed ogre duo, Dippy &amp; Chippy, in the ultimate two-player couch coop game of exploring dungeons and discovering treasures!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355990/header.jpg?t=1693940365"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2355990/header.jpg?t=1693940365",
+    "coop": true
   },
   {
     "appId": 2323570,
@@ -91809,8 +91800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shapes &amp; Shots is a Roguelite Shooter Bullet-hell, where you can control time as you make your way through a twisted and delusional universe. Your enemies will merge, creating infinite combinations to try to overwhelm you: only your skills, combined with upgrades you choose, can lead you to victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353800/header.jpg?t=1730056559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353800/header.jpg?t=1730056559",
+    "coop": false
   },
   {
     "appId": 2349870,
@@ -94122,8 +94113,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Break into the Landfall Archives to steal and play previously unreleased games, demos, interactive slide shows, and even an unreleased version of Totally Accurate Battle Simulator from 2017!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353760/header.jpg?t=1730715397"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353760/header.jpg?t=1730715397",
+    "coop": true
   },
   {
     "appId": 2329950,
@@ -94158,8 +94149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Game Is A Simple 2.5d Platform Action Game. The player can move and jump. That and solve puzzles using little gimmicks in the stages. The objective of each stage is simple: manipulate the spheres to reach the red glowing tiles, that's it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353410/header.jpg?t=1681116076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353410/header.jpg?t=1681116076",
+    "coop": false
   },
   {
     "appId": 2270130,
@@ -127462,15 +127453,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5394100,
-    "name": "Village Invaders Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A fast-paced roguelite card battler where you raid villages. Deploy your army, cast wild spells and build the perfect deck to crush every kingdom in your path.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394100/01657fe0f2aab4d8ce5d09f12efc08c75fb9fda0/header.jpg?t=1792192638",
-    "coop": false
-  },
-  {
     "appId": 5408720,
     "name": "That Mountain Needs to Fall Demo",
     "kind": "demo",
@@ -128125,15 +128107,6 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Run your own sunny fruit orchard! 🍇 Grow, harvest, and package fresh produce, complete orders for friendly customers, and upgrade your farm with new crops, tools, and decorations. Collect all cute premium fruit stickers to show your customers the quality and care of your fancy produce.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981270/3b4354a3eee46ae52a070ecec6dfdc681e448169/header.jpg?t=1794489401",
-    "coop": false
-  },
-  {
-    "appId": 5393500,
-    "name": "Pinpongle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393500/ecefab9269646d604dfe4339498318ea47693c67/header.jpg?t=1792192637",
     "coop": false
   },
   {
@@ -134858,5 +134831,32 @@ export const verifiedGames: Game[] = [
     "description": "A free-to-play demo for a turn based RPG. Explore the world and fight challenging battles. Play fun mini games. Gather food and cook it.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384140/header.jpg?t=1750980910",
     "coop": false
+  },
+  {
+    "appId": 5093130,
+    "name": "Jousting Around Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Joust friends or random foes online in a horse-back driven rogue-like. Master both your sword and shield, each arm controlled independently.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093130/439a3aea951c4356390883da8a1994163466c0de/header.jpg?t=1787101123",
+    "coop": true
+  },
+  {
+    "appId": 5022760,
+    "name": "Davy bones Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Davy Bones is a strategic roguelike Yacht Dice game. Players roll dice for points and gold, purchasing relics and consumables to create synergies. As you progress, you must adapt to challenging bosses whose unique mechanics nullify specific dice faces or scoring categories.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022760/af558836773748033eeb04ebe6a0292eb43cac5b/header.jpg?t=1790040818",
+    "coop": false
+  },
+  {
+    "appId": 5051170,
+    "name": "Warehouse Chaos Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Sort thousands of scattered products into boxes and onto the right shelves. This free demo gives you two full warehouses to work through — clean a small one end to end, or take a shift inside the 4,000-product mega warehouse. No timers, no failing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051170/1556f58997df782b16f5d07ff9b413d126ea1902/header.jpg?t=1795148453",
+    "coop": true
   }
 ];
