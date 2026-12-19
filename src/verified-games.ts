@@ -9830,7 +9830,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Storytime Cats – Meows and Mistletoes invites you into a heartwarming Christmas adventure. Explore cozy, hand-drawn holiday scenes filled with festive cheer as you search for hidden cats tucked away in the magic of the season!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3653420/1b68e2e815f30c1b2b776467bad4f2e6317af54a/header.jpg?t=1788372211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3653420/1b68e2e815f30c1b2b776467bad4f2e6317af54a/header.jpg?t=1797541380"
   },
   {
     "appId": 5009270,
@@ -10010,7 +10010,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Open cases, test your aim, collect rare skins and build your own esports team. Aim Clicker combines incremental progression, skill-based challenges, case collecting, Aim Manager and community-created Aim Rhythm maps.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093280/a95004ca5d92dc352ddfaf76da3572f243c939d5/header.jpg?t=1792280971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093280/4e9a96c248dcd6069b32620555d065d615ef0c1d/header.jpg?t=1797150859"
   },
   {
     "appId": 5652150,
@@ -10027,7 +10027,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Sports",
     "description": "Play with or against friends in fast-paced 3D arcade soccer matches, from 3v3 to 5v5. Control your own player, make quick passes, score amazing goals, or pull off game-saving stops as goalkeeper. Play together against bots or challenge them solo!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627100/3006a680a5138d076ba5be519f86bd7886658810/header.jpg?t=1795280104",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627100/3006a680a5138d076ba5be519f86bd7886658810/header.jpg?t=1797541977",
     "coop": true
   },
   {
@@ -10082,7 +10082,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy desktop companion where your time becomes part of your collection. Decorate your room, collect Steam Inventory collectibles, trade on the Steam Community Market, visit other players' cozy spaces, and grow your collection while you work or study.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957510/400423cdab2d6ae1bd63c94889ba46481eaf2059/header.jpg?t=1789178751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957510/400423cdab2d6ae1bd63c94889ba46481eaf2059/header.jpg?t=1797412727"
   },
   {
     "appId": 4337270,
@@ -24863,15 +24863,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829410/69313570549b6b75704609fb1fe0dee0d28ea02b/header.jpg?t=1792434325"
   },
   {
-    "appId": 5408910,
-    "name": "AuraFalls Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Aura Falls free. Roll around the island hub with up to three friends, survive waves of robots together, bowl a strike in a neon alley, and settle it one-on-one in the ring. Everything you earn carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408910/fe0b6356072a282e38530aa2b3f7e8fb1b4ab9ff/header.jpg?t=1793228211"
-  },
-  {
     "appId": 5096800,
     "name": "Limbival Demo",
     "kind": "demo",
@@ -30126,15 +30117,6 @@ export const verifiedGames: Game[] = [
     "description": "Defend The Wall on the tactical grid using your pair of Battle Vehicles called Duoshifters. Outmaneuver waves of scavenged war machines, unleash game-breaking hacks and chain synergies. Draft, fight, and survive in this endlessly replayable tactical roguelite.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5371910/86c24cefe54a26d38d26ff974f799ac1c77e87bc/header.jpg?t=1796742090"
-  },
-  {
-    "appId": 5408850,
-    "name": "Chaos of the Realms Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Battle through dangerous realms, raid dungeons, and turn your loot into powerful weapons and magic. Grow crops, tame animals, and help struggling towns as you rise from an ordinary civilian to take on the Void.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408850/174c02951b38b587336c2514d291f6aab09616d4/header.jpg?t=1793096187"
   },
   {
     "appId": 5253070,
@@ -36829,8 +36811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Original and immersive cyberpunk driving game. Use your drifts to make your lines deadly for your opponents. Solo, local cooperative and online multiplayer modes. Play on a team with players of the same or different colors. Immersive soundtrack. Unique and stimulating gaming experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2390490/header.jpg?t=1773252807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2390490/header.jpg?t=1773252807",
+    "coop": true
   },
   {
     "appId": 4007150,
@@ -73396,8 +73378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Phantom Blaze sets the stage for an adrenaline-fueled odyssey, drawing inspiration from fearless commanders worldwide. This pulse-pounding game pushes players to the edge as they scavenge for cutting-edge weaponry, seizing every opportunity for victory while battling to stay alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389340/header.jpg?t=1754039815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389340/header.jpg?t=1754039815",
+    "coop": true
   },
   {
     "appId": 2900780,
@@ -89488,8 +89470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The balance of the elements has been disrupted and long-disappeared monsters have reappeared. The youths have embarked on a dangerous journey. Join them and unravel the mystery of the royal family that has lasted for thousands of years and restore this broken world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389010/header.jpg?t=1688960017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389010/header.jpg?t=1688960017",
+    "coop": false
   },
   {
     "appId": 2316860,
@@ -89974,8 +89956,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Alone in orbit with a corpse and no way to reach Earth, play as an astronaut who must keep a defunct space station aloft. Maintain the onboard systems, deal with the constant threat of space junk, and navigate the dark halls in zero-gravity. Day by day more systems fail, and the void draws closer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388520/header.jpg?t=1686694404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388520/header.jpg?t=1686694404",
+    "coop": false
   },
   {
     "appId": 2393810,
@@ -90190,8 +90172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "(val)iant is a single-player narrative game about pelvic pain. play as val, a nonbinary college student struggling with their relationship to their body, as well as their relationship with sex. this game is fundamentally about how we as a society learn (or don't learn) about sex.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388360/header.jpg?t=1685668474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388360/header.jpg?t=1685668474",
+    "coop": false
   },
   {
     "appId": 2251320,
@@ -90217,8 +90199,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Finally, the multiplayer VR dungeon crawler we've all been waiting for! Complete with floor bosses, traps, and a glowing immersive environment. Dive into the depths, upgrade your gear, and work your way farther into the unknown dark below the surface!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389770/header.jpg?t=1688949861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389770/header.jpg?t=1688949861",
+    "coop": true
   },
   {
     "appId": 1375230,
@@ -90613,8 +90595,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a role-playing game in which players play the role of a high school traveler, Yuwenflame, and return to the original world through learning skills, developing attributes, card fighting, collecting cards, and interactive gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387780/header.jpg?t=1750171247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387780/header.jpg?t=1750171247",
+    "coop": false
   },
   {
     "appId": 1683420,
@@ -90964,8 +90946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Clicker where you will try to send an email while getting rid of annoying pop-ups that will flood your screen. The perfect warm-up to hone your aim between games! Have you ever wanted to punch those annoying ads in the face? NOW YOU CAN!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389250/509059367600a99f85658319ecd37486ccb04754/header.jpg?t=1759753026"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2389250/509059367600a99f85658319ecd37486ccb04754/header.jpg?t=1759753026",
+    "coop": false
   },
   {
     "appId": 2180050,
@@ -91216,8 +91198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Carefully adjust the force so that the princess does not fall down from the maze to reach the 11th floor. Traps installed throughout the maze interfere with the princess, so it is easy to go to the beginning floor if you do something wrong.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388890/header.jpg?t=1692806440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2388890/header.jpg?t=1692806440",
+    "coop": false
   },
   {
     "appId": 2386070,
@@ -125870,15 +125852,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5408740,
-    "name": "MERDAN: Night Protocol Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the opening cases of a night-shift investigation thriller. Question callers, connect evidence and decide where limited help goes when emergency calls and official records disagree.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408740/43f393c1c9a205a1f9a7da25754b8129908a8de9/header.jpg?t=1792520688",
-    "coop": false
-  },
-  {
     "appId": 5430360,
     "name": "Magus Slayer Demo",
     "kind": "demo",
@@ -134858,6 +134831,33 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "FlashTrainer is a standalone utility designed to build FPS anti-flash muscle memory and reactions. By overlaying a transparent, top-most window on your screen, it simulates incoming flashbang throws and detonations. Currently supports most mainstream FPS games running in borderless or windowed mode.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036890/d576259870dd3b4d68aeedebd8e6fdc4228e2091/header.jpg?t=1786759428",
+    "coop": false
+  },
+  {
+    "appId": 2356930,
+    "name": "Roguebot",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fast-paced Roguelike shooter in a dystopian steampunk future.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356930/header.jpg?t=1768411760",
+    "coop": false
+  },
+  {
+    "appId": 2404770,
+    "name": "Chicken Tricks",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Peck, dodge and shoot your way through endless waves of enemies. Upgrade your Chick and prove you have what is needed to avoid being turned into fried chicken.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404770/header.jpg?t=1728309359",
+    "coop": false
+  },
+  {
+    "appId": 2317110,
+    "name": "Shapeless",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A short action game set in a medieval castle with NPCs and enemies appearing in the form of different shapes. You must escape imprisonment and find a way out of the castle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2317110/header.jpg?t=1684307034",
     "coop": false
   }
 ];
