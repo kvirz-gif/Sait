@@ -13133,7 +13133,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Try Rage Trip for free: three punishing solo levels, plus Shared Fate co-op for 2-4 players where one fall sends everyone back to the start. Dodge saws and spikes while prerecorded voice taunts mock every mistake.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503560/521f494cee4c4f466293c5d4c92c666c39e0c445/header.jpg?t=1793850093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503560/521f494cee4c4f466293c5d4c92c666c39e0c445/header.jpg?t=1797617634"
   },
   {
     "appId": 5464300,
@@ -13196,7 +13196,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Scratch tickets, merge cash 2048-style, and set off chains of rockets, TNT, and lightning to afford your next ticket. Build broken combos with dozens of lucky charms in a neon-soaked roguelike about chasing the big win, and what it really costs.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501660/e80c68ba344f029da6efa4f86cc7b258d7155e12/header.jpg?t=1795548778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501660/e80c68ba344f029da6efa4f86cc7b258d7155e12/header.jpg?t=1797295366"
   },
   {
     "appId": 5501880,
@@ -13205,7 +13205,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Defend a catnip farm in this tower-defense demo. Build turrets, walls and generators as a scrap-metal Catbot, repair what the monsters break, and hold out solo through the first 20 waves. The full game adds online co-op for up to four players, endless waves and a Sandbox mode.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501880/bf8147b6a0c4f7e29f559ba5929f46a949d802ba/header.jpg?t=1793479007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501880/37de5d1c90829e18183b91c7f56620d6f7e26a59/header.jpg?t=1797459537"
   },
   {
     "appId": 5493020,
@@ -13250,7 +13250,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Run the door at a nightclub for vampires in this darkly comedic first person deduction and management game. Inspect suspicious guests, expose impostors, dispose of troublemakers, and manage your very own den of the undead.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487430/607a80e0e9d0bb7ae4c7099d2b1e2c9cc83e3f64/header.jpg?t=1793467085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487430/607a80e0e9d0bb7ae4c7099d2b1e2c9cc83e3f64/header.jpg?t=1797356672"
   },
   {
     "appId": 5255360,
@@ -13358,7 +13358,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "“RichBash” is an online party board game. Roll dice around the island to buy land, collect tolls, match with the Book of Fate and global events, and create famous scenes in small games. Support various fun outfits and stand up interactions. Suitable for friends to block and pit against each other",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1796758217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1797327227"
   },
   {
     "appId": 5447730,
@@ -13496,15 +13496,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458060/7075e4e75b15bc4a9a6b4df42a4e4a461610b904/header.jpg?t=1793416841"
   },
   {
-    "appId": 5416780,
-    "name": "Champion Tennis Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try Champion Tennis, a single-player 3D tennis game with special powers. Charge your returns, choose skill cards and evolve your build through cups against computer rivals. Finish the City Open Cup, return home and keep playing. Demo progress uses a separate save.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416780/db82d1e8fe51ba10a0ed7f6f892031ea778e9615/header.jpg?t=1793415244"
-  },
-  {
     "appId": 5431060,
     "name": "The Hollow Grounds Demo",
     "kind": "demo",
@@ -13529,7 +13520,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Help Buildot save the world of Godot from the tyranny of the Unreal Union! Solve clever puzzles using diodes, logic gates, and conveyor belts. Beware of slippery surfaces and ice, where a single move can change everything. The demo contains 20 handcrafted puzzle levels.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5488240/db8ffccf48c35d72561f99013b71e2279108bc48/header.jpg?t=1795275509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5488240/ed7f9e42bdb66f0d569e69e6af462dc92e5b76ed/header.jpg?t=1797115584"
   },
   {
     "appId": 5510280,
@@ -24465,15 +24456,6 @@ export const verifiedGames: Game[] = [
     "description": "Doodle Academy is a hand-drawn strategy card auto-battler. Recruit character cards, build powerful teams, combine faction and ability synergies, and upgrade your units through three tiers. Experience the first 10 in-game days of academy adventures and strategic battles in this free demo.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362320/6228f3a5c7169907bcaec502e687c0c051337d23/header.jpg?t=1792496003"
-  },
-  {
-    "appId": 5417600,
-    "name": "blockia Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A little street corner or a furnished room. A block-building simulator with simple controls that lets children and adults enjoy creating. Adjust the background, lighting, and composition to turn your own creation into a favorite photo. Free demo with selected parts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417600/b79b0195b2e2a68bdc02ac4f44b71f6318a32f41/header.jpg?t=1792493799"
   },
   {
     "appId": 5145610,
@@ -70309,8 +70291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "OnlySociety Midgard Imperial currently is a series of cooperate/multiplayer tactical first-person shooter video games in which teams of fight off the chart using various weapon (eliminate, bombing) by picking up resources on the level to secure your victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404950/header.jpg?t=1717817632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404950/header.jpg?t=1717817632",
+    "coop": true
   },
   {
     "appId": 2987620,
@@ -71436,15 +71418,6 @@ export const verifiedGames: Game[] = [
     "description": "CHESS, BUT...   NO TURNS,  NO CHECK OR CHECKMATE,  CAN'T MOVE THE SAME PIECE TWICE, 10×10 BOARD,  2 EXTRA KNIGHTS &amp; PAWNS,  PAWNS MOVE IN ANY DIRECTION",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997370/6c7b53d7b6890c9bccc61b803a15cf1a6ecdaa96/header.jpg?t=1797259136"
-  },
-  {
-    "appId": 5417800,
-    "name": "Gopher It: Office Intern Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417800/f7268d30bffc4acebb53db3e7cab93700e6c378b/header.jpg?t=1795940244"
   },
   {
     "appId": 4475480,
@@ -73072,8 +73045,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the vastness of space, you are a lone robot desperately trying to survive. Build, explore, and fight for your life as you face deadly threats in the asteroid belt. This hardcore game shows no mercy—dangers lurk at every step, ready to destroy you at any moment.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405270/header.jpg?t=1782762739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405270/header.jpg?t=1782762739",
+    "coop": true
   },
   {
     "appId": 2910810,
@@ -85069,8 +85042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Is a free hidden object game in which you have to find all the flying saucers in a large area. The flying saucers will be located in a variety of places, from the most visible to the barely noticeable places",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404400/header.jpg?t=1726208801"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404400/header.jpg?t=1726208801",
+    "coop": false
   },
   {
     "appId": 2486400,
@@ -89704,8 +89677,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "When Night Comes is an immersive and spine-chilling horror game. If you're a fan of survival horror games and want to test your skills against a terrifying demonic force, then this game is definitely for you. Are you brave enough to face the Entity? Play When Night Comes and find out!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405450/header.jpg?t=1687076254"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2405450/header.jpg?t=1687076254",
+    "coop": false
   },
   {
     "appId": 2450030,
@@ -90676,8 +90649,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CAUTION: Escape from this supervillain at your own risk...A short sci-fi visual novel packed with brain-teasing puzzles, heartbreaking secrets, and several gruesome deaths. (And one cute, evil science boy.)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403570/header.jpg?t=1791929623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403570/header.jpg?t=1791929623",
+    "coop": false
   },
   {
     "appId": 1717290,
@@ -125528,15 +125501,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5417070,
-    "name": "PAYDIRT: Gold Mining Tycoon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build your first mining camp in this free First Crew demo. Start with hand tools and no cash, pan and sell your first gold, improve your tools and hire a helper. Choose a man or woman prospector, bring Pepper and keep exploring after the first-crew milestone.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417070/5e7aaaf670276a8ded255d6519f4f7d579e86523/header.jpg?t=1792771369",
-    "coop": false
-  },
-  {
     "appId": 5424900,
     "name": "What We Leave Behind Demo",
     "kind": "demo",
@@ -134858,6 +134822,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Unique PvP flying arena fighter set around macro electronics",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1819240/header.jpg?t=1793016388",
+    "coop": true
+  },
+  {
+    "appId": 4982750,
+    "name": "CasiYES! Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "CasiYES! is a short incremental casino themed game where you rig the games in your favour and watch the numbers roll. The house always wins, because you’re the house.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982750/fa92229c32b081a69342eefcbedc4b37414754a1/header.jpg?t=1786644000",
+    "coop": false
+  },
+  {
+    "appId": 4859350,
+    "name": "The Money Man Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859350/13847d5e26effc99ff088845c87885bdb83ae963/header.jpg?t=1786459895",
+    "coop": false
+  },
+  {
+    "appId": 4849170,
+    "name": "Diaspora Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849170/f722a3e4c25e9cb665100e79513f2aa1cae81117/header.jpg?t=1790366827",
+    "coop": false
+  },
+  {
+    "appId": 5040410,
+    "name": "TEXAS DOMINOES Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Play classic All Fives dominoes with a Texas twist. Score in multiples of five, control the Spinner, draw from the Boneyard, or block the game.  Play against friends or solo. Relive your best rounds with game replays, stats, and badges.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040410/1bf9588e14cf8f373c732a6cabc4558d48159ffd/header.jpg?t=1791142083",
     "coop": true
   }
 ];
