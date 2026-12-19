@@ -409,12 +409,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 2429640,
-    "name": "THRONE AND LIBERTY",
+    "name": "Throne and Liberty",
     "kind": "free",
-    "genre": "MMORPG · Фэнтези",
-    "description": "Исследуйте масштабный мир и участвуйте в массовых сражениях.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429640/497cc638fa3186f1aeefddaff89eaaf6f0c2e7dd/header.jpg?t=1794461500"
+    "genre": "Action",
+    "description": "Throne and Liberty captures the essence of classic MMORPGs while introducing new gameplay elements, depth and excitement at every turn. Gather your guild, prepare for battle, and set forth for throne... and liberty!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429640/497cc638fa3186f1aeefddaff89eaaf6f0c2e7dd/header.jpg?t=1794461500",
+    "coop": true
   },
   {
     "appId": 99900,
@@ -11760,15 +11760,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423310/8c4ceaa10e8393515a788091af4f4de0c12e46b4/header.jpg?t=1793905353"
   },
   {
-    "appId": 5435300,
-    "name": "Code Fragment Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Explore a corrupted digital world in Code Fragment, a 2D puzzle-platformer. Run, jump, and evade hazards, uncover hidden paths, and use visual logic blocks to change rooms, reveal secrets, and find new ways forward.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435300/91c9dca7aa223281a60c40af20f2d8bb2cc8b374/header.jpg?t=1796693429"
-  },
-  {
     "appId": 5526050,
     "name": "Smithonion Natural History Museum Demo",
     "kind": "demo",
@@ -20352,7 +20343,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the first mission of Iron Curtain Call free. Punch robots for health, open them for ammo, set them on fire for armor. Get through Rubbleton in about 15 to 20 minutes and face Major Disaster.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451220/08cfbd2c21b5724fd2573c2a6e93f453baeaf3db/header.jpg?t=1794349281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5451220/08cfbd2c21b5724fd2573c2a6e93f453baeaf3db/header.jpg?t=1797602186"
   },
   {
     "appId": 5392700,
@@ -20379,7 +20370,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Grandpa’s potion went horribly wrong, animals act like humans, and humans became animals. He’s gone, so find a potion, put it in the tea stall to calm the chaos for a while, and take Bonky along.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158180/d6cf79f9b75ee4428e74da5f92f678952fc5b7b5/header.jpg?t=1795957007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158180/6613237d43ce2eadb4bb0e15eb81b1c08c767cec/header.jpg?t=1797671450"
   },
   {
     "appId": 5448850,
@@ -20506,15 +20497,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262710/0a950cf4bb1254ae64772b3a460eebfff27d34b6/header.jpg?t=1792782584"
-  },
-  {
-    "appId": 5435220,
-    "name": "In Orbita Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Play the prologue of In orbita for free: an ordinary Sunday lunch at your parents' house, a family that never stops joking, and an old cartoon tape that's about to swallow you whole. A comedy point &amp; click about the things we never manage to say.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435220/c74b24fb00c6b1bb5364029d24b88720b81f3569/header.jpg?t=1793564865"
   },
   {
     "appId": 5007810,
@@ -20748,7 +20730,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A co-op, physics-driven burglary game about an alien crew stranded in the suburbs after a crash. Steal the parts you need to rebuild your ship. Work together, stay quiet, and watch out for the homeowners who aren’t exactly human.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231950/8f157791a61e3a9670ed8887a18400a86f74e10d/header_alt_assets_0.jpg?t=1793066441"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231950/ea0f55cfc8743b0abbac040f46250bee2a28d7e8/header.jpg?t=1793066441"
   },
   {
     "appId": 5441530,
@@ -85718,8 +85700,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Move both frogs in sync to reach the end of the level before the predator catches them. Can you use your brain's left and right hemispheres simultaneously to move the frogs in sync? Only 5% are able to do it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429340/header.jpg?t=1702234849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429340/header.jpg?t=1702234849",
+    "coop": false
   },
   {
     "appId": 2534630,
@@ -89237,8 +89219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CATASS is an indie game that is 100% free without ads. In CATASS, you'll be a cat and show your great superiority to your human through fun and short adventures, puzzles, achievements, and lots of humor. Play now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430220/header.jpg?t=1688504555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430220/header.jpg?t=1688504555",
+    "coop": false
   },
   {
     "appId": 2393470,
@@ -89390,8 +89372,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join War Gun - an epic war game! This is the place where your skill and tactical skills will determine the outcome of the battle. Fight with players from all over the world, diversify your arsenal with weapons and prove your superiority on the battlefield. Are you ready for War Gun?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430380/header.jpg?t=1737946074"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430380/header.jpg?t=1737946074",
+    "coop": true
   },
   {
     "appId": 2413160,
@@ -89732,8 +89714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "JOHNNY ROCKETFINGERS 1 &amp; 2 - GAME COLLECTION! The internet smash hit Point &amp; Click Adventure game, &quot;Johnny Rocketfingers,&quot; is finally available to play from your desktop computer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429760/header.jpg?t=1686355626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2429760/header.jpg?t=1686355626",
+    "coop": false
   },
   {
     "appId": 2375020,
@@ -90038,8 +90020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Military shooting games, online shooter and awesome online war games! This is a free-to-play multiplayer third-person action game in a modern warfare setting. Take part in intense 8-player battles in Deathmatch and Team Deathmatch modes. Choose from a rich arsenal of weapons, upgrade your soldier!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430360/192400f109ec71c539d09c295d9990179229ff41/header.jpg?t=1787045285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430360/192400f109ec71c539d09c295d9990179229ff41/header.jpg?t=1787045285",
+    "coop": true
   },
   {
     "appId": 2411830,
@@ -90344,8 +90326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hauma is a deduction visual novel set in Munich. Discover a conspiracy amongst the upper echelons of society alongside former detective Judith, while visiting real locations in a comic-inspired look.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430300/header.jpg?t=1728906474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430300/header.jpg?t=1728906474",
+    "coop": false
   },
   {
     "appId": 2284260,
@@ -134859,6 +134841,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A Horror Adventure Game with Multiple Endings",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281230/header.jpg?t=1679676160",
+    "coop": false
+  },
+  {
+    "appId": 5006640,
+    "name": "Lilifel Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "High roll your way through an everchanging dungeon in this rune-building, turn-based dungeon crawler. Fight enemies using your elemental runes to conjure powerful spells. Synergize your elements as you loot items that combo with just about everything. Ever Low roll? Just SLAM your way out of it! ",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006640/2063f36c6e2380b762b3241c1d1c234a795c117e/header.jpg?t=1792520807",
+    "coop": false
+  },
+  {
+    "appId": 5022450,
+    "name": "Wordventures: The Vampire Pirate Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "On the night of the full moon, a handful of children have seemingly disappeared in the sleepy seaside town of Mistyvale Oaks. Solve word search puzzles to track down leads, uncover clues, and solve the mystery of the ghost ship in this narrative puzzle adventure game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022450/2fa226ae1529507dab2347126eaa3f7ccf2049f6/header.jpg?t=1785940415",
     "coop": false
   }
 ];
