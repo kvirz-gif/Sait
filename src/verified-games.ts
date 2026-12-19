@@ -12094,15 +12094,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260980/4943a69b13cb0d2df9091a48c1eb7b0ca62f8d6f/header.jpg?t=1797312149"
   },
   {
-    "appId": 5469990,
-    "name": "My Hockey Story Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play Season 1 of My Hockey Story for free. Train a young hockey player, learn tactics with your coach, and make quick decisions during matches. Develop your skills through training drills, mini-games, and your first season of competition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469990/6a3ea2f44772d094a496db11b0fec987b3f1d124/header.jpg?t=1797160484"
-  },
-  {
     "appId": 5351790,
     "name": "Abyss Saga Demo",
     "kind": "demo",
@@ -15019,15 +15010,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448430/528c27522e235510ba0b0bb0e7b2ae0972c79f26/header.jpg?t=1793376495"
   },
   {
-    "appId": 5470090,
-    "name": "Cricket Management Tycoon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try Cricket Management Tycoon for free. Start a T20 career and play the first two matches: sign players, manage contracts, set tactics, and watch every match play out in the animated match view.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470090/be3334f30089b3cd70df201fda7512b826b7da82/header.jpg?t=1793376342"
-  },
-  {
     "appId": 5175690,
     "name": "21: Dead Man's Deck Demo",
     "kind": "demo",
@@ -15764,15 +15746,6 @@ export const verifiedGames: Game[] = [
     "description": "Thirty days. One Ludus. Your chance at glory. Recruit, train and equip gladiators. Watch auto-battles or intervene with quick-time events. Reach 300 Fame to unlock the Primus, then risk your finest fighter in a battle to the death.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467180/bd32503b7bdd2f2360f0c37fd0925ca3859d169e/header.jpg?t=1797013911"
-  },
-  {
-    "appId": 5469070,
-    "name": "Liminal Descent Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience liminal horror in Liminal Descent, a psychological horror game inspired by the Backrooms. Explore eerie environments and face the unknown in this free demo featuring 1 playable map.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469070/0649e4d6cb1c71d1349b803264db72798f19bc85/header.jpg?t=1793226054"
   },
   {
     "appId": 5455950,
@@ -17467,15 +17440,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447000/dffa36ea64f8871cab0de985b844211bde94e7ce/header.jpg?t=1793202790"
   },
   {
-    "appId": 5469510,
-    "name": "The Veil Express Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cosy management game on a hidden magical train, where you build rooms and workshops for goblins, witches, fairies, ghosts and vampires. Keep the Five Houses happy and spend the Veil wisely: the same magic that powers your train and keeps it hidden.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469510/03f6f0862be39a172fd72e8cbb4ec2972a97b5dd/header.jpg?t=1793199352"
-  },
-  {
     "appId": 5426100,
     "name": "Oortbound Demo",
     "kind": "demo",
@@ -17555,15 +17519,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight your way through brutal medieval arenas with physics-driven melee combat, effective armor systems, and violent consequences. Master swords, maces, and shields as you rise from fighter to champion.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880880/48164067117fc0663de6f361dfbb5283b7a0914e/header.jpg?t=1793189595"
-  },
-  {
-    "appId": 5469330,
-    "name": "STILLTRACE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The first two days of the quarantine and eight waves of co-op. Repair the radio, scavenge supplies and hold the beacon under attack: alone, with a friend or with a bot partner. Your progress carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469330/1102ffbcd961d47d01d4f0b389fc1b8a8207653a/header.jpg?t=1793188518"
   },
   {
     "appId": 5232430,
@@ -32593,7 +32548,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556000/a6421c43be5e68b7e7f7c48779e8bc2a5df4d03f/header.jpg?t=1794541859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556000/a6421c43be5e68b7e7f7c48779e8bc2a5df4d03f/header.jpg?t=1797622165"
   },
   {
     "appId": 5559110,
@@ -32628,7 +32583,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Try the free demo of Hardpack Rally, an arcade rally game with twelve stages, two cars, and the Endless Road. Learn Vern’s old two-door and the all-wheel-drive Montara, chase stage times and your own ghost, or head into the Woods and just drive.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499620/bcc85140481dfa52645e5fa76a847a22bb41010e/header.jpg?t=1797149528",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499620/5c098c1b278d25702f666ece3e67e226d0a48103/header.jpg?t=1797582542",
     "coop": false
   },
   {
@@ -32637,7 +32592,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Kingdoms Assemble is a fantasy async PvP auto-battler. Start from a small plot: buy tiles, plan your layout, expand territory, and conquer kingdoms on the world map. Your pre-arranged lineup automatically produces and strengthens your army. Forge a unique war kingdom and conquer the continent!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907360/6a3f6e65e460c8907aaafbcd30f05d4a41132f2c/header.jpg?t=1795779807",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907360/6a3f6e65e460c8907aaafbcd30f05d4a41132f2c/header.jpg?t=1797605668",
     "coop": false
   },
   {
@@ -32710,7 +32665,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "After saving an exiled prince of the fallen State of Wei, you are granted an abandoned homestead. Farm the land, raise livestock, fish and hunt, forge bonds with the townsfolk, build a militia, and defend your home against invading forces.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620510/47b925191db31dfa39d20e65edce585945ebb17f/header.jpg?t=1794989003"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620510/47b925191db31dfa39d20e65edce585945ebb17f/header.jpg?t=1797479832"
   },
   {
     "appId": 5262230,
@@ -32863,7 +32818,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choose your unique spirit and descend into an endless procedural dungeon solo or with friends. Loot items, explore, and battle through hordes of enemies before they evolve and destroy you. Try the demo!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/95c2ebaf989489624854205a1586d13a9924d62f/header.jpg?t=1797203625"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5388930/1ee5263ae6ba7480ecb461a38639ef635615d85c/header.jpg?t=1797522276"
   },
   {
     "appId": 5358600,
@@ -61635,8 +61590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Metastrike is an FPS where every second matters. In a world on the brink, you and your squad are the last defense against chaos. Battle through crumbling cities and secret military bases, with each location a high-stakes arena where teamwork is key to survival.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476720/header.jpg?t=1730878210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476720/header.jpg?t=1730878210",
+    "coop": true
   },
   {
     "appId": 3183960,
@@ -81732,8 +81687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "最大４人でみんなでバトルパーティー！！！ 異世界乱闘、ちぢめて「いせらん」！！！ ありとあらゆる異世界から集いし者たちは、今日もバトる！！！ 様々な世界の者たちが迷い込んでくる謎の世界、「マザワルド」！ここでは、色んな競技で熱く激しいバトルが繰り広げられるのは日常茶飯事だ！ 勝利を目指せ！！！Let’s！いせらん！！！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476160/header.jpg?t=1710026812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476160/header.jpg?t=1710026812",
+    "coop": true
   },
   {
     "appId": 2122980,
@@ -82632,8 +82587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the world of Draw, a 2D sidescroller and visual novel! Armed with nothing but a pencil, play as “Stickman” as you explore a brand-new world. Solve puzzles by drawing into the game, meet new friends while dodging scribble monsters, and make memories that’ll never be erased!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473980/header.jpg?t=1741941338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473980/header.jpg?t=1741941338",
+    "coop": false
   },
   {
     "appId": 2068550,
@@ -84504,8 +84459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Duskborn is a 3rd-person roguelite game. Descend into the Abyss as fast as possible, level up by defeating various enemies, collect and combine items to upgrade your player. Maneuver through the Abyss with your jetpack and grappling hook. The race against time is on.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2474900/header.jpg?t=1731096513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2474900/header.jpg?t=1731096513",
+    "coop": false
   },
   {
     "appId": 2566270,
@@ -85368,8 +85323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take part in the eternal battle between Vampires and Humans. Choose your camp and fight in this new online multiplayer action game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476580/header.jpg?t=1706994210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2476580/header.jpg?t=1706994210",
+    "coop": true
   },
   {
     "appId": 2406870,
@@ -86313,8 +86268,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Be the unseen hand, guiding surreal life across a grid of possibility. Plant the seeds of biomes, creatures, and whimsical machines. Watch your strategic decisions etch vibrant stories. How long can your world survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472000/header.jpg?t=1689704650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472000/header.jpg?t=1689704650",
+    "coop": false
   },
   {
     "appId": 2436240,
@@ -88410,8 +88365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ducks like to race, even in their own cars! Earn money by delivering food to fellow ducks in the city, then use this money to upgrade your vehicle. The better the vehicle, the better chance you have to win the race at the end of the day!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472840/header.jpg?t=1721377560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472840/header.jpg?t=1721377560",
+    "coop": true
   },
   {
     "appId": 2446330,
@@ -88428,8 +88383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Infiltrate hazardous facilities, plant explosives, gather vital evidence, and save survivors while battling against nightmarish mutations. Brace yourself for an intense and action-packed mission to overcome the unexpected horrors that await.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473210/header.jpg?t=1688472835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473210/header.jpg?t=1688472835",
+    "coop": false
   },
   {
     "appId": 2393550,
@@ -88572,8 +88527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are trapped in a bay surrounded by rocks. You must find and collect all the portal shards scattered across different islands to gain the chance to escape! Are you able to rebuild the portal in time, or will you stay trapped forever?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471900/header.jpg?t=1688388832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471900/header.jpg?t=1688388832",
+    "coop": false
   },
   {
     "appId": 2358610,
@@ -121327,15 +121282,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5470130,
-    "name": "PENNANT: Baseball Owner Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play one full season of PENNANT for free. You own a baseball club: your front office runs it day to day, and every big call lands on your desk. Every rating you see is your scouts' guess. When the demo ends, your save carries into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470130/6357cd1fcfbb9b3ed07a976b4685c1068f6e5a12/header.jpg?t=1794100554",
-    "coop": false
-  },
-  {
     "appId": 1209750,
     "name": "FlowState",
     "kind": "free",
@@ -134860,6 +134806,60 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811450/17f02f79edc1fa9bcb16c5ebd9e8d20b2bda9b5f/header.jpg?t=1785073751",
+    "coop": false
+  },
+  {
+    "appId": 2221230,
+    "name": "Candyboy",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Make it through Halloween in this NES inspired, candy filled adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221230/61d88acf5cdd99bacb8a7d57da8743bee62b15ab/header.jpg?t=1797290539",
+    "coop": false
+  },
+  {
+    "appId": 2240910,
+    "name": "Silence In The Cabin",
+    "kind": "free",
+    "genre": "Action",
+    "description": "&quot;Silence In The Cabin&quot; is an Open Map Survival Horror Game, where you must survive Dark linear story sections in order to unlock more areas of the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240910/header.jpg?t=1675962049",
+    "coop": false
+  },
+  {
+    "appId": 2195350,
+    "name": "胡辣三国",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "《胡辣三国》是一款策略类实时对抗游戏。该游戏可同时容纳多名玩家进行紧张刺激的对抗，玩法别具一格，以民、枪、弓、骑、智、将、主等角色形成循环克制，还有雀神玩家熟悉的玩法融入，玩家可以策略出牌、以智取胜。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195350/header.jpg?t=1671413311",
+    "coop": false
+  },
+  {
+    "appId": 1399720,
+    "name": "Antimatter Dimensions",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Earn antimatter through dimensions! Gain Infinite antimatter to collapse the universe!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1399720/header.jpg?t=1671837279",
+    "coop": false
+  },
+  {
+    "appId": 2226870,
+    "name": "I Frog-ot",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A short horror- I mean, cute game :) Help a normal, innocent frog get back to his super awesome wizard self!! :O",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226870/header.jpg?t=1701473453",
+    "coop": false
+  },
+  {
+    "appId": 1892850,
+    "name": "A Wholesome Game About Farming",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "This game is about farming! Just good ol' planting crops in the daytime, and harvesting them in the daytime with no sinister nighttime gameplay or anything nefarious like that at all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892850/header.jpg?t=1671126073",
     "coop": false
   }
 ];
