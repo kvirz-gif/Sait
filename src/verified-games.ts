@@ -7337,8 +7337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Brew the periodic table into a card game. A free-to-play alchemical TCG where every creature is an element and every fusion is a real reaction.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415710/711d3631b302419c7845b2dca80f8fbdbee8ddfa/header.jpg?t=1794399667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415710/711d3631b302419c7845b2dca80f8fbdbee8ddfa/header.jpg?t=1794399667",
+    "coop": true
   },
   {
     "appId": 4938170,
@@ -16590,7 +16590,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Pull up a chair at the table. Twelve classic card games: Setback, Hearts, Cribbage, No-Limit Hold'em, Spades, Euchre, Golf, Gin Rummy, Blackjack, Casino, Thirty-One and Solitaire. Wrapped in a cozy cocktail-lounge hub.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/db9d0bbe0d7a76e90ac185ef4a86f33746915d03/header.jpg?t=1797105940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/db9d0bbe0d7a76e90ac185ef4a86f33746915d03/header.jpg?t=1797277836"
   },
   {
     "appId": 4696950,
@@ -16599,7 +16599,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A grieving mechanic. A sphere that fell from the sky. A mystery that was never meant to be found. The Sphere is a short, atmospheric point &amp; click adventure about loss, wonder, and the unknown.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696950/0dcb1f0fa013f9b20046926bf4573089560ee3ec/header.jpg?t=1781798498"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696950/0dcb1f0fa013f9b20046926bf4573089560ee3ec/header.jpg?t=1797439066"
   },
   {
     "appId": 3798940,
@@ -16995,7 +16995,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Rebuild civilization from a single planet in Nexus Legacy, a persistent sci-fi 4X MMO. Colonize worlds, manage resources, research technologies, command fleets, forge alliances, and fight for control of a living galaxy.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661910/9299971603385b22eac37064c9e60d585bb800ec/header.jpg?t=1780681540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661910/9299971603385b22eac37064c9e60d585bb800ec/header.jpg?t=1797548847"
   },
   {
     "appId": 4076270,
@@ -17211,7 +17211,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fast-paced shoot 'em up where skill matters. Master over 100 ships, unleash powerful special abilities, and blast through waves of Invaders. Play a new mission every day and climb the world-wide leaderboards.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678070/14c4da11622879a3a96366a15d21153dd5e9cab4/header.jpg?t=1781017918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678070/14c4da11622879a3a96366a15d21153dd5e9cab4/header.jpg?t=1797426796"
   },
   {
     "appId": 4727810,
@@ -20409,15 +20409,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445700/99eef4ebccdc45712a87e930b94cdc5211308bdf/header.jpg?t=1792732551"
   },
   {
-    "appId": 5425610,
-    "name": "Soul Gathering Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Every card is both your sword and your shield—but each use wears it down until it crumbles to nothing. Seven classes, a deck that decays, and enemies hungry for souls. Reach the heart of a collapsing world with whatever cards you have left. A roguelike deck-building card battler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425610/680867318ea5ce56cede2dad687da8a8fd49b765/header.jpg?t=1795093159"
-  },
-  {
     "appId": 5158180,
     "name": "Scary Land: The Potion Goes Wrong Demo",
     "kind": "demo",
@@ -20821,15 +20812,6 @@ export const verifiedGames: Game[] = [
     "description": "Every crop you sell, fish you catch, and monster you loot via real-time combat buys the gear for progression. Pick one of four classes and experience all of Chapter 1 in this free demo. Your save carries into the full game!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439800/64445da89419f9ca0d2f72b28df9c8f97ae4c1e3/header.jpg?t=1794310345"
-  },
-  {
-    "appId": 5425510,
-    "name": "Greaselord Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build the biggest fast food empire in the world and defend it against three rival chains before the health authorities ban you. Your goal: 80% of the world market across 169 countries, with one of 14 main dishes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425510/dd560af0e6e48a78321ab446bb19841ebc2dbd2e/header.jpg?t=1792688766"
   },
   {
     "appId": 5330060,
@@ -62957,8 +62939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle against other crabs with time tested arcade action! Form galactic partnerships and starlight rivalries in the story mode, or battle against other players locally with more than 20 unlockable crabs- some strange, many powerful.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416940/header.jpg?t=1725657907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416940/header.jpg?t=1725657907",
+    "coop": true
   },
   {
     "appId": 3159050,
@@ -83292,15 +83274,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224080/b2efcc913ab5c5f48d2eea9d88858dc431bb6bd1/header.jpg?t=1792515918"
   },
   {
-    "appId": 5425260,
-    "name": "Act Normal Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Everyone looks like an NPC. Some of them are players. Blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. Just remember one thing: Act Normal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425260/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1795713068"
-  },
-  {
     "appId": 5429860,
     "name": "Aetas Demo",
     "kind": "demo",
@@ -86906,8 +86879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Posthaste Emporium is a chaotic first-person shop management game where you must run your master's magical goods shop while he's off on vacation. You're responsible for stocking the shelves after the morning delivery arrives and sending all the customers' orders out on time before the shop closes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419180/header.jpg?t=1690039690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419180/header.jpg?t=1690039690",
+    "coop": false
   },
   {
     "appId": 2353040,
@@ -89228,8 +89201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ForeVR presents the definitive VR Cornhole game! Take part in the all-time classic American pastime of Cornhole and enjoy realistic bag-tossing action with Friends or against worthy Bot opponents. Play using official ACO rules in two exciting locations, with more to come.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417310/header.jpg?t=1687972241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417310/header.jpg?t=1687972241",
+    "coop": true
   },
   {
     "appId": 1794490,
@@ -89246,8 +89219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action based real-time combat chaos game. Win or lose is determined by occupying key points and repelling enemies to earn points. Competitive behavior between characters based on different cultural attributes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416480/header.jpg?t=1687939757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416480/header.jpg?t=1687939757",
+    "coop": true
   },
   {
     "appId": 2389010,
@@ -89453,8 +89426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Raise a settlement, gather an army and hold your ground: the world lives while you sleep.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417990/26fa4a400145cc32359f7633a2d438b78171037b/header.jpg?t=1796939043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417990/26fa4a400145cc32359f7633a2d438b78171037b/header.jpg?t=1796939043",
+    "coop": true
   },
   {
     "appId": 2154250,
@@ -89660,8 +89633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a worker of the Amber's Park Camp, so you must pass a monthly assessment in a secret training simulator. All workers know this process by heart: you need to be trained in risky conditions and prove that you can deactivate Sparky Marky in an emergency. But this time something went wrong...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2418290/header.jpg?t=1690193554"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2418290/header.jpg?t=1690193554",
+    "coop": false
   },
   {
     "appId": 2393900,
@@ -89705,8 +89678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slay the night creatures and save the church, you are the last hope! Defiled Survivors is a time survival medieval game with rogue-lite elements, where you choose your character's path and slay hundreds of enemies on your way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417400/header.jpg?t=1694023157"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417400/header.jpg?t=1694023157",
+    "coop": false
   },
   {
     "appId": 2408120,
@@ -90146,8 +90119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Sybil has a very scrambled mind. Some days she just needs you to push her along. Help Sybil navigate the horrors of her bedroom and see what adventures await. Find every ending to see what lays in her future. HYIPHYOP",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417300/header.jpg?t=1699572229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417300/header.jpg?t=1699572229",
+    "coop": false
   },
   {
     "appId": 2089340,
@@ -90209,8 +90182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An autobattler where you traverse a mysterious labyrinth. Summoning familiars to fight enemies and finding collectables along the way, as you delve deeper to find what lies at the end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419330/header.jpg?t=1685135243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419330/header.jpg?t=1685135243",
+    "coop": false
   },
   {
     "appId": 2407620,
@@ -125637,15 +125610,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5425300,
-    "name": "Warstead Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Try WARSTEAD in this early singleplayer demo: build a medieval settlement, manage production chains and care for your citizens. Play up to 45 active minutes per campaign, with saving and loading. Multiplayer is not available in the demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425300/a34c3ca9af31ca23b300630c653b83a7a7e07d41/header.jpg?t=1794753713",
-    "coop": false
-  },
-  {
     "appId": 4904670,
     "name": "Robits: Quantum Descent Demo",
     "kind": "demo",
@@ -134859,6 +134823,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Want to game, stream, or chat with players worldwide without losing your voice? VoxShift translates your speech in real time and plays it back in your own voice — not a robot's. Works with Discord, game chat, and OBS. 10 languages, noise cancellation, and soundboard included. One-time purchase.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919600/96c11ff3227fe3fa6dd0dd86eddb148765ed82cf/header.jpg?t=1792995669",
+    "coop": false
+  },
+  {
+    "appId": 2194400,
+    "name": "World Of Mystery",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Jump into the World Of Mystery and become the best Supernatural Detective! Uncover all the mysteries of every monsters and spirits to unlock the secrets of this mysterious land.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2194400/header.jpg?t=1796876922",
+    "coop": false
+  },
+  {
+    "appId": 2367470,
+    "name": "Jigsaw Puzzle World",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A selection of photographic jigsaw puzzles. Customize your puzzle experience and expand the game with DLC.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367470/header.jpg?t=1792922241",
+    "coop": false
+  },
+  {
+    "appId": 2342030,
+    "name": "Military Tanks",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Do you like tanks game? Are you ready to feel the full power of a tank games?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2342030/header.jpg?t=1763117398",
+    "coop": false
+  },
+  {
+    "appId": 2372620,
+    "name": "o7",
+    "kind": "free",
+    "genre": "Action",
+    "description": "o7 is an infinite vertical scroller where the floor is Lava, you have to go up as fast as possible and try to stay alive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2372620/header.jpg?t=1738058464",
     "coop": false
   }
 ];
