@@ -6518,7 +6518,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free Issue 00 includes an exclusive special stage of the wild run &amp; gun HIJURA SCARLET GEAR! A disk-magazine-style collection of indie studio HU-GA's work, also with the Final Re:Quest movie trailer in TRUE PIXEL, a special booklet and four Zolge Station talk specials. New issues arrive as DLC.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466110/77fa3419e0119fc9e1e1502560d23567e1cb3d54/header.jpg?t=1794284863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466110/77fa3419e0119fc9e1e1502560d23567e1cb3d54/header.jpg?t=1797530728"
   },
   {
     "appId": 5185210,
@@ -6626,7 +6626,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "From a veteran 4X developer comes a game of logistics, trade and empire. Lead one of seven European powers from 1500 to 1950: explore the New World, ship its wealth home, industrialise your Capital, and hold an empire that wants to break free. Can you exploit the New World to control the Old?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1796900316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1797210182"
   },
   {
     "appId": 5577750,
@@ -6760,7 +6760,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Become the healer of a chaotic goblin crew in this single-player VR fantasy adventure. Heal, support and command your unruly team as you venture through deadly dungeons to find your way home.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551440/e1cb0ccf6e6022fe8be2c21947383c6dd137408b/header.jpg?t=1795716354",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551440/e1cb0ccf6e6022fe8be2c21947383c6dd137408b/header.jpg?t=1797532686",
     "coop": false
   },
   {
@@ -6796,7 +6796,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Step through the varnish and into Van Gogh's The Starry Night. Explore a museum after closing time, talk to the people inside the painting, find hidden objects, and learn the stories behind the art. Free demo of Through the Varnish.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/58c148ba7ca4790dd402a4ca9ee2f9c910898724/header.jpg?t=1796938366",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/58c148ba7ca4790dd402a4ca9ee2f9c910898724/header.jpg?t=1797563340",
     "coop": false
   },
   {
@@ -6950,7 +6950,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606500/86127c6283f66e15c83229e4f64dd507d5c4714e/header.jpg?t=1795941129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606500/86127c6283f66e15c83229e4f64dd507d5c4714e/header.jpg?t=1797496070"
   },
   {
     "appId": 5493080,
@@ -7112,7 +7112,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Eight pool rule sets, free online matches. Play with 19 original anime characters with Japanese voice acting and subtitles in seven languages, in three venues—Rooftop Lounge, Moonlit Banquet and Finals Night—and climb from Rookie to Table Sovereign. Real physics: hold to power up, release to shoot.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341010/f0630f4e84bf7d1e2b690da662f1fcc8b9232a83/header.jpg?t=1794947192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341010/f0630f4e84bf7d1e2b690da662f1fcc8b9232a83/header.jpg?t=1797273115"
   },
   {
     "appId": 4776360,
@@ -7184,7 +7184,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Ninety minutes of the real game, free. Build a trading empire across a never-ending galaxy of cats: haggle with Otter ports, outrun Raccoon raiders and fly your own fighter into the wreck-choked Tangles. Your captain and every credit you earn carry over to the full game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/ab868ee8b9727d919a58dc31d6851704cd869c01/header.jpg?t=1796782054"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1797457718"
   },
   {
     "appId": 5606640,
@@ -7193,7 +7193,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/2a25c63878a40e8903f25106173433fd2cab1244/header_alt_assets_0.jpg?t=1796786073"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/f5d15a4f3b42aee39293159ccb518150b7cb0665/header.jpg?t=1796786073"
   },
   {
     "appId": 5641580,
@@ -24926,15 +24926,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350100/e1cceafb8c617d322150d0e09f949f6399fd2458/header.jpg?t=1792563839"
   },
   {
-    "appId": 5402420,
-    "name": "Bush League Baseball Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play ball at The Palace. One free exhibition, the Mudcats at the Regents, in full 3D with bobblehead ballplayers, a royal grandstand and Chuck Baseball in the booth, delighted by every error. Real rules, terrible players, three to nine innings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402420/bc590b7e9a1d0930dbb91f2252c69d69f2e0fdf9/header.jpg?t=1796769709"
-  },
-  {
     "appId": 5402410,
     "name": "SUNSTONE: A Tale of the Briar King Demo",
     "kind": "demo",
@@ -29813,15 +29804,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198410/1047bdaf1e4d013315bdfa869b007b6efea45162/header.jpg?t=1794956250"
   },
   {
-    "appId": 5403520,
-    "name": "Arcade & Motel Simulator Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run a neon-lit roadside motel with an arcade next door. Haggle with guests, upgrade rooms, play eight fully playable arcade games, cook burgers for hungry players and manage it all from your retro tablet, solo or in online co-op for up to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403520/c29ad3bca1753b075127c83e9c0ee836ff6b38e4/header.jpg?t=1792257223"
-  },
-  {
     "appId": 5413090,
     "name": "Cute Kitty WAR Demo",
     "kind": "demo",
@@ -32022,9 +32004,9 @@ export const verifiedGames: Game[] = [
     "name": "Angels vs Angels",
     "kind": "free",
     "genre": "Action",
-    "description": "Fast-paced arena shooter where angels battle angels with divine weapons in surreal cathedrals. Quick matches with bots — jump in and fight, solo or online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376000/1c20272af0a521a99d17e36a8260369379f38cab/header.jpg?t=1796726275"
+    "description": "Play solo against bots or online against other players. Angels fight angels in a giant cathedral, in first and third person. Rifles, shotguns, snipers, rockets. Carry diamonds to the gate and change the church. Free to play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376000/1c20272af0a521a99d17e36a8260369379f38cab/header.jpg?t=1797431728",
+    "coop": true
   },
   {
     "appId": 3961650,
@@ -70939,8 +70921,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "What are friends for if not to defend each other from mutant plants that want to hurt you? Build your enemies, destroy your defenses and restore chaos in the garden! ... Wait, it was the other way around.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378390/header.jpg?t=1763422622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378390/header.jpg?t=1763422622",
+    "coop": true
   },
   {
     "appId": 2983630,
@@ -77239,8 +77221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Automata Pinball Wizard game! YOU design the machine and the Automata Pinball Wizard plays it to get a High Score. Earn medals to advance levels and build ever more extensive machines!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378150/header.jpg?t=1709237278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378150/header.jpg?t=1709237278",
+    "coop": false
   },
   {
     "appId": 2336840,
@@ -83089,8 +83071,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cleanse the plague stirring in the fantastical world of Qubis. Fight against unique monsters with over 300,000 unique items and acquire powerful pets to fight alongside you. Do you have what it takes to slay the Usurper Dragons?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377890/header.jpg?t=1697860066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377890/header.jpg?t=1697860066",
+    "coop": false
   },
   {
     "appId": 2175150,
@@ -86446,8 +86428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Vous êtes Xen, un diplomate d’une région paisible du Nord qui se retrouve plongé dans la capitale du monde d’Infasia. Entre guerres de clans, invasion de Sans-âmes, lutte entre des puissances incommensurables, vous devrez vous forger un nom dans ce royaume pour accomplir vos objectifs…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377610/dc195ffb552eaebeef957aecbe514df29d282262/header.jpg?t=1794175802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377610/dc195ffb552eaebeef957aecbe514df29d282262/header.jpg?t=1794175802",
+    "coop": false
   },
   {
     "appId": 2533740,
@@ -86698,8 +86680,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Retro nostalgic big voyage game, dream back to the road of great voyage! Exploration, management, trade, piracy and war are constant topics. With wisdom and luck, gradually build a powerful fleet. Set sail, take the Golden Silk Road again, and reproduce the great voyage!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377910/header.jpg?t=1691718712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2377910/header.jpg?t=1691718712",
+    "coop": true
   },
   {
     "appId": 2186000,
@@ -90172,8 +90154,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Challenge your Friends in this Free turn-based, chess-like strategy game with Healers, Rogues, Archers, and more! Create your own Hexagon Grids for near endless variation.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2375020/header.jpg?t=1686334084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2375020/header.jpg?t=1686334084",
+    "coop": true
   },
   {
     "appId": 2391140,
@@ -91054,8 +91036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Returning from exile underground, a shattered world awaits you. The civilization of Unfallens lies in ruins. The ruthless guardian waits to attack. Journey through remains. Awaken your true power. Reclaim what was lost. Experience challenging action boss battles in this compact, high-quality game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379620/header.jpg?t=1683810627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379620/header.jpg?t=1683810627",
+    "coop": false
   },
   {
     "appId": 2398350,
@@ -91585,8 +91567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take the role of a cursed witch as she tried to become human once more! Navigate the cottage of your rival to locate the ingredients needed for the potion, avoiding her guardians and falling to the floor far below!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376280/header.jpg?t=1684356722"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376280/header.jpg?t=1684356722",
+    "coop": false
   },
   {
     "appId": 2359300,
@@ -91630,8 +91612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Minor Scale is a rhythm-based tower defense game with a 2D / 3D hybrid whimsical aesthetic. You will conduct a band of cute little Critters to defend their jam session from the creepy Crawlies threatening their home with the power of music.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376030/header.jpg?t=1684203530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2376030/header.jpg?t=1684203530",
+    "coop": false
   },
   {
     "appId": 2383190,
@@ -134858,6 +134840,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017380/1d066f14c398413e8b15ce7c2546aead6f88c49e/header.jpg?t=1786858204",
+    "coop": false
+  },
+  {
+    "appId": 2426500,
+    "name": "2 Minutes 16 Seconds (2分16秒)",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is a 2D Pixel Top-Down Space Shooter Game. The game implemented Rogue-Lite elements, like the survivor series.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2426500/header.jpg?t=1685629402",
+    "coop": false
+  },
+  {
+    "appId": 2238180,
+    "name": "Idle Dice 2",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Roll Dice, Draw Cards, Get Points",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238180/header.jpg?t=1685624959",
     "coop": false
   }
 ];
