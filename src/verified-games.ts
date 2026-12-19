@@ -11401,15 +11401,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062040/ba7b6e11081ba0136ca2b237b4933783cf2cc787/header.jpg?t=1793984454"
   },
   {
-    "appId": 5473440,
-    "name": "MISTWAKE Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the opening of MISTWAKE, a survival card game on a fogbound island. Explore seven early areas, gather supplies, manage hunger, thirst and illness, and build your first camp. The demo ends after camp preparations and your first lighthouse inspection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473440/e312c9f76ab39a4d7479776bb60e7ff4ff03827e/header.jpg?t=1793982989"
-  },
-  {
     "appId": 5449160,
     "name": "Suikandy Demo",
     "kind": "demo",
@@ -12499,15 +12490,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516540/2e88ea1de4c51e08c017557b1565f8444759cb11/header.jpg?t=1793676633"
   },
   {
-    "appId": 5472090,
-    "name": "SHRED A BILLION Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them up with a bucket, level up and feed a billion dollars to the shredder. Only 3,929,120,202 bills left to collect!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472090/8ed5d8c1957042ed721a907abe98a8054e9a830b/header.jpg?t=1793674485"
-  },
-  {
     "appId": 5492090,
     "name": "Little Kitty ,big adventure: Demo",
     "kind": "demo",
@@ -12524,15 +12506,6 @@ export const verifiedGames: Game[] = [
     "description": "A civilian survival sim in a collapsing dynasty. Chop wood, break rocks, pick herbs, farm — but this is no cozy farming game. Fight tooth and nail for every grain of food. Villagers aren't there to be befriended: only barter, deceit, robbery. To survive, will you do wrong — or stay human?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250740/cffcf5f5ce3ca519302c4a00d2d0cf42de128649/header.jpg?t=1797405761"
-  },
-  {
-    "appId": 5473460,
-    "name": "烬环诸域 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Begin your journey in this free pixel-art fantasy RPG demo. Gather resources, craft equipment, trade in harbor settlements and prepare for automatic combat. Choose from five origins and conquer the Sunken Bell Cellar to finish the demo. Uses separate save files.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473460/a51691e8c8f3841942bf81528e956c3ec19fe5ee/header.jpg?t=1793670769"
   },
   {
     "appId": 5499230,
@@ -13208,15 +13181,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493040/2828445e35fb319ef0d35043ea0f12607e5de6ab/header.jpg?t=1793453367"
-  },
-  {
-    "appId": 5473270,
-    "name": "Diamond District: Jewelry Shop Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Buy gold, catch the fakes and flip the real pieces in the first days of your own jewelry shop in New York's Diamond District. Start with $1,000, stock silver and gold chains, haggle at the counter and meet a celebrity on day 4. Co-op for 1 to 4, and your shop carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473270/4b2e805944965e190eb61db4b9e54091aa94bb88/header.jpg?t=1796049262"
   },
   {
     "appId": 5493690,
@@ -15667,15 +15631,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475430/720ef8d78a5937b118597e27d8ae11d8f6a26fed/header.jpg?t=1793313702"
   },
   {
-    "appId": 5472070,
-    "name": "El Mequetrefe Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Run a local newspaper in Puerto Bonanza, 1976. Choose stories, shape headlines and face the cost of each edition. Play five editions of El Mequetrefe, balancing money, health and family as rival papers compete for your readers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472070/6abc0b19d702933a3b5ce1e1fc0c33fce0381ef2/header.jpg?t=1793478592"
-  },
-  {
     "appId": 5481570,
     "name": "Circuits: VLSI Demo",
     "kind": "demo",
@@ -17564,15 +17519,6 @@ export const verifiedGames: Game[] = [
     "description": "The demo of The Hero's Road: the first two acts in full. 140 relics, 146 encounters, 100 foes, 40 origins. The fight plays itself - what you carry, where you walk and which tactic you pick decide the outcome.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228360/9948c3aa7ce3516189202093aea0b059d44ee49f/header.jpg?t=1797524260"
-  },
-  {
-    "appId": 5472480,
-    "name": "Retro Coder 2000 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "March 1991. Your brother is gone, leaving his room and a 90s PC that still dials in. Play the opening chapter: get online, take coding jobs, answer the mail and upgrade the machine, in VR or on desktop. Your demo career carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472480/796e17c4609f20163fcf5d8a839aa0ed5a74033c/header.jpg?t=1793160336"
   },
   {
     "appId": 5469960,
@@ -33286,7 +33232,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A roguelike where combat is a slot machine you build yourself. Weapons, shields, and potions are reel symbols: every spin hits, heals, and grants armor. Pack your bag, spend souls on talents, and hunt the Source on a cursed island.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243830/7dbb2d07635c890544b0a9eb8f9f78460896ead7/header.jpg?t=1794929167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243830/7dbb2d07635c890544b0a9eb8f9f78460896ead7/header.jpg?t=1797358033"
   },
   {
     "appId": 5337720,
@@ -33763,7 +33709,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the Turing Game demo: blend in with AI-driven animals, question suspicious answers, vote on hidden identities and survive the night. A multiplayer social-deduction game where acting like an AI may be your best disguise.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257940/a8b9954de7864cd8995c3aa3cb8deebe05648d48/header.jpg?t=1796934170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257940/a8b9954de7864cd8995c3aa3cb8deebe05648d48/header.jpg?t=1797475259"
   },
   {
     "appId": 5347740,
@@ -33889,7 +33835,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build a deck. Let the cards do the work. Try the demo of this satirical roguelike card game, with automated combat, a guided tutorial, and keyboard &amp; mouse controls. Camera-based gestures are optional. Management accepts no responsibility for your strategy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326360/85a92a23ffe036c06574b9f964bfe6d6350edf0d/header.jpg?t=1792568967"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326360/85a92a23ffe036c06574b9f964bfe6d6350edf0d/header.jpg?t=1797509097"
   },
   {
     "appId": 5306900,
@@ -76332,8 +76278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A free RPG that lets you travel through a world with a picture book-like ambience. The story takes place in a peaceful world where wizards live. In battle scenes, a unique system allows you to specify the shape of attacks according to the enemy's position. Fun for everyone from beginners to gamers!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477130/header.jpg?t=1709354950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477130/header.jpg?t=1709354950",
+    "coop": false
   },
   {
     "appId": 2646740,
@@ -85593,8 +85539,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Strategy, witches, time travel... and online Coop! Download the Friend's Pass and play the full Coop campaign for free with a friend who owns the full version of TimeMelters!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477230/header.jpg?t=1775436577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477230/header.jpg?t=1775436577",
+    "coop": true
   },
   {
     "appId": 2508030,
@@ -86421,8 +86367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A rotten world, in which despair and extreme survival come together in order to end the largest plague of Zombies ever seen. Face them all, in order to save humanity from its end. Buy, improve and plan a strategy to kill each and every one of them. Do you have what it takes to get it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477100/header.jpg?t=1689418193"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477100/header.jpg?t=1689418193",
+    "coop": false
   },
   {
     "appId": 2081670,
@@ -134860,6 +134806,60 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "This game is about farming! Just good ol' planting crops in the daytime, and harvesting them in the daytime with no sinister nighttime gameplay or anything nefarious like that at all.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1892850/header.jpg?t=1671126073",
+    "coop": false
+  },
+  {
+    "appId": 4619110,
+    "name": "Iter Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Iter is a real-time souls-inspired action-adventure game. Traverse dungeons, fight your way through a variety of enemies, and customize your loadout with weapons and abilities that you will find throughout the game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619110/deef0b9d1cef77dd5c1625c5b9d7ef81755dc1ee/header.jpg?t=1791991940",
+    "coop": false
+  },
+  {
+    "appId": 4954020,
+    "name": "Dead Prints Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "PSX style psychological horror where you run an overnight print shop. Identify sinister customers, manage print supplies, make copies, and manage your insanity as your mind gets more and more unstable.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954020/048ffa25eb8f41cac95868833385c731e1fcd229/header.jpg?t=1785474761",
+    "coop": false
+  },
+  {
+    "appId": 4974050,
+    "name": "Orcs Again Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Place defensive towers along enemy routes; upgrade them during each battle; unleash active player powers; collect chests; customise elemental towers with alchemy loot; invest permanent experience in a branching skill tree. Survive the campaign, then perfect your builds in Endless Mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974050/b7aa2d1d53556fbbd72bc952105be8eccd50abfb/header.jpg?t=1785326133",
+    "coop": false
+  },
+  {
+    "appId": 4912050,
+    "name": "Rabbit Circle Demo EN",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Try again, as many times as it takes, to change the ending. You might be able to save everyone you couldn’t before.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912050/64d61cfac5cc61ccab047a050d5736469f6826ae/header.jpg?t=1789547889",
+    "coop": false
+  },
+  {
+    "appId": 4822750,
+    "name": "Gun Restoration Shop Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "In This demo experience the core gameplay of Gun Restoration Shop Simulator. Inspect damaged firearms, remove rust, replace broken parts, and restore them using hands-on workshop tools.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822750/4cd363ba610b5e4a48e7a967647a46f4fb0b731e/header.jpg?t=1792637924",
+    "coop": false
+  },
+  {
+    "appId": 2654750,
+    "name": "Grimoire Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654750/326fd10f6070f689018864a60c3908ebff426abb/header.jpg?t=1784886859",
     "coop": false
   }
 ];
