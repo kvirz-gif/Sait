@@ -11665,7 +11665,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Play the whole first Temptation of Harem of Lies for free: seven Courts, 20 adult anime characters and a named Succubus waiting at the end. Unveil, deduce, banish. Every Court can be won by reasoning alone, and your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462130/47963b36fd1fb564e64cf07ba2e307cc275e0612/header.jpg?t=1796847481",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462130/47963b36fd1fb564e64cf07ba2e307cc275e0612/header.jpg?t=1797436643",
     "coop": false
   },
   {
@@ -11747,7 +11747,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503600/7c764baef9b4fdd7a8e2dfec06726a663cdc7c6f/header.jpg?t=1793913297"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503600/7c764baef9b4fdd7a8e2dfec06726a663cdc7c6f/header.jpg?t=1797318623"
   },
   {
     "appId": 5170090,
@@ -12107,7 +12107,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The opening of A Witch's Husband. Spar with your father-in-law at the croft, wake in your own blood after the raid, and fight four sword duels on a Highland pass: block and strike from three directions, parry at the last moment, break your enemy's guard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439570/ed2db6391486f88ec8130f2c998010710aea61da/header.jpg?t=1796725958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439570/ed2db6391486f88ec8130f2c998010710aea61da/header.jpg?t=1797540724"
   },
   {
     "appId": 5188410,
@@ -12143,7 +12143,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Desktop Gugu Demo lets you care for two tiny desktop workers. Derpquack mines crystals and Leafbud Gugu gathers timber from a lasting divine tree. Collect and sell resources, recruit, build, and finish six demo goals in English or Simplified Chinese.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260980/4943a69b13cb0d2df9091a48c1eb7b0ca62f8d6f/header.jpg?t=1793878370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260980/4943a69b13cb0d2df9091a48c1eb7b0ca62f8d6f/header.jpg?t=1797312149"
   },
   {
     "appId": 5469990,
@@ -12152,7 +12152,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play Season 1 of My Hockey Story for free. Train a young hockey player, learn tactics with your coach, and make quick decisions during matches. Develop your skills through training drills, mini-games, and your first season of competition.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469990/ca71ec5184ed91e34a1013a9816e51f41e915f43/header.jpg?t=1795383033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469990/6a3ea2f44772d094a496db11b0fec987b3f1d124/header.jpg?t=1797160484"
   },
   {
     "appId": 5351790,
@@ -12215,7 +12215,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Party chaos for up to 8 friends! Pilot a DiscPod, a small hover-robot that leaves a solid trail behind it. Touch any trail and you're out! Cut friends off, slip through the gaps, bounce discs off walls and raid the Overlord together. Online, 4 on one screen, or against Bots.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/deb1b0b76984e5de56741f6838473b49d7c2fdc1/header.jpg?t=1796654697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/b63deaae06edd82519a6f1e8b0d2339e4c462a0f/header.jpg?t=1797496313"
   },
   {
     "appId": 5495730,
@@ -29739,15 +29739,6 @@ export const verifiedGames: Game[] = [
     "description": "Try first-person cinema management for free. Clean up your theater, order supplies, sell tickets, and serve popcorn and drinks. Start with the introduction or skip ahead to supply orders for a shorter demo.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198410/1047bdaf1e4d013315bdfa869b007b6efea45162/header.jpg?t=1794956250"
-  },
-  {
-    "appId": 5413090,
-    "name": "Cute Kitty WAR Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413090/c03174578d4519b838781a36092aabe0b16450ab/header.jpg?t=1792256545"
   },
   {
     "appId": 5077240,
@@ -65449,8 +65440,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From the team that brought you Aleph One, the classic sci-fi FPS Marathon Infinity from Bungie on Mac revived for modern hardware by the fan community.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398520/header.jpg?t=1756489335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398520/header.jpg?t=1756489335",
+    "coop": true
   },
   {
     "appId": 3037900,
@@ -70129,8 +70120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fly as Mammon the chaotic thieving bird as he attempts to achieve the biggest heist of his life. Poop, caw, and steal your way through his adventures. Avoid the dangerous dragons as they try to keep you from stealing their treasures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396670/header.jpg?t=1718222637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396670/header.jpg?t=1718222637",
+    "coop": false
   },
   {
     "appId": 3015610,
@@ -73036,8 +73027,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From the team that brought you Aleph One, the classic sci-fi FPS Marathon from Bungie on Mac revived for modern hardware by the fan community.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398450/header.jpg?t=1756488549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398450/header.jpg?t=1756488549",
+    "coop": true
   },
   {
     "appId": 2858410,
@@ -85672,8 +85663,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sect-Machina is a fluid, atmospheric bug-themed metroidvania rendered in a vibrant 2D pixelated style, crafted with meticulous attention to detail in its combat, characters, environments, sound, and story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398550/header.jpg?t=1694764049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398550/header.jpg?t=1694764049",
+    "coop": false
   },
   {
     "appId": 799410,
@@ -90505,8 +90496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A short visual novel about queer love and art. Follow Maya, a once-celebrated painter now paralyzed, as she struggles to accept her new reality and its effects on her relationship. Argue with your Prefrontal Cortex, insult an art critic, befriend the elderly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396620/header.jpg?t=1727311822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396620/header.jpg?t=1727311822",
+    "coop": false
   },
   {
     "appId": 2249950,
@@ -90955,8 +90946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Expand among the stars! It is 72k years in the future, and a new wave of Human expansion abounds. Join the ranks of the Ecxos, prep star systems for habitation, and develop your tools and ships to enterprise ever faster and further.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398350/header.jpg?t=1694527352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398350/header.jpg?t=1694527352",
+    "coop": false
   },
   {
     "appId": 2254140,
@@ -91018,8 +91009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Why are alien insectoids invading Earth in 2023? This narrative driven 2D shooter pits you against a seemingly hopeless battle against the invading Insectoids. How will you (and Earth) manage to survive? What hidden technological, historical, and spiritual secrets will you discover as a result?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396320/header.jpg?t=1733498896"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396320/header.jpg?t=1733498896",
+    "coop": false
   },
   {
     "appId": 1084440,
@@ -91234,8 +91225,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A simple 2D platformer featuring collectibles, enemies, multiple levels, and multiple endings which are achieved based on the combination of your actions within each level, all deriving from the overarching story of your character's struggle with mental health.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397380/header.jpg?t=1683183985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397380/header.jpg?t=1683183985",
+    "coop": false
   },
   {
     "appId": 2383700,
@@ -125258,15 +125249,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5413580,
-    "name": "The Knight of Turn Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A turn-based tactical puzzle with the soul of a board game. Plan every move, master swords, shields, arrows, and magic, escape the dungeons, and free the Kingdom of Abalgrade from the invading Druuls.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413580/452352b6a1ad07a816d28b7f94ea6c224342ec29/header.jpg?t=1793291787",
-    "coop": false
-  },
-  {
     "appId": 5400410,
     "name": "Seashell Hoarder Demo",
     "kind": "demo",
@@ -134858,6 +134840,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A stranger arrives at a quiet and isolated town... PIGBLUE.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400740/header.jpg?t=1683529967",
+    "coop": false
+  },
+  {
+    "appId": 4683080,
+    "name": "Victor's Video Vault Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4683080/395229a434bc3fd438a7015e46b09d22e29d7665/header.jpg?t=1786539912",
+    "coop": false
+  },
+  {
+    "appId": 5014860,
+    "name": "Dungeon Monster Master Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An action RPG set in an infinitely expanding open-world, randomly generated world where you collect monsters and enjoy boss rush battles Collect monsters to complete your encyclopedia and build your own farm while raising them",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014860/778d66bb1bf822c7421a03188dc8d872bac96d56/header.jpg?t=1794397780",
     "coop": false
   }
 ];
