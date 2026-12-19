@@ -14996,7 +14996,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/9368e8af4009ba20085beb079a516c918dcc0d6e/header.jpg?t=1796926949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/8574dcabda6cb342b251cac272ba4a0821d8b90b/header.jpg?t=1797149452"
   },
   {
     "appId": 5629520,
@@ -17798,15 +17798,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880880/48164067117fc0663de6f361dfbb5283b7a0914e/header.jpg?t=1793189595"
   },
   {
-    "appId": 5422130,
-    "name": "Heretics Amulet Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A dark, tarot-inspired roguelike card game. Draw cards and place them in a grid to get your total as low as possible. Earn souls and spend them on powerful items to improve your deck between rounds. Includes 8 rule-bending bosses and an endless freeplay mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5422130/6336c29a875e7007f66548f54c7529349f895c6f/header.jpg?t=1793189978"
-  },
-  {
     "appId": 5469330,
     "name": "STILLTRACE Demo",
     "kind": "demo",
@@ -20561,15 +20552,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336650/c6d0101af0f85e7fdbb640417d7723f8a22fd5b2/header.jpg?t=1796310571"
   },
   {
-    "appId": 5421410,
-    "name": "Lost Luggage Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of Lost Luggage. Buy lost suitcases on three flight routes from India and South America, crack them open with a crowbar or a sledgehammer and sell what you find. About half an hour of basic Garage Planner upgrades, then play on as long as you like.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421410/19772f9a99622800d2b0b1eb868cca14e3bd865e/header.jpg?t=1793186798"
-  },
-  {
     "appId": 5440660,
     "name": "Pride City Demo",
     "kind": "demo",
@@ -22042,8 +22024,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "High Striker, the classic funfair strongman game, reimagined as a roguelike deckbuilder. Strategically place hex tiles, trigger Strikers, and build powerful synergies to achieve the highest score possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408870/9c80e8e9dcc8466756a636adb0608805d9ca6dba/header.jpg?t=1778123843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408870/9c80e8e9dcc8466756a636adb0608805d9ca6dba/header.jpg?t=1778123843",
+    "coop": false
   },
   {
     "appId": 4393990,
@@ -24708,15 +24690,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight tactical card duels across three rows and three rounds. Infect enemy cards with parasites, turn the weather into a weapon, and master the art of the well-timed pass. Every card hand-crafted, every duel a puzzle. Just you, the board, and one more match.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262270/a2ffa3c3f63080e4ebda5c90884a13f4c2652991/header.jpg?t=1792516196"
-  },
-  {
-    "appId": 5423200,
-    "name": "The Scratcher Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo of The Scratcher, a roguelike deckbuilder where your cards are scratch tickets. Play the Chosen and the Mage, push your luck for the JACKPOT, stop before you go BUST, and climb from the Shantytown to the King's Palace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423200/c3bdd19e55e12c10bdbe5ec1831f69d642b725cf/header.jpg?t=1793318324"
   },
   {
     "appId": 5137070,
@@ -70408,8 +70381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Horror hide-and-seek for up to 6 players. One of you is the killer in a haunted castle — Reaper, Vampire, Scarecrow, and more. The rest sneak, finish tasks, and escape. Die, and come back as a Ghost.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410490/header.jpg?t=1787653877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410490/header.jpg?t=1787653877",
+    "coop": true
   },
   {
     "appId": 2995480,
@@ -86365,8 +86338,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Survive and create your own civilization!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408790/header.jpg?t=1692772136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408790/header.jpg?t=1692772136",
+    "coop": true
   },
   {
     "appId": 2362540,
@@ -86788,8 +86761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control a circle with your mouse. Eat smaller circles and uncover the rules of a strange geometric world. Experiment, die, and be reborn until you understand your purpose; then come full circle with your mysterious narrator.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408890/header.jpg?t=1769718937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408890/header.jpg?t=1769718937",
+    "coop": false
   },
   {
     "appId": 2517800,
@@ -89245,8 +89218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“Sinister Games is a social deduction game with 8 players, 2 infiltrators, and a &quot;Core&quot; in an asylum. Use rewards to buy items from the vending machine for protection. Find the infiltrators, vote out the King to win. Infiltrators assassinate players, if all players are assassinated, they win.”",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410500/header.jpg?t=1688091499"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410500/header.jpg?t=1688091499",
+    "coop": true
   },
   {
     "appId": 2414530,
@@ -89821,8 +89794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter a mysterious cave and put your puzzle-solving skills to the test. Explore the depths of the cave, search for clues, and solve challenging puzzles that will keep you on the edge of your seat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410690/header.jpg?t=1719665784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410690/header.jpg?t=1719665784",
+    "coop": false
   },
   {
     "appId": 2388520,
@@ -134858,6 +134831,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "After mind transfer into a body of a young wolf-human hybrid, you set out to stop a person on the verge of destroying our planet. A person addressed as Butcher.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251670/header.jpg?t=1742470738",
+    "coop": false
+  },
+  {
+    "appId": 5049340,
+    "name": "PlayVoice Demo",
+    "kind": "demo",
+    "genre": "Audio Production",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049340/50d3933c4e3c695a1a6a7b189e49bee7dd674f97/header.jpg?t=1792191499",
+    "coop": false
+  },
+  {
+    "appId": 5003100,
+    "name": "Survival Deck Z Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003100/4266f435c14500cbcae7ff62801eebb3333bbcc8/header.jpg?t=1786382003",
+    "coop": false
+  },
+  {
+    "appId": 5008280,
+    "name": "Stellar Hustler Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008280/8b82bdf999d9f0d5afa4d207bcbc79011b62df27/header.jpg?t=1786379923",
     "coop": false
   }
 ];
