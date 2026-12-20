@@ -15379,15 +15379,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452330/037407bd2e05332e8761436fd8fd96febac52b68/header.jpg?t=1793699924"
   },
   {
-    "appId": 5478270,
-    "name": "Keep The Ammo Flowing Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Mine ore, forge ammunition, and build a railway through a moon overrun by swarms. Keep your automated turret supplied, switch between travel and siege, and upgrade your mobile rig in this top-down logistics and defense game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478270/59eecf20079f65dce621eec2d75dd2de0f752ee8/header.jpg?t=1795774955"
-  },
-  {
     "appId": 5423340,
     "name": "Jade Master Demo",
     "kind": "demo",
@@ -17296,15 +17287,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436200/e0f5b8d9c323be9d8846708e854270e8ec2108c5/header.jpg?t=1793213593"
   },
   {
-    "appId": 5478230,
-    "name": "Doomsday Survivor 末日幸存者 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "《Doomsday Survivor 末日幸存者》 is a shooting game with a post-apocalyptic theme. Players will face the threats of zombies and rebels. They need to defend against zombie attacks, go out to explore, collect supplies and avoid the attacks of zombies and rebels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478230/7a07fdbc0bf3fbdd777a7c3726a710ce0c4e339e/header.jpg?t=1793212011"
-  },
-  {
     "appId": 5299250,
     "name": "よろず屋の品定め Demo",
     "kind": "demo",
@@ -18985,15 +18967,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Build a deck of hungry monsters in this free roguelike autobattler demo. Feed, merge and sacrifice your creatures, collect strange relics and hold back the zombie swarm. Play Chapter 1 and unlock tougher runs through Ascensions 1–5.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577240/e27f0449ee89c69348490a4d6f78445a01174f32/header.jpg?t=1794911193",
-    "coop": false
-  },
-  {
-    "appId": 5479060,
-    "name": "Toñita Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479060/f1debe4b393a2ae0a9e6d4055fc99d41124044f9/header.jpg?t=1797461161",
     "coop": false
   },
   {
@@ -26184,8 +26157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shadow Stalk Studios is an indie company creating Untamed Kingdom. We want to create a space for everyone to enjoy and explore with friends. Come join us as we adventure through the wilderness!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2481980/11bc25200cf321904d00b6360a4165a0242c3cc4/header.jpg?t=1794184474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2481980/11bc25200cf321904d00b6360a4165a0242c3cc4/header.jpg?t=1794184474",
+    "coop": true
   },
   {
     "appId": 4387780,
@@ -31385,9 +31358,9 @@ export const verifiedGames: Game[] = [
     "name": "Power Fantasy",
     "kind": "free",
     "genre": "Action",
-    "description": "Choose from 18 unique heroes and combine 200+ perks with branching traits, items, companions and alchemy to create spectacularly overpowered builds. Power Fantasy is a deep bullet-heaven roguelite that respects your time, rewards experimentation, and lets you break the game on purpose.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482190/e888126c6015bdf1f498f950bc6b2f9d163471b5/header_alt_assets_1.jpg?t=1797154726"
+    "description": "Your enemies shoot projectiles. You shoot more. Power Fantasy is a free-to-play bullet heaven roguelite with 18 heroes, talent trees, branching masteries and 200+ perks to combine. Discover overpowered synergies, survive the horde, then make the horde survive you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482190/e888126c6015bdf1f498f950bc6b2f9d163471b5/header_alt_assets_1.jpg?t=1797154726",
+    "coop": false
   },
   {
     "appId": 3955930,
@@ -34798,7 +34771,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Misha is a cute anime girl who’s always by your side to brighten your day. She loves dancing, making funny faces, and trying on new outfits. Help her build a collection of stylish clothes!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3868850/94e13f7a7312fe15764725dd4f6580d65b1d63aa/header.jpg?t=1792675682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3868850/0da83e020000eb4ae3b38ecbcb6ad83577ca9144/header_alt_assets_1.jpg?t=1797279046"
   },
   {
     "appId": 3810890,
@@ -69033,8 +69006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After 13 years, one of the first Suits &amp; Sandals games is back with a fresh coat of paint! Help Mandew uncover the source of the mysterious never-ending downpour threatening his home in this 2D platforming adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480970/header.jpg?t=1790808454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480970/header.jpg?t=1790808454",
+    "coop": false
   },
   {
     "appId": 2854290,
@@ -85845,8 +85818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A retro-flash, isometric RPG set in a medieval fantasy world. Battle hordes of enemies, upgrade your abilities, and experience a deep, fantasy-filled storyline in a European Middle Age-inspired world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482360/header.jpg?t=1744023164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482360/header.jpg?t=1744023164",
+    "coop": false
   },
   {
     "appId": 2507080,
@@ -86403,8 +86376,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "在本游戏中，你将扮演一名离开山门的云游道士，四处流浪、降妖伏魔。而这一次的降魔委托，则与以往大不相同；你要面对的不是山野精怪、不是恶棍邪修，而是更深刻的存在。你会结识各种奇人异士，并将与他们的共同经历刻画为心中的印记。除去当下的委托之外，你还可以在茶馆听说书人讲述你旅途中的奇闻异事，也可以与佳人才女共赏诗文乐章，还能在乾坤盘上一展符箓之威。云游四方的途中，收获的不仅仅是一次次的战斗记忆，还有对世事无常、人心叵测的感悟······",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482420/header.jpg?t=1689337691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482420/header.jpg?t=1689337691",
+    "coop": false
   },
   {
     "appId": 2421430,
@@ -134860,6 +134833,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Dive into the fantastical world of Karawark and accompany the Pirate Crew of The Osminog on an adventure they were not prepared for.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183660/header.jpg?t=1670569922",
+    "coop": false
+  },
+  {
+    "appId": 4955860,
+    "name": "Breakorage Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Breakorage combines classic brick-breaking with roguelike survival. Master your ball control, customize skill builds, and challenge your limits to survive within 60 seconds!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955860/9feaf75aba3bfceb46461f0798c4a8f63697bad8/header.jpg?t=1784800298",
+    "coop": false
+  },
+  {
+    "appId": 4818280,
+    "name": "STEP THEATER - ステップシアター Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818280/7fc2cb0df9426fed83c84addebd06236dae41d7c/header.jpg?t=1785763649",
+    "coop": false
+  },
+  {
+    "appId": 4873440,
+    "name": "Nocturne Hollow Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Nocturne Hollow is a gothic mystery visual novel demo featuring the complete opening and Episode One. Explore the currently available areas of Hollow Veil, uncover memories and supernatural clues, and begin the introductory paths for Lucian, Evelyn, and Damien.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873440/42d893d0560064e35fb34dd7c98e76aca2343143/header.jpg?t=1784798028",
     "coop": false
   }
 ];
