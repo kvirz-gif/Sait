@@ -17161,15 +17161,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5489210,
-    "name": "魔塔-织梦 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The demo opens the first 20 floors, where you can try out the core combat and exploration mechanics. Demo content does not represent the final game — more levels and mechanics will be added later. ⚠️ **Important**: Save data from the demo cannot be imported into the full version.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489210/0ef413d72f52de90eee8665ed356fe785fb09238/header.jpg?t=1794976293",
-    "coop": false
-  },
-  {
     "appId": 5423520,
     "name": "Breadwinner Demo",
     "kind": "demo",
@@ -37480,7 +37471,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Get a taste of Roadside Burger Shack in this first-person cooking demo. Prep ingredients, grill patties, build burgers, manage your stock, and serve customers through a cozy roadside drive-thru.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394420/86b815a8aedd60b1671bd471b9683a14908b17e0/header.jpg?t=1791678691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394420/86b815a8aedd60b1671bd471b9683a14908b17e0/header.jpg?t=1797283182"
   },
   {
     "appId": 4872960,
@@ -37588,7 +37579,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo for Windows and Mac. Build your own arena, fight your friends or face waves of zombies together. BrickOps combines multiplayer combat, map building and character customization, with Zombie Survival for solo players or squads of up to four.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309970/39154c9517e4d2b20d7ce9ac3db2021b1fd1bd7f/header.jpg?t=1797158457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309970/39154c9517e4d2b20d7ce9ac3db2021b1fd1bd7f/header.jpg?t=1797600789"
   },
   {
     "appId": 5258560,
@@ -37732,7 +37723,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A real-time strategy roguelite where your army fights on its own. Deploy heroes, mechs and support down the lanes, take the control points and break the enemy base. Between missions, enemy factions reinforce, counterattack and fight over territory. Campaign solo or co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1796660279"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1797467499"
   },
   {
     "appId": 4776550,
@@ -37903,7 +37894,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meowgic Laundry Demo contains one complete nine-round run and the current core gameplay loop.What is included in this demo• Take orders with different garment types and stains, then watch them enter a constantly spinning magical washer.• Choose and throw detergents manually.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089850/df67cb21268f494c9828cc81da59e56c35ff26bf/header.jpg?t=1791515330"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089850/df67cb21268f494c9828cc81da59e56c35ff26bf/header.jpg?t=1797320729"
   },
   {
     "appId": 5282740,
@@ -37939,7 +37930,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "&quot;Keyboard Farm&quot; is a desktop idle farming game. Place it on your desktop and focus on your work. Every key is a plot of land—each keystroke helps plants grow. Harvest crops to collect coins, unlock various keycaps, and create your own keyboard world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281340/236386e5b4374f7a962bc0abbc29fbdcd84afa27/header.jpg?t=1793157875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5281340/236386e5b4374f7a962bc0abbc29fbdcd84afa27/header.jpg?t=1797306742"
   },
   {
     "appId": 5320990,
@@ -38011,7 +38002,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "GameGame is a casual multiplayer collection featuring many classic games as well as some originals.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300250/2f8120c7ef3e380faa7962bbd1dc353f0c0fb8e3/header.jpg?t=1792779109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300250/2f8120c7ef3e380faa7962bbd1dc353f0c0fb8e3/header.jpg?t=1797680015"
   },
   {
     "appId": 5376650,
@@ -76467,8 +76458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kneedle Knight is a 3rd-person puzzle platformer game. Conjure fabric with a magic needle as Sir Lukoss the Small and merge in and out of fabric. Solve puzzles, platform across magical objects, and defeat cursed candle minions to return Sir Lukoss to normal and defeat the Witch of Fabric!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491720/header.jpg?t=1715962327"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491720/header.jpg?t=1715962327",
+    "coop": false
   },
   {
     "appId": 2398980,
@@ -81300,8 +81291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join a stone creature and its loyal plant companion in an emotional journey to escape their once-pristine home, now suffocated by a concrete metropolis. Solve mind-bending puzzles by shifting perspectives as they flee together and find a new sanctuary to forever take root!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491890/header.jpg?t=1700598882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491890/header.jpg?t=1700598882",
+    "coop": false
   },
   {
     "appId": 2456300,
@@ -84837,8 +84828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Imagine, you are a mole armed with a hammer, battling creatures coming out of holes by throwing your hammer to knock them off the stage. Dig into the environment to avoid hammers and use speed to dash into opponents for a powerful knockback. Be the last one standing and BONK!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492400/header.jpg?t=1695074358"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492400/header.jpg?t=1695074358",
+    "coop": true
   },
   {
     "appId": 2428790,
@@ -85980,8 +85971,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "‘Supreme Summoner’ is a turn-based strategy chess game. Taking the imaginative Romance of the Three Kingdoms as its theme, it innovatively blends elements of gods, demons, and mystical creatures, making each faction and character's attributes even more prominent.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491360/header.jpg?t=1744877321"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2491360/header.jpg?t=1744877321",
+    "coop": true
   },
   {
     "appId": 2189040,
@@ -134860,6 +134851,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Cargo Run is a fun platformer 3d Third Person game where you have to pass through different obstacles to get to your goal.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187690/header.jpg?t=1669142376",
+    "coop": false
+  },
+  {
+    "appId": 4887690,
+    "name": "Hidden Turtle Puzzle Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887690/312765ba6180bc5df6a9a806517f63643276cd39/header.jpg?t=1784569862",
     "coop": false
   }
 ];
