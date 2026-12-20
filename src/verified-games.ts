@@ -15622,15 +15622,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476670/daf15e0052f474305e6ab67b639617c077e3ebcc/header.jpg?t=1793274104"
   },
   {
-    "appId": 5475430,
-    "name": "The Car Dealer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You just lost your job. All you have is an empty garage and a family counting on you. Buy cars, haggle hard, sell at a profit. But inspections can be wrong, sellers lie, and inflating your claims has a price.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475430/720ef8d78a5937b118597e27d8ae11d8f6a26fed/header.jpg?t=1793313702"
-  },
-  {
     "appId": 5481570,
     "name": "Circuits: VLSI Demo",
     "kind": "demo",
@@ -15656,15 +15647,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;The Fourth Day Disappeared&quot; is a pixel art detective game. As an intern detective, you're caught in a serial murder case on a train trip. Investigate, gather evidence, interrogate passengers, and connect clues to find the killer.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4041430/7f12042b5a60ee3d3de2d2470ef7d08acf662054/header.jpg?t=1793258716"
-  },
-  {
-    "appId": 5474110,
-    "name": "Ordanum Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474110/c34802fe7256e6bc8645a89c476667c3675c378a/header.jpg?t=1793257618"
   },
   {
     "appId": 5448770,
@@ -17348,24 +17330,6 @@ export const verifiedGames: Game[] = [
     "description": "You're trapped in a time loop. Every time you die, you restart fresh, with only the knowledge you've gained. Explore a fully deterministic dungeon-crawling puzzle requiring no mechanics, only strategy. Plan your routes, delve deeper each time, and see if you have what it takes to survive the loop.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466210/583aec7eca45fdb1f0c55515315f191446bd5bf3/header.jpg?t=1794852306"
-  },
-  {
-    "appId": 5476470,
-    "name": "Cursor Cult Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the Stone Age of Cursor Cult. A tiny pixel tribe lives on an island at the edge of your screen and worships your mouse cursor. Every 20 seconds its priests read your cursor's trail as an omen: farm, build, trade, pray, study, or march to war. Lead them to the dawn of the Bronze Age.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476470/bc3aaf5270e720d78ec56252e4570fd928b30245/header.jpg?t=1793206580"
-  },
-  {
-    "appId": 5475770,
-    "name": "OneBody: Together Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475770/41235f8d75f9dc19002ec6a3db355f09c00d9fdb/header.jpg?t=1793203776"
   },
   {
     "appId": 5407340,
@@ -34258,7 +34222,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Instead of playing as a boring guy who is magically compatible with everyone, what if you played as an abrasive young man who isn't compatible with anyone and usually ends up making things worse? Join Millard on this choice-driven fully voice acted Visual Novel and relive your college years!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255760/620e94a0bd091c3b8f2aaec126ed44d22208805d/header.jpg?t=1794528827"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255760/620e94a0bd091c3b8f2aaec126ed44d22208805d/header.jpg?t=1797446302"
   },
   {
     "appId": 5391380,
@@ -56847,8 +56811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience explosive match-3 gameplay with 5 sizzling modes: Classic, Rock, Ice Block, Thief, and Fusion. Overcome unique challenges across 85 fiery levels. Ready to feel the burn? Chili Blast is waiting!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478290/header.jpg?t=1751903955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478290/header.jpg?t=1751903955",
+    "coop": false
   },
   {
     "appId": 3331640,
@@ -73848,8 +73812,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Aexia is a platform for creating, sharing and playing VR role-playing games. With Aexia, players can role-play as actual actors in a movie set. Join our Discord community to find other roleplayers and game masters to play with: https://discord.gg/STsWt7BXFV",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480260/header.jpg?t=1712096297"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480260/header.jpg?t=1712096297",
+    "coop": true
   },
   {
     "appId": 2788060,
@@ -76953,8 +76917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A masterpiece of classic arcade fishing shooting game with many expanded ways to play! Picture upgrade, explosion rate upgrade, welfare upgrade, everything upgrade! Super high gun magnification, super many bosses, super high magnification, super explosive, and make you rich in one shot!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479670/header.jpg?t=1708744351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479670/header.jpg?t=1708744351",
+    "coop": true
   },
   {
     "appId": 2746000,
@@ -81120,8 +81084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Chess, but continuous! Avalog is a free game for playing analog chess with others, either locally or online. As well as a 'classic' mode, there is a 'draft' mode, where players pick pieces from 5 different factions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480820/header.jpg?t=1700240596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480820/header.jpg?t=1700240596",
+    "coop": true
   },
   {
     "appId": 2641230,
@@ -81237,8 +81201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore and fight your way through randomly generated dungeons in this action-packed local co-op multiplayer dungeon crawler!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480590/header.jpg?t=1752533524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480590/header.jpg?t=1752533524",
+    "coop": true
   },
   {
     "appId": 2623430,
@@ -81309,8 +81273,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this colorful twin-stick shooter inspired by 2000's-era Flash games, survive several waves of uniquely deadly enemies with your wits and skill. Choose wisely from a tree of upgrades after each wave to refine your strategy and bring down your foes. Live to see what lies at the end of the horde.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477930/header.jpg?t=1699934043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477930/header.jpg?t=1699934043",
+    "coop": false
   },
   {
     "appId": 2186400,
@@ -81516,8 +81480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an extraordinary journey through a mystical realm where warlocks and magic reign supreme. Introducing &quot;Warlocks Deeds,&quot; a superbly crafted medieval survival sandbox voxel game that will transport you to a world of enchantment and adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479780/header.jpg?t=1756049677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479780/header.jpg?t=1756049677",
+    "coop": true
   },
   {
     "appId": 2460970,
@@ -85125,8 +85089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "float champions is an intense skill based platformer where players race to become the king of the hill. Knock down those who oppose you by launching anvils or dishing out slaps as you fight to stay at the top.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477300/header.jpg?t=1780772016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477300/header.jpg?t=1780772016",
+    "coop": true
   },
   {
     "appId": 2429340,
@@ -86043,8 +86007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle it out as your chosen champion to prove who has the best fandom! 2-4 players can fight across multiple venues in this brawler party game. Attack other champions, avoid stage hazards, and win minigames! Decide which nerd will come out on top and which fandom is superior in Fandominion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477630/header.jpg?t=1690814769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477630/header.jpg?t=1690814769",
+    "coop": true
   },
   {
     "appId": 2186010,
@@ -88365,8 +88329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Bongus Bright-Eye &amp; The Great Axe-stravaganza is an homage to the classic Point &amp; Click Adventure games. It's a comedy induced fantasy game, where you follow our protagonist Bongus Bright-Eye on his journey to save the Dwarven Kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478270/header.jpg?t=1688386596"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478270/header.jpg?t=1688386596",
+    "coop": false
   },
   {
     "appId": 2438490,
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654750/326fd10f6070f689018864a60c3908ebff426abb/header.jpg?t=1784886859",
+    "coop": false
+  },
+  {
+    "appId": 2230590,
+    "name": "Sushi Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A clicker game revolving around Sushi! Create sushi, Sell sushi and buy upgrades in an endless cycle to continue creating infinite sushi to become the ultimate sushi chef!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2230590/header.jpg?t=1670688624",
+    "coop": false
+  },
+  {
+    "appId": 2207670,
+    "name": "Super Beast Hunt",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A crazy platformer about a hungry demon girl who wants to eat lots of meat!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207670/header.jpg?t=1670608820",
+    "coop": false
+  },
+  {
+    "appId": 2203710,
+    "name": "Hunted: Kalevala",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Get your knife, get your spear. There is a monster on the loose. Shout Perkele, and kill the beast.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203710/header.jpg?t=1733231412",
+    "coop": false
+  },
+  {
+    "appId": 2183660,
+    "name": "Osminog Adventures - The Lost Island",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Dive into the fantastical world of Karawark and accompany the Pirate Crew of The Osminog on an adventure they were not prepared for.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183660/header.jpg?t=1670569922",
     "coop": false
   }
 ];
