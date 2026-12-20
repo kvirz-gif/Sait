@@ -13165,15 +13165,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198600/dbdd6ae96b497e929fc1e970dbf68dea63551c85/header.jpg?t=1793581295"
   },
   {
-    "appId": 5493650,
-    "name": "UPG Cubed Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A fast-paced minimalist platformer where precision is everything. Master jumping, wall-jumping and dashing, collect diamonds, beat challenging levels and push your skills to the limit. And create your own levels in UPG Cubed",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493650/ca880860435748deb17918d348425393427babab/header.jpg?t=1793432024"
-  },
-  {
     "appId": 5445390,
     "name": "边境机甲：界外 Demo",
     "kind": "demo",
@@ -40234,7 +40225,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In the blink of an eye, she gets there... but has no idea why. Hibridya is an episodic fantasy, romance and slice-of-life visual novel where you will follow a narrative full of emotions, discoveries, and plot twists, customizing the main character’s story in some ways!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3592990/b0bcd30eac4421d240ad2472a398d1d850ab0814/header.jpg?t=1782305895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3592990/b0bcd30eac4421d240ad2472a398d1d850ab0814/header.jpg?t=1797691381"
   },
   {
     "appId": 3842470,
@@ -41071,15 +41062,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "100% hand-drawn by me! More Minions Demo is a fantasy roguelike autobattler. Explore an illustrated overworld, recruit and equip units, and arrange small army cards for automatic battles. Choose rewards, adapt to casualties, and experiment with tactical item cards and mid-battle repositioning.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200220/450f62009a2fd0837621ac5fd6c2aa6e02aa35cd/header.jpg?t=1794808452",
-    "coop": false
-  },
-  {
-    "appId": 5494420,
-    "name": "怪兽对战大师 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Monster Battle Master is a character adventure game focused on creature collecting. You'll start by getting a unique field mouse and gradually embark on your own new adventure, challenge all the strong enemies in the region with your senior sister, and relive past memories along the journey.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494420/60cda6c3536f229d7686033efff0a32d539b1030/header.jpg?t=1794804875",
     "coop": false
   },
   {
@@ -44067,8 +44049,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Daisho: Survival of a Samurai is an Action RPG with casual survival game mechanics and big village-building possibilities. You'll experience a new type of survival game with quests, continuous open world progression, monthly events and your dumb ways to die not harming your fun level.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502650/header.jpg?t=1749572296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502650/header.jpg?t=1749572296",
+    "coop": true
   },
   {
     "appId": 3763110,
@@ -73389,8 +73371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Royal Game of Ur, also called Twenty Squares, has a history stretching over five millennia with examples found across the Mediterranean! This is a 3D gameplay experience taking you into the ancient world! The game board set is a 3D reconstruction of an ancient example from a museum.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2504630/header.jpg?t=1712587792"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2504630/header.jpg?t=1712587792",
+    "coop": false
   },
   {
     "appId": 1010850,
@@ -80931,8 +80913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stormstriker is a hyperactive 5v5 PvP third-person shooter with colorful hero characters, action-packed gameplay, and an emphasis on teamplay! Join the battlefield by choosing a hero that’s right for your playstyle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503740/27d58d9eaa6bf67ba6c08b2aaf2a27d6f6ca5608/header.jpg?t=1795504801"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503740/27d58d9eaa6bf67ba6c08b2aaf2a27d6f6ca5608/header.jpg?t=1795504801",
+    "coop": true
   },
   {
     "appId": 2582240,
@@ -81309,8 +81291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Gutasaga - 2D Strategy RPG pre-viking era game. Immerse yourself in the 550 - 600 AD saga. Be the Viking who opened trade routes with Constantinople. Encounter over 40 nations with unique cultures on your journey. Succeed in trading 205 historically recreated goods. Or try raids and piracy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2505840/header.jpg?t=1699297701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2505840/header.jpg?t=1699297701",
+    "coop": false
   },
   {
     "appId": 2527540,
@@ -84027,8 +84009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Become the hero of your own fortress! Defend, customize, and explore in this PvP &amp; PvM strategy game. Unleash your skills, lead your troops, and dominate in the battles. Build, fight, and conquer on the open world cross-platform online game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503130/header.jpg?t=1782801746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503130/header.jpg?t=1782801746",
+    "coop": true
   },
   {
     "appId": 2523250,
@@ -84279,8 +84261,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Check out a free-to-play online action game! Test your shooting abilities in individual and team battles against your opponent. Stand out by creating your own strategy and distinctive style with unique skins and items, and especially - by taking the top place in the global ranking.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2505020/header.jpg?t=1784229567"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2505020/header.jpg?t=1784229567",
+    "coop": true
   },
   {
     "appId": 2574430,
@@ -84828,8 +84810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Bullet Hell Monday: Finale&quot; is a beginner-friendly bullet hell shooter. Upgrade your craft, clear the Chapter Mode, defeat bosses, and enhance your abilities to conquer stages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2501550/header.jpg?t=1693793997"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2501550/header.jpg?t=1693793997",
+    "coop": false
   },
   {
     "appId": 2499320,
@@ -85611,8 +85593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "This is a multiplayer online cooperative combat shooting game, the game players can experience the real shootout shooting pleasure, together to play a shootout.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2504460/header.jpg?t=1691146459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2504460/header.jpg?t=1691146459",
+    "coop": true
   },
   {
     "appId": 2456320,
@@ -123586,15 +123568,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5495490,
-    "name": "Furniture Store Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Open your furniture store. Order, unpack and place the LOFT Living Room collection, set your prices, then ring up customers. For a piece of furniture, fetch the box and hand it over at the pickup counter. Your reputation follows their reviews.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495490/7dd1712aa169f703050d368347c4590a0ce38411/header.jpg?t=1794997337",
-    "coop": false
-  },
-  {
     "appId": 5491500,
     "name": "Ember Crown Demo",
     "kind": "demo",
@@ -123647,15 +123620,6 @@ export const verifiedGames: Game[] = [
     "description": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510710/ab3c6f89565b4e7fc00cf3b4eda35bbc9d8dace3/header.jpg?t=1795740416",
     "coop": false
-  },
-  {
-    "appId": 5494370,
-    "name": "Pokart Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494370/49eabc530590f55cfd731d0dbece87de59baa2e7/header.jpg?t=1795014767",
-    "coop": true
   },
   {
     "appId": 5467070,
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823790/51d5ec784ac2bee188ffe6097cff550862a10d95/header.jpg?t=1784660144",
+    "coop": false
+  },
+  {
+    "appId": 2170960,
+    "name": "Boot Camp Endless Runner",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Free to play, Endless Runner. Dodge Obstacles and collect Ammo",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170960/header.jpg?t=1679612102",
+    "coop": false
+  },
+  {
+    "appId": 924420,
+    "name": "Here to There",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A singleplayer puzzle FPS. The player attempts to solve each area, making progress towards the end.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924420/header.jpg?t=1723037331",
+    "coop": false
+  },
+  {
+    "appId": 2142810,
+    "name": "Nameless - The Departed Cycle",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Follow the red star to the Umbral Forest and unravel the mysteries within, in this gay, romantic, dark fantasy visual novel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142810/header.jpg?t=1718413712",
+    "coop": false
+  },
+  {
+    "appId": 2182530,
+    "name": "Piranha",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Trotting through deserts, snow and forests to enter a portal by killing the Piranhas using abilities, combat and pickups",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182530/header.jpg?t=1667315564",
     "coop": false
   }
 ];
