@@ -8468,15 +8468,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386330/976f36d53a9b2a60eef9b375f31fd2cafa753cb3/header.jpg?t=1797621780"
   },
   {
-    "appId": 5558660,
-    "name": "FrostPanic: Echoes of the Floating Bastions Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Free demo. An impossible winter has fallen on the Brazilian sertão. Blast through the frozen backlands in a fast retro boomer shooter where your deck is your arsenal, settle standoffs in tactical card duels and face the first boss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558660/c5270b7a6682e0dc60517a1fcd3ece9e89bed142/header.jpg?t=1794952507"
-  },
-  {
     "appId": 5593900,
     "name": "Local Game Store Simulator Demo",
     "kind": "demo",
@@ -16629,15 +16620,6 @@ export const verifiedGames: Game[] = [
     "description": "A football party-game? A co-op career mode game? Both. Check what this game is all about in this demo!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576350/e89218f5596592a1a2ab8a8298246200fd7722a4/header.jpg?t=1795548655"
-  },
-  {
-    "appId": 5558870,
-    "name": "Breeder Protocol Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the first three drops of Breeder Protocol. Drop into a living alien hive alone or with up to three friends, rescue the stranded crew, level up mid-run and fight your way down to the Brood Mother. Includes Campaign, Swarm and co-op with five operators.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558870/073a451522c9c43e0626e7a1ddd45c7cb8b2b11c/header.jpg?t=1796145960"
   },
   {
     "appId": 5612290,
@@ -31742,15 +31724,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403440/9f9057b5b296b995ef4094ccfc649214d7e09586/header.jpg?t=1797690696"
   },
   {
-    "appId": 5558800,
-    "name": "Overinflated Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558800/4fee4d928ac6a4cc3aefee1574d5fd53d77430f0/header.jpg?t=1794637725"
-  },
-  {
     "appId": 5473810,
     "name": "Yarrr Demo",
     "kind": "demo",
@@ -31902,15 +31875,6 @@ export const verifiedGames: Game[] = [
     "description": "Solo or up to 20 players: a simple top-down game of tag! Earn items in missions and escape “it” using a narrow view and footsteps! Pick a role: Runner or Chaser (“it”)! Join friends in a room or strangers in Random Match! Offline: NPC matches and Stage Challenge! Plus a map editor and customization!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294230/b3dd9c8a635321aeeb33235b3df9de89aeb53881/header.jpg?t=1795231586"
-  },
-  {
-    "appId": 5559110,
-    "name": "Five Nines - Datacenter Simulator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559110/2cc515c66f265bd287efdeb7dc1584a3d41420f0/header.jpg?t=1794526620"
   },
   {
     "appId": 5558210,
@@ -51367,8 +51331,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Century of Anticipation is a short, surreal adventure about being stuck waiting for something misterious. Explore your apartment to find increasingly unusual ways to pass the time, from cooking to throwing your head through the window, while enjoying the amazing soundtrack by Brazilian indie bands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555760/941e00d57d9b6f2c4d6eaf238f6546687dc58555/header.jpg?t=1788527888"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555760/941e00d57d9b6f2c4d6eaf238f6546687dc58555/header.jpg?t=1788527888",
+    "coop": false
   },
   {
     "appId": 3428510,
@@ -52835,7 +52799,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "&quot;Eternal Tree&quot; is a turn-based combat role-playing game that tells the story of a journey spanning the Divine Era and the modern age. A grand epic, unknown challenges, and the continent of Titalyera await your exploration. Your adventure will shape the future of this world.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/89de89459768d4712caaf659f5851e1b8b98a411/header.jpg?t=1795511422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/2ff3f2e7e2dd33838c36cea65b1b49099fe73eb0/header.jpg?t=1797395030"
   },
   {
     "appId": 1973410,
@@ -52916,7 +52880,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Amatsuki Mahjong is a ACG style mahjong game that offers real-time multiplayer online matches. It features four styles of mahjong: Japanese, Sichuan, Taiwanese, and Hong Kong Mahjong. Enjoy a variety of play styles tailored to your preferences.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132860/0e6550287e4b37c2e126124c606e053306c57d82/header.jpg?t=1793872672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132860/0e6550287e4b37c2e126124c606e053306c57d82/header.jpg?t=1797396925"
   },
   {
     "appId": 3441540,
@@ -53168,7 +53132,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Hire a hitman, learn to go backwards, buy property to hide, and learn to attack. Acquire currency around the board to buy power ups and bribe the enemy, as well as hide and smuggle. Careful, if you bribe the enemy too often, another enemy will show up on the board. Win by killing all the enemies.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3193540/header.jpg?t=1780357961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3193540/header.jpg?t=1797710346"
   },
   {
     "appId": 3314090,
@@ -64705,8 +64669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slash your way through hoards of hellish shrooms, defending your once peaceful land! Choose upgrades that synergize with your build to survive as long as possible against the infinitely scaling waves of monsters attempting to overwhelm you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2554690/header.jpg?t=1722490457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2554690/header.jpg?t=1722490457",
+    "coop": false
   },
   {
     "appId": 3081330,
@@ -76990,8 +76954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game features a card-based mechanism where each space companion, or &quot;waifu,&quot; is a distinctive Star Maiden with unique skills and characteristics. Through recruiting, training, and assembling your card deck, you'll craft your own squadron of stellar ladies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556050/header.jpg?t=1709709427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556050/header.jpg?t=1709709427",
+    "coop": true
   },
   {
     "appId": 2758320,
@@ -81355,8 +81319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a comic relief in the otherwise tragic war in Ukraine. Based on many popular jokes, it mixes shoot 'em up and tower defense genres to create an action-filled top-down shooting experience which requires tactical thinking and smart resource management",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555580/header.jpg?t=1699293782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555580/header.jpg?t=1699293782",
+    "coop": false
   },
   {
     "appId": 2311310,
@@ -81499,8 +81463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A mythological arcade-style game where you navigate Charon through the rivers of the Underworld. Dodge obstacles, confront adversaries, and strategize with Hermes' power-ups. Delve into a pixel-art world inspired by ancient legends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555460/header.jpg?t=1735254806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555460/header.jpg?t=1735254806",
+    "coop": false
   },
   {
     "appId": 2420330,
@@ -81634,8 +81598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《一梦封神》是一款基于封神演义为背景的回合制战斗游戏，以姜子牙的视角游历封神演义中著名的经典战役！并且玩家可获得各种知名英雄，养成自己最强大的队伍。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555970/header.jpg?t=1714489205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555970/header.jpg?t=1714489205",
+    "coop": true
   },
   {
     "appId": 1154120,
@@ -81715,8 +81679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "300 brilliant levels await! Come unveil the myth of Treasure Isle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2554670/header.jpg?t=1707106221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2554670/header.jpg?t=1707106221",
+    "coop": true
   },
   {
     "appId": 2599450,
@@ -83281,8 +83245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3D action platformer where you play as a wind-up toy in a Tinkerer's workshop set in the Victorian Age. As a small wind-up toy, you must rely on your wind-up key to embark on an arduous journey. Defeat enemies and uncover a dark secret within the rooms.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556180/header.jpg?t=1696012467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556180/header.jpg?t=1696012467",
+    "coop": false
   },
   {
     "appId": 2578820,
@@ -84028,8 +83992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "The conquistador, who has faced many trials in his life, decided to retire and become a hermit. Just lying in his solitary cave away from people. But it seems that fate itself throws new challenges at you even in such a simple matter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553960/header.jpg?t=1694720186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553960/header.jpg?t=1694720186",
+    "coop": false
   },
   {
     "appId": 2507640,
@@ -84073,8 +84037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A dice throwing simulator. Click the corresponding button to roll several dice that are common in TRPGs and get the result. Drag the mouse to rotate the viewing angle freely, and the scroll wheel zooms in on the screen size.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556100/header.jpg?t=1694161918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556100/header.jpg?t=1694161918",
+    "coop": true
   },
   {
     "appId": 2490210,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The BlackJack rogelike, Don't Bust is a fast paced take at blackjack, collect your augments, drink your Neon Shots and try not to bust.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654320/bb982dcf370f3273392433e3343a4f006aa01f4e/header.jpg?t=1783052764",
+    "coop": false
+  },
+  {
+    "appId": 2066200,
+    "name": "Embodiment",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In this 2D puzzle platformer, take control of a blob with the ability to take control and embody skeletons. Use their abilities to swim, climb, and fly through the facility.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066200/header.jpg?t=1660088951",
+    "coop": false
+  },
+  {
+    "appId": 2098370,
+    "name": "Apollo's Adventure",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Step into the shoes of Apollo and try to find the Sage of Wisdom as you explore many levels and face multiple puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2098370/header.jpg?t=1660066287",
+    "coop": false
+  },
+  {
+    "appId": 1869870,
+    "name": "Cartomancy Anthology",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Dive into the world of divination with the Cartomancy Anthology, a collection of introspective and compact digital experiences presented together in a virtual tarot deck.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869870/header.jpg?t=1790950308",
+    "coop": false
+  },
+  {
+    "appId": 2061630,
+    "name": "(square)",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Launch. Recall. Avoid.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061630/header.jpg?t=1690283530",
     "coop": false
   }
 ];
