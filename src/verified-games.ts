@@ -339,10 +339,10 @@ export const verifiedGames: Game[] = [
     "appId": 2507950,
     "name": "Delta Force",
     "kind": "free",
-    "genre": "Тактический шутер",
-    "description": "Масштабные тактические операции и командные бои.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480"
+    "genre": "Action",
+    "description": "Play for free in operator-based extraction and full-scale combined arms warfare. Become elite Operators, customize an ever-expanding arsenal of weapons, and deploy into thrill-packed missions across multiple modes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+    "coop": true
   },
   {
     "appId": 9900,
@@ -12364,15 +12364,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410760/5599b5c1147df86e6f2c2867d4e4972545545554/header.jpg?t=1793717883"
   },
   {
-    "appId": 5499090,
-    "name": "Kingdoms Test Of Time Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A civilization builder from ancient times to the future, with 36 scenarios, space colonization, crusades, religious revolts, nuclear winter, climate change, dynamic world wars and extensive record keeping",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499090/bd59b0544f76da43b8385c1b8d26183546b01870/header.jpg?t=1793707461"
-  },
-  {
     "appId": 5377610,
     "name": "Chair Chase Demo",
     "kind": "demo",
@@ -14927,15 +14918,6 @@ export const verifiedGames: Game[] = [
     "description": "You are a woman exploring liminal spaces as if wandering through a dream, searching for those you lost. Uncover the mystery connecting these ever-shifting realities. No jumpscares or chases. Inspired by Dreamcore and the Backrooms.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327160/a2a2f7b16c7402c69bbeb4842a62114b9b81ef36/header.jpg?t=1793375217"
-  },
-  {
-    "appId": 5499980,
-    "name": "Leftovers: Last Fridge Standing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the first ten waves of Leftovers for free. You are a pickle with a fork, and the fridge wants you gone. Five characters, two co-op modes, solo, couch or online for up to four players. Everything you earn carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499980/e90da3ec3d9844efaed56aa17277aa793b144621/header.jpg?t=1796315711"
   },
   {
     "appId": 5340560,
@@ -32290,15 +32272,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4521910/efbb7c1f4a5828ea5833d730320a75c66fd083e0/header.jpg?t=1795060525"
   },
   {
-    "appId": 5499620,
-    "name": "Hardpack Rally Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try the free demo of Hardpack Rally, an arcade rally game with twelve stages, two cars, and the Endless Road. Learn Vern’s old two-door and the all-wheel-drive Montara, chase stage times and your own ghost, or head into the Woods and just drive.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499620/5c098c1b278d25702f666ece3e67e226d0a48103/header.jpg?t=1797582542",
-    "coop": false
-  },
-  {
     "appId": 4907360,
     "name": "Kingdoms Assemble Demo",
     "kind": "demo",
@@ -41170,7 +41143,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a wildland firefighter and battle raging wildfires around the world. Play solo or in co-op to rescue civilians, operate specialized vehicles, and outsmart fast-spreading, dynamic fires.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064860/e67a27a920d1832b2a563add4c916c39724b27f5/header.jpg?t=1796730236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064860/e67a27a920d1832b2a563add4c916c39724b27f5/header.jpg?t=1797438570"
   },
   {
     "appId": 4962420,
@@ -41530,7 +41503,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Welcome to the Ace &amp; Aro Meetup! Oh, wait a minute...you're one night early! Well, since you came all this way, why not take a look around the barcade and try a cocktail? We could have a chat about the A spectrum and even try one of the arcade games!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213300/83c96c8087c474b88468198d31c7939b46f1eea8/header.jpg?t=1792059671"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213300/83c96c8087c474b88468198d31c7939b46f1eea8/header.jpg?t=1797435434"
   },
   {
     "appId": 5238850,
@@ -41584,7 +41557,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The Ace of Spades is your chance—and your curse. Hide your role, bluff your friends, and turn unsuspecting teammates against each other. Capture a bomb, empty your hand in the chaos, and claim victory and tribute. Ready to trust no one in Catch the Black Ace?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307810/2c35f59d726c07747a67e1e7544593819f8d2a5b/header.jpg?t=1791442371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307810/856f2f3752d9baa70081d10408aa83e77a05f38a/header.jpg?t=1797681247"
   },
   {
     "appId": 5377790,
@@ -41611,7 +41584,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Littermates is a 1 to 8 player co-op game about scrappy raccoons who steal a garbage truck! In this frantic physics game you use teamwork to juggle chaotic tasks, drive an unwieldy garbage truck through neighbourhoods, steal trash and treasures, dodge drones, and race to stay ahead of the sun",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187590/430d5199c38c16b06e5ec90a401c67a4689d70db/header.jpg?t=1797284190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187590/430d5199c38c16b06e5ec90a401c67a4689d70db/header.jpg?t=1797448633"
   },
   {
     "appId": 5339780,
@@ -41728,7 +41701,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lynayly is a cooperative, roguelike deck builder set in the mystical realm of Tovycri where four players build their own decks while exploring a new land built exclusively for real-time cooperative play. Team up and set forth on your journey to defeat the Gludites and save the world of Gichiman!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761680/03d37a466e779e055fa37e7b4d325856e9fee5b7/header.jpg?t=1791466311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761680/652e820a6bf1490363fcaece13ae0106138a18f9/header.jpg?t=1797526451"
   },
   {
     "appId": 4762400,
@@ -41800,7 +41773,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370980/2ffdebab5b5c5480e87c1a5f9252fafbff3233fa/header.jpg?t=1792192626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370980/2ffdebab5b5c5480e87c1a5f9252fafbff3233fa/header.jpg?t=1797560626"
   },
   {
     "appId": 5162110,
@@ -53148,8 +53121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle your friends for space superiority in this arcade style space shooter. Select your star fighter and jump into Cosmic Clash where you try and eliminate your friends while surviving the perils of space.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511930/header.jpg?t=1737764844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511930/header.jpg?t=1737764844",
+    "coop": true
   },
   {
     "appId": 3249320,
@@ -74082,8 +74055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Action Packed Pixelated FPS! Run, Slide, and Wall-Jump your way through the battlefield! Play Team Deathmatch, Deathmatch, Duels, or Pixel Royale, where the last one standing wins! Compete in leaderboards to win exclusive items and rise to the top of the world! No Pay-To-Win. Forever.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511180/7e057a2aa5b0077c54d97237e786ae1d7db0aa1f/header.jpg?t=1795672289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511180/7e057a2aa5b0077c54d97237e786ae1d7db0aa1f/header.jpg?t=1795672289",
+    "coop": true
   },
   {
     "appId": 2712400,
@@ -80985,8 +80958,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Little Shrimp：Legend Reborn is a captivating Wuxia idle RPG that offers an open-world concept and an engaging storyline. With its free exploration of the Jianghu, leisurely gameplay, and auto-leveling fun, you'll have a blast with high levels of character involvement.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511570/header.jpg?t=1721357036"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511570/header.jpg?t=1721357036",
+    "coop": true
   },
   {
     "appId": 2601120,
@@ -81750,8 +81723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A secondary creation fighting game which you can battle with attractive characters, magical girls, and demons from &quot;I Am Magicami&quot;. There are three basic attack buttons, A, B, and C. Elements for beginners are also substantial. Let's grab the victory with flashy magic using the &quot;Possibility Gauge&quot;!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2509830/header.jpg?t=1795964692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2509830/header.jpg?t=1795964692",
+    "coop": true
   },
   {
     "appId": 2605780,
@@ -84243,8 +84216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Magical SLG Masterpiece Real Strategy &amp; Exclusive Heroes Together into Battle",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511040/header.jpg?t=1695211226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511040/header.jpg?t=1695211226",
+    "coop": true
   },
   {
     "appId": 2550330,
@@ -85260,8 +85233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Have you ever wondered what it would be like to be a bot in a game… well now is your chance! Grab Bot Crisis now and see if you can trick actual people into thinking your a bot!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508030/header.jpg?t=1701968733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508030/header.jpg?t=1701968733",
+    "coop": true
   },
   {
     "appId": 2408790,
@@ -120904,15 +120877,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5499250,
-    "name": "Follyvale Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A wordless hidden-object puzzle game set inside living medieval paintings. Find what the villagers need, carry it across the scene and set their troubles right, and each one you mend brings the picture into full colour. No timers, no way to fail, and the Fool to help or sometimes get in your way.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499250/fb3721e661adb6e9bc53a941757ac14a548c23fe/header.jpg?t=1796918186",
-    "coop": false
-  },
-  {
     "appId": 5443540,
     "name": "Taskbar Garden Demo",
     "kind": "demo",
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937350/e2398caf7564073404abb3ddc0d617f25c28c42f/header.jpg?t=1784432644",
+    "coop": false
+  },
+  {
+    "appId": 2170450,
+    "name": "Cult, Chapter One",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Find what you came for and escape, before they get what they want...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2170450/header.jpg?t=1666713530",
+    "coop": false
+  },
+  {
+    "appId": 2011750,
+    "name": "Silver Lines",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Who's the fannest of them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2011750/header.jpg?t=1679035134",
+    "coop": false
+  },
+  {
+    "appId": 2180010,
+    "name": "Wheel of Innocence",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Wheel of Innocence is a lesbian visual novel where you peer into the life of a disabled high schooler named Reina.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2180010/header.jpg?t=1666997085",
+    "coop": false
+  },
+  {
+    "appId": 1135560,
+    "name": "The Thing at the Window",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Home alone in the American midwest, there's a storm coming and something's trying to break into your house at night.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135560/header.jpg?t=1679064102",
     "coop": false
   }
 ];
