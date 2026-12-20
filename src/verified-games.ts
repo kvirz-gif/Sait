@@ -1056,15 +1056,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027730/60c8309d010de2656cac6a68bace1a62bab92735/header.jpg?t=1786050192"
   },
   {
-    "appId": 5530710,
-    "name": "Desecrated Demo",
-    "kind": "demo",
-    "genre": "Экшен · Хоррор",
-    "description": "Сразитесь с опасностями в демоверсии хоррора.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530710/bf833d159d6086b2625684d65cdefe09cc743459/header.jpg?t=1794611430"
-  },
-  {
     "appId": 5194080,
     "name": "A Pond Hunt Demo",
     "kind": "demo",
@@ -7569,7 +7560,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5529700,
-    "name": "Devolution Duel Friend Pass",
+    "name": "Devolution Duel Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
@@ -11616,15 +11607,6 @@ export const verifiedGames: Game[] = [
     "description": "The free demo of Glacis: all of Act 1. Tower defense on real terrain. You can't block the enemy's road, but you can move the earth: raise the ground to bend their path and put your guns on the heights. Hold fifteen battlefields, from the first operation to the last.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520050/572862da5de162b3e49138eb8d42b4b8689726f2/header.jpg?t=1796488947"
-  },
-  {
-    "appId": 5531240,
-    "name": "Everybody Hates You in TOKYO Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531240/8ad4424f6fab4cbcc2ee2aa023667e9715befbea/header.jpg?t=1793914321"
   },
   {
     "appId": 5503600,
@@ -45332,15 +45314,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4183850/de65666731fd2e8d9b21b0cfcb5c3e49d999ccbb/header.jpg?t=1794022629"
   },
   {
-    "appId": 5529820,
-    "name": "Realm of Iron Demo",
-    "kind": "demo",
-    "genre": "Massively Multiplayer",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529820/0b0a910d19e8ba2f811a83a2bdcbde77554f6c7b/header.jpg?t=1794012318"
-  },
-  {
     "appId": 5381860,
     "name": "Low Space Race Demo",
     "kind": "demo",
@@ -47669,7 +47642,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Wild West Update! Plus bug fixes. From the creator of “Diamond Board” gives you “Legend Of The Platforms”, a casual but intricate game you can play in one sitting. Deal with supernatural and ordinary enemies, forge a blade from a rare gem in the underworld, and dominate the board.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646640/6500040d0698862c085a41283c76840cd17f2774/header.jpg?t=1772398432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646640/6500040d0698862c085a41283c76840cd17f2774/header.jpg?t=1797709681"
   },
   {
     "appId": 3587750,
@@ -47921,7 +47894,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Impostor Online is a 4–16 player social deduction game of murder, lies, and paranoia. Every match you're dealt a secret role: investigate, heal, deceive—or kill. Someone at the table wants you dead. Find them first, or make sure they never find you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966570/d098813329129577bfd85c7b250fc9359ead73d3/header.jpg?t=1786864826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966570/bbe0774538a49047102c874b14185074a6b76b1d/header.jpg?t=1797660301"
   },
   {
     "appId": 3516270,
@@ -72283,8 +72256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an adrenaline-fueled journey in &quot;Nephilim Uprising,&quot; an early access celestial third-person shooter. Navigate procedurally generated labyrinths, face intense combat scenarios, and conquer divine challenges to prove yourself in the celestial arena!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536070/header.jpg?t=1714449567"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536070/header.jpg?t=1714449567",
+    "coop": false
   },
   {
     "appId": 2866580,
@@ -75946,8 +75919,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a ruined world, overrun by evil robots, a disabled cyborg named Blaze rests. Send a spark of energy from your world to Blaze’s to wake him up. Help Blaze take revenge against the robots in this fast paced 2D platformer where you workout to level up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537510/header.jpg?t=1708746399"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537510/header.jpg?t=1708746399",
+    "coop": false
   },
   {
     "appId": 2797900,
@@ -79474,8 +79447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Iconic Block-Breaker Returns! Embrace for free the intensity of the Battle Royale, thanks to the Eternal Battle Mode, up to 25 players online. Play now for free and try to reach the top of the leaderboard. Additional modes are available for separate purchase.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2535820/header.jpg?t=1721382355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2535820/header.jpg?t=1721382355",
+    "coop": true
   },
   {
     "appId": 2685210,
@@ -80212,8 +80185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《大话战国Online》是一款Q版仿3D即时战斗类MMORPG，取材于中国“战国七雄”历史时期，温馨可爱的东方武侠画风，超萌宠物、骑宠设计，充满温馨的门派、部落，仿3D即时战斗、队伍群P、部落战争、国战争霸……文化部推荐第三批适合未成年人网游产品之一。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534830/header.jpg?t=1708354890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534830/header.jpg?t=1708354890",
+    "coop": true
   },
   {
     "appId": 2597560,
@@ -80797,8 +80770,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mercenary Warriors is a Turn Based PVP Strategy Game set in a fantasy world. Create your own team selecting 9 of the multiple warriors available to you and rise to the top.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536570/header.jpg?t=1715121408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536570/header.jpg?t=1715121408",
+    "coop": true
   },
   {
     "appId": 2412410,
@@ -84919,8 +84892,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Delve into the spine-chilling world of &quot;Spirits Uncovered&quot; where you will accompany the fearless YouTube Ghost Hunting sensation, Scott Warren. Scott is excited that after years of building his YouTube following, he has finally hit Episode 666!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2535790/header.jpg?t=1692344861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2535790/header.jpg?t=1692344861",
+    "coop": false
   },
   {
     "appId": 2153640,
@@ -115946,15 +115919,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5530680,
-    "name": "Warehouse Drink Sorting Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Zone A for free: sort about 250 drinks by brand and flavor, load the ladder basket and climb to the top shelves. A shutter reveals a drink pile from the full game, for viewing only. The full game also has a mountain of nearly 300,000 drinks.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530680/3d3df9ddcb62c34f403a781b273df470d9f835bb/header.jpg?t=1794555178",
-    "coop": false
-  },
-  {
     "appId": 1465860,
     "name": "*NEW* SCUFFED EPIC BHOP SIMULATOR 2023 (POG CHAMP)",
     "kind": "free",
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Save the lovely Minamo from flooding!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121430/header.jpg?t=1709352505",
+    "coop": false
+  },
+  {
+    "appId": 4915310,
+    "name": "NoOneKnowsME. Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are not human—and no one can ever find out. NoOneKnowsME. is a psychological horror adventure set aboard a spaceship. Complete daily tasks, survive tense conversations, and hide your true identity for seven days as you make your way back to Earth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915310/e99a291ebceaf56fb1a27e138548b6144103789b/header.jpg?t=1792393184",
+    "coop": false
+  },
+  {
+    "appId": 4893830,
+    "name": "Cleaning Angel Wired Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893830/7ab9c6d35766cdc9bba6424887af68f5f4c56763/header.jpg?t=1783610186",
+    "coop": false
+  },
+  {
+    "appId": 4912550,
+    "name": "星轨 Star Curve Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "About This GameStar Curve is a single-player logic puzzle game.You awaken in a dilapidated, long-abandoned observatory. Its walls are covered in unfamiliar puzzles, its facilities lie in disrepair, and the story buried within begins to emerge as you explore.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912550/d74fcffb6d5d6b4024b8dc4d66a9db9d2d6fe115/header.jpg?t=1783607686",
+    "coop": false
+  },
+  {
+    "appId": 4930230,
+    "name": "Soul Stone Defense Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A dark fantasy tower defense and survival game where you build defenses by day and possess your warriors by night to fight off endless waves of monsters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930230/34f1b6bb095365fe797903a5883434a0e471763a/header.jpg?t=1783607019",
     "coop": false
   }
 ];
