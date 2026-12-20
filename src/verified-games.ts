@@ -5993,15 +5993,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5570190,
-    "name": "ONE BRAINCELL Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Two bodies. One brain. Zero common sense. ONE BRAINCELL is a 2-player online co-op puzzle platformer where only one of you can think at a time. Pass the brain, steal it at the worst moment, yell secret codes across the room and fail gloriously together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570190/eb80fe96415c5e66442ee4c0f40a09b506cdd23a/header.jpg?t=1795635514"
-  },
-  {
     "appId": 5350160,
     "name": "Defeat the Boss Demo",
     "kind": "demo",
@@ -8241,15 +8232,6 @@ export const verifiedGames: Game[] = [
     "description": "Play the first three battles of the Chu–Han War, three tournament rounds, four lessons and 20 stratagems free, with Sun Tzu as your teacher. Your progress carries over to the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1797353251",
     "coop": true
-  },
-  {
-    "appId": 5570680,
-    "name": "Writelings Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Writelings free with the Night Owl. A small illustrated writer sits in the corner of your screen and works on a book of their own, but only while you type. Longer books and more writers are in the full game, and your demo progress carries over.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570680/9e1d9e924ac03172f8ceb7a43341f81ff56b4e85/header.jpg?t=1796750664",
-    "coop": false
   },
   {
     "appId": 5625220,
@@ -17988,15 +17970,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581910/de0f8112311d581b350bf44c4462e3c0797bd632/header.jpg?t=1795461955"
-  },
-  {
-    "appId": 5570270,
-    "name": "Micro Generals Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Have a taste of the game with 3 out of 6 factions unlocked and 10 of the 50 levels available for play. If you reach level 4 you will be able to try out the faction's superpower as well. There are 2 discussions in the Community Hub to leave feedback about the Demo and game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570270/dd1b7a4a259730902de649c90436477c9bbc5622/header.jpg?t=1794950138",
-    "coop": false
   },
   {
     "appId": 5506300,
@@ -54859,8 +54832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "O ENFYNYTY SANDBOX, é uma plataforma PC e MOBILE que permite voce criar servidores com varios modos de jogo, incluindo um editor de mapa para voce montar varios cenários. Roleplay, Sobrevivência, PVP livre, Defesa de território e outros.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562380/header.jpg?t=1735146029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562380/header.jpg?t=1735146029",
+    "coop": true
   },
   {
     "appId": 3395920,
@@ -69097,8 +69070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In summary, Sky Conquest is a fun and enjoyable platform game to play with friends! 🌟 With cute graphics and entertaining gameplay, it's the perfect combo. Download it for free now on Steam and get ready to jump and have fun! 🚀🎮",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562810/0103003afbe8358ec75fac73152ae42ba011f397/header.jpg?t=1789758189"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562810/0103003afbe8358ec75fac73152ae42ba011f397/header.jpg?t=1789758189",
+    "coop": true
   },
   {
     "appId": 2707400,
@@ -73102,8 +73075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Scalet Thread is a deck building game. Our core game is based on PVP ranked game .More postion strategy, More resource management ,Fight at winning blocks and get more resource at &quot;Jungle&quot;.PVE Mode provided is a roguelike deck building game. you could pick up random cards during the PVE sessions .",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561720/header.jpg?t=1737723362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561720/header.jpg?t=1737723362",
+    "coop": true
   },
   {
     "appId": 2772720,
@@ -80806,8 +80779,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Argo is a unique roguelite action strategy game in a minimalist style. Use combos to use abilities, dodge enemy attacks and defeat the Void, Hell and Pestilence bosses. You don't have to do it alone either, because you can play the entire game in online co-op mode!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562000/header.jpg?t=1759333573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2562000/header.jpg?t=1759333573",
+    "coop": false
   },
   {
     "appId": 2618890,
@@ -134861,6 +134834,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this brutal platformer you play as an Empanada trying to escape a dangerous facility filled with traps and fun gimmicks. Do you have the skill and precision to escape?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2065100/header.jpg?t=1659135574",
+    "coop": false
+  },
+  {
+    "appId": 4885950,
+    "name": "Village Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4885950/e2a20f14bb9bc3d2c22900cf4c08905f3e6c0e62/header.jpg?t=1782801199",
+    "coop": false
+  },
+  {
+    "appId": 4387980,
+    "name": "Slime Simulator Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You need to obtain food to survive, and you can transform into the animals you hunt.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387980/26c9977c65e1ce3141989223e3cc7f1c9925bc2b/header.jpg?t=1782800418",
+    "coop": false
+  },
+  {
+    "appId": 4887590,
+    "name": "The Hope Incident Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887590/8a0f792035d473669ed6d8c497c051a3345798d7/header.jpg?t=1782809977",
     "coop": false
   }
 ];
