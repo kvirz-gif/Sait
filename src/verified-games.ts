@@ -2140,8 +2140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Take your rivalries to the next level in MLB 9 Innings Rivals 26!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1797386543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569510/39a2ef89d86ab0bcdc3e741ed88abe9229f1fe53/header.jpg?t=1797386543",
+    "coop": true
   },
   {
     "appId": 1180320,
@@ -6558,15 +6558,6 @@ export const verifiedGames: Game[] = [
     "description": "From a veteran 4X developer comes a game of logistics, trade and empire. Lead one of seven European powers from 1500 to 1950: explore the New World, ship its wealth home, industrialise your Capital, and hold an empire that wants to break free. Can you exploit the New World to control the Old?",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1797210182"
-  },
-  {
-    "appId": 5577750,
-    "name": "Saju Friend Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of Saju Friend, a small pixel luck cat that lives on your desktop. Crack a fortune cookie, pull the slot lever and read your daily fortune. Some features are limited; the full version opens them. For entertainment only.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577750/3acdc85d7a5af7af4177d5ec2b7bd4fb88368a26/header.jpg?t=1796124082"
   },
   {
     "appId": 5665440,
@@ -17945,15 +17936,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579250/fc202577518fee3e42bb532fd10add57286294cf/header.jpg?t=1795184869"
   },
   {
-    "appId": 5579460,
-    "name": "We Need a Bigger Ship Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579460/7701ee6e4da63fe7f39780f9935066714122d59f/header.jpg?t=1795184057"
-  },
-  {
     "appId": 5604920,
     "name": "Jetstream Blitz Demo",
     "kind": "demo",
@@ -18195,15 +18177,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518270/f63bfee9bfad058b84f6d83c0430ddf4aa02f85a/header.jpg?t=1795043676"
-  },
-  {
-    "appId": 5578880,
-    "name": "BokoBoko Strike Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578880/44cadfb9d4c204f6344351c66111940cfcfe8be4/header.jpg?t=1796987762"
   },
   {
     "appId": 5581490,
@@ -56488,7 +56461,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Auto battler RPG in ASCII art. Draft a party from 11 hero classes with 8 skill trees, and gear up for a dungeon crawl or a daily async PvP tournament. Want full control? Try live Arena duels. DT is f2p with none of the BS, and never p2w. Solo dev passion project for 10+ years; your feedback matters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1797373423",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1797412721",
     "coop": true
   },
   {
@@ -61357,8 +61330,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Dark Moon Deities is a deeply strategic auto battler that can be played online vs. other players or offline against bots. Go beyond the grid with forceful spells. Subjugate the Old Gods in order to make their power your own. Bring forth nascent dark moon deities by stealing fragments of their power.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568960/header.jpg?t=1725657381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568960/header.jpg?t=1725657381",
+    "coop": true
   },
   {
     "appId": 2416940,
@@ -83407,8 +83380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tasked with finding humanity a new home, a lonely astronaut braves a desolate planet while making a fluffy friend along the way. homebound is a short 2D puzzle platformer that explores the feeling of home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568870/header.jpg?t=1695372893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568870/header.jpg?t=1695372893",
+    "coop": false
   },
   {
     "appId": 2573010,
@@ -83479,8 +83452,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Empire falls eventually. Build your own empire and conquer the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566270/header.jpg?t=1698918416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566270/header.jpg?t=1698918416",
+    "coop": true
   },
   {
     "appId": 2548530,
@@ -83542,8 +83515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This timely avant-garde transdisciplinary work pioneers the concept of &quot;life intelligence&quot; with a metaphysical space odyssey. Surging atop the AI explosion of 2022, it elevates discourse and provokes thoughts on human-machine relations, even arrays alternative futures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568060/header.jpg?t=1695081033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2568060/header.jpg?t=1695081033",
+    "coop": false
   },
   {
     "appId": 2379720,
@@ -134861,6 +134834,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Small minigame experiments of differing genres rendered in low poly graphics in Virtual Reality. intended to convey a &quot;retro VR&quot; feel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801460/header.jpg?t=1673114253",
+    "coop": false
+  },
+  {
+    "appId": 4886530,
+    "name": "SHARDS Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "An asymmetric co-op horror puzzle for 2–4 (best as a duo). One works the board, the rest hold the rules — you never see each other's screen, only your voices connect. The symbols you must describe have no names. Convey them before the caged core collapses. Miscommunication is fatal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886530/4698b998049688fd9b9cc69423ba0bf687d6e605/header.jpg?t=1783320075",
+    "coop": true
+  },
+  {
+    "appId": 4889570,
+    "name": "Catopia Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A desktop pet sim where a pixel cat lives on your wallpaper while you work. Choose one of five cats — Cheese, Cloud, Pumpkin, Cotton, or Oreo. Feed, play, wash, and pet to build affection. Neglect its health and it falls ill; neglect its heart and it walks away for good.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4889570/fbb2ec9e9c9f10f0da9647c8e5df6e93ed3d3ccc/header.jpg?t=1796083543",
+    "coop": false
+  },
+  {
+    "appId": 4819720,
+    "name": "Case Analyst Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819720/fc073b9e1b9f676b1c844274116612690bc77075/header.jpg?t=1782587862",
     "coop": false
   }
 ];
