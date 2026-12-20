@@ -6596,15 +6596,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5524890,
-    "name": "Tech Legends Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Open a tiny PC shop and make it the talk of Northgate. Stock shelves from Amazoom deliveries, set your prices, ring up customers at a real register, and build your first gaming PC's by hand. Play your opening three days, then carry your shop into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524890/1e168dbba3cc24dd7b66b68d52aec55cc24eec6c/header.jpg?t=1795491358"
-  },
-  {
     "appId": 5617130,
     "name": "Click the Stone: Active Incremental and Idler Demo",
     "kind": "demo",
@@ -11663,15 +11654,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423310/8c4ceaa10e8393515a788091af4f4de0c12e46b4/header.jpg?t=1793905353"
   },
   {
-    "appId": 5526050,
-    "name": "Smithonion Natural History Museum Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526050/a41f8d3b2451a42e8306f68dbbe08e05a8fd4f39/header.jpg?t=1793902597"
-  },
-  {
     "appId": 4973660,
     "name": "Cardboard Conquest Demo",
     "kind": "demo",
@@ -11904,15 +11886,6 @@ export const verifiedGames: Game[] = [
     "description": "Ayre Battles: Heritage Academy is a tactical card fighter where positioning, reactions, Chains, Counters, and magical Junctions turn every hand into a duel. Build a 30-card deck, control range, steal momentum, and outplay your opponent one exchange at a time.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421770/e2cc47bd290617c581bb95613886d47beb556ac5/header.jpg?t=1793855706"
-  },
-  {
-    "appId": 5526730,
-    "name": "Upwardly Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Climb Dusk Spire in this free Upwardly demo! Conquer the same 500-meter tower section across three escalating difficulties: NORMAL, PUNISHER, and NOT GONNA HAPPEN. Master the obstacles, race against the clock, and see if you can survive all three climbs!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526730/777d8f16eeefd65961733e1f594d1af89298086d/header.jpg?t=1793854648"
   },
   {
     "appId": 5521820,
@@ -25006,8 +24979,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An avid bird watching simulator with realistic watching mechanics. Grab your binoculars and build your attention span, Bird Watching Simulator is an unbelievably relaxing and interactive game that draws you so close to nature, it feels like you're apart of it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531420/9e62758db752d3085605994c37b86dbd02c4a9e6/header.jpg?t=1773805897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531420/9e62758db752d3085605994c37b86dbd02c4a9e6/header.jpg?t=1773805897",
+    "coop": false
   },
   {
     "appId": 4376660,
@@ -72868,8 +72841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A twin-stick action brawler. Young engineer JJ and her robot companion, KAI, evade the totalitarian control of the ruthless Santiago. Traverse, hide, and fight your way through a seemingly unending onslaught of enemy RAMs. Use JJ’s Gravity Gun and KAI’s fists to stun and destroy enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533060/header.jpg?t=1712944828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533060/header.jpg?t=1712944828",
+    "coop": false
   },
   {
     "appId": 2828890,
@@ -83632,8 +83605,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Zomwick is a unique non-violent 3D tower defense game where the objective is to outlast enemies by using tactics and upgrades instead of using lethal brute force. It's addictive, challenging, and requires resourcefulness to survive.With free content updates, it's a must-play for TD fans.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534300/header.jpg?t=1777918383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534300/header.jpg?t=1777918383",
+    "coop": false
   },
   {
     "appId": 2592070,
@@ -84631,8 +84604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hundreds of years later, humans and Heflites coexist on a hidden planet near Earth. Finding a mate is the goal, but will something like that really help her break free from the deep darkness she experienced as a child? &quot;...This feeling...is not an obsession...&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534630/8cefc5487db4e425ec5888a8aecfab272311a717/header.jpg?t=1794697797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534630/8cefc5487db4e425ec5888a8aecfab272311a717/header.jpg?t=1794697797",
+    "coop": false
   },
   {
     "appId": 2422170,
@@ -84667,8 +84640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Rule a small fantasy kingdom and conquer your rival as you build up your cities and armies on the world map and command your troops on the battlefield. Small Kingdoms is a streamlined grand strategy and real-time strategy game, the Small Kingdoms Prologue is a free introductory campaign",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533030/header.jpg?t=1732624571"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533030/header.jpg?t=1732624571",
+    "coop": false
   },
   {
     "appId": 2487070,
@@ -84793,8 +84766,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;MELLOWOLLEM&quot; is an adventure game where you explore maps and find objects to progress. The main character meets a girl on a sunny summer day, and the story unfolds guided by her words. However, detailed story elements remain undisclosed, leaving only the setting of a hot, dreamy summer landscape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533180/header.jpg?t=1761521612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533180/header.jpg?t=1761521612",
+    "coop": false
   },
   {
     "appId": 2546640,
@@ -84937,8 +84910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "“The Book Of Hiro - Prologue” is a 3D visual puzzle game where players solve challenges and puzzles using illusions and perspective to find the hidden key. The game tells the story of a brave villager named Hiro who was ordered to meet the king and encountered various challenges and puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533740/header.jpg?t=1727408720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2533740/header.jpg?t=1727408720",
+    "coop": false
   },
   {
     "appId": 2535790,
@@ -85063,8 +85036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Uncover the cryptic remnants of a destroyed world in &quot;She Fell Off,&quot; a solo-developed indie game. Embark on Eve's intense journey through a dark post-apocalyptic underworld, devoid of familiar life. Navigate a dark environment, endure unforgiving gameplay, and immerse yourself in an eerie mystery.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531540/header.jpg?t=1698146671"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531540/header.jpg?t=1698146671",
+    "coop": false
   },
   {
     "appId": 1871970,
@@ -85216,8 +85189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Find your favorite meditation... 1 Chakra Info. 2 Chakra Meditation 3 Discomfort NEW 4 Exercise 5 Fitting In NEW 6 Food &amp; Drink 7 Grounding NEW 8 Habit Change 9 Principles of the Universe 10 Psychic 3rd Eye 11 Qigong Flow 12 Qigong Game 13 Qigong Routine 14 Relax 15 Routine NEW 16 Sad &amp; Happy...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531760/header.jpg?t=1705494215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531760/header.jpg?t=1705494215",
+    "coop": false
   },
   {
     "appId": 2343350,
@@ -98511,15 +98484,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547510/7d59609cdfd656e6e0767deea3a103f81ef1d581/header.jpg?t=1794411978",
     "coop": true
-  },
-  {
-    "appId": 5527170,
-    "name": "STASIS PROTOCOL Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DEMO (floors 1-5) - Cyberpunk pixel-art auto-shooter. Your weapons fire on their own: you dodge bullet curtains, freeze the battlefield with Stasis, and pick 1 of 3 new weapons every floor. Climb 50 floors across 5 worlds and take down 10 bosses.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527170/f870232c396587b99b3d91ea24717e171429c7d3/header.jpg?t=1794410001",
-    "coop": false
   },
   {
     "appId": 5539990,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936680/c0ce42d5807e3ea5da3e148885e1b9576b1cf275/header.jpg?t=1783699597",
+    "coop": false
+  },
+  {
+    "appId": 1929450,
+    "name": "Oh Sheep!: Baaaa",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Embark on the fantastic world of Oh Sheep!, a slapstick cartoon-style action game where you'll encounter crazy enemies. Sheep will be your salvation.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929450/header.jpg?t=1663245920",
+    "coop": false
+  },
+  {
+    "appId": 1821570,
+    "name": "Six Braves 🕌",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Strategy RPG game , full of childhood memories!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1821570/header.jpg?t=1787649525",
+    "coop": false
+  },
+  {
+    "appId": 2111060,
+    "name": "The Longest Walk",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The Longest Walk is a deeply personal biographical walking-simulator game about my father's experience of living with depression.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111060/header.jpg?t=1721645733",
+    "coop": false
+  },
+  {
+    "appId": 2121430,
+    "name": "Fall Minamo",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Save the lovely Minamo from flooding!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121430/header.jpg?t=1709352505",
     "coop": false
   }
 ];
