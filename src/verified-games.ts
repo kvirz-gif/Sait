@@ -18044,15 +18044,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5562020,
-    "name": "Last Lantern Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562020/0781bc5e00e906ce0b504f6d94761be526627296/header.jpg?t=1795151189"
-  },
-  {
     "appId": 5572660,
     "name": "They Keep Coming Demo",
     "kind": "demo",
@@ -18501,15 +18492,6 @@ export const verifiedGames: Game[] = [
     "description": "Everything breaks on your 6 minute shift in this 1960s nuclear power plant. You and up to 3 colleagues keep the power flowing, the town lit, and the reactor from melting down. Push for one more shift, or clock out while you're ahead?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938230/faa8796a15e28b9808fdd8dc38db0913c0dea407/header.jpg?t=1794951183",
     "coop": true
-  },
-  {
-    "appId": 5562570,
-    "name": "Tidy Up: Street Market: Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the first corner of the market for free. Tidy Up: Street Market is a cozy first-person organizing game. In this demo you sort nearly 600 items across 3 stalls, and if you finish it, you start the full game with extra money.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562570/c7e1c48fb273242746a85321e7cba40c46f0c7cd/header.jpg?t=1794904564",
-    "coop": false
   },
   {
     "appId": 4777610,
@@ -53528,7 +53510,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Love leaves clues. Join LOVE COMPANY, a company that delivers feelings of love. Inspect objects, follow emotional traces, and solve puzzles to uncover the truth behind those feelings in this first-person romantic mystery escape-room game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301650/2f1b9a0d740e98a8f3dcd7f34142065a275d9211/header.jpg?t=1796440121"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301650/2f1b9a0d740e98a8f3dcd7f34142065a275d9211/header.jpg?t=1797402428"
   },
   {
     "appId": 5210610,
@@ -53672,7 +53654,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Password Not Valid is a party game for up to 6 players. You start with a normal password and end up with twelve vowels, text in quotes and even another player's name, because your friends are the ones picking the rules. Can you outlast them?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039850/757c19b7242705e68a9b30ff443fd12bd4c3755e/header.jpg?t=1794151088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039850/757c19b7242705e68a9b30ff443fd12bd4c3755e/header.jpg?t=1797642503"
   },
   {
     "appId": 5149530,
@@ -53807,7 +53789,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A roguelite shooter combining physics-based collisions, inventory management, and active skills. Mix and match diverse vehicles, weapons, and builds to crush everything in the machine onslaught!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247850/80d9a7fcd82673a42f9773672fc76b55b91326a8/header.jpg?t=1797345385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247850/80d9a7fcd82673a42f9773672fc76b55b91326a8/header.jpg?t=1797754418"
   },
   {
     "appId": 5278150,
@@ -72472,8 +72454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A language learning game created for a master's thesis -- play as one of four unique adventurers in the mysterious land of Anglonia, searching for the wish-granting artifact, the Heart of the Word. Practice listening comprehension, TOEIC vocabulary, and problem-solving.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558560/header.jpg?t=1713266329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558560/header.jpg?t=1713266329",
+    "coop": false
   },
   {
     "appId": 2830720,
@@ -72679,8 +72661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Virtual Lover, Emotional Support，Hash Oasis is a 3D social app, offering a unique virtual lover for emotional companionship. Feel supported anytime you're lonely. Enjoy immersive dating, singing, movies, and games with VR-enhanced realism. Experience romance as tangible as in real life.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556450/header.jpg?t=1717483198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556450/header.jpg?t=1717483198",
+    "coop": true
   },
   {
     "appId": 2892290,
@@ -79672,8 +79654,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Arcade Galaxy! Challenge players worldwide in a universe of classic kart racing fun! Use skills like lightning strikes and super jumps, customize your avatar’s appearance and abilities, and even design your own game modes. Unleash your racing dreams in a colorful, nostalgia-fueled galaxy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558360/header.jpg?t=1738003422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558360/header.jpg?t=1738003422",
+    "coop": false
   },
   {
     "appId": 2667680,
@@ -80248,8 +80230,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Wield the elements to compose the music in real time by battling your friends! Choose among the proposed maps, unite and combine the elements to create your unique mix, reflecting the process of fierce battle in abstract 2D space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558120/header.jpg?t=1700994889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558120/header.jpg?t=1700994889",
+    "coop": false
   },
   {
     "appId": 2420290,
@@ -80266,8 +80248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Uncover the chilling secrets of 'The Intruder.' Navigate a haunted mansion, solve puzzles, and evade the lurking darkness. A suspenseful horror-adventure that tests your survival instincts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556740/header.jpg?t=1743808758"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2556740/header.jpg?t=1743808758",
+    "coop": false
   },
   {
     "appId": 1175700,
@@ -84082,8 +84064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cellosseum is a bullet heaven following the progress of a lone cell as it battles a variety of enemies on its quest to guide the evolutionary process of life itself. Upgrade your attacks, shields, health, and speed to understand your role in the creation of life on the planet of Ceres Prime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2557580/header.jpg?t=1694107739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2557580/header.jpg?t=1694107739",
+    "coop": false
   },
   {
     "appId": 2516780,
@@ -134861,6 +134843,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Launch. Recall. Avoid.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061630/header.jpg?t=1690283530",
+    "coop": false
+  },
+  {
+    "appId": 4776850,
+    "name": "Cover The Background Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776850/98be19aca167fdeb77fd8c2cbae57fc02e871c09/header.jpg?t=1782922383",
+    "coop": false
+  },
+  {
+    "appId": 4691750,
+    "name": "Bottled by Bears Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Join a family of bears and run the buzziest little honey farm! Collect and discover rare bees, bottle honey jars, expand your farm, and watch your flowery field bloom in this cozy idle management game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691750/2d72fb041335f66b827b1ec3db8191c70aab4642/header.jpg?t=1796428343",
     "coop": false
   }
 ];
