@@ -5597,15 +5597,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5587640,
-    "name": "Cleared for Profit: Airline Management Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Fly your airline's first year from Denver: twelve monthly turns against Corvane Air, the same year each time you fly it. The full game runs three years from four home airports, adds Hard, a ten-scenario ladder and 30 achievements, and brings Skylark, a low-cost rival, in year three.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587640/4e7a27f43e605c3640043c344ae0839a1de64d93/header.jpg?t=1796011185",
-    "coop": false
-  },
-  {
     "appId": 5599280,
     "name": "the moon is a gun Demo",
     "kind": "demo",
@@ -18357,15 +18348,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a deck of hungry monsters in this free roguelike autobattler demo. Feed, merge and sacrifice your creatures, collect strange relics and hold back the zombie swarm. Play Chapter 1 and unlock tougher runs through Ascensions 1–5.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577240/e27f0449ee89c69348490a4d6f78445a01174f32/header.jpg?t=1794911193",
     "coop": false
-  },
-  {
-    "appId": 5586530,
-    "name": "KEGGER Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the free KEGGER demo nowDeliver kegs. Dodge traffic. Shove your friends into trouble. Try three boards for free: Hopside Loading Dock, Festival Frenzy and Marina Madness. Play solo against computer-controlled rivals or compete with up to four players on one shared screen.Three boards. Three kinds of chaos.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586530/188eab31f9bf1c515a61bab3cffeafda9d930ce1/header.jpg?t=1795524568",
-    "coop": true
   },
   {
     "appId": 4938230,
@@ -57722,7 +57704,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Frostward is a turn-based 4X survival strategy game set on a frozen hex world, where you plan districts, work toward monumental Wonders, command armies in battle, and decide whether humanity will endure, escape, or restore warmth to the world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135140/c75315a5377ac4e263d5c4db639256c0721c10a1/header.jpg?t=1793617306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135140/cc6253870395e268984f64257c93bebfa7a03f7d/header.jpg?t=1797681019"
   },
   {
     "appId": 5154710,
@@ -57938,7 +57920,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Take command of an esports organization in a competitive MOBA universe. Build your roster, develop talent, master the draft and the meta, manage finances and infrastructure, compete in major championships, and build a true dynasty.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148280/22c05889aa05ce33366a6a58e6f6ce2a35a8e3d1/header.jpg?t=1791857950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148280/50e5e9d3e43d9bf3fdaa7121c2a2b2b9611f66df/header.jpg?t=1797607554"
   },
   {
     "appId": 5153960,
@@ -58010,7 +57992,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A story driven, turn based RPG about a job that stops being a job. You play Ethan, a repair technician in a workshop that keeps him small and well oiled. His routine is falling apart, and the world is broken in a way no one will explain. There is no villain, only a machine that decided to break him.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238180/1a7862eb33f095f089fab3a979e4ca5a26847da0/header.jpg?t=1796924818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238180/1a7862eb33f095f089fab3a979e4ca5a26847da0/header.jpg?t=1797532006"
   },
   {
     "appId": 5243740,
@@ -58019,7 +58001,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Mine your way through a vast cave system that watches as you dig deeper each day. Explore diverse biomes, collect valuable resources and craft increasingly powerful tools and upgrades until you are strong enough to reach the end of the tunnel before it collapses on you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243740/93f42557316906b07992b94124782e59941d8b55/header.jpg?t=1792430870"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243740/93f42557316906b07992b94124782e59941d8b55/header.jpg?t=1797451038"
   },
   {
     "appId": 5208570,
@@ -65173,8 +65155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first person climbing game inspired by games like Getting over it and Peaks of Yore, but they made us think; What if we can actually make people better gamers by changing the concept a bit?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572990/header.jpg?t=1771359298"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572990/header.jpg?t=1771359298",
+    "coop": false
   },
   {
     "appId": 3089150,
@@ -79303,8 +79285,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ImpossiBowl is a Chaotically Challenging Bowling Game with Platforming mechanics. Explore a variety of Weird Levels, Unlock new Balls and Powers on your journey to become the Champion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2573610/header.jpg?t=1735513705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2573610/header.jpg?t=1735513705",
+    "coop": true
   },
   {
     "appId": 2700120,
@@ -83326,8 +83308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is an adventure game with a first person perspective. Qiyun is a device that allows users to enter the spiritual world of others So as to awaken the memory system of the amnesiac A series of interesting adventures occur in the process of attempting to awaken 127 memories .",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2573010/header.jpg?t=1695343024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2573010/header.jpg?t=1695343024",
+    "coop": false
   },
   {
     "appId": 2439740,
@@ -134861,6 +134843,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Dalo, a combination of dot and halo. A fun and simple puzzle game where you should find a path that goes through all lines only passing through the same line once.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066320/header.jpg?t=1657801928",
+    "coop": false
+  },
+  {
+    "appId": 4484010,
+    "name": "Im Gonna Be Evil Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "She knows exactly what she wants and the world has never dared deny her. After all, she is the modern daughter of the goddess of love. Lady Elisse is unrelenting enough to achieve anything so long as she wills it. And being Cupid’s apprentice is not on the list. Still, in the grand scheme of things, defiance may cost more than obedience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484010/815d52903b1891ceda3a9848fee65d313b59e2f7/header.jpg?t=1782433005",
+    "coop": false
+  },
+  {
+    "appId": 4761340,
+    "name": "Peristeria Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "An atmospheric 3D metroidvania with heavy emphasis on platforming and exploration. Use projectiles, grappling, and dash to discover hidden ruins and secrets beneath the surface.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761340/cb8150795fabf7785544ac33386cc2adce79d654/header.jpg?t=1782430946",
     "coop": false
   }
 ];
