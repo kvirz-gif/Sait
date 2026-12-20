@@ -11581,15 +11581,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930820/bb2c647ea6c1a8b5eee9c2f21a74f4c6377e91e8/header.jpg?t=1793573005"
   },
   {
-    "appId": 5509800,
-    "name": "King of  Stalls Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cute cartoon leisure party game that can cure a single person and lie flat, and can evacuate four people online for gold! It's leisure and fun to stand and explode coins and get rich!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509800/2bf175eedfb298c7b5138d0dfef4211f12794e67/header.jpg?t=1795741658"
-  },
-  {
     "appId": 5570200,
     "name": "Valorian's Descent Demo",
     "kind": "demo",
@@ -12382,15 +12373,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435680/43e4dfe86ac4037f4f3ceb703e855d459f082e01/header.jpg?t=1793683833"
   },
   {
-    "appId": 5507170,
-    "name": "Tearable Choices Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Rip booster packs, chase Legendary pulls and decide what every card is for: sell it, keep it in your Binder or grade it. The free demo has a full solo box with 120 cards, the tutorial and the Gauntlet up to its first champion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507170/585e52c2f92aba25cfbdb90092a11b21bd554ee6/header.jpg?t=1795582005"
-  },
-  {
     "appId": 5466760,
     "name": "D6scend Demo",
     "kind": "demo",
@@ -12407,15 +12389,6 @@ export const verifiedGames: Game[] = [
     "description": "CRIMSON PANDEMIC: A tale of the 'Rubrum'—a crimson light that mutates living beings into entities driven by resentment—and 'Belle,' a girl who has lost her dreams, embarking on a journey of promise aboard a Ark.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237110/73e5418fa29c9c33e5a4a204849a55c1f72bb231/header.jpg?t=1795978944"
-  },
-  {
-    "appId": 5509520,
-    "name": "EZY Virtual TableTop Builder Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Join tabletop games for free as a player or spectator with EZY Virtual TableTop Builder Demo. Enter a full-version host's room code and play in 2D. Rules, character sheets and game materials come from the host; no module installation is needed.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509520/9152a493963a7a082dbe92905e262a41c79b7295/header.jpg?t=1793679055"
   },
   {
     "appId": 5516700,
@@ -43384,7 +43357,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Experience in-person gaming, online! LAN Party is designed to be the perfect compliment to your gaming group. Whether you're playing the same game competitively, cooperatively, or playing different games entirely, LAN Party makes communicating and sharing gameplay so much easier.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/header.jpg?t=1796058231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/f41b102abbc1fb03f165f5721d8cbb4f9205b1e3/header.jpg?t=1797463820"
   },
   {
     "appId": 3717270,
@@ -53791,15 +53764,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382620/284fcbe5ef58e5bdb941f749e2679311d5a39c63/header.jpg?t=1793769130"
   },
   {
-    "appId": 5507330,
-    "name": "Contested Space: Core Defender Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The first pack opening defense game demo where you can play with friends! Crack booster packs to build your fleet, defend your core, and aim your own cannon while your stations fire. 1-4 player online co-op, short runs, hundreds of unlocks. Set in the Contested Space universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507330/45b9e800f14a7fa56d0a4ebb4740a4eb3e31f196/header.jpg?t=1793750770"
-  },
-  {
     "appId": 5512750,
     "name": "Hide & Chisel Demo",
     "kind": "demo",
@@ -55362,8 +55326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Wild Outback is an arcade top-down shooter game in a Wild West setting. It's a single player game where you join cowboys in the fight against an alien invasion of mutant animals and lazer-firing robots!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518670/044d10ebc1adc7c4e499e0d075b24c5a83321121/header.jpg?t=1795387825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518670/044d10ebc1adc7c4e499e0d075b24c5a83321121/header.jpg?t=1795387825",
+    "coop": false
   },
   {
     "appId": 3292650,
@@ -74091,8 +74055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you prepared for a thrilling toy army tower defense adventure? Welcome to the Toy Shire! Battle diverse foes in various locations, defend your family, and repel foes from your area. Save the world by strengthening your defense with toy towers! FULL GAME AVAILABLE NOW!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517850/header.jpg?t=1775552301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517850/header.jpg?t=1775552301",
+    "coop": false
   },
   {
     "appId": 2626970,
@@ -76845,8 +76809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Theory&quot; is an intense first-person shooter (FPS) game set in a post-apocalyptic world overrun by hordes of ravenous zombies. Players find themselves in a vast, desolate landscape. As a survivor, you'll navigate through various environments.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518680/header.jpg?t=1706875996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518680/header.jpg?t=1706875996",
+    "coop": false
   },
   {
     "appId": 2788630,
@@ -81399,8 +81363,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Feywing is a short game loosely inspired by classic internet ritual stories. You must memorize and navigate the strange environment of the Crossroads to collect materials for the ritual, and escape the Crossroads. During all of this, the whimsical Feywing will be there to guide you along.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519240/header.jpg?t=1731094720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519240/header.jpg?t=1731094720",
+    "coop": false
   },
   {
     "appId": 2628370,
@@ -83739,8 +83703,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Hidden Nightmares is a horror experience set inside the endless nightmares of a psychiatric patient. Experience the horrors generated by the human mind and wonder if you will ever wake up again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519450/header.jpg?t=1745928000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519450/header.jpg?t=1745928000",
+    "coop": false
   },
   {
     "appId": 2587250,
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play 1000s of free quizzes. Challenge your friends on any device. Use phones or tablets as controllers and compete in multiple question types. Stream friendly!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165340/header.jpg?t=1670237262",
+    "coop": false
+  },
+  {
+    "appId": 4933430,
+    "name": "I’m A Food Delivery Guy Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933430/638884ee8d646ae02945205743fb11a2bb9b0605/header.jpg?t=1784082356",
+    "coop": false
+  },
+  {
+    "appId": 4926670,
+    "name": "Meerk Hunt Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926670/0485210d0d1eee540283d5b3b4db1e5c73ea197a/header.jpg?t=1784080736",
+    "coop": false
+  },
+  {
+    "appId": 4941000,
+    "name": "Witchtower: Spell Siege Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941000/412ee08ca462d9e9d3f1f30d070b295432fd987c/header.jpg?t=1784080102",
+    "coop": true
+  },
+  {
+    "appId": 4879270,
+    "name": "UrbanRail Metro Simulator Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879270/d32dc6545635a52ca8ef365dca4e89bae9e4d3d7/header.jpg?t=1784074741",
     "coop": false
   }
 ];
