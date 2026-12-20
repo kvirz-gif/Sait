@@ -9710,15 +9710,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537420/9e653ed875700874c74b0d2b11fd229d2bcefff2/header.jpg?t=1794590419"
   },
   {
-    "appId": 5519370,
-    "name": "Moonkey Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519370/8ddb4900dee336461b7dc6fb88fdfcc2ea5cd937/header.jpg?t=1794588300"
-  },
-  {
     "appId": 5378340,
     "name": "Fruit Auto Fighters Demo",
     "kind": "demo",
@@ -12345,15 +12336,6 @@ export const verifiedGames: Game[] = [
     "description": "Heroes go on adventures. You make sure they have swords, potions, and supplies. Command workers RTS-style to gather, haul, and process resources. Upgrade from hand-carrying to carts, and grow a production and trade network that keeps the adventurers' guild running.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080040/b510c679c341cc2f47b90329edf30dbdabfbfdde/header.jpg?t=1796408604"
-  },
-  {
-    "appId": 5520130,
-    "name": "Save the Nuke! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Save the nuke.....with a gun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520130/1b7dbd7cd57717cecfd2fed7ec5053b351ab65f4/header.jpg?t=1793690794"
   },
   {
     "appId": 5435680,
@@ -23253,15 +23235,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466780/3f6f00157a8d2ce340508473edc07c7d81d431ae/header.jpg?t=1797349672"
-  },
-  {
-    "appId": 5519070,
-    "name": "Soundweave Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519070/68c5fc7fab004af1bf2a98245b88080a93f33e7a/header.jpg?t=1797637979"
   },
   {
     "appId": 5580110,
@@ -45446,7 +45419,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469930/67c8c348e76c5055cbe04deea7fa89a38d9a0b03/header.jpg?t=1797294466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469930/b3f2a40860780745f61218cd45cf766a4abc1984/header.jpg?t=1797361897"
   },
   {
     "appId": 5512030,
@@ -45464,7 +45437,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528230/f41c99669c2ed577c4a949afa0375931821e441e/header.jpg?t=1796699881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528230/f41c99669c2ed577c4a949afa0375931821e441e/header.jpg?t=1797650707"
   },
   {
     "appId": 3735690,
@@ -45472,7 +45445,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Squad up, gear up, and blow up the scoreboard. Mags and Body Bags delivers a free-to-play, multi-mode FPS with deep customization and zero pay-to-win, for players on mouse and keyboard or controller.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3735690/cc9266b06474fae7a39a401e35a38cc5d225da91/header.jpg?t=1793747622",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3735690/cc9266b06474fae7a39a401e35a38cc5d225da91/header.jpg?t=1796572796",
     "coop": true
   },
   {
@@ -45508,7 +45481,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play free online Texas Hold’em against real players, train against AI, and review key decisions with detailed hand replays. No real-money gambling or pay-to-win advantages. Every hand is server-authoritative and backed by a verifiable fairness system.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969030/15b2f67d56c481b09f35d217378d43cb37b6da6f/header.jpg?t=1791252840",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969030/15b2f67d56c481b09f35d217378d43cb37b6da6f/header.jpg?t=1797399046",
     "coop": true
   },
   {
@@ -45535,7 +45508,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SPLIT FPV is a dynamic game about FPV drones featuring high-quality flight physics and a drone customization system. Here, you can learn to fly in different flight modes. Explore the drone’s design, experiment with the detailed customization system, build your drone, give it a try, and win!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1796394465",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1797429941",
     "coop": false
   },
   {
@@ -45869,7 +45842,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Click on rocks. Dig for ores, smash through boulders and sell precious minerals on a market. Use your hard-earned cash to unlock upgrades, buy better equipment, and expand your operation. Hire workers, customize theirs uniforms, and automate your growing mining empire.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365590/4207905594f599b270022bd566706cbbe815c68c/header.jpg?t=1795822410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365590/4207905594f599b270022bd566706cbbe815c68c/header.jpg?t=1797451477"
   },
   {
     "appId": 5160320,
@@ -45950,7 +45923,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Raid islands for resources, then head home to grow a Viking settlement that makes every future raid stronger. Island Raiders is an incremental base-builder where going out to explore and staying home both matter. Go raid. Come home. Build. Go raid again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270750/d353c98a8a4dd7d4938685a73ba72bc03544aecd/header.jpg?t=1796313818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270750/e402e0eafb3beeeeea84202b0394944fd7fccec6/header.jpg?t=1797512596"
   },
   {
     "appId": 5165590,
@@ -46013,7 +45986,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "COMBINE ELEMENTS into bizarre playstyles. Rip and devour segmented bugs in rooms in a side-scroller mayhem-physics rogue-arcade. No tiny stat boosts/platforming/permadeath. Instead, unlock extreme, double-edged characters, runes, spell combos and synergies to become whole again, through sacrifice",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/93c37b21b0ef30dba79cb5d87b88eea095ee8c23/header.jpg?t=1797225904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/d07755d2f4765a8138b02d17c922d4a947cfb260/header.jpg?t=1797731631"
   },
   {
     "appId": 5336200,
@@ -55804,8 +55777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience the first months after a brutal assault on your own estate in the free prologue of a realistic simulator of a medieval noble combined with a strategy game of historical depth. Manage your town and villages and make decisions in non-linear events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526490/header.jpg?t=1735291102"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526490/header.jpg?t=1735291102",
+    "coop": false
   },
   {
     "appId": 3336440,
@@ -73948,8 +73921,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Step From Insanity is a 2D platformer-shooter where you play as a man with many psychological illnesses searching for the end to his insanity. Guided by an unfamiliar friend, search for the mysterious sanity powders told to be able to cure any mental illness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2528820/header.jpg?t=1711144863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2528820/header.jpg?t=1711144863",
+    "coop": false
   },
   {
     "appId": 2626890,
@@ -77161,8 +77134,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nuoli finds herself trapped away in a mysterious castle. Use her bow along with a unique platforming system, and climb your way back to freedom in this old-school inspired 3D Platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527360/header.jpg?t=1706244234"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527360/header.jpg?t=1706244234",
+    "coop": false
   },
   {
     "appId": 2402450,
@@ -80320,8 +80293,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Anarchy Park! An Isometric Boss Rush Bullet Hell set in a wacky amusement park! Featuring a 3D environment that will challenge your ability to aim, shoot and dodge simultaneously!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529220/header.jpg?t=1701466843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529220/header.jpg?t=1701466843",
+    "coop": false
   },
   {
     "appId": 2470420,
@@ -81085,8 +81058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Time to set sail! This is destined to be a journey full of opportunities. Open new trade routes, accumulate fortunes, and establish a maritime empire of your own! It is also a dangerous journey, you must defeat the evil pirates and other mystical dangers the ocean offers to a captain.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527540/header.jpg?t=1700446851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527540/header.jpg?t=1700446851",
+    "coop": true
   },
   {
     "appId": 1719390,
@@ -81301,8 +81274,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Get ready for an adventure as Nameless, a clever spirit trapped in a lamp by a curse. Regain your form by exploring the Silent Mansion. Uncover secrets in this platform and puzzle game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527370/header.jpg?t=1698771122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527370/header.jpg?t=1698771122",
+    "coop": false
   },
   {
     "appId": 2420860,
@@ -84505,8 +84478,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Warzoom A Game Of Dynamic Strategy is a fantastic game that's easy to learn and loads of fun to play! It's a tit-for-tat with no two games ever alike. Non stop action from the beginning to the end. Prepare for battle!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529580/header.jpg?t=1702657250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529580/header.jpg?t=1702657250",
+    "coop": true
   },
   {
     "appId": 2373360,
@@ -84613,8 +84586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Medice To Arms is a PvP 2D battle game where you strategically arrange organs to harness power and avoid attacks from your opponent.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529110/header.jpg?t=1693675290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529110/header.jpg?t=1693675290",
+    "coop": true
   },
   {
     "appId": 2381670,
@@ -84937,8 +84910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Legend of the Nine-Colored Deer&quot; is an adventurous third-person puzzle game filled with Chinese mythology. Seeking the trail of the Nine-Colored Deer, solving puzzles, and unraveling the legend's mysteries. Explore a charming and fantastical world of adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529560/header.jpg?t=1692525974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529560/header.jpg?t=1692525974",
+    "coop": false
   },
   {
     "appId": 2455110,
@@ -111095,15 +111068,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5520160,
-    "name": "Through the Void: Echoes Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Not a short incremental: a full action RPG built for hundreds of hours. 3 classes, 9 subclasses with deep skill trees, and 9 more skills to level — woodcutting, mining, blacksmithing, and more. Real-time combat, Void Tower, Ascension, Softcore or Hardcore.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520160/2ee3d676cf5bb0f56d90ca2da600b6e93070e427/header.jpg?t=1794325484",
-    "coop": false
-  },
-  {
     "appId": 5542320,
     "name": "Undercrown: Protect the Deadland Demo",
     "kind": "demo",
@@ -134862,5 +134826,41 @@ export const verifiedGames: Game[] = [
     "description": "The free demo of Descent of Yomi, a Japanese-folklore roguelike deckbuilder. Play through Chapter 1 — forge your deck, cut down yokai, and master the killing blow and the &quot;rewind of the afterlife.&quot; Enjoyed it? Wishlist the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938510/9657416fe10f08671c22f8a27ebc892dc64c598d/header.jpg?t=1787895001",
     "coop": true
+  },
+  {
+    "appId": 1901040,
+    "name": "Green Wounds",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Craft, manage resources, fight enemies, and explore the unknown in this medieval RPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1901040/header.jpg?t=1664294419",
+    "coop": false
+  },
+  {
+    "appId": 2138700,
+    "name": "Crypt",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "This is not a video game. This is a psychological torture device. Do not attempt to play this game. You won't have an enjoyable experience. And that's intentional.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138700/header.jpg?t=1664309237",
+    "coop": false
+  },
+  {
+    "appId": 2140960,
+    "name": "AQRA Tenses [Learn English]",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Are you having trouble with English tenses? This game is specially designed to improve your memory in a short time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2140960/header.jpg?t=1733237482",
+    "coop": false
+  },
+  {
+    "appId": 2144350,
+    "name": "Ubaste",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Ubaste is a 3D platform jumping game, maneuver your cute cat to the finish line!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144350/header.jpg?t=1664248905",
+    "coop": false
   }
 ];
