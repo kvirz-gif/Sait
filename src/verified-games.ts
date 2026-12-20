@@ -4814,15 +4814,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530640/b7e3ca9ddf71612b536a36c4a3af613b2081881d/header.jpg?t=1796037196"
   },
   {
-    "appId": 5533940,
-    "name": "Carrot Planet Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533940/e6b4196600dbde9f3554e87f158723c9c997d180/header.jpg?t=1797098385"
-  },
-  {
     "appId": 5404300,
     "name": "Sea Days Demo",
     "kind": "demo",
@@ -6792,15 +6783,6 @@ export const verifiedGames: Game[] = [
     "description": "A short, active incremental game about a bee with a vacuum. Collect nectar, turn it into coins, and buy upgrades. Hire ladybugs to plant flowers and worker bees to carry your haul. Day brings flowers. Night brings trouble.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530740/c97d0251a4f6f611c33872eba8e764681b6f2564/header.jpg?t=1796236881",
     "coop": false
-  },
-  {
-    "appId": 5533020,
-    "name": "Grand Spectacle: Tidy Up Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try a cozy first-person sorting game, alone or with up to three friends. Put 100 costumes, hats and props back in their wardrobes, dress the mannequins and see the theatre begin to light up.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533020/29a5e7c9036f984a0899d2d6c05c73678da636a4/header.jpg?t=1795700840",
-    "coop": true
   },
   {
     "appId": 5539140,
@@ -40697,15 +40679,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538610/8e844433e6edf22715dd079375495773f52e0938/header.jpg?t=1794365276"
   },
   {
-    "appId": 5533570,
-    "name": "Hounded Reborn Greyhound Racing Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Hounded Reborn Greyhound Racing creates a fantasy world of greyhound racing for up to 6 players. Buy and name pups, choose trainers, and place simulated bets as you build a champion. Win cups, set records, and climb the asset rankings. Play up to 25 game weeks in this fully featured demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533570/7831f3e774db5edd601ca45e6ce342085c29b4f7/header.jpg?t=1794358850"
-  },
-  {
     "appId": 5543910,
     "name": "Fabulous Football Demo",
     "kind": "demo",
@@ -45323,15 +45296,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381860/26ca13b4099369c26f70f898cb9a5dcc78d421a9/header.jpg?t=1794013402"
   },
   {
-    "appId": 5532040,
-    "name": "Rotaliate Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532040/ff435aacf108f9d69468bd53828543111a0cb63e/header.jpg?t=1794009775"
-  },
-  {
     "appId": 5469930,
     "name": "Luminids Demo",
     "kind": "demo",
@@ -48479,7 +48443,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Magic Madness VR is a free-to-play multiplayer game where magic is in YOUR hands! Pick your hero, master five powerful elements, and jump into action-packed PvP battles. Draw spells, dodge attacks, and outsmart your rivals in a world where anything can happen. READY, SET, CAST!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/1c99797605c0f9c5c6c9bc8cc0cd8520204c998a/header.jpg?t=1796206482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/f17eb511fe0656506824ddbc21e754f3cac951bb/header.jpg?t=1797602452"
   },
   {
     "appId": 3542960,
@@ -48506,7 +48470,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A short, atmospheric exploration through a dark, surreal underwater abyss. Guide a small aquatic creature and solve light environmental puzzles as you navigate strange, biomechanical spaces.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384150/header.jpg?t=1784438236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384150/header.jpg?t=1797640618"
   },
   {
     "appId": 3557100,
@@ -71770,8 +71734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to RAINBOW CREAM SAGA, a kickass melee action survival game with some RPG vibes! You can craft weapons, build bases, capture mounts and much more! Come through on this epic adventure and test out your survival skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540270/header.jpg?t=1717382202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540270/header.jpg?t=1717382202",
+    "coop": false
   },
   {
     "appId": 2918450,
@@ -72976,8 +72940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "When you think of cricket what comes to mind? That's right this game needs more cards! In This game you'll attempt to lead your team to test victories by playing cards that make your players better or their players worse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540490/header.jpg?t=1728486992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540490/header.jpg?t=1728486992",
+    "coop": false
   },
   {
     "appId": 1757130,
@@ -73021,8 +72985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mayhem Survivors is an action rogue-like game, where you feed cute animals with various different foods in order to Survive. It is inspired by Survivors-like games and features 3 different game modes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2539180/header.jpg?t=1712608691"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2539180/header.jpg?t=1712608691",
+    "coop": false
   },
   {
     "appId": 2707340,
@@ -73219,8 +73183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "When there’s a call, you are the man to clean up after your client’s dirty job. Siding with the mafia is a dangerous game, but they pay well, and you need money, right? So take your mop and better remove those bloodstains quickly before the police come.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540100/header.jpg?t=1724758491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540100/header.jpg?t=1724758491",
+    "coop": false
   },
   {
     "appId": 2881760,
@@ -73705,8 +73669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cooking Craze is a fast and fun cooking game that lets you explore the cultures of the world through their delicious food! Upgrade your restaurants to serve only the best dishes and use a variety of special boosts to cook your way to victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540630/header.jpg?t=1710970522"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540630/header.jpg?t=1710970522",
+    "coop": false
   },
   {
     "appId": 2623100,
@@ -80797,8 +80761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Horizon To Crinoa: Have Faith in Radiance -Prototype- is a small scale prototype anime style, action RPG with high speed, stylish action game combat mixed with in depth RPG stats, abilities and systems inspired by classic JRPGs! Show us just how much flair you can bring forth!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538840/header.jpg?t=1771970304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538840/header.jpg?t=1771970304",
+    "coop": false
   },
   {
     "appId": 1854180,
@@ -83605,8 +83569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The other guardian spirits have gone missing, and it's your responsibility as Keali, self proclaimed master of chores and errands, to fix whatever has gone wrong. Use your tether and other movement abilities to traverse past the creeping vines, fly past dangers and master your skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538780/header.jpg?t=1737487442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2538780/header.jpg?t=1737487442",
+    "coop": false
   },
   {
     "appId": 2597710,
@@ -84784,8 +84748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 90s anime inspired, wave based, 2D run and gun side scroller, where you are a magical girl on the side of light. Load out your arsenal of spells to free the legion of spirits corrupted by the legion of shadow.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2539420/header.jpg?t=1692642463"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2539420/header.jpg?t=1692642463",
+    "coop": false
   },
   {
     "appId": 1693540,
@@ -84811,8 +84775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is little project in the spirit of endless runner genre, so as this a real CyberPunk style project, this is... buggy, synthwavy, peace of junk-art. Cyber Space Driver... Drive straight, that's it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542380/header.jpg?t=1766092276"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542380/header.jpg?t=1766092276",
+    "coop": false
   },
   {
     "appId": 2499150,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A dark fantasy tower defense and survival game where you build defenses by day and possess your warriors by night to fight off endless waves of monsters.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930230/34f1b6bb095365fe797903a5883434a0e471763a/header.jpg?t=1783607019",
+    "coop": false
+  },
+  {
+    "appId": 1503790,
+    "name": "Nordicandia",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A semi-idle action RPG with a deep and unique crafting system. Collect epic loot, craft and merge items, and level up your character to beat the World Bosses!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1503790/header.jpg?t=1766565969",
+    "coop": false
+  },
+  {
+    "appId": 2113050,
+    "name": "RUNGORE: Beginner Experience",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Card game mechanics - check. Real time battles - check. Silly humor - check. If this isn't the game of your dreams i don't know what is (Also we have hidden memes everywhere lol)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113050/header.jpg?t=1795371750",
+    "coop": false
+  },
+  {
+    "appId": 2121440,
+    "name": "Monster Slayer Extermination",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Exterminate once and for all the zombies and creatures that are loose in the city. Survive the chaos caused by mutants, monsters, and hideous creatures as you make your way to your escape route, but be warned, you're not going to be let off the hook.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121440/header.jpg?t=1797414863",
+    "coop": false
+  },
+  {
+    "appId": 1975170,
+    "name": "Without End",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Without End is a story heavy, turn based, experimental RPG, following the every day life of a high schooler.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975170/header.jpg?t=1662090911",
     "coop": false
   }
 ];
