@@ -6983,15 +6983,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487200/cc5fc35b4b8cbfbc7cd8ea8b2b7ad1969f3cbced/header.jpg?t=1795340674"
   },
   {
-    "appId": 5564980,
-    "name": "Eldritch Descent X Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Eldritch Descent X for free. Fight horror creatures, monsters and bosses in a dark descent and feel the atmosphere of the full game. The demo runs on the same combat and systems as the release; the full game continues with more levels and bosses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564980/98550ee94e77f6ef297c0beaae80ac2a10e13d69/header.jpg?t=1795339269"
-  },
-  {
     "appId": 5567830,
     "name": "TIDESTEP Demo",
     "kind": "demo",
@@ -8583,15 +8574,6 @@ export const verifiedGames: Game[] = [
     "description": "Chinese folk horror × idle turn-based. Lead mercenaries through ten eerie regions in Nightbound: recruit from the roster, assign skills, farm affix gear, then watch auto-battles unfold line by line in the combat log. Gear sets your ceiling; formation decides how the fight plays out.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499900/1767202359db6f62e22f962f88e56c271a1b544a/header.jpg?t=1796632360",
     "coop": false
-  },
-  {
-    "appId": 5566440,
-    "name": "Tonari Days: Your Desktop Companion Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Tonari Days with Tonari in her study. She reads and makes tea beside your work, talks to you in her own voice, keeps your work timer and to-dos, and reads a sample book aloud. The demo lasts about an hour and a half.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566440/bdbfdd63a5070f2ab331805b3d656cb9d7751ad5/header.jpg?t=1795280004"
   },
   {
     "appId": 5610860,
@@ -23012,15 +22994,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580110/3c1c7bbc0916dd12fe8323fab7c219445306b1b5/header.jpg?t=1794936657"
   },
   {
-    "appId": 5563300,
-    "name": "Disc Dungeon Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your team of hero discs and discover powerful combos in this tactical roguelike RPG. Unlock unique heroes, artifacts and items as you battle through ever-changing campaigns. Test your dexterity with precision bank shots inspired by the board game Crokinole.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563300/ece21473a5c65b8f7adfeac0cd879b772bad53ae/header.jpg?t=1794927660"
-  },
-  {
     "appId": 5468840,
     "name": "Look-Book-Worm! Demo",
     "kind": "demo",
@@ -23090,15 +23063,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "In the 4th year of Zhenghe reign of Northern Song, lawsuits spread in Pingyuan County. As a civilian litigator, you take on civil disputes. Examine indictments, gather evidence and testify in court to distinguish truth from falsehood.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355410/879bbfc087d527046911f748dcb463e6bd23e652/header.jpg?t=1794880418",
-    "coop": false
-  },
-  {
-    "appId": 5568420,
-    "name": "TEMPLE BREAKER Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play the first four chapters of Temple Breaker free. Breach the Broken Gate, master the Hook Chain and Clay Bombs, and defeat the Scarab Broodmother in this top-down 2D action adventure. Your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568420/58582091da779d3056afec1eeb842175c89337b7/header.jpg?t=1794880178",
     "coop": false
   },
   {
@@ -24988,8 +24952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "Discover Neo Dance, the exciting 4-point music game! Immerse yourself in a dystopian cyberpunk world and face, to the rhythm of music, hundreds of robots in this unique experience. Are you ready for the rhythmic battle?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2559020/b0a853833b12cbade3980cc7032b4a8da8bb1a89/header.jpg?t=1773685013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2559020/b0a853833b12cbade3980cc7032b4a8da8bb1a89/header.jpg?t=1773685013",
+    "coop": false
   },
   {
     "appId": 3736420,
@@ -51268,8 +51232,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced movement game, loosely inspired by Surf and B-Hop. Featuring 5 gamemodes, multiplayer, and a large, playground-like world. Master the movement, and conquer the leaderboards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560050/header.jpg?t=1762555677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560050/header.jpg?t=1762555677",
+    "coop": true
   },
   {
     "appId": 1888570,
@@ -54455,7 +54419,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a ridiculously devastating machine of destruction and overwhelm your enemies in this high-octane, 4 player co-op horde survival shooter. Discover powerful weapons, abilities, upgrades, and synergies as you free humanity from the clutches of the machine god. Play alone or with friends!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230260/b0713d38313d9afcdaaf2ad22cb1f95b6d37653d/header.jpg?t=1796236296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230260/b0713d38313d9afcdaaf2ad22cb1f95b6d37653d/header.jpg?t=1797705593"
   },
   {
     "appId": 5299210,
@@ -54644,7 +54608,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Devise the ultimate spell rotation and watch it obliterate your foes in this roguelike auto-battler. Seek forbidden knowledge to craft overpowered spells, assemble devastating combos, and break the game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4695800/f143f6662861e84670b9b46e1e08d02e327c9d14/header.jpg?t=1793235840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4695800/f143f6662861e84670b9b46e1e08d02e327c9d14/header.jpg?t=1797786544"
   },
   {
     "appId": 5268490,
@@ -72544,8 +72508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Find your destiny and your boyfriend in the Limbo Realm. Play as a teenage farian witch named Elya Seres, looking for a boyfriend for Venusia's day so she can remain one of the cool kids. Venture into the Limbo Realm with her slime-familiar Floryn in this turn-based Sci-Fi RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561090/header.jpg?t=1715782806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561090/header.jpg?t=1715782806",
+    "coop": false
   },
   {
     "appId": 2533060,
@@ -77053,8 +77017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Roles &amp; Dice is a dynamic online virtual tabletop RPG! Dive into worlds you create, assume roles, and strategize in turn-based battles. Real-time exploration and imaginative map creation await. Ideal for Game Masters and players seeking dynamic, interactive adventures!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560120/header.jpg?t=1752678311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560120/header.jpg?t=1752678311",
+    "coop": true
   },
   {
     "appId": 1951520,
@@ -80365,8 +80329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A physics based dice roller that keeps the fast, intuitive fun of rolling real dice while automating the math. Hand recorded sounds and fine-tuned physics bring 60+ dice sets to life with materials like glass, plastic and metal. Use advanced features like Dice Analytics or the Dice Calculator",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2559250/header.jpg?t=1720852580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2559250/header.jpg?t=1720852580",
+    "coop": false
   },
   {
     "appId": 1170940,
@@ -81607,8 +81571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "A game of carball where the last team to touch the ball scores the goal. An AI named Vicky is there to fill the void when friends are unavailable. Light, simple, competitive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561210/header.jpg?t=1712827546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561210/header.jpg?t=1712827546",
+    "coop": true
   },
   {
     "appId": 2014480,
@@ -83263,8 +83227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short (and free) adventure game, where you are tasked with helping a hurt, hungry, but inventive dung beetle on its journey to find something to eat near the end of the mushroom season.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560820/header.jpg?t=1697715820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560820/header.jpg?t=1697715820",
+    "coop": false
   },
   {
     "appId": 2580100,
@@ -83776,8 +83740,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a minigame adventure featuring 37 Unique Minigames playable for free, online CoOp/PvP for 1-6 players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561230/header.jpg?t=1782000107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561230/header.jpg?t=1782000107",
+    "coop": true
   },
   {
     "appId": 2430830,
@@ -84100,8 +84064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are Earth's last line of defense in a relentless alien invasion. Experience intense 3D top-down roguelite action. Outsmart, outgun and survive smarter, increasingly menacing foes with a versatile arsenal in diverse landscapes. Every run escalates the challenge - adapt, evolve, dominate!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560040/header.jpg?t=1698232920"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560040/header.jpg?t=1698232920",
+    "coop": false
   },
   {
     "appId": 2370030,
@@ -84136,8 +84100,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Flutter around to dodge falling eggs from chickens above, and collect corn and power ups to drop eggs on the unlucky fowl below!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560590/header.jpg?t=1704316332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560590/header.jpg?t=1704316332",
+    "coop": true
   },
   {
     "appId": 2548580,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Join a family of bears and run the buzziest little honey farm! Collect and discover rare bees, bottle honey jars, expand your farm, and watch your flowery field bloom in this cozy idle management game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691750/2d72fb041335f66b827b1ec3db8191c70aab4642/header.jpg?t=1796428343",
+    "coop": false
+  },
+  {
+    "appId": 2085970,
+    "name": "Cracking the Cryptic",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Curated Sudoku puzzles from YouTube's most popular Sudoku channel, Cracking the Cryptic!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2085970/header.jpg?t=1696364167",
+    "coop": false
+  },
+  {
+    "appId": 1989850,
+    "name": "Presenter Slides™",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An unconventional adventure into the corporate world of presentation software. Improve office productivity by 200% and impress your boss while doing it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989850/header.jpg?t=1769436245",
+    "coop": false
+  },
+  {
+    "appId": 2061510,
+    "name": "Woodlock Manor",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Woodlock Manor is a grid-based puzzle game where you must dodge and outsmart various traps to uncover the mystery that lays beneath the manor!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061510/header.jpg?t=1659282510",
+    "coop": false
+  },
+  {
+    "appId": 2065100,
+    "name": "The Empanada Protocol",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this brutal platformer you play as an Empanada trying to escape a dangerous facility filled with traps and fun gimmicks. Do you have the skill and precision to escape?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2065100/header.jpg?t=1659135574",
     "coop": false
   }
 ];
