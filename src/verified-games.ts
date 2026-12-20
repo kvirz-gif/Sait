@@ -1881,8 +1881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One-armed robber is a chaotic first-person heist game that centers around a uniquely challenging premise. Players take the role of a determined robber equipped with only one arm, tasked with pulling off daring heists on banks, shops, and various establishments.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551020/header.jpg?t=1790240946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551020/header.jpg?t=1790240946",
+    "coop": true
   },
   {
     "appId": 4891320,
@@ -9618,15 +9618,6 @@ export const verifiedGames: Game[] = [
     "description": "Command dwarves as they build a huge dwarven digging machine. Harvest resources, find powerful artifacts, defend against your foes and conquer the underground in this incremental strategy game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441050/33c796b35eb48ecd1b19e04eb2f7d5372fd42090/header.jpg?t=1794592206"
-  },
-  {
-    "appId": 5551510,
-    "name": "BallsCommander Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551510/cd02bd652a538e263e817bd788375c68acba4a5b/header.jpg?t=1794591964"
   },
   {
     "appId": 5537420,
@@ -23021,15 +23012,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381750/2a7aa4e512016dde997707847ed3b354db475540/header.jpg?t=1794963050"
   },
   {
-    "appId": 5552780,
-    "name": "Petri Party Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Petri Party is a frantic, physics-driven party platformer where disposable slimes battle it out across a playful laboratory micro-world. Grab a friend (or seventeen), pick your weapon, and dive into fast, high-skill rounds full of grappling, wall-walking and gloriously accidental victories.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552780/9b8d8124c40cadeb289c91f4442b1c634529ec42/header.jpg?t=1794993145"
-  },
-  {
     "appId": 5575100,
     "name": "The Pool Problem Demo",
     "kind": "demo",
@@ -31895,15 +31877,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927770/d587cfe7fb0fc5c05426f8cd9ec4d8240392f676/header.jpg?t=1794610596"
   },
   {
-    "appId": 5552930,
-    "name": "Sortie Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552930/2ecd721fb2054bc8edc1fc3105ddc4490a2ac285/header.jpg?t=1795024591"
-  },
-  {
     "appId": 5307720,
     "name": "Rage and Fury Demo",
     "kind": "demo",
@@ -36303,15 +36276,6 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to the galaxy´s biggest delivery company! Dive into a space odyssey as a delivery crew, alone or with your comrades. Dodge threats, survive the harsh realities of labor exploitation and deliver packages. Prove you’re the best employees in the universe!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3587480/36a4d17931b5f318a92a450c1c6098a39e9b3a1a/header.jpg?t=1794505925"
-  },
-  {
-    "appId": 5550260,
-    "name": "Off Grid Pop Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Pop cats, dodge dogs, and prove a bayou grandpa is human in five increasingly absurd captcha tests. Mind Otis's glasses, feed Hushpuppy, and choose a room view or a bigger TV. Play with mouse or gamepad in this free Act I demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550260/314adf071093314e3f8895ec03f8a41f4d9c7832/header.jpg?t=1794512038"
   },
   {
     "appId": 5429480,
@@ -51395,7 +51359,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "《蜀山：初章》是首款基于UE5引擎打造的大世界修仙多人在线游戏。故事以还珠楼主的《蜀山剑侠传》为大背景，采用了无缝大地图模式。地图上，玩家可以御剑飞行，自由探索各种奇遇。真实还原修仙体验",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389240/header.jpg?t=1740627702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389240/a47bf92deada203bf0a4770944712a3b1696470a/header.jpg?t=1797419720"
   },
   {
     "appId": 2560050,
@@ -69682,8 +69646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Everything you need to create beautiful needlework creations! Simply select a spool of colored thread, find the corresponding number, and watch your fantastic needlework come to life in glorious textured detail with no wasted time gathering supplies and threading needles!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549870/header.jpg?t=1736783202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549870/header.jpg?t=1736783202",
+    "coop": false
   },
   {
     "appId": 2904320,
@@ -73039,8 +73003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Red Cube wants to eat all of the pills in the hospital. The problem is that he has already had WAY too many! You need to collect all of the the pills in the facility so that he doesn't eat any more. Be careful though...The Cube REALLY likes his pills...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549940/header.jpg?t=1712261734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549940/header.jpg?t=1712261734",
+    "coop": false
   },
   {
     "appId": 2721170,
@@ -75712,8 +75676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into 'Tempest: Tower of Probatio', a groundbreaking CCG that revolutionizes strategic card battle with its unique ban-pick phase. We designed for fast-paced and engaging gameplay where every move counts, it's perfect for players of all skill levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552340/header.jpg?t=1712022634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552340/header.jpg?t=1712022634",
+    "coop": true
   },
   {
     "appId": 2772870,
@@ -79555,8 +79519,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to KILLFISH. In this Action/FPS game, you'll dive into a captivating world where robots have taken control on a factory. Embark on an epic adventure filled with a unique hook mechanic that will give you freedom to explore and kill in flashy ways.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551200/header.jpg?t=1703202249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551200/header.jpg?t=1703202249",
+    "coop": false
   },
   {
     "appId": 2709980,
@@ -81571,8 +81535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tricky doors is a captivating game that offers a variety of puzzles. Find a creative way to get out of each room. Tricky doors is a point-and-click game in the &quot;escape the room&quot; genre with plenty of mini-games and complicated quests.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552850/header.jpg?t=1706866120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552850/header.jpg?t=1706866120",
+    "coop": false
   },
   {
     "appId": 2555460,
@@ -83533,8 +83497,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Navigate cosmic debris using time-bending tech in this 3D platformer. Solve puzzles and thwart the alien threat across shifting landscapes. Will you be Earth's unexpected savior when you go Up Against Aliens?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550660/header.jpg?t=1745498144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550660/header.jpg?t=1745498144",
+    "coop": false
   },
   {
     "appId": 2503130,
@@ -83830,8 +83794,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "his is a role-playing turn-based game based on the history of the Red Army's Long March. You will play a mass,soldier or cadre and follow different Red Army units to experience the Long March!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550330/header.jpg?t=1699882416"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550330/header.jpg?t=1699882416",
+    "coop": false
   },
   {
     "appId": 2512250,
@@ -84172,8 +84136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Find the differences between two images. Export images as wallpapers. Built-in game editor allows players to make their own game content. Support Steam workshop to share the ugc content.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550370/header.jpg?t=1716494939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550370/header.jpg?t=1716494939",
+    "coop": false
   },
   {
     "appId": 1837620,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906700/d182f77de774c425f0855c6c912f67feb970c5ce/header.jpg?t=1783336362",
+    "coop": false
+  },
+  {
+    "appId": 2088080,
+    "name": "KEEK",
+    "kind": "free",
+    "genre": "Action",
+    "description": "KEEK is a pixel 2D platformer that you could use a special force to change the dimension of objects. Overcome obstacles, disable traps, collect items and face the final challenge.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088080/header.jpg?t=1717491723",
+    "coop": false
+  },
+  {
+    "appId": 2104450,
+    "name": "Termalloc",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Connect terminals to the server. Guards are coming. Keep yourself safe.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104450/header.jpg?t=1709840504",
+    "coop": false
+  },
+  {
+    "appId": 2063930,
+    "name": "夺宝蠢兵",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "这是一款基于魔方的解谜类游戏，你需要通过修改魔方来安排你的朋友前进，帮助你的朋友取得宝箱。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063930/header.jpg?t=1686425702",
+    "coop": false
+  },
+  {
+    "appId": 2092070,
+    "name": "Escape",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Run to score, jump to survive! That's all there is to it. Go as far as you can go!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092070/header.jpg?t=1660658957",
     "coop": false
   }
 ];
