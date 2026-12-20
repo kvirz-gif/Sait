@@ -48,15 +48,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085980/eac06e65771158688c047c927f921e56a43b6e0f/header.jpg?t=1796578226"
   },
   {
-    "appId": 5523210,
-    "name": "ZERO VISIBILITY Demo",
-    "kind": "demo",
-    "genre": "Выживание · Хоррор",
-    "description": "Выживайте в туманных пригородах, собирайте ресурсы и укрепляйте базу.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523210/30f4d7a6f6c3ec1e01f5bd798a3fb14a2204090b/header.jpg?t=1794022970"
-  },
-  {
     "appId": 4658790,
     "name": "F.L.E.E.C.E Demo",
     "kind": "demo",
@@ -10518,15 +10509,6 @@ export const verifiedGames: Game[] = [
     "description": "A free cozy desktop fishing game about a little harbour and a love that never grew old. Catch fish, enjoy the sunset market, pet the cats, and follow unsent letters to help two old sweethearts find their way back to each other.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5359760/f3ae813234831a5ad1c4b4c089ba4860ee94cb2e/header.jpg?t=1792393504",
     "coop": false
-  },
-  {
-    "appId": 5524550,
-    "name": "Order, My Lord! Tidy Up the Dungeon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the free demo. You are the Dark Lord, and heroes have left your dungeon in chaos. Pick up objects, gather matching ones and find where they belong in this first-person organizing simulator. Add the full game to your wishlist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524550/48b7b31f90bda4effc7e621e3baef016ad79f9e6/header.jpg?t=1794339094"
   },
   {
     "appId": 5538060,
@@ -36476,15 +36458,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3662680/bde90c12ff178d9b61a42e179b54a949675194b5/header.jpg?t=1796757694"
   },
   {
-    "appId": 5522560,
-    "name": "Nothing Unusual Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Nothing Unusual is a backpack-building bullet heaven roguelite for 1–4 players. Monsters are crawling out of the city's cracks: grab sticks, thermoses and umbrellas, arrange and merge them in your backpack, mix fire, ice, shock and poison, and survive until dark. Monsters need sleep too.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522560/f34bd2fd71692568c1aa1c72a9422b84973d81d4/header.jpg?t=1795350532"
-  },
-  {
     "appId": 4182680,
     "name": "Dungeon Flop",
     "kind": "free",
@@ -46139,7 +46112,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Blast through enemy barrages in this 2D shooting RPG demo. Play Zone A and Zone B, collect weapons and Fragments, and upgrade your angel and allied formation in town. Break through outfit stages with the firepower you build.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110090/42e404dd616035501f970d6034e883b0fb16db7a/header.jpg?t=1792217440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110090/0ae91d270d1cd37aa2084beeb5d996325332011c/header.jpg?t=1797557721"
   },
   {
     "appId": 5322390,
@@ -46202,7 +46175,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Extend enemy routes with corridor tiles and combine turrets, traps, and blocker units in the free demo for this spatial-puzzle deckbuilding tower defense! Includes 3 tutorial stages and 8 main stages, with save data planned to carry over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286750/633e4a0e56475bb925cbf0ca08fe9ca98862d430/header.jpg?t=1796774031"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286750/633e4a0e56475bb925cbf0ca08fe9ca98862d430/header.jpg?t=1797394623"
   },
   {
     "appId": 5250320,
@@ -46598,7 +46571,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Collect, care for, breed and trade colorful fish in a cozy aquarium game. Build your own 2.5D habitats: shape the landscape, add water and decorate. Play offline, at your own pace. But even the calmest waters hide hungry shadows...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261510/183c3aeb269227d5589e6a6374936828da3f252a/header.jpg?t=1797169832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261510/183c3aeb269227d5589e6a6374936828da3f252a/header.jpg?t=1797508758"
   },
   {
     "appId": 5248620,
@@ -46643,7 +46616,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build armies of witless dwarves and watch them fight their way to victory or fall to their doom in this physics driven, 2D battle simulator!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294090/51cb8cf1c9d4fae78c4c2919e267776a81058d27/header.jpg?t=1793848783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294090/51cb8cf1c9d4fae78c4c2919e267776a81058d27/header.jpg?t=1796698213"
   },
   {
     "appId": 5040020,
@@ -69574,8 +69547,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game tells the story of a girl with a special fate who meets a cat and a mysterious talking body in a different world. The body and cat help the girl return to the real world. The girl has special skills in the other world, which can better avoid monsters and traps",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529590/header.jpg?t=1717133143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529590/header.jpg?t=1717133143",
+    "coop": false
   },
   {
     "appId": 420760,
@@ -83884,8 +83857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dropkick Navvy: First Step is a physics-based crafting/survival sim. Help the World Tree rebuild the broken cosmos as the responsibility falls upon you. Scurry through diverse landscapes, gather essential resources, and build your way towards finding the eternal source of water for the World Tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530500/header.jpg?t=1729020123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530500/header.jpg?t=1729020123",
+    "coop": false
   },
   {
     "appId": 1552620,
@@ -84154,8 +84127,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is the Free Non-VR version of IronWolf VR. A co-op submarine game with a light touch on realism, making the submarine sim genre accessible to a wider audience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530670/header.jpg?t=1694686374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530670/header.jpg?t=1694686374",
+    "coop": true
   },
   {
     "appId": 2452070,
@@ -84631,8 +84604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "World of Rune is an MMORPG game with tons of different characters and mystical cute pets. You can play as a Swordsman, Mage, Archer and Cleric.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530680/header.jpg?t=1777367528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530680/header.jpg?t=1777367528",
+    "coop": true
   },
   {
     "appId": 2477300,
@@ -85108,8 +85081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Stick and Balls is an exceedingly difficult climb up a minimalist tower. Control two balls, separately yet simultaneously, connected by a stick, with other physics shenanigans that are simple to learn, hard to master. The smallest mistake might lead you on a (psychologically) painful fall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531410/header.jpg?t=1735839800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531410/header.jpg?t=1735839800",
+    "coop": false
   },
   {
     "appId": 2486810,
@@ -85153,8 +85126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Introducing Top Jump: The thrilling prologue that tests your speed and agility! Scale the cave, avoid obstacles, and race for the top spot on the limited map. Get a taste of the action now !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530240/header.jpg?t=1691818301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530240/header.jpg?t=1691818301",
+    "coop": false
   },
   {
     "appId": 1495900,
@@ -134861,6 +134834,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Ubaste is a 3D platform jumping game, maneuver your cute cat to the finish line!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144350/header.jpg?t=1664248905",
+    "coop": false
+  },
+  {
+    "appId": 4819770,
+    "name": "Terminal Warfare Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819770/1db52aa35ae2371da1e3fdf7c823da360a42e973/header.jpg?t=1785432517",
+    "coop": false
+  },
+  {
+    "appId": 4852430,
+    "name": "Bru & Boegie: Episode 2 - Get da SUGAR! Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Bru's dogmatic quest for a cup of coffee lands him at the centre of a sinister alien conspiracy, where his stubbornness makes him an accidental hero - and the only thing standing in the way of sugar-stealing lizard aliens and world domination.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852430/ac55f3482f29d7558d92e8bcfacd048842f1824c/header.jpg?t=1783933639",
+    "coop": false
+  },
+  {
+    "appId": 4936680,
+    "name": "One Million Buttons Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936680/c0ce42d5807e3ea5da3e148885e1b9576b1cf275/header.jpg?t=1783699597",
     "coop": false
   }
 ];
