@@ -6650,15 +6650,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5596210,
-    "name": "Warhammer 40,000: Dawn of War IV – Painter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Paint your army and prepare for war with the free Dawn of War IV Painter Demo. Customise entire armies or individual units with detailed colours, materials and decals. Save your creations, share them with friends and import them into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596210/8c1ffbbddb53c64c146781c93b59008146cf1f6a/header.jpg?t=1795708830",
-    "coop": true
-  },
-  {
     "appId": 5621940,
     "name": "Havocado Friend Pass Demo",
     "kind": "demo",
@@ -59252,7 +59243,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "INK INSIDE is a beat-em-up meets dodgeball action RPG featuring the voices of Brian David Gilbert (YouTube, Dropout) and Deneen Melody! (Evangelion, Romantic Killer). Experience the exciting and hilarious prologue with a friend when you play this NEW kind of Saturday morning cartoon together!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3153190/header.jpg?t=1768256570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3153190/header.jpg?t=1796998975"
   },
   {
     "appId": 2170380,
@@ -71122,8 +71113,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arch Rivals is a one-in-the-chamber platform fighter where you duel your friends with your bow and arrow. Aim carefully and hope that you can pick your arrow back up!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578690/header.jpg?t=1748369221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578690/header.jpg?t=1748369221",
+    "coop": true
   },
   {
     "appId": 2957560,
@@ -79474,8 +79465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an epic medieval adventure in this fast-paced endless runner. As a valiant knight, leap across perilous towers, skillfully shoot down enemies with your trusty bow, and protect your kingdom while racing against the relentless passage of time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579000/header.jpg?t=1756740178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579000/header.jpg?t=1756740178",
+    "coop": false
   },
   {
     "appId": 2594430,
@@ -79492,8 +79483,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Chill Drive, this game can provide a comfortable atmosphere for studying, working, or resting. Plan those long, difficult, or delayed tasks, then complete your goal in an undisturbed environment!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579840/99e135ee2872477c66e0d366e12a1df67e299f61/header.jpg?t=1796913230"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579840/99e135ee2872477c66e0d366e12a1df67e299f61/header.jpg?t=1796913230",
+    "coop": false
   },
   {
     "appId": 2690160,
@@ -82993,8 +82984,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bombabomb! is a by old pre-installed games inspired game, where you light the bombs with matching neighbors to detonate them. The game is only complete when all the bombs have been detonated! When you say you can remove all the bombs easily, walk the talk!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578820/header.jpg?t=1794756048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578820/header.jpg?t=1794756048",
+    "coop": false
   },
   {
     "appId": 2331260,
@@ -134862,5 +134853,14 @@ export const verifiedGames: Game[] = [
     "description": "Set enemies on fire in this action based anti-grav combat racer with an arsenal of heavy and unique weapons! Solve puzzles and gain skills to unlock reinterpreted tracks of old racing games, new ships, never-seen-before racemodes and other surprises. Oh and don't forget to shoot your friends online!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/869260/header.jpg?t=1657215062",
     "coop": true
+  },
+  {
+    "appId": 4878260,
+    "name": "EmptyEgg-Puzzle Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878260/79205769facb15a121b55130846c072070164d83/header.jpg?t=1792191386",
+    "coop": false
   }
 ];
