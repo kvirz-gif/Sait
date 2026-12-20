@@ -1576,8 +1576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Shadowverse: Worlds Beyond is a brand-new strategy card game from the popular Shadowverse CCG. With the newly added super-evolution mechanic and Shadowverse Park, among other brand-new content, there is lots to enjoy for both seasoned and brand-new players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/bab5a90e2765d340ca3ba8553e1b0ee679176dda/header.jpg?t=1796092853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584990/bab5a90e2765d340ca3ba8553e1b0ee679176dda/header.jpg?t=1796092853",
+    "coop": true
   },
   {
     "appId": 1343370,
@@ -5939,15 +5939,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5610480,
-    "name": "Spiroshader Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "A music visualizer with real-time visuals that dance to your music. Try Spiroshader with MilkDrop-format presets, GPU shaders and images in one playlist, a curated library of original presets. Each session of the demo draws visuals for 30 minutes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610480/421ddd0340fdacaba5b1726a3280e7319276796e/header.jpg?t=1795812776",
-    "coop": false
-  },
-  {
     "appId": 5663000,
     "name": "Soul Savior Demo",
     "kind": "demo",
@@ -8198,15 +8189,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604900/7b2407ffcd325fe9e16d302e03487189ae2c5b33/header.jpg?t=1797626117"
   },
   {
-    "appId": 5608970,
-    "name": "CUT AND DICE Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "CUT AND DICE is a grim indie game with dark humor, where a single dice roll costs you a finger. You and your opponent sit at the table. Roll the dice. Whoever gets the lower number loses a finger. Perks help, but they can't buy luck.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608970/7b15486b50f817e0c2cc709546a0eb430684d13e/header.jpg?t=1797560873"
-  },
-  {
     "appId": 4731030,
     "name": "Webs of Reverie",
     "kind": "free",
@@ -8484,15 +8466,6 @@ export const verifiedGames: Game[] = [
     "description": "Chinese folk horror × idle turn-based. Lead mercenaries through ten eerie regions in Nightbound: recruit from the roster, assign skills, farm affix gear, then watch auto-battles unfold line by line in the combat log. Gear sets your ceiling; formation decides how the fight plays out.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499900/1767202359db6f62e22f962f88e56c271a1b544a/header.jpg?t=1796632360",
     "coop": false
-  },
-  {
-    "appId": 5610860,
-    "name": "拼字入禅 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A calm, ink-wash word game for learning to read Chinese. Match characters into words, hear their pronunciation, and build recognition in short, focused rounds. Play at your own pace or take on the optional challenge timer. Try the core experience in this demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610860/cfa92271c2b1d1fd1e87f5bc7fda68ef40583582/header.jpg?t=1794932711"
   },
   {
     "appId": 5527830,
@@ -12246,15 +12219,6 @@ export const verifiedGames: Game[] = [
     "description": "Try both sides of a first-person FPV drone vs. tank duel. Learn the controls against AI or challenge a friend online, then switch vehicles between rounds.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398930/e3cc6b2a78735d3423a92d5bf61c72a6ac6a0c12/header.jpg?t=1795697085"
-  },
-  {
-    "appId": 5607250,
-    "name": "StickPuck GM Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Prove 200 hockey men wrong. Take charge of a franchise, negotiate trades and contracts, and chase the Dunlop Cup in this single-season hockey management demo. Play a full 84-game season plus playoffs, with men's, women's or mixed rosters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607250/f927142f660314b7a84c72c3d14006e3fa5a5814/header.jpg?t=1795106885",
-    "coop": false
   },
   {
     "appId": 5593530,
@@ -16496,15 +16460,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576350/e89218f5596592a1a2ab8a8298246200fd7722a4/header.jpg?t=1795548655"
   },
   {
-    "appId": 5612290,
-    "name": "Zotenhold Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Zotenhold for free. Pick the Knight, Cleric, Warrior, Mage or Ranger and hold the castle through the first ten waves, alone or in online co-op with friends who have the demo. Your Renown and account progress stay on this PC when you buy the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612290/67f9c2ac1732d19bb7e80fbb0b700a30a1aaa53b/header.jpg?t=1795547288"
-  },
-  {
     "appId": 5290560,
     "name": "Tichu",
     "kind": "free",
@@ -18132,15 +18087,6 @@ export const verifiedGames: Game[] = [
     "description": "Grab your friends and set up a cozy campfire. Chat and make friends as you relax by the campfire, customize your campsite, forage in the forest, fish in the river, catch bugs, and cook up different foods in this cute multiplayer hangout game.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569450/dd95fa03a268b272922757d4c814c3a42b570c04/header.jpg?t=1796299654"
-  },
-  {
-    "appId": 5608790,
-    "name": "Saucer Rumble Showdown Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608790/7006edaf4bea566431fd6bd2c7863e4d694c32ec/header.jpg?t=1795012809"
   },
   {
     "appId": 5303830,
@@ -22198,8 +22144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into Rimal Game, an online multiplayer with stunning graphics and innovative gameplay. Choose diverse characters, unleash groundbreaking skills, and compete in thrilling eSports. Every moment is a chance to redefine your gaming adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585660/0eef6d23a689b21bffac79a3ca309bed835c6a66/header.jpg?t=1774885542"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585660/0eef6d23a689b21bffac79a3ca309bed835c6a66/header.jpg?t=1774885542",
+    "coop": true
   },
   {
     "appId": 4509160,
@@ -60791,7 +60737,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 40-player survival action race. Stomp rivals, boost speed, chain attacks, and take shortcuts! Master the courses and make split-second decisions to win. The more you play, the deeper the gameplay becomes. It's free to play and cross-platform compatible! Dive in now with players worldwide!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590150/231cb2c04d7e96ec90e920a5cee65b7bb08637d4/header.jpg?t=1794463155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590150/231cb2c04d7e96ec90e920a5cee65b7bb08637d4/header.jpg?t=1797494797"
   },
   {
     "appId": 2825030,
@@ -60962,7 +60908,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Coreless is a single-player action roguelite where active combat, layered builds, and long-term progression feed into each other. Shape each run with Powers, randomized gear, Talents, and Research, then balance Risk and Treasure Find for stronger rewards.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/17de5cebcc38422a7752a7e9c0b502319204eed2/header.jpg?t=1785539520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/7a737776dbf6a732976fa92313400c98e47c2c56/header.jpg?t=1797746184"
   },
   {
     "appId": 3191880,
@@ -63706,8 +63652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Become the best chef in the world! Cook more than 50 dishes in your own kitchen with everything a chef needs. Automate your own restaurant with the help of employees and leave all the annoying tasks behind!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585840/header.jpg?t=1769853926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585840/header.jpg?t=1769853926",
+    "coop": false
   },
   {
     "appId": 2082840,
@@ -68395,8 +68341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Squaretrail: Lines of The Frame is a puzzle and adventure game where you progress by rotating square-shaped worlds. Your main character is a cube and you have to overcome different challenges in each level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584700/header.jpg?t=1754047880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584700/header.jpg?t=1754047880",
+    "coop": false
   },
   {
     "appId": 2882980,
@@ -69349,8 +69295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mirrorscape is bringing the table back to virtual tabletops! Build and play around the table or around the world using authentic 3D terrain, miniatures, and dice from top companies you know and love. Cross-play on iOS and Android devices using the magic of augmented reality!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584530/header.jpg?t=1740767528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584530/header.jpg?t=1740767528",
+    "coop": true
   },
   {
     "appId": 2845370,
@@ -78979,8 +78925,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CHUTNEY: Space Survivor is a third person, hoard-shooting deck builder where you play as Chutney, shooting down hordes of enemies with his Omni-gun. Alter your attacks by collecting different cartridges and create unique synergies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584850/header.jpg?t=1703020407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584850/header.jpg?t=1703020407",
+    "coop": false
   },
   {
     "appId": 2593080,
@@ -79861,8 +79807,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BLOKI is an educational game in which you'll transform into a designer of residential building facades from the Soviet era. Using the available set of tools and guidance from the moderator, you'll design facades and develop the nearby area.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585380/header.jpg?t=1701338962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585380/header.jpg?t=1701338962",
+    "coop": false
   },
   {
     "appId": 2665370,
@@ -83218,8 +83164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Space adventure can be scary, so that's why we at InkForge Studios have developed the most advanced Space Suit ever - the SEMU suit. Standing for Survival Extra-vehicular Mobility Unit, it will keep you safe as you journey the cosmos. With survival guaranteed, what else is there to worry about?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583370/header.jpg?t=1773834103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583370/header.jpg?t=1773834103",
+    "coop": false
   },
   {
     "appId": 1881430,
@@ -134861,6 +134807,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878260/79205769facb15a121b55130846c072070164d83/header.jpg?t=1792191386",
+    "coop": false
+  },
+  {
+    "appId": 4849550,
+    "name": "Silent Dread: Last Order Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849550/c7831529b5b909f75337695ad62d8ec243675985/header.jpg?t=1782148426",
+    "coop": false
+  },
+  {
+    "appId": 4692090,
+    "name": "Unstable Nuclear Reactor Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "An incremental hex-puzzle game where you merge atoms into higher elements, trigger massive chain combos, earn radioactive coins, and manage your ring capacity to survive as long as possible.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692090/afcec6ab08fe62924d4a48de9a972186485b0a31/header.jpg?t=1796082367",
+    "coop": false
+  },
+  {
+    "appId": 4866190,
+    "name": "Spirits of Baciu Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866190/f6584d8b9672aa8e21ebae8877124e51dac11ad8/header.jpg?t=1791989657",
+    "coop": false
+  },
+  {
+    "appId": 4653500,
+    "name": "Zentrya Dungeon Dive Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4653500/567e3a4ae646dc43019d4c3a8db1bc44a587c6b1/header.jpg?t=1782143402",
+    "coop": false
+  },
+  {
+    "appId": 4632930,
+    "name": "Sun Catcher Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Restore damaged stained glass art and immerse yourself in a charming story about lost memories and community in Sun Catcher, a cozy paint-by-numbers tale.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4632930/c68f6a7f9044f8858612a30c8b8163a7fb3d51b4/header.jpg?t=1782142800",
+    "coop": false
+  },
+  {
+    "appId": 4720420,
+    "name": "Синеморск oil inclusive Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A visual novel about an environmental disaster. Coordinate volunteers, make difficult decisions, and try to survive as you try to save a coastal town dying from an oil spill.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720420/4511604dd536a825e1d76d1a429b691c3c7d49ab/header.jpg?t=1783327990",
     "coop": false
   }
 ];
