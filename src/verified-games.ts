@@ -993,15 +993,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480000/e747f9f533742be7945706e87dbb409792621cf8/header.jpg?t=1776130042"
   },
   {
-    "appId": 5581970,
-    "name": "Single File Demo",
-    "kind": "demo",
-    "genre": "Экшен · Казуальная",
-    "description": "Пройдите короткую демоверсию с необычной механикой.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581970/ed9e53a46a09abc45406db7e3791d45f09f5531d/header.jpg?t=1794645374"
-  },
-  {
     "appId": 5348110,
     "name": "Unlisted Demo",
     "kind": "demo",
@@ -16559,15 +16550,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670500/0f16d75967841d75b95c2485cc5b795ec99c750f/header.jpg?t=1796506232"
   },
   {
-    "appId": 5582260,
-    "name": "Get Your Cards in a Row Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Your uncle Jeff left you his game shop, and it's been ransacked. Put over 25,000 things back where they belong in this first-person physics sim. Dig through the heaps, unlock rooms, upgrade your tools, and tidy up alone or with up to 3 friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582260/8a468d1125da2de373967a8c981e8aa9867c963b/header.jpg?t=1797204195"
-  },
-  {
     "appId": 5576350,
     "name": "Friendly Football Demo",
     "kind": "demo",
@@ -17945,15 +17927,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604920/651774ce98861db2bde61f459931d0a26fff5c95/header.jpg?t=1796001766"
   },
   {
-    "appId": 5581910,
-    "name": "Kitten Wool Cup Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581910/de0f8112311d581b350bf44c4462e3c0797bd632/header.jpg?t=1795461955"
-  },
-  {
     "appId": 5506300,
     "name": "Ratiator Demo",
     "kind": "demo",
@@ -17997,15 +17970,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572220/700ebe9e0eacfbd5d254776ee7fe1652ab3e409f/header.jpg?t=1795134239"
-  },
-  {
-    "appId": 5581580,
-    "name": "Woolfall Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581580/57c76e62b79ec7b0795745adc0172f8021f00472/header.jpg?t=1796064302"
   },
   {
     "appId": 5374510,
@@ -22868,15 +22832,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575100/6b82f98b6ead3e22d5c18b3657ca0836753f5e68/header.jpg?t=1794959246"
   },
   {
-    "appId": 5580170,
-    "name": "Factory Survival Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580170/3fefdb21f96941b4059527cdba44a53707d8d042/header.jpg?t=1797263689"
-  },
-  {
     "appId": 5584760,
     "name": "PAEBACTORY Demo",
     "kind": "demo",
@@ -22920,15 +22875,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466780/3f6f00157a8d2ce340508473edc07c7d81d431ae/header.jpg?t=1797349672"
-  },
-  {
-    "appId": 5580110,
-    "name": "FRAGILE! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of the clumsiest moving company in town. 1–4 players online. Two houses, ten contracts, a sofa that won't turn and a piano that needs three pairs of hands. Grab with both hands, break nothing, get paid for what arrives.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580110/3c1c7bbc0916dd12fe8323fab7c219445306b1b5/header.jpg?t=1794936657"
   },
   {
     "appId": 5468840,
@@ -27222,15 +27168,6 @@ export const verifiedGames: Game[] = [
     "description": "Rise, level up, and arm yourself for an endless war between two rival nations. Choose your allegiance and carve a path of destruction through your enemies in this reimagined and customized world of Helbreath.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300950/c2eb79a1e0664edf7cbe3a1d7cd147a1538f731a/header.jpg?t=1794875333"
-  },
-  {
-    "appId": 5580930,
-    "name": "Raisin Universe Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580930/2b9e9239d38d2029231c9ff606416d571e04935a/header.jpg?t=1797169956"
   },
   {
     "appId": 5446390,
@@ -71428,8 +71365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Free Will is a 2D psychological puzzle RPG where the puzzles happen outside of the game. Dig deep into the system code to fix the corruption, and uncover information that might be better off hidden.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571880/header.jpg?t=1785096203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571880/header.jpg?t=1785096203",
+    "coop": false
   },
   {
     "appId": 2876980,
@@ -72814,8 +72751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tiny Balls is a multiplayer party game in which up to 12 friends can play against each other. In the three modes, players control a marble and must either push their friends off the track in a heated race, play a game of tag, or be the last to survive on a platform by pushing their friends off.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571170/header.jpg?t=1769623028"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571170/header.jpg?t=1769623028",
+    "coop": true
   },
   {
     "appId": 2863840,
@@ -72868,8 +72805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dave's Fun Algebra Class: Remastered is a strategy-based indie game inspired by Baldi's Basics, featuring chaotic and intense gameplay mixed with an old-school psychedelic artstyle. Solve math problems, meet Dave's friends, and uncover the secrets of Dave's school.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570390/header.jpg?t=1771297718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570390/header.jpg?t=1771297718",
+    "coop": false
   },
   {
     "appId": 2838550,
@@ -79528,8 +79465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Solomon's Link, catch a glimpse of two lives on the lam: A pair of fugitives, raiding an abandoned factory to survive. Piece together their pasts, and watch over their fragile partnership as it grows - or crumbles - around the shackles that serve as their only unquestionable bond.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570450/header.jpg?t=1704246317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570450/header.jpg?t=1704246317",
+    "coop": false
   },
   {
     "appId": 2558360,
@@ -80518,8 +80455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tiki Tandems is an online and local multiplayer PvP game. With fast-paced gameplay and easy-to-learn mechanics and combat it's a great game to play with your friends or grind against anyone worldwide!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569780/header.jpg?t=1704466068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569780/header.jpg?t=1704466068",
+    "coop": true
   },
   {
     "appId": 2491890,
@@ -83335,8 +83272,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a strange and mysterious complex to find your way home. Can you sneak through the depths of loss and survive the horrors that stalk you in The Attic? A first person cinematic experience with a haunting soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570380/b2649c803664f8e689cdd8ed5a75e5a9ac903707/header.jpg?t=1790301289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570380/b2649c803664f8e689cdd8ed5a75e5a9ac903707/header.jpg?t=1790301289",
+    "coop": false
   },
   {
     "appId": 2578250,
@@ -83695,8 +83632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Franzen is a turn-based RPG set in a dystopian-steampunk world. Explore themes of empathy and politics as Franz and Lefsa Dellia work to uncover the truth of &quot;The Scream&quot;. Meet a cast of colorful characters and fight bizarre creatures in your journey through the world of Branzen!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572340/header.jpg?t=1694674622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2572340/header.jpg?t=1694674622",
+    "coop": false
   },
   {
     "appId": 2327330,
@@ -83758,8 +83695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《Only Down》 is a platform jumping parkour game. It is produced by the independent studio OldCat Digital Studio, with a single person named OldCat.《Only Down》, as the name suggests, means players move from the sky to the ground or below, ultimately obtaining the treasure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571120/header.jpg?t=1780017137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571120/header.jpg?t=1780017137",
+    "coop": false
   },
   {
     "appId": 2574420,
@@ -83776,8 +83713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A musical, fast-paced indie game all about speed and swift thinking. Navigate through tricky environments, use powerups to your advantage, push your skills to the limit and become the next interballistic master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569660/8cb749f61f031a906cf13fb210f2d46a3bc15175/header.jpg?t=1772196942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569660/8cb749f61f031a906cf13fb210f2d46a3bc15175/header.jpg?t=1772196942",
+    "coop": false
   },
   {
     "appId": 2271760,
@@ -134861,6 +134798,69 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819720/fc073b9e1b9f676b1c844274116612690bc77075/header.jpg?t=1782587862",
+    "coop": false
+  },
+  {
+    "appId": 1893940,
+    "name": "SynthWaves",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A retrowave tower defense game where the player must manage their arsenal of sentries to fight off waves of synths, stop their invasion, and take the fight to their home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1893940/header.jpg?t=1756281425",
+    "coop": false
+  },
+  {
+    "appId": 2058060,
+    "name": "Faraway",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Escaping the planet is your main goal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2058060/header.jpg?t=1664806976",
+    "coop": false
+  },
+  {
+    "appId": 2061290,
+    "name": "Hauling Away",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Alone and stuck in job that he has no passion for, Ray is about to meet someone that may change his life forever. Will they be able to find salvation together?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2061290/header.jpg?t=1681835672",
+    "coop": false
+  },
+  {
+    "appId": 1995830,
+    "name": "天若有情",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《天若有情》是一款全新3D爱恋MMORPG游戏！游戏拥有次世代完美画质，清新细腻的地图场景，恢宏大气的3D无缝大地图，重现端游视听感受，丰富的社交玩法成就相伴相守；专属DIY捏脸，千万组合，彰显个性；自由立体飞行坐骑，带你畅游四海八荒！百变灵殊任你选，可爱小鸡，喵狗全齐。特有的王权交互系统，助力成就帝王梦。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1995830/header.jpg?t=1658321088",
+    "coop": false
+  },
+  {
+    "appId": 2053280,
+    "name": "Antarctic Adventure",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Experience Antarctic science at first-hand! A unique way of understanding why scientific research is so important to understand the planet we live in.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053280/header.jpg?t=1657820678",
+    "coop": false
+  },
+  {
+    "appId": 2052290,
+    "name": "曦Lost girl",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In the dark, the girl seems to have returned to her early time, On the way to escape, monsters keep chasing her... She wanna escape, but the end comes before her leaving...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2052290/header.jpg?t=1760451538",
+    "coop": false
+  },
+  {
+    "appId": 2066320,
+    "name": "Dalo",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Dalo, a combination of dot and halo. A fun and simple puzzle game where you should find a path that goes through all lines only passing through the same line once.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2066320/header.jpg?t=1657801928",
     "coop": false
   }
 ];
