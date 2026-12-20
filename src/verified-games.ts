@@ -471,15 +471,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471710/f6f7bd0685a71735fbd79045666ed019f5d6139b/header.jpg?t=1794878040"
   },
   {
-    "appId": 5541510,
-    "name": "No Asteroids Demo",
-    "kind": "demo",
-    "genre": "Инди · Симулятор",
-    "description": "Попробуйте демоверсию необычной космической игры.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541510/98bddd2f516967af087f4dfc2518cabf590ff6d9/header.jpg?t=1797334112"
-  },
-  {
     "appId": 5208630,
     "name": "Fart Together Demo",
     "kind": "demo",
@@ -7172,15 +7163,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5540520,
-    "name": "Sweatshop 24 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the first nights of Sweatshop 24 for free: build your first toy line under the North Pole with up to 6 friends, meet Santa's quota, and find out what comes down the cargo elevator when you don't. Your crew, your conveyor belts, your funeral.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540520/ac518fb22f0e30ca2e1dde086811d53d2e5bcac0/header.jpg?t=1796573720"
-  },
-  {
     "appId": 5578170,
     "name": "Bloody Handy Demo",
     "kind": "demo",
@@ -10293,15 +10275,6 @@ export const verifiedGames: Game[] = [
     "description": "A fast-paced, spinning-tops versus game. Build your spinner, launch it into the arena, and defeat your opponents by knocking them out of the ring, or by tearing them apart. Brawl against or alongside your friends, use your skills and unleash powerful abilities to dominate the arena (1-4 players)",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479280/d10c1438983db351fb1231dc74f3fc9a5b19f69d/header.jpg?t=1795616685"
-  },
-  {
-    "appId": 5541590,
-    "name": "52 Card Pickup Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541590/ae7914636c0fc7507229a778fffb782667679693/header.jpg?t=1794387486"
   },
   {
     "appId": 4084350,
@@ -40643,15 +40616,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988440/b80f986680b40c6e56fb20da5f7c11bed3f5e129/header.jpg?t=1794903052"
   },
   {
-    "appId": 5539970,
-    "name": "風棲之地 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "The free demo of Windhaven, with the whole of chapter 1, The Windmill and the Old Waterway. Farm, raise animals, ride, fish, cook and furnish your home on the Morningwind Plains, race karts, meet neighbours who remember you and invite Steam friends over. Your save carries over to the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539970/b0ac979e545ac089533c9935458eeb0e8a3ee89c/header.jpg?t=1794367984"
-  },
-  {
     "appId": 5538610,
     "name": "Noodle Squad",
     "kind": "demo",
@@ -40659,15 +40623,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538610/8e844433e6edf22715dd079375495773f52e0938/header.jpg?t=1794365276"
-  },
-  {
-    "appId": 5543910,
-    "name": "Fabulous Football Demo",
-    "kind": "demo",
-    "genre": "Sports",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543910/fa651fdd56121a4af2e01b8da5b60cffcf302795/header.jpg?t=1794673675"
   },
   {
     "appId": 5444340,
@@ -49883,7 +49838,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "After storms and disease leave only nine people aboard a ship bound for the New World, food and water are running low, and illness has taken part of your memory. Get to know the eight remaining crew members again, face conflict and dwindling supplies, and survive the voyage.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144080/3109537b901a4dbb295bfe771825cdf136a909c9/header.jpg?t=1797269526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144080/2eab8fe3b10ad225206eb07ced25cde7ef7b4fba/header.jpg?t=1797670324"
   },
   {
     "appId": 4506460,
@@ -49919,7 +49874,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the tactile digital dice tray for tabletop gamers. Pick up and throw physics-driven dice, watch them settle, then read the results. Try custom dice in the Workshop. Saving custom dice pouches is part of the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336490/70a1e4f2adb0386430214dd602a33e88150200be/header.jpg?t=1791909852"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336490/2c6e6a147890115703a109f156d11a62ccff0c0e/header.jpg?t=1797240381"
   },
   {
     "appId": 5292110,
@@ -50333,7 +50288,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A semi-idle crafting sim inspired by Path of Exile, for when you still love the loot but not the grind. Forge gear, gamble on affix rolls, and equip the adventurers who quest and delve in your place. Craft their gear, seal their fate.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191680/68aa96e00e5883da4734c39d694db70f2a5b8e90/header.jpg?t=1796793607"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191680/68aa96e00e5883da4734c39d694db70f2a5b8e90/header.jpg?t=1797391894"
   },
   {
     "appId": 5202920,
@@ -55723,8 +55678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Miniature Mayhem, mad scientist Victor's experiment goes awry with a rogue gamma ray. Chaos ensues as the Mayhem Miniatures are born. Wreak havoc and compete against friends in hazardous environments filled with power-ups and weapons!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545330/header.jpg?t=1734170048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545330/header.jpg?t=1734170048",
+    "coop": true
   },
   {
     "appId": 3341750,
@@ -56263,8 +56218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The game features an array of summoning spells, each with distinct strengths and weaknesses. From nimble archers and mighty golems to elemental spirits. As you progress, you'll unlock new spells and master advanced summoning techniques, increasing your arsenal of defenders.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547590/header.jpg?t=1733243419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547590/header.jpg?t=1733243419",
+    "coop": true
   },
   {
     "appId": 3328230,
@@ -69286,8 +69241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Guide a single, majestic foot through a surreal, neon dreamscape in this relaxing arcade collect-a-thon. Glide across smooth floors, collect jelly beans, and unlock mysterious video rewards to a soothing lo-fi soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547210/header.jpg?t=1787997173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547210/header.jpg?t=1787997173",
+    "coop": false
   },
   {
     "appId": 2955060,
@@ -81031,8 +80986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "At Winter's End is a cozy narrative dice-rolling RPG about 12-year-old Noel growing up in the forest of spirits. Explore the forest and complete quests while rolling dice to see how Noel responds to the challenges they face.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2546090/header.jpg?t=1708895385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2546090/header.jpg?t=1708895385",
+    "coop": false
   },
   {
     "appId": 2562000,
@@ -81987,15 +81942,6 @@ export const verifiedGames: Game[] = [
     "description": "Take control of the most powerful columns indicated by the voles, string together alignments, and secure the Compost: every move can tip the balance of the game.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269430/af2fcd99a482bd6f783d74125a63de98cd543c88/header.jpg?t=1794238837"
-  },
-  {
-    "appId": 5543160,
-    "name": "Dead Week Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Play the first three days of Dead Week!Expect a lot of dialog and some short combat, with Deb's first nights as the Reaper of Marrowgate, and very important decisions to make.Your progress carries over: if you buy the game, your demo save continues in Early Access.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543160/1b6c2cc3080e9a3869a3fa1014e09314a4fa2041/header.jpg?t=1794496237",
-    "coop": false
   },
   {
     "appId": 5088880,
@@ -83560,8 +83506,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person horror maze game. Hiding &amp; Standing still is Death. Run or you are DEAD. Trapped in a realm of nightmarish mazes with your only hope of survival is to find all of the pages to the mysterious book and ESCAPE!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548330/header.jpg?t=1771917331"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548330/header.jpg?t=1771917331",
+    "coop": false
   },
   {
     "appId": 2404400,
@@ -83785,8 +83731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "RegicideX is a 3D Hack'n Slash that takes place in a dark fantasy world plagued with rotten and evil angels and possesed people who have invaded the castle of our Lord. You will have to fight in order to liberate your castle and overcome the invasion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548530/header.jpg?t=1695242075"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548530/header.jpg?t=1695242075",
+    "coop": false
   },
   {
     "appId": 2506830,
@@ -84370,8 +84316,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "As a thief who does his job well, you stumble across a mansion. What you didn't know was that this mansion belonged to the &quot;Strongest Creature In The World&quot;, Yujiro Hanma. Can you rob Yujiro's Mansion and get out alive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548070/header.jpg?t=1695517806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548070/header.jpg?t=1695517806",
+    "coop": false
   },
   {
     "appId": 2492400,
@@ -84613,8 +84559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are an infinitely jumping cube, that doesn't mean that the challenges in front of you become any easier however, sometimes it is hard to stop yourself and sometimes you go too far, but can you make it just like you were before, in one piece?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545810/header.jpg?t=1706778966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545810/header.jpg?t=1706778966",
+    "coop": false
   },
   {
     "appId": 2497040,
@@ -84676,8 +84622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The free first episode of a dystopian visual novel with RPG elements. Awaken in a secluded academy where students are stripped of their memories, develop your skills, build relationships, and uncover the truth about your past.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2546640/c43ec361e2cca558ace35b8b014efabb0da42789/header.jpg?t=1784205184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2546640/c43ec361e2cca558ace35b8b014efabb0da42789/header.jpg?t=1784205184",
+    "coop": false
   },
   {
     "appId": 2526010,
@@ -110906,15 +110852,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5542320,
-    "name": "Undercrown: Protect the Deadland Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try the first chapter of Undercrown: Protect the Deadland for free. Dig a living dungeon, grow a hungry ecosystem of monsters and hide the Dungeon Lord from waves of human heroes across 3 stages - with a legendary Fire Phoenix on your side.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542320/09a434049fe1f3bc67591da951265d1cda0662bc/header.jpg?t=1794611369",
-    "coop": false
-  },
-  {
     "appId": 5421000,
     "name": "Legacy of Pandora Demo",
     "kind": "demo",
@@ -134861,6 +134798,69 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904610/cf5e0bf3f89d7316de2b89071276daa0e94a9107/header.jpg?t=1783458047",
+    "coop": false
+  },
+  {
+    "appId": 1900490,
+    "name": "White Mirror",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A hardcore platformer, intended for speedrunners to try to beat as fast as possible !",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900490/header.jpg?t=1677173434",
+    "coop": false
+  },
+  {
+    "appId": 2091760,
+    "name": "Endometric Void",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A sci-fi shooting game, with dashing and 'freezing time' to freeze enemies in place. There is simple hip-firing for each weapon. Lastly, it's a free-to-play game. Whoever wants to play it can play it :)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091760/header.jpg?t=1661527673",
+    "coop": false
+  },
+  {
+    "appId": 1367490,
+    "name": "a completely normal dating simulation that is definitely completely sweet, innnocent and normal: SOMETHINGETH ANIVERSARY EDITION",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "a fun dating sim where you get to date stick figures! but... is that all it is? i doubt it. why don't you find out? find out just how much more there is in this game than simply a fun dating sim where you get to date stick figures? spoiler: there is also a baguette",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367490/header.jpg?t=1661538403",
+    "coop": false
+  },
+  {
+    "appId": 1588700,
+    "name": "Race me now",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Race fast, race to win, race to master, race me now!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588700/header.jpg?t=1694781157",
+    "coop": false
+  },
+  {
+    "appId": 2115510,
+    "name": "Interquel幕間折",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "【Story】 仙們叛徒夜既明為了逃避追捕，情急之下使用了傳說中能夠打破三千世界屏障的噎鳴遺骨。 當夜既明再度甦醒，極目所及除了全然陌生的異界風景外，似乎還有因緣相牽的熟悉面容……？",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2115510/header.jpg?t=1661497419",
+    "coop": false
+  },
+  {
+    "appId": 2027420,
+    "name": "Blastonier",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 2D physics-based puzzle game inspired by old flash games and arcade tasking you with shooting a ball into a cube.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2027420/header.jpg?t=1661471178",
+    "coop": false
+  },
+  {
+    "appId": 2109160,
+    "name": "PARKET Evolution (Beta)",
+    "kind": "free",
+    "genre": "Action",
+    "description": "PARKET Evolution is a 3d platformer featuring multiple game modes, various creative worlds, a unique set of characters and more.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109160/header.jpg?t=1662390439",
     "coop": false
   }
 ];
