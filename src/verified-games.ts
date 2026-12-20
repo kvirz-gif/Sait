@@ -12751,15 +12751,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5154960/d2c1e0d4c7b0572473047eb6420b04d8fcaa1f42/header.jpg?t=1793602351"
   },
   {
-    "appId": 5492700,
-    "name": "FPS Performance Lab Demo",
-    "kind": "demo",
-    "genre": "Education",
-    "description": "Free demo of FPS Performance Lab. Take an aim test in the 3D arena, see your score and the one habit that costs you the most hits, play one round of each exercise and record up to 5 CS2 matches. Not an FPS booster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492700/aaaf3ac2f563fecbae65eaaa2c3899e064de7c6b/header.jpg?t=1796769386"
-  },
-  {
     "appId": 5483270,
     "name": "Night of Vargold Demo",
     "kind": "demo",
@@ -12947,15 +12938,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Backwatt, a co-op action roguelite for 1–4 players. Stuff your backpack with guns: tesla coils need juice from a generator, shotguns just need room. Spring, summer and autumn are in — winter comes later.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467320/ad690d63e5ad984fa9306a6a5543c42c57fb80db/header.jpg?t=1793516853"
-  },
-  {
-    "appId": 5493140,
-    "name": "Doomward: Dungeon Autobattler Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493140/46ba58dcd2b6b17c4d700a551fa1191610a63d9e/header.jpg?t=1793506622"
   },
   {
     "appId": 5503560,
@@ -36790,15 +36772,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533180/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1794403311"
   },
   {
-    "appId": 5492920,
-    "name": "Share Before They Delete Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492920/13434647e3fdac1bdc2f6322eb21f575c8858829/header.jpg?t=1796238668"
-  },
-  {
     "appId": 4667030,
     "name": "Knightfall Idle",
     "kind": "free",
@@ -38947,7 +38920,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Gothic Clicker is a ARPG clicker with an emphasis on combat. Hunt and mine for ore, draw your sword and pray to the gods! Develop combat skills and crafts, upgrade weapons and gain gold. Perform harsh rites of rebirth to become stronger and fight ancient evil.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055250/header.jpg?t=1788271806"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055250/header.jpg?t=1797492676"
   },
   {
     "appId": 1850010,
@@ -39280,7 +39253,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Bring vibrant worlds to life block by block! Our revolutionary blend of Voxel Art and Color-by-Numbers lets you build stunning 3D dioramas from the ground up. As the second entry in our hit Coloring genre, this game evolves the relaxing joy of 2D coloring into an immersive 3D experience!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634590/8dad6f5f0c1c411a3dc917dbf12bc0bbb45d0e85/header_alt_assets_2.jpg?t=1796213191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634590/8dad6f5f0c1c411a3dc917dbf12bc0bbb45d0e85/header_alt_assets_3.jpg?t=1796213191"
   },
   {
     "appId": 3900660,
@@ -57333,8 +57306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Outwit your friends as the ghost or cooperate to catch it in this spooky minigame for 2-5 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499500/d97330c9dd5c99463459270ef94285f22b351b70/header.jpg?t=1767150650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499500/d97330c9dd5c99463459270ef94285f22b351b70/header.jpg?t=1767150650",
+    "coop": true
   },
   {
     "appId": 2516980,
@@ -80148,8 +80121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "LastOneStanding is an online cooperative third-person zombie shooter game. You will play as a special force soldier, using guns, grenades and whatever you got to kill as many zombies as you can. You can play solo or create a listen server to invite two other friends to take on exciting levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499950/header.jpg?t=1702542729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499950/header.jpg?t=1702542729",
+    "coop": true
   },
   {
     "appId": 2371130,
@@ -80976,8 +80949,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rhythm in rains. Realization in dreams. &quot;All the words, belong to a melody of rain. Resonating within ripples, dreams of human remain. Wading through unknown dreams, our understanding shall be gained...&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498480/header.jpg?t=1743251659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2498480/header.jpg?t=1743251659",
+    "coop": false
   },
   {
     "appId": 2649520,
@@ -84864,8 +84837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Turn-based tactical strategy with massive capital ships, frigates, gunships and fighter squads. Gather resources, research technologies, design and expand your fleet. Destroy your enemies. Single player and multi player mode, hot seat mod also available.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499320/header.jpg?t=1693978043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499320/header.jpg?t=1693978043",
+    "coop": true
   },
   {
     "appId": 2529110,
@@ -85188,8 +85161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is an immersive cinematic storytelling experience based on Scottish folklore. Become a part of the lighthouse keeper's story, and take a journey with him on the Scottish Isles. This is an exploratory application.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499150/header.jpg?t=1692860117"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499150/header.jpg?t=1692860117",
+    "coop": false
   },
   {
     "appId": 2529560,
@@ -85233,8 +85206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Viking Hiking is a cheerful 3D Platformer. Join Bøf on his adventure to reach Valhalla. Jump, dash and use the horn as you explore a lush but challenging island! Viking Hiking is a FREE game made by second year students from Breda University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497390/header.jpg?t=1699175307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497390/header.jpg?t=1699175307",
+    "coop": false
   },
   {
     "appId": 2377610,
@@ -85863,8 +85836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience the engaging and addictive Hidden Series 1 game to find the hidden objects across 40 challenging levels. We have carefully crafted the puzzles which will give the ultimate challenges unlimited fun and allow you to relax.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500610/header.jpg?t=1690607361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2500610/header.jpg?t=1690607361",
+    "coop": false
   },
   {
     "appId": 2357430,
@@ -85944,8 +85917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build and survive in Prologue to Revive &amp; Prosper, a voxel base-building strategy. Cultivate food, gather resources, and control mutants. Remodel the terrain, and flow of water, build automated factories. Unlock the entire build menu by completing the map goal! Wishlist FULL Revive &amp; Prosper game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497310/header.jpg?t=1710498702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497310/header.jpg?t=1710498702",
+    "coop": false
   },
   {
     "appId": 2470740,
@@ -86043,8 +86016,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a idle game modeled on industrial building gameplay. It will be three-dimensional, complex industrial assembly line, easy, simple plane conveyor belt. At the same time to join the battleship assembly, space campaign, character development, giant construction, trade orders and other gameplay!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497430/header.jpg?t=1729351451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497430/header.jpg?t=1729351451",
+    "coop": false
   },
   {
     "appId": 2493010,
@@ -134860,6 +134833,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A phychological horror experience of voices and screams.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190420/header.jpg?t=1668516052",
+    "coop": false
+  },
+  {
+    "appId": 4943140,
+    "name": "Studs Up! Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943140/5e029adcf2454e6b022260e015939a4d32acb823/header.jpg?t=1793163972",
+    "coop": true
+  },
+  {
+    "appId": 4056730,
+    "name": "The Glass Sea Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4056730/d85fec0d0d7dddb2fffc6b4c0519cb39a6e77b64/header.jpg?t=1787304590",
+    "coop": false
+  },
+  {
+    "appId": 4823790,
+    "name": "Kinbound Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823790/51d5ec784ac2bee188ffe6097cff550862a10d95/header.jpg?t=1784660144",
     "coop": false
   }
 ];
