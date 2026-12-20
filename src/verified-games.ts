@@ -18305,15 +18305,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5573990,
-    "name": "Chain Detonator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Two mines. One lure. A room full of robots. Try the free solo demo of Chain Detonator: prepare your trap, trigger an explosive chain reaction and escape your own blast. Includes the first campaign level, reusable lure and game options.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573990/4f393b22b3da5546a02a1dee0a4cd6054b4be745/header.jpg?t=1795462337",
-    "coop": false
-  },
-  {
     "appId": 4703980,
     "name": "Watchievements Demo",
     "kind": "demo",
@@ -23010,15 +23001,6 @@ export const verifiedGames: Game[] = [
     "description": "Roll. Claim. Mutate. Rule the board! Territory control meets roguelike fusion in 30-min clashes on a 14-tile ring. Enjoy CPU duels &amp; Daily Challenges—plus solo Rush Mode (in dev), pairing Relics, Blood Covenants &amp; carry-over cards vs. bosses. Battle friends too for wild, scream-worthy toll wars!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553480/ff31c773943919ccb56985e1de7ff7b47e74a00d/header.jpg?t=1796816596"
-  },
-  {
-    "appId": 5572450,
-    "name": "Stock Den Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572450/7a4009e645c05a1eb42542a22922662daac54db8/header.jpg?t=1795021085"
   },
   {
     "appId": 5384210,
@@ -31598,15 +31580,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498090/208caa971fd98779d2e426ecaeb10c490e242cd6/header.jpg?t=1794654836"
   },
   {
-    "appId": 5575380,
-    "name": "Sort A Lot - Sheep Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575380/f7b0a2e9d6be52b2e1cb53f7b03529a3dbeae111/header.jpg?t=1794944289"
-  },
-  {
     "appId": 5242160,
     "name": "TWENTY+",
     "kind": "free",
@@ -31653,7 +31626,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5575040,
-    "name": "我的工厂我的兵 Demo",
+    "name": "My Factory, My Army Demo",
     "kind": "demo",
     "genre": "Indie",
     "description": "Игра Steam.",
@@ -55553,7 +55526,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Land on a post-apocalyptic island. Gather, craft and grow a shack into a fortress, hold it against players and bots that raid like you, and take on the bunker bosses. Perfect for co-op weekends with friends - or play solo, PvE, PvP or Deathmatch.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1797293429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1797764622"
   },
   {
     "appId": 3301040,
@@ -55868,7 +55841,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Reinvest shop earnings in staff and faster service in this 3D idle management game. Unlock 57 shops across the game and watch their displays grow as you expand from the mall to the streets. Free to play with in-game purchases.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620220/header.jpg?t=1794732048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620220/693836c8bc8512f5d3e8da2725cd09c7ca045b5b/header.jpg?t=1797570957"
   },
   {
     "appId": 3332730,
@@ -60781,8 +60754,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Climb high up the Tower of Babel by swinging and dodging all the children of the Lord to be able to ask GOD in one once and for all because he has made you so horrible in a world 2D cartoony. Explore in the most frenetic way the sad but exciting story of our little Amalgama.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2565000/header.jpg?t=1727799017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2565000/header.jpg?t=1727799017",
+    "coop": false
   },
   {
     "appId": 2890300,
@@ -61465,8 +61438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mythic Trials is a competitive Hack'n'Slash in which each player has different skills. Battle-Royale PvP, Co-op PvE, Diablo-like items, Pet breeding, World-Boss, Rankings, Drafts and more. FREE-TO-PLAY",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566140/header.jpg?t=1752344720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566140/header.jpg?t=1752344720",
+    "coop": true
   },
   {
     "appId": 3175700,
@@ -80392,8 +80365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in the times of the Second World War II and become a real hero! Shoot, capture, win – the path to glory is paved with shells!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564660/852c126150176fa59e3529f77346b1b8c1fb66ad/header.jpg?t=1781158740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564660/852c126150176fa59e3529f77346b1b8c1fb66ad/header.jpg?t=1781158740",
+    "coop": true
   },
   {
     "appId": 2650600,
@@ -83317,8 +83290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Fairy Land&quot; is a massively multiplayer online game (MMORPG). The game provides players with a lot of different quality equipment, and the pursuit of high-level (or best) equipment is one of the most important goals for players in the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566210/header.jpg?t=1703480749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566210/header.jpg?t=1703480749",
+    "coop": false
   },
   {
     "appId": 1273710,
@@ -83659,8 +83632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to Banter, the ultimate social VR sandbox where goofy physics and good times reign supreme! Adventure, excitement, and hilarious experiences with friends await you in the Bantaverse. So, what’re you waiting for? UNMUTE THE VIDEO! Can you recognise the voice?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564460/header.jpg?t=1767627917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2564460/header.jpg?t=1767627917",
+    "coop": true
   },
   {
     "appId": 2486970,
@@ -83893,8 +83866,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "School: The Hardest RPG in Your Life is a small RPG game that is happening at a high school. You play as Eli who has learned that he needs to pass all of his classes otherwise he will have to go to Summer School for his entire summer break.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2563770/header.jpg?t=1694207172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2563770/header.jpg?t=1694207172",
+    "coop": false
   },
   {
     "appId": 2119640,
@@ -84028,8 +84001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Two minds. Two perspectives. One solution. Step into a cooperative puzzle experience where you and your partner see different sides of the same world. Communicate, connect the clues, uncover the truth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2565340/1bba89843475c101e5668f8492f4077de895f00c/header.jpg?t=1769978515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2565340/1bba89843475c101e5668f8492f4077de895f00c/header.jpg?t=1769978515",
+    "coop": true
   },
   {
     "appId": 2560040,
@@ -134861,6 +134834,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887590/8a0f792035d473669ed6d8c497c051a3345798d7/header.jpg?t=1782809977",
+    "coop": false
+  },
+  {
+    "appId": 2062930,
+    "name": "Owinka Shooter",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Owinka Shooter throws you into an action packed mad-dash through an evil facility. Get ready to fight for your escape!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062930/header.jpg?t=1715445513",
+    "coop": false
+  },
+  {
+    "appId": 2077180,
+    "name": "SCP: Daybreak",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An open-ended, SCP-based, atmospheric, exploration-focused, survival-horror game with puzzle elements and replayability, all about the When Day Breaks proposal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077180/d148d6466f64b3b9e8823c845fab364548351e05/header.jpg?t=1797114341",
+    "coop": false
+  },
+  {
+    "appId": 1801460,
+    "name": "BEST VRCADE 9000",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Small minigame experiments of differing genres rendered in low poly graphics in Virtual Reality. intended to convey a &quot;retro VR&quot; feel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801460/header.jpg?t=1673114253",
     "coop": false
   }
 ];
