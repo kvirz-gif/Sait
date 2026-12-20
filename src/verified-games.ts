@@ -1684,8 +1684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The legendary mobile multiplayer FPS Pixel Gun 3D comes to PC! Experience an enhanced world of colorful, blocky action. Featuring dozens of game modes and maps, 1500+ guns plus cross-platform multiplayer and progression.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524890/7230af207a5a3d4107d4969ac66fd2093dd6dfdf/header.jpg?t=1792184403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524890/7230af207a5a3d4107d4969ac66fd2093dd6dfdf/header.jpg?t=1792184403",
+    "coop": true
   },
   {
     "appId": 1258080,
@@ -1935,7 +1935,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Fantasy Tactical RPG revitalizing the beloved Japanese turn-based &amp; pixel art genre. Collect &amp; train a roster of mercenaries, customize your squad, and use your own strategy to save the nation of Iria. Journey through a world of plot twists where every choice you make will reshape your destiny.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526380/header.jpg?t=1794817433"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526380/header.jpg?t=1794817433",
+    "coop": false
   },
   {
     "appId": 335240,
@@ -7061,15 +7062,6 @@ export const verifiedGames: Game[] = [
     "description": "Try Eldritch Descent X for free. Fight horror creatures, monsters and bosses in a dark descent and feel the atmosphere of the full game. The demo runs on the same combat and systems as the release; the full game continues with more levels and bosses.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564980/98550ee94e77f6ef297c0beaae80ac2a10e13d69/header.jpg?t=1795339269"
-  },
-  {
-    "appId": 5512880,
-    "name": "Siberian Prison Builder Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512880/8c7d44f0cd26a048d8882592266de8f5b1576f13/header.jpg?t=1796829938"
   },
   {
     "appId": 5567830,
@@ -16862,15 +16854,6 @@ export const verifiedGames: Game[] = [
     "description": "Play Tichu in a polished digital adaptation of the 2v2 partnership card game. Compete in Ranked or Unranked online matches, challenge AI opponents across three difficulties, master special cards, and track your progress through stats, leaderboards and achievements.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290560/61a34d00af6980e826b0e2c8c6ead0512aa95ac5/header.jpg?t=1795543160"
-  },
-  {
-    "appId": 5514430,
-    "name": "大赢家 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514430/9035611a0b8e34a6f1ce0d4e011e440d330878ba/header.jpg?t=1797088233"
   },
   {
     "appId": 5161340,
@@ -45310,7 +45293,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Fantasy turn-based card battler. Time your charges, chain five-element counters and rage-fueled ultimates. Conquer 15 dungeons across three difficulty tiers, brave the trial tower, duel a ranked arena, collect 541 cards and become the Rune Master.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447060/d8669e39747305a9eeac13e9c3bb6762298dddd1/header.jpg?t=1795796397"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447060/d8669e39747305a9eeac13e9c3bb6762298dddd1/header.jpg?t=1797345996"
   },
   {
     "appId": 5049260,
@@ -45336,7 +45319,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "MOBA style champions with roguelite runs/upgrades duking it out on a dang space turtle. In this game turn based doesn't restrict your speed. Play as fast as you want solo or in PVP mode to outbuild AND out speed your opponent. Broken builds await so get on in here and theorycraft something spicy",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1796992320",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1797385515",
     "coop": true
   },
   {
@@ -45364,7 +45347,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starfall Defense is a real-time multiplayer tower defense game blending ancient mythology with cosmic sci-fi. Deploy legendary heroes like Pangu and Nuwa, trigger class synergies, and fend off alien swarms! Features 2-player co-op and ranked PvP. Free to play, pure strategy!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/0126a1b3a9fcb6b5b38f69d8a2c99aca0d827760/header.jpg?t=1796992904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/2851c3dac53ea13d456a6be125b3c5b1ee24e4ef/header.jpg?t=1797547707"
   },
   {
     "appId": 5369820,
@@ -45464,15 +45447,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469930/67c8c348e76c5055cbe04deea7fa89a38d9a0b03/header.jpg?t=1797294466"
-  },
-  {
-    "appId": 5515880,
-    "name": "LEGRADA Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515880/e896e70fa24e287315b2fa36672054b6195d5a53/header.jpg?t=1794003128"
   },
   {
     "appId": 5512030,
@@ -53762,15 +53736,6 @@ export const verifiedGames: Game[] = [
     "description": "FLICK PONG is a first-person table tennis game. Hold left click and flick the mouse through the ball: a fast flick hits hard, the direction of your flick is where it goes, and hooking your flick curves the ball. Challenge your friends online.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382620/284fcbe5ef58e5bdb941f749e2679311d5a39c63/header.jpg?t=1793769130"
-  },
-  {
-    "appId": 5512750,
-    "name": "Hide & Chisel Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512750/b477c609fae97a259495bdf9e3dd532c6b0cdce9/header.jpg?t=1793739533"
   },
   {
     "appId": 5425730,
@@ -80472,8 +80437,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grow, harvest, (steal) and sell your crops to win! Fight with your fists or grow some weapons to smack your rivals and take their crops. Gather your friends online and compete to become the best farmer-warrior in this chaotic PvP party game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525490/header.jpg?t=1728291823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525490/header.jpg?t=1728291823",
+    "coop": true
   },
   {
     "appId": 2680810,
@@ -81561,8 +81526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "What happens when you make a VR game only about Pressure Washers? From cleaning any object imaginable, playing soccer or volleyball up to flying - Under Pressure is a multiplayer playground that’s all around what you can do with a power washer in your hands.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524980/header.jpg?t=1699458453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524980/header.jpg?t=1699458453",
+    "coop": true
   },
   {
     "appId": 2256200,
@@ -84900,8 +84865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Star Legacy VR is an immersive virtual reality shooting game that incorporates intriguing Roguelike elements into gameplay. Players assume the roles of interstellar guardians who venture across diverse planets and traverse through various time zones.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526010/header.jpg?t=1705648128"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526010/header.jpg?t=1705648128",
+    "coop": false
   },
   {
     "appId": 1863550,
@@ -85206,8 +85171,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Self-Portrait is a short exploration game on a island filled with chickens in a dream. Enjoy observing the growth of chickens through four seasons, dancing chickens, and others in the coop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523620/header.jpg?t=1691802024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523620/header.jpg?t=1691802024",
+    "coop": false
   },
   {
     "appId": 2530240,
@@ -85260,8 +85225,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gensokyo suddenly plunged into a huge miasma of toxic fog, and the lands are now gloomy and lifeless. The source of these strange phenomena is the Nameless Hill, a forgotten land of sin. It's a danmaku experience full of poisons and suffocation. That means, this is a shooting game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525120/header.jpg?t=1794829782"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525120/header.jpg?t=1794829782",
+    "coop": false
   },
   {
     "appId": 2377910,
@@ -85350,8 +85315,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A game designed with the intend of speed running as the player you must fight monsters and robots and make your way through four stages and defeat all the bosses and make it to the end portal as quickly as possible",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524490/header.jpg?t=1691597530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524490/header.jpg?t=1691597530",
+    "coop": false
   },
   {
     "appId": 1902880,
@@ -134860,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Solve a series of cooperative mini-games in this interactive two-player comedy adventure: Two secret agents must learn to work together to recover a magical Aztec artifact hidden in an amusement park owned by a world-shaking multi-billionaire.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971560/header.jpg?t=1665148839",
+    "coop": true
+  },
+  {
+    "appId": 4844550,
+    "name": "Wisp: Elemental Conflict Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "You start as a simple neutral Wisp. Absorb elemental motes, add elemental effects and strengthen your abilities, build your power, and survive a world that's already at war with itself. 12 elements. 11 abilities. 12 bosses. Permanent progression. Every run, a new chance.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844550/a5e6c6310b117a64193617217906584976bd98ff/header.jpg?t=1783958201",
+    "coop": false
+  },
+  {
+    "appId": 4927260,
+    "name": "Deepforge Brawl Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Deepforge Brawl is a dwarven arena roguelite where your weapons fire themselves — you just have to survive. Charge your beard, chug your ale, dash through goblin hordes. The free demo is your first five waves: all eight dwarves, the full Forge, your first boss. Your records carry into the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927260/885b8eedf399ed386081e48e169ed262a93bfb11/header.jpg?t=1791217396",
+    "coop": false
+  },
+  {
+    "appId": 4903840,
+    "name": "Railflow Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903840/6087eb236d3f82ec73cb4c12176760bc42158a81/header.jpg?t=1783955637",
+    "coop": false
+  },
+  {
+    "appId": 4938510,
+    "name": "Descent of Yomi Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The free demo of Descent of Yomi, a Japanese-folklore roguelike deckbuilder. Play through Chapter 1 — forge your deck, cut down yokai, and master the killing blow and the &quot;rewind of the afterlife.&quot; Enjoyed it? Wishlist the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938510/9657416fe10f08671c22f8a27ebc892dc64c598d/header.jpg?t=1787895001",
     "coop": true
   }
 ];
