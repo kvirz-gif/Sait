@@ -37984,8 +37984,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It's time to grab your revolver! You are the only survivor in a world after a nuclear disaster. Don't wait for high noon. Get moving and fight mutants and zombies to get your cat back! Collect materials, craft weapons, upgrade your gear, and show those freaks they shouldn't mess with the sheriff!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582470/header.jpg?t=1764959729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582470/header.jpg?t=1764959729",
+    "coop": false
   },
   {
     "appId": 3115890,
@@ -59962,8 +59962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Chess just got an upgrade! Chess Ultimate, where precision strategy meets colorful chaos. Build your team from a roster of unique, quirky characters to defend your King while plotting your opponent’s downfall. Easy to pick up, endlessly fun to master, and a fresh take on the classic game of wits.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580000/96dd889d91294395514e5fb0cd000192cbcd0040/header.jpg?t=1795565340"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580000/96dd889d91294395514e5fb0cd000192cbcd0040/header.jpg?t=1795565340",
+    "coop": true
   },
   {
     "appId": 3037060,
@@ -60350,7 +60350,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "With core of Dungeons battle, upgrade Battle Talent's combat thrills, this co-op game brings you into VR Minecraft world to explore the unknown！Epic boss battles, rich weapons &amp; avatars, get full game Pixel Dungeon VR and be ready for more epic dungeon adventures!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194310/2ba89e17db1c9cba384cd79651d4b4e65205b9f0/header.jpg?t=1789096430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194310/8c155cb2aa3d8299440febb650a9c08a8d3f30a5/header.jpg?t=1797511760"
   },
   {
     "appId": 3194220,
@@ -64183,8 +64183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3D Survival Horror Game, in which the player has to investigate an abandoned medical research facility, while looking out for whatever danger that resides in the unknown darkness. An indie game made by a 14 year old student.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582100/header.jpg?t=1742123937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582100/header.jpg?t=1742123937",
+    "coop": false
   },
   {
     "appId": 3071290,
@@ -76369,8 +76369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After the opening of Site Samekh, only Sites 15 and 19 remain active. Complex Samekh was the most secure, but a new director hastened its downfall. As a guard, surviving the madness of anomalies is vital.Survive and find the way out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580210/header.jpg?t=1742118958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580210/header.jpg?t=1742118958",
+    "coop": false
   },
   {
     "appId": 2386560,
@@ -80077,8 +80077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Kyle's new boss, Vincent, is mischievous and eccentric. One day, Kyle bumps into his boss after work and is surprised when his superior acts kind. Later, he finds out he'd actually met his boss' twin brother, Vernon. The brothers are estranged, but what happens when they fall for the same person?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582240/header.jpg?t=1700190130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582240/header.jpg?t=1700190130",
+    "coop": false
   },
   {
     "appId": 2498480,
@@ -81004,8 +81004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Virtuar Z is a sci-fi third-person shooter game set in the future in a city full of conflict. Experience adrenaline-pumping laser combat from a third-person perspective that gives players a wider field of view, allowing for better situational awareness &amp; strategic maneuvers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581020/header.jpg?t=1719416006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581020/header.jpg?t=1719416006",
+    "coop": true
   },
   {
     "appId": 2596750,
@@ -81490,8 +81490,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build a Viking village, manage resources and guide families through generations. Develop production chains, trade with visiting merchants and defend your settlement against longship raids. Join an online guild to strengthen a shared clan base and wage asynchronous guild wars.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582880/a3dc4d438f556b883fd18f1325faf7b5bcddd237/header.jpg?t=1792971972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582880/a3dc4d438f556b883fd18f1325faf7b5bcddd237/header.jpg?t=1792971972",
+    "coop": true
   },
   {
     "appId": 5224080,
@@ -83020,8 +83020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "‘Rhythm Master’ is a new concept rhythm game in which each stage proceeds in a battle format based on a story. Collect various characters and strategize using their unique abilities to fight against various enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580100/header.jpg?t=1695969997"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2580100/header.jpg?t=1695969997",
+    "coop": false
   },
   {
     "appId": 2519450,
@@ -83173,8 +83173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dark Odyssey, an epic online rpg game that features idle playing, dungeon challenges, boss fights, character enhancing and customizations. Get ready to embark on a dark and thrilling journey, increase your power, team up with other players and save the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581200/header.jpg?t=1777367316"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581200/header.jpg?t=1777367316",
+    "coop": false
   },
   {
     "appId": 2438230,
@@ -83290,8 +83290,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience a great adventure in &quot;Super Paul World&quot; where you defeat many enemies while trying to retrieve the Cookie Nexus Core for Baker Tim. Earn experience points (EXP) to acquire various cosmetic items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581590/header.jpg?t=1704377587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2581590/header.jpg?t=1704377587",
+    "coop": false
   },
   {
     "appId": 1732920,
