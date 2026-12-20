@@ -5453,15 +5453,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661750/4d351d6f50f2ce2efdc4753f44d356fa871f3eb7/header.jpg?t=1795823095"
   },
   {
-    "appId": 5593750,
-    "name": "Penguinstead Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy incremental clicker about bringing a snowy penguin village back to life. Chop wood, spark colorful crystal chains, recruit chatty helpers, and grow your production through branching upgrades. Explore the Tree Grove and Mines in this free demo, with skill challenges and treasures to discover.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593750/1966dd4f534fbf2f20d140daa48cca9ac29edc8f/header.jpg?t=1795822946"
-  },
-  {
     "appId": 5225410,
     "name": "Tidy Up The Chocolate Factory Demo",
     "kind": "demo",
@@ -6360,15 +6351,6 @@ export const verifiedGames: Game[] = [
     "description": "Player's Eleven - Football Manager is a football management game in which you take over clubs with very different identities – from world club to talent factory to traditional club. It's up to you to write the next chapter of their story.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615020/eec2a5a46fb96e7028804cc3f6d88639ed05d863/header.jpg?t=1795538803"
-  },
-  {
-    "appId": 5591390,
-    "name": "Tabletop Classics Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591390/44af2cacee58163417bf8a5d09678057ce66b80d/header.jpg?t=1797424612"
   },
   {
     "appId": 5356580,
@@ -7730,15 +7712,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646950/fd3b74dc59a5647c0e9f967b13f77aca60eb0af0/header.jpg?t=1795127127"
   },
   {
-    "appId": 5590650,
-    "name": "The Last Duck Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590650/b38f881f00d3cb5029c9f308e6ccab39e199e7e4/header.jpg?t=1795126968"
-  },
-  {
     "appId": 5582520,
     "name": "Wandering Bard Demo",
     "kind": "demo",
@@ -7863,15 +7836,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462510/0985236372332dba13eaa24c8fa205dd55a51287/header.jpg?t=1795801748"
-  },
-  {
-    "appId": 5590790,
-    "name": "PRESIDENT Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Le pouvoir change de main. À vous de le garder.Découvrez PRESIDENT avec cette démo et prenez place autour de la table. Votre objectif est simple : vider votre main avant les autres. Posez vos combinaisons, gardez vos meilleures cartes pour le bon moment et hissez-vous au sommet du classement.Mais la présidence est fragile.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590790/602d607845f4871fad6a0f06d8a3a35726dcb30f/header.jpg?t=1795800617"
   },
   {
     "appId": 4606530,
@@ -9195,15 +9159,6 @@ export const verifiedGames: Game[] = [
     "description": "Tianyan is a Chinese xianxia sandbox action RPG. As a cultivator, you enter immortal realms, slay demons across stages. With classic story, fluid combat &amp; deep cultivation, forge your own immortality legend.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063480/493da86ce1900a277eec95c7127da8efa03ae253/header.jpg?t=1789733274"
-  },
-  {
-    "appId": 5592560,
-    "name": "ION: COREBREAK Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Pilot a combat mech in this solo survival shooter. Aim BASTION’s Gatling, dash through swarms and upgrade your weapons as you fight. Hold Solargraben for 15 minutes, face KILN-9 and earn VECTOR for future runs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592560/4511d5ab38c240e7fce649e4bdf823c9a9d078b0/header.jpg?t=1797027208",
-    "coop": false
   },
   {
     "appId": 5543480,
@@ -21604,8 +21559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crystalfall is a steampunk Action RPG where your ground loot matters and your skills offer endless procedural customization. Survive in a world destroyed by a mysterious asteroid and grow more powerful with steampunk weapons and lootable skills in an infinite endgame.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574970/23d34f202f73919a9a874dbc30bd270f4891f2aa/header.jpg?t=1784204790"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574970/23d34f202f73919a9a874dbc30bd270f4891f2aa/header.jpg?t=1784204790",
+    "coop": false
   },
   {
     "appId": 4544520,
@@ -58415,7 +58370,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Faith. Miracles. Morality. Your Avatar. Become a young god and shape the fate of all Eden. Gain followers, perform divine miracles, influence the growth of civilizations, and decide what kind of legend you will leave behind.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675220/3b60602e0a15775b451e622b369efb22b3f6cb9f/header.jpg?t=1789846495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675220/3b60602e0a15775b451e622b369efb22b3f6cb9f/header.jpg?t=1797710968"
   },
   {
     "appId": 5233970,
@@ -58748,7 +58703,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Can you survive the horror of being yourself? Play Chapter 1 of Hell Is Other People, a cute and disturbing psychological horror about identity, isolation, and the terrifying reality of being different.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961750/33d52876aeae226385bec0a901cfe3ef3980d780/header.jpg?t=1796989066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961750/33d52876aeae226385bec0a901cfe3ef3980d780/header.jpg?t=1797430403"
   },
   {
     "appId": 5194860,
@@ -77170,8 +77125,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tense survival action game where you hunt for uniquely coded containers in an abandoned container yard infested with zombies. Survive, strategize, and fight your way to Wave 10 to unleash a decisive, game-ending nuke.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2577320/header.jpg?t=1753405753"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2577320/header.jpg?t=1753405753",
+    "coop": false
   },
   {
     "appId": 2716750,
@@ -80464,8 +80419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Master the art of the Presidential Fist! Play as Blake Orama on his way to the UN. Meet terrible people and beat 'em up with STYLE! FREEZE TIME, build custom combos with fireballs, centrist uppercuts and roundhouse kicks in this quick prologue to Treachery in Beatdown City!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578270/header.jpg?t=1726147195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578270/header.jpg?t=1726147195",
+    "coop": false
   },
   {
     "appId": 2658820,
@@ -81121,8 +81076,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lively Chair Simulator is an indie multiplayer game with strange controls. Let’s see if you are suitable to be a chair.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2575060/header.jpg?t=1729501188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2575060/header.jpg?t=1729501188",
+    "coop": true
   },
   {
     "appId": 2097850,
@@ -81139,8 +81094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a Soulslike Role-playing game that uses a progress system (“leveling system”) for measuring players’ rates of success. This version of the game is a single-player mode-only game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578220/header.jpg?t=1700126445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578220/header.jpg?t=1700126445",
+    "coop": false
   },
   {
     "appId": 2434340,
@@ -81328,8 +81283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SKULLFracture is the latest creation of Nuskadamo, notorious to few, irrelevant to most, and it's a 3D fighting game that promises to leave a lasting impression on the player!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2577150/header.jpg?t=1794719860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2577150/header.jpg?t=1794719860",
+    "coop": true
   },
   {
     "appId": 2607610,
@@ -83263,8 +83218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a world of pixel art fantasy, where every building holds a unique surprise. Help the locals, dance in a side quest, and finish the main quest. But don't forget, it's your birthday at the end of the day! Have FUN!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578250/header.jpg?t=1754824684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2578250/header.jpg?t=1754824684",
+    "coop": false
   },
   {
     "appId": 2583370,
@@ -83470,8 +83425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Underlevel, you play as hordes of skeletal minions working to stop a hero from raiding the dungeon to level up and kill your boss. And as skeletons, you REALLY can't afford to lose the dental plan they provide!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574430/header.jpg?t=1724966720"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574430/header.jpg?t=1724966720",
+    "coop": false
   },
   {
     "appId": 2147110,
@@ -83686,8 +83641,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Olive's Art-Venture is a spell-slinging arena and mobbing game. Use the paper on the right side of the screen to draw shapes which then cast spells, damaging enemies and protecting you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574420/header.jpg?t=1724965786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2574420/header.jpg?t=1724965786",
+    "coop": false
   },
   {
     "appId": 2569660,
@@ -134862,5 +134817,50 @@ export const verifiedGames: Game[] = [
     "description": "An atmospheric 3D metroidvania with heavy emphasis on platforming and exploration. Use projectiles, grappling, and dash to discover hidden ruins and secrets beneath the surface.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761340/cb8150795fabf7785544ac33386cc2adce79d654/header.jpg?t=1782430946",
     "coop": false
+  },
+  {
+    "appId": 2063110,
+    "name": "Elemates",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Elemates is an action-adventure game about a rebellious girl out to prove her worth in the heroic trials of her tribe. There, she finds an unlikely ally in her grumpy guide. As a team, prevail through the mighty god Quetzal's temple and use the Band of Humility to unleash powerful, elemental spells.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2063110/header.jpg?t=1657269469",
+    "coop": false
+  },
+  {
+    "appId": 1745690,
+    "name": "Deluge: Threnody of Crashing Waves",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In the not so distant past, the Isle of Abbot underwent a mysterious evacuation event. Delve into the secrets of this unsettling place and elicit the girls' tragic fate. An interactive visual novel with psychological and lovecraftian undertones.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1745690/20eb32cf1c019edaf6228e24085454b3f78e262e/header.jpg?t=1785935195",
+    "coop": false
+  },
+  {
+    "appId": 2024860,
+    "name": "Barista: Take Away",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Drag and drop game against the clock, where you will try to make the perfect coffee for each client",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024860/header.jpg?t=1657465554",
+    "coop": false
+  },
+  {
+    "appId": 1990370,
+    "name": "Entangled",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Complete physics-based platformer puzzles as you venture deeper into an abandoned research facility responsible for developing ominously powerful quantum entanglement technology.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990370/header.jpg?t=1657215233",
+    "coop": false
+  },
+  {
+    "appId": 869260,
+    "name": "get REKTorized",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Set enemies on fire in this action based anti-grav combat racer with an arsenal of heavy and unique weapons! Solve puzzles and gain skills to unlock reinterpreted tracks of old racing games, new ships, never-seen-before racemodes and other surprises. Oh and don't forget to shoot your friends online!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/869260/header.jpg?t=1657215062",
+    "coop": true
   }
 ];
