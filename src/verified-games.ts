@@ -12895,15 +12895,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485890/e9e11eff69432b3cb2ba1619e513cd706b3aa0bf/header.jpg?t=1794426851"
   },
   {
-    "appId": 5484850,
-    "name": "The Fight Business Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Build your MMA gym in this single-player management demo. Recruit fighters, negotiate contracts, develop prospects, hire coaches and prepare your stable for fight night. Manage the risks inside and outside the cage across 12 in-game weeks of The Fight Business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484850/86e777ef1fb2728c3f37465e3c3ce54f6d3aa9ee/header.jpg?t=1793548775"
-  },
-  {
     "appId": 5146780,
     "name": "My Boba Shop Simulator Demo",
     "kind": "demo",
@@ -32146,15 +32137,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498090/208caa971fd98779d2e426ecaeb10c490e242cd6/header.jpg?t=1794654836"
   },
   {
-    "appId": 5484750,
-    "name": "Containment Shift Company Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A 1–10 player co-op horror management demo. Care for supernatural creatures, turn their materials into goods, and deal with breaches together. Share bugs and feedback to help improve the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484750/fce1de13be9ea941cf1aa5bcb8d94a9416974a43/header.jpg?t=1794652608"
-  },
-  {
     "appId": 5575380,
     "name": "Sort A Lot - Sheep Demo",
     "kind": "demo",
@@ -36274,7 +36256,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DEADSWITCH COMBAT is a fast-paced 2D multiplayer shooter. Experience action-packed combat with hundreds of weapons, vehicle combat, and plenty of team-based game modes.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/cfe2a2c02354ab673c8504078ec8f43ec23a5931/header.jpg?t=1795642954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/cfe2a2c02354ab673c8504078ec8f43ec23a5931/header.jpg?t=1797264481"
   },
   {
     "appId": 4001580,
@@ -45572,15 +45554,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore Colegio Cumbres firsthand, solve puzzles, follow clues, and answer questions tailored to different levels. An educational mystery adventure to play solo or cooperatively, featuring exploration, challenges, and secrets to uncover.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390960/13c9af2987bb0833a17a7f1ae35b5f950c53eae9/header.jpg?t=1794242740"
-  },
-  {
-    "appId": 5485500,
-    "name": "Carpoli - Car Board Game Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485500/f5f5d540d0d0ad9d525d93427957277c6efa9738/header.jpg?t=1794552941"
   },
   {
     "appId": 5447060,
@@ -84459,8 +84432,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the world of Bellus, a world where cute animals run wild in a epic battle for glory. Blast your friends with Shotguns, Rail guns, Zeus lightning bolts, Bombs, Portal Guns, and much more. This is BELLUS BATTLE. Be the last one standing!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486970/header.jpg?t=1792963395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486970/header.jpg?t=1792963395",
+    "coop": true
   },
   {
     "appId": 2367420,
@@ -85485,8 +85458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover the fun of team climbing! Explore all the secrets, shortcuts and traps! Share this adventure as a team, or do it alone.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486810/header.jpg?t=1737438676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486810/header.jpg?t=1737438676",
+    "coop": true
   },
   {
     "appId": 2495720,
@@ -134860,6 +134833,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You are a female super soldier trying to escape from the invaded base by unknown intruders. (A 2D Sci-fi Platformer, Megaman-like style, but with hack and slash.)",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212650/header.jpg?t=1669941467",
+    "coop": false
+  },
+  {
+    "appId": 4935620,
+    "name": "Screen Pet Engine Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4935620/704c8d13c03b705d3ac64f5d157fda00bae0d8d3/header.jpg?t=1784734840",
+    "coop": false
+  },
+  {
+    "appId": 4956010,
+    "name": "ZONE 47 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "ZONE 47 — атмосферный симулятор инспектора контрольно-пропускного пункта, действие которого разворачивается в карантинной зоне отчуждения. Проверяйте документы, обнаруживайте контрабанду, переживайте смертоносные выбросы и решайте, кого пропустить, а кого развернуть.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956010/66d10fde0edb8dc7000f8dbf01331e4ebfb6f36f/header.jpg?t=1784743718",
+    "coop": false
+  },
+  {
+    "appId": 4935840,
+    "name": "Ready Set Metro! Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4935840/e2c11ab898e9c0e6a7af28b02778fef26b99d06c/header.jpg?t=1785144817",
     "coop": false
   }
 ];
