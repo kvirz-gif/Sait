@@ -11932,15 +11932,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497290/1c15fa26cde526e5020b1c163dfd426cf2b7cf8e/header.jpg?t=1793868739"
   },
   {
-    "appId": 5504490,
-    "name": "Too Many Roaches Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo: the kitchen table at night. Switch on the light, aim, and your slipper swings on its own. Squash roaches until your nerves give out, buy the fly swatter when the flyers take off, beat Batya and see how many are still in the kitchen. Your progress carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504490/9b4b38b52ccc87d03f2f49093f8483f55d9796be/header.jpg?t=1794574595"
-  },
-  {
     "appId": 5428960,
     "name": "Castle Wars: Legacy Demo",
     "kind": "demo",
@@ -12911,15 +12902,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of Backwatt, a co-op action roguelite for 1–4 players. Stuff your backpack with guns: tesla coils need juice from a generator, shotguns just need room. Spring, summer and autumn are in — winter comes later.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467320/ad690d63e5ad984fa9306a6a5543c42c57fb80db/header.jpg?t=1793516853"
-  },
-  {
-    "appId": 5503560,
-    "name": "Rage Trip Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Try Rage Trip for free: three punishing solo levels, plus Shared Fate co-op for 2-4 players where one fall sends everyone back to the start. Dodge saws and spikes while prerecorded voice taunts mock every mistake.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503560/521f494cee4c4f466293c5d4c92c666c39e0c445/header.jpg?t=1797617634"
   },
   {
     "appId": 5338910,
@@ -32200,15 +32182,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294230/b3dd9c8a635321aeeb33235b3df9de89aeb53881/header.jpg?t=1795231586"
   },
   {
-    "appId": 5503280,
-    "name": "Auto Mutant Creatures Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503280/0f562b4a8ab1ad682c9e476f71ea3abf20c35074/header.jpg?t=1794555595"
-  },
-  {
     "appId": 5556000,
     "name": "Escape the Playground Demo",
     "kind": "demo",
@@ -43033,7 +43006,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Prime World Classic is a game recreated by fans of the original Prime World. The game combines two genres at once — RPG and MOBA. Manage the castle, gather the strongest builds for your heroes, and secure victory on the battlefields! The product is under development.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3684820/fff429def34f1f17fe82e1a41f62101e19f943ba/header.jpg?t=1793374957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3684820/fff429def34f1f17fe82e1a41f62101e19f943ba/header.jpg?t=1797326832"
   },
   {
     "appId": 3653960,
@@ -51600,8 +51573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The August Before: Chapter One is the first chapter in a meditative narrative 3D puzzle about cleaning up, sorting out and packing up your life before moving on. Clean up and don’t forget your old belongings on your way to the new life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516940/header.jpg?t=1764685037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516940/header.jpg?t=1764685037",
+    "coop": false
   },
   {
     "appId": 3402270,
@@ -52464,8 +52437,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A fast-paced typing game in a restaurant setting, where you’ll both cook &amp; serve food to hungry customers, all done by TYPING. Play through the Italian restaurant and get a taste of The Chef's Shift!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516920/header.jpg?t=1775552212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516920/header.jpg?t=1775552212",
+    "coop": false
   },
   {
     "appId": 1848910,
@@ -53825,15 +53798,6 @@ export const verifiedGames: Game[] = [
     "description": "The first pack opening defense game demo where you can play with friends! Crack booster packs to build your fleet, defend your core, and aim your own cannon while your stations fire. 1-4 player online co-op, short runs, hundreds of unlocks. Set in the Contested Space universe.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507330/45b9e800f14a7fa56d0a4ebb4740a4eb3e31f196/header.jpg?t=1793750770"
-  },
-  {
-    "appId": 5504480,
-    "name": "Celeforge Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Summon and merge random heroes to create mightier heroes and fend off incoming waves of enemies! Upgrade your heroes and discover diverse relics to forge your ultimate build! It's time to conquer the Abyss!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504480/8f77d5296950680a99b94f9f2515ff0dcca422d7/header.jpg?t=1793750216"
   },
   {
     "appId": 5512750,
@@ -57189,8 +57153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Heroes &amp; Redemption is a rogue-lite bullet-hell where you face hordes of enemies, annihilate them, learn new abilities and enhance your skills. Explore different regions, acquire new companions and embark on adventures again and again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516980/header.jpg?t=1748603979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516980/header.jpg?t=1748603979",
+    "coop": false
   },
   {
     "appId": 3177070,
@@ -64506,8 +64470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Unleash your power in Dark Lord, a roguelike RPG filled with strategy, adventure, and sardonic wit. Rule your growing realm with an iron fist in Story Mode, dive deep into the legends created by other players, or forge your own in Community Stories Mode!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515030/header.jpg?t=1792171434"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515030/header.jpg?t=1792171434",
+    "coop": false
   },
   {
     "appId": 3132110,
@@ -81066,8 +81030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into VR-exclusive Salaryman RESCUE!, a puzzle-management game set in the neon streets of Tokyo. Guide inebriated salarymen to safety, manipulate coin-operated machines, dodge bustling traffic, and thwart UFO abductions, all while soaking in the unique citypop atmosphere!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2514800/header.jpg?t=1745600919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2514800/header.jpg?t=1745600919",
+    "coop": false
   },
   {
     "appId": 2095890,
@@ -81462,8 +81426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight through a corrupted city, battling over 50 unique enemies and powerful bosses. Arm yourself with an arsenal of weapons and uncover mysterious power-ups as you strive to liberate the city from the clutches of the mind-altering BYLE.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517000/header.jpg?t=1698752750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517000/header.jpg?t=1698752750",
+    "coop": false
   },
   {
     "appId": 2326420,
@@ -84567,8 +84531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A couch co-op multiplayer game, where the goal is to grab the crown and keep it on your head for as long as possible to win the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516780/header.jpg?t=1714418394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2516780/header.jpg?t=1714418394",
+    "coop": true
   },
   {
     "appId": 2427540,
@@ -85458,8 +85422,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Forest of Conx: A spooky noir styled survival horror tower defense game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513810/header.jpg?t=1721669360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513810/header.jpg?t=1721669360",
+    "coop": true
   },
   {
     "appId": 2519470,
@@ -85638,8 +85602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bouncers is a single player retro styled action game that has you avoiding enemies to climb the leaderboard. The bouncer will bounce around the screen in random directions and multiply over time, but more enemies for example the asteroid will appear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517800/header.jpg?t=1790660546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517800/header.jpg?t=1790660546",
+    "coop": false
   },
   {
     "appId": 2513890,
@@ -85647,8 +85611,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The heroic penguin pulled the legendary club from the rock. pass the ordeal! Revenge on humans! Save Antarctica in crisis! The Penguin Game2 : Lies of Penguin is an action game made with a deep impression of the soul-like genre. Challenge a total of 7 types of boss battles!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513890/header.jpg?t=1691394199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513890/header.jpg?t=1691394199",
+    "coop": false
   },
   {
     "appId": 2447190,
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Hold the sun in your hand in this fast-paced arcade game. Play as a magnifying glass and cook swarms of bugs before time runs out. Chain ignitions, defeat tier bosses, and spend your Sparks on upgrades tree to unlock explosive criticals, burn trails, and smoldering spore clouds.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929740/2a0db0d043d9bc8febc2b0974520791cef78ee0a/header.jpg?t=1784168538",
+    "coop": false
+  },
+  {
+    "appId": 2124570,
+    "name": "Dark Throne : The Queen Rises",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Exhilarating Attacks and Thrilling Battles!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124570/header.jpg?t=1665753929",
+    "coop": false
+  },
+  {
+    "appId": 2150510,
+    "name": "Fantasia Medieval",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A short Visual-Novel, made with Artificial-Inteligence art, about a party of adventurers on a medieval setting.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2150510/header.jpg?t=1726798070",
+    "coop": false
+  },
+  {
+    "appId": 2056690,
+    "name": "Camp Laughter",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A single player, low-poly horror game about escaping a killer-infested campground",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2056690/header.jpg?t=1665672464",
+    "coop": false
+  },
+  {
+    "appId": 2165340,
+    "name": "Quiz.com",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Play 1000s of free quizzes. Challenge your friends on any device. Use phones or tablets as controllers and compete in multiple question types. Stream friendly!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165340/header.jpg?t=1670237262",
     "coop": false
   }
 ];
