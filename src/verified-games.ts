@@ -8648,7 +8648,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5512180,
-    "name": "圆神demo",
+    "name": "Orb God Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
@@ -77178,8 +77178,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Light in the Darkness tells the story of a working-class family of Polish Jews in France during the Holocaust. It is the first videogame to portray the Holocaust, releasing free for educational purposes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520950/header.jpg?t=1706336978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520950/header.jpg?t=1706336978",
+    "coop": false
   },
   {
     "appId": 2467510,
@@ -80166,8 +80166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Stacks:Jungle is an engaging adventure card game set in the lush heart of the jungle. Unlock new cards with booster packs, combine them to uncover craft recipes, build amazing structures, venture into uncharted territories, make new friends, discover hidden treasures, and so much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522060/header.jpg?t=1733838148"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522060/header.jpg?t=1733838148",
+    "coop": false
   },
   {
     "appId": 2630380,
@@ -80211,8 +80211,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short point-and-click adventure game set in a comedic medieval fantasy world, deliberately reminiscent of the great classics from the 80s / 90s, with a specific sweet spot for LucasArts production.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520280/header.jpg?t=1701938744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520280/header.jpg?t=1701938744",
+    "coop": false
   },
   {
     "appId": 1142020,
@@ -83766,8 +83766,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this multiplayer horror game, a loving couple receives an invitation from a wealthy man for an event. Despite my concerns, she insists on going. To protect her, I decide to secretly join and keep her safe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520870/header.jpg?t=1742304537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520870/header.jpg?t=1742304537",
+    "coop": true
   },
   {
     "appId": 2548330,
@@ -83838,8 +83838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Outbreak is the demo version of FatalZone, a bullet heaven zombie apocalypse shooter where you'll have to upgrade your base, hone your mercs' skills, and put them to the test to survive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523250/header.jpg?t=1729061626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523250/header.jpg?t=1729061626",
+    "coop": false
   },
   {
     "appId": 2581200,
@@ -84189,8 +84189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is the free prologue version of Entropic Decay, a fast paced, but slow burn horror/action FPS inspired by games from the late 90's through early 2000's. Enter volatile scenarios filled with danger, from both the living and the dead, where wits are as crucial as brawn...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519880/header.jpg?t=1694756401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519880/header.jpg?t=1694756401",
+    "coop": false
   },
   {
     "appId": 2561230,
@@ -85233,8 +85233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ontdek hoe het Romeinse aquaduct van Nijmegen en Berg en Dal eruit moet hebben gezien. Bezoek verschillende locaties langs het traject, van de bron tot de waterbak in het Romeinse legerkamp.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2521190/header.jpg?t=1691757999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2521190/header.jpg?t=1691757999",
+    "coop": false
   },
   {
     "appId": 869400,
@@ -85251,8 +85251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defense game in which you build towers to block enemies from approaching.Action game in which you control a hero to eliminate monsters.An innovative 'Action-Defense' game created by merging two game genres !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522530/header.jpg?t=1720613481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522530/header.jpg?t=1720613481",
+    "coop": false
   },
   {
     "appId": 2525120,
@@ -85395,8 +85395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the endlessly generated dungeon as you kill monsters, level up, and collect loot in this first-person dungeon crawler. Magic items improve your character's stats so that it's easier to use better equipment and learn better spells. You choose how your character progresses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519470/header.jpg?t=1692342947"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2519470/header.jpg?t=1692342947",
+    "coop": false
   },
   {
     "appId": 2207750,
@@ -123424,15 +123424,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5510710,
-    "name": "Blood of Rome Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510710/ab3c6f89565b4e7fc00cf3b4eda35bbc9d8dace3/header.jpg?t=1795740416",
-    "coop": false
-  },
-  {
     "appId": 5467070,
     "name": "Roma 2443 - RTS",
     "kind": "demo",
@@ -134861,5 +134852,14 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879270/d32dc6545635a52ca8ef365dca4e89bae9e4d3d7/header.jpg?t=1784074741",
     "coop": false
+  },
+  {
+    "appId": 1971560,
+    "name": "A Steak Temple Panic",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Solve a series of cooperative mini-games in this interactive two-player comedy adventure: Two secret agents must learn to work together to recover a magical Aztec artifact hidden in an amusement park owned by a world-shaking multi-billionaire.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971560/header.jpg?t=1665148839",
+    "coop": true
   }
 ];
