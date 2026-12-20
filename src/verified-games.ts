@@ -11914,15 +11914,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5502410,
-    "name": "Wave & Sort: The Magic Wand Shop Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You're locked in the last wrecked room of a wand shop. Flick your wand to read each wand's patron and wood, shelve 150 wands, put the room back together and calm the earth spirits. Restore the room and the master's wand is yours to try.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502410/2332ac08b1eab95a2fb2cb68fbea2106dba61c56/header.jpg?t=1794637218"
-  },
-  {
     "appId": 5356230,
     "name": "CAPITALIUM Demo",
     "kind": "demo",
@@ -12227,15 +12218,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192290/b23922da998d63071b7fad66f0e504015374c7b6/header.jpg?t=1793733682"
-  },
-  {
-    "appId": 5502110,
-    "name": "Reperta Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502110/11942ec3d5c49f8ee28bd66d3bbea2cb06fdfa7f/header.jpg?t=1794871805"
   },
   {
     "appId": 5466140,
@@ -12992,15 +12974,6 @@ export const verifiedGames: Game[] = [
     "description": "Scratch tickets, merge cash 2048-style, and set off chains of rockets, TNT, and lightning to afford your next ticket. Build broken combos with dozens of lucky charms in a neon-soaked roguelike about chasing the big win, and what it really costs.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501660/e80c68ba344f029da6efa4f86cc7b258d7155e12/header.jpg?t=1797295366"
-  },
-  {
-    "appId": 5501880,
-    "name": "Catnip Wars Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Defend a catnip farm in this tower-defense demo. Build turrets, walls and generators as a scrap-metal Catbot, repair what the monsters break, and hold out solo through the first 20 waves. The full game adds online co-op for up to four players, endless waves and a Sandbox mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501880/37de5d1c90829e18183b91c7f56620d6f7e26a59/header.jpg?t=1797459537"
   },
   {
     "appId": 5493020,
@@ -26760,8 +26733,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fast. Bloody. 8-Player Mayhem. Dominate. Taunt. Repeat. Free. No strings attached. Ever.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512160/header.jpg?t=1770664578"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512160/header.jpg?t=1770664578",
+    "coop": true
   },
   {
     "appId": 4176260,
@@ -42304,7 +42277,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Start as a nobody and become a legend before old age claims you in this incremental RPG. Fight hordes in idle combat, plan your days, and train your skills. Grow your soul and unravel a dark plot across generations. Every life reshapes the world, and one will finish what the rest began.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694760/c8119347d181a1088598382bf63069b70e2582f5/header.jpg?t=1791486450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694760/c8119347d181a1088598382bf63069b70e2582f5/header.jpg?t=1797530972"
   },
   {
     "appId": 3791580,
@@ -42313,7 +42286,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Heal instead of fight. A co-op action JRPG inspired by SNES classics, for up to three on one screen or online. Play instruments to calm the angry creatures of an Asian fantasy world, and watch each one become a friend who brings a little more hope.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791580/5948c3258e6e23d9fdb997cde903a332e7d83ace/header.jpg?t=1797035158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791580/5948c3258e6e23d9fdb997cde903a332e7d83ace/header.jpg?t=1797482213"
   },
   {
     "appId": 5187170,
@@ -42358,7 +42331,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a hacker building cyber defense systems in this retro-futuristic strategy tower defense game. Build your firewall using limited compute power and sector space, connect mods, fight along your defenses running programs and expand to new sectors to protect the Grid from ever-growing chaos.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797294970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797595455"
   },
   {
     "appId": 5088330,
@@ -42457,7 +42430,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "FOX ARCANA is a pixel art roguelike survivor. You play a fox against hordes of monsters, backed by the creatures you free, in a world that shifts to a new season with every boss you defeat.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326000/8280b6522ddfe9a76b7a01fdd8f026ba45639432/header.jpg?t=1797228185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326000/8280b6522ddfe9a76b7a01fdd8f026ba45639432/header.jpg?t=1797426557"
   },
   {
     "appId": 5257530,
@@ -45374,15 +45347,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a generation ship from Dust to Thrust! Place cards on your sectors, win advanced sectors and expeditions at auction and juggle six supplies in a fast, funny strategy card game. Play bots or friends online, or fly together in the Generation Fleet co-op mode.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006020/570ea4838f91b3b67c4c7d299ea174ba78746590/header.jpg?t=1794252949"
-  },
-  {
-    "appId": 5502250,
-    "name": "Grim Deck Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502250/8920a603e9d9ad9f2e79778c6ebf8c51b68ad1e3/header.jpg?t=1794251258"
   },
   {
     "appId": 5390960,
@@ -68259,8 +68223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "TriFute, a unique button soccer game, allows you to play dynamic matches against online opponents or local multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512510/header.jpg?t=1722981714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512510/header.jpg?t=1722981714",
+    "coop": true
   },
   {
     "appId": 3030010,
@@ -69321,8 +69285,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Enter an MMORPG where skateboarding is tied directly to combat, gathering, and crafting. Level up elemental skills, chase rare drops, and build your legend as an early player. Play how you want with optional PvP, zero pay-to-win, and frequent updates shaped by the community.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512620/header.jpg?t=1751884501"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512620/header.jpg?t=1751884501",
+    "coop": false
   },
   {
     "appId": 2410490,
@@ -73875,8 +73839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "『DORONKO WANKO』 is a DORONKO Action Game. In this game, You can become a cute, innocent Pomeranian, make your master's home messy and dirty. &quot;Will the master be angry with me?&quot; Don't worry. Because you are a sweet doggie.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512840/header.jpg?t=1753327876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512840/header.jpg?t=1753327876",
+    "coop": false
   },
   {
     "appId": 2850350,
@@ -84234,8 +84198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Potions and Emotions is a creative game where you play the conscience of the villain. Join Thalia—a fae with big ambitions—who intends to take over a town hidden in a magical forest. Whether her shoulder angel or devil, you get to guide her actions and witness the consequences of your choices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512250/header.jpg?t=1695072154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512250/header.jpg?t=1695072154",
+    "coop": false
   },
   {
     "appId": 2542450,
@@ -84927,8 +84891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Explore the mysterious Olyn Island! Play against other players and use cute animal heroes towards victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512860/header.jpg?t=1695788886"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512860/header.jpg?t=1695788886",
+    "coop": true
   },
   {
     "appId": 2545810,
@@ -123550,15 +123514,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5503060,
-    "name": "Nori2 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503060/fb01741b86232da1c3d57e54a158d1a8ac88dd2b/header.jpg?t=1793818570",
-    "coop": true
-  },
-  {
     "appId": 3980320,
     "name": "Switch Girl: Special Rescue Beauty - Demo",
     "kind": "demo",
@@ -134860,6 +134815,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Home alone in the American midwest, there's a storm coming and something's trying to break into your house at night.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135560/header.jpg?t=1679064102",
+    "coop": false
+  },
+  {
+    "appId": 4639500,
+    "name": "This Week Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639500/ff0386de136ebef43b106496a241a749438e47d2/header.jpg?t=1784197214",
+    "coop": false
+  },
+  {
+    "appId": 4774450,
+    "name": "One More Spin Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774450/1455ad3f38bf0a1f4473d931fc51536ae4c633f6/header.jpg?t=1784187399",
+    "coop": false
+  },
+  {
+    "appId": 4923690,
+    "name": "Market at Moonfall Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Build a thriving fantasy marketplace by day, then defend it from monsters by night in this cozy management game with action, strategy, and endless customization.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923690/7ada0376d5a7fbb1534096b0ff83589f4fd4b620/header.jpg?t=1787371325",
+    "coop": false
+  },
+  {
+    "appId": 4885000,
+    "name": "The Fool Protocol Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4885000/43230e41fc553f958dd9c317279c0e5827672cd7/header.jpg?t=1784170231",
+    "coop": false
+  },
+  {
+    "appId": 4929740,
+    "name": "Fire Bug Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Hold the sun in your hand in this fast-paced arcade game. Play as a magnifying glass and cook swarms of bugs before time runs out. Chain ignitions, defeat tier bosses, and spend your Sparks on upgrades tree to unlock explosive criticals, burn trails, and smoldering spore clouds.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929740/2a0db0d043d9bc8febc2b0974520791cef78ee0a/header.jpg?t=1784168538",
     "coop": false
   }
 ];
