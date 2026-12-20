@@ -13201,15 +13201,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494670/f581f27a0221d509390b2b92409a896bf7a69af9/header.jpg?t=1797327227"
   },
   {
-    "appId": 5480790,
-    "name": "World Estate Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480790/dd11275959cd7dc9ea9261dbce581d60c416aa67/header.jpg?t=1793434086"
-  },
-  {
     "appId": 5500760,
     "name": "Flesh Mill Demo",
     "kind": "demo",
@@ -15082,15 +15073,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403600/99e709f20aff22690d71f61396981742be27e28a/header.jpg?t=1793414276"
   },
   {
-    "appId": 5480530,
-    "name": "Myriad Gambit Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try a complete run of Myriad Gambit, a single-player auto battler inspired by Chinese mythology. Choose from four heroes, build a seven-slot formation with four tribes and neutral cards, and face minor bosses and a final trial. Easy difficulty, tiers 1–6.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480530/c95829399d8756fbbcf9658e6011117a4f8712e6/header.jpg?t=1794238145"
-  },
-  {
     "appId": 5410040,
     "name": "Who's Driving? Demo",
     "kind": "demo",
@@ -15611,15 +15593,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476670/daf15e0052f474305e6ab67b639617c077e3ebcc/header.jpg?t=1793274104"
-  },
-  {
-    "appId": 5481570,
-    "name": "Circuits: VLSI Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Draw metal, polysilicon, and contacts to connect circuits on a silicon chip. Try the first 10 puzzles, covering wires, crossings, resistance, and signal delay. Check your work against simulated waveforms and target signals.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481570/37e370dd5ad34a28cb2b05f199187371aa19c690/header.jpg?t=1793260159"
   },
   {
     "appId": 5409500,
@@ -16527,8 +16500,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3d arcade game in which you play the machines in your store to upgrade them and get ready for opening day. All games are created by students and alumni from Game Design and Interactive Media at West Virginia University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484980/867fa279d8b4c8287c81129f712291f1915917ff/header.jpg?t=1781025957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484980/867fa279d8b4c8287c81129f712291f1915917ff/header.jpg?t=1781025957",
+    "coop": false
   },
   {
     "appId": 3886350,
@@ -18410,15 +18383,6 @@ export const verifiedGames: Game[] = [
     "description": "How well do you really know your friends? Answer questions about each other, then survive 30+ chaotic co-op challenges. An online party game for 1–8 players that will make or break friendships.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561740/441d57b2e80d7c090eecb889719efb993c0f2ffe/header.jpg?t=1796501657"
-  },
-  {
-    "appId": 5481190,
-    "name": "Burger Truck Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run a burger truck with a keyboard and mouse or in PC VR. Take orders, grill beef or chicken, and box up your first burgers. Both modes share 30 minutes of active play. Your saved kitchen carries into the full game on the same PC and Steam account.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481190/45a4bc9262293159b615ab094e1f1aa62804ad37/header.jpg?t=1795193081"
   },
   {
     "appId": 5102260,
@@ -32263,15 +32227,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/b3e5e1178dbddca5dfcd0d5a3224eb6b2b396165/header.jpg?t=1797090900"
   },
   {
-    "appId": 5482730,
-    "name": "Project Babel Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Falling-block puzzles meet typing, rune combos and strategic builds. Play the opening of the Void Diary, take on local challenges, try the basic map editor and choose Oaths to raise the Heat in this free demo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482730/54b7245818020b82cee8df2e199a4e2e6fa6f8ac/header.jpg?t=1795585470"
-  },
-  {
     "appId": 5487820,
     "name": "World of Stick",
     "kind": "free",
@@ -35437,7 +35392,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Gaunts Gambit is a multiplayer first person shooter game. Set in an abandoned school left empty because of a rampant virus, former students sneak back in fighting over control of the grounds and buildings.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3430480/0675a4dcb3e7e3ce86c32e61f6c18665f6a364bc/header.jpg?t=1796294930"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3430480/0675a4dcb3e7e3ce86c32e61f6c18665f6a364bc/header.jpg?t=1797497961"
   },
   {
     "appId": 3991680,
@@ -35959,7 +35914,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A Sort the Court like, where you play as a Demon Lord in a Dungeon. Fun and simple sound and art design. Make decisions by giving Yes or No answers to every creature that comes to you. Grow your Dungeon, keep your minions happy, earn Gold and be Good or Bad.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056660/204ab02b9d1f6c7a57670c4846d5e53c7fcff1ca/header.jpg?t=1759341257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056660/204ab02b9d1f6c7a57670c4846d5e53c7fcff1ca/header.jpg?t=1797360396"
   },
   {
     "appId": 4008720,
@@ -62413,15 +62368,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288230/93fc99816a93eb9b6d06532e47c89384272d371c/header.jpg?t=1795396378"
   },
   {
-    "appId": 5481710,
-    "name": "Tidy Up Ltd.: A Cozy Co-op Cleanup Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481710/e84947fdcc2d6af1c779d76b8788cb8e6d3079eb/header.jpg?t=1794701260"
-  },
-  {
     "appId": 5387790,
     "name": "Gnome Dome",
     "kind": "free",
@@ -64119,8 +64065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced 2D action platformer where mastery matters more than grinding. Switch between Ivy and Lara, two characters with distinct combat styles, and push through precision platforming, enemy encounters, and time-based challenges where every move counts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486240/header.jpg?t=1782015954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486240/header.jpg?t=1782015954",
+    "coop": false
   },
   {
     "appId": 3138980,
@@ -64623,8 +64569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Charles has always dreamed of one day becoming a master dancer. The only thing in his path? The cost! Charles must harvest pollen until he has defeated the biggest and baddest dancers in the world. Can he bee the very best? That no one ever was? It's up to you! 🐝",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485090/header.jpg?t=1763989259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485090/header.jpg?t=1763989259",
+    "coop": true
   },
   {
     "appId": 3029450,
@@ -78186,8 +78132,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short visual novel about dealing with loss. You explore a festival filled with old memories and regret. Where the voices of the dead never stay quite dead. Will you manage to change, before it's too late?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483250/header.jpg?t=1704481259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483250/header.jpg?t=1704481259",
+    "coop": false
   },
   {
     "appId": 2338070,
@@ -80850,8 +80796,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The power is at your fingertips! Take control of a powerful Chronomancer in this mysterious puzzle-platformer. Explore the Chronical school to discover its secrets and learn new spells. Can you save all of the professors and reveal the mystery of the Time Loop?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484810/header.jpg?t=1751124902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484810/header.jpg?t=1751124902",
+    "coop": false
   },
   {
     "appId": 2685150,
@@ -82236,8 +82182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "The jolliest Mini Golf &amp; Arcade Tycoon game! Design and Play your own courses. Manage arcade ticket prizes, food stalls, staff and much more to satisfy your park guest's every need. Customize, decorate and explore your park in first-person.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484340/header.jpg?t=1760703532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484340/header.jpg?t=1760703532",
+    "coop": false
   },
   {
     "appId": 2367560,
@@ -84153,8 +84099,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the world of Lil Johnny, a thrilling 3D platformer adventure designed by our high school class! Get ready to embark on an extraordinary journey alongside our courageous protagonist, Lil Johnny, as he finds himself in an unknown realm after falling through a mysterious portal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486400/header.jpg?t=1695732318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486400/header.jpg?t=1695732318",
+    "coop": false
   },
   {
     "appId": 2566210,
@@ -85872,8 +85818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Survive the Zombies War in this RPG game of Apocalypse and Survival",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485460/header.jpg?t=1707105944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2485460/header.jpg?t=1707105944",
+    "coop": true
   },
   {
     "appId": 2142400,
@@ -134860,6 +134806,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Nocturne Hollow is a gothic mystery visual novel demo featuring the complete opening and Episode One. Explore the currently available areas of Hollow Veil, uncover memories and supernatural clues, and begin the introductory paths for Lucian, Evelyn, and Damien.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873440/42d893d0560064e35fb34dd7c98e76aca2343143/header.jpg?t=1784798028",
+    "coop": false
+  },
+  {
+    "appId": 2162220,
+    "name": "CRAP",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A Card Multiplay Auto Battler. Choose your Hero. Select a Supporter and start searching for an enemy. Choose wisely between Artefacts, Statcards and Weapons to win against your oponent. Win the Best of 3 and get Rankpoints ;)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162220/header.jpg?t=1726598625",
+    "coop": true
+  },
+  {
+    "appId": 2211750,
+    "name": "Bounty",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A sci-fi first-person shooter with a dynamic deployable cover system. A demo level from our game Bounty.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211750/header.jpg?t=1670016339",
+    "coop": false
+  },
+  {
+    "appId": 2119160,
+    "name": "Slurpies FREE",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Snake, slither, SLURRPP! Chill out with your friends in this free multiplayer arcade game. Relax as you grow your colorful space snake by eating lots of food and avoiding playful baddies and other players. How long can you grow your Space Slurpie?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2119160/header.jpg?t=1728841053",
+    "coop": true
+  },
+  {
+    "appId": 2135690,
+    "name": "Ticy Adventure Club",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "本作是2d剧情向角色扮演恐怖游戏。在本作设定中，玩家将扮演灵异探险社的社员，分工调查被委托的事件，探索场景，寻找线索，并最终解决委托中灵异作祟的问题。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135690/4ecae1976191c2ba7fdc9b9369c3cc8773b390f2/header.jpg?t=1790370142",
+    "coop": false
+  },
+  {
+    "appId": 2177700,
+    "name": "Missing Pictures : Abel Ferrara",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "For every movie made, dozens of pictures remain missing forever. The VR documentary experience MISSING PICTURES: Abel Ferrara gives the director a chance to tell the story that would otherwise never be told.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2177700/header.jpg?t=1789483113",
+    "coop": false
+  },
+  {
+    "appId": 2212650,
+    "name": "Zako Slayer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You are a female super soldier trying to escape from the invaded base by unknown intruders. (A 2D Sci-fi Platformer, Megaman-like style, but with hack and slash.)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212650/header.jpg?t=1669941467",
     "coop": false
   }
 ];
