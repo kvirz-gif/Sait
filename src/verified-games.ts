@@ -5183,15 +5183,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578650/15ee162069da15f74df281933b05cd48dbf225e8/header.jpg?t=1797623394"
   },
   {
-    "appId": 5554870,
-    "name": "Blast Front Azul Sol Force Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play stages 1 and 2 of Blast Front Azul Sol Force in this free side-scrolling shooter demo. Move, shoot and change speed to clear the stages and improve your score. Supports English and Japanese.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554870/13e3f18a88e7f4a13d9415450804ce143fc560fc/header.jpg?t=1795983043"
-  },
-  {
     "appId": 5205170,
     "name": "LingoRogue Demo",
     "kind": "demo",
@@ -6407,15 +6398,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591390/44af2cacee58163417bf8a5d09678057ce66b80d/header.jpg?t=1797424612"
   },
   {
-    "appId": 5554750,
-    "name": "Vapeur & Rouages Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554750/57164c6f540e025d44e03cdaef53d889c8c04081/header.jpg?t=1795537512"
-  },
-  {
     "appId": 5356580,
     "name": "Circulopolis: The Commissioner of Transition",
     "kind": "free",
@@ -7611,15 +7593,6 @@ export const verifiedGames: Game[] = [
     "description": "独树一帜的趣味技能机制，经典四人掼蛋玩法焕新登场独创全新策略技能，颠覆传统掼蛋对局逻辑两两组队并肩作战，默契配合掌控牌局节奏自建房间or随机匹配，切磋牌技，争夺奖励精致二次元角色形象，别具一格的技能牌局体验丰富的角色技能交互表现，对局乐趣层出不穷【游戏介绍】随时随地来一局，轻松欢快的技能掼蛋！——《争王·技能掼蛋》demo上线。【游戏玩法】游戏的核心循环完美融合了“经典棋牌”与“技能策略”：异能觉醒，技能介入： 最大的变革在于“技能”的加入。每场对局前，你可以选择出战角色。在牌局的关键时刻，使用角色专属技能！原汁原味的掼蛋博弈： 保留了最纯正的掼蛋规则，你需要与队友默契配合，通过顺子、同花顺、炸弹等牌型压制对手，争做“头游”。",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470310/407cb9aea1cce32d480e0f06ba2aba7ff0c77443/header.jpg?t=1795169784"
-  },
-  {
-    "appId": 5555050,
-    "name": "Shield Line: Riot Police Tactics Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the six training missions of Shield Line: Riot Police Tactics. Read the crowd, form your shield line, negotiate or intervene, and see how every decision shapes the next morning's headline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555050/fdf47bdfc5e76deb15c49638947c7e1f439bc07d/header.jpg?t=1796737553"
   },
   {
     "appId": 4944120,
@@ -9321,15 +9294,6 @@ export const verifiedGames: Game[] = [
     "description": "An incremental multiboxing game where you run every game at once on one PC. Build a grid case, pull games from blind boxes, place keyboard plugins, and raise Keysprites to hit keys for you. This free demo covers the first two generations (22 games).",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560150/d5589da1d85d23eaf37f0926871efaa596576796/header.jpg?t=1796475286"
-  },
-  {
-    "appId": 5557500,
-    "name": "Stillwater: Coastal Maine Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Spend a summer evening at an old captain’s house on the Maine coast. Explore the house and shore, fish from the dock, and collect sea glass as daylight fades into blue hour. Stay as long as you like.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557500/bc69f9ae059dba679a71fbcc6c6e3d21621e855f/header.jpg?t=1794703167"
   },
   {
     "appId": 5475940,
@@ -31940,15 +31904,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294230/b3dd9c8a635321aeeb33235b3df9de89aeb53881/header.jpg?t=1795231586"
   },
   {
-    "appId": 5556000,
-    "name": "Escape the Playground Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556000/a6421c43be5e68b7e7f7c48779e8bc2a5df4d03f/header.jpg?t=1797622165"
-  },
-  {
     "appId": 5559110,
     "name": "Five Nines - Datacenter Simulator Demo",
     "kind": "demo",
@@ -52403,7 +52358,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Escape the treacherous depths of Immanis, where danger lurks at every turn. Navigate through dark and mysterious caverns, harvest valuable resources, and outsmart relentless enemies as you fight to reach the surface. Will you survive the depths and find your way to freedom?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172590/264e6c854f5317704f369196cb12255602f12d8a/header.jpg?t=1789461639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172590/264e6c854f5317704f369196cb12255602f12d8a/header.jpg?t=1797501438"
   },
   {
     "appId": 3439250,
@@ -52456,7 +52411,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Co-op &quot;Horror&quot; game about running a delivery service with your friends! B̵̨̦͓͖̹̪̥̮͛̀̏̈́̐̔̉Ę̴̤̦̤͓̰̤́͗̚ ̵̨̺͓̱̞͔͉͙̀̂͂͋͠͠Ç̸̫͈̋͋͆̋̾̑̕͜Ä̴̛̟͑͛͋͂̌̕͜͝R̵̛͎̮̜̒̽̈́͂̓̒͘Ę̸͉̙̎̀͐͆Ḟ̶̼͖̭͇̗U̸̡̫͇̤̭̪̦̣̔Ḷ̶̛͖̙͗̋̈̇̕ ̷̡̢͕̦̜͚̌̎̃̔Ā̷̧͇͎̳͔̩̜̤̗͊̋Ţ̸̭̩͚̮͖͇̹̬̾ ̷͍̞̰͈̻̣͚̂̾ͅN̵̛̤͒̏̒͝Ḯ̵̡̘͇̖̏͘Ģ̸̛͙̥̞̽̀͒͜H̶̲̜̺̐̄͋͊̍̈́͘͜T̴̯̲̳̪͚̜̼̈͠",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231300/header.jpg?t=1749052981",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231300/header.jpg?t=1797717326",
     "coop": true
   },
   {
@@ -52484,7 +52439,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A fourth-wall-breaking narrative adventure. It’s interview day, and you really need this job—enough to ignore the talking printer, the anomaly corridor, and the ridiculous life-or-death trials your interviewer keeps putting you in. But deep down, you know... something here is very, very wrong.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364880/header.jpg?t=1738341880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364880/header.jpg?t=1797681471"
   },
   {
     "appId": 3346760,
@@ -72985,8 +72940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Introducing the Mad Viking Games: VR Experience. Immerse yourself in an all-round experience of the Viking life. Not only will you be able to grab any sort of weapon or shield, but you will also have the ability to roam the hall of the races.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553260/header.jpg?t=1712268020"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553260/header.jpg?t=1712268020",
+    "coop": false
   },
   {
     "appId": 1678050,
@@ -81130,8 +81085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "As a player, you will have to lead your armies of undead and magical creatures to expand Your empire and defeat your enemies. With an exciting plot and a challenging gameplay, this game will take you through epic and dangerous adventure battles while you become the most powerful ruler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553240/header.jpg?t=1698621519"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553240/header.jpg?t=1698621519",
+    "coop": false
   },
   {
     "appId": 2610830,
@@ -83695,8 +83650,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Summon your Dragon and be the King of Frost and Flame in Avalon!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553920/header.jpg?t=1707106335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553920/header.jpg?t=1707106335",
+    "coop": true
   },
   {
     "appId": 2470690,
@@ -83929,8 +83884,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After the Earth exploded, the fate of the Earth is in your hands. By creatively building your own spaceship, you'll fight your way through space against pirates. On your journey you will meet many different life forms, some with good, others with bad intentions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553290/header.jpg?t=1694623176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553290/header.jpg?t=1694623176",
+    "coop": false
   },
   {
     "appId": 2356460,
@@ -83956,8 +83911,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CIPHER-8 is a brain-twisting minimalist arcade puzzler where you push numbers into a grid and manipulate them with randomly drawn special abilities! Play blitz mode for frantic combo streaks, or analyze every move in puzzle mode. Both scale infinitely in their difficulty. How far can you go?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552900/header.jpg?t=1792589642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552900/header.jpg?t=1792589642",
+    "coop": false
   },
   {
     "appId": 2368810,
@@ -84037,8 +83992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Birds Aren’t Real is a 3D sandbox game with a comic twist.Based on the real-life satirical conspiracy theory, play as a government surveillance pigeon drone, using sneaky maneuvers and creative thinking to manipulate the citizens and dispel their suspicions about the government's avian task force.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553710/header.jpg?t=1784580679"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553710/header.jpg?t=1784580679",
+    "coop": false
   },
   {
     "appId": 1426440,
@@ -134861,6 +134816,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run to score, jump to survive! That's all there is to it. Go as far as you can go!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092070/header.jpg?t=1660658957",
+    "coop": false
+  },
+  {
+    "appId": 4816760,
+    "name": "Inimigo - The Warrior Saint Versus the God of Discord- Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Is one the villain and the other the hero? The truth is more complicated than that. Discover the story between two enemies in this dark fantasy BL visual novel!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816760/b01d582de41620926db817836b3bf88de4b812a2/header.jpg?t=1797532493",
+    "coop": false
+  },
+  {
+    "appId": 4899110,
+    "name": "Sandwatch Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899110/a33a1fe430c3b0cb56735b90fc87d3b88dd066fd/header.jpg?t=1783080008",
+    "coop": false
+  },
+  {
+    "appId": 4858640,
+    "name": "SPER Apocalypse Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A dark survival RPG set in a post-apocalyptic world where a mysterious virus has changed humanity forever. Fight to survive, uncover the truth, and face the consequences of infection.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858640/e4311d8116cb1df3e58d31993cef9698cb81f68a/header.jpg?t=1788227968",
+    "coop": false
+  },
+  {
+    "appId": 4150160,
+    "name": "Misdecayed Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150160/a5f6f723d96a49bb09ee14d97c42facb8b902c47/header.jpg?t=1783054742",
+    "coop": false
+  },
+  {
+    "appId": 4654320,
+    "name": "Dont Bust Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The BlackJack rogelike, Don't Bust is a fast paced take at blackjack, collect your augments, drink your Neon Shots and try not to bust.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654320/bb982dcf370f3273392433e3343a4f006aa01f4e/header.jpg?t=1783052764",
     "coop": false
   }
 ];
