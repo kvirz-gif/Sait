@@ -8260,15 +8260,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333940/9ea2a7f06793c15369d2771a8936724a77718bd2/header.jpg?t=1795035320"
   },
   {
-    "appId": 5487140,
-    "name": "OrdinaryTD Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "It is what it is, Ordinary TD is an ordinary tower defense game where you build towers to defend against enemies trying to destroy your core tower,Key features:3 campaign maps in four different settings (20 levels in the full game)Dynamic pathfinding that lets your defenses redirect enemy routes9 towers with different tactical rolesEnemie",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487140/22470986a5cc06a152abbd0c0be76b233cf5aee9/header.jpg?t=1795030835"
-  },
-  {
     "appId": 5504160,
     "name": "Desktop Party: An Idle Fantasy RPG Demo",
     "kind": "demo",
@@ -12112,15 +12103,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491200/2a1462ec9182a417646ec17c4b11a3648560c5ba/header.jpg?t=1793775396"
   },
   {
-    "appId": 5487060,
-    "name": "IRON FURY Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487060/91d708e34007f25295099e8d62a28c8801fcf0ce/header.jpg?t=1793774238"
-  },
-  {
     "appId": 5305630,
     "name": "颠倒志怪 Demo",
     "kind": "demo",
@@ -12884,15 +12866,6 @@ export const verifiedGames: Game[] = [
     "description": "A roguelite auto-battler where the final boss is on the map from your first step, walking toward you. Every step you take brings him closer. Build a kit that fights on its own, save the villages in his path, and face him with everything you saved, and everything you didn't.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372880/703c20b0a9deb198a9871e34f2437a15de1038e9/header.jpg?t=1793557474"
-  },
-  {
-    "appId": 5485890,
-    "name": "So Many Cats! Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Turn piles of plush cats into tidy shelves! In the So Many Cats! demo, sort 768 plushies from one aisle's 4 cat families, carry 4 giant cats to their cushions and unlock your first skills. No timers, no rush. Just one more cat!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485890/e9e11eff69432b3cb2ba1619e513cd706b3aa0bf/header.jpg?t=1794426851"
   },
   {
     "appId": 5146780,
@@ -15377,15 +15350,6 @@ export const verifiedGames: Game[] = [
     "description": "Try the opening of Video Game Store: Tidy Up. Clean discs and manuals, rebuild retro games and start putting a chaotic shop in order. The same gameplay as the full game, with an earlier stopping point.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483340/a656ff1c517172a8d1e303eb58fdf366ebcb2436/header.jpg?t=1796388136"
-  },
-  {
-    "appId": 5485880,
-    "name": "Too Many Orbs! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Restore a magical collection, one orb at a time. Explore an ornate hall, return scattered orbs to their shelves, reveal artwork, and unlock magical abilities. Choose what to restore in this relaxing first-person demo, with no timer and no rush.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485880/3b987bff1fc3e5237164f069ad42ea1cee618abc/header.jpg?t=1793306453"
   },
   {
     "appId": 5449990,
@@ -37012,7 +36976,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An incremental game where you go from a single-product online store up to global e-commerce domination. Manage your inventory, fulfill and ship customer orders, deal with suppliers, and expand your storefront across a retro desktop operating system, and become the world's #1 online retailer.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333500/0848c052541da3e64409f01b41f0403184796e1f/header.jpg?t=1793119442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333500/0848c052541da3e64409f01b41f0403184796e1f/header.jpg?t=1797691684"
   },
   {
     "appId": 5313270,
@@ -37039,7 +37003,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 1-4 player strategy game. Build your fortress by day and defend it by night.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377030/136ef05bc868d4291643df228b70a57e2e9bbe8a/header.jpg?t=1797224358"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377030/dbd7f021349064bc736d8c182e0641ac312b75b7/header.jpg?t=1797716929"
   },
   {
     "appId": 5385410,
@@ -37228,7 +37192,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Begin as an ordinary conscript in Warring States China. Shape your soldier through choices, relationships, and training, then fight in turn-based 5v5 battles and battlefield duels as you take your first steps toward military command.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077690/9f583ce38a187652961701be5a799ab63d54b6cd/header.jpg?t=1791651860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077690/4768ad217926de66b03c7b791f58a572e56006ba/header.jpg?t=1797312483"
   },
   {
     "appId": 5320430,
@@ -37435,7 +37399,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the first two shelters of Wands &amp; Whiskers, a cozy idle cat collector. Rescue 60 unique cats, wave the wand, decorate their favorite spots, and rehome settled cats to keep the rescue growing. Your demo progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312240/479a59237424a176bf9f0061c95560ec3d0a5cca/header.jpg?t=1796674636"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312240/a33ed106efdbd0b84b22eb06e2f6724ba168d1ab/header.jpg?t=1797551268"
   },
   {
     "appId": 5353240,
@@ -51600,8 +51564,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Infected with the parasite commonly known as the “brain eating amoeba”, you have 10 days left before your death. One of the symptoms is hallucinations. And through that, “he” starts to talk and confesses his love to you. Can you convince the parasite to leave your body before it’s too late?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490330/header.jpg?t=1767936974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490330/header.jpg?t=1767936974",
+    "coop": false
   },
   {
     "appId": 3222970,
@@ -56676,8 +56640,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Two shinobis race against each other to recover stolen items and escape a Japanese castle, using their wits and tricks to outsmart the opponent. Retro split-screen duel arcade game using pixel art in 3D.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490030/header.jpg?t=1737168482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490030/header.jpg?t=1737168482",
+    "coop": true
   },
   {
     "appId": 3225860,
@@ -57117,8 +57081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "All We Need is a first-person horror exploration. Uncover supernatural mysteries, face chilling encounters, and navigate haunting landscapes. Unravel the consequences of Jack's fateful decision. Survive the psychological challenges that await. Can you escape the horrors?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490670/header.jpg?t=1733736288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490670/header.jpg?t=1733736288",
+    "coop": false
   },
   {
     "appId": 3325660,
@@ -64479,8 +64443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your elemental powers to defeat terrifying monsters, while slowly becoming a godlike magician. Packed with challenging events, deep ARPG-like systems and a hardcore difficulty! 18+ classes, 25+ spells, 300+ unlocks, 140+ upgrades, over 50 random events and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489560/3813da339396e2a87eb0c9e56cd8e4c34bb3e467/header.jpg?t=1779462682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489560/3813da339396e2a87eb0c9e56cd8e4c34bb3e467/header.jpg?t=1779462682",
+    "coop": false
   },
   {
     "appId": 3133570,
@@ -82371,8 +82335,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "“Guerra Sangrenta” has many attracting game modes, with its unique optimization technique, such as Classic Competition, Casual Game, Adventure mode etc. Join to find all the wild gears and weapons for your taste, run through the storm of shots and shells. Exciting battles await you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489880/header.jpg?t=1704785668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489880/header.jpg?t=1704785668",
+    "coop": true
   },
   {
     "appId": 1863820,
@@ -84729,8 +84693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Blitz Runner, you'll dash through colorful landscapes, collecting dazzling gems that not only increase your score but also your speed! The more gems you collect, the faster you run, making every game a unique and exhilarating journey.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490210/header.jpg?t=1695370624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2490210/header.jpg?t=1695370624",
+    "coop": true
   },
   {
     "appId": 2550370,
@@ -85044,8 +85008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Step into the shoes of a skilled Anonymous hacker and embark on a mission to unveil the truth hidden behind a sinister organization's plans to monitor civilian data and enforce mass surveillance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2487070/header.jpg?t=1725435610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2487070/header.jpg?t=1725435610",
+    "coop": false
   },
   {
     "appId": 2226610,
@@ -85566,8 +85530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this prologue you will step into the shoes of little Eddie, a 12 year old boy who goes to the amusement park with his parents until what would be a fun day out turns into a nightmare. Experience the terrifying atmosphere of what awaits you in Jack Holmes: Master of Puppets!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489510/header.jpg?t=1692460461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489510/header.jpg?t=1692460461",
+    "coop": false
   },
   {
     "appId": 2310500,
@@ -85782,8 +85746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "「東南牌EWSN Card」是一款2D集換式卡牌遊戲，內含：➤22種不同的卡牌➤3種好玩的小遊戲➤戰鬥後的CG系統➤成就貨幣和任務設計➤4首自制的音樂無限自助的爽快抽卡！成就滿滿的練功升級！輕鬆爆笑的釣魚日常！自己制作的音樂專輯！「東南牌EWSN Card」，正接受你的挑戰！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489090/header.jpg?t=1690977514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489090/header.jpg?t=1690977514",
+    "coop": true
   },
   {
     "appId": 2485460,
@@ -90679,15 +90643,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Return to an abandoned psychiatric hospital where your mother vanished twenty years ago. Explore dark corridors, solve environmental puzzles, and survive terrifying encounters in this 25–30 minute first-person psychological horror demo. Room 307 is waiting.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5549700/2ea5df366a7fe7d70fba4ae2605e23f2041fe4e6/header.jpg?t=1795728056",
-    "coop": false
-  },
-  {
-    "appId": 5486940,
-    "name": "GraviSmack Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bend gravity, skate across impossible surfaces, and smash through swarms in GraviSmack, a movement-driven action roguelite. Build a wild mix of weapons and boons, unlock new characters, and fight solo or with friends.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486940/f260ed7d428713d02b526bcbf04bbfc6aaa3265f/header.jpg?t=1794454267",
     "coop": false
   },
   {
@@ -134860,6 +134815,51 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4935840/e2c11ab898e9c0e6a7af28b02778fef26b99d06c/header.jpg?t=1785144817",
+    "coop": false
+  },
+  {
+    "appId": 2211870,
+    "name": "HOSPICE Vol. 1",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Hospice is a kinetic visual novel game about pure brother without his little sister, a men with no hope, a place with no home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211870/header.jpg?t=1735509347",
+    "coop": false
+  },
+  {
+    "appId": 2215180,
+    "name": "Virago: Herstory",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Virago herstory is about a little girl called Willow who after running away from her home becomes a victim of stalking",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215180/header.jpg?t=1669302799",
+    "coop": false
+  },
+  {
+    "appId": 1891430,
+    "name": "Meat Madness",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A short, 3D narrative-driven horror platformer. Journey deep into the meat tunnel and talk with survivors to uncover the grim truth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891430/header.jpg?t=1672986696",
+    "coop": false
+  },
+  {
+    "appId": 2209610,
+    "name": "Aviator: Air Combat",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Plunge into the world of sky battles. Pursue an enemy bomber while dodging oncoming missiles. Get your adrenaline pumping and be rewarded with a bonus level.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209610/header.jpg?t=1670230116",
+    "coop": false
+  },
+  {
+    "appId": 2187690,
+    "name": "CargoRun",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Cargo Run is a fun platformer 3d Third Person game where you have to pass through different obstacles to get to your goal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187690/header.jpg?t=1669142376",
     "coop": false
   }
 ];
