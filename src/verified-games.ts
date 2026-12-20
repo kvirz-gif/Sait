@@ -13309,15 +13309,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142070/197245b799e5d4d5a63c0adf44f2a7faaad29298/header.jpg?t=1793401783"
   },
   {
-    "appId": 5497260,
-    "name": "Hack it Tycoon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build software, hire and train a skilled team, research new features, and grow your startup in Hack It Tycoon a management sim where every project, payroll decision, and loan deadline matters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497260/418841198b46c6711b2d774398574c336093cd7a/header.jpg?t=1793664017"
-  },
-  {
     "appId": 5450870,
     "name": "Drifteo Demo",
     "kind": "demo",
@@ -14873,15 +14864,6 @@ export const verifiedGames: Game[] = [
     "description": "Arcade car combat. Pick your armed car and battle bot cars until one is left running. Boost, jump and double jump through six arenas, survive waves with a boss every five, or settle it with a friend in split screen.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501840/2780d93cda7e4efe03686742452fa02383fd3c5b/header.jpg?t=1793380147"
-  },
-  {
-    "appId": 5497250,
-    "name": "VoidHorde Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free demo of Void Horde, a first-person horde roguelite. Hold a walled town against an endless undead horde, alone or with up to 3 friends, and build an absurd arsenal of guns, magic and orbiting blades. How many waves can you survive?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497250/c3426788fc0dd5d21518a5d6f9f9654f9d7c6c4c/header.jpg?t=1793380145"
   },
   {
     "appId": 5392970,
@@ -18347,15 +18329,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581910/de0f8112311d581b350bf44c4462e3c0797bd632/header.jpg?t=1795461955"
-  },
-  {
-    "appId": 5498350,
-    "name": "Earl's Court Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of Earl's Court. Your car broke down on County Road 17, and the old man in the farmhouse would like to play a game first. Sit through Earl's first day of Western trivia, or practice twenty questions with Cody in Open Play.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498350/bbbfe2883070ffa6c7b6e592a439f308aedf43b3/header.jpg?t=1794951862",
-    "coop": false
   },
   {
     "appId": 5537860,
@@ -36700,15 +36673,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918260/2935791a1254771885ce64497d3364b13f0c66a3/header.jpg?t=1796232964"
   },
   {
-    "appId": 5498430,
-    "name": "Cow Online World Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498430/6d450b3f4d0ef66287696174b98a9232ba05c96b/header.jpg?t=1795099245"
-  },
-  {
     "appId": 5459270,
     "name": "Revenge on the 13th Floor",
     "kind": "free",
@@ -40918,7 +40882,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "JellyPangPang: real-time online jelly battles for up to 6 players, in 3v3 teams or free-for-all! Poke, stretch and fling your squishy jelly — every texture feels different. Trap rivals with jelly bombs — pang-pang! Stages 1–15 are free; the Full Version Unlock DLC adds 16–50.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396440/0280d740bb854718e5e91d2872a672de12070b99/header_alt_assets_0.jpg?t=1797065873"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396440/0280d740bb854718e5e91d2872a672de12070b99/header_alt_assets_0.jpg?t=1797663688"
   },
   {
     "appId": 5468720,
@@ -41026,7 +40990,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370420/1189b14397cfbb3a94d73285efc3078c709a70ec/header.jpg?t=1797284014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370420/1189b14397cfbb3a94d73285efc3078c709a70ec/header.jpg?t=1797625821"
   },
   {
     "appId": 5536760,
@@ -45635,15 +45599,6 @@ export const verifiedGames: Game[] = [
     "description": "Stack towers and play together, locally or online. Try the first campaign world solo or in co-op, then take on two free-play challenges: dash combat and a windy race. A free selection of Towa Powa's physics-based fun.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512030/28fc3bbe7e0e1fbc5bcfa102be99059f1fa85226/header.jpg?t=1794190557"
-  },
-  {
-    "appId": 5496830,
-    "name": "Adunata Guest Edition",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Adunata is a virtual tabletop that blends the depth of 3D with the speed of 2D tools. This free Guest Edition lets you join a friend's table using a seat from their copy, or try hosting a small table of your own. Already own Adunata? You join any table free.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496830/42382e22c1860b0ca4e2c91c8dd5f27431b4dc34/header.jpg?t=1793998823"
   },
   {
     "appId": 5528230,
@@ -69348,8 +69303,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an epic platforming adventure through treacherous caves and mysterious realms in Abyssal Descent. Battle enemies, solve puzzles, and unlock hidden secrets as you journey through procedurally generated underground worlds. With optional local co-op, share this adventure with a friend.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506740/header.jpg?t=1717722705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506740/header.jpg?t=1717722705",
+    "coop": true
   },
   {
     "appId": 2914960,
@@ -81714,8 +81669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short sci-fi visual novel about four scientists trapped in an underground lab. Explore their chat records to uncover the mysteries of Inturg Technologies. How can they escape their doom?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506730/header.jpg?t=1703209999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506730/header.jpg?t=1703209999",
+    "coop": false
   },
   {
     "appId": 2114580,
@@ -84189,8 +84144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You’re invited to Suck It! … early! Suck It! is the ultimate intergalactic vacuum simulator. Suck up coins, bananas, the cat, the sofa… level up to grow as big as a house! Capture stars and head to the teleporter to claim your win! Fire the contents of your canister at anyone who gets in your way.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506830/header.jpg?t=1695226619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506830/header.jpg?t=1695226619",
+    "coop": true
   },
   {
     "appId": 2553920,
@@ -84585,8 +84540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pyroworks is a free-to-play online multiplayer game containing fireworks from real-life companies from all over the globe. You can choose to make your own show, cause destruction and chaos or simulate new years. Don't miss out on playing with your friends - the most fun part.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507640/header.jpg?t=1745606857"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507640/header.jpg?t=1745606857",
+    "coop": true
   },
   {
     "appId": 2191820,
@@ -84927,8 +84882,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Sound Lock&quot; is a multi-ending puzzle RPG game based on the perspective of a girl without a mouth. The story takes place in a world with hundreds of similar rooms, where the decorations are nostalgic. Explore rooms full of death traps and try to clear the fog to find the buried truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506510/header.jpg?t=1697985649"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506510/header.jpg?t=1697985649",
+    "coop": false
   },
   {
     "appId": 2533030,
@@ -85647,8 +85602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A mysterious island. A giant baby made of stone awakens. Learn to trust each other if you want to explore the perilous terrain, seeking answers from the island's enigmatic call and an ominous force awaiting you in the distant lighthouse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507080/header.jpg?t=1691007027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507080/header.jpg?t=1691007027",
+    "coop": false
   },
   {
     "appId": 2359910,
@@ -134860,6 +134815,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Trotting through deserts, snow and forests to enter a portal by killing the Piranhas using abilities, combat and pickups",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182530/header.jpg?t=1667315564",
+    "coop": false
+  },
+  {
+    "appId": 4959530,
+    "name": "价值投资者：50年生涯 Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959530/0cc5cdc7e5385dfd3bcc48ac842b52ee9b196daf/header.jpg?t=1784292926",
+    "coop": false
+  },
+  {
+    "appId": 4919160,
+    "name": "Incremental Frog Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Incremental Frog is a game where you catch insects with your tongue. Catch flies, earn gold and upgrade your tech tree.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919160/3ca133d7ea181d28449b51eb21ed1075a3eab3d5/header.jpg?t=1788520910",
+    "coop": false
+  },
+  {
+    "appId": 4899420,
+    "name": "Columbine Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "&quot;One ending gives rise to the next wish.&quot; A dark story-driven 2D shooter with multiple endings.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899420/5013be5e77e2af667bc69ed64e141251b3abd0f9/header.jpg?t=1784279412",
+    "coop": false
+  },
+  {
+    "appId": 4920670,
+    "name": "Keeping Up Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920670/e1637f1548f64e4f8bc02d57f3bfe9bdd5c7b5e1/header.jpg?t=1792191449",
+    "coop": false
+  },
+  {
+    "appId": 4937350,
+    "name": "Mindscape Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937350/e2398caf7564073404abb3ddc0d617f25c28c42f/header.jpg?t=1784432644",
     "coop": false
   }
 ];
