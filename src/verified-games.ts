@@ -9953,15 +9953,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626950/b5af959fc7ddcf7b19e6589bb6ee181e19ffcd5b/header.jpg?t=1794502983"
   },
   {
-    "appId": 5536210,
-    "name": "桌游时间 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "I't Table Time Demo is out! Play 10 classics: Dou Dizhu, Hold'em, Blackjack, Solitaire, Xiangqi, Chess, Gomoku, Yacht Dice, Mastermind &amp; Minesweeper. Features solo play, multi-level AI, local pass-and-play, visual rules, profiles &amp; auto-save. Try it free, share feedback &amp; wishlist the full game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536210/fea14a0c4fbac7e77d854a48171c5822ecbd0c4c/header.jpg?t=1794501671"
-  },
-  {
     "appId": 5550170,
     "name": "PongBall Demo",
     "kind": "demo",
@@ -18123,15 +18114,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581910/de0f8112311d581b350bf44c4462e3c0797bd632/header.jpg?t=1795461955"
-  },
-  {
-    "appId": 5537860,
-    "name": "All You Can Love: Hotel Paradiso Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Roxy sets the terms. Bianca can’t get into her own boutique. Tom came to the seaside to flirt and somehow he’s running errands. Play both women’s stories from start to finish in this free demo of a cheeky ’90s-style point-and-click adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537860/2c566e00f2cba5069a59c28b5b51fa9e973b8dd6/header.jpg?t=1797282447",
-    "coop": false
   },
   {
     "appId": 5570270,
@@ -40742,15 +40724,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370420/1189b14397cfbb3a94d73285efc3078c709a70ec/header.jpg?t=1797625821"
   },
   {
-    "appId": 5536760,
-    "name": "Bulwark Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536760/3a9afa6c39255430eb620e5940f3860675f694ca/header.jpg?t=1794319439"
-  },
-  {
     "appId": 5568330,
     "name": "Crimson Ocean Demo",
     "kind": "demo",
@@ -61060,8 +61033,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Your choices. Your adventures. Become the heroes of the Tales Up universe! You decide which path to take. Choose your team wisely and explore a new kind of role-playing game with Tales Up, the interactive multiplayer adventure video game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543210/header.jpg?t=1727164939"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543210/header.jpg?t=1727164939",
+    "coop": true
   },
   {
     "appId": 2565000,
@@ -73988,15 +73961,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5538490,
-    "name": "Creator Tycoon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try the early stages of studio management in Creator Tycoon Demo for free. Combine production cards to design workflows, furnish your workspace, and develop your team in a management sim about building your own creator company.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538490/ac8a05573d6862623f94ecb3eb4d424633231851/header.jpg?t=1794534649",
-    "coop": false
-  },
-  {
     "appId": 4866060,
     "name": "BERGWERK - A Mining Sim Demo",
     "kind": "demo",
@@ -79456,8 +79420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "We insist on fair competition, and focus on testing players' strategic intelligence and teamwork. We are committed to creating a user-friendly game, so that every player can easily enter the game, enjoy the glory of the ancient civilization, and feel the endless fun of conquest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542860/header.jpg?t=1722995344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542860/header.jpg?t=1722995344",
+    "coop": true
   },
   {
     "appId": 2584850,
@@ -80437,8 +80401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A political-simulation watch-the-clock strategy game. Pass laws, executive orders, and deal with events, all while maintaining the balance of your nation's most important attributes. Will you manage to keep your coalition together or establish a dictatorship? Only you can decide, Prime Minister.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542840/header.jpg?t=1700985959"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542840/header.jpg?t=1700985959",
+    "coop": false
   },
   {
     "appId": 2467790,
@@ -83866,8 +83830,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A child infiltrates a spaceship to carry out a secret rescue mission. His objective is compromised when they must make a forced landing on a strange planet. Explore this mysterious place, overcome obstacles, and find the way back home!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542530/header.jpg?t=1734631170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542530/header.jpg?t=1734631170",
+    "coop": false
   },
   {
     "appId": 2568060,
@@ -83956,8 +83920,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You found an old game console along with some games at a garage sale. You remember playing these as a kid, and couldn't resist getting it. Maybe you could give them a whirl, just for old time's sake?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542450/header.jpg?t=1694793631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542450/header.jpg?t=1694793631",
+    "coop": false
   },
   {
     "appId": 2564460,
@@ -84487,8 +84451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Boost your English vocabulary with this engaging survival puzzler! Guess objects, learn, and progress through diverse categories.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543610/header.jpg?t=1693596732"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543610/header.jpg?t=1693596732",
+    "coop": true
   },
   {
     "appId": 1785980,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Without End is a story heavy, turn based, experimental RPG, following the every day life of a high schooler.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975170/header.jpg?t=1662090911",
+    "coop": false
+  },
+  {
+    "appId": 4922710,
+    "name": "Thugz VS Zombies Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Build your block defense, recruit wild THUGZ, earn cash, upgrade your crew, and survive the first boss fight in this cartoony tactical zombie defense demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922710/7a02cc42f60ada67bc2268c37d551676d125cb04/header.jpg?t=1783476828",
+    "coop": true
+  },
+  {
+    "appId": 4888190,
+    "name": "故地春寻 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888190/b5aa53e4c20fb4b228799f02483f80f0e0950f3c/header.jpg?t=1783476003",
+    "coop": false
+  },
+  {
+    "appId": 4823800,
+    "name": "Observe. Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Eliminate multiple levels of anomalies. Find out why you're here and how to get out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823800/0450ea8ec66be52416b2776f4fd02c651fff2b7e/header.jpg?t=1785067218",
+    "coop": false
+  },
+  {
+    "appId": 4904610,
+    "name": "Memoirs Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904610/cf5e0bf3f89d7316de2b89071276daa0e94a9107/header.jpg?t=1783458047",
     "coop": false
   }
 ];
