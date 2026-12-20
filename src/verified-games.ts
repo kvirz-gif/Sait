@@ -9224,15 +9224,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116570/46edeee9c7aafeed93ed49f29af98bc2e7c0b5e7/header.jpg?t=1794819642"
   },
   {
-    "appId": 5548290,
-    "name": "Kitsune Kart Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548290/270027c504f19921ec56647b300cfc6b0171e3cf/header.jpg?t=1794818159"
-  },
-  {
     "appId": 4533650,
     "name": "PotionPanic",
     "kind": "free",
@@ -9933,15 +9924,6 @@ export const verifiedGames: Game[] = [
     "description": "Mighty Mini Golf is a wild mini golf adventure! Golf through the first world in this demo, including a single 18 hole course, a mini game, and boss fight! Also try out 1 on 1 multiplayer locally or online via Remote Play Together.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626950/b5af959fc7ddcf7b19e6589bb6ee181e19ffcd5b/header.jpg?t=1794502983"
-  },
-  {
-    "appId": 5550170,
-    "name": "PongBall Demo",
-    "kind": "demo",
-    "genre": "Sports",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550170/6d27d08f62ab071d8ccb4f92d3bfa4dac22a751b/header.jpg?t=1794499701"
   },
   {
     "appId": 4957510,
@@ -50630,7 +50612,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "You are a reputable malware coder with privileged access to criminal networks. A rogue superintelligence has taken your identity. Follow your signatures into Dark Net in this free demo of a tactical deckbuilding roguelike. Capture territory on a 4×4 attack graph and look for signs of a loop.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257710/b48469d6b893e1db6bfa87568773151a9ebd7109/header.jpg?t=1795681351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257710/b48469d6b893e1db6bfa87568773151a9ebd7109/header.jpg?t=1797453115"
   },
   {
     "appId": 5022890,
@@ -50639,7 +50621,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The Collective is a horror comedy RPG set in an strange world. You are alone, confused, imprisoned, and your choices matter more than you think. This game fuses elements of Fear &amp; Hunger, Resident Evil, and Disco Elysium together in a fascinating concoction of a J-RPG. ",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022890/b77018e9275f54b027c1c261ecd2e6d9a8397f6f/header.jpg?t=1792459652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022890/b77018e9275f54b027c1c261ecd2e6d9a8397f6f/header.jpg?t=1797457032"
   },
   {
     "appId": 5112770,
@@ -50918,7 +50900,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Your music. Your club. Your desktop. Desktop Rave is a rhythm-based incremental desktop companion that turns the music you play into resources. Set up your club, get the playlist going, and invest your earnings into upgrading your equipment and attracting better customers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1797345879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1797492979"
   },
   {
     "appId": 5213930,
@@ -50999,7 +50981,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "S.O.N.A.R. (Submarine Operators Not Actually Ready) is a 1–6 player co-op submarine sim where teamwork is essential, panic is inevitable, and sinking is always one wrong button away. Use sonar, pilot, fight, repair, and pray your friends know what to do.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933490/cad678d29ae66242ecf99197913314922e424ffe/header.jpg?t=1794559122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933490/37b57102a8a188244b5fa4c8f6e889e454231caa/header_alt_assets_1.jpg?t=1797506011"
   },
   {
     "appId": 5288240,
@@ -51017,7 +50999,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bet your fingers. A physically immersive horror roguelite. Place your real fingers on the keyboard. Stab the knife between them. Use rings and stab items to rack up a high score. Can you keep your cool as the spinning blade closes in?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809430/8e075193fd5c1104d204153ddbb04e19bd43c0c8/header.jpg?t=1794147185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809430/8e075193fd5c1104d204153ddbb04e19bd43c0c8/header.jpg?t=1797671526"
   },
   {
     "appId": 3419790,
@@ -81508,8 +81490,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《神州豪侠》是一款备受欢迎的卡牌游戏，其以古代武林为主题，让玩家身临其境地体验古代武侠的精彩与魅力。在游戏中，玩家可以扮演一名武侠，在不断的修炼和战斗中提升自己的实力，最终成为一名真正的武侠豪杰。除了传统的武学修炼和战斗系统，游戏中还有众多有趣的玩法，如悬赏任务、帮派战争等等，让玩家享受到更多的游戏乐趣。游戏画面精美，场景细致，音效逼真，让玩家仿佛置身于一个真实的武侠世界中。同时，游戏的剧情也非常精彩，让玩家感受到了古代武林的风云变幻和豪情壮志。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549350/header.jpg?t=1697767385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2549350/header.jpg?t=1697767385",
+    "coop": false
   },
   {
     "appId": 2186570,
@@ -84298,8 +84280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Confront the alien invaders head-on, but risk dwindling ammo and their sharpshooting abilities, or take the stealthy path, sneaking around, and seeking hidden vents and passageways to outmaneuver his enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548580/header.jpg?t=1696596289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2548580/header.jpg?t=1696596289",
+    "coop": false
   },
   {
     "appId": 1017340,
@@ -90122,15 +90104,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore a snow-covered forest, investigate an isolated watchtower, restore failing equipment, and uncover unsettling clues in this atmospheric first-person psychological horror demo. As darkness falls, every sound leaves you wondering what might be lurking among the trees.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511840/6e97e2263a54fcb91d6227d78c37841eba23a9d1/header.jpg?t=1794471058",
-    "coop": false
-  },
-  {
-    "appId": 5549700,
-    "name": "ROOM 307 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Return to an abandoned psychiatric hospital where your mother vanished twenty years ago. Explore dark corridors, solve environmental puzzles, and survive terrifying encounters in this 25–30 minute first-person psychological horror demo. Room 307 is waiting.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5549700/2ea5df366a7fe7d70fba4ae2605e23f2041fe4e6/header.jpg?t=1795728056",
     "coop": false
   },
   {
@@ -98321,15 +98294,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Tiny Timber is a 3D cozy idle game that lives on your desktop. Watch a tiny lumberjack chop trees, take breaks, and collect wood. Buy upgrades and grow your little forest while you work or relax.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524950/9adf24506af660ea912833dde6bd9d9e2e7e94c5/header.jpg?t=1795429730",
-    "coop": true
-  },
-  {
-    "appId": 5547510,
-    "name": "Compost Apocalypse Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547510/7d59609cdfd656e6e0767deea3a103f81ef1d581/header.jpg?t=1794411978",
     "coop": true
   },
   {
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "PARKET Evolution is a 3d platformer featuring multiple game modes, various creative worlds, a unique set of characters and more.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109160/header.jpg?t=1662390439",
+    "coop": false
+  },
+  {
+    "appId": 4866740,
+    "name": "Silly Typing Game Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A typing action roguelike of arcade survival, shifting systems, and brutal pressure. Every keystroke feeds something watching from behind the HUD. Type well enough, and the C.O.R.E. starts looking back.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866740/673e3e66c3476fa13f86b1a85b25552f92867c4b/header.jpg?t=1793316644",
+    "coop": false
+  },
+  {
+    "appId": 4822850,
+    "name": "Flat Mars Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fight an entire planet in this horde roguelite FPS. Shoot your way through millions of mars spawn, tear through the terrain and create builds that can destroy anything.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822850/4ea53258aa98200f170aabdbbda30b1fc9645388/header.jpg?t=1796302280",
+    "coop": false
+  },
+  {
+    "appId": 4333310,
+    "name": "DUSK OF WAR Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "DUSK OF WAR is an idle clicker incremental war management game. As the WAR MINISTER, you are in charge of the army, the industry, the finances and the logistics. PROTECT YOUR COUNTRY TODAY!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333310/d192f4ab0febd3c0486a2493d6a50c98e0bbefb0/header.jpg?t=1783337468",
+    "coop": false
+  },
+  {
+    "appId": 4906700,
+    "name": "Viroblitz Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906700/d182f77de774c425f0855c6c912f67feb970c5ce/header.jpg?t=1783336362",
     "coop": false
   }
 ];
