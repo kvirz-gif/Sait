@@ -3,15 +3,6 @@ import type { Game } from "./games";
 // Automatically refreshed from Steam Store search and App Details.
 export const verifiedGames: Game[] = [
   {
-    "appId": 231120,
-    "name": "Euro Truck Simulator 2 Demo",
-    "kind": "demo",
-    "genre": "Симулятор",
-    "description": "Путешествуйте по дорогам Европы за рулём грузовика.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231120/header.jpg?t=1590431627"
-  },
-  {
     "appId": 3803820,
     "name": "Demon Bluff Demo",
     "kind": "demo",
@@ -4444,37 +4435,12 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3978510/c5debf85168e7df73f5af14a25b7fe6200d4f330/header.jpg?t=1792109439"
   },
   {
-    "appId": 231250,
-    "name": "Resident Evil: Revelations Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Resident Evil® Revelations returns redefined for PC complete with high quality HD visuals, enhanced lighting effects and an immersive sound experience. This latest version of Resident Evil Revelations will also deliver additional content including a terrifying new enemy, extra difficulty mode, integration with and improvements to Raid...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231250/header.jpg?t=1447357362"
-  },
-  {
     "appId": 323760,
     "name": "Dandelion - Wishes brought to you - Demo",
     "kind": "demo",
     "genre": "Simulation",
     "description": "Dandelion -Wishes brought to you- is a female-oriented game developed by Cheritz. The game was released in South Korea in August, 2012. The English translation for Dandelion was released on Nov, 2012. Dandelion is known as a unique dating simulation with a sensational storyline and charming characters.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323760/header.jpg?t=1572854353"
-  },
-  {
-    "appId": 285540,
-    "name": "Among the Sleep Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Among the Sleep is a first person horror adventure, in which you play a two year old child. After waking up in the middle of the night to mysterious sounds, you start exploring the dark looking for comfort.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285540/header.jpg?t=1792400298"
-  },
-  {
-    "appId": 309890,
-    "name": "DubWars Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DubWars is a music game that combines the mechanics of a top-down shooter with the power of Dubstep and Electronica music. Your weapons are synced to the music creating times of intense weapon load outs and calm moments where your survival skills are tested.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/309890/header.jpg?t=1468912846"
   },
   {
     "appId": 317560,
@@ -5406,15 +5372,6 @@ export const verifiedGames: Game[] = [
     "description": "Just Lay It is a train survival strategy game where you lay tracks, gather resources, and fight monsters to keep a train running across the desert. Defend against waves of enemies and design efficient routes to reach your destination safely. The moment the train stops, survival ends.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489480/ccc968056611c68fe0443b4048f838ffcb477dfa/header.jpg?t=1795598576"
-  },
-  {
-    "appId": 5672240,
-    "name": "Stress Relief Bamboo Fighter 2 Super Bamboo Man Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Two players, one bamboo fighter! Pull one string each with a friend in this tabletop physics action game. Jump in sync, clear stationery obstacles, protect your balloon, and collect candy as you tackle every stage together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672240/d3bc6abf770c2891a53e0ec7fdafc2d69aca7e05/header.jpg?t=1795825119"
   },
   {
     "appId": 5583090,
@@ -19777,8 +19734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into non-stop action in a movement-based first person shooter, blending some of the most familiar gameplay elements of the genre into a completely new experience, build around the idea to have the most fun with your friends you could possibly have with a movement shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602010/66d15b86e871e2802bd1a3d98bb93cd7e49d249c/header.jpg?t=1778536060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602010/66d15b86e871e2802bd1a3d98bb93cd7e49d249c/header.jpg?t=1778536060",
+    "coop": true
   },
   {
     "appId": 3277880,
@@ -20407,8 +20364,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A competitive sci-fi strategy card game. Build a deck, choose a faction, and battle real players in 1v1 PvP. Master turn-based tactics, draft new decks, and outplay opponents in a deep online TCG.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2604930/header.jpg?t=1781881548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2604930/header.jpg?t=1781881548",
+    "coop": true
   },
   {
     "appId": 2996330,
@@ -42547,8 +42504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Krashimals is a fast-paced multiplayer kart racing game where up to 4 players race through wacky tracks like Mushy Mountains and Gnome Garden. Collect coins, animal-powered abilities, customize your racer with hats, karts, and wheels, and race to victory in chaotic, fun-filled challenges!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602410/9200b57faa2b77d4a0b205e8ecdf5bceded710ea/header.jpg?t=1785706642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2602410/9200b57faa2b77d4a0b205e8ecdf5bceded710ea/header.jpg?t=1785706642",
+    "coop": true
   },
   {
     "appId": 3710110,
@@ -64219,8 +64176,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A turn-based roguelike dungeon crawler where you maneuver to collect items enabling you to fight enemies. Pick your hero, craft your deck, unlock powerful artifacts and forge your path through dungeons filled with ruthless enemies, dangerous traps and cataclysmic events!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2603480/header.jpg?t=1722277870"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2603480/header.jpg?t=1722277870",
+    "coop": false
   },
   {
     "appId": 3042480,
@@ -65642,7 +65599,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "clicko redefines clicker games. Place squares on screen, avoiding overlaps and collisions in this progressively challenging test of accuracy. Earn points to access a market for vital boosters. Discover unpredictable in-game effects for unique advantages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174370/71658ec8986ca2ffc4600f161704c3ac3ab680dc/header.jpg?t=1788879449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174370/71658ec8986ca2ffc4600f161704c3ac3ab680dc/header.jpg?t=1797513003"
   },
   {
     "appId": 5188420,
@@ -65651,7 +65608,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free beta of Synapse Grid: your trail is the arena. 8 missions, arena vs AI, Steam online and local split-screen. 1.89.0 live: Ring Circuit start is clean, Vantablack at 60, QUICK MATCH finds a host. SPACE opens the bug camera; SAVE sends the report to us.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1797118355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1797542800"
   },
   {
     "appId": 4400230,
@@ -65993,7 +65950,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down pixel art survivor roguelike. Play as a little fox, craft a powerful build against endless enemy waves, and survive across three distinct biomes. No permanent upgrades. You start from scratch every run. As the swarm grows stronger, surviving gets pretty hard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204890/c4f06cc004b1a6901145cf221e4a539e85af21b9/header.jpg?t=1792482339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204890/c4f06cc004b1a6901145cf221e4a539e85af21b9/header.jpg?t=1797589113"
   },
   {
     "appId": 5187020,
@@ -68485,8 +68442,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A short, chill social clicker where you shape the narrative of the newly formed SARO Federation. Follow Jan Eteri, a prominent lawyer, and see how propaganda changes society's perception.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2603030/header.jpg?t=1721061164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2603030/header.jpg?t=1721061164",
+    "coop": false
   },
   {
     "appId": 2547210,
@@ -80230,8 +80187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "AGO BRISTOL 1775 is a ground-breaking collaboration between VR developers and a museum, transforming a British warship model made in 1775 into an immersive experience. Users can explore freely or follow a narrative aboard the Bristol when it served as a floating prison for captured enemy soldiers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605210/header.jpg?t=1702424110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605210/header.jpg?t=1702424110",
+    "coop": true
   },
   {
     "appId": 2546090,
@@ -80914,8 +80871,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The evil Simp Co is turning everyone at Muscle Beach into Simps! Can you fight your way through all the simps and thots to find the source of the simp pandemic? We need your help Chad!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605260/header.jpg?t=1704819579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605260/header.jpg?t=1704819579",
+    "coop": false
   },
   {
     "appId": 2605680,
@@ -80923,8 +80880,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A two-player action shooting game created by students. Survive the onslaught of sharks approaching from 360° with cooperative play!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605680/header.jpg?t=1697168533"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605680/header.jpg?t=1697168533",
+    "coop": true
   },
   {
     "appId": 2577150,
@@ -80977,8 +80934,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into &quot;Elemental Mage Defense&quot;, a dynamic realm where magic meets valiant heroism. As a mage, you'll defend your homeland through strategic battles, unfolding narratives, and thrilling expansions. Every choice carves your legacy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601870/header.jpg?t=1697114442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601870/header.jpg?t=1697114442",
+    "coop": false
   },
   {
     "appId": 2555970,
@@ -134860,6 +134817,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Stranded on an abandoned island hunted by the terrifying creature Tom, you must fight, scavenge, and manipulate your environment to survive",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845760/e9e01a200930c241b26458fed13ebb345bebb49d/header.jpg?t=1785923777",
+    "coop": false
+  },
+  {
+    "appId": 1973020,
+    "name": "Survival Island",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Survive through somewhat harsh environment! collect &amp; craft item, manage resources. be aware that you have limited space and time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973020/header.jpg?t=1653647405",
+    "coop": false
+  },
+  {
+    "appId": 1897810,
+    "name": "Scavenger's Deep",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Scavenger's Deep is an underwater 3rd person action roguelike game, with an emphasis on player movement for traversing the game world and encounters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1897810/header.jpg?t=1653613359",
+    "coop": false
+  },
+  {
+    "appId": 1990300,
+    "name": "Frog Game",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Formerly Known as Phromg Game: Munch the bugs, make profit to munch more bugs, soak, rinse, and repeat. (no chemicals added)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1990300/header.jpg?t=1695667168",
+    "coop": false
+  },
+  {
+    "appId": 1993830,
+    "name": "ROTA: Bend Gravity",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "In ROTA gravity bends beneath your feet! Move blocks and twist gravity to solve puzzles. Collect all 50 gems and explore 8 vibrant worlds!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1993830/7c6bda60d7922c7d1b49f8159d667655fc8c6a26/header.jpg?t=1764093426",
+    "coop": false
+  },
+  {
+    "appId": 1987120,
+    "name": "Arclight Beat",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Arclight Beat is a minimalistic rhythm based 3D platformer in which you control various level elements by modifying the music.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1987120/header.jpg?t=1684842124",
     "coop": false
   }
 ];
