@@ -18766,15 +18766,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5437720/fa1e8d33a5823747810acbe9b87e36530a84161b/header.jpg?t=1792636562"
   },
   {
-    "appId": 4373610,
-    "name": "Lords of Pain Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Lead a party of adventurers who explore and fight on their own in this fantasy auto-battler RPG. Shape their builds, craft equipment, manage supplies, and climb 40 floors to unlock the weekly challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4373610/fe95950becb3b29480cad14b02d5b6d77ca10859/header.jpg?t=1792635483"
-  },
-  {
     "appId": 5438510,
     "name": "接力閃躲 Demo",
     "kind": "demo",
@@ -66525,8 +66516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "System Override is a first-person, single player heist game where you play as a hacker clearing a route through a variety of traps that block the way of your non-playable companion on the field.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691980/header.jpg?t=1720183480"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691980/header.jpg?t=1720183480",
+    "coop": false
   },
   {
     "appId": 2716030,
@@ -72186,8 +72177,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DALDZAH is an adventure inspired by the Nart Sagas, following the journey of a child and a deceased deity to the top of a mountain. Warm your surroundings, burn obstacles in your path, and help the North Caucasian deities on your way to reunite child with his parents.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692210/header.jpg?t=1711647429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692210/header.jpg?t=1711647429",
+    "coop": false
   },
   {
     "appId": 2859870,
@@ -74481,8 +74472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pepita Viajera travels and lands in the Arctic and needs to recover the pieces of her plane. Help her recover the pieces by properly answering the questions that will be asked and avoiding multiple obstacles in this educational platform game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694900/header.jpg?t=1709126467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694900/header.jpg?t=1709126467",
+    "coop": false
   },
   {
     "appId": 2364830,
@@ -74778,8 +74769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the heart-pounding world of Exiled Survivors! Experience relentless action, shape your destiny through strategic choices, and face monstrous foes. Unlock up to 30 characters, conquer bosses, and revel in the perfect blend of Vampire Survivors' intensity and Diablo's depth!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694210/1b4fa7420a85470b0f7ddb06c0cc9e602fba7b06/header.jpg?t=1779447809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694210/1b4fa7420a85470b0f7ddb06c0cc9e602fba7b06/header.jpg?t=1779447809",
+    "coop": false
   },
   {
     "appId": 2744620,
@@ -74949,8 +74940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience an innovative co-op adventure where two players have to work together. Engage in collaborative puzzle solving and dynamic combat with each player having unique abilities. Delve into a psychological narrative that explores the essence of humanity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692570/header.jpg?t=1726651466"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692570/header.jpg?t=1726651466",
+    "coop": true
   },
   {
     "appId": 2814910,
@@ -75084,8 +75075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Call your friend and start engaging in a simple and cozy experience while discovering all the questions that wait for you. Quizz is a game for everyone, having multiple question domains I am sure that some will fit you. Test your knowledge and luck to be the number one in the lobby.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694220/header.jpg?t=1745267005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694220/header.jpg?t=1745267005",
+    "coop": true
   },
   {
     "appId": 2742150,
@@ -75102,8 +75093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "It's a two-person production game for fans by V-tuber 'Lee Jooin'.The development of the game began with the support of many 'Churros(fans)' written in the ending credits. Enjoy the romance fantasy stories of 'Lee Jooin' and 'Churros'",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696170/header.jpg?t=1707829253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696170/header.jpg?t=1707829253",
+    "coop": false
   },
   {
     "appId": 2319330,
@@ -97658,15 +97649,6 @@ export const verifiedGames: Game[] = [
     "description": "Fever Trip is a surreal roguelike FPS where the arena reacts to your system audio. Wield living weapons, fight grotesque creatures, collect upgrades, and survive a chaotic fever dream powered by your own music.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225790/8313dddf7d435e256e3ab4d0fd5e6852352429f2/header.jpg?t=1781032675"
-  },
-  {
-    "appId": 4370260,
-    "name": "Tiny Farm Big Money Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Up to 2-player co-op, physics-based resource management and production game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370260/520f25cc8505aeb04316991db3be4692c9e2e6cb/header.jpg?t=1789569548"
   },
   {
     "appId": 4713730,
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3882200/3183dbee7961db5ee5867d67a70c39f284b52e74/header.jpg?t=1787791515",
+    "coop": false
+  },
+  {
+    "appId": 1865440,
+    "name": "Cave Crawler",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Cave Crawler is a short, 2D side-scrolling action platformer. Explore caves filled with interesting enemies and fun platforming challenges.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1865440/header.jpg?t=1725218455",
+    "coop": false
+  },
+  {
+    "appId": 1862030,
+    "name": "Duloga",
+    "kind": "free",
+    "genre": "Action",
+    "description": "a reverse space shooter where you choose who lives and dies. can you survive 7 nights?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862030/header.jpg?t=1642867417",
     "coop": false
   }
 ];
