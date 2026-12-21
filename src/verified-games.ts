@@ -2502,22 +2502,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240730/header.jpg?t=1797606906"
   },
   {
-    "appId": 3101730,
-    "name": "Game Of Fate Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Immerse yourself in the first-person perspective, cross time and space, solve bizarre cases, save innocent victims, and catch a mysterious killer! You will solve murders, uphold justice, and also gain love. Are you ready? Play the &quot;Game of Fate&quot; that crosses time and space, life and death!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101730/header.jpg?t=1763979730"
-  },
-  {
-    "appId": 2981670,
-    "name": "The King is Watching Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The King is Watching is a roguelite kingdom builder.Rule by the power of your royal gaze! Decide between producing resources, training armies, or balancing both, while adapting to unique events every run",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981670/f0f124f45d02c308a4082ee8092ac73265d3b486/header.jpg?t=1755073344"
-  },
-  {
     "appId": 2711590,
     "name": "Goodbye Seoul (Demo)",
     "kind": "demo",
@@ -54638,8 +54622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Outsmart friends in goofy hide-and-seek with crazy power-ups, vibrant cartoon aesthetics, and endless laughter. Form alliances, betray buddies, and experience multiplayer mayhem in this unpredictable, entertaining game. Get ready for a bonanza of fun – where laughs never stop!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2615770/header.jpg?t=1792386966"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2615770/header.jpg?t=1792386966",
+    "coop": true
   },
   {
     "appId": 3351670,
@@ -68364,7 +68348,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Revive the boulder dash spirit with OxRox, a modern remake of the 2001 classic RoX with updated graphics, improved UI, controller support and Steam integration. Tackle new puzzles, compete on leaderboards, and explore bonus levels in this nostalgic yet fresh adventure. Now with Co-op!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/55a19200c70e8bed49b2a510b3e3060d7ddc5622/header.jpg?t=1797109754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/c74d112d846753446df05082e972e7852d6b178b/header.jpg?t=1797615000"
   },
   {
     "appId": 2975980,
@@ -72260,8 +72244,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Wizarre is a turn-based multiplayer game. Build and customize your team of Wizards, select from over 100 different spells, and manage your time and mana. Play with friends, compete against other players, and climb the global leaderboard across devices with crossplay support.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614360/header.jpg?t=1746565970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614360/header.jpg?t=1746565970",
+    "coop": true
   },
   {
     "appId": 2540100,
@@ -76427,8 +76411,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Meet a new friend in the dreamlike City of Rivers. One Night in Kawami is a short visual novel about meeting new friends in an unknown city and possibly reshaping reality as you thought you knew it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2615810/header.jpg?t=1791566005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2615810/header.jpg?t=1791566005",
+    "coop": false
   },
   {
     "appId": 2751370,
@@ -80153,8 +80137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "¿Podrás encontrar la manera de alimentar a los planetas vivientes y evitar su destrucción inminente? Enfréntate a los furtivos, sortea la vigilancia de la policía y desata el potencial de tu nave mientras te sumerges en una narrativa épica y te llevará más allá de las fronteras de lo conocido.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2618890/header.jpg?t=1698829653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2618890/header.jpg?t=1698829653",
+    "coop": false
   },
   {
     "appId": 2628960,
@@ -80243,8 +80227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dies ist ein rundenbasiertes, rogue-lite RPG in dem man sich durch ein &quot;zufällig&quot; generiertes Schloss kämpft und nach jedem Bosskampf alle Gegner stärker werden. Bis zu welchem Level schaffst du es?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2618880/header.jpg?t=1714555990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2618880/header.jpg?t=1714555990",
+    "coop": false
   },
   {
     "appId": 2519240,
@@ -80396,8 +80380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You find yourself lost in the middle of nowhere. The only way to leave is to fuel up your car. But to do so, you'll have to venture into this desolate forest to find a way to unlock the gas station. But, every bit of flesh in your body screams that you are not alone...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614700/header.jpg?t=1698421046"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2614700/header.jpg?t=1698421046",
+    "coop": false
   },
   {
     "appId": 1699290,
@@ -134864,6 +134848,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Faking to Dance is a VR music video featuring music from Breaking Forms. Enjoy intense guitar riffs and powerful vocals in a visual feast that is out of this world.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285100/header.jpg?t=1652842171",
+    "coop": false
+  },
+  {
+    "appId": 4779570,
+    "name": "S4NCTU4RY Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779570/f37458efa2dd309c057636cd902e803077d6f905/header.jpg?t=1781970360",
+    "coop": false
+  },
+  {
+    "appId": 4280000,
+    "name": "星渊勇者 StarAbyss Heroes Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Torn by an ancient cataclysm, the world lies in ruins. In this ARPG, play a hero exploring relics, looting treasures, forging weapons, and mastering skills on a decaying yet fantastical journey.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280000/322db6331929faa1a6d1837a693d28a287ff766f/header.jpg?t=1790769258",
     "coop": false
   }
 ];
