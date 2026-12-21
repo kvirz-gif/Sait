@@ -3521,8 +3521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The new 3D Waifu Sci-Fi RPG Shooter is here! Aim at fate, fight by our side! Clear the specified stage to claim an Orange-Tier Operative!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668080/065403315ab5a3ebbd3c07f85b6a3f40a1eb4ccd/header.jpg?t=1769627290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668080/065403315ab5a3ebbd3c07f85b6a3f40a1eb4ccd/header.jpg?t=1769627290",
+    "coop": true
   },
   {
     "appId": 3456950,
@@ -68336,8 +68336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PsychShift is a unique take on the fast and frenetic First-Person Shooter/Parkour formula. With one core mechanic at its center, the ability to instantaneously swap minds with nearly any enemy you choose. Taking on both their current position and also their characteristics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668450/header.jpg?t=1717102778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668450/header.jpg?t=1717102778",
+    "coop": false
   },
   {
     "appId": 2357740,
@@ -71252,8 +71252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Para: Rime of Zealot is a 2D side-scrolling suspenseful thriller adventure game.It is inspired by the ancient mariner's tale.You will take on the role of the protagonist, Lovan, navigating the pressures of survival while uncovering the truth behind the events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668130/header.jpg?t=1713626731"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668130/header.jpg?t=1713626731",
+    "coop": false
   },
   {
     "appId": 2762230,
@@ -73389,15 +73389,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941930/36db3acd7a5d776079423f59e40fa6675e06feb6/header.jpg?t=1794704897"
   },
   {
-    "appId": 4189720,
-    "name": "Archer of Den Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The evil in the air has it's grip on everything. So it's up to you and your trusty bow to put a stop to it. You will travel a diverse set of lands to accomplish your goal. in this Action Adventure you have to do what it takes, run, shoot, slide, bomb , and even fly to bring back peace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4189720/edcd59b76a917570cdd3667313282934016ea75c/header.jpg?t=1787330911"
-  },
-  {
     "appId": 5027630,
     "name": "Gendo The Gatherer Demo",
     "kind": "demo",
@@ -74456,8 +74447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Arcade racer that lets you choose to race as your top driver in a custom car or wield traps as the ultimate racing deity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668330/header.jpg?t=1718653392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668330/header.jpg?t=1718653392",
+    "coop": true
   },
   {
     "appId": 2378150,
@@ -78398,8 +78389,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🏮🐈 100 Asian Cats - Join the cutest adventure in the Asia! 😻 🌸 Explore the charming hand-drawn artwork of Asian temples 🏯 as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667970/header.jpg?t=1762960315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667970/header.jpg?t=1762960315",
+    "coop": false
   },
   {
     "appId": 1869070,
@@ -79307,8 +79298,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Solve the 3x3 cube from a 2D perspective and set a record time! Tutorial video available on YouTube via in-game link. Various backgrounds, music, and cube skins to customize the experience. The timer can be turned off for learning or casual play. Online leaderboards track best times.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668710/header.jpg?t=1700269232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668710/header.jpg?t=1700269232",
+    "coop": false
   },
   {
     "appId": 2657750,
@@ -90451,15 +90442,6 @@ export const verifiedGames: Game[] = [
     "description": "Magma Karta is a satisfying strategy card game with roguelite and gambling elements. The rules can switch at any turn, challenging you to adapt your builds and your playstyle.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849340/ffe67db43d5f6b8a6e95ae3ca274b116501d2ab9/header.jpg?t=1791574993"
-  },
-  {
-    "appId": 4196050,
-    "name": "Granblue Fantasy: Relink - Endless Ragnarok Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Granblue Fantasy: Relink - Endless Ragnarok Demo Content The following three modes are playable in the demo version of Granblue Fantasy: Relink - Endless Ragnarok. 1. Story Mode 2. Quest Mode 3. Tutorial Mode",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4196050/819f1ccd8d3edd8b7467e2d47aa0f0edbc4b18e2/header.jpg?t=1781848821"
   },
   {
     "appId": 4841970,
@@ -128941,8 +128923,8 @@ export const verifiedGames: Game[] = [
     "name": "Dragona: Fireborne",
     "kind": "free",
     "genre": "Indie",
-    "description": "A free-to-play fantasy MMORPG. Open Beta starts 18 December: pick one of four races and eight classes, transform into your class's dragon forms, and fight for your guild in PvP, weekend events and Castle Siege across the cursed land of Bartan.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668250/header.jpg?t=1796132210",
+    "description": "A free-to-play fantasy MMORPG, now in Open Beta. Pick one of four races and eight classes, transform into your class's dragon forms, and fight for your guild in PvP, world bosses, weekend events and Castle Siege across the cursed land of Bartan.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668250/2b0c870c60a34cd56908b1af275f1ea5a2f8c6c1/header_alt_assets_0.jpg?t=1797873087",
     "coop": true
   },
   {
@@ -134882,6 +134864,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Try to escape from the Forest as you setup camp, then realize you were locked in there by a Park officer. There were 5 keyholes, so you had to find one key for each one.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881690/header.jpg?t=1722412537",
+    "coop": false
+  },
+  {
+    "appId": 4829950,
+    "name": "2DOM! Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "This is the DEMO for 2DOM! A Chill 2D sidescroller physics-based chain reaction puzzle game featuring dominoes!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829950/21d35a1f5246a8571a4b40a3258d923759f4283d/header.jpg?t=1781366453",
+    "coop": false
+  },
+  {
+    "appId": 4816940,
+    "name": "Stardust Aces Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816940/812f3c9316162397d08cb527f15fa3b5c75310a0/header.jpg?t=1781369674",
     "coop": false
   }
 ];
