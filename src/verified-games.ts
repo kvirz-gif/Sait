@@ -19465,8 +19465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relic Arena is an 8-player free-to-play autobattler. Equip heroes with relics and build game-breaking combos, led by legendary historical figures.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654490/7649129fd3c3cc4b9380b23752acc6f4b4d84626/header.jpg?t=1788802590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654490/7649129fd3c3cc4b9380b23752acc6f4b4d84626/header.jpg?t=1788802590",
+    "coop": true
   },
   {
     "appId": 2854480,
@@ -59776,8 +59776,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast Course is a first-person puzzle-platformer centered around the classic game mechanic of Rocket Jumping. Control Kit in a day at work testing &quot;Hyperboom&quot;, a revolutionary transport technology based on explosives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655220/header.jpg?t=1796380301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655220/header.jpg?t=1796380301",
+    "coop": false
   },
   {
     "appId": 2720070,
@@ -76138,7 +76138,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Visual novel fully animated in Live2D, Observing Scum Prisoners! In a prison called a dump, a betting card game among dangerous prisoners begins. Penalty game for the losers! Uncover the hidden pasts and bizarre crimes of these lunatics!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951520/header.jpg?t=1767125291",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1951520/header.jpg?t=1797744585",
     "coop": false
   },
   {
@@ -76462,8 +76462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "It's Sara's first day of work. However, when she takes the elevator to go to the office, she suddenly finds herself on a mysterious floor. What truth lies behind these weird rooms? Will you be able to move on? Or rather... will you want to move on?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654910/header.jpg?t=1704903531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654910/header.jpg?t=1704903531",
+    "coop": false
   },
   {
     "appId": 2716730,
@@ -78379,8 +78379,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Unleash your inner musical maestro with Staff Runner, the captivating educational game that transforms sheet music learning into an exciting adventure. Say goodbye to dull lessons and hello to a fun, interactive way to read sheet music.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655660/header.jpg?t=1713809978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655660/header.jpg?t=1713809978",
+    "coop": false
   },
   {
     "appId": 2712730,
@@ -79216,8 +79216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Trophy Hunt is a silly multiplayer game where you must battle your friends to get and keep trophies on your base. Use mines, turn Invisible, Walk through walls and more in this fast paced Beat'em up.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658260/header.jpg?t=1705604660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658260/header.jpg?t=1705604660",
+    "coop": true
   },
   {
     "appId": 2347350,
@@ -79351,8 +79351,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Art is dead is HARD. This 2D top-down shooter DOES NOT forgive mistakes. Enemies have the high ground, and you are trapped like a little mouse inside experimental levels. If you're skilled enough, you might unravel everything behind that annoying creature that forces you to play its games.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2657750/header.jpg?t=1734014935"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2657750/header.jpg?t=1734014935",
+    "coop": false
   },
   {
     "appId": 2480820,
@@ -79819,8 +79819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "After a misuse of your home address, and the general incompetence of an old friend, you find yourself stuck with the Italian mafia hunting you down. In this parody of Scott Cawthon's &quot;Five Nights at Freddy's&quot;, it is up to you to stop the mafia from wasting you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2656310/header.jpg?t=1730677903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2656310/header.jpg?t=1730677903",
+    "coop": false
   },
   {
     "appId": 2405980,
@@ -79855,8 +79855,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Underwater psychological horror with a shocking, character-driven narrative. Explore ruins beneath the amazon river basin, and converse with their dolphin inhabitants. Skillfully capture and develop photographs with your underwater camera.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655840/header.jpg?t=1784047247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2655840/header.jpg?t=1784047247",
+    "coop": false
   },
   {
     "appId": 2656410,
@@ -79864,8 +79864,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "SCP Bloodwater is a strategy management defense game inspired by the SCP Foundation's SCP-354, also known as the Red Pool. Take the role of a newly appointed Site Director at the Red Pool Containment Zone, harvest valuable organic material, and defend the facility against the Red Pool's attacks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2656410/header.jpg?t=1772703961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2656410/header.jpg?t=1772703961",
+    "coop": false
   },
   {
     "appId": 2476160,
@@ -93591,15 +93591,6 @@ export const verifiedGames: Game[] = [
     "description": "You awaken alone on a deep-sea rig. Your only companion is a decaying AI: LUMEN. In 20 minutes, everything explodes. Die. Wake. Remember. Escape this psychological horror loop—but do you really want to know the truth?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810220/d9ffe8d57ff855b9e463f762df38fd372297948f/header.jpg?t=1781594655"
-  },
-  {
-    "appId": 4074970,
-    "name": "Cinema Manager Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "🎬 Schedule movies, sell tickets, serve snacks, customize your theater, play arcade mini-games, and befriend adorable cats. Turn your cinema into the ultimate entertainment destination, alone or with friends! 🍿",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074970/e3ff7b28e00e1baebd9afd1ae205859b7eced9c5/header.jpg?t=1792415924"
   },
   {
     "appId": 4774900,
@@ -134881,6 +134872,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344190/f5cb80fd30ccf0e91d172399b0947216f0f826cd/header.jpg?t=1781470188",
+    "coop": false
+  },
+  {
+    "appId": 1196300,
+    "name": "RTX Sweeper",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Minesweeper, but on steroids.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196300/header.jpg?t=1687389868",
     "coop": false
   }
 ];
