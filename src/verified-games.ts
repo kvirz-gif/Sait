@@ -6992,15 +6992,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/f5d15a4f3b42aee39293159ccb518150b7cb0665/header.jpg?t=1796786073"
   },
   {
-    "appId": 5641580,
-    "name": "In The Vroms In Clones Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A police officer finds himself trapped in a strange cycle upon arriving at the station. Rooms, conversations, and events repeat endlessly. Whenever he walks through a door, he returns to the same spot.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641580/18f2522882172154aecfbba2015ae5b8c2f36e2a/header.jpg?t=1795654847",
-    "coop": false
-  },
-  {
     "appId": 4687710,
     "name": "Hawker Demo",
     "kind": "demo",
@@ -7251,15 +7242,6 @@ export const verifiedGames: Game[] = [
     "description": "Turn empty rooms into homes worth coming back to. Decorate, photograph and auction your designs, then watch residents settle in. This free demo includes the first two stars in a quiet neighborhood, a bakery venue and two tidying challenges. Progress carries into the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581680/d9edc2737f26a261e18e95ffe25cecb7c27d9ffb/header.jpg?t=1795201691"
-  },
-  {
-    "appId": 5635980,
-    "name": "Last Latch Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635980/435bb54fa37f63bd7f6b3f1b70e842a018afb764/header.jpg?t=1797330438"
   },
   {
     "appId": 5646190,
@@ -7773,15 +7755,6 @@ export const verifiedGames: Game[] = [
     "description": "Lead Alma and his companions across a continent torn by war in this free tactical RPG demo. Play through Chapter 9 of Alma's story, command allies in turn-based grid battles, combine their strengths, and enjoy illustrated combat and support conversations.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559740/841a9193eff8cc4c07c851828ce0d541a55ca417/header.jpg?t=1796484318",
     "coop": false
-  },
-  {
-    "appId": 5642680,
-    "name": "Wacky Hunters Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A chaotic co-op hunting adventure for 1–4 players. Explore a sprawling mountain valley, hunt unpredictable wildlife, restore the balance of nature, and face legendary beasts. Just don't expect the animals to play fair.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642680/a8578c7c5e2ae524247942808d95fdc115900854/header.jpg?t=1795565623",
-    "coop": true
   },
   {
     "appId": 5488020,
@@ -10626,15 +10599,6 @@ export const verifiedGames: Game[] = [
     "description": "The fighter jet prize is no joke. This cola company actually delivers. Crack open colas, rack up points, and fight with powerful prizes. The ultimate goal: a fighter jet. A top-down shooter incremental where you grow endlessly stronger and collect dangerous prizes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587390/9838eb496f461ad5a2bed91796280c11b1f5ed6b/header.jpg?t=1797344480",
     "coop": false
-  },
-  {
-    "appId": 5639670,
-    "name": "Knit Knit Tidy Up Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639670/b0aa23c37fed90eaf227681bfe032bfbdd2fd7e1/header.jpg?t=1795155558",
-    "coop": true
   },
   {
     "appId": 5531720,
@@ -14226,15 +14190,6 @@ export const verifiedGames: Game[] = [
     "description": "Lose at rock-paper-scissors. Win with your fists! Battle through a garden, a convenience store and a nightclub with ridiculous weapons and Eringi power-ups. Play solo against NPCs, with 2–4 friends using a room code, or in 1v1 Quick Play.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506100/a9b1fd081c1c67ae29f79e2457f84b48b6441c7d/header.jpg?t=1796195928"
-  },
-  {
-    "appId": 5638290,
-    "name": "Tanks 2026 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638290/607c624d66643c8c13a777ee9ff6b9957b4d3c06/header.jpg?t=1796651504"
   },
   {
     "appId": 4818210,
@@ -68251,8 +68206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A mystery visual novel following a boy who awoke in a strange building, with no recollection of where he is, how he arrived, why he’s here, or how to leave. Discover the answers to these mysteries as you search for a way out. Meet a small but colorful cast in your journey, and escape together!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596800/header.jpg?t=1796768032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596800/header.jpg?t=1796768032",
+    "coop": false
   },
   {
     "appId": 1293660,
@@ -79384,8 +79339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Freestyle Ice Skater is a casual action/sports game. Your goal is to join the local group of freestyle ice skaters, master your tricks and beat the rival team in an epic freestyle battle at the old Nagyerdei ice rink. The old ice rink was a real life location until it was shut down permanently.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596630/header.jpg?t=1702043550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596630/header.jpg?t=1702043550",
+    "coop": false
   },
   {
     "appId": 2463340,
@@ -80815,8 +80770,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Foxhaven is a gripping 3 vs 1 3D action multiplayer game. Among the four villagers, one is an Impostor, THE FOX. To avoid getting killed, the villagers must find six keys and escape from the village!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596750/header.jpg?t=1706088430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2596750/header.jpg?t=1706088430",
+    "coop": true
   },
   {
     "appId": 2377890,
@@ -80968,8 +80923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tough, 2D, pixel-art platformer. Overcome 8 progressively more difficult Kaizo-style levels, or try and see how fast you can finish an already completed level. On this journey, momentum, jumps, air dashes, and frequent checkpoints are your friends. The world is your enemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597110/907b631fe91a106c17693f0d7fbe4bb2a4148dbb/header.jpg?t=1740542185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597110/907b631fe91a106c17693f0d7fbe4bb2a4148dbb/header.jpg?t=1740542185",
+    "coop": false
   },
   {
     "appId": 2058500,
@@ -134861,6 +134816,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The Witch’s Garden is a relaxing, slice-of-life gardening and crafting game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929670/header.jpg?t=1679692955",
+    "coop": false
+  },
+  {
+    "appId": 4846750,
+    "name": "World Order: Global Power Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Rule any nation in one of the most detailed geopolitical simulations ever created. Balance economics, diplomacy, military strategy, public opinion, and global power as you guide your country through an ever-changing world shaped by your decisions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846750/7ef154f442b3efd4440cd2f64f0f71f802b2d4fc/header.jpg?t=1784439850",
+    "coop": false
+  },
+  {
+    "appId": 4823760,
+    "name": "Diamond-Die Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823760/92d069cdf2d14654cc0308f1f30719979e3f11c4/header.jpg?t=1781751234",
+    "coop": false
+  },
+  {
+    "appId": 4850160,
+    "name": "EVIL Agribusiness Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4850160/17babb1e58f4813dad86ebe57c72f04b674d8dee/header.jpg?t=1781750565",
+    "coop": false
+  },
+  {
+    "appId": 4856880,
+    "name": "Reclaim Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856880/8e60574f83060504a03f9a4c8ae65f7b16e62554/header.jpg?t=1781747584",
+    "coop": false
+  },
+  {
+    "appId": 4839270,
+    "name": "Age of GoldFarmers Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839270/464cdbc62dc20b3c0cd72816c48eb0db51acb258/header.jpg?t=1781745880",
     "coop": false
   }
 ];
