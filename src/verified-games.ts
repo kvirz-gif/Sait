@@ -2779,14 +2779,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300600/2afcef2c8f1749108b6bdc93b0b0ee4ba12f3975/header.jpg?t=1771961229"
   },
   {
-    "appId": 4292850,
-    "name": "Be Missed and Remembered: The Letter from Mayoiga Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Set in 1972 (Showa 47), this story follows a high school student on his yearly summer visit to his grandparents’ rural home. Spending quiet, nostalgic days with his sister and the villagers, he begins to believe this peaceful summer might last… until an encounter in the mountains changes everything.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4292850/b95bdb77365014d3c23e3c1cc5f0a928b6b69a14/header.jpg?t=1772715567"
-  },
-  {
     "appId": 4295280,
     "name": "Oneirophobia Demo",
     "kind": "demo",
@@ -70885,8 +70877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alchemy Frogs is a local co-op puzzle platformer game with a 3D, isometric camera, in which Frog &amp; Toad traverse a poisoned swamp to look for a cure that will help them save their family from being turned to stone. Frog &amp; Toad will mix their potions to unleash powerful magical effects.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684830/header.jpg?t=1714572242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684830/header.jpg?t=1714572242",
+    "coop": true
   },
   {
     "appId": 2820650,
@@ -76159,8 +76151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discover the peaceful beauty of Chromatic Isle, a 30-minute getaway where music and puzzles unite in the four seasons. Whether you're a seasoned gamer or new to puzzles, this harmonious journey awaits. Unveil the secrets of each season in Chromatic Isle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684780/header.jpg?t=1789045391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684780/header.jpg?t=1789045391",
+    "coop": false
   },
   {
     "appId": 2719710,
@@ -78175,8 +78167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Search for 100 Jellyfish. A carefully hand drawn 4K scene filled with cute characters. The process is short and won't take up too much player time. You can choose your favorite dyeing for the convenience of color blind players. Extremely easy to achieve.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685210/header.jpg?t=1738293341"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685210/header.jpg?t=1738293341",
+    "coop": false
   },
   {
     "appId": 2685070,
@@ -78184,8 +78176,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A turn-based strategy war chess game. You will play a commander in the Roman period, and command the generals and troops to complete the specified mission objectives and occupy important strongholds in the level. Rome, Samnite, Epirus, Carthage. Different choices will open different histories!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685070/header.jpg?t=1703743707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685070/header.jpg?t=1703743707",
+    "coop": false
   },
   {
     "appId": 2713070,
@@ -78598,8 +78590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;SPEEDUS&quot; is a competitive card battle game based on the classic card game &quot;Speed.&quot; Quickly play cards from your hand that follow the numbers on the field! Use skills and abilities! The first player to play all cards from their deck and hand wins!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685410/header.jpg?t=1724940063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685410/header.jpg?t=1724940063",
+    "coop": true
   },
   {
     "appId": 2689870,
@@ -78949,8 +78941,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The world of William and Sly is yours to explore, seeking out collectables and secrets, while soaking in the tranquil visuals and melancholic soundtrack. In this pair of classic Flash games, you play as a fox, running and leaping through an atmospheric ecosystem entirely at your own pace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684790/header.jpg?t=1725398950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684790/header.jpg?t=1725398950",
+    "coop": false
   },
   {
     "appId": 2608050,
@@ -78994,8 +78986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle Progress - A free idle game where your task is to produce as many resources as possible, improve your weapons and armor for good attacks, create good fishing rods for a good catch and get legendary items by completing legendary quests.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685770/header.jpg?t=1772807088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685770/header.jpg?t=1772807088",
+    "coop": false
   },
   {
     "appId": 2639350,
@@ -79075,8 +79067,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Master thrust-based close-quarters spacecraft maneuvering. Import, build, and export (to share with friends) arena courses for space drone racing. Customize your ships thrust and rates, and work on your manual thrust skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685150/header.jpg?t=1755395814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2685150/header.jpg?t=1755395814",
+    "coop": false
   },
   {
     "appId": 2337640,
@@ -80822,7 +80814,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Play the free eight-week Crown Trial in this turn-based fantasy strategy board game. Conquer cities, build armies, and watch real-time 3D battles. Choose from six factions and play solo or take turns on one PC with up to six players.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/d3e18d7039916cf7a2a419aaf48c33f99ac2baa1/header.jpg?t=1797349825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/d3e18d7039916cf7a2a419aaf48c33f99ac2baa1/header.jpg?t=1797570122"
   },
   {
     "appId": 4965930,
@@ -80984,7 +80976,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "What the Buck?! is a satisfying incremental game about destroying money. Shred stacks of cash, set off chain reactions across the table, prestige for permanent upgrades and automate your money destruction. Your demo progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006340/ed62607b2b309bfd36bf34e5bd765558bea73307/header.jpg?t=1794248575"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006340/ed62607b2b309bfd36bf34e5bd765558bea73307/header.jpg?t=1797856371"
   },
   {
     "appId": 4958020,
@@ -80993,7 +80985,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Abandoned on the Outer Rim with four ships, you name an empire and fight back. Play the opening half of Sector 1 in this gridless space tactics roguelite: fight behind asteroid cover, steal enemy hulls, build on captured worlds, and keep your fleet when a run ends.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958020/0c467b3d366dd612f9cebd352ce3451092333d88/header.jpg?t=1797447929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958020/0c467b3d366dd612f9cebd352ce3451092333d88/header.jpg?t=1797563670"
   },
   {
     "appId": 4523750,
@@ -81173,7 +81165,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Obsidia is a 2.5D action/adventure game 2.5D inspired by Zelda and Silent Hill in which you are a hazmat technician. Explore the city of Sibodia, fight against tainted entities and solve environmental puzzles to get out of a city which remembers your actions, leading to one of many endings.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/6726f1d25e56b009a69f0dfefff42fb7b0927271/header.jpg?t=1796567934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/83c5e371c84b01666439d582e51a65ad427c1768/header.jpg?t=1797890922"
   },
   {
     "appId": 5014380,
@@ -81380,7 +81372,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "From dogfights to eject-dive-kicking into your enemies at sonic speeds, LANCETTA is a high-mobility third person shooter inspired by Mecha Pilot themes. Discover and purchase random pilots, experiment and build the ideal squadron for their ultimate challenge yet.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1793332931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1797657033"
   },
   {
     "appId": 4926510,
@@ -81407,7 +81399,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Stick Wars: The Laneborn. A 2D stickman strategy game on three lanes. Minions and waves push on their own while you decide gold, deployments and upgrades. Allied champions, bosses that switch lanes, 3 campaign levels and online 1v1.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1796553463"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1796893573"
   },
   {
     "appId": 4994390,
@@ -93533,15 +93525,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4795510/26601395783298906777b457001244c98b8afee1/header.jpg?t=1781532865"
   },
   {
-    "appId": 4300500,
-    "name": "IRON NEST: Heavy Turret Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "IRON NEST is a brutal dieselpunk heavy-artillery game where you dominate the battlefield through a colossal war machine. Take map measurements based on the received coordinates, strain the hydraulics, and gunlay the cannons to unleash devastating blows ⟹ Will you obey High Command, Operator?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300500/6f0aa68814c48b298debab1028307e6aa4e6d7d4/header.jpg?t=1796151066"
-  },
-  {
     "appId": 4745400,
     "name": "CAAAHR Demo",
     "kind": "demo",
@@ -98256,15 +98239,6 @@ export const verifiedGames: Game[] = [
     "description": "Stonecall is a permadeath action roguelike where every room tests your skill. Dodge, reposition, and time your shots while building powerful synergies to survive the deadly challenges of the Stone Vault.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690040/51c607f6da98ebd8c59191d62e22f309ef8b1799/header.jpg?t=1781181450"
-  },
-  {
-    "appId": 4290720,
-    "name": "Poker Warrior Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is a roguelike deck-builder game around poker suits. Hearts fuel survival, Spades drive strength, Diamonds power wealth, and Clubs embrace chaos. Through deck construction and card fusion, you can twist the suits, break expectations, and uncover wildly different builds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4290720/44c6623568595fcf21f8b283928b5a62a60829f7/header.jpg?t=1785248930"
   },
   {
     "appId": 4807300,
@@ -121910,15 +121884,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4298970,
-    "name": "GG Land: Build & Play",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A game where building is fun and easy. Featuring a challenge mode to truly test your skills in building! Once you are done, you can share your creation with your friends and see if they can beat your time!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298970/cb94a37c535bd59148f17950eaea521fc6c24b2f/header.jpg?t=1793583661",
-    "coop": false
-  },
-  {
     "appId": 5477890,
     "name": "装甲奇兵 Demo",
     "kind": "demo",
@@ -134884,6 +134849,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Climb, Surf, Or Push off walls as fast as you can through handcrafted levels that test your speed and skills.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706450/header.jpg?t=1645310014",
+    "coop": false
+  },
+  {
+    "appId": 4810610,
+    "name": "SpiritVale Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A class-based action MMO inspired by classic RPGs. Explore a fractured world of monsters and ruins, build your own playstyle, and fight alongside friends in real-time, cooperative combat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810610/7048933d069ef057bcd5571f99b4e2d5b8744b31/header.jpg?t=1790169807",
+    "coop": false
+  },
+  {
+    "appId": 4769510,
+    "name": "Can I Take Your Order Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769510/9e7e6ce88f6351b66b09ad55c44e39c7bcc55184/header.jpg?t=1781276373",
+    "coop": true
+  },
+  {
+    "appId": 4746430,
+    "name": "Vampire: The Masquerade - Oaths & Ashes: PROLOGUE",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Paris. One night at the Opéra Garnier. Somewhere in the audience sits a man the Camarilla wants dead, and Alice Lytelton was sent to collect him. So was her rival. Only one walks out with the prize. Play the opening scenes of a Visual Novel set in the World of Darkness.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746430/aabd002a9b52c835ecf4fa9ec46fb72d8272cbc4/header.jpg?t=1794327224",
+    "coop": false
+  },
+  {
+    "appId": 4824360,
+    "name": "Lugal: Bronze Age Survival Game Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824360/3d055290b24a8fb10a1895e51d6981bce402cfac/header.jpg?t=1788617814",
     "coop": false
   }
 ];
