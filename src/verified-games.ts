@@ -2762,14 +2762,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195920/15f32e42f49e234060d9356761de4e66f6e921d4/header.jpg?t=1792989563"
   },
   {
-    "appId": 4181940,
-    "name": "Nimbit Frontier Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Raise adorable Nimbits, build warm little habitats, and explore the shifting Underwild for fragments and treasures. Experience a two-hour sample of the game in this demo, including one early Underwild biome, habitat building, and the first release cycle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181940/e26121d3a0cd9364781379b7c45f22584b7ef672/header.jpg?t=1788051143"
-  },
-  {
     "appId": 4182460,
     "name": "ROCKBEASTS Demo",
     "kind": "demo",
@@ -29347,8 +29339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a risky but exciting journey through the world of Undeads. Search for weapons, armor, supplies and medicine. Survive or hunt survivors. Enjoy unique matches, sell your loot, and fight bloody and challenging battles against the background of the zombie apocalypse!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2664670/1325b05fef0f787a04e5da696d7e59dbc4752c1d/header.jpg?t=1768564158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2664670/1325b05fef0f787a04e5da696d7e59dbc4752c1d/header.jpg?t=1768564158",
+    "coop": true
   },
   {
     "appId": 3929990,
@@ -54637,8 +54629,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trapped in the depths of a top secret alien research facility, Lex must team up with A.I companion 'Chip' and hack her way to freedom. Along the way, she discovers the sinister secrets of the facility and meets the many monstrous creatures contained within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661260/header.jpg?t=1734109317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661260/header.jpg?t=1734109317",
+    "coop": false
   },
   {
     "appId": 3358820,
@@ -74932,8 +74924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World War Next is a low poly multiplayer FPS set during a WW3 conflict, Choose from over 25 countries. Vehicles like tanks, helicopters, boats and armored cars help players get around quickly.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667500/header.jpg?t=1748324663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667500/header.jpg?t=1748324663",
+    "coop": true
   },
   {
     "appId": 2318100,
@@ -75409,8 +75401,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play sci-fi action roguelike game set in an alien world where the sun never shines. Explore the world as a ‘Planet Adventurer’. Fight hostile creatures, gather ore, and interact with the local community in your downtime. Upgrade your gear with resources earned during your expeditions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667100/header.jpg?t=1713230451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667100/header.jpg?t=1713230451",
+    "coop": false
   },
   {
     "appId": 2631380,
@@ -76552,8 +76544,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pool, underwater! A billiards game where your cue ball is a probe and the 6 numbered balls are sea mines. Sink them across 14 differently shaped tables, chase pocket multipliers and pick one of 3 captains who each bend the rules. Free, single-player, for all ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1796903970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665500/abfeea4d7e1666c3d18ac9b605c00a43c735f376/header.jpg?t=1796903970",
+    "coop": false
   },
   {
     "appId": 2731180,
@@ -77525,7 +77517,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An old terminal in an abandoned office is still on, long after everyone has left. Why is ECHO-7, a cryptic AI, still running? Why does it want you to play? Twist strange rules and chain letter combos in a word roguelite where every run feels one step away from revealing something bigger.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940970/a5c14668dfc97da35021e412a1142473750c4d5f/header.jpg?t=1795566063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940970/a5c14668dfc97da35021e412a1142473750c4d5f/header.jpg?t=1797620063"
   },
   {
     "appId": 4879000,
@@ -77660,7 +77652,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "You're the Ski-E-O - build the cozy ski resort of your dreams in this management tycoon game. Adapt to ever-changing weather, paint trails, build lifts, and place the lodges and après bars that keep thousands of skiers warm, fed, and happy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012760/24c7c5985e6ad126a4feda8ef93e0b0c5f315c17/header.jpg?t=1795457767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012760/24c7c5985e6ad126a4feda8ef93e0b0c5f315c17/header.jpg?t=1797527281"
   },
   {
     "appId": 4769830,
@@ -77723,7 +77715,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sculpt strange prompts from clay while your friends race to guess what you’re making. Shape, carve, paint—and try to turn the mess in your head into something recognizable.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021750/2cb7af388a5bce4d99687a7c90f541cb557e8f15/header.jpg?t=1786384272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021750/ffb44f8f5684e0147477e55448e373f5869ae796/header.jpg?t=1797842065"
   },
   {
     "appId": 4981730,
@@ -78712,8 +78704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "slither and shoot, but don't run out of space! cyber_serpent is an arcade twin-stick shooter combined with snake. compete for a global high score in this modern take on retro classics as you face infinite waves of polygonal enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667680/header.jpg?t=1702090622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667680/header.jpg?t=1702090622",
+    "coop": false
   },
   {
     "appId": 2667430,
@@ -78721,8 +78713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bounce, dash, and grapple through flooded caverns in this fast-paced first-person action platformer. Descend into Grimhook's sunken ruins as Dart, mastering Lovecraftian powers and decimating robotic foes. Explore, battle, and unravel the mysteries below Miletos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667430/header.jpg?t=1727123556"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667430/header.jpg?t=1727123556",
+    "coop": false
   },
   {
     "appId": 2649170,
@@ -79171,8 +79163,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jump in solo or with friends! Virtual Live Arena (VLA) is now live!—a new platform where you can experience a wide variety of VR entertainment.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665370/5d79c40d622bc5e710c799bdfd77c53c7e67a52f/header.jpg?t=1791248006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2665370/5d79c40d622bc5e710c799bdfd77c53c7e67a52f/header.jpg?t=1791248006",
+    "coop": true
   },
   {
     "appId": 2586680,
@@ -97218,15 +97210,6 @@ export const verifiedGames: Game[] = [
     "description": "A physics-based catapult defense game with cute art and strategic depth. On a forgotten planet, magic-tech collision sparks a species war. Players control magical duck heroes, using ancient totems as boosters across six extreme terrains to battle mechanized chicken legions.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4292880/eae7c5ef6a430570f5790b55113ad0deeb4faff0/header.jpg?t=1792414887"
-  },
-  {
-    "appId": 4164090,
-    "name": "Aenoic Abyss demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Swap between two heroines (Paladin/Mage/Assassin/Centaur Archer) instantly in this 2D pixel-art roguelite platformer, forge permanent Diablo-inspired builds with 200+ affix combinations to conquer cycle-reborn abyssal labyrinths and rend the holy veil of the Purification Ritual.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164090/d1e0dc978882cdff0a69bb76edb47efaf5508a5a/header.jpg?t=1785909709"
   },
   {
     "appId": 4804350,
@@ -134881,6 +134864,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "A cozy walking mystery set in the city of Warsaw. Walk the streets, piece together torn map fragments, read a guidebook full of city secrets, scrape together cash like a local, and solve a dead historian's treasure hunt before your hotel reservation runs out.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747420/6f25768a3647cd769a5c06b8eebcf11ed4f14a0f/header.jpg?t=1782454124",
+    "coop": false
+  },
+  {
+    "appId": 1904410,
+    "name": "Space Piercer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "make your way into their fleets to destroy them on their own field !",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904410/header.jpg?t=1697807485",
+    "coop": false
+  },
+  {
+    "appId": 1881690,
+    "name": "Midnight at Forest",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Try to escape from the Forest as you setup camp, then realize you were locked in there by a Park officer. There were 5 keyholes, so you had to find one key for each one.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1881690/header.jpg?t=1722412537",
     "coop": false
   }
 ];
