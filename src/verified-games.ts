@@ -2795,38 +2795,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4346840/1cf228c2b1145d3417b8e30cd48e3a396c357f11/header.jpg?t=1771487541"
   },
   {
-    "appId": 4341800,
-    "name": "心象天儀本線 ~Per aspera ad astra~ Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "&quot;Starweaver Express &quot; is a unique visual novel that blends poetic storytelling with dreamlike visuals. As the mysterious transfer student Tsubaki Ueshima, you'll step into a cloistered academy and follow the paths of girls searching for starlight, love, and meaning.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4341800/7dacedd3b79ab957a9725377b7780c387ef22afc/header.jpg?t=1790085122"
-  },
-  {
-    "appId": 4343530,
-    "name": "The Skin Stapler Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Skin Stapler is a retro-styled PSX grindhouse horror adventure set in the rotting, crime-soaked sprawl of Carrion City. Players follow jaded detective Dick Slater and his eager rookie partner Robbie Knox as they hunt a mysterious serial killer known only as The Skin Stapler.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4343530/2f2c4df61912e9634ee82c51d30e4372458edd32/header.jpg?t=1770973494"
-  },
-  {
-    "appId": 4344070,
-    "name": "ShipShaper Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "ShipShaper is a creative game about the simple joy of designing ships. Nothing more. Nothing less. Export to Bulwark, 3D print, or use in your own games with a free commercial license.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344070/4d0711d6fa2cc793f3a2cdd7405b1f26360f487f/header.jpg?t=1793452360"
-  },
-  {
-    "appId": 4344670,
-    "name": "Cat Isle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Catch a train to Cat Isle! In this cozy pixel art management game, build restaurants, expand and decorate the town. Figure out your cats needs as they dine, shop, explore and turn the island into their purfect home.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344670/32dc9f89b81a2dd21a74e313cbfbe249982c0555/header.jpg?t=1797368044"
-  },
-  {
     "appId": 4626900,
     "name": "Pizza Knight: Out To Deliver Demo",
     "kind": "demo",
@@ -50951,8 +50919,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Strange Pong is a classic Pong game with the addition of new game mechanics. This game is a game of tennis, the player controls a racket and must hit the ball. However, each level has its own features that make the game more interesting.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689460/header.jpg?t=1740220325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689460/header.jpg?t=1740220325",
+    "coop": true
   },
   {
     "appId": 3252650,
@@ -62588,8 +62556,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Join the ranked competition and secure the R$1,000 prize for the grand winner! Pirate's Money: where even pirates win in real life!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689380/header.jpg?t=1725383314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689380/header.jpg?t=1725383314",
+    "coop": true
   },
   {
     "appId": 2960870,
@@ -69432,15 +69400,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024200/657d6c6214447e8e4a177ec97b085c4f3b5b25f2/header.jpg?t=1796766107"
   },
   {
-    "appId": 4343680,
-    "name": "Mo Wu Tian Gong Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Game name: Mo Wu Tian Gong Demo, the game belongs to the Chinese style soul fighting game, and is a mixed type game with survival architecture game. This is a trial version, and the model pixels will be lower than the genuine version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4343680/3c6165fa3cc4706affc46a621094d44b2b9c96ac/header.jpg?t=1789030824"
-  },
-  {
     "appId": 5045870,
     "name": "CoreVore Demo",
     "kind": "demo",
@@ -70301,8 +70260,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Immerse yourself in 'ETERNAL SPRING (長春) VR,' an animated 360 documentary that goes inside the world of a real-life survivor of religious persecution in China, adding a new dimension to the feature film that was Canada's official submission to the 2023 Oscars®.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689630/header.jpg?t=1797621604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689630/header.jpg?t=1797621604",
+    "coop": false
   },
   {
     "appId": 2930010,
@@ -75872,8 +75831,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The pioneers have been salivating at your trash can for a long time! They have formed a garbage can army and are preparing to launch an attack on your home! Reasonably use your characters to resist the repeated attacks of the Garbage Can Legion! Or...... Join the Garbage Can Legion!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2690970/header.jpg?t=1729098177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2690970/header.jpg?t=1729098177",
+    "coop": false
   },
   {
     "appId": 2735090,
@@ -78599,8 +78558,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rekindling the Flame is an action RPG game. Hack and slash your way through hordes of enemies. Rebuild your town, Upgrade your equipment, and bolster your skills to face even greater challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689870/header.jpg?t=1702259176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689870/header.jpg?t=1702259176",
+    "coop": false
   },
   {
     "appId": 2338950,
@@ -78725,8 +78684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "A war strategy game set against the backdrop of the turbulent times of the Three Kingdoms, where you can collect many famous generals from the Three Kingdoms for cultivation, meet other players to form alliances, collaborate and conquer the world, and write your own legendary epic.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2690160/header.jpg?t=1703581123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2690160/header.jpg?t=1703581123",
+    "coop": true
   },
   {
     "appId": 2522060,
@@ -79157,8 +79116,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Beast Collector: Capture, Evolve, Battle in this thrilling card game adventure!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691750/header.jpg?t=1701310463"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691750/header.jpg?t=1701310463",
+    "coop": true
   },
   {
     "appId": 2652750,
@@ -134885,6 +134844,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In a world of fairies, a childhood friend suddenly calls Beatrice back to her old hometown. Yet when she arrives, her friend is mysteriously missing.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873860/header.jpg?t=1659948700",
+    "coop": false
+  },
+  {
+    "appId": 4769190,
+    "name": "HIVESWAP: ACT 3 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769190/a81c832142a168dcfd7c1f02b30acb5e4422de2a/header.jpg?t=1781236859",
+    "coop": false
+  },
+  {
+    "appId": 4786720,
+    "name": "The Frozen Cabin Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786720/d497b6a35afff2584522c18d0a4617f8e1e81408/header.jpg?t=1790415924",
+    "coop": false
+  },
+  {
+    "appId": 4829590,
+    "name": "Beyond The Frame Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829590/cdc1ef6446fcc881ccc313409f165196c1de9e60/header.jpg?t=1792403721",
+    "coop": false
+  },
+  {
+    "appId": 4830370,
+    "name": "Abyss Forge Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Abyss forge is a sci-fi match-and-merge roguelike set in deep space. Move tiles, create matches, merge modules, gather fuel, efficiency, research, and other resources, then shape your build through random upgrades as you push your ship deeper into unknown sectors.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830370/3e340bde924cbf566626931b8423ce57da269206/header.jpg?t=1781234620",
+    "coop": false
+  },
+  {
+    "appId": 3882200,
+    "name": "PLATONICA SPACE Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3882200/3183dbee7961db5ee5867d67a70c39f284b52e74/header.jpg?t=1787791515",
     "coop": false
   }
 ];
