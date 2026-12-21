@@ -12197,15 +12197,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495710/9ef6a16e5754f710d511d6314b37e75b7e96e122/header.jpg?t=1794339614"
   },
   {
-    "appId": 4006810,
-    "name": "Underway: Tales Of A Killer",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "Some might say that &quot;Underway&quot; is basically a boss-rush fetch-quest. And while they might be right (if ALL of the story is ignored), what if there was a version that fit that inaccurate description a bit more? Well... Now there is. But not in the way you think...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4006810/b223dce6e0e18a148d30e9ec635795544e1956e8/header.jpg?t=1793458228"
-  },
-  {
     "appId": 5486860,
     "name": "Beyond Realm Demo",
     "kind": "demo",
@@ -41938,8 +41929,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an action game focused on combat, where a girl returns from the abyss to explore her own secrets and redemption, until the end of an eternal battle to see if she can break free from the shackles of fate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654350/afc2ec5a6ffd0a100cb5434001945abf75cc5c87/header.jpg?t=1762077065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2654350/afc2ec5a6ffd0a100cb5434001945abf75cc5c87/header.jpg?t=1762077065",
+    "coop": false
   },
   {
     "appId": 3673920,
@@ -48373,8 +48364,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "This game is only properly experienced when using an Infrared Light Gun. Each consecutive hit gives you bonus points. You can reload as many times as you like but keep an eye on that ammo, 6 shots doesn't last!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2650200/header.jpg?t=1772736478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2650200/header.jpg?t=1772736478",
+    "coop": false
   },
   {
     "appId": 3151600,
@@ -58840,8 +58831,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Fast-paced war strategy mobile game, 7 days per season, North vs South",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651190/header.jpg?t=1752223284"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651190/header.jpg?t=1752223284",
+    "coop": true
   },
   {
     "appId": 2250670,
@@ -64339,8 +64330,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Firepower Forge is a multiplayer FPS with fast paced combat, custom classes and interactive maps.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2653720/fda1657c6a918be7338a5cf58144413d5f022194/header.jpg?t=1785779946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2653720/fda1657c6a918be7338a5cf58144413d5f022194/header.jpg?t=1785779946",
+    "coop": true
   },
   {
     "appId": 3086010,
@@ -78622,8 +78613,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a free CONCEPT demo created to showcase early ideas for Knight’s Path and does NOT represent the final game!!! The Tournament is a short medieval action RPG featuring challenging combat, an immersive progression system, and a nice little story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2653240/header.jpg?t=1767922488"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2653240/header.jpg?t=1767922488",
+    "coop": false
   },
   {
     "appId": 1881040,
@@ -79270,8 +79261,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grappling Gunners is a free multiplayer FPS with two grappling shots for high-speed gunfights and full freedom of movement. Utilize seven skills, including teleportation and bullet time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2652750/header.jpg?t=1727529483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2652750/header.jpg?t=1727529483",
+    "coop": true
   },
   {
     "appId": 885530,
@@ -79432,8 +79423,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become king and rule over the eyes and ears of your kingdom.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649520/header.jpg?t=1784921050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649520/header.jpg?t=1784921050",
+    "coop": true
   },
   {
     "appId": 2366400,
@@ -79549,8 +79540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "大话商周是一款以封神大劫为背景的回合制游戏。游戏内有角色体系、装备体系、宠物体系、任务体系、转生体系等构成部分。 角色体系：分为人仙妖三个种族，各有技能特点，如人族负责控制、仙族负责输出、妖族负责辅助。玩家需要合理搭配阵容才能起到最大效果。 装备体系：分为普通装备、高级装备、圣装，普通装备会以主线剧情、等级礼包、日常任务的方式发放到玩家手中，高级装备依靠消耗材料将普通装备升级获得，圣装通过高级副本掉落等方式合成。 宠物体系：游戏内现有19种宠物，分普通、高级宠物和神兽，不同宠物属性各有千秋，可血可法可力可速，宠物技能也分输出和辅助类，更有额外技能进行加强。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2650600/header.jpg?t=1699934583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2650600/header.jpg?t=1699934583",
+    "coop": false
   },
   {
     "appId": 2477930,
@@ -134881,6 +134872,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bauer is a side-scrolling fun little endless runner game where you help a simple mouse fly his plane and avoid all the obstacles in the air.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779130/header.jpg?t=1650295069",
+    "coop": false
+  },
+  {
+    "appId": 4344190,
+    "name": "Sushi Sewers Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344190/f5cb80fd30ccf0e91d172399b0947216f0f826cd/header.jpg?t=1781470188",
     "coop": false
   }
 ];
