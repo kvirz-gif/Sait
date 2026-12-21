@@ -1128,15 +1128,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459130/90cdab3176b87e5a1900a4d6bf940f52dd28da1d/header.jpg?t=1794580185"
   },
   {
-    "appId": 2231770,
-    "name": "Resident Evil 4 Chainsaw Demo",
-    "kind": "demo",
-    "genre": "Экшен · Хоррор",
-    "description": "Сразитесь с заражёнными в демоверсии ремейка.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231770/header.jpg?t=1773814577"
-  },
-  {
     "appId": 872200,
     "name": "Rogue Company",
     "kind": "free",
@@ -2503,14 +2494,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4320000/edd832ae5f2af222310445064f80e8dfae3694c6/header.jpg?t=1797271777"
   },
   {
-    "appId": 2179510,
-    "name": "Lost and Found Co. Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Lost and Found Co. is a hidden object adventure in a cozy and immersive world. Join a cast of quirky characters on their epic journey across countless magical locations. Find lost items, solve puzzles, and help a tiny dragon regain her power!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179510/header.jpg?t=1795154437"
-  },
-  {
     "appId": 3240730,
     "name": "MEAT-GRINDER Demo",
     "kind": "demo",
@@ -2613,14 +2596,6 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122250/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1797516371"
-  },
-  {
-    "appId": 2093150,
-    "name": "A Webbing Journey Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Adorable spider chaos! Swing around the house, weave crazy structures, play with physics-based objects, and pull off chores with nothing but your webs and your wits in this madcap sandbox adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2093150/header.jpg?t=1775141248"
   },
   {
     "appId": 3587740,
@@ -40555,15 +40530,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099250/52d0a64cfac91d15fb274c6839a6f2178e1cd80a/header.jpg?t=1791435787"
   },
   {
-    "appId": 1915280,
-    "name": "Undead Development 2 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915280/d657025f3507e6b0a75ae56a975816cadbf70679/header.jpg?t=1792913810"
-  },
-  {
     "appId": 5264090,
     "name": "SHIFU: Traffic Masters Demo",
     "kind": "demo",
@@ -45809,15 +45775,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Literally A Flying Brick&quot; is a spaceship-building 2.5D action-shooter game. The year is 2088, and humanity is at war with AI in space. Triumph in intense battles using your own fully customizable spaceship and a strategic skill deck!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101480/aca13475b9f0ceacff1020f172b67462e9f04fa9/header.jpg?t=1795594930"
-  },
-  {
-    "appId": 1799230,
-    "name": "Escape: Malice - Friend Pass",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Escape: Malice is a two-player co-op escape room-style puzzle horror game. Swallowed by a sinkhole, you find yourself trapped in a nightmarish Japanese mansion haunted by a sinister presence. Solve twisted puzzles, uncover dark secrets, make unforgiving choices, and descend deeper to escape Malice…",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799230/0a9eaba461c42c5bcfceae01df059310da5669ee/header.jpg?t=1791165993"
   },
   {
     "appId": 5294770,
@@ -66382,7 +66339,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Pink Robot is a fast-paced isometric action roguelite with deep build variety and fluid combat. Create powerful synergies through skills and mementos, and face relentless challenges that grow stronger with every run.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4295890/ef51c503e811fe0582de639d946da5d2ad4cadd4/header.jpg?t=1794882115"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4295890/dfacb2795f299634337b3b120aca17a5f3ee0242/header.jpg?t=1797582146"
   },
   {
     "appId": 5119010,
@@ -66400,7 +66357,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build a squad of evolving cats in this free tactical roguelite deckbuilder demo. Share one hand across your team, combine cards and Cat Toys, and explore all three floors. Play manually or use Auto Play. Progress from Normal difficulty through Challenge 2.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/045fa91009c8f4e249b1cee8d5aa4eee9371f2d5/header.jpg?t=1796468946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/68a2a09b287f870c0da6fb242d0bd3e6f9c61ef3/header.jpg?t=1797796674"
   },
   {
     "appId": 5166320,
@@ -66418,7 +66375,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "DEMO: Build a skier's Valhalla or gouge it into MEGA Resort Inc. Balance the books, weather the storms, and keep pace as the mountain demands more. The yeti's real, and it's judging you. A ski resort tycoon based on real world ski development business model, with a taste of mountain culture",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147880/38975aba6e047e8aa364ca14bdfaf5e4790fdf7c/header.jpg?t=1797222214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147880/38975aba6e047e8aa364ca14bdfaf5e4790fdf7c/header.jpg?t=1797533842"
   },
   {
     "appId": 5082360,
@@ -80475,8 +80432,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In The Path to Memento Mori, players navigate eerie mazes in a co-op multiplayer horror puzzle game, solving complex puzzles and evading relentless monsters. Work together to uncover buried family secrets and unravel the chilling mystery that lies at the heart of the estate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2606240/header.jpg?t=1731331559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2606240/header.jpg?t=1731331559",
+    "coop": true
   },
   {
     "appId": 2506730,
@@ -80569,15 +80526,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 2605780,
-    "name": "Three Kingdoms: Battle of Generals",
-    "kind": "free",
-    "genre": "Massively Multiplayer",
-    "description": "Three Kingdoms: Battle of Generals is a multi-player online real-time strategy game based on the Three Kingdoms history which recreates realistic landscapes in the world map. Look out for flank attacks and road blocks from your enemies when you explore the open world and build your city.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2605780/header.jpg?t=1796745545"
-  },
-  {
     "appId": 1710740,
     "name": "Dungeon Full Dive: Game Master Edition",
     "kind": "free",
@@ -80610,8 +80558,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the House of Jigsaw: Happy puzzling, Happy Home an immersive world of puzzling delights that will leave you captivated and craving for more. This free-to-play game offers a treasure trove of Jigsaws, with the option to enhance your experience through exciting DLC packs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607920/header.jpg?t=1706274410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607920/header.jpg?t=1706274410",
+    "coop": false
   },
   {
     "appId": 2581020,
@@ -80898,8 +80846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Polygon Arena is a PvP Third Person Shooter game with 6 Weapon types and 2 game modes. Host or Join matches and aim for the highest score!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607610/header.jpg?t=1697633185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607610/header.jpg?t=1697633185",
+    "coop": true
   },
   {
     "appId": 1949290,
@@ -80925,8 +80873,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Roguelike survival game that focuses on combat and exploration. Have Fun! Inspired by Muck.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607150/header.jpg?t=1700070655"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607150/header.jpg?t=1700070655",
+    "coop": true
   },
   {
     "appId": 2601870,
@@ -82412,15 +82360,6 @@ export const verifiedGames: Game[] = [
     "description": "In Shawarma Hell, you play as a teenage part-timer trying to make ends meet by working late shifts at a grimy shawarma joint tucked away in ║̴̟͈͑▌̷̝̥̌║̷̫̳̔̔▌̸̢̅͠║̴̳͉̿͊█̵̢̣͘│̴̮͊͌▌̸̖̩̈̂. At first, the job seems boring—greasy grills, weird customers, and endless orders.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992980/778c55cbd370e0f05c44f4c298e00046620fcba4/header.jpg?t=1785078953"
-  },
-  {
-    "appId": 1651320,
-    "name": "Burnit Quest Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Get ready to blast baddies AND calories in this 2D fitness platformer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1651320/642c43a8f37daf7eabcfff26d8228d9ebb445c48/header.jpg?t=1784925803"
   },
   {
     "appId": 4932240,
@@ -89281,15 +89220,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719360/26486270f36e265b460ad155b7360376c496257a/header.jpg?t=1792148420"
   },
   {
-    "appId": 2111810,
-    "name": "Last Chickenburg Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111810/23ffc3e4cb23d1643d00f54bac57cae20f606ee1/header.jpg?t=1792380241"
-  },
-  {
     "appId": 4949460,
     "name": "UnderForged Demo",
     "kind": "demo",
@@ -89783,15 +89713,6 @@ export const verifiedGames: Game[] = [
     "description": "Dracanea: The Ragtag Regalia is a comedy adventure game where Riker, an ex-teen hero, now lives life as a fully grown, slightly washed-up celebrity. Solve puzzles in the overworld to collect items, engage in turn-based battles with fighting-game button inputs, and even learn 150+ cooking recipes!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883690/6ce972ad3e199eee224c682bf7aaaa50016e155b/header.jpg?t=1782856480"
-  },
-  {
-    "appId": 1478290,
-    "name": "Quasar Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Quasar is a &quot;Bullet Hell Space Opera&quot; with endless levels and upgrades for your ship. You'll fight against squadrons of enemy ships, even battling entire armadas, with bosses appearing occasionally during Survival mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478290/a4c9d95e66f8ca3473895768413536d28cf054e1/header.jpg?t=1796302126"
   },
   {
     "appId": 4884450,
@@ -134862,6 +134783,87 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Arclight Beat is a minimalistic rhythm based 3D platformer in which you control various level elements by modifying the music.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1987120/header.jpg?t=1684842124",
+    "coop": false
+  },
+  {
+    "appId": 4730890,
+    "name": "Aghia Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730890/076f52186123131d4a3ac5d8148a832609b85522/header.jpg?t=1781543979",
+    "coop": false
+  },
+  {
+    "appId": 4658270,
+    "name": "The Calling Past. Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658270/c00824533aac2b67b12a6a84af6e94eb8e153a38/header.jpg?t=1781594393",
+    "coop": false
+  },
+  {
+    "appId": 4793510,
+    "name": "SNAP JAW Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4793510/7b27c7035b52619b47a09484bc5d60a952369739/header.jpg?t=1797464128",
+    "coop": false
+  },
+  {
+    "appId": 4465540,
+    "name": "Reapers Reception Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465540/df48991691687628d3bf1208a908acb7b5d6969e/header.jpg?t=1781542832",
+    "coop": false
+  },
+  {
+    "appId": 4785140,
+    "name": "Neofold Lite",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785140/853ee4b2ffb732350adcdd241b31aba15fe91081/header.jpg?t=1795936199",
+    "coop": false
+  },
+  {
+    "appId": 4754760,
+    "name": "CyberSushi Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play a focused slice of CyberSushi: a fast arcade roguelite where tiny sushi heroes race through collapsing dimensions, chain streaks, fill Sushi Surge, choose run-bending Sushi Hacks, and chase one more impossible run.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754760/4e79dd00120af68ddcbd5d3fad40110dcf5985bc/header.jpg?t=1792207603",
+    "coop": false
+  },
+  {
+    "appId": 4802050,
+    "name": "Outrange Strike Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4802050/2746e9a88a30fbeeaa448a2d1dfce9bf815a3115/header.jpg?t=1781542771",
+    "coop": false
+  },
+  {
+    "appId": 4779810,
+    "name": "DODGEBRAWL Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779810/79713034599f5dd4e37f7d02154dca6386b71785/header.jpg?t=1781831817",
+    "coop": false
+  },
+  {
+    "appId": 4806750,
+    "name": "Increment Isle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806750/0681376446d61c5ed8443c5910dfa10a64340de3/header.jpg?t=1781542721",
     "coop": false
   }
 ];
