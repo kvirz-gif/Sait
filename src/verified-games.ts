@@ -75665,8 +75665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Command an army to face off against your feline foes in a game of strategy, wits, and whiskers. Capture cities, use special abilities, obtain Artifacts of Power, and spawn units in this turn-based battle for strategic dominance against your opponents - in both solo play and online multiplayer",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687500/header.jpg?t=1706299780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687500/header.jpg?t=1706299780",
+    "coop": true
   },
   {
     "appId": 2744900,
@@ -76421,8 +76421,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Immerse yourself in the strange world of CipherCraft: CGI, where you'll perform repairs, network infiltration, programming, server management, active server administration, and meticulous assembly and cleaning of computer components. Win against an Anonymous hacker who keeps sabotaging the company.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689130/header.jpg?t=1796597842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689130/header.jpg?t=1796597842",
+    "coop": false
   },
   {
     "appId": 2677150,
@@ -78806,8 +78806,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Collect Gems, explore worlds, and party hardy. You’ll do it all in Fimbul’s Gemboree- a fast-paced adventure platformer. Play as Fimbul, a little ice dragon, and help him run, jump, and roll across lands to collect items that will let him into the best party on the block.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688440/header.jpg?t=1701909270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688440/header.jpg?t=1701909270",
+    "coop": false
   },
   {
     "appId": 2596630,
@@ -78878,8 +78878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Maze Contract is a single player retro action game with vector-style graphics. It takes a lot of inspiration from the 1980's shoot-em-up arcade games, but with added tactical elements and lots of upgrades for your ship and weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686990/header.jpg?t=1742668496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686990/header.jpg?t=1742668496",
+    "coop": false
   },
   {
     "appId": 2686740,
@@ -78887,8 +78887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore a mysterious island with the help of a time manipulation device. Rewind and diverge from your current timeline to combat the ancient guardians and discover the secrets behind Titans.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686740/header.jpg?t=1701703911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686740/header.jpg?t=1701703911",
+    "coop": false
   },
   {
     "appId": 2534830,
@@ -78968,8 +78968,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "⛄️🐈 Can you find 100 adorable cats hidden in 🎄Christmas streets? 🎅 Test your attention in this cozy 😸 charming hand-drawn 🎨 hidden object game. 100 Christmas Cats are waiting for you in the BEST hidden objects game! 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687190/header.jpg?t=1744907942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687190/header.jpg?t=1744907942",
+    "coop": false
   },
   {
     "appId": 2688610,
@@ -78977,8 +78977,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "It's a turn-based deck building RPG based on 2D dots. In an environment where attacks work differently on each turn, set the best strategy to defeat your enemies and upgrade your equipment to be stronger!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688610/header.jpg?t=1701426006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688610/header.jpg?t=1701426006",
+    "coop": false
   },
   {
     "appId": 2685770,
@@ -79085,8 +79085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Find yourself in the center of a decisive battle for Russian lands. You are a 16th century Sagittarius. Repel the Crimean army, show valor and ingenuity in battle. Whether the enemy reaches Moscow or not depends on you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687540/header.jpg?t=1701350788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687540/header.jpg?t=1701350788",
+    "coop": false
   },
   {
     "appId": 2585380,
@@ -133512,15 +133512,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4333310,
-    "name": "DUSK OF WAR Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "DUSK OF WAR is an idle clicker incremental war management game. As the WAR MINISTER, you are in charge of the army, the industry, the finances and the logistics. PROTECT YOUR COUNTRY TODAY!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333310/d192f4ab0febd3c0486a2493d6a50c98e0bbefb0/header.jpg?t=1783337468",
-    "coop": false
-  },
-  {
     "appId": 4906700,
     "name": "Viroblitz Demo",
     "kind": "demo",
@@ -134885,6 +134876,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824360/3d055290b24a8fb10a1895e51d6981bce402cfac/header.jpg?t=1788617814",
+    "coop": false
+  },
+  {
+    "appId": 1873860,
+    "name": "Fayburrow",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In a world of fairies, a childhood friend suddenly calls Beatrice back to her old hometown. Yet when she arrives, her friend is mysteriously missing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873860/header.jpg?t=1659948700",
     "coop": false
   }
 ];
