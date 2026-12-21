@@ -54557,8 +54557,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Simply rotate is a minimalist physics puzzle game where you rotate a level to get a ball to reach the goal while saving up on rotation for future stages. Learn the new mechanics introduced in every level and master conserving rotation between levels to reach the goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671720/header.jpg?t=1734293715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671720/header.jpg?t=1734293715",
+    "coop": false
   },
   {
     "appId": 2932930,
@@ -61311,15 +61311,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151530/f6328e2fa9ff7e3270d0bfa31cab9c1c6e0c9e4b/header.jpg?t=1789531267"
   },
   {
-    "appId": 4217720,
-    "name": "Culdcept BEGINS Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A hidden classic that fuses board and card games, Culdcept features a unique, innovative system that has captivated fans since its debut. Players become Cepters, wielding cards in intense battles where luck and strategy collide. After ten years, a brand-new story begins once again.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4217720/83a7316042577a8ea0e3c8883b603a6531daf1da/header.jpg?t=1789523803"
-  },
-  {
     "appId": 5087700,
     "name": "Super Interactive Cats - Desktop Pets Demo",
     "kind": "demo",
@@ -63773,8 +63764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "OhMyRace! is a competitive platformer game playable up to 6 players. Face off against your friends in wacky races using powers and be the first to finish in a frenzied competition!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670940/header.jpg?t=1767619627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670940/header.jpg?t=1767619627",
+    "coop": true
   },
   {
     "appId": 3022780,
@@ -70460,8 +70451,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Free Chess is a free physics based chess simulator where you are free to play the game of chess with the freedom of however you like.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672290/header.jpg?t=1795492812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672290/header.jpg?t=1795492812",
+    "coop": true
   },
   {
     "appId": 2405270,
@@ -71279,8 +71270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Reject Monke, Become Alien. Discord.gg/AlienTag. AlienTagVR.com.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672170/header.jpg?t=1734307272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672170/header.jpg?t=1734307272",
+    "coop": true
   },
   {
     "appId": 2877880,
@@ -73839,15 +73830,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075910/3ae9a885450e8e9ac1fd6727f711ed68f132aaa0/header.jpg?t=1794129309"
   },
   {
-    "appId": 4231410,
-    "name": "Slime Jump Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Slime Jump is a 2D precision platformer game where you explore a world full of hazards and can collect optional gems. There are 7 areas to traverse, two difficulties, cosmetics, and achievements. A grappling hook and blaster gun are needed for later parts. Can you rescue and reunite with your lover?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231410/0557ac0e30da670f0c1f13e400b9e065d91597c3/header.jpg?t=1793553626"
-  },
-  {
     "appId": 5039920,
     "name": "Bloody Lens Demo",
     "kind": "demo",
@@ -76364,8 +76346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a captivating journey back to the roots of medieval conflict with Medieval Machines Builder - First Siege. This free-to-play simulation game offers a taste of the grandeur and challenges that await in the full game. Design, build, and destroy. Medieval lethal weapons await you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669550/header.jpg?t=1796667561"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669550/header.jpg?t=1796667561",
+    "coop": false
   },
   {
     "appId": 2735630,
@@ -78668,8 +78650,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in a terrifying survival horror experience set in a laboratory where horrific experiments have been conducted. Take on the role of Joseph Alexander Blackwell, who has to rescue his daughter. To succeed, you will be forced to use your own blood in unusual and twisted ways.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672130/header.jpg?t=1729219172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2672130/header.jpg?t=1729219172",
+    "coop": false
   },
   {
     "appId": 2570450,
@@ -78722,8 +78704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BLEED RUNNER is a 2.5D cyberpunk beat-em-up in which a lone knight fights an encroaching plague! Suddenly stricken with the disease, seek the cure on the mysterious spaceship and survive by grabbing, throwing, and pummeling enemies for blood.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670280/header.jpg?t=1702058418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670280/header.jpg?t=1702058418",
+    "coop": false
   },
   {
     "appId": 2594640,
@@ -79010,7 +78992,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unreal Mashup will test your gaming ability with a solid first person shooter base experience. Fight against bots or join your friends in their personal server automatically created at every login. This high pace futuristic shooter is Fast!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800000/header.jpg?t=1796147536",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1800000/header.jpg?t=1797775016",
     "coop": true
   },
   {
@@ -134882,6 +134864,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816940/812f3c9316162397d08cb527f15fa3b5c75310a0/header.jpg?t=1781369674",
+    "coop": false
+  },
+  {
+    "appId": 1149050,
+    "name": "Slime Jump",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Slime Jump is a 2D precision platformer game where you explore a world full of hazards and can collect optional gems. There are 7 areas to traverse, two difficulties, cosmetics, and achievements. A grappling hook and blaster gun are needed for later parts. Can you rescue and reunite with your lover?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149050/0557ac0e30da670f0c1f13e400b9e065d91597c3/header.jpg?t=1793553636",
+    "coop": false
+  },
+  {
+    "appId": 1856930,
+    "name": "Wayward Harbor",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Short first-person horror experience with a unique mirror mechanic. Escape from an invisible monster that can be only seen in the reflection.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856930/header.jpg?t=1695294719",
     "coop": false
   }
 ];
