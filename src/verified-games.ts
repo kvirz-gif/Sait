@@ -2663,22 +2663,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4664400/931109651a02ff12539534af94bbb6a9f43049b5/header.jpg?t=1796761422"
   },
   {
-    "appId": 4257770,
-    "name": "THE VIG Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You'll be &quot;Xie En&quot;, infiltrating the traitor's money empire. This urban hunt is a revenge saga where wit is your spear. Return as &quot;Wu Wei,&quot; using rules as your shield in a world of grey. Will you choose love or vengeance? This lethal game of cash, betrayal and redemption awaits your move.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257770/b02987151a456b03a106670bbbd6a1be9a993968/header.jpg?t=1773384549"
-  },
-  {
-    "appId": 4253670,
-    "name": "STARDUST: Wish of Witch Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "STARDUST: Wish of Witch is a single-player SRPG beautifully crafted in pixel art. Follow the secret of the wish-granting star and join the adventure of the girl “Star” and the mage “Yu”.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253670/00ae9ab26a9331a0b7e4d033c569c435c8ed2f8c/header.jpg?t=1788271912"
-  },
-  {
     "appId": 4265210,
     "name": "Gate Guard Simulator Demo",
     "kind": "demo",
@@ -4241,8 +4225,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Collect an array of creature and skill cards through quests, upgrades and trading, and craft your ultimate deck by choosing your favorite cards and prepare for epic battles. Dive into the exhilaration of strategic gameplay and let your inner tactician shine to outsmart your opponents!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674290/header.jpg?t=1750666208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674290/header.jpg?t=1750666208",
+    "coop": true
   },
   {
     "appId": 2963870,
@@ -49278,15 +49262,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220390/f199e93d38b18776343b9aace0c4cbe70ae8c507/header.jpg?t=1793612246"
   },
   {
-    "appId": 4254010,
-    "name": "The Charity Shop Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The Charity Shop is an atmospheric, surreal puzzle game where you use your camera to capture the essence of a life lived. To this end, you have been delivered to The Charity Shop, a place where people donate unwanted belongings—each carrying an imprint of the time they once shared.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4254010/bd04d19c25464f5386de9089a109591a441c5756/header.jpg?t=1790866778"
-  },
-  {
     "appId": 5058480,
     "name": "Bad House Demo",
     "kind": "demo",
@@ -63584,8 +63559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mini Tank Arena is a 4v4 multiplayer battle Arena shooter, play on different maps experience the battle styles of each unique tank, and see how each tank can synergize with other tanks to help elevate the playing field.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2673430/header.jpg?t=1776898172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2673430/header.jpg?t=1776898172",
+    "coop": true
   },
   {
     "appId": 3108490,
@@ -74942,8 +74917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Can you save a test subject from your life’s work? A short, cinematic sci-fi visual novel about cybernetic research and its sickening consequences. A story about Dr. Danger and Cautionne, before the world knew them by those names.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2675850/header.jpg?t=1791929983"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2675850/header.jpg?t=1791929983",
+    "coop": false
   },
   {
     "appId": 2799740,
@@ -75743,8 +75718,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Cluck Frenzy is a 2-player PvP game that combines strategy and chaos to make a wild party game. Grab a friend and compete to get the most chickens for yourself, but watch out! The farmer won't let his chickens go easy. Will you be the winner?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2675420/header.jpg?t=1709137543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2675420/header.jpg?t=1709137543",
+    "coop": true
   },
   {
     "appId": 1971370,
@@ -75887,8 +75862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Noah City:Rise of the conqueror is a SLG game. It takes place in an alternative reality where a great naval war is spreading all over the world. it focus on developing players’ gears and finding a comfortable pace of the gameplay, players who are fond of SLG games, you certainly cannot miss it!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676820/header.jpg?t=1706283980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676820/header.jpg?t=1706283980",
+    "coop": true
   },
   {
     "appId": 2100140,
@@ -76463,8 +76438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Maze &quot;is a game that simulates you in a real maze environment. Without map navigation or guidance from any auxiliary tools, you will be completely lost in it. The only thing you can rely on is your own intuition and memory. Let's see how long it takes you to get out of the helpless maze.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677150/header.jpg?t=1704427305"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677150/header.jpg?t=1704427305",
+    "coop": false
   },
   {
     "appId": 2421290,
@@ -76634,8 +76609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Meet the first standalone medieval battle royale game! Take part in battles with up to 50 players using a wide variety of weapons and other items.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677640/header.jpg?t=1703845817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677640/header.jpg?t=1703845817",
+    "coop": true
   },
   {
     "appId": 5443820,
@@ -78794,8 +78769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "SCP-087-B UE Remake is a free single-player horror experience which seeks to recreate many aspects of the 2012 game SCP-087-B made by Joonas Rikkonen while keeping the charm and feel of the original.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676580/header.jpg?t=1701964176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676580/header.jpg?t=1701964176",
+    "coop": false
   },
   {
     "appId": 2658840,
@@ -78830,8 +78805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Descend from the heavens and slay the evil spirits plaguing Japan in INARI, a college project made by students at Columbia College of Chicago. Slice your way through wicked yokai as you run across rooftops and make your way to the leader of the demonic parade.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674120/header.jpg?t=1741988263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674120/header.jpg?t=1741988263",
+    "coop": false
   },
   {
     "appId": 2688440,
@@ -98236,15 +98211,6 @@ export const verifiedGames: Game[] = [
     "description": "“Finding a wife in a week? Are you for real?!&quot; Your parents are visiting next week, and they expect you to show up with a bride. With only days left, your only hope may be the five gorgeous women staying at your seaside guesthouse. As feelings shift fast, who will you choose?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579710/c9749faf85c81c016623578848e657e31dba3d94/header.jpg?t=1785721808"
-  },
-  {
-    "appId": 4261900,
-    "name": "Bloodspill Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bloodspill is a fast-paced, pvp retro fps with one hit combat, featuring classic gamemodes like deathmatch, capture the flag and conquest!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4261900/d194511d513f4ec90c0cabd63fa60222943fb128/header.jpg?t=1790169870"
   },
   {
     "appId": 4199150,
@@ -134882,6 +134848,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Short first-person horror experience with a unique mirror mechanic. Escape from an invisible monster that can be only seen in the reflection.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856930/header.jpg?t=1695294719",
+    "coop": false
+  },
+  {
+    "appId": 4826500,
+    "name": "The Murder Of Yesterday Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A psychological horror crime experience featuring Story mode and Anomaly mode. Where time is your only weapon.. travel back through fractured moments to stop a brutal crime before it happens uncover the truth, alter the outcome, and face the consequences of changing fate in a haunting reality.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826500/d146fb72e30da3a7ef1c2f2e49b55e19af7d996a/header.jpg?t=1781394306",
+    "coop": false
+  },
+  {
+    "appId": 4809770,
+    "name": "Dice Tech Dominion - Enter the Shadow Circuit Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Build your dice deck, shape the dungeon board, and command monsters in a 3D tactical dice battler.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809770/77da818e0b9957f9fae2278d7e5de29abd01a133/header.jpg?t=1794514614",
+    "coop": false
+  },
+  {
+    "appId": 4838820,
+    "name": "Travelling Home: Ever After Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "This is an excellent study companion game, because it's not fun.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4838820/88ae1f937151c7ad53b3322d458f539b82ed26bd/header.jpg?t=1782797418",
+    "coop": false
+  },
+  {
+    "appId": 4799600,
+    "name": "Arcana, Gas & Waterworks Inc. Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The full set of game features through the first six levels of your fantasy utility career.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799600/cf2d0bc9211892227dfe88c65eec02f0bd62c338/header.jpg?t=1790444090",
     "coop": false
   }
 ];
