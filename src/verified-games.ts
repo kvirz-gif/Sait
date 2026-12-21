@@ -4271,14 +4271,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963870/header.jpg?t=1737939922"
   },
   {
-    "appId": 3952670,
-    "name": "Five Hearts Under One Roof season2 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Boarding house owner Yuman is back! Mal-sook, Gran, and Min-jung return—joined by three new residents: a wealthy heiress, a girl haunted by childhood scars, and a gentle nurse with a healing heart. In a house where past memories and fresh feelings intertwine… who will steal your heart?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3952670/e7f19621175fe4f7c913824905b5029704f68c84/header.jpg?t=1787101598"
-  },
-  {
     "appId": 5321540,
     "name": "Highways & Co. Demo",
     "kind": "demo",
@@ -4318,15 +4310,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Momentum-based platforming built around expressive movement and tight gunplay. Master your elastic grappling hook to explore a vast, cyber-gothic megastructure, where robots piloted by the souls of the dead do penance for their sins.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634780/96f227996b672db6e50fb0b5621ab9c7a00a4f1c/header.jpg?t=1791854737"
-  },
-  {
-    "appId": 3978510,
-    "name": "Chained Beasts Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Chained Beasts is a 1-4 player co-op gladiator roguelite. Fight chaotic battles in the Colosseum while chained to your friends. Brave physical and mental injuries that change how you play. Entertain the blood-thirsty crowd by unleashing your inner beast.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3978510/c5debf85168e7df73f5af14a25b7fe6200d4f330/header.jpg?t=1792109439"
   },
   {
     "appId": 323760,
@@ -54132,8 +54115,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Don't you love it when numbers grow faster and faster? GrindFest is the pinnacle of idle programming action fantasy RPG genre. Learn how to use C# to make your own bots, make them kill, loot and cooperate with each other. Play as any role or automate everything so you don’t have to play at all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647960/header.jpg?t=1790251037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647960/header.jpg?t=1790251037",
+    "coop": false
   },
   {
     "appId": 3258670,
@@ -74553,8 +74536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast paced singleplayer arena shooter. Choose one of three goals to win each stage, try different maidens and defeat 10 bosses on the way to meet the devil on stage 66. What's the highest score you can reach?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646740/header.jpg?t=1737179835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646740/header.jpg?t=1737179835",
+    "coop": true
   },
   {
     "appId": 1072090,
@@ -74824,7 +74807,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Shockwaves is a puzzle game inspired by 2048 where placing numbers creates shockwaves that move across the board. Collisions trigger merges and chain reactions, turning each move into a dynamic and sometimes unpredictable cascade of effects.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824500/header.jpg?t=1782403767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824500/header.jpg?t=1797618952"
   },
   {
     "appId": 2797170,
@@ -75003,8 +74986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the award-winning space saga. Travel to hyperspace, discover alien worlds, and meet an eclectic cast of characters. Find out what happened after the Ur-Quan invasion. And if the war still rages, fight for Earth and the Alliance of Free Stars!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645580/header.jpg?t=1747690166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645580/header.jpg?t=1747690166",
+    "coop": true
   },
   {
     "appId": 2813750,
@@ -75075,8 +75058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "STEAMRUSH is a third-person Boss Rush game featuring fast-paced melee combat against unique bosses, punctuated by exploration segments that gradually unveil the captivating story of the isolated city-state of Haze.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647100/header.jpg?t=1738764774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647100/header.jpg?t=1738764774",
+    "coop": false
   },
   {
     "appId": 2751810,
@@ -76065,8 +76048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Join the feline festivities in special moments! Find cats friends in vibrant celebrations where popping balloons is as relaxing and satisfying as popping bubble wrap! To get off to a good start, celebrate Copacabana beach in Rio de Janeiro during the New Year.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647300/header.jpg?t=1780072209"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2647300/header.jpg?t=1780072209",
+    "coop": false
   },
   {
     "appId": 2728910,
@@ -78783,8 +78766,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Get Inmersed in the intriguing narrative adventure of BURIED SHARDS, progressing through the story chapters while alternating between day and night. Guide your sleepwalking self with house lights during the night and confront the traumas of your past in this unique blend of storytelling and puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649170/header.jpg?t=1702080347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649170/header.jpg?t=1702080347",
+    "coop": false
   },
   {
     "appId": 2670280,
@@ -78873,8 +78856,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bugs N' Guns is a cooperative third person shooter. Player will need to combine their weapons firepower to eliminate enemies and obstacles as players try to protect a train called MARC - OS from hostile flora and fauna.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2648130/header.jpg?t=1701993040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2648130/header.jpg?t=1701993040",
+    "coop": true
   },
   {
     "appId": 2676580,
@@ -79665,8 +79648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Archery Showdown is a local PvP platformer where you can challange with your friends in an archery-balistic 2D fighting!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644490/header.jpg?t=1715676092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644490/header.jpg?t=1715676092",
+    "coop": true
   },
   {
     "appId": 687860,
@@ -79836,8 +79819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a cry of struggle amidst lies, a rebellious song composed by a girl with her life, a truth buried deep within falsehood. Making choices for girls who are sinking in helplessness and clicking the noble mouse to spread the gospel of redemption-seemingly the only hope for them in that world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645190/header.jpg?t=1699921295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645190/header.jpg?t=1699921295",
+    "coop": false
   },
   {
     "appId": 2656310,
@@ -79863,8 +79846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Overcome your deepest nightmares and face your unavoidable fate. `Delator´ is a cosmic horror puzzle-platformer where you will play the role of a skittish doctor chosen by the cult of Delator to be the last sacrifice.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644560/header.jpg?t=1699043147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644560/header.jpg?t=1699043147",
+    "coop": false
   },
   {
     "appId": 1553390,
@@ -134881,5 +134864,23 @@ export const verifiedGames: Game[] = [
     "description": "Dont Pull Me is a physics-based co-op parkour game for 1 to 4 players. Tied together by a rope, you and your friends must climb, swing, carry objects, and survive chaotic ragdoll disasters without dragging the whole team down.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739810/866108cc61ac6045f1c9f6e2c642ddf95c38102b/header.jpg?t=1785176463",
     "coop": true
+  },
+  {
+    "appId": 1900480,
+    "name": "Vonbit",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A retro arcade shooter with one-bit graphics",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1900480/header.jpg?t=1648734340",
+    "coop": false
+  },
+  {
+    "appId": 1779130,
+    "name": "Bauer",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Bauer is a side-scrolling fun little endless runner game where you help a simple mouse fly his plane and avoid all the obstacles in the air.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779130/header.jpg?t=1650295069",
+    "coop": false
   }
 ];
