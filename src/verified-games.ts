@@ -2549,14 +2549,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122250/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1797516371"
   },
   {
-    "appId": 3651790,
-    "name": "BALL x PIT Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Get a taste of BALL x PIT, a brick-breaking, ball-fusing, base-building survival roguelite. Batter hordes of enemies with ricocheting balls and gather the riches of the pit to expand your homestead, generate resources and recruit unique heroes in this hair-raising demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651790/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg?t=1759420575"
-  },
-  {
     "appId": 4760210,
     "name": "Another Door Demo",
     "kind": "demo",
@@ -16277,15 +16269,6 @@ export const verifiedGames: Game[] = [
     "description": "Space exploration and self-replication, starting with a single probe. In the STAR REPLICA demo, mine resources, fabricate and upgrade modules, unlock autonomous flight, and replicate your probe within the starting star system. Equip thrusters, solar panels, and mining units, then put a fleet of up to two craft to work.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479580/7b7bfb6b9ce47e052b5cc2f3c51f8a59b47a18bc/header.jpg?t=1793197188"
-  },
-  {
-    "appId": 3706080,
-    "name": "Hotel Manager Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Start turning a small rundown building into a thriving hotel in this free demo! Manage guests, design rooms and set competitive prices. Keep up with the cleaning schedule, survive peak check-in hours and deal cards at blackjack. Your save carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3706080/a598d2a0473022972e09c88e27e182f5ee5ba868/header.jpg?t=1793198021"
   },
   {
     "appId": 5476660,
@@ -59070,8 +59053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enjoy the classic card game of concentration!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632190/header.jpg?t=1728941210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632190/header.jpg?t=1728941210",
+    "coop": true
   },
   {
     "appId": 3027780,
@@ -64479,8 +64462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "T.I.M.E is a First-Person, Arena, Boomer Shooter that pits players against each other in a one-on-one contest. Players compete in a round-based first to 3 wins system that is balanced through time rewinding set by the round loser to balance the scales of skill against strategy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632920/header.jpg?t=1721527027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632920/header.jpg?t=1721527027",
+    "coop": true
   },
   {
     "appId": 2460350,
@@ -67809,8 +67792,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Win and be the royal king only you! Think right and jump at the right time.. Only one can win! Be it you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631520/header.jpg?t=1732862608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631520/header.jpg?t=1732862608",
+    "coop": true
   },
   {
     "appId": 2584700,
@@ -68538,8 +68521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Uncover a goofy medieval world and its offbeat humor. Choose your hero and challenge your friends and family through a diverse range of minigames in order to escape a plagued kingdom to safety. Playable in local multiplayer from 2 to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633330/header.jpg?t=1718878554"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633330/header.jpg?t=1718878554",
+    "coop": true
   },
   {
     "appId": 2922800,
@@ -71904,8 +71887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dumball Rush is an online racing party game from 2 to 8 players with a 3D third person view. The player controls a snowball that is racing against other players. Roll in the snow to be bigger and faster! Avoid obstacles and activate gifts to take advantage and win the race!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632080/header.jpg?t=1712678160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632080/header.jpg?t=1712678160",
+    "coop": true
   },
   {
     "appId": 2816580,
@@ -76368,8 +76351,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Abduct the Milky Way’s Oracle Jukebox located at the top floor of a penthouse party as the shapeshifting, absorbent Goob, fully equipped with a ravenous appetite for melodies, mankind, and mosh pits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632630/header.jpg?t=1712775742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2632630/header.jpg?t=1712775742",
+    "coop": false
   },
   {
     "appId": 2641740,
@@ -79572,8 +79555,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "December 6, 1994. the village of Glubnkovo. You were driving home after a very difficult day along an abandoned village and did not notice a tree peeking out ahead. In an instant, complete darkness overtook you and you passed out...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631800/header.jpg?t=1772807039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631800/header.jpg?t=1772807039",
+    "coop": false
   },
   {
     "appId": 1272550,
@@ -134877,6 +134860,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Start your rock band and master songwriting, rehearsals and gigs while working a day job to pay the bills. Shop for records, instruments, and groceries, recruit musicians around the city, and earn your place in the Hall of Fame.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568890/7813cfccc10cf73c52216a96b516e6bd3bbe7d5c/header.jpg?t=1792495136",
+    "coop": false
+  },
+  {
+    "appId": 1932330,
+    "name": "Tobor Party",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A local multiplayer racing game where you play as Tobors driving around the UTD campus!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932330/header.jpg?t=1650816565",
+    "coop": true
+  },
+  {
+    "appId": 1946330,
+    "name": "F.I.D.O.",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Follow the very unique premise of an indie horror game about a demo-.... ok maybe not so unique, but we have a dog so there's that.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946330/header.jpg?t=1707370728",
     "coop": false
   }
 ];
