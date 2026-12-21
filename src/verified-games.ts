@@ -2745,15 +2745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276860/f213d28b03638a1717f70edf0ab5fb1b933fa93a/header.jpg?t=1778742928"
   },
   {
-    "appId": 4122440,
-    "name": "Handgun Football Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Handgun Football Demo shatters physics: FPS meets soccer brawl. Revolvers, shotguns blast the ball into rival goals. Solo vs AI, slide from chill to hell; LAN or global 2 teams,up to 12 players.More modes will be unlocked in the full version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4122440/a50c0a84dbb32ad15975ad199cbe7076d523cd98/header.jpg?t=1794615800"
-  },
-  {
     "appId": 4123170,
     "name": "MAW Demo",
     "kind": "demo",
@@ -10008,15 +9999,6 @@ export const verifiedGames: Game[] = [
     "description": "Breed your strongest survivors and bend the rules of genetics to create the ultimate fighting bloodline. Discover powerful mutation combos, build synergistic teams, and evolve toward the genetic apex in this roguelite autobattler.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122060/057582e19b53ac9630e436648a050f19b143a880/header.jpg?t=1794269697"
-  },
-  {
-    "appId": 4103900,
-    "name": "Ka: Keepers & Assassins Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Dark fantasy third-person 4-player FFA PvPvE arena game. Battle Keeper guardians, loot gear, collect crystals, and defeat Assassins as the battlefield itself turns against you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103900/e30cc5e96cf13bd2af34fafee3a631b176a955f4/header.jpg?t=1794265999"
   },
   {
     "appId": 5526210,
@@ -27632,15 +27614,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374270/46bb16cac17e1f38bed29bf8f2a68d40233e9a67/header.jpg?t=1792248081"
   },
   {
-    "appId": 4102440,
-    "name": "Sombie Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102440/971456e9b5e8d60a7d54d0e51844b31724f76bf2/header.jpg?t=1792311702"
-  },
-  {
     "appId": 5200710,
     "name": "Ball and Stick Demo",
     "kind": "demo",
@@ -30463,8 +30436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Goober Dash: A 2D platformer battle royale where Goobers Run, Jump &amp; Dash to victory! Customize your Goober, dash to outmaneuver opponents, create your own levels, and compete in global time trials. Unlock exclusive skins and celebrate your wins in this action-packed multiplayer Race Royale!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661160/header.jpg?t=1764259029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661160/header.jpg?t=1764259029",
+    "coop": true
   },
   {
     "appId": 3608300,
@@ -75157,8 +75130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Will The Man Get Frog is a chill little game about composing silly or sweet haikus (short poems) and sharing them with the world! Don't worry about the blank page, the game will provide words for you. Just arrange them the best you can!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658990/header.jpg?t=1740950520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658990/header.jpg?t=1740950520",
+    "coop": false
   },
   {
     "appId": 2798420,
@@ -76606,8 +76579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into AquaRevive, a VR game in a glass dome battling algal bloom pollution. Armed with a dynamic chemical ball, you must destroy illuminated targets to save the ecosystem. Face waves of challenges, testing your speed and accuracy in a race against time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658980/header.jpg?t=1704156521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658980/header.jpg?t=1704156521",
+    "coop": false
   },
   {
     "appId": 2739120,
@@ -76922,7 +76895,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "ROBOSCAV is a turn-based extraction RPG where you command fully customizable robots into raids. Explore the planet, Scavenge for loot, Fight robots and aliens, Extract. After crash landing on a hostile planet, you must rebuild your spaceship from scratch, to escape.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619270/9686c541ccf09b109b61d77bb89e6bfd7887a627/header.jpg?t=1786801942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619270/9686c541ccf09b109b61d77bb89e6bfd7887a627/header.jpg?t=1797466762"
   },
   {
     "appId": 4826980,
@@ -77084,7 +77057,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An action roguelite that blends personalized hero customization with high-speed hack-and-slash. Create your own unique hero and fight your way through endless hordes of monsters! Every run brings new upgrades, new gear, new possibilities — what kind of combat experience will you create?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/4810d262492ad073fb2bc9cd77a84154bdb96b96/header.jpg?t=1797154984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/626380f6eda9ef20dcf2d66e4ca9d714ffaf9c84/header.jpg?t=1797836590"
   },
   {
     "appId": 5059070,
@@ -78865,8 +78838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Carsick Carventure is a hyper-casual game where you drive your cute 2D car as far as possible. Discover new places, set new records, and beat your friends! Enjoy infinite levels and different game modes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658840/header.jpg?t=1797277459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658840/header.jpg?t=1797277459",
+    "coop": false
   },
   {
     "appId": 2520280,
@@ -79009,8 +78982,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ManaSoul is a 2D Pixel Art MORPG where you create and play as your own unique Mage in a world of magic. Play solo or with friends and take on challenges, solve puzzles, and explore the beautiful hand crafted open world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660840/header.jpg?t=1721487870"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660840/header.jpg?t=1721487870",
+    "coop": true
   },
   {
     "appId": 2529220,
@@ -79693,8 +79666,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Aliya’s Ascent is a story about a girl who mysteriously found herself in the middle of a boat towards an unknown land. Embark on a journey in the world of the first Legions and meet familiar faces as you unravel the tales that made the fabric of Bridgeworld. Every choice you make matters!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660930/header.jpg?t=1720037381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660930/header.jpg?t=1720037381",
+    "coop": false
   },
   {
     "appId": 2324940,
@@ -79747,8 +79720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Casual Physics Puzzle game, where you have to combine matching Fruits to get Points and increase your Highscore. Play solo or measure your skills against another player online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658820/header.jpg?t=1738156723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658820/header.jpg?t=1738156723",
+    "coop": true
   },
   {
     "appId": 2479780,
@@ -93557,15 +93530,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626460/2611f35cbb27f14f6fee28dc48b61d03a23e82b3/header.jpg?t=1782137059"
   },
   {
-    "appId": 4125090,
-    "name": "PACOSTEP Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "PacoStep is a hardcore platformer set in a tree world consumed by darkness. Join Paco, the last surviving spirit, and explore the ruined forest to uncover the source of corruption and reveal the truth hidden in this dying world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125090/5cb866279e81c0cccb2e841ba1249705b9f75009/header.jpg?t=1781535528"
-  },
-  {
     "appId": 4832320,
     "name": "Sea Warden Demo",
     "kind": "demo",
@@ -97551,15 +97515,6 @@ export const verifiedGames: Game[] = [
     "description": "Take control of powerful heavy machinery in this realistic gold mining simulator. Excavate the Alaskan soil, build and maintain washplants, and pan for riches. Balance your resources, manage tailings, sell your extracted gold, and upgrade your gear to join the gold rush!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3626940/572e69e105de4ac227ce85d37a5c314f0b7e3b37/header.jpg?t=1794565120"
-  },
-  {
-    "appId": 4135320,
-    "name": "Retro Arcade Shop Simulator (Demo)",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the Demo and transform a dusty room into a profitable Retro Arcade Shop! Place Car Simulators, Basketball hoops, and Arcade Machines. Set up a Bowling Area to increase your hourly income. Customize your walls, manage the cafeteria, and build your 80s venue!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135320/2c10b2ade2abdb59ac3165dacc3990194dccadf8/header.jpg?t=1788764434"
   },
   {
     "appId": 4506050,
@@ -134881,6 +134836,51 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Minesweeper, but on steroids.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196300/header.jpg?t=1687389868",
+    "coop": false
+  },
+  {
+    "appId": 4369930,
+    "name": "Octoportals Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369930/60d5935c21fa1f0c131e8ae197831533549d982e/header.jpg?t=1781529473",
+    "coop": false
+  },
+  {
+    "appId": 4806110,
+    "name": "Arctic Roll Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Step into a turn-based tactical roguelike adventure in the frozen Canadian Arctic. Lead your team of explorers, survive deadly encounters, uncover mysterious artifacts, and unravel the secret of a strange signal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806110/234b691a4c73175a6427cd3f6288b6d6c41314fc/header.jpg?t=1793921376",
+    "coop": false
+  },
+  {
+    "appId": 4828650,
+    "name": "GenoCube Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828650/34e4087af924af3da70801913435a1bb03198e14/header.jpg?t=1781442841",
+    "coop": false
+  },
+  {
+    "appId": 4593910,
+    "name": "Last One Breathing Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593910/d8d978cdc3afda0cc955beab3a60a36b4d69cfbb/header.jpg?t=1781441379",
+    "coop": false
+  },
+  {
+    "appId": 4747420,
+    "name": "Citytrip Treasure Hunt Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A cozy walking mystery set in the city of Warsaw. Walk the streets, piece together torn map fragments, read a guidebook full of city secrets, scrape together cash like a local, and solve a dead historian's treasure hunt before your hotel reservation runs out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747420/6f25768a3647cd769a5c06b8eebcf11ed4f14a0f/header.jpg?t=1782454124",
     "coop": false
   }
 ];
