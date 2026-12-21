@@ -9478,8 +9478,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crash into your friends in Skijoring, the unhinged sport of push and pull. Get wild airtime, screen-peek to survive, and embrace co-op chaos in the world's first, best, and only arcade skijorer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4023240/53edf19e38650a241b85a05cc51340629c524220/header.jpg?t=1787340008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4023240/53edf19e38650a241b85a05cc51340629c524220/header.jpg?t=1787340008",
+    "coop": true
   },
   {
     "appId": 4043040,
@@ -15841,8 +15841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced shoot 'em up where skill matters. Master over 100 ships, unleash powerful special abilities, and blast through waves of Invaders. Play a new mission every day and climb the world-wide leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678070/14c4da11622879a3a96366a15d21153dd5e9cab4/header.jpg?t=1797426796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678070/14c4da11622879a3a96366a15d21153dd5e9cab4/header.jpg?t=1797426796",
+    "coop": false
   },
   {
     "appId": 4727810,
@@ -47197,8 +47197,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cynabre is a tactical shooter game played in teams, pitting two factions with divergent technologies against each other. Defeat your enemies using different strategic classes in a universe mixing SteamPunk and science fiction. Cooperate and trap your opponents to capture the Cynabre.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679850/header.jpg?t=1743795500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679850/header.jpg?t=1743795500",
+    "coop": true
   },
   {
     "appId": 3560620,
@@ -62983,8 +62983,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Digital Media Acquisition Creature and his army of CopyWright Creeps have invaded Vtuber worlds! Gather a group of friends and battle as one of your favorite streamers to defend their homes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684080/header.jpg?t=1739475624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684080/header.jpg?t=1739475624",
+    "coop": true
   },
   {
     "appId": 3091540,
@@ -71857,8 +71857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Have you ever wondered what it's like to command a squad of elite snowballers?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678140/header.jpg?t=1712332864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678140/header.jpg?t=1712332864",
+    "coop": true
   },
   {
     "appId": 2270370,
@@ -74737,8 +74737,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Alpha League is a free-to-play, hero based Auto Chess. In Alpha League, simply pick and build your favorite hero in a Roguelike fashion with 12 different combat genres, and then battle the other 7 Bots or Players to be the winner.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684500/header.jpg?t=1737799883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684500/header.jpg?t=1737799883",
+    "coop": true
   },
   {
     "appId": 2700650,
@@ -76573,8 +76573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight for the freedom of the multiverse as you leap across dimensions in this third-person 3D platformer. Play as Nohla, a headstrong vigilante, and shift between worlds to stop the death cult threatening everywhere and everyone. Can face your painful past and save the future?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679430/header.jpg?t=1715378675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679430/header.jpg?t=1715378675",
+    "coop": false
   },
   {
     "appId": 1750240,
@@ -79021,8 +79021,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the Age of Advent! Play four minigames based on the members of hololive -Advent-! Save the Moai with Bijou, make a soup with Nerissa, try not to crash with FUWAMOCO, and avoid the gaze of Shiori!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679690/header.jpg?t=1722376159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679690/header.jpg?t=1722376159",
+    "coop": false
   },
   {
     "appId": 2422870,
@@ -79057,8 +79057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A mouse-only reverse roguelike platformer. After each level, you must lose one of your celestial powers until you are completely transformed into a human. Will you be able to reach mortality?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680810/header.jpg?t=1740403395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680810/header.jpg?t=1740403395",
+    "coop": false
   },
   {
     "appId": 2484810,
@@ -79210,8 +79210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A drug leak during an unknown experiment turned scientists into monsters. You are tasked with finding a cure to escape the monster and returning them to their original form. Only you can save the world in &quot;The ampoule.&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679760/header.jpg?t=1700472577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679760/header.jpg?t=1700472577",
+    "coop": false
   },
   {
     "appId": 2558120,
@@ -81912,15 +81912,6 @@ export const verifiedGames: Game[] = [
     "description": "Survive a chilling night in this first-person psychological horror game. Explore eerie environments, search for hidden secrets, and use stealth mechanics to evade a relentless pursuer. Every decision matters as you navigate a dark world of mystery and tension.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946170/bdf17661bc2f4ae7638e3cf1f2efc5d96f97e56d/header.jpg?t=1785156272"
-  },
-  {
-    "appId": 4269470,
-    "name": "Skijoring Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Crash into your friends in Skijoring, the unhinged sport of push and pull. Get wild airtime, screen-peek to survive, and embrace co-op chaos in the world's first, best, and only arcade skijorer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4269470/53edf19e38650a241b85a05cc51340629c524220/header.jpg?t=1785152298"
   },
   {
     "appId": 4825100,
@@ -134884,6 +134875,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The full set of game features through the first six levels of your fantasy utility career.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799600/cf2d0bc9211892227dfe88c65eec02f0bd62c338/header.jpg?t=1790444090",
+    "coop": false
+  },
+  {
+    "appId": 1706450,
+    "name": "MVR",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Climb, Surf, Or Push off walls as fast as you can through handcrafted levels that test your speed and skills.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706450/header.jpg?t=1645310014",
     "coop": false
   }
 ];
