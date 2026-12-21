@@ -4483,47 +4483,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3626070/2bbaeb41f5044ca6dd7a5af75a0c0e10f96e4ae6/header.jpg?t=1796990945"
   },
   {
-    "appId": 3628930,
-    "name": "The Ember Guardian: First Flames",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Defend the embers of hope in this roguelike strategy game set in a post-apocalyptic world. Recruit and command workers to gather resources, build your camp and set up your defenses during the day. When night falls, fend off waves of deadly creatures with powerful, upgradable weapons.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3628930/2db2083cfb16b285f2716f9b6418a856e46b8c26/header.jpg?t=1790080367"
-  },
-  {
-    "appId": 3629010,
-    "name": "Strange Antiquities Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Become the custodian of a store dealing in occult antiquities. Explore the quaint and gloomy town of Undermere, where strange goings-on and dark mysteries abound. Find and identify arcane artefacts, use your collection to aid the townsfolk with their unusual problems — and remember to pet your cat!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629010/888942f62de116f118f297688668777d7f30867b/header.jpg?t=1755245986"
-  },
-  {
-    "appId": 3629520,
-    "name": "Ancient Wars: Sparta HD Free to Play",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Relive the epic battles between Spartans, Persians, and Egyptians in Ancient Wars: Sparta HD. Enjoy HD graphics, asymmetric civilizations, enhanced campaigns, new maps, smarter AI, and a revamped multiplayer mode. Forge your empire, master warfare, and make history in the Ancient World!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629520/1b32cbfa428a1962df2b85b2a41d8838e860d7c0/header.jpg?t=1791735889"
-  },
-  {
-    "appId": 3630390,
-    "name": "Fill Up The Hole Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Turn trash into cash in a dystopian world! Fill Up The Hole is a short incremental game where you build a city, automate garbage production, and toss it into a magical hole for profit.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3630390/c5ac363ccafb299a973c5e951c1a84b671a7f16d/header.jpg?t=1748781810"
-  },
-  {
-    "appId": 3636220,
-    "name": "PengPong Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "PengPong is a single-player survivor-like shooter where you play as a penguin with a hockey stick who bounces everything in sight. Inspired by 1940s–60s American amusement culture, it features chaotic pinball-style combat and vintage cartoon monsters in a unique survival showdown.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636220/6b0012a090f4ee8adb238c54fe3a1bbfc59b55e1/header.jpg?t=1781585779"
-  },
-  {
     "appId": 3586610,
     "name": "Vuntra City Environment Demo",
     "kind": "demo",
@@ -69276,15 +69235,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160770/94a5082391ee711bc27b830f5008ca51d19656d5/header.jpg?t=1797811862"
   },
   {
-    "appId": 3636990,
-    "name": "Duat: Beyond Light & Shadow Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The mystical Egyptian underworld beckons you in Duat: Beyond Light &amp; Shadow! Foil the plans of Set and Apep using your powers of light. Explore the varied environments of the underworld and battle your way through in this epic pixel art style Metroidvania.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636990/0bf4c59a8606723d1d5e21c9c296688da849fdf4/header.jpg?t=1788272028"
-  },
-  {
     "appId": 5065600,
     "name": "SagoCat Demo",
     "kind": "demo",
@@ -70704,7 +70654,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A tower defense action roguelike where you control a single tower to fight against hordes of aliens coming from all directions. Pick your tower, equip up to 4 skills, and choose from a variety of traits and items to craft powerful builds that lead you to victory.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949250/header.jpg?t=1794503238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949250/header.jpg?t=1797572877"
   },
   {
     "appId": 2258510,
@@ -75572,8 +75522,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A sokoban-style puzzle game where everything has its own gravity. Because of this, you can walk on the wall and other things can stay on the wall. You can teleport in this game. Other characters will move when you move, so make a strategy and use this to your advantage to solve puzzles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631380/header.jpg?t=1707205136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631380/header.jpg?t=1707205136",
+    "coop": false
   },
   {
     "appId": 2779680,
@@ -78965,8 +78915,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A thunderous concert appears...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630380/header.jpg?t=1743205935"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630380/header.jpg?t=1743205935",
+    "coop": true
   },
   {
     "appId": 2648130,
@@ -79586,8 +79536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grog is a First-Person, 2-8 player online multiplayer party game where you compete against your friends in various Australian-inspired minigames to see who the greatest Aussie dad is.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631240/header.jpg?t=1720848307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631240/header.jpg?t=1720848307",
+    "coop": true
   },
   {
     "appId": 1282670,
@@ -79928,8 +79878,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fantasy 2D Retro Pixel Anime MMORPG — Crafting, Open-World, Sandbox — PVP &amp; PvE",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630100/header.jpg?t=1739349974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630100/header.jpg?t=1739349974",
+    "coop": true
   },
   {
     "appId": 2645190,
@@ -134873,6 +134823,60 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "A Strategic Squad-Based Horror Game in which players navigate across arctic labyrinths overrun by freakishly colorful monstrosities in this 'Lovecraft-on-LSD' experience.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925500/header.jpg?t=1651160083",
+    "coop": false
+  },
+  {
+    "appId": 4624830,
+    "name": "NeuralBeat Studio Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4624830/d86ad50bc4e564a361ddf2380493546ff3066d86/header.jpg?t=1787518352",
+    "coop": false
+  },
+  {
+    "appId": 4601730,
+    "name": "CryptidCam Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Head into the spooky woods to lure out and take photos of creatures like The Loch Ness Monster, The Loveland Frogman, Jackalope, and more fan favorite cryptids in this short, light hearted photography adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601730/eeee955bf9ef0170c3f9b2bda83c9ccd61e165aa/header.jpg?t=1791981501",
+    "coop": false
+  },
+  {
+    "appId": 4842770,
+    "name": "Thirsty Snail Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Unhinged snails have taken over your desktop. A growing collection of weirdos — they bicker, they roast you, they judge your life choices. Your typing keeps them alive. They are not grateful.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4842770/9a8d3dd8b363a31d48bcbb0664fbba4d8686e322/header.jpg?t=1787306840",
+    "coop": true
+  },
+  {
+    "appId": 4773670,
+    "name": "PIGGO Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773670/d42d9bdc425fe2974c51d0cfcb8ec93cd1ec88c6/header.jpg?t=1781527088",
+    "coop": false
+  },
+  {
+    "appId": 4813840,
+    "name": "Crystal Breaker Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813840/75e0132a893c1088ac9af236b341384f3d85e821/header.jpg?t=1786955082",
+    "coop": false
+  },
+  {
+    "appId": 4568890,
+    "name": "Legends of Rock Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Start your rock band and master songwriting, rehearsals and gigs while working a day job to pay the bills. Shop for records, instruments, and groceries, recruit musicians around the city, and earn your place in the Hall of Fame.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568890/7813cfccc10cf73c52216a96b516e6bd3bbe7d5c/header.jpg?t=1792495136",
     "coop": false
   }
 ];
