@@ -2558,14 +2558,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760210/a4dc41a64b94e893f81859e19e1b210c79d5ffc9/header.jpg?t=1784901399"
   },
   {
-    "appId": 3763830,
-    "name": "Dead as Disco Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Martial arts meets music video in Dead as Disco, a neon-drenched Beat ‘Em Up where every punch, kick, and combo syncs to the music. Join Charlie Disco on a quest to confront the villainous Idols and reunite the band.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3763830/24190d481870bd662a19557192c029e9bb4052fe/header.jpg?t=1778396387"
-  },
-  {
     "appId": 3858070,
     "name": "Buster JAM! Demo",
     "kind": "demo",
@@ -63805,8 +63797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Memoria utilizes virtual reality to immerse healthy individuals in the experience of dementia symptoms, aiming to foster empathy and awareness regarding the challenges faced by people living with dementia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635690/header.jpg?t=1722493290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635690/header.jpg?t=1722493290",
+    "coop": false
   },
   {
     "appId": 2554690,
@@ -67495,8 +67487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Unleash a new level of chess tactics with mages that can create fires, freeze opponents, introduce fog of war and more. Capture gold spaces to earn income which can be used to strengthen your army!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2636030/header.jpg?t=1718375496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2636030/header.jpg?t=1718375496",
+    "coop": true
   },
   {
     "appId": 2907700,
@@ -68620,8 +68612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lead a fearless horde of Viking dwarves, strengthen them with legendary equipment, conquer unknown lands, and witness the colossal destruction they leave behind. How far will you be able to take your warriors? The journey to glory begins now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635510/header.jpg?t=1728298823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635510/header.jpg?t=1728298823",
+    "coop": false
   },
   {
     "appId": 2960560,
@@ -70206,15 +70198,6 @@ export const verifiedGames: Game[] = [
     "description": "A brutal top-down obstacle course where every second counts. Master precise movement to survive deadly hazard rooms, leave a bloody trail of your past mistakes, and uncover every secret on your path to 100% completion.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964930/bd9a38eba9e24429b466ff4adb16a4fbefe95391/header.jpg?t=1792524014"
-  },
-  {
-    "appId": 3754670,
-    "name": "Unknown Hero's Travel Diary Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "This is an action adventure game. You are a nameless adventurer, taking on bounties, exploring the world, and honing your skills. When a nation's fate hangs in the balance — join a faction to shape politics, or stand alone against the mightiest foes? The world won't wait. Ready to become a legend?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754670/d11a3858dcc57e11c972e7fdc41f398e35ea2c21/header.jpg?t=1795522770"
   },
   {
     "appId": 4891400,
@@ -72752,7 +72735,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Based on a true story, Acorn Cop is a meme game where you shoot all the acorns, but do NOT shoot any human or other living things. Enjoy and collect easter egg items. Can you do just that for 20 minutes?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857940/header.jpg?t=1794502797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857940/header.jpg?t=1797572775"
   },
   {
     "appId": 2858130,
@@ -74875,8 +74858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Super RPS is a tactical strategy game in which two players have a series of Rock, Paper, Scissors matches on 5 fields concurrently. Each player has a secondary deck of &quot;Field Cards&quot; that have special abilities that can turn the match in your favor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634770/header.jpg?t=1708668013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634770/header.jpg?t=1708668013",
+    "coop": true
   },
   {
     "appId": 2684500,
@@ -75208,8 +75191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A Tower Defense game with new mechanics in virtual setting about online dating. Your task is to protect your base preventing spam from getting into your inbox. Build towers in marked places to stop spam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2636990/header.jpg?t=1754498465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2636990/header.jpg?t=1754498465",
+    "coop": false
   },
   {
     "appId": 2658990,
@@ -78385,8 +78368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This free version of the United Penguin Kingdom covers the content from one year of in-game time. A city-building game where you build a penguin settlement and satisfy the various needs of your penguins while dealing with seals and killer whales.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635360/header.jpg?t=1795381309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635360/header.jpg?t=1795381309",
+    "coop": false
   },
   {
     "appId": 2639000,
@@ -134878,6 +134861,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Follow the very unique premise of an indie horror game about a demo-.... ok maybe not so unique, but we have a dog so there's that.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946330/header.jpg?t=1707370728",
+    "coop": false
+  },
+  {
+    "appId": 4421410,
+    "name": "The Song Of WILL Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421410/cbcbf85a0c4415536641f080efc83c79673a2869/header.jpg?t=1781510259",
+    "coop": false
+  },
+  {
+    "appId": 4812300,
+    "name": "GAY IT LOUD Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4812300/90d0928ddc5e2e7544fcdaa36344759ffa3afd68/header.jpg?t=1781509138",
     "coop": false
   }
 ];
