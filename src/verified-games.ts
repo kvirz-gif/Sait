@@ -6164,15 +6164,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633760/47586b3685a69f358e0bbd3d7d5435276a56988b/header.jpg?t=1795584098"
   },
   {
-    "appId": 5629560,
-    "name": "fogpost Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play the first 20 Fogpost puzzles for free. Guide a delayed echo, time your moves around the tide, and light both beacons on the same turn. Replay for gold stamps and carry your demo records into the full game on the same computer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629560/8ce460c390b76ef58cdd7e657305738134f5cca8/header.jpg?t=1795580386"
-  },
-  {
     "appId": 5573380,
     "name": "Saltwind: Idle Island Tycoon Demo",
     "kind": "demo",
@@ -9626,15 +9617,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo of OVERSPRAY, a tactical 4v4 first-person paintball shooter. Play Casual online on Impulse and Manor, or warm up in Practice. When the queue is empty, bots fill the match. Nobody dies — everybody gets soaked.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652150/313c2e45c6544ea1b1d4b3082f52d0a55fc5ca0e/header.jpg?t=1797068474",
-    "coop": true
-  },
-  {
-    "appId": 5627100,
-    "name": "Kickoff Arcade Demo",
-    "kind": "demo",
-    "genre": "Sports",
-    "description": "Play with or against friends in fast-paced 3D arcade soccer matches, from 3v3 to 5v5. Control your own player, make quick passes, score amazing goals, or pull off game-saving stops as goalkeeper. Play together against bots or challenge them solo!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627100/3006a680a5138d076ba5be519f86bd7886658810/header.jpg?t=1797541977",
     "coop": true
   },
   {
@@ -16334,15 +16316,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716120/header.jpg?t=1796169191"
   },
   {
-    "appId": 5628950,
-    "name": "Final Rider Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A 40-min demo of FINAL RIDER. Life is expensive. A mad TV show offers $300 to die. Dive into neon streets, brutal shootouts &amp; 90s anime arcade mayhem. The world's lost it—have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628950/e0a946cd21578109f088c46a3c14dcbe5a910038/header.jpg?t=1795553181"
-  },
-  {
     "appId": 5638690,
     "name": "Tiny Battleground Demo",
     "kind": "demo",
@@ -16512,15 +16485,6 @@ export const verifiedGames: Game[] = [
     "description": "This is a demo. And you're just an intern training to become a Game World Maintenance Worker. Figure out how to gather ingredients and brew potions to send to the heroes. Along the way, clean up the mess left behind by your work. Make it spotless and fill all the slots with full potions.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553810/b1442abee60d85954098f460c6d93206a4fa4014/header.jpg?t=1796804902",
     "coop": false
-  },
-  {
-    "appId": 5625590,
-    "name": "Gravelix Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Gravelix for free: blocks shatter into gravel on landing, and same-colored gravel that reaches from one side of the board to the other explodes. The demo includes the interactive tutorial and Classic mode with 5-minute sessions limitation.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625590/d6a3ddac7139517aa180c29f703b0e01afb50915/header.jpg?t=1795857900",
-    "coop": true
   },
   {
     "appId": 5423520,
@@ -18006,15 +17970,6 @@ export const verifiedGames: Game[] = [
     "description": "An idle tycoon about the fuel trade. Set your price per litre against the pump down the road, buy out his chain when you win, and work back up the supply chain until you own the refinery and the oil field. Seventy markets, each with its own map. Your stations keep running while you are away.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303830/eb5c2d0e5aa06cdd120fc720c5a0c2f09955c5fc/header.jpg?t=1797351742"
-  },
-  {
-    "appId": 5629160,
-    "name": "The Song Must Go On Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629160/8dfa36db3da1d0010aa21c466da3b8627331272d/header.jpg?t=1795011304"
   },
   {
     "appId": 5485410,
@@ -46498,8 +46453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Football Heroes League is a high-octane multiplayer soccer game where superhuman abilities meet precise controls.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593870/951eb0c3bd3bd76c02e5ecca5239b9a7d3602787/header.jpg?t=1746230977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593870/951eb0c3bd3bd76c02e5ecca5239b9a7d3602787/header.jpg?t=1746230977",
+    "coop": true
   },
   {
     "appId": 3418850,
@@ -59197,8 +59152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Come and experience the feeling of a ride hailing driver, listening to orders, running orders, and charging new energy vehicles! Complete the task list, look at the speedometer, listen to music, and enjoy leisure time!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595160/header.jpg?t=1735085470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595160/header.jpg?t=1735085470",
+    "coop": false
   },
   {
     "appId": 3267350,
@@ -60997,8 +60952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Command your army against a relentless demon horde in this intense real-time strategy game. Master strategy and resource management to conquer the enemy's stronghold while defending your own in the ultimate battle for survival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595850/header.jpg?t=1725734334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595850/header.jpg?t=1725734334",
+    "coop": false
   },
   {
     "appId": 2639480,
@@ -62726,7 +62681,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In Oathbreak Dungeons, you descend—alone or with up to three friends, locally or online—into a procedural abyss that never repeats itself. In every room, reality-warping cards alter your capabilities. Survive the chaos. Or become part of it.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d97dd5d4fb9ace5b08802d651186ea9533b6b1b3/header.jpg?t=1797140523"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d97dd5d4fb9ace5b08802d651186ea9533b6b1b3/header.jpg?t=1797552772"
   },
   {
     "appId": 3110570,
@@ -62789,7 +62744,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play a whole in-game day of Moto Courier Simulator for free: take orders, pack them right and ride 12 real-sounding bikes through San Verano – solo or with up to 4 friends in online co-op. When the day ends, keep free-riding as long as you like.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190130/20c3711f38125728cf12cb43d591e393e9d89846/header.jpg?t=1795889916"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190130/20c3711f38125728cf12cb43d591e393e9d89846/header.jpg?t=1796911013"
   },
   {
     "appId": 5162970,
@@ -78835,8 +78790,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tank Mayhem is an intense local multiplayer tank shooter with many unique power-ups and game modes. With a 3D environment and real-time lighting, this game aims to add a modern twist to classic 2D tank shooters. Have fun blasting your friends and trying out all of the exciting weapons :)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593080/header.jpg?t=1779613146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593080/header.jpg?t=1779613146",
+    "coop": true
   },
   {
     "appId": 2635360,
@@ -78997,8 +78952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run, dash, shoot, and slash your way through a mechanized prehistoric world in this fast paced platformer-shooter. Keep your eye on the clock while trying to stop an evil mad scientist from disrupting the timeline!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593070/header.jpg?t=1702671399"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593070/header.jpg?t=1702671399",
+    "coop": false
   },
   {
     "appId": 2629050,
@@ -79294,8 +79249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Taora : Beginning offers the limited introduction experience to Taora : Survival, an open world survival game with unique character building and crafting. Build and upgrade your base, and survive the zombie apocalypse!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594640/header.jpg?t=1795372349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594640/header.jpg?t=1795372349",
+    "coop": false
   },
   {
     "appId": 2414010,
@@ -79321,8 +79276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Color Collar is a free to play lighthearted puzzle game for all ages. Play as Aaron the robot dog and fix up the machines of John the scientist in order to open up the mysterious pandora’s lunchbox.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594430/header.jpg?t=1702033734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594430/header.jpg?t=1702033734",
+    "coop": false
   },
   {
     "appId": 2579840,
@@ -80986,8 +80941,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a ghost island dominated by mystical creatures. This game offers an experience that mixes horror and RPG, allowing you to explore every dark corner, solving puzzles, finding files and meeting strange characters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594560/header.jpg?t=1722989996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594560/header.jpg?t=1722989996",
+    "coop": false
   },
   {
     "appId": 1803610,
@@ -82903,8 +82858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive against hordes of enemies getting ever stronger, alone or with friends. Level up, unlock upgrades and new guns in this multiplayer bullet-heaven roguelite.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592070/header.jpg?t=1749562257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592070/header.jpg?t=1749562257",
+    "coop": true
   },
   {
     "appId": 2254030,
@@ -134861,6 +134816,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Love for forbidden dreams, Forbidden Love is a visual novel about the love between a teacher and a student, in pursuit of a forbidden dream.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725580/7890e9c474236537849d0f858a43f0d8c2a9dd94/header.jpg?t=1792587572",
+    "coop": false
+  },
+  {
+    "appId": 1824840,
+    "name": "魔能纪元",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An IDLE role-playing game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824840/header.jpg?t=1655410214",
+    "coop": false
+  },
+  {
+    "appId": 1846510,
+    "name": "The First Odyssey",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Face an Odyssey built on violence, horror, puzzles, challenges and human cynicism. Experience a truly atmospheric and realistic survival horror experience in a dystopian future.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846510/header.jpg?t=1686916055",
+    "coop": false
+  },
+  {
+    "appId": 1765280,
+    "name": "Pleim",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "An open world adventure game. You can move around the city, talk to residents, and investigate cases. The game has an interesting plot that will not leave anyone indifferent.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1765280/header.jpg?t=1745605122",
+    "coop": false
+  },
+  {
+    "appId": 2019270,
+    "name": "Shining Jump Jump",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Yggdra Resonanc (old Shining Maiden)'s cute girl jumping game~!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019270/header.jpg?t=1655105809",
+    "coop": false
+  },
+  {
+    "appId": 1929670,
+    "name": "The Witch's Garden",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The Witch’s Garden is a relaxing, slice-of-life gardening and crafting game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929670/header.jpg?t=1679692955",
     "coop": false
   }
 ];
