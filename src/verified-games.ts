@@ -9489,15 +9489,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499110/a588e79e69622e44f21878d89c024384aff76396/header.jpg?t=1794503065"
   },
   {
-    "appId": 2626950,
-    "name": "Mighty Mini Golf Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Mighty Mini Golf is a wild mini golf adventure! Golf through the first world in this demo, including a single 18 hole course, a mini game, and boss fight! Also try out 1 on 1 multiplayer locally or online via Remote Play Together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626950/b5af959fc7ddcf7b19e6589bb6ee181e19ffcd5b/header.jpg?t=1794502983"
-  },
-  {
     "appId": 4957510,
     "name": "Mochi",
     "kind": "free",
@@ -42322,12 +42313,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 2613480,
-    "name": "LAN Party ",
+    "name": "HANGOUT",
     "kind": "free",
     "genre": "Casual",
-    "description": "Experience in-person gaming, online! LAN Party is designed to be the perfect compliment to your gaming group. Whether you're playing the same game competitively, cooperatively, or playing different games entirely, LAN Party makes communicating and sharing gameplay so much easier.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/f41b102abbc1fb03f165f5721d8cbb4f9205b1e3/header.jpg?t=1797463820"
+    "description": "HANGOUT is the customizable virtual clubhouse where you and your crew stream games, host synced watch parties, import custom 3D avatars, and build anything from a 90s gaming basement to a live DJ stage. Your space. Your crew. Can you hang?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/f41b102abbc1fb03f165f5721d8cbb4f9205b1e3/header.jpg?t=1797463820",
+    "coop": true
   },
   {
     "appId": 3717270,
@@ -51569,8 +51560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BattleCore Arena is a free-to-play, peer-to-peer platform shooter where gravity mastery is the key to victory. Compete in quick PvP battles, using weapons and abilities to eject your opponents out of the arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613870/header.jpg?t=1739300383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613870/header.jpg?t=1739300383",
+    "coop": true
   },
   {
     "appId": 3292320,
@@ -71891,8 +71882,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Get ready for take-off, cadet! Enter an immersive UE5 experience that will elevate your light aircraft procedure skills. Master preliminary checks, interior/exterior startup checks, and gain the confidence to soar. Planned features: AI instructors, multiplayer and radio communications training.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2612420/header.jpg?t=1712919839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2612420/header.jpg?t=1712919839",
+    "coop": false
   },
   {
     "appId": 2097480,
@@ -72557,8 +72548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version. In Zoo Simulator: Prologue, your main task is to run and manage your own zoo. Renew it and take care of all the animals' needs, ensuring them a peaceful life! Will you attract crowds of visitors? Create your own zoo!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610810/header.jpg?t=1743592252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610810/header.jpg?t=1743592252",
+    "coop": false
   },
   {
     "appId": 2884170,
@@ -73216,15 +73207,6 @@ export const verifiedGames: Game[] = [
     "description": "Act as AIB Test 5, operate within a surreal virtual skyscraper, wield an extensive arsenal of weapons and gear, defeat hostiles, collect loot, and complete an infinite stream of test trials.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050880/7aa873d7866a59375284507cdabe788958d3f7bf/header.jpg?t=1791595098"
-  },
-  {
-    "appId": 2837660,
-    "name": "Kitty Kitty Bounce Bounce Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Good old-fashioned arcade game in which you bop around a kitty using various cushions. Your goal is to break all breakable block without falling onto the floor. Difficulty levels, in-game shop where you can buy pick-me-ups with points you get for destruction, cute art and soundtrack, and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2837660/32b596fdf48d3ea42e6f84e99ee22bb2959194ab/header.jpg?t=1790097137"
   },
   {
     "appId": 5056500,
@@ -76796,8 +76778,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Stack BaGua spells and travel through space and time! Tale of Time is a mind-bending top-down puzzle adventure where you guide a Chinese teenager on a quest to recover his family's lost treasure, the BaGua mirrors. Overcome obstacles along the way to unveil the secrets of his ancient lineage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2611590/ed72895f66ce44ad996d3238d16f168279e9c004/header.jpg?t=1743983742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2611590/ed72895f66ce44ad996d3238d16f168279e9c004/header.jpg?t=1743983742",
+    "coop": false
   },
   {
     "appId": 2726930,
@@ -78596,8 +78578,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "All your coworkers are gone and the halls are quiet, except for the pitter-patter of rain on the window. Explore a desolate laboratory as a creature stalks you, always watching. Run and hide as you solve puzzles and learn more about what happened to the facility and its secrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2611580/header.jpg?t=1741908604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2611580/header.jpg?t=1741908604",
+    "coop": false
   },
   {
     "appId": 2236220,
@@ -80135,8 +80117,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A gritty local multiplayer, controller-based platform shooter with one heal per round.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2609750/header.jpg?t=1714476934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2609750/header.jpg?t=1714476934",
+    "coop": true
   },
   {
     "appId": 2605210,
@@ -80360,8 +80342,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Casual FPS, no microtransactions. Play online or with bots with machine guns, tanks, and planes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610830/header.jpg?t=1698560980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610830/header.jpg?t=1698560980",
+    "coop": true
   },
   {
     "appId": 1948430,
@@ -80387,8 +80369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Drift.Wav is a casual drifting game with a synthwave inspired aesthetic. This game is not meant to replicate / simulate actual drift mechanics, but more serve as a fun &amp; relaxing game where you can slide in a synthwave inspired world. See if you can drift your way to the top of the leaderboard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613610/header.jpg?t=1772595301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613610/header.jpg?t=1772595301",
+    "coop": true
   },
   {
     "appId": 2589060,
@@ -85816,15 +85798,6 @@ export const verifiedGames: Game[] = [
     "description": "Colorful Craftworks is a 2D puzzle game where you paint objects to change their properties and create new paths. Use colors to extinguish flames, transform obstacles, and solve carefully designed stages filled with creative, trial-and-error based challenges.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930020/eb900e6d338e76fda77a7cfd563fd38bbcf7902f/header.jpg?t=1784188662"
-  },
-  {
-    "appId": 2732390,
-    "name": "Pax Dei 7-Day Trial",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732390/a108591c1d36e43dcd7fd5c00ad25a2e051955aa/header.jpg?t=1789563410"
   },
   {
     "appId": 4940910,
@@ -97822,15 +97795,6 @@ export const verifiedGames: Game[] = [
     "description": "Jump into this fast-paced action-roguelite and purge a cursed orphanage! Crush murderous toys with your bare hands, spend looted souls on arcade machines, and chain your abilities into devastating combos to end the nightmare once and for all.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788560/cfcb9f94cead488147fdd2c57a7dc2d40f299836/header.jpg?t=1781193334"
-  },
-  {
-    "appId": 2783450,
-    "name": "RetroSpace Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Disco-punk space horror where you can be a sneaky chap or a mutant action hero as you try to survive on a space station swallowed by a black hole. A mind-bending ride with weird creatures, immersive features, time jumps, and '70s mustaches!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2783450/e99819db954ca3dcfc4011183504daf43d2d4ed4/header.jpg?t=1781191854"
   },
   {
     "appId": 3626940,
@@ -134864,6 +134828,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806750/0681376446d61c5ed8443c5910dfa10a64340de3/header.jpg?t=1781542721",
+    "coop": false
+  },
+  {
+    "appId": 1308550,
+    "name": "Speedrun",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You're trapped in underground cities! Run and use your special dash movement to survive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1308550/header.jpg?t=1701691447",
+    "coop": false
+  },
+  {
+    "appId": 1984070,
+    "name": "MYRNEscapes",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A single player exploration game, with audio-reactive elements set to the music of MYRNE's Circles EP",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984070/header.jpg?t=1652857608",
+    "coop": false
+  },
+  {
+    "appId": 1349670,
+    "name": "Riding Away",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Riding Away is a VR music video featuring a new song by Kathy Snax. Listen to the harmonious melody as you walk and discover yourself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349670/header.jpg?t=1652842359",
+    "coop": false
+  },
+  {
+    "appId": 1285100,
+    "name": "Faking to Dance",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Faking to Dance is a VR music video featuring music from Breaking Forms. Enjoy intense guitar riffs and powerful vocals in a visual feast that is out of this world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285100/header.jpg?t=1652842171",
     "coop": false
   }
 ];
