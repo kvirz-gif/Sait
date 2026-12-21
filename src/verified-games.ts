@@ -53487,15 +53487,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300750/335c033b82d843a5697bb925d39d73d9aa6bd9af/header.jpg?t=1790445065"
   },
   {
-    "appId": 3850570,
-    "name": "Tidy Up Mall Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tidy Up Mall is a cozy organization simulator. You need to put 5,000 products back on correct shelf in correct shop. Learn skills to improve efficiency, explore the mall to find chests &amp; secrets. No time limit, take your time to enjoy the satisfaction of organization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3850570/26de6e6ca92d5484577484b70639242f718ab8ae/header.jpg?t=1792830263"
-  },
-  {
     "appId": 5217130,
     "name": "Mine Mine Mine Demo",
     "kind": "demo",
@@ -59279,8 +59270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stylish and Deadly shooterHollow: Cook Off is the mix of sidescroll shooter and stylish action.You are the quiet but skillful agent, Hollow. And you're going to infiltrate a mysterious factory.Shot, Cut, Float and make your combination.Fight quickly and glamorously but coolly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640380/header.jpg?t=1728430475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640380/header.jpg?t=1728430475",
+    "coop": false
   },
   {
     "appId": 3222430,
@@ -60566,8 +60557,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Prophan Escape you have to get five coper statues which are in random places around a labirynth to complete each level, it's that simple... Oh, yeah, there are also two antropomorphic weird cubes with realistic extremities that want to kill you, so you will have to avoid that weird guys.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639480/header.jpg?t=1725714126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639480/header.jpg?t=1725714126",
+    "coop": false
   },
   {
     "appId": 3150540,
@@ -76046,8 +76037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "❄️Snow Plowing Simulator - First Snow🎅 invites you to an immersive winter experience! Command a fleet of powerful snowplows, tackling realistic snowy landscapes. This free-to-play simulation adventure game challenges your plowing skills in dynamic weather conditions. Sit, relax, and plow🚜",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639460/header.jpg?t=1796682981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639460/header.jpg?t=1796682981",
+    "coop": false
   },
   {
     "appId": 2556050,
@@ -78377,8 +78368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Echo of Soul is a free-to-play Massively Multiplayer Online Role-Playing Game with a fast-paced action combat, various character customizations and no subscription fee required. Travel the vast open world, compete in PvP modes, and explore EoS.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639000/header.jpg?t=1702958797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639000/header.jpg?t=1702958797",
+    "coop": true
   },
   {
     "appId": 1860090,
@@ -79133,8 +79124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pestilence is a first-person stealth game in which you play as the Lord of the Pestilence, a betrayed God who seeks revenge against his brothers. Make use of your uncanny abilities to infiltrate this Spanish inspired city and infect their leaders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639350/header.jpg?t=1705062019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2639350/header.jpg?t=1705062019",
+    "coop": false
   },
   {
     "appId": 2414900,
@@ -79637,8 +79628,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Rugby League Riot is here! A keyboard operated Rugby League game. (Not a Rugby Union game) Choose from 17 teams, play a singles match or compete in a finals series. Unique gameplay. Many pass and kick options, simple defense. Fatigue system, commentary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638830/header.jpg?t=1769603794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638830/header.jpg?t=1769603794",
+    "coop": false
   },
   {
     "appId": 2538840,
@@ -80132,8 +80123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D action and puzzle platformer where you play as a lab experiment trying to escape an evil scientist's laboratory. Fire projectiles that propel you backward to evade and fend off threats. Solve puzzles to escape the facility and save Nasu.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638790/header.jpg?t=1698650017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638790/header.jpg?t=1698650017",
+    "coop": false
   },
   {
     "appId": 2623150,
@@ -80285,8 +80276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face off against your friends with up to 16 players online, in a chill mode or a competitive mode, where each map contains fun hiding spots.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640720/header.jpg?t=1796936539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640720/header.jpg?t=1796936539",
+    "coop": true
   },
   {
     "appId": 2357760,
@@ -134879,6 +134870,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4812300/90d0928ddc5e2e7544fcdaa36344759ffa3afd68/header.jpg?t=1781509138",
+    "coop": false
+  },
+  {
+    "appId": 1926680,
+    "name": "FUCK PUTIN",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In February 2022, Russia invaded Ukraine. This event shocked the whole world. Unjustified aggression must be condemned, and the president of Russia, Vladimir Putin - punished.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926680/header.jpg?t=1795627014",
     "coop": false
   }
 ];
