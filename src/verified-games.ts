@@ -570,15 +570,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1796978560"
   },
   {
-    "appId": 3126370,
-    "name": "Whiskerwood Demo",
-    "kind": "demo",
-    "genre": "Стратегия · Градостроительство",
-    "description": "Постройте поселение в демоверсии стратегии.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126370/7237c2ee5f5a5c9d05ac9e473d4bcb8573e4bc09/header.jpg?t=1797516222"
-  },
-  {
     "appId": 216150,
     "name": "MapleStory",
     "kind": "free",
@@ -1496,8 +1487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Astral Party is a multiplayer party game populated by cute anime girls! Choose your favorite character, strategize skills &amp; cards, and roll the dice to destroy friendships in this unique board game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622000/bf2f2f5bd97e0f3be91209888d067a4858235db7/header.jpg?t=1792037033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622000/bf2f2f5bd97e0f3be91209888d067a4858235db7/header.jpg?t=1792037033",
+    "coop": true
   },
   {
     "appId": 835570,
@@ -2524,14 +2515,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A grotesque illness binds the town of Flint Peak. Several survivors try to escape with their lives as mysterious creatures roam the streets. Face horrific monsters, solve puzzles and uncover the truth in this classic survival horror. Can you escape the nightmare?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472400/895235a3e8dc3b075a8da826ae450bc3fe40b766/header.jpg?t=1793885281"
-  },
-  {
-    "appId": 3166530,
-    "name": "Five Hearts Under One Roof Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Yuman’s, the player, once solitary home and routine are now invaded by five beautiful women! Each has her unique charm – the 'childhood friend of 20 years,' the 'first love and former idol,' the 'demanding boss,' the 'bold younger girl,' and the 'shy recluse.' Who will you choose?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166530/header.jpg?t=1787101298"
   },
   {
     "appId": 3112070,
@@ -7201,8 +7184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Step into the world of Footy Bash, Experience the rush of fast-paced football with 1-4 players. Unleash spectacular speckys to leave your opponents in awe and land devastating hits to thrill your fans. With dynamic gameplay and a classic look, Footy Bash is an electrifying footy spectacle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622100/345cc98d4579c91f64cb6c84ad15b0256576e7de/header.jpg?t=1793929351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622100/345cc98d4579c91f64cb6c84ad15b0256576e7de/header.jpg?t=1793929351",
+    "coop": true
   },
   {
     "appId": 4248630,
@@ -49928,15 +49911,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3901590/ee9d469d587c8defc3c7136e6af04140fd32a5c8/header.jpg?t=1790816176"
   },
   {
-    "appId": 3151070,
-    "name": "Stellacore Defense Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A 2D pixel art tower defense game with unparalleled strategic depth. Deploy modules to redirect enemies, use tactical chips to command the battlefield, and upgrade towers with multi-branch modifications to protect humanity's vital Stellacore energy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3151070/f4a9ca349c808482dc066c007f9641d6656c341f/header.jpg?t=1790811538"
-  },
-  {
     "appId": 5301580,
     "name": "BOZÓ! Demo",
     "kind": "demo",
@@ -50959,8 +50933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Until the Last Plane 1942 you control two airplanes simultaneously. A short game that delivers a relaxed alternative to the usual shoot'em ups. Singleplayer or local co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622300/header.jpg?t=1771233063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622300/header.jpg?t=1771233063",
+    "coop": true
   },
   {
     "appId": 1824120,
@@ -55225,8 +55199,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Reinvest shop earnings in staff and faster service in this 3D idle management game. Unlock 57 shops across the game and watch their displays grow as you expand from the mall to the streets. Free to play with in-game purchases.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620220/693836c8bc8512f5d3e8da2725cd09c7ca045b5b/header.jpg?t=1797570957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620220/693836c8bc8512f5d3e8da2725cd09c7ca045b5b/header.jpg?t=1797570957",
+    "coop": false
   },
   {
     "appId": 3332730,
@@ -64315,8 +64289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bounty City is a multiplayer VR FPS game developed with a unique core concept of a three-way battle. It features diverse scenarios that require intense strategic gameplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620340/header.jpg?t=1746745872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620340/header.jpg?t=1746745872",
+    "coop": true
   },
   {
     "appId": 1916890,
@@ -69041,7 +69015,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An idle incremental MMORPG that keeps auto battling while you are AFK or offline. Clear mimic maps, hunt bosses, and pour the loot into 7,522 item levels to reach the top. A free incremental idle MMO with RPG depth: no ads, no pay-to-win. Cross-platform: desktop, browser and mobile, one character.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191970/86740b0192e4c684c29f6909b7ec0ba5d28afaf7/header.jpg?t=1796218494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191970/86740b0192e4c684c29f6909b7ec0ba5d28afaf7/header.jpg?t=1797459441"
   },
   {
     "appId": 4836460,
@@ -69121,7 +69095,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A black-site facility has lost containment. The abominations inside are awake and hunting, and you're the last one out. Eliminate every hostile, break the lockdown, and reach extraction. Deal with them, or get dealt with.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960260/e2bcfbd95d4f85fee2521bcf9d324df0559b550c/header.jpg?t=1788630706",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960260/e2bcfbd95d4f85fee2521bcf9d324df0559b550c/header.jpg?t=1797642865",
     "coop": false
   },
   {
@@ -69130,7 +69104,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A growing collection of nostalgic, classic-inspired games. Play solo against AI or enjoy cozy friends-only multiplayer in games like Battleship, Squareg, and Starfire.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3363620/73219fb16ca36420ba27597cada7f32d700496e5/header.jpg?t=1789879871",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3363620/73219fb16ca36420ba27597cada7f32d700496e5/header.jpg?t=1797540131",
     "coop": true
   },
   {
@@ -72748,8 +72722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash hell as a xeno-hating soldier aboard a ship being hijacked by a hitherto undiscovered alien race. Xenoterrestrial is a top-down technical shooter that combines skill and strategy for a fast-paced, challenging experience offering customizable weapons, complex mechanics, and diverse enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623100/header.jpg?t=1785861727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623100/header.jpg?t=1785861727",
+    "coop": false
   },
   {
     "appId": 1726720,
@@ -74755,8 +74729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Nonograms is a relaxing puzzle game where you use logic and creativity. Your goal is to reveal hidden pictures by filling in specific grid cells, based on numerical clues provided for each row and column. The games in this genre are also known as Picross, Griddlers, Pic-a-Pix, Hanjie, etc.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622750/header.jpg?t=1786072836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622750/header.jpg?t=1786072836",
+    "coop": false
   },
   {
     "appId": 1588540,
@@ -76321,8 +76295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gather Familiars and do turn-based battles in this atmospheric little MMO! Quickly max-out your Familiars and conquer challenging dungeons. Battle other players, or just press the &quot;Howdy&quot; button to greet them!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2619250/header.jpg?t=1707002216"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2619250/header.jpg?t=1707002216",
+    "coop": true
   },
   {
     "appId": 2761970,
@@ -76834,8 +76808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arcane Fighters is 2D platform PvP where you can fight against your friends using magic, strategy and ... MAGIC! Choose from many unique spells and set up your build to outsmart opponents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2621460/header.jpg?t=1706715763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2621460/header.jpg?t=1706715763",
+    "coop": true
   },
   {
     "appId": 2706960,
@@ -80155,8 +80129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Stamped follows the journeys of six young travelers whose paths intersect across Asian urban landscapes. Bound by pleasure-fueled self-destruction, the group flounders from city to city, confronting the grief and discrimination that caused them to travel in the first place.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620330/header.jpg?t=1698822111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620330/header.jpg?t=1698822111",
+    "coop": false
   },
   {
     "appId": 2220420,
@@ -93711,15 +93685,6 @@ export const verifiedGames: Game[] = [
     "description": "Michael Clow is a freelance photographer living a quiet life in his childhood home. Troubled by his strange and creepy neighbor, he starts noticing unusual things. As he looks deeper into what's going on, he discovers secrets that were never meant to be found.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466840/6d8763b0626010366ed1aac1764a3b695871f87d/header.jpg?t=1781597059"
-  },
-  {
-    "appId": 3131940,
-    "name": "The Life and Suffering of Prince Jerian Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "This is a narrative role-playing game telling the story of a crown prince of the Blessed Arknian Empire. You possess great power, but are also burdened by duty. Can you change the world and stay true to yourself? Every decision comes with a cost.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3131940/07af765e1cc1f571cd94303a2e9cd8e81ff71b4b/header.jpg?t=1789553060"
   },
   {
     "appId": 3811280,
@@ -134866,6 +134831,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Torn by an ancient cataclysm, the world lies in ruins. In this ARPG, play a hero exploring relics, looting treasures, forging weapons, and mastering skills on a decaying yet fantastical journey.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280000/322db6331929faa1a6d1837a693d28a287ff766f/header.jpg?t=1790769258",
+    "coop": false
+  },
+  {
+    "appId": 1973630,
+    "name": "Godless tower",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Now you are ready to accept the trial.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973630/header.jpg?t=1657009060",
+    "coop": false
+  },
+  {
+    "appId": 1828320,
+    "name": "Super Life: Franchise Lord",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Can you really take over the world with a sandwich? Short answer... MONEY IS EVIL!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828320/header.jpg?t=1653000690",
+    "coop": false
+  },
+  {
+    "appId": 1976520,
+    "name": "A100",
+    "kind": "free",
+    "genre": "Action",
+    "description": "This is a collection of five mini-games. Include： Weather Invader、 Stronghold Attack、 Guard Tank 、Heavy Artillery、 Space Miner",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976520/header.jpg?t=1652355055",
+    "coop": false
+  },
+  {
+    "appId": 1976740,
+    "name": "木偶公馆",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "是一款以调查木偶杀人案为目的而展开的2D冒险解谜游戏.你将扮演一位&quot;足智多谋&quot;的小警官潜入公馆调查案件,挖掘不为人知的真相.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976740/header.jpg?t=1652261933",
     "coop": false
   }
 ];
