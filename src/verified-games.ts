@@ -2525,28 +2525,12 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3112070/27a8502a0ba9cc5d9ac9d66b43f0dcc8273ed2c7/header.jpg?t=1772878149"
   },
   {
-    "appId": 3548820,
-    "name": "Hotel Galactic Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The Hotel Galactic Demo combines cozy management with a heartfelt story. Help Gustav and Maklo run the hotel amidst the lively chaos of nightly guest arrivals. Expand the building, craft furniture, and tend to your backyard farm while meeting travelers from all across the galaxy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548820/0888d6d04fa8b5187eb4b3aa7b418abb773890eb/header.jpg?t=1782477820"
-  },
-  {
     "appId": 3490390,
     "name": "Sandustry Demo",
     "kind": "demo",
     "genre": "Simulation",
     "description": "Explore and mine fully destructible worlds. Automate increasingly complex production chains. Delve deep to uncover an ancient civilization’s powerful secrets and learn to love the sand in this factory game where every pixel is a valuable resource.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3490390/985a3a20945ec9c8e3e898e16cdaffe99d00e884/header.jpg?t=1797516234"
-  },
-  {
-    "appId": 3500550,
-    "name": "Schrödinger’s Call Episode 1 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "THE CRITICALLY ACCLAIMED, IMMERSIVE VISUAL NOVEL of text, music, animation, and art. In a world between life and death after the moon falls, uncover the truth behind final calls from souls unable to accept their deaths—just 21 nanoseconds before humanity is lost.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500550/bc3bed7cd7beca761148e7e2ce4f49578c513321/header.jpg?t=1795490054"
   },
   {
     "appId": 3876150,
@@ -2563,14 +2547,6 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122250/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1797516371"
-  },
-  {
-    "appId": 3587740,
-    "name": "Woodo Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Woodo feels like a 3D coloring book you can touch, a relaxing tale told through handcrafted wooden dioramas. No pressure, just a cozy world that remembers what it felt like to be a child.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3587740/7a2e48e21f32436b9c6d501e5dfa559dcf5ea045/header.jpg?t=1792079281"
   },
   {
     "appId": 3651790,
@@ -4415,14 +4391,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore the small island of Stowaway's Step that sits just off the coast of Erenshor. The island serves as a prologue to the main game, and features 5-10 hours of content. Encounter battles, complete quests, find magic spells, and work to find a way off the island.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522260/header.jpg?t=1729042493"
-  },
-  {
-    "appId": 3501610,
-    "name": "Cheap Car Repair Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Meet the local mechanic from the village of &quot;Bumfuck Nowhere&quot;. Run your own car repair shop, hustle and cut corners however you can, but be careful! You probably don't want to get on the bad side of the local businessman, Christopher Kingman...",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3501610/09ffa66c0d76c36a551580bdd13d4b2da871ed2e/header.jpg?t=1785402255"
   },
   {
     "appId": 2924780,
@@ -65177,15 +65145,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215790/f24726168f7ab02513c423ad6f98d0e74e63ecf3/header.jpg?t=1788973542"
   },
   {
-    "appId": 3550590,
-    "name": "Bombseeker Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A minesweeper you have to walk. Step on a tile to learn what surrounds it, spend flags you paid for to cross what you cannot test, and get from the entrance to the exit alive. Fifteen fixed boards across three regions, approximately 1/3 of the full games levels. However, the full game bites back,",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3550590/46157c218c171d2e66e0a76293115449acd7ff1c/header.jpg?t=1788970678"
-  },
-  {
     "appId": 5202220,
     "name": "We Are Cooking Demo",
     "kind": "demo",
@@ -68593,8 +68552,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Abandoned MMO set in Pirates world. Absolutely FREE! NO in-app purchases, you can find gems by killing monsters. NO premium content. Official ABANDONWARE: no updates, no bug fixes, no improvements, no support, no empty promises. The game provided AS IS.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628460/header.jpg?t=1717008166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628460/header.jpg?t=1717008166",
+    "coop": true
   },
   {
     "appId": 2630030,
@@ -68602,8 +68561,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Firehunt is a prologue for the main story One Way Road. Take part in space battles as you travel across the galaxy and fight to save humanity. This cinematic narrative driven action-focused space shooter, will take you on a journey into the near future, and put the destiny of mankind in your hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630030/header.jpg?t=1785492352"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630030/header.jpg?t=1785492352",
+    "coop": false
   },
   {
     "appId": 2952860,
@@ -70052,7 +70011,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Drive the Cinderline as an anthropomorphic bird, exploring strange towns in an aging system. Gather ingredients to create the last S’MORE and deliver its delight to the Heart that keeps the system alive.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1796667247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832670/7d6ef0d95b0e2432a2169faa344e1f5a24120dc1/header.jpg?t=1797626192"
   },
   {
     "appId": 5075290,
@@ -70547,7 +70506,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Immerse yourself in 'ETERNAL SPRING (長春) VR,' an animated 360 documentary that goes inside the world of a real-life survivor of religious persecution in China, adding a new dimension to the feature film that was Canada's official submission to the 2023 Oscars®.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689630/header.jpg?t=1726258575"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2689630/header.jpg?t=1797621604"
   },
   {
     "appId": 2930010,
@@ -72121,8 +72080,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Red Nose Guy Suika is the latest addition to the Suika series. In this casual game, strategically merge balls to achieve the highest score. Challenge friends on the leaderboard and immerse yourself in an entertaining gaming experience that combines fun and strategy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626960/header.jpg?t=1768484486"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626960/header.jpg?t=1768484486",
+    "coop": false
   },
   {
     "appId": 2807180,
@@ -72760,8 +72719,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Consumist Journey is a surreal exploration game where you play as a strange character on a quest to explore the capitalist and consumerist paradigms of modern society. Navigate through bizarre and nonsensical environments, solve puzzles, and interact with eccentric characters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627770/header.jpg?t=1744029460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627770/header.jpg?t=1744029460",
+    "coop": false
   },
   {
     "appId": 2839050,
@@ -72913,8 +72872,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version. Build a bond with your horse and gain its trust. Develop yours and the horse’s skills. Discover the surrounding open world. Complete tasks and take part in competitions. Rebuild a run-down stud farm!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626970/header.jpg?t=1743592292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626970/header.jpg?t=1743592292",
+    "coop": false
   },
   {
     "appId": 2823140,
@@ -75766,8 +75725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a very sad bunny. You cannot stop crying. You might have to drink something gross. You are Tulip. Wander through a storybook countryside, gather ingredients for a strange brew, and get to know your adorable animal neighbors in an odd quest to alleviate your incurable sadness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627550/header.jpg?t=1706721001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627550/header.jpg?t=1706721001",
+    "coop": false
   },
   {
     "appId": 2777410,
@@ -78655,8 +78614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Work with a friend to feed the hungry customers at your bistro, but be mindful of keeping them happy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2629050/header.jpg?t=1716647130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2629050/header.jpg?t=1716647130",
+    "coop": true
   },
   {
     "appId": 2551200,
@@ -80104,8 +80063,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Surf the wind as a Bunny and race against three other Bunnies to collect checkpoint balls. The game features a robust racing AI that is very challenging to beat. You’ll have to learn quickly if you want to beat the Impossible Bunny Challenge!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628960/header.jpg?t=1698827918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628960/header.jpg?t=1698827918",
+    "coop": false
   },
   {
     "appId": 2620330,
@@ -80203,8 +80162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A fantasy turn-based RPG, Made with RPG Maker MV. It utilizes a side view battle system, contains scenes that may be frightening and scenes of anguish. Sorrows End is a heart-wrenching tale of loss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628370/header.jpg?t=1698757719"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2628370/header.jpg?t=1698757719",
+    "coop": false
   },
   {
     "appId": 2627030,
@@ -80212,8 +80171,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Build relationship with the characters. Your choices might earn you favor from one character, but disdain from another. Use items to solve problems. Confront various endings. Choose one person and face the end with them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627030/header.jpg?t=1792060099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627030/header.jpg?t=1792060099",
+    "coop": false
   },
   {
     "appId": 2517000,
@@ -112202,15 +112161,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113840/031189d7b1d56ddb6361ede34ce7c9bb72543146/header.jpg?t=1790758750"
   },
   {
-    "appId": 3519160,
-    "name": "FATAL FURY: City of the Wolves - Demo Version -",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "This is the demo version of FATAL FURY: City of the Wolves.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519160/113fea1568fb882eebf319f0bd80eddec8ab8f2e/header.jpg?t=1790751598"
-  },
-  {
     "appId": 5317340,
     "name": "Anxiety Ball Demo",
     "kind": "demo",
@@ -134869,6 +134819,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An experimental VR base building game. Craft, gather &amp; manage resources, build your base and buy more islands to exploit and expand!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407150/37403f980a68338454cf03cdfb17233749abf048/header.jpg?t=1781535968",
+    "coop": false
+  },
+  {
+    "appId": 1949700,
+    "name": "Monsters In The Shadows",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Low-poly horror fps survival shooter game. Kill monsters hidden within the walls of an abandoned city.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949700/header.jpg?t=1704597361",
+    "coop": false
+  },
+  {
+    "appId": 1919500,
+    "name": "Pickle Clicker",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Click pickle, get pickle, spend pickle, get more pickle, and most importantly... Protect pickle from sneaky Poglins!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1919500/header.jpg?t=1758495891",
+    "coop": false
+  },
+  {
+    "appId": 1895920,
+    "name": "白晓",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A visual novel about friendship and promise. A high school girl encounters a mysterious white-haired girl, and the story begins...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895920/header.jpg?t=1651543210",
+    "coop": false
+  },
+  {
+    "appId": 1704550,
+    "name": "TEST RE",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A short 5 minute horror game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1704550/b72cca8c483c970424a4b0fa2ea094e13525d92c/header.jpg?t=1762633463",
+    "coop": false
+  },
+  {
+    "appId": 1559930,
+    "name": "Dialogue Box: The Road Less Traveled",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A rage-inducing skill based game with a dynamic story that unfolds following the player choices",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1559930/header.jpg?t=1651176718",
+    "coop": false
+  },
+  {
+    "appId": 1925500,
+    "name": "Desaturation Point",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A Strategic Squad-Based Horror Game in which players navigate across arctic labyrinths overrun by freakishly colorful monstrosities in this 'Lovecraft-on-LSD' experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925500/header.jpg?t=1651160083",
     "coop": false
   }
 ];
