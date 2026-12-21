@@ -6461,15 +6461,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274690/11ddf54e05a255c4335034b1784257060766df31/header.jpg?t=1797210182"
   },
   {
-    "appId": 5665440,
-    "name": "ASCENT: MASKLINGS Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665440/d2973c7f339b4b1fa09fb51cfe8741a361029fd3/header.jpg?t=1795486640"
-  },
-  {
     "appId": 5444450,
     "name": "Everybody MAHJONG! Demo",
     "kind": "demo",
@@ -8294,15 +8285,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512180/f61200ffb21378ba1feb10e9d7f4084faa79f012/header.jpg?t=1796675611",
-    "coop": true
-  },
-  {
-    "appId": 5665990,
-    "name": "Boing Fight Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665990/cd1500b54830fec45f76a1f343d7ad9dc912ee86/header.jpg?t=1795501051",
     "coop": true
   },
   {
@@ -16359,24 +16341,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670040/08d249a6afda48113e61bb4d4aa138e42fc8b19c/header.jpg?t=1797122488"
-  },
-  {
-    "appId": 5664880,
-    "name": "Peggy Catch! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664880/5ff484fbfe82032451123907593fed8aa96e0ea4/header.jpg?t=1797404119"
-  },
-  {
-    "appId": 5669310,
-    "name": "PURLOIN Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try PURLOIN for free: sneak onto a monster-guarded dark island, stack everything you can carry on your head and wobble home to build your island in the sky. Join a friend who owns the game to play together, and keep your island when you get the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669310/98079528b420378362cd757c57cc5a1cc4da27bd/header.jpg?t=1796858809"
   },
   {
     "appId": 5526910,
@@ -64949,7 +64913,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Take control of a capable combat frigate with your friends in Contingency Plan, a VR multiplayer co-op sci-fi spaceflight game about taking contracts and making money.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978510/header.jpg?t=1741117629"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978510/header.jpg?t=1797661546"
   },
   {
     "appId": 2699250,
@@ -65110,7 +65074,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Recruit heroes, build your team, and face waves of monsters in the Alice: Defense demo. Try a portion of the full game's battles and experiment with your team composition. We're working hard to make the game more fun.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1797354260",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454470/855b455798568df454a54a8cf44bf2465dbfde34/header.jpg?t=1797520249",
     "coop": false
   },
   {
@@ -65119,7 +65083,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Survive 10 minutes against rogue AI, build your loadout, choose one weapon transfiguration and take down the Tensor Core Sentinel. Then keep the run going in Endless mode. A complete, replayable slice of Kill the AI. Wishlist Kill the AI to support the full game, Thanks!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555000/db09961d355fcf8f55c298c64e072eec33357d86/header.jpg?t=1796064628",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555000/db09961d355fcf8f55c298c64e072eec33357d86/header.jpg?t=1797494506",
     "coop": false
   },
   {
@@ -65318,7 +65282,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choose your cards, build your run, and let the battle play itself in this dark gothic auto-battle roguelite. Across the table sits Faro, a skeleton croupier who offers advice, twists the rules, and sometimes sets the trap himself.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170100/3447e929ea8f1461b2e40d2f3097de5588a5a65b/header.jpg?t=1788982684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170100/a216202275da7c324a889f03f30244a5cf096631/header.jpg?t=1797785398"
   },
   {
     "appId": 5182670,
@@ -65543,7 +65507,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A Napoleonic RTS with card-based army building and direct commander combat on horseback to support your troops. Open packs, equip your regiments, and command combined arms of infantry, cavalry, and artillery in real-time battles. Keep your veteran guard alive and bring them into the next battle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156670/255700004d87a803da0a8059151341482b3790a1/header.jpg?t=1797369704"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156670/255700004d87a803da0a8059151341482b3790a1/header.jpg?t=1797760039"
   },
   {
     "appId": 5189220,
@@ -75361,8 +75325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A handpainted cozy hidden object adventure. Explore a surreal world. Collect items for its quirky inhabitants. Fix damaged paintings and solve casual puzzles. Help a lost skeleton painter find his way home. This game is short but 100% FREE (no ads, no IAP).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2600140/header.jpg?t=1739830751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2600140/header.jpg?t=1797563987",
+    "coop": false
   },
   {
     "appId": 2675850,
@@ -79888,8 +79852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on an exciting journey to explore distant star systems and witness the fascinating process of planet formation. In this immersive video game, you'll have the chance to learn about real protoplanetary systems based on simulations crafted by professional astronomers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601120/header.jpg?t=1744989659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601120/header.jpg?t=1744989659",
+    "coop": false
   },
   {
     "appId": 2564660,
@@ -81112,8 +81076,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "3D Google Earth Driving Simulator",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599450/header.jpg?t=1780773457"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599450/header.jpg?t=1780773457",
+    "coop": true
   },
   {
     "appId": 2489880,
@@ -134860,6 +134824,42 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Invoke the Gods as you navigate an Ancient Temple in this thrilling First Person Puzzle Platformer",
+    "coop": false
+  },
+  {
+    "appId": 4835580,
+    "name": "Find Cats 7 Art & Alchemy Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835580/4c6ead37246997b3dbc880818a49b8ec00f9e65f/header.jpg?t=1781597467",
+    "coop": false
+  },
+  {
+    "appId": 4777050,
+    "name": "Cataclysm EscapeDemo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Scavenge for resources in a collapsing post-apocalyptic world, evade monsters, and successfully extract before the darkness consumes everything. Death means losing all the items you carried out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777050/b54609963379a4e7246a3b0d4433c113580e2e14/header.jpg?t=1797280987",
+    "coop": false
+  },
+  {
+    "appId": 4727120,
+    "name": "Negation Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Winnia is the only child in the sanatorium, spending her days lost in adventurous fantasies. Dr. Kai is a cold, meticulous physician who treats patients and diagnoses difficult cases. Innocent imagination and clinical rationality travel different tracks, yet quietly shape each other.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727120/4d2e2fb38ff85da808d1ad596a7c5a3072c5b003/header.jpg?t=1792620718",
+    "coop": false
+  },
+  {
+    "appId": 4845760,
+    "name": "Hey Tom! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Stranded on an abandoned island hunted by the terrifying creature Tom, you must fight, scavenge, and manipulate your environment to survive",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845760/e9e01a200930c241b26458fed13ebb345bebb49d/header.jpg?t=1785923777",
     "coop": false
   }
 ];
