@@ -6290,15 +6290,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5622100,
-    "name": "Mortis Survivors: Blood Arena Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622100/f414f2f9e49f4e9558a109e8ba0e44ec5aaa403f/header.jpg?t=1795543113"
-  },
-  {
     "appId": 5407980,
     "name": "We Will Die For You Demo",
     "kind": "demo",
@@ -6630,15 +6621,6 @@ export const verifiedGames: Game[] = [
     "description": "Become the healer of a chaotic goblin crew in this single-player VR fantasy adventure. Heal, support and command your unruly team as you venture through deadly dungeons to find your way home.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551440/e1cb0ccf6e6022fe8be2c21947383c6dd137408b/header.jpg?t=1797532686",
     "coop": false
-  },
-  {
-    "appId": 5621940,
-    "name": "Havocado Friend Pass Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621940/2f9a2ff23b96b3cf482a6853e001a34ef13959c7/header.jpg?t=1795708310",
-    "coop": true
   },
   {
     "appId": 5488400,
@@ -7278,24 +7260,6 @@ export const verifiedGames: Game[] = [
     "description": "Turn empty rooms into homes worth coming back to. Decorate, photograph and auction your designs, then watch residents settle in. This free demo includes the first two stars in a quiet neighborhood, a bakery venue and two tidying challenges. Progress carries into the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581680/d9edc2737f26a261e18e95ffe25cecb7c27d9ffb/header.jpg?t=1795201691"
-  },
-  {
-    "appId": 5622830,
-    "name": "MelDEV Power Boat Racing Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Try Power Boat Racing for free: race the Open Water Classic in the 38 ft Deep-V against up to 9 opponents, in any sea from calm to storm, and see the frame rate your PC or Mac gives. Real water physics, VR, wheels, online races. The full game adds 11 boats, 7 courses, free roam and the boat builder.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622830/6d76575db3959aa0e4505eb7c3c14f7e837c5c16/header.jpg?t=1795201494"
-  },
-  {
-    "appId": 5625400,
-    "name": "Accordspire Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625400/bc675c7c335704c27b6a8f498bb765019a5a669d/header.jpg?t=1795200077"
   },
   {
     "appId": 5635980,
@@ -8133,15 +8097,6 @@ export const verifiedGames: Game[] = [
     "description": "Play the first three battles of the Chu–Han War, three tournament rounds, four lessons and 20 stratagems free, with Sun Tzu as your teacher. Your progress carries over to the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1797353251",
     "coop": true
-  },
-  {
-    "appId": 5625220,
-    "name": "Firewall Breaker Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Firewall Breaker settles into the corner of your screen and gets to work. While you're in a meeting, watching a video or on another tab, it hacks, attacks and grows stronger. You just check the results.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625220/4fe9d9f3cf648138f7ca14af0fcccc1802bcd654/header.jpg?t=1794995760"
   },
   {
     "appId": 5592390,
@@ -9998,15 +9953,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5622150,
-    "name": "Elf Raid! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622150/60ab221585179658528d1848562767c010f3e4ba/header.jpg?t=1795213281",
-    "coop": true
-  },
-  {
     "appId": 5531920,
     "name": "Hell n' Slash Demo",
     "kind": "demo",
@@ -10680,15 +10626,6 @@ export const verifiedGames: Game[] = [
     "description": "What am I? Where am I? Who am I? Spacebolt is a narrative-driven puzzle adventure game where you control a spark of electricity. Traverse walls and ceilings, travel through circuits, and awaken dormant machines as each discovery brings you closer to the truth.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560710/0361d271746ba489be5e209e9a9d135f67bbfd56/header.jpg?t=1788994083"
-  },
-  {
-    "appId": 5625280,
-    "name": "Animal Zone Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Is a fast and furious one-shot one-kill 2D shooter game. Make headshots, tear your opponents to pieces, and stay alive to take your place in the food chain! Face off against your friends in this brutal animal world.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625280/9a9ea09da487bfe4eb3ca326a5aab0124d024abf/header.jpg?t=1796161275",
-    "coop": true
   },
   {
     "appId": 5592770,
@@ -60700,8 +60637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 40-player survival action race. Stomp rivals, boost speed, chain attacks, and take shortcuts! Master the courses and make split-second decisions to win. The more you play, the deeper the gameplay becomes. It's free to play and cross-platform compatible! Dive in now with players worldwide!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590150/231cb2c04d7e96ec90e920a5cee65b7bb08637d4/header.jpg?t=1797494797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590150/231cb2c04d7e96ec90e920a5cee65b7bb08637d4/header.jpg?t=1797494797",
+    "coop": true
   },
   {
     "appId": 2825030,
@@ -62285,7 +62222,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build delicious factories for a cat café full of opinionated guests. Plan at your own pace, keep plates fresh through the rush and chase a perfect three-star day. Try four kitchens in this free Global Plates demo, fully localized in 10 languages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036610/927ef781eada5c7bed7eeff44fb3ed1575e7d921/header.jpg?t=1797366226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036610/927ef781eada5c7bed7eeff44fb3ed1575e7d921/header.jpg?t=1797759779"
   },
   {
     "appId": 5225350,
@@ -62447,7 +62384,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221030/aadb4b5e3b64477655471192e3e1fdb8c9d7c166/header.jpg?t=1790535162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221030/aadb4b5e3b64477655471192e3e1fdb8c9d7c166/header.jpg?t=1797620057"
   },
   {
     "appId": 5209860,
@@ -62591,7 +62528,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Pathos is a turn-based fantasy adventure inspired by retro dungeon crawlers. Experience deep, emergent gameplay with modern graphics, sound and a touch-first interface. Extensively customise your character and embark on epic procedurally generated campaigns.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136900/86b9357732079a359c6ed7c36e6d03a7224dc638/header.jpg?t=1794791226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136900/86b9357732079a359c6ed7c36e6d03a7224dc638/header.jpg?t=1797468492"
   },
   {
     "appId": 5145030,
@@ -67720,8 +67657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A huge open-world old-school 2D top-down MMORPG packed with monsters, quests, puzzles, and challenging bosses. Explore vast lands, train skills, level up, team up with other players, collect rare gear, and climb leaderboards. Now in Beta Phase 1.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2591250/f9b1ede12c24a25b7be7b73d2c412f4de44adcd7/header.jpg?t=1793807769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2591250/f9b1ede12c24a25b7be7b73d2c412f4de44adcd7/header.jpg?t=1793807769",
+    "coop": true
   },
   {
     "appId": 2852620,
@@ -79510,8 +79447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;D.V. Ex Agent&quot; is a narrative game with elements of horror, telling the dramatic story of the main character. You will have to come face to face with skeletons in the closet along with him. The events unfold in the post-Soviet era.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589510/header.jpg?t=1722512805"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589510/header.jpg?t=1722512805",
+    "coop": false
   },
   {
     "appId": 2467410,
@@ -80896,8 +80833,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "No online, no services, no DLCs, no open-world, no rogulike, no roguelite, no metroidvania, no backtracking. Can't say &quot;no god&quot; cause god participate in one of boss fights. Not on your side. It's just straight line from start to finish. And skill required to get through it. Party like 1989.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590600/header.jpg?t=1698086975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590600/header.jpg?t=1698086975",
+    "coop": false
   },
   {
     "appId": 2607920,
@@ -80950,8 +80887,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A game that combines the fun of custom spellcrafting with the monotony of a tower defense! Protect your hut with a vast arsenal of spells that you put into varyingly effective combinations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589540/header.jpg?t=1783625862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589540/header.jpg?t=1783625862",
+    "coop": false
   },
   {
     "appId": 2555580,
@@ -83146,8 +83083,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "As a manager of an hospital near bankrupt, you find that a brick on the head will give you patients. Also play on Hospital Mode where you can build your own hospital, take care of patients, protect him with security guards...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592000/header.jpg?t=1704651449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592000/header.jpg?t=1704651449",
+    "coop": false
   },
   {
     "appId": 2568870,
@@ -134861,6 +134798,69 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Fadry is a slow burn, story-focused game which explores a dark fantasy world through the eyes of several different characters.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848840/header.jpg?t=1785023782",
+    "coop": false
+  },
+  {
+    "appId": 4586660,
+    "name": "Howl Of Heavens Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Game demo for demonstrating mechanics and gameplay.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4586660/37faa28d123fe7aaba36cded54d36aef1a5bc5d2/header.jpg?t=1781891471",
+    "coop": false
+  },
+  {
+    "appId": 4862870,
+    "name": "SYSCALL: RING ZERO Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4862870/63396cba2ef5a6d0570c218ab9da40d56e8f9f14/header.jpg?t=1787732101",
+    "coop": false
+  },
+  {
+    "appId": 4692710,
+    "name": "Monologin Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Leo’s twenty-three, working the till and trying to sneak in a little EdenVale... please let whoever just rang the bell be someone who doesn’t know him. This is the free demo of Monologin, the 11th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692710/61419d48a007386f8df015225af336178319fda3/header.jpg?t=1796712423",
+    "coop": false
+  },
+  {
+    "appId": 4860210,
+    "name": "Tales of the Trade Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run your own medieval shop in a fantasy world. Manage your stock, deal with strange customers and magical items. And try to pay off a debt of 99,999,999,980 gold left by your grandfather. One deal at a time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860210/1fed3adb1010314e4b783b79a6d14d04e1d1ad6e/header.jpg?t=1796675083",
+    "coop": true
+  },
+  {
+    "appId": 4839000,
+    "name": "外婆的手账本 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839000/838dd8bcbfa10bff21e9c6718288792649aa5910/header.jpg?t=1782788919",
+    "coop": false
+  },
+  {
+    "appId": 4596760,
+    "name": "Empire Water Works Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4596760/d3dd943d7d7c538c6acf6aa27716b2d1e11a84e5/header.jpg?t=1781869219",
+    "coop": false
+  },
+  {
+    "appId": 4725580,
+    "name": "Forbidden Love Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Love for forbidden dreams, Forbidden Love is a visual novel about the love between a teacher and a student, in pursuit of a forbidden dream.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725580/7890e9c474236537849d0f858a43f0d8c2a9dd94/header.jpg?t=1792587572",
     "coop": false
   }
 ];
