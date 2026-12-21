@@ -6335,15 +6335,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635380/5a65cca7e489bc0380b8a136127f6214bd1b5298/header.jpg?t=1796758950"
   },
   {
-    "appId": 5615020,
-    "name": "Startelf - Der Fußballmanager Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Player's Eleven - Football Manager is a football management game in which you take over clubs with very different identities – from world club to talent factory to traditional club. It's up to you to write the next chapter of their story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615020/eec2a5a46fb96e7028804cc3f6d88639ed05d863/header.jpg?t=1795538803"
-  },
-  {
     "appId": 5356580,
     "name": "Circulopolis: The Commissioner of Transition",
     "kind": "free",
@@ -7332,15 +7323,6 @@ export const verifiedGames: Game[] = [
     "description": "It's 199X. Lose the suit, put on a hoodie, and become the name on the box. Craft games feature by feature, squash bugs, push your engine and haggle with publishers in this cozy 16-bit game dev sim, a neon-soaked love letter to the cartridge era.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344080/0d925ee6705f59e6f2b050ad104768dcdbe4bd79/header.jpg?t=1795290083"
-  },
-  {
-    "appId": 5613620,
-    "name": "Blood Rails Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The world ended. The tracks didn't. The demo brings all of Chapter I: the first 50 kilometers, solo or with up to five players. Armor the train piece by piece, loot dead villages, put up with David complaining about the boiler and try to make it to Post 50.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613620/b12cb294e83019ee8d69f41e972a4cca0598ca14/header.jpg?t=1795360317"
   },
   {
     "appId": 5380340,
@@ -11625,15 +11607,6 @@ export const verifiedGames: Game[] = [
     "description": "A Metroidvania built around discovery and curiosity. Play as Bolt, a cat exploring a floating whale-city where you might melt walls with soap, become a rat to talk to enemies, or even hack the rules of the world. Explore, experiment, and uncover Whalington’s secrets. Curiosity doesn’t kill the cat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869690/8ba1eb9ee1b5c7c3e1f128b6ac04b8c161d0dd11/header.jpg?t=1796694457"
-  },
-  {
-    "appId": 5618480,
-    "name": "Baked Blocks Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "《Baked Blocks》 is a single-player grid-based puzzle game with an animal cookie theme. It features 210 puzzles across seven chapters, 30 of which have two or three different ways to solve them, allowing you to create different finished photos from the same box of cookies.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618480/437368dce4a7da4599555040fbc49699b5cad779/header.jpg?t=1795749696",
-    "coop": false
   },
   {
     "appId": 5560450,
@@ -22018,8 +21991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Build bases, manage resources, scout, strategize, tech-up, produce and control hordes of arena-bots. Neon, Marble, and Rust are the 3 factions, each has a unique economy and roster. Play online or choose from a variety of single-player modes. Classic-style RTS before a stadium crowd.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587360/ca70aed8522d99de5981bc77d8f341d1d33b3fdb/header.jpg?t=1775238435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587360/ca70aed8522d99de5981bc77d8f341d1d33b3fdb/header.jpg?t=1775238435",
+    "coop": true
   },
   {
     "appId": 2330930,
@@ -55304,15 +55277,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286080/header.jpg?t=1734081121"
   },
   {
-    "appId": 2585860,
-    "name": "Ruins To Fortress",
-    "kind": "free",
-    "genre": "Action",
-    "description": "Land on a post-apocalyptic island. Gather, craft and grow a shack into a fortress, hold it against players and bots that raid like you, and take on the bunker bosses. Perfect for co-op weekends with friends - or play solo, PvE, PvP or Deathmatch.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1797764622"
-  },
-  {
     "appId": 3301040,
     "name": "FANTATALE",
     "kind": "free",
@@ -56569,8 +56533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "GroOove is a fun asyncronous music game, where two players help eachother to get out of a haunted mansion with the power of music !When you die the roles are reversed. Try to adventure through all the levels until the epic final BOSS fight !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587340/header.jpg?t=1731668683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587340/header.jpg?t=1731668683",
+    "coop": true
   },
   {
     "appId": 3219220,
@@ -59656,8 +59620,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "BARA Labs is a short collection of experimental prototype games made by our team. We will decide whether or not to make a full-length game out of the shorts based on how the prototypes are received by the players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587400/header.jpg?t=1732970641"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587400/header.jpg?t=1732970641",
+    "coop": false
   },
   {
     "appId": 3210900,
@@ -61277,7 +61241,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to NOBK Overlay, the ultimate fruit-clicking adventure! Your task is simple: click on delicious, vibrant fruits to generate even more fruits. The more you click, the more your orchard grows, and the juicier your rewards become!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172790/header.jpg?t=1725417126"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172790/c23417ec1d9b81002c0dfca2d86ae97fd6bc3c24/header.jpg?t=1797568947"
   },
   {
     "appId": 3103930,
@@ -61871,7 +61835,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "This game follows Asuka, a young girl forced to survive in a forest while being hunted by her clan’s rival tribe. As she grows stronger, she gradually loses her humanity. Gather basic materials to craft items, weapons, and food, explore optional areas, and level up with every battle you win.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226930/820d37fca76a31be21120edaa0302cbd4f3591d8/header.jpg?t=1790111933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226930/820d37fca76a31be21120edaa0302cbd4f3591d8/header.jpg?t=1797729732"
   },
   {
     "appId": 5205260,
@@ -72310,8 +72274,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A team based PVP game where groups of up to 8 players must work together to operate a tank!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587450/f6d3f02fab634002ec08f4e52fa6745d937fe9ab/header.jpg?t=1782745189"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587450/f6d3f02fab634002ec08f4e52fa6745d937fe9ab/header.jpg?t=1782745189",
+    "coop": true
   },
   {
     "appId": 2158270,
@@ -79825,8 +79789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash your inner exterminator in Bug Bash! Wield a virtual flipflop to squash bugs, protect your food, and navigate the challenge of sparing birds and bees in this thrilling, interactive game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2586680/header.jpg?t=1762433260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2586680/header.jpg?t=1762433260",
+    "coop": false
   },
   {
     "appId": 2658260,
@@ -80770,8 +80734,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starheim is a free to play spaceship piloting MMO set in a universe based on Norse mythology. Materials collected by destroying AI ships, other players, and mining asteroids can be used to upgrade your ship, with dozens of models to choose from on your journey from a small fighter to a dreadnought.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589060/header.jpg?t=1698687687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589060/header.jpg?t=1698687687",
+    "coop": false
   },
   {
     "appId": 2426840,
@@ -82984,8 +82948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience the powerful VR short film, Mindfield, delving deep into the world of PTSD. Immerse yourself in this thought-provoking journey and witness the invisible scars of war in a whole new way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587250/header.jpg?t=1696096445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2587250/header.jpg?t=1696096445",
+    "coop": false
   },
   {
     "appId": 2534300,
@@ -134861,6 +134825,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "A visual novel about an environmental disaster. Coordinate volunteers, make difficult decisions, and try to survive as you try to save a coastal town dying from an oil spill.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720420/4511604dd536a825e1d76d1a429b691c3c7d49ab/header.jpg?t=1783327990",
+    "coop": false
+  },
+  {
+    "appId": 1929630,
+    "name": "Eragon's Tale",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Brave through the darkness in his dreams. Or die trying.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929630/8bbd37d31042c83b7efa4f573a72e2fd3d1f3ec7/header.jpg?t=1797198274",
+    "coop": false
+  },
+  {
+    "appId": 2014390,
+    "name": "防疫英雄",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "这是一款休闲益智类游戏。根据经典的PVZ类游戏的核心玩法的基础上，创新题材，创新无尽模式。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2014390/header.jpg?t=1655948259",
+    "coop": false
+  },
+  {
+    "appId": 1891440,
+    "name": "No other cure",
+    "kind": "free",
+    "genre": "Action",
+    "description": "在这里，每一个角色，都为了自己的目的，做着不同的事，您能分辨出，言语背后的真相吗？ （本游戏有关于男性同性恋的描写，请注意！）",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1891440/header.jpg?t=1655950088",
+    "coop": false
+  },
+  {
+    "appId": 1848840,
+    "name": "Fadry",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Fadry is a slow burn, story-focused game which explores a dark fantasy world through the eyes of several different characters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848840/header.jpg?t=1785023782",
     "coop": false
   }
 ];
