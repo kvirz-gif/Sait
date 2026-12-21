@@ -4895,15 +4895,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357280/9c34f6bb3e2bce4777b5fc714c49ae612147a5ab/header.jpg?t=1796025618"
   },
   {
-    "appId": 5651740,
-    "name": "Mind My Mines Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651740/942daec4063a5ab7624ebb5cdbe150f439cf1d8d/header.jpg?t=1796097032"
-  },
-  {
     "appId": 5520640,
     "name": "The Welcome Inn Demo",
     "kind": "demo",
@@ -5028,15 +5019,6 @@ export const verifiedGames: Game[] = [
     "description": "A delightful action adventure set in a mysterious another world! Defeat enemies in satisfying hack-and-slash combat, and explore dungeons filled with puzzles. Combine unique skills and gear to raise the ultimate adventurer and save the continent!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386280/19c38e391bd3190d82911918e34e2c78b99cad05/header.jpg?t=1796650949"
-  },
-  {
-    "appId": 5650780,
-    "name": "Frontier Command Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Frontier Command free. Lead the Frontline army — all 20 units, from pistol soldiers to war mechs — against the scrap-built Wasteland Clans or the endless Swarm in fast five-lane pixel battles. Four difficulties, zero mercy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650780/a7d62466b17442dead7ca72c133729cd9a2fdf2b/header.jpg?t=1796183905"
   },
   {
     "appId": 5642290,
@@ -6171,15 +6153,6 @@ export const verifiedGames: Game[] = [
     "description": "Try the first three islands of Saltwind for free: build a cozy hex-grid trade empire, link production chains, fill contracts and set sail on your first voyage. Your demo progress carries over to the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573380/e0c6fbf8f8b10c74ad86e6f0b805816c65aca26b/header.jpg?t=1795578992"
-  },
-  {
-    "appId": 5651210,
-    "name": "ヨミチョイス Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651210/2c592a487cfbbfbc0a325f5412be160b3ce28931/header.jpg?t=1795575389"
   },
   {
     "appId": 5547600,
@@ -7602,15 +7575,6 @@ export const verifiedGames: Game[] = [
     "description": "France, 1940. Follow a Polish-Jewish family as the Nazi occupation transforms their lives. Experience their story through the choices, struggles, and everyday moments that reveal the human cost of the Holocaust. A free narrative game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312680/64b1e9801362ae83fbdb4c783d9a9347e63ad1bf/header.jpg?t=1794274669",
     "coop": false
-  },
-  {
-    "appId": 5646950,
-    "name": "Duck Your Friends Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DEMO of Duck Your Friends, an online party shooter for 2 to 8 friends. Shooters try to snipe the Duckers while they try to reach the safe haven at the end. Revenge is guaranteed as roles rotate every round!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646950/fd3b74dc59a5647c0e9f967b13f77aca60eb0af0/header.jpg?t=1795127127"
   },
   {
     "appId": 5582520,
@@ -15223,8 +15187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fly to the center of the planet to destroy its heart core! A simple yet challenging 2D Precision Platformer Indie game about flying a rocketship through various terrains, progressively getting harder and harder.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599230/18612ca1a9f7415448c6db4081620b6480c50930/header.jpg?t=1784473944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599230/18612ca1a9f7415448c6db4081620b6480c50930/header.jpg?t=1784473944",
+    "coop": false
   },
   {
     "appId": 4575270,
@@ -16415,15 +16379,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669310/98079528b420378362cd757c57cc5a1cc4da27bd/header.jpg?t=1796858809"
   },
   {
-    "appId": 5650000,
-    "name": "RunGun Riot Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try RunGun Riot free. Fight through the web-choked Cinderweaver Hunt as a lone fighter, free a captured ally and take on the spider boss Skitterbritches, or bring friends into Riot Arena for 2 to 6 player online brawls with two lives each.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650000/0a3e029e2bd25691a7c2b8f9ca4991d0a72cc4fe/header.jpg?t=1796315008"
-  },
-  {
     "appId": 5526910,
     "name": "Doodle Wars: Ink and Paper Demo",
     "kind": "demo",
@@ -17369,15 +17324,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661930/6b55d221cff426a4758402e7e11768e50a08ae26/header.jpg?t=1795457540"
   },
   {
-    "appId": 5650330,
-    "name": "Hold The Levee Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650330/0908b99665cce76a6340b0b8ce6c777bd4cab9dd/header.jpg?t=1795350595"
-  },
-  {
     "appId": 5043620,
     "name": "Simple Wars",
     "kind": "free",
@@ -17430,15 +17376,6 @@ export const verifiedGames: Game[] = [
     "description": "UniversiaTCG is a strategy game, based around a digital trading card game with solo campaigns, and casual or ranked 1v1, 2v2, and 4 player free-for-all game modes.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043790/8c01e427a60eb7f78bf8a68eed79aa1aa8140f31/header.jpg?t=1797439979"
-  },
-  {
-    "appId": 5646860,
-    "name": "Kva Krj Farm Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646860/06f90a6540b43fc798a64214009841a7566df566/header.jpg?t=1795293685"
   },
   {
     "appId": 5464610,
@@ -59656,8 +59593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race the world in Race Royale, run the Gauntlet for roguelike cards and a rival, build your own tracks and share them on the Workshop, and let your Twitch chat blackout your screen and bomb on your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598980/c473e8c06435f380c1ebec9865461b2f06e47c85/header.jpg?t=1793255122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598980/c473e8c06435f380c1ebec9865461b2f06e47c85/header.jpg?t=1793255122",
+    "coop": true
   },
   {
     "appId": 2196640,
@@ -62887,8 +62824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "ColorCoordination is a puzzle game where you match colored blocks and spaces by moving them in unison. Explore deep, philosophical topics with your AI Assistant &quot;CoCo&quot; and discover more about its purpose - all while solving a myriad of colorful brainteasers!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598490/header.jpg?t=1736176918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598490/header.jpg?t=1736176918",
+    "coop": false
   },
   {
     "appId": 3130730,
@@ -75127,8 +75064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The job I barely managed to get is in a dungeon filled with vampires? What would you do, if you had to work together with dangerous and mysterious vampires who hate humans? Experience the secret romance in interactive otome game with these ikemen vampires, in Blood Kiss!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597450/header.jpg?t=1709168105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597450/header.jpg?t=1709168105",
+    "coop": false
   },
   {
     "appId": 2803000,
@@ -75946,8 +75883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dynasty is a singleplayer social deduction roguelike in which you must rule your kingdom through your untrustworthy advisors. Earn your advisors loyalty and grant them the power to administrate, but beware: the more power you grant them, the more they may use that power against you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599420/header.jpg?t=1729104211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2599420/header.jpg?t=1729104211",
+    "coop": false
   },
   {
     "appId": 2464980,
@@ -79429,8 +79366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SpaceDRG is a high-octane, motion sickness inducing action game featuring cute pixel art graphics. Fight against the letters D, R &amp; G in a space themed 1980s retro arcade environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597560/header.jpg?t=1734436417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597560/header.jpg?t=1734436417",
+    "coop": false
   },
   {
     "appId": 2660840,
@@ -79807,8 +79744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Quiz Game Night is a multiplayer trivia game for up to 10 players. Grab your friends, get any player-created pack from workshop and have a great game night!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597330/header.jpg?t=1726589140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597330/header.jpg?t=1726589140",
+    "coop": true
   },
   {
     "appId": 2327260,
@@ -80392,8 +80329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Introducing Ultimus: A Vision of First-Person Shooters, circa 1965.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598070/header.jpg?t=1723640748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2598070/header.jpg?t=1723640748",
+    "coop": true
   },
   {
     "appId": 1291660,
@@ -82840,8 +82777,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take the wheel as a gritty veteran in a jetpack-equipped car with a tank cannon. Traverse dynamic, procedurally generated landscapes, obliterate obstacles, and unlock explosive upgrades. A thrilling, action-packed adventure awaits!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597710/header.jpg?t=1695899401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597710/header.jpg?t=1695899401",
+    "coop": false
   },
   {
     "appId": 2520870,
@@ -134861,6 +134798,68 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839270/464cdbc62dc20b3c0cd72816c48eb0db51acb258/header.jpg?t=1781745880",
+    "coop": false
+  },
+  {
+    "appId": 1913550,
+    "name": "Aces Under the Moonlight™",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Action Sports is about to get a shot of pure fire. Run, jump, and Airdash your way to victory in this hand animated, high speed, punk-inspired ball game set against backgrounds of urban decay. Get ready for an absolutely electric experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913550/5befe9eecaf39230a239bd098efeeb90b6b8ef6a/header.jpg?t=1768312650",
+    "coop": true
+  },
+  {
+    "appId": 1985250,
+    "name": "Memoir",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A short memoir of first love.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1985250/header.jpg?t=1691167525",
+    "coop": false
+  },
+  {
+    "appId": 1984590,
+    "name": "The Tyrning Combat Challenge",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The player, Tal, has been issued a combat challenge. Participate in a one-on-one duel to the death in order to secure your team’s position in the Tyrning. Using artifacts secured during previous hunts, engage in melee combat with the opposing team’s champion. Made by four Drury University students.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984590/header.jpg?t=1654266310",
+    "coop": false
+  },
+  {
+    "appId": 1988890,
+    "name": "Little Rhapsody of Game",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In a mysterious map, engage in a hardcore and passionate battle carnival with several friend players, master excellent combat experience, and defeat opponents with sufficient reactions and skills to become the king of this world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1988890/header.jpg?t=1685596388",
+    "coop": true
+  },
+  {
+    "appId": 1779530,
+    "name": "Bass Monkey",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Bass Monkey is a free Hack and Slash arcade game. Up to 4 friends can compete (or co-operate!) in this short, low-stress, musical platformer. Collect bananas, smack away hamsters, and try to get on the high score leaderboards as you battle through a 5 song EP.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779530/header.jpg?t=1727850212",
+    "coop": true
+  },
+  {
+    "appId": 1979210,
+    "name": "Dissent",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A visual novel with mild choice-based progression. In this prologue story, follow an inquisitve college student into the depths of deceptive corporate lab: Moniker Innovation. Begin to unravel a mystery larger than the young journalist looking for answers and even this game itself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979210/header.jpg?t=1699288303",
+    "coop": false
+  },
+  {
+    "appId": 1962980,
+    "name": "Aierlon",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Invoke the Gods as you navigate an Ancient Temple in this thrilling First Person Puzzle Platformer",
     "coop": false
   }
 ];
