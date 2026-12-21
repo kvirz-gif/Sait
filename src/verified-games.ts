@@ -3845,8 +3845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore Life Makeover: Unleash your style, dye outfits, and design freely. Dive into unlimited dress-up, build your dream home - all for free.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626940/header.jpg?t=1763713836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626940/header.jpg?t=1763713836",
+    "coop": true
   },
   {
     "appId": 707010,
@@ -4415,22 +4415,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore the small island of Stowaway's Step that sits just off the coast of Erenshor. The island serves as a prologue to the main game, and features 5-10 hours of content. Encounter battles, complete quests, find magic spells, and work to find a way off the island.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2522260/header.jpg?t=1729042493"
-  },
-  {
-    "appId": 3462260,
-    "name": "Aethermancer Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Monster Taming meets Roguelite. Become the Aethermancer and fight alongside mythical creatures. Explore the ever-changing Fractured Ruins, plan your moves in challenging turn-based battles, and watch your Monsters grow stronger from previous lives and defy death!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462260/e097c2f6c9058c6c31353ead6e67dae91fb9aa43/header.jpg?t=1782129804"
-  },
-  {
-    "appId": 3462550,
-    "name": "Locomoto Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Locomoto is a cosy, life-sim adventure game set on a train, where you are the conductor! Customise and manage your train, while tending to your colourful passengers. Get onboard and embark on a journey through beautiful landscapes, accompanied by a soft, lofi original soundtrack.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462550/header.jpg?t=1791470542"
   },
   {
     "appId": 3501610,
@@ -69258,7 +69242,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A real electronics simulator: build a machine from an electromechanical kit, snap solenoids and gears onto a perforated chassis, wire the circuit, switch on. It moves, sparks or burns. Twelve missions, a 1970s pinball table, a sandbox; the dart machine and transistors come in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161160/cb8efb85ca831607eeef9c51057eb9cf4cd94732/header.jpg?t=1791123509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161160/cb8efb85ca831607eeef9c51057eb9cf4cd94732/header.jpg?t=1797525196"
   },
   {
     "appId": 5148860,
@@ -69330,7 +69314,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lead a caravan of survivors fleeing from the Black Breath. Manage your resources, explore, and choose your path carefully, as the journey will be unforgiving. When hardships arise, you will rely on a diverse group of heroes willing to give their lives to defend the caravan.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160770/94a5082391ee711bc27b830f5008ca51d19656d5/header.jpg?t=1790949925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160770/94a5082391ee711bc27b830f5008ca51d19656d5/header.jpg?t=1797811862"
   },
   {
     "appId": 3636990,
@@ -69546,7 +69530,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play the free demo for Manhattan Breakdown: Quick-Action Arena Shooter! Playing on several Mini-Arenas™, deliver lightning fast gore and kill any and all opponents before they kill you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393930/6d4cb70121a1f0ac3cb524c22f22b743ec937219/header.jpg?t=1794288696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393930/6d4cb70121a1f0ac3cb524c22f22b743ec937219/header.jpg?t=1797652692"
   },
   {
     "appId": 5071210,
@@ -69717,7 +69701,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Pocket Cultivation is a strategy cultivation game centered around “Storage Bag Building.” Journey through a vast world of cultivation, collect items that suit your path, and carefully arrange them within the limited slots of your storage bag.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/84e3a1adf0f3df25674a2717403bfdfc22a836aa/header.jpg?t=1796663991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/4492c0387363c08ecd7ffc87c7299851d89a4952/header.jpg?t=1797556141"
   },
   {
     "appId": 5128230,
@@ -69798,7 +69782,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build and run your own video game store in this first-person retail management simulator. Order new titles, unpack deliveries, stock shelves, set prices, serve customers at the register, and reinvest your profits to customize and expand your growing business.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070230/8298e9322462ae15aaf6875215972850c026d5b0/header.jpg?t=1796885492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070230/8298e9322462ae15aaf6875215972850c026d5b0/header.jpg?t=1797490509"
   },
   {
     "appId": 5114850,
@@ -72857,8 +72841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a VR trip into the ancient world – playing Kottabos, the all-time favorite Greek party game. Prove your skill by throwing the dregs of wine from your cup at the metal disk on the pole in front of you, or fling your drops at the little cups floating in a bowl.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626890/header.jpg?t=1710436195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626890/header.jpg?t=1710436195",
+    "coop": false
   },
   {
     "appId": 2139870,
@@ -76106,8 +76090,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An educational adventure game about Polish air personnel during World War II. Meet the pilots of the 1586 Special Destiny Squadron and join them on incredible assignments. Explore and solve puzzles to learn more about the history of Polish aviation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626910/header.jpg?t=1727877766"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626910/header.jpg?t=1727877766",
+    "coop": false
   },
   {
     "appId": 2707150,
@@ -79670,8 +79654,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Clash in a 2D arena fighter of high-speed duels where elemental projectiles redefine ranged combat!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623430/header.jpg?t=1753704484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623430/header.jpg?t=1753704484",
+    "coop": true
   },
   {
     "appId": 2631800,
@@ -80264,8 +80248,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Know Your Limits is a speed run game with speed limits. You can increase your speed by collecting coins, but it wouldn't be always the best choice. Go through all the obstacles and get your highest score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625030/header.jpg?t=1703581063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625030/header.jpg?t=1703581063",
+    "coop": false
   },
   {
     "appId": 2638790,
@@ -80282,8 +80266,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pitted against relentless robotic foes and navigating through dense and perilous jungles, scorching lava fields, and treacherous swamps, Vivaldia once again seems faced with an impossible challenge. With the fate of the land in her hands – will Vivaldia rise to the occasion?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623150/header.jpg?t=1698826692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623150/header.jpg?t=1698826692",
+    "coop": false
   },
   {
     "appId": 2553240,
@@ -93523,15 +93507,6 @@ export const verifiedGames: Game[] = [
     "description": "Descend into the hidden tunnels beneath San Luis Potosi, Mexico, in Koatl The Defender ULTIMATE, a cinematic action-adventure that blends 2.5D platforming with dynamic 3D combat. Uncover ancient secrets, wield powerful weapons, and face epic bosses in a world inspired by the Koatl comics.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815590/0f121385d4064ef58c5c3cb9d71c9b0e5ae997cc/header.jpg?t=1789763461"
-  },
-  {
-    "appId": 3411220,
-    "name": "Dreadline Express Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dreadline Express is a 1st-person, psychological horror metroidbrainia set aboard the last human train. Unravel mysteries of the enigmatic train, face strange passengers, and shape your path using a unique card-based mechanic that gives you full narrative control. This is no longer our world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411220/5ae5e016521c3caedc77d66a4782b38d08073114/header.jpg?t=1792705494"
   },
   {
     "appId": 4769270,
@@ -134867,6 +134842,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "是一款以调查木偶杀人案为目的而展开的2D冒险解谜游戏.你将扮演一位&quot;足智多谋&quot;的小警官潜入公馆调查案件,挖掘不为人知的真相.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1976740/header.jpg?t=1652261933",
+    "coop": false
+  },
+  {
+    "appId": 4746580,
+    "name": "Bonki D Bonk Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Pick a weapon, survive waves of enemies, grab loot, and stack stats until you're cooking the screen or the screen cooks you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746580/df51de27652aac1d7496af1e5e8e3f2f3ce3e59e/header.jpg?t=1784192402",
+    "coop": false
+  },
+  {
+    "appId": 4756620,
+    "name": "Booty Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Booty's a swashbuckling, arcade-y 2D platformer game with Rocket Jumping at its core! Aim, charge, jump, shoot and fly across many islands! Loot treasure, blast enemies and climb to the top! Destroy blocks, speedrun through stages, increase your bounty and unlock gameplay-altering curses! Demo Ver!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4756620/e9f8f197c252c9494ca84c6969939ffa0d87b742/header.jpg?t=1781790311",
+    "coop": false
+  },
+  {
+    "appId": 4407150,
+    "name": "Outpath VR Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "An experimental VR base building game. Craft, gather &amp; manage resources, build your base and buy more islands to exploit and expand!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407150/37403f980a68338454cf03cdfb17233749abf048/header.jpg?t=1781535968",
     "coop": false
   }
 ];
