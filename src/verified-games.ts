@@ -2566,14 +2566,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3858070/ca382b189bbe24cdeb6768152951dd5732adba94/header.jpg?t=1771865806"
   },
   {
-    "appId": 3900710,
-    "name": "Alabaster Dawn Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Break Nyx’s curse and guide humanity's rebirth in this top-down 2.5D Action RPG Demo Version from the creators of CrossCode. Battle enemies with stylish combos, wield multiple divine weapons, solve intriguing puzzles and explore a changing world.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3900710/c73f2585f052e6663a0a9bcb35e0163de426756f/header.jpg?t=1782654874"
-  },
-  {
     "appId": 4006090,
     "name": "Froggin' Around Demo",
     "kind": "demo",
@@ -68846,8 +68838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An online multiplayer board game with a twist: Gather all the cards or trick others into getting fake cards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640800/header.jpg?t=1716228155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640800/header.jpg?t=1716228155",
+    "coop": true
   },
   {
     "appId": 2842570,
@@ -70700,8 +70692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Crashed on a strange island, survivors must forage, craft, and complete objectives to stay alive. But ferocious beasts, harsh weather, and secret saboteurs seek to make sure they never escape. Betray your friends or survive the island in Betrayal Beach, a 4-8 player social deduction survival game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643810/header.jpg?t=1748453715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643810/header.jpg?t=1748453715",
+    "coop": true
   },
   {
     "appId": 2252360,
@@ -73680,7 +73672,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lost Mind is a psychological roguelite set inside Ashley’s fractured mind. Explore procedural worlds, collect stars, escape collapsing maps, and face symbolic enemies born from trauma, paranoia, and depression. Every death means she got lost again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046800/d7096e13a2cbccd656ad22ede5a00d6a3ebe5916/header.jpg?t=1792759440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046800/d7096e13a2cbccd656ad22ede5a00d6a3ebe5916/header.jpg?t=1797852195"
   },
   {
     "appId": 4750160,
@@ -73788,7 +73780,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Combine cards into powerful spells in this roguelite deckbuilder. Build your strategy around four elements, read enemy intentions in turn-based battles, and grow stronger between runs as Ray climbs the Tower of Starlight to find her missing mother.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1797078042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1797676474"
   },
   {
     "appId": 5114830,
@@ -73986,7 +73978,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Turn-based hex tactics with six radically asymmetric factions. Outsmart a rival in a full match in 30-40 minutes, or survive the (nearly) endless Rite. Raise the dead as Echoes, spread living terrain, or share damage across the Choir.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035400/7042ea152847c951dac423584edc2f6616947564/header.jpg?t=1795962217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035400/7042ea152847c951dac423584edc2f6616947564/header.jpg?t=1797707454"
   },
   {
     "appId": 4945050,
@@ -75389,8 +75381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "SaGaS is a project based on new Chinese grotesque Cthulhu theme, integrating the old Hong Kong retro style and background settings of the 20th century. It is a fan project based on Scara-Ei character shipping from Genshin Impact. The game uses puzzles and maze solving as its main gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641710/header.jpg?t=1758023249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641710/header.jpg?t=1758023249",
+    "coop": false
   },
   {
     "appId": 2737580,
@@ -75416,8 +75408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Party Pooperz is an awesome chaotic partygame, where you compete against your friends. The fate of tonight's party theme rests on your shoulders, steal guests and use items to make your party the most popular. Let the battle for the most legendary party begin!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2642330/header.jpg?t=1712263628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2642330/header.jpg?t=1712263628",
+    "coop": true
   },
   {
     "appId": 2774480,
@@ -76028,8 +76020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Niwa - Japanese Garden Simulator is a gardening simulator that gives you the freedom to design your own zen gardens. Set in Kyoto, Japan, you are tasked with learning authentic Japanese gardening techniques and applying them to realistic reproductions of historical locations in the city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643210/header.jpg?t=1724524024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643210/header.jpg?t=1724524024",
+    "coop": false
   },
   {
     "appId": 2639460,
@@ -76334,8 +76326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "High-octane 2D shooter. Put your shooting skills to the test with over 200 weapons and attachments. Play game modes solo or co-op online!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641740/header.jpg?t=1720839547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641740/header.jpg?t=1720839547",
+    "coop": true
   },
   {
     "appId": 2739620,
@@ -79403,8 +79395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mazes and Labyrinths is a single screen puzzle game set in the fantasy world of Antinomia. Use your wits, powers, and even the enemies themselves to solve over 70 deceptively difficult mazes, or create your own levels and puzzles to challenge your friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641230/header.jpg?t=1734047598"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641230/header.jpg?t=1734047598",
+    "coop": false
   },
   {
     "appId": 2597330,
@@ -80015,8 +80007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Al bassel is a turn-based puzzle game where you play as a soldier trying to save his kingdom from foreign invasion. you will strategically maneuver around the battlefield and try to outsmart and outmaneuver your enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2642170/header.jpg?t=1720700544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2642170/header.jpg?t=1720700544",
+    "coop": false
   },
   {
     "appId": 2008530,
@@ -97801,15 +97793,6 @@ export const verifiedGames: Game[] = [
     "description": "The networks are dead. The city has fallen. Manage your crew and send them into danger to earn money and respect. Claim turf, control trade, and make allies or enemies as you reshape the fully simulated city of New Sterling.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796080/909564f3a35a61967368ca9805b154e75256e87f/header.jpg?t=1782093581"
-  },
-  {
-    "appId": 3883800,
-    "name": "Car Wash Simulator (Demo)",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "FOAM! RINSE! SHINE! Jump into the car washing business and take a high-pressure look at this official demo! Blast road grime with rich active foam, master core cleaning mechanics from windows to tires on 3 unique cars, and test-drive vehicles in the parking lot!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883800/b59003fa2f8994dfa184c1d1c1a43bcd51c8340a/header.jpg?t=1795170791"
   },
   {
     "appId": 4776210,
@@ -134880,5 +134863,23 @@ export const verifiedGames: Game[] = [
     "description": "In February 2022, Russia invaded Ukraine. This event shocked the whole world. Unjustified aggression must be condemned, and the president of Russia, Vladimir Putin - punished.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1926680/header.jpg?t=1795627014",
     "coop": false
+  },
+  {
+    "appId": 4810190,
+    "name": "Totally Rigged Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A Totally Rigged incremental game about mining to the center of the earth. Upgrade your drill, hire workers, and collect rare minerals until your fuel depletes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810190/6aa960e3d59c8252643cfc4a71832eb2ae1e5ca4/header.jpg?t=1782038220",
+    "coop": false
+  },
+  {
+    "appId": 4739810,
+    "name": "Don’t Pull Me! Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Dont Pull Me is a physics-based co-op parkour game for 1 to 4 players. Tied together by a rope, you and your friends must climb, swing, carry objects, and survive chaotic ragdoll disasters without dragging the whole team down.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739810/866108cc61ac6045f1c9f6e2c642ddf95c38102b/header.jpg?t=1785176463",
+    "coop": true
   }
 ];
