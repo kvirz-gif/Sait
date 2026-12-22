@@ -5730,8 +5730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Waiting is a first-person psychological horror game where you explore a haunted manor guided by Eleanor, an AI-powered ghost. Solve puzzles, uncover dark secrets, and experience true AI conversations that run 100% on your device with zero data collection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772070/f0f3454092db5a347252b16885c126eef98fc781/header.jpg?t=1796587131"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772070/f0f3454092db5a347252b16885c126eef98fc781/header.jpg?t=1796587131",
+    "coop": false
   },
   {
     "appId": 5300300,
@@ -37950,8 +37950,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World war of tanks rages on. Join the battle in one of our real-world tanks! Upgrade your vehicles and destroy the enemy! Play with friends and dominate the war! Play for free, in intuitive and easy to grasp UI, with state-of-the-art graphics, particle effects and authentic sound!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771910/header.jpg?t=1778610615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771910/header.jpg?t=1778610615",
+    "coop": true
   },
   {
     "appId": 3857870,
@@ -45735,8 +45735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shoot portals and curve grenades through them in this fast-paced 1v1 or 3v3 arena shooter. Place portals strategically to outmaneuver opponents on the battlefield. Win by scoring in the net, controlling objective points, or eliminating the enemy team. Master portal tactics to dominate the arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773650/4e8aeef506ef0e127839b1271bb9bd17c61faf35/header.jpg?t=1746459615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773650/4e8aeef506ef0e127839b1271bb9bd17c61faf35/header.jpg?t=1746459615",
+    "coop": true
   },
   {
     "appId": 3109440,
@@ -68298,8 +68298,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An Open World sandbox merchant game. Explore a dangerous world, find supplies, trade with other survivors, upgrade your character, crawl through dungeons and fight against dangerous enemies. Become the savior or the nightmare of the wasteland, is all up to you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773680/header.jpg?t=1722465588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773680/header.jpg?t=1722465588",
+    "coop": false
   },
   {
     "appId": 2962210,
@@ -71988,8 +71988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Veiled Tales&quot; is an adventure game set in Georgia's high mountain village. The story revolves around an ancient tale, guiding the main character, Demetre, through crucial decisions. Immerse yourself in a wild world of deception, where uncovering secrets and mysteries becomes a fight for life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772720/header.jpg?t=1711713608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772720/header.jpg?t=1711713608",
+    "coop": false
   },
   {
     "appId": 2817520,
@@ -74391,8 +74391,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into chaotic underwater battles that play out like billiards in Aqua Fry. Knock rivals into environmental foes, outsmart the colossal Eye enemy, and hatch eggs to face an epic boss. Cute characters mixed with strategic gameplay – the ultimate 2D, top down, local multiplayer frenzy!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772870/header.jpg?t=1709075988"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772870/header.jpg?t=1709075988",
+    "coop": true
   },
   {
     "appId": 2813290,
@@ -75120,8 +75120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Create your ninja, master jutsu, and rise in the ultimate ninja saga RPG!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2774480/header.jpg?t=1745851446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2774480/header.jpg?t=1745851446",
+    "coop": true
   },
   {
     "appId": 2051500,
@@ -75507,8 +75507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Start running your own supermarket with Prologue already. Stock shelves, handle cashier tasks, process online orders, design &amp; expand. Set the prices based on the market. Be prepared to face the consequences if you fail to make the nightly repayment to the gangs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772560/header.jpg?t=1706285874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772560/header.jpg?t=1706285874",
+    "coop": false
   },
   {
     "appId": 2220360,
@@ -75615,8 +75615,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on an adrenaline-fueled journey through the neon-lit streets of a cyberpunk city in Gravity Dash, a 2D infinite runner that will test your reflexes and strategic skills. Immerse yourself in the retro atmosphere, accompanied by a pulsating synthwave soundtrack that sets the tone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773890/header.jpg?t=1706176814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2773890/header.jpg?t=1706176814",
+    "coop": false
   },
   {
     "appId": 2715290,
@@ -97687,15 +97687,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761430/9f0812eacd179e68c5e481f2bb992c406659da6b/header.jpg?t=1796607155"
   },
   {
-    "appId": 4681590,
-    "name": "SFTP - Super Football Tactics Pro Demo",
-    "kind": "demo",
-    "genre": "Sports",
-    "description": "Super Football Tactics Pro drops you into the high-energy chaos of a wild football league where classic checkers meets hard-hitting strategy. Plan your moves, outsmart your opponent, and unleash game-changing special powers that can flip the match in an instant.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681590/7e0b7eee991be151ed0f10037b0a3998ef158d86/header.jpg?t=1781880204"
-  },
-  {
     "appId": 4750510,
     "name": "Graveyard Report Demo",
     "kind": "demo",
@@ -100573,7 +100564,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "NOVA WARP is a free multiplayer game with three player factions. Team up against the creatures of deep space, collect resources, master co-op dungeons, level your ship and equip your individual loadout. Dive into massive faction battles and conquer the stars, pilot!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843280/c9dd5c3810847d834dad98cbe04ca80f51e718a6/header.jpg?t=1797208665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843280/c9dd5c3810847d834dad98cbe04ca80f51e718a6/header.jpg?t=1797700317"
   },
   {
     "appId": 4150920,
@@ -100788,7 +100779,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Grab your pickaxe, descend into the depths, and become the master of wealth! 45 pickaxes, 270 skills, bosses, the Abyss, the Arena, weather events and blessings. Your mine keeps working even while you're away.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg?t=1796415950",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810540/eb2e374e04f82369c54742fa6ed9213c8594e4ec/header.jpg?t=1797791231",
     "coop": false
   },
   {
@@ -128719,15 +128710,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4681730,
-    "name": "Agebound Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A fast-paced farming idle game where each year lasts under a minute. Plant crops, automate production with workers, and advance through Ages to build a thriving, high-yield farm.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681730/1f38aa835b348555a831ae8f8fe4fcc66c044106/header.jpg?t=1789507564",
-    "coop": false
-  },
-  {
     "appId": 2633210,
     "name": "Catch Them Sweetie",
     "kind": "free",
@@ -131833,15 +131815,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4682820,
-    "name": "ANOMALITH Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682820/e1738658c79907eabffd383ae770de8f2050b197/header.jpg?t=1796694988",
-    "coop": false
-  },
-  {
     "appId": 5005220,
     "name": "Duelgrounds Demo",
     "kind": "demo",
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sunshine &amp; Overcast is a visual novel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/964910/header.jpg?t=1636400555",
+    "coop": false
+  },
+  {
+    "appId": 1764650,
+    "name": "Nuclear Drifter",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Nuclear drifter is a 2D open-world post-apocalyptic game. In the game we play the role of a farmer who is looking for a new water source for his sheep.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1764650/header.jpg?t=1782036335",
+    "coop": false
+  },
+  {
+    "appId": 1727660,
+    "name": "Space Yandere",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Space Yandere is a cute, dramatic story experience about love in space, featuring beautiful art and music. About 45 mins play time. One main ending, others are short gameovers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1727660/header.jpg?t=1795467302",
+    "coop": false
+  },
+  {
+    "appId": 1680310,
+    "name": "Cubiverse",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Go on a brain-twisting journey through a colorful galaxy of planets based on the magic cube. You'll have to twist and turn whole planets and solve tricky puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680310/header.jpg?t=1671908743",
     "coop": false
   }
 ];
