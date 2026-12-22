@@ -14622,8 +14622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Skillwood is a relaxing woodcutter simulator inspired by survival simulators and incremental games. Chop wood, mine stone, trade with NPCs, upgrade forests, unlock new trees or new areas and prestige to do even better next run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776630/header.jpg?t=1782040853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776630/header.jpg?t=1782040853",
+    "coop": false
   },
   {
     "appId": 4420050,
@@ -42747,8 +42747,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Discover an immersive ocean Eco-Sim where you can be almost any animal under the sea! From a tiny seahorse to a massive blue whale, experience the endless circle of life in a massive world of reefs, shipwrecks, and hidden wonders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2775910/header.jpg?t=1749220363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2775910/header.jpg?t=1749220363",
+    "coop": false
   },
   {
     "appId": 3736560,
@@ -47400,8 +47400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Let's Patiti!&quot; is a multiplayer party game that supports 2-4 players and can be played online or locally. In the game, you take on the role of an adorable little cat, engaging in a game of chase and cunning competition with your &quot;Meow Meow&quot; friends or AI in the &quot;Meow Meow Forest&quot;.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776860/header.jpg?t=1761976913"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776860/header.jpg?t=1761976913",
+    "coop": true
   },
   {
     "appId": 2769700,
@@ -64041,8 +64041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dive into SirKwitz: a beginner-friendly edutainment game that makes learning programming easy &amp; fun! Explore 28 puzzles across four topics to master the very core concepts behind programming and develop your problem-solving skills. Ideal for those that think coding &amp; programming are scary words!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776550/header.jpg?t=1721732915"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776550/header.jpg?t=1721732915",
+    "coop": false
   },
   {
     "appId": 2755880,
@@ -67884,8 +67884,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Don’t Forget is a 3D singleplayer story and exploration game inspired by dementia. Recollect your memories by looking for clues and playing brain-stimulating minigames whilst battling the effects of dementia. Explore three different key events of your life to figure out what has happened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2775690/header.jpg?t=1731614921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2775690/header.jpg?t=1731614921",
+    "coop": false
   },
   {
     "appId": 2990220,
@@ -72474,8 +72474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《唱舞全明星》一款充满挑战性和趣味性的音乐舞蹈游戏。在这里，你可以与众多志同道合的玩家一同起舞，畅享魅力四射的音乐与动感节拍；在这里，你可以展示自己的时尚搭配和创意，尽情表达自己的时尚态度；在这里，你可以与TA一同欣赏浪漫海边的烟花，沉浸在如诗如画的画面之中。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776290/header.jpg?t=1710391355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776290/header.jpg?t=1710391355",
+    "coop": true
   },
   {
     "appId": 1670240,
@@ -93619,15 +93619,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824840/87990f879906cb26da248e78ca6da2c470253331/header.jpg?t=1781480999"
   },
   {
-    "appId": 4686760,
-    "name": "Vivid Intrusion Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A fast paced FPS roguelike with an emphasis on movement. Imbue your weapon with unique effects that make each run different. Survive a variety of arenas, enemies, and boss fights. Are you able to stay ahead of the curve and complete all your trials?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686760/add7756baf6d0491ee5c56f3e9a6b9fe53382dfd/header.jpg?t=1797583078"
-  },
-  {
     "appId": 4809840,
     "name": "Chicken Escape Demo",
     "kind": "demo",
@@ -100987,7 +100978,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A cozy life sim set in the mystical afterlife of Ancient Egypt. Farm along the Nile, befriend the locals, and decorate your eternal home. Venture into the desert and discover oases, pyramids, and tombs. Unlock magical powers by restoring ancient obelisks and making offerings to the gods.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665870/e25fccf917624518c530f9a8ac49ca525acb8908/header.jpg?t=1792479345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665870/931e778a53691af80bf35bc301a093a5df3d97da/header.jpg?t=1797709941"
   },
   {
     "appId": 4762030,
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Go on a brain-twisting journey through a colorful galaxy of planets based on the magic cube. You'll have to twist and turn whole planets and solve tricky puzzles.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1680310/header.jpg?t=1671908743",
+    "coop": false
+  },
+  {
+    "appId": 4798420,
+    "name": "Gal Sumo Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798420/c05c6badcf29db7cc8190f088145094477266566/header.jpg?t=1781533179",
     "coop": false
   }
 ];
