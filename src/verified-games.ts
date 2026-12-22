@@ -46050,8 +46050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Squirrels Gone Nuts is a fast-paced, multiplayer, arena shooter. Play as a speedy squirrel able to run on any surface and wield various guns. GO NUTS!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771840/header.jpg?t=1746013160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771840/header.jpg?t=1746013160",
+    "coop": true
   },
   {
     "appId": 3557090,
@@ -47409,8 +47409,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast and crash through hordes of dangerous &quot;zombies&quot; as the titular &quot;Goofy Goober&quot; in this &quot;video game&quot;. Collect Powerful items, obtain Powerful weapons, and defeat Powerful monsters in quickly paced action combat encounters. But Watch Out",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769700/header.jpg?t=1743480942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769700/header.jpg?t=1743480942",
+    "coop": false
   },
   {
     "appId": 3560970,
@@ -54321,8 +54321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game has unique locomotion where you play as a capuchin and roam around alone or with friends. You can roam around, get eaten by Dave, explore the environment, learn new ways to move, What more would you need other then to be a capuchin?!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767950/header.jpg?t=1783368339"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767950/header.jpg?t=1783368339",
+    "coop": true
   },
   {
     "appId": 3335840,
@@ -64464,8 +64464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in Tactical Warfare, a captivating mini-game of the base game where you defend your base against relentless enemy waves. Strategize, fortify, and survive to emerge victorious. Wishlist now for exclusive access to the playtest and full game on November 29, 2024!.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769580/header.jpg?t=1721787060"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769580/header.jpg?t=1721787060",
+    "coop": false
   },
   {
     "appId": 1057700,
@@ -66894,8 +66894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "「生死狙擊-戰火重燃」是在“生死狙擊”冒險模式基礎上，對武器、角色、數值、玩法等一系列模塊進行重置優化而成，在刪繁就簡的基礎之上全面優化玩家體驗、降低上手門檻，並在後續更新中新增大量全新冒險玩法，快來一起嘗鮮吧!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2770280/header.jpg?t=1767089864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2770280/header.jpg?t=1767089864",
+    "coop": true
   },
   {
     "appId": 3022740,
@@ -72186,8 +72186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hamburg 1000 years ago: an immersive Virtual Reality Experience with a lot of interactive stations and a detailed reconstruction of a castle and the harbour in the year of 1024. Roam around freely or follow the guided tour in English language.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769660/header.jpg?t=1711454450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769660/header.jpg?t=1711454450",
+    "coop": false
   },
   {
     "appId": 2747240,
@@ -72321,8 +72321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The artificial satellite with interrupted power supply needs repair. Let's navigate the space platform and collect the parts. If possible, challenge the mission with minimal movement to conserve energy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767570/header.jpg?t=1726766531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767570/header.jpg?t=1726766531",
+    "coop": false
   },
   {
     "appId": 2741230,
@@ -75381,8 +75381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Your entire life has been a lie. There are catacombs under every home and building, stretching down for miles. Something calls you deeper into the labyrinth. Delve into the depths, and discover the monstrosities below.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771670/header.jpg?t=1729978610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2771670/header.jpg?t=1729978610",
+    "coop": false
   },
   {
     "appId": 2767480,
@@ -75390,8 +75390,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A sci-fi survival city builder set on an inhospitable alien planet. Faced with imminent destruction of Earth, humanity pooled together their resources and sent sleeper ships to nearby potentially habitable planets. But this one turned out to be much less habitable than expected....",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767480/header.jpg?t=1706634017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767480/header.jpg?t=1706634017",
+    "coop": false
   },
   {
     "appId": 2410890,
