@@ -1523,8 +1523,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The multiplayer supermarket has arrived to your neighbourhood for free! Stock your shop space, unlock perks and franchises, hire employees or chase those pesky shoplifters. The more players, the more action!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/header.jpg?t=1770930541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/header.jpg?t=1770930541",
+    "coop": true
   },
   {
     "appId": 3092660,
@@ -10392,8 +10392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Human civilization had finally burned out its last spark. The survivors chose to gather together, shutting themselves within safe zones to await death. But Cosdarica did not. Neither did I.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910590/66427c79ddec1757444b7314d7453e585f5b38f8/header.jpg?t=1792724991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910590/66427c79ddec1757444b7314d7453e585f5b38f8/header.jpg?t=1792724991",
+    "coop": false
   },
   {
     "appId": 4467920,
@@ -48448,15 +48448,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4501160,
-    "name": "Gimbap Heaven Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run a Korean snack bar in the Gimbap Heaven demo, covering Days 1-8. Hire staff, assign kitchen tasks, shop for supplies and plan your menu. Manage wages and stress, and step in with card-based cooking and serving when needed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4501160/6f2aa5edb316780b39393fe985e02254a7bff474/header.jpg?t=1793615031"
-  },
-  {
     "appId": 5231000,
     "name": "NICO DRAW Demo",
     "kind": "demo",
@@ -51720,8 +51711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Win,Team up,Get Rewards and become the eSports King in Arena of Faith.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712600/header.jpg?t=1759946029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712600/header.jpg?t=1759946029",
+    "coop": true
   },
   {
     "appId": 2886860,
@@ -62074,15 +62065,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178720/3a3d163e84603ceb1f8286b8206c021b6c63a7a6/header.jpg?t=1792337567"
   },
   {
-    "appId": 4507200,
-    "name": "Oathbreak Dungeons Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In Oathbreak Dungeons, you descend—alone or with up to three friends, locally or online—into a procedural abyss that never repeats itself. In every room, reality-warping cards alter your capabilities. Survive the chaos. Or become part of it.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507200/d97dd5d4fb9ace5b08802d651186ea9533b6b1b3/header.jpg?t=1797552772"
-  },
-  {
     "appId": 3110570,
     "name": "迷途梦境 Lost Dream Chronicle demo",
     "kind": "demo",
@@ -68442,8 +68424,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "dWARf is a local pvp multiplayer game in which you can take on your friends in five small arenas presenting very different challenges. Become the new king of the dWARves and have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709390/header.jpg?t=1716459376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709390/header.jpg?t=1716459376",
+    "coop": true
   },
   {
     "appId": 2949200,
@@ -72465,8 +72447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Uradrasill&quot; is a new type of 1vs1 online mahjong battle game where you fight by repeating high-speed picking and hitting tiles! Experience a battle that is a little different from normal mahjong, such as skills that improve the picking speed and skills that force you to pick specific tiles!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712400/header.jpg?t=1713077970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712400/header.jpg?t=1713077970",
+    "coop": true
   },
   {
     "appId": 2717450,
@@ -74193,8 +74175,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bam Boom Blade is a physics-based 2D joust game for 2 players. Act as a wuxia riding on a bamboo, and try to defeat your rival using only 2 joysticks on your gamepad! Experience the original Chinese wuxia sword fight aesthetics in the bamboo grove.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709800/header.jpg?t=1709531788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709800/header.jpg?t=1709531788",
+    "coop": true
   },
   {
     "appId": 2787890,
@@ -78189,8 +78171,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "这是一部使用RPGMAKERMZ 制作的像素风开放世界视觉小说。 作品讲述了主角在朋友的葬礼上，收到了来自朋友赠送的含有自己生前记忆的胶带。 在已故朋友生前准备的引导下，一步步解开心结，走出过去，面对新生活的故事。 游戏时常大概在一个半小时左右，无论您是否喜欢这部作品，都希望能看到您的评论。 您的评论会成为我前进的动力，我正在进行下一个故事的创作，也欢迎联系我提出您的宝贵意见。 最后，希望您玩的开心，谢谢。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712730/header.jpg?t=1702965275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712730/header.jpg?t=1702965275",
+    "coop": false
   },
   {
     "appId": 2701240,
@@ -78306,8 +78288,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "WhiteTrick is a turn-based multiplayer board game that pits police officers against second-hand dealer fraudsters. White evades the police and commits additional crimes. And the police deployed to prevent his further crimes investigate, find clues, guess his route, and apprehend White!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709980/header.jpg?t=1706594459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709980/header.jpg?t=1706594459",
+    "coop": true
   },
   {
     "appId": 2720700,
@@ -78765,8 +78747,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person horror game about Egypt. Explore the scary secret of the mysterious pyramid. In order to protect the heroes from danger, the player can use the characters' cameras to see a ghostly entity and anomalies invisible to the human eye.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708710/header.jpg?t=1701703906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708710/header.jpg?t=1701703906",
+    "coop": false
   },
   {
     "appId": 2686990,
@@ -97291,15 +97273,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3626940/572e69e105de4ac227ce85d37a5c314f0b7e3b37/header.jpg?t=1794565120"
   },
   {
-    "appId": 4506050,
-    "name": "Hatarake! - Working Hard! Even though I getting isekai'd! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Working Hard! Even though I getting isekai'd! is a simulation game similar to the old Harvest Moon/Rune Factory series. Set in Grion, a small village somewhere in Xelia. A fantasy world where magic and monsters are exist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506050/bea04830482825a0316953ee458de75fcc9169de/header.jpg?t=1781160502"
-  },
-  {
     "appId": 4820210,
     "name": "Harmonic Drive Demo",
     "kind": "demo",
@@ -97307,15 +97280,6 @@ export const verifiedGames: Game[] = [
     "description": "An arcade-style rhythm game featuring EDM. Build combos, chase perfect runs, climb the leaderboards, and experience a soundtrack built for late-night sessions and score chasing.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4820210/64b2bd2dd1d9cd6a0b9a3f7a7a2392e83861edea/header.jpg?t=1796394149"
-  },
-  {
-    "appId": 4489010,
-    "name": "Cat Hits the Deck Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deckbuilder roguelike about a cat that fears being hurt but has only cards that hurt her before enemies! Min-max your resources, get OverPowered cards in your paw, and build an unlosable Deck that prolly gonna kill you 9 times^^",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489010/db6a451d5d966c30a138ac2e86798a3a84e4424f/header.jpg?t=1781347206"
   },
   {
     "appId": 4801670,
@@ -97928,15 +97892,6 @@ export const verifiedGames: Game[] = [
     "description": "Get a first look at Moss: The Forgotten Relic, an emotional and atmospheric puzzle-adventure set within a living storybook, where a tiny hero and a watchful spirit must work together to overcome challenges far greater than either alone.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4607010/f349e5d90b86a3383372750000419d57a2d3bd84/header.jpg?t=1786051328"
-  },
-  {
-    "appId": 4506370,
-    "name": "Cosdarica's Journey at the End of the World Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Human civilization had finally burned out its last spark. The survivors chose to gather together, shutting themselves within safe zones to await death. But Cosdarica did not. Neither did I.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506370/66427c79ddec1757444b7314d7453e585f5b38f8/header.jpg?t=1792725056"
   },
   {
     "appId": 4560270,
@@ -134890,5 +134845,50 @@ export const verifiedGames: Game[] = [
     "description": "Fold a net of a dice into a cube. This is the only video game in existence that relies on your 3D Spatial Reasoning skill.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700890/954e0fc90b70f3b20940fd36e6a9112bd6b3f7bd/header.jpg?t=1781189820",
     "coop": false
+  },
+  {
+    "appId": 1712390,
+    "name": "Martial Law",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Martial Law is a game about difficulties that came with Communism in Poland. The story is shown from the perspective of a man who is abandoned because of his low social status. He tries his best to be there for his daughter despite the difficulties.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1712390/header.jpg?t=1726251074",
+    "coop": false
+  },
+  {
+    "appId": 1812760,
+    "name": "白花 the white flower",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "最好还是别玩。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812760/header.jpg?t=1640241241",
+    "coop": false
+  },
+  {
+    "appId": 1836310,
+    "name": "Apotheorasis • Lab of the Blind Gods | Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An FPS with ZERO graphics!? Yes, you heard right ! Run • Blast • Escape • Survive, through sound alone, as you challenge your makers and unravel the mysteries of your existence. You may be blind, but you're far from helpless !",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836310/header.jpg?t=1688484959",
+    "coop": false
+  },
+  {
+    "appId": 1837800,
+    "name": "Beyond the Board - DTDA Games",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Explore this strange land, play board games, meet other explorers, and battle them around a game table! Beyond the Board allows you to play mini games, and two different board games, Apogee and Light Hunters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837800/header.jpg?t=1706139694",
+    "coop": true
+  },
+  {
+    "appId": 1475780,
+    "name": "Battle Strike World War",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An epic platform fighter for up to 8 players online. Try casual, or invite friends to a private room. Play cross-platform with millions of players on Android and Steam! Frequent updates. Over Many Characters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475780/header.jpg?t=1640258170",
+    "coop": true
   }
 ];
