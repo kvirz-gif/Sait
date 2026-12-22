@@ -42945,8 +42945,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cozy idle aquarium that lives on top of your screen. Watch fish swim, grow, and interact while you work or relax. Desktank turns your desktop into a peaceful underwater world — float it in the corner or let it take over the whole screen. Just sit back and enjoy the calm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722730/df12a0ab1113b8c624c979b6d9f0385ded03e732/header.jpg?t=1763386084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722730/df12a0ab1113b8c624c979b6d9f0385ded03e732/header.jpg?t=1763386084",
+    "coop": false
   },
   {
     "appId": 3743460,
@@ -56746,15 +56746,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276560/a8c9f1fdac519b3ddbb9ba50b47d093ab5af97ef/header.jpg?t=1790166138"
   },
   {
-    "appId": 4579450,
-    "name": "Elfscape: Ancestors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Elfscape: Ancestors is a story-driven, old-school platformer with RPG elements. Explore a vast underground world centered around an ancient temple city. Jump your way through challenging obstacles, decorate the city, and collect comics pages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579450/dca5055eca653a65930f0f16e00a7044385936fb/header.jpg?t=1790162677"
-  },
-  {
     "appId": 5145150,
     "name": "Medieval Shepherd Demo",
     "kind": "demo",
@@ -63672,8 +63663,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One More Night is an Elite, Anime Waifus-Realistic,. With Beautiful visuals, features Souls-style combat mixed with Hack &amp; Slash, Created by a Single Developer, Enjoy this wonderful SandBox Open World.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720620/header.jpg?t=1787338019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720620/header.jpg?t=1787338019",
+    "coop": false
   },
   {
     "appId": 2427310,
@@ -71259,8 +71250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PIGEONS. 1st multiplayer game. Fully created by Emperor Pigeon.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721260/83573696479ffa2d5109f4903f19b6b10436377b/header.jpg?t=1797045638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721260/83573696479ffa2d5109f4903f19b6b10436377b/header.jpg?t=1797045638",
+    "coop": true
   },
   {
     "appId": 2865840,
@@ -71808,8 +71799,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Brutal Ball is a retro-styled shooter-sport hybrid where players can kill each other with gauntlet weapons or giant controllable spiked balls of destruction. Players strive to work together and dominate a match scoring goal after brutal goal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721170/header.jpg?t=1729009686"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721170/header.jpg?t=1729009686",
+    "coop": true
   },
   {
     "appId": 2892300,
@@ -74715,8 +74706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Reload your weapon, the show's about to start! Blast Them All is a wave-based twin stick shooter where you face endless hordes of hungry zombies. Use your agility, pick up weapons and activate traps to defend yourself, build up your strength, collect points and reach the top of the leaderboard!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722490/header.jpg?t=1727696431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722490/header.jpg?t=1727696431",
+    "coop": false
   },
   {
     "appId": 2786450,
@@ -75462,8 +75453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as a young girl who was sent to an orphanage just a month ago to find the truth about the Halloween demon. The game is a role-playing turn-based RPG. Players need to collect as much candy as possible, talk to passersby as much as possible, and advance the plot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722860/header.jpg?t=1793922731"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722860/header.jpg?t=1793922731",
+    "coop": false
   },
   {
     "appId": 2767160,
@@ -76002,8 +75993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "CLeM: The First Attribute is a free prologue that offers the first loop of CLeM, a narrative-driven puzzle adventure game with a dark twist. Wake up in a world where puzzles intertwine with exploration, weaving a unique narrative rooted in alchemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722310/header.jpg?t=1726254930"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2722310/header.jpg?t=1726254930",
+    "coop": false
   },
   {
     "appId": 2737160,
@@ -78189,8 +78180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Several centuries have passed since the Blight Era ended. All the suffering of the time seems to be over. Enter the journey of Jules, a normal mercenary thrust into unusual circumstances. Follow her journey to find the truth about herself and her close friends….",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721880/header.jpg?t=1702888661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721880/header.jpg?t=1702888661",
+    "coop": false
   },
   {
     "appId": 2720270,
@@ -78297,8 +78288,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The living legend returns in his original form! The Сlassic version of Karos. Rebirth, untouched by years and updates. Maximum level, sharpening level is limited.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720700/header.jpg?t=1761637015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720700/header.jpg?t=1761637015",
+    "coop": true
   },
   {
     "appId": 2240220,
@@ -84860,15 +84851,6 @@ export const verifiedGames: Game[] = [
     "description": "Blast rocks, upgrade your base, and earn lots of money in this compact incremental game. Expand and automate your operation with powerful abilities like mining robots, drones, mines, supply drops, an orbital laser, and more.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965580/6b8b539f14eb5f2ab5126010c97d1bdd8983b965/header.jpg?t=1784569790"
-  },
-  {
-    "appId": 4568430,
-    "name": "Cyber Bike Duels Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568430/2695ea8259b140c4d63333d46972899cade48e0e/header.jpg?t=1786982184"
   },
   {
     "appId": 4730590,
@@ -97984,15 +97966,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803080/a9115d5b92fee8eb8ada9f24d9d39f544c30d958/header.jpg?t=1796891483"
   },
   {
-    "appId": 4579710,
-    "name": "Too Hot to Be True Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "“Finding a wife in a week? Are you for real?!&quot; Your parents are visiting next week, and they expect you to show up with a bride. With only days left, your only hope may be the five gorgeous women staying at your seaside guesthouse. As feelings shift fast, who will you choose?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579710/c9749faf85c81c016623578848e657e31dba3d94/header.jpg?t=1785721808"
-  },
-  {
     "appId": 4199150,
     "name": "Proto Trigger Demo",
     "kind": "demo",
@@ -101438,15 +101411,6 @@ export const verifiedGames: Game[] = [
     "description": "A first-person automation game set in hell. Suck up limbs, feed bodies into the Grinder, fuel your Purifier, and deploy Doombas to build a self-sustaining cleaning operation that slowly reclaims corrupted territory from hells rot.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784910/e2b1375325ec37d33bfb317490987fc4801873e3/header.jpg?t=1781045016"
-  },
-  {
-    "appId": 4577800,
-    "name": "Zero Sum Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Your enemies are numbers. Your weapons are math. A twin-stick shooter roguelite where you subtract, divide, root and modulo your way through angry digits. Tuned to your skill level, from basic arithmetic to advanced operations. Reduce them all to zero. You failed math class. Math didn't forget.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577800/3ab5c8a0a0f200008eafde6b4ac588074379153e/header.jpg?t=1786816912"
   },
   {
     "appId": 4587740,
@@ -134289,15 +134253,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4568890,
-    "name": "Legends of Rock Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Start your rock band and master songwriting, rehearsals and gigs while working a day job to pay the bills. Shop for records, instruments, and groceries, recruit musicians around the city, and earn your place in the Hall of Fame.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568890/7813cfccc10cf73c52216a96b516e6bd3bbe7d5c/header.jpg?t=1792495136",
-    "coop": false
-  },
-  {
     "appId": 1932330,
     "name": "Tobor Party",
     "kind": "free",
@@ -134890,5 +134845,50 @@ export const verifiedGames: Game[] = [
     "description": "Play Terraclysm Survivors after the Full Rework for free. Mow down the doomsday hordes with 4 characters and 8 weapons on the Apocalypse map, solo or in online co-op. The full game has 4 maps, 16 characters and 20 weapons.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750710/ce22735ef181fbd5ed5f669c010fdebc23a6f4a6/header.jpg?t=1797432834",
     "coop": true
+  },
+  {
+    "appId": 1004580,
+    "name": "Microwasp Seekers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Pilot a BeeBot and keep the Seeker Mothership happy by defragmenting a constantly filling hard drive to chill synthwave beats!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004580/header.jpg?t=1638381337",
+    "coop": false
+  },
+  {
+    "appId": 1811710,
+    "name": "Bavity",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Bavity, A fast paced puzzle game with balls and gravity. Any group of 3 or more balls can be double clicked out of existence. Stop your screen from filling up, Its that simple.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811710/header.jpg?t=1638375057",
+    "coop": false
+  },
+  {
+    "appId": 1796950,
+    "name": "戦国の木こり",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "&quot;War era Lumberjack&quot; is a mini-game in the process of making a simulation game during the Warring States period in Japan.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1796950/header.jpg?t=1642245849",
+    "coop": false
+  },
+  {
+    "appId": 1754200,
+    "name": "The Giraffe World",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Oh no! An evil person has scattered all of the Giraffe's hats, can you help the Giraffe collect them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1754200/header.jpg?t=1649709934",
+    "coop": false
+  },
+  {
+    "appId": 1807660,
+    "name": "The Collector",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Multi story collection, experience many different nightmares, integrate physics, plot, battle and other rich content, and provide horror games with continuous content updates.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807660/header.jpg?t=1681283852",
+    "coop": false
   }
 ];
