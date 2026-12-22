@@ -38283,8 +38283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fast-paced multiplayer racing game set in the vastness of space. Compete against friends or online rivals in intense races, where quick reflexes and strategic use of diverse skills determine the victor. Embrace the challenge of swinging your way to victory in this exhilarating space-themed race!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2747470/header.jpg?t=1755128280"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2747470/header.jpg?t=1755128280",
+    "coop": true
   },
   {
     "appId": 2074550,
@@ -38921,9 +38921,9 @@ export const verifiedGames: Game[] = [
     "name": "Oil Sheik",
     "kind": "free",
     "genre": "Casual",
-    "description": "A fun simulation/puzzle game combining elements of chess puzzles and stock trading. Complete challenging missions and puzzles or simply play a quick game vs AI on multiple difficulties. Personalize your experience with card backs and more in-game rewards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746610/22302929b28a536b1af7fe8e4c28a322fd5ac9a4/header.jpg?t=1791620826"
+    "description": "A turn-based strategy board game about oil empires and stock market takeovers. Campaign, AI matches and ranked multiplayer.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746610/b0dab5aac7fa55a66dd4ba95b6273a3f92a265dc/header.jpg?t=1797903917",
+    "coop": false
   },
   {
     "appId": 3813710,
@@ -65008,15 +65008,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992510/16a61af0e02f20ddd712a9ed84e2fe366d53a86f/header.jpg?t=1788904811"
   },
   {
-    "appId": 4633520,
-    "name": "Arcade Warlord Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Take control of a collapsing 1980s arcade giant. Rebuild its workforce, restore its logistics and develop the hit game that saves the company. Deploy specialist Agents across a physical city where people, cabinets and cash must actually move.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633520/14816535dc0cd3fca1fca4868c6d82d8ee77f325/header.jpg?t=1792627219"
-  },
-  {
     "appId": 4708580,
     "name": "Penguin Pirates Demo",
     "kind": "demo",
@@ -71205,8 +71196,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A unique first person atmospheric exploration game set in a surreal woods nestled within the confines of a bizarre dream known as the Collective Reverie, a nexus of all dreamers where their individual hopes and fears coalesce into a bizarre nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2745420/header.jpg?t=1713414307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2745420/header.jpg?t=1713414307",
+    "coop": false
   },
   {
     "appId": 2902070,
@@ -72213,8 +72204,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Intergalactic Pawn Shop is a single-player, story rich, pawn shop simulation game. In your hands lies a powerful trading network, making you a magnet for those seeking your services. Will you use this influence wisely? Remember, the outcomes of your decisions will rest solely on your shoulders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2747240/header.jpg?t=1712348544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2747240/header.jpg?t=1712348544",
+    "coop": false
   },
   {
     "appId": 2512840,
@@ -74670,8 +74661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Gamebox is a free and open source sandbox game centered on user generated content. You decide what you want to play, be it in 3D or 2D, single-player or multiplayer, or create and upload your own games.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744620/header.jpg?t=1708698682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744620/header.jpg?t=1708698682",
+    "coop": false
   },
   {
     "appId": 2722490,
@@ -74949,8 +74940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cyclic Warriors is a movement shooter focused on time travel and speed. Wall-run, slide, kick and bunny-hop to build up massive momentum. Time travel to dodge bullets and flank your enemies. Slow down time for easy kills!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746000/header.jpg?t=1765242096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746000/header.jpg?t=1765242096",
+    "coop": true
   },
   {
     "appId": 1393680,
@@ -75516,8 +75507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Detective Kiwi&quot; is a free to play multiplayer puzzle game that designed up to 6 players, featuring a simple rule: There will be 4 images every round. You need to find them as fast as you can.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744900/header.jpg?t=1718314920"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744900/header.jpg?t=1718314920",
+    "coop": true
   },
   {
     "appId": 2772560,
@@ -75822,8 +75813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pepa's Adventure: a papercut point-and-click book. The characters and backgrounds are crafted from handmade papercut art. Pepa, a paper fairy girl, lived with book fairy Lex. One day, scissor fairy Slash cut and stole his pages. Pepa embarks on an adventure to recover stolen pages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2745900/header.jpg?t=1705785900"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2745900/header.jpg?t=1705785900",
+    "coop": false
   },
   {
     "appId": 2748470,
@@ -75894,8 +75885,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tiny Battles is a tactical action auto-battler where battles take place automatically in the arena. Prologue is a demo version of the Tiny Battles game, where 2 of the 5 factions and 3 of the 15 enemy opponents are available to play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746200/header.jpg?t=1705666527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746200/header.jpg?t=1705666527",
+    "coop": false
   },
   {
     "appId": 2399040,
@@ -134586,15 +134577,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4636730,
-    "name": "Project P.I.T.T. Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Feed rubber ducks to a corporate void. Build physics contraptions. Chain combos for profit as the Maw grows hungrier... and larger. Brutalist PSX satire meets first-person sandbox chaos.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636730/1c367f5f787066d080fcec857a81fc38ce4d6e27/header.jpg?t=1790073376",
-    "coop": false
-  },
-  {
     "appId": 4700890,
     "name": "A Puzzle game where you fold Dice Demo",
     "kind": "demo",
@@ -134890,5 +134872,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774330/2c22e96aae82975a7bec40018d49055bae2a1a71/header.jpg?t=1780762666",
     "coop": false
+  },
+  {
+    "appId": 4803170,
+    "name": "Substrate: Emergence Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803170/569d8a23f5c62a42457798ef1e32b89217a77d6d/header.jpg?t=1786481184",
+    "coop": false
+  },
+  {
+    "appId": 4797060,
+    "name": "Alien Apocalypse Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "In this demo you will be able to try out Alien Apocalypse an open-world sandbox survival game set after a devastating alien invasion. Scavenge for resources, craft, build defenses, and harness alien technology to fight back. Play solo or in co-op and reclaim what’s left of the planet.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797060/6b217165fa21d163a0d8e7597de6e8e9dd43b52d/header.jpg?t=1781736359",
+    "coop": true
   }
 ];
