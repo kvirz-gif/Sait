@@ -3644,8 +3644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build empires, forge alliances and conquer hundreds of players in real time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2783360/bbeb6d2da3d05194e7b2269ef2836c09e2628879/header.jpg?t=1785258606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2783360/bbeb6d2da3d05194e7b2269ef2836c09e2628879/header.jpg?t=1785258606",
+    "coop": true
   },
   {
     "appId": 47410,
@@ -24819,8 +24819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rite of Eris is a survival roguelike inspired by the likes of Vampire Survivors, Hades, and more. Unlock new characters, each with their own unique abilities, then jump into battle, unlocking powerful abilities along the way to aid your conquest against hordes of enemies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779800/header.jpg?t=1772086953"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779800/header.jpg?t=1772086953",
+    "coop": true
   },
   {
     "appId": 3446940,
@@ -32802,8 +32802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "“Sword of Justice” is sparking a rebellion against outdated RPG builds! This groundbreaking Open World MMO defies tradition with stunning visuals and an immersive, lifelike atmosphere that deeply influences the game world. Step into &quot;The Pulsing Martial World&quot; and experience its breath-taking allure",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782500/1747b6c7ee067fa2e70a1e3b45fc9712364b3681/header.jpg?t=1795486247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782500/1747b6c7ee067fa2e70a1e3b45fc9712364b3681/header.jpg?t=1795486247",
+    "coop": true
   },
   {
     "appId": 1068500,
@@ -46167,8 +46167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Lost Glitches is a tactical card battler designed for instant action. Jump into short, clean PvP battles with 5 free complete starter decks. It’s easy to start, but deep when you want it, master the 5-slot battlefield, unlock skills, and go deeper at your own pace.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782830/2f92a1795858dae527821c97f35505483bb27f6a/header.jpg?t=1773770635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782830/2f92a1795858dae527821c97f35505483bb27f6a/header.jpg?t=1773770635",
+    "coop": true
   },
   {
     "appId": 3557600,
@@ -74148,8 +74148,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Exploring a disarrayed food factory, play as Lyft and fight your way through this chaos using powerful abilities. Face off against relentless robots and bring them to pieces. There’s only one option left to stop them: destroy them, throw them, PUNCH 'EM!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779390/header.jpg?t=1709319713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779390/header.jpg?t=1709319713",
+    "coop": false
   },
   {
     "appId": 2779220,
@@ -74157,8 +74157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play as a delightfully dumb seagull, find food and complete quests to help free the Grand Masters and gain their powers. Harrass humans and free the Pohemeda Islands from the evil Food Inc. with your powerful poop and loud screams!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779220/header.jpg?t=1709312543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779220/header.jpg?t=1709312543",
+    "coop": false
   },
   {
     "appId": 1578290,
@@ -74409,8 +74409,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A free online RPG in a unique fantasy universe. Play as an apprentice magician, master the four elements, explore a colorful 2D world and experience a rich adventure between tactical combat, deep dialogues and varied professions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779900/header.jpg?t=1788526276"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779900/header.jpg?t=1788526276",
+    "coop": true
   },
   {
     "appId": 2764720,
@@ -74904,8 +74904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Quiet village life is disturbed by the attack of the Ogre Sorcerer, who needs goat bones for his magical experiments. The beloved pet goat of a village boy is stolen - and he risks it all to save the goat's life. Help him retrieve his pet - and explore the village and its outskirts in our game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778980/header.jpg?t=1707897707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778980/header.jpg?t=1707897707",
+    "coop": false
   },
   {
     "appId": 2795840,
@@ -75183,8 +75183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In &quot;Stories to Tell - Run Away&quot; you are a young Spanish man named Mike who is staying at his grandparents' house since his parents have gone on a trip. One night his grandparents went out to dinner and Mike was all alone, or so he thought...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779680/header.jpg?t=1727036242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779680/header.jpg?t=1727036242",
+    "coop": false
   },
   {
     "appId": 2784980,
@@ -75273,8 +75273,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "STRATAGEM is a sci-fi arcade game where you must launch escape pods without sending active ones into colliding orbits.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782290/header.jpg?t=1766100894"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782290/header.jpg?t=1766100894",
+    "coop": true
   },
   {
     "appId": 1985320,
@@ -102291,7 +102291,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cubegrid is an addicting puzzle game with lots of puzzling fun. The perfect pastime gaming experience for anyone who loves tricky brain teasers and strategy. A puzzle game perfect against boredom for children aswell as adults.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964600/header.jpg?t=1796919983",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1964600/header.jpg?t=1797964069",
     "coop": false
   },
   {
@@ -133156,15 +133156,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4691750,
-    "name": "Bottled by Bears Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Join a family of bears and run the buzziest little honey farm! Collect and discover rare bees, bottle honey jars, expand your farm, and watch your flowery field bloom in this cozy idle management game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691750/2d72fb041335f66b827b1ec3db8191c70aab4642/header.jpg?t=1796428343",
-    "coop": false
-  },
-  {
     "appId": 2085970,
     "name": "Cracking the Cryptic",
     "kind": "free",
@@ -133423,15 +133414,6 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849550/c7831529b5b909f75337695ad62d8ec243675985/header.jpg?t=1782148426",
-    "coop": false
-  },
-  {
-    "appId": 4692090,
-    "name": "Unstable Nuclear Reactor Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An incremental hex-puzzle game where you merge atoms into higher elements, trigger massive chain combos, earn radioactive coins, and manage your ring capacity to survive as long as possible.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692090/afcec6ab08fe62924d4a48de9a972186485b0a31/header.jpg?t=1796082367",
     "coop": false
   },
   {
@@ -134890,5 +134872,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798420/c05c6badcf29db7cc8190f088145094477266566/header.jpg?t=1781533179",
     "coop": false
+  },
+  {
+    "appId": 3581860,
+    "name": "Moonbrella Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A 2D platformer Metroidvania with deep movement and no jump button. Upgrade your umbrella to explore an abandoned planet and ascend to the moon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3581860/347bfc9eb9c52666711a273c6fb8cf9652bbd715/header.jpg?t=1796473265",
+    "coop": false
+  },
+  {
+    "appId": 4711540,
+    "name": "GameZone Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run your own game store, by yourself or with your friends! Stock shelves, sell games, and serve customers in this 1-4 player co-op simulator.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711540/c62bdf7d577aede6d5c0ce15838e06278db1a66c/header.jpg?t=1786690574",
+    "coop": true
   }
 ];
