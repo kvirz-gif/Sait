@@ -47517,8 +47517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FPS party game, 8 players compete in a tournament with a multitude of competitive gamemodes ! Solo, duo or team (4v4), prepare to fight in fast and tactical gamemodes. (Versus, Gungame, Battle royal, Dodegball, Runner ...)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2727490/header.jpg?t=1776089376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2727490/header.jpg?t=1776089376",
+    "coop": true
   },
   {
     "appId": 3567580,
@@ -68208,8 +68208,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Сюрреалістична, приправлена жорстокістю та гумором, візуальна новелла з елементами RPG. У цьому куточку Всесвіту Ви — голоси у голові Мели. Вас запросила на чаювання давня подружка головної героїні. Та чи пам'ятаєте ви шлях?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726320/header.jpg?t=1752772527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726320/header.jpg?t=1752772527",
+    "coop": false
   },
   {
     "appId": 2991540,
@@ -70602,8 +70602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The rhythm‑obsessed FPS where your weapons are the headliners!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726130/abeb212b9587052b0a1328172cb9843845ec29fb/header.jpg?t=1775129242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726130/abeb212b9587052b0a1328172cb9843845ec29fb/header.jpg?t=1775129242",
+    "coop": true
   },
   {
     "appId": 2929410,
@@ -70728,8 +70728,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sluggerpunk is a gripping 2D survivors roguelike adventure. As you navigate through a myriad of challenges, hone your skills and strategies to clash with formidable foes lurking in the underground. Build a versatile arsenal of abilities and gear to enhance your chances to survive, but will you?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2729940/header.jpg?t=1733987895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2729940/header.jpg?t=1733987895",
+    "coop": false
   },
   {
     "appId": 2874300,
@@ -75093,8 +75093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Climb from the Earth to the Moon to try and solve an urban legend! Brave tough challenges as you float and grapple your way up to the tune of a great soundtrack! Be sure to bring a space suit, and get climbing!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726230/header.jpg?t=1747433210"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726230/header.jpg?t=1747433210",
+    "coop": false
   },
   {
     "appId": 2785150,
@@ -75813,8 +75813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Manage a team of traveling gladiators in this turn-based fantasy roguelike. Find the best recruits, tinker with unique items and discover clever tactics on the battlefield. The tournament awaits those who desire MORTAL GLORY!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2728910/header.jpg?t=1745488133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2728910/header.jpg?t=1745488133",
+    "coop": false
   },
   {
     "appId": 2093060,
@@ -75930,8 +75930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kona, an ice artist with a reputation for mischief, and Snowrabbit, a white-furred snow rabbit full of desire. After hearing the story of Aquus, the mermaid goddess, the two down-on-their-luck artists break into the monastery of Aquus, nicknamed &quot;the sea on land,&quot; to make a statue of a goddess.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726560/header.jpg?t=1767970236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726560/header.jpg?t=1767970236",
+    "coop": false
   },
   {
     "appId": 2748880,
@@ -76326,8 +76326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Paws Trail&quot; is an enchanting adventure game where players guide a charming black cat through a mystical forest and unlocking secrets along the way. Experience a vivid world filled with engaging challenges and endearing forest companions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726930/header.jpg?t=1782383366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726930/header.jpg?t=1782383366",
+    "coop": false
   },
   {
     "appId": 2726910,
@@ -76335,8 +76335,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Defend your kingdom by fighting back against an approaching robot invasion. Place, upgrade, and relocate elementally-charged towers strategically to destroy incoming robots. Watch as elements collide and combine to create explosive reactions!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726910/header.jpg?t=1704233077"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2726910/header.jpg?t=1704233077",
+    "coop": false
   },
   {
     "appId": 2665500,
@@ -76362,8 +76362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slash, shoot, explode, vaporize, smash, and destroy, enemies with eight heroes to use to your advantage! Fight tons of bosses on one of four difficulties in the incredibly difficult souls-like/risk-like. The game takes inspiration from Risk of Rain 2, Dark Souls combat, and Vampire Survivors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2727550/header.jpg?t=1737770561"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2727550/header.jpg?t=1737770561",
+    "coop": false
   },
   {
     "appId": 2658980,
@@ -91491,7 +91491,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I Heard There Are Monsters Here&quot; is a pixel , idle game. The monsters from the beast Land can never be killed forever. At the same time, the Land has countless minerals and wealth. Only when you have courage and wisdom at the same time, can you survive on the beast continent.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/header.jpg?t=1749084885",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/c109abddcc062110f10cdd800b26b62405afcdde/header.jpg?t=1797779201",
     "coop": false
   },
   {
@@ -101222,15 +101222,6 @@ export const verifiedGames: Game[] = [
     "description": "Think you’re fast enough to survive the rush? Master the first location, invest in professional upgrades, and fight for your culinary survival in this high-stakes arcade cooking challenge. Reach 1000 satisfaction points and prove you have what it takes to own the streets!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796490/0942b64224085a8ed795ea6692643ac766c86a9c/header.jpg?t=1780999972"
-  },
-  {
-    "appId": 4591900,
-    "name": "Cosmic Crusher Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Incremental game about protecting solar system. Destroy asteroids with a huge arsenal of weapons, upgrade your skills through a massive skill tree, and defend the solar system from hostile alien fleets. How far can you go?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591900/21d9f32cc2ad77d6ee4a47653285bc9b410ce1ef/header.jpg?t=1781184593"
   },
   {
     "appId": 4566050,
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "EDEN95 is the survivorlike where your gun is your engine. Survive escalating waves using the recoil of your gun, gear up in the shop, and grow stronger with every run.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791090/676eb9a5d687909e74456407dca49173e58e6456/header.jpg?t=1780916344",
+    "coop": false
+  },
+  {
+    "appId": 1788710,
+    "name": "Ajedrez una tarde de Otoño",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "chess simulator game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788710/header.jpg?t=1640900259",
     "coop": false
   }
 ];
