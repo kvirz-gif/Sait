@@ -51117,8 +51117,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "4 enter, 1 leaves! Dash, design, and dominate in high-speed neon races! Race against 3 others, choose runners with unique skills, and unleash powerful power-ups. Compete globally in daily time attacks or create your own custom courses to challenge the world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785860/header.jpg?t=1744401370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785860/header.jpg?t=1744401370",
+    "coop": true
   },
   {
     "appId": 2940220,
@@ -55104,8 +55104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An emotional journey about death, family and acceptance. Step into this thrilling narrative driven Action-RPG to experience an exciting combat system and a story tackling deep themes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784430/header.jpg?t=1742994887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784430/header.jpg?t=1742994887",
+    "coop": false
   },
   {
     "appId": 3316450,
@@ -55437,8 +55437,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Join the battle for EDYN, the ultimate multiplayer strategy game. Build settlements, command armies, and unify the realms in epic PvP warfare to etch your legacy into history. Raid, loot, make alliances, and unite to conquer the planet itself, with no Pay-To-Win mechanics to upset the playing field.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784330/header.jpg?t=1740493162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784330/header.jpg?t=1740493162",
+    "coop": true
   },
   {
     "appId": 3294890,
@@ -65773,15 +65773,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177930/84e3f615f31c71de51cabfa17231a3f28a506989/header.jpg?t=1788528690"
   },
   {
-    "appId": 4693240,
-    "name": "Revenant Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Revenant Survivors is a horde survival action roguelite set in a Diablo-inspired dark fantasy world. Tear through endless hordes with hard-hitting combat, absorb souls, steal bosses’ skills, and even take their bodies to become evil incarnate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693240/561a26f45465d00b8ad8d30d8cf848d235c128f2/header.jpg?t=1793444263"
-  },
-  {
     "appId": 4345880,
     "name": "ShootAndJump Demo",
     "kind": "demo",
@@ -71619,8 +71610,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the fray in an intense, fast paced first person shooter experience. Kill using firearms, explosives, drones, and air support. Dominate maps in deathmatch, team, and PVE. Win with tactics - or sheer brutality. Remember: Hundred kills. One arena. Zero rules. May the best player win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784540/header.jpg?t=1712593085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784540/header.jpg?t=1712593085",
+    "coop": true
   },
   {
     "appId": 2504630,
@@ -72411,8 +72402,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "IVRI is a space-station exploration game in which you navigate an eerie, abandoned space station, piecing together the puzzle of the missing crew and uncovering the secrets hidden within the ship's walls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786250/header.jpg?t=1710441292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786250/header.jpg?t=1710441292",
+    "coop": false
   },
   {
     "appId": 2528820,
@@ -74193,8 +74184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Snow Cone Serenade is a short and sweet liminal adventure. Choose your mood and roll the dice to succeed or fail in spicy situations. Enter a cursed snow world to save your sick dog, Jedediah. Unravel a mind-bending mystery to face your innermost fears.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784660/header.jpg?t=1764418990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784660/header.jpg?t=1764418990",
+    "coop": false
   },
   {
     "appId": 2319160,
@@ -74472,8 +74463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Wizzerd Quest is a bite-sized open-world RPG with full split-screen co-op. Its aesthetic is straight out of the mid 1990's, and it's designed to be a fun little excursion without wasting your time. Play the entire game for free with zero microtransactions or DRM!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785800/header.jpg?t=1723704592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785800/header.jpg?t=1723704592",
+    "coop": true
   },
   {
     "appId": 2707900,
@@ -74751,8 +74742,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle Clash is a fast-paced medieval PVP game where 10 unique classes battle for victory. Master each class's abilities, rack up kills, and unlock powerful ultimates to crush your enemies. Dominate the battlefield and lead your way to the win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785480/b5e5cb37302cce39cf7f5c469c2a56b01bcbabec/header.jpg?t=1743851613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785480/b5e5cb37302cce39cf7f5c469c2a56b01bcbabec/header.jpg?t=1743851613",
+    "coop": true
   },
   {
     "appId": 2358050,
@@ -75066,8 +75057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cloud cat simulation operation game. This is a game for people who have lost their cats in real life, in this game, players can DIY their own cat image.Players can run with cat,earn gold coins, buy cat food in the cat star scene, and continue to complete the fate of feeding and accompanying cats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785150/header.jpg?t=1707223979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2785150/header.jpg?t=1707223979",
+    "coop": false
   },
   {
     "appId": 1898120,
@@ -75192,8 +75183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Awakening from a long coma following a training injury, Soldier Basel finds himself alone in an isolated camp on a deserted island surrounded by questions and mystery. He begins to search for answers to uncover the secrets, and whether they are painful truths or terrifying illusions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784980/header.jpg?t=1732647972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784980/header.jpg?t=1732647972",
+    "coop": false
   },
   {
     "appId": 2518680,
@@ -133498,15 +133489,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4692710,
-    "name": "Monologin Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Leo’s twenty-three, working the till and trying to sneak in a little EdenVale... please let whoever just rang the bell be someone who doesn’t know him. This is the free demo of Monologin, the 11th installment in the VAINSANE Anthology, a series of psychological horror visual novels.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692710/61419d48a007386f8df015225af336178319fda3/header.jpg?t=1796712423",
-    "coop": false
-  },
-  {
     "appId": 4860210,
     "name": "Tales of the Trade Demo",
     "kind": "demo",
@@ -134890,5 +134872,23 @@ export const verifiedGames: Game[] = [
     "description": "Run your own game store, by yourself or with your friends! Stock shelves, sell games, and serve customers in this 1-4 player co-op simulator.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711540/c62bdf7d577aede6d5c0ce15838e06278db1a66c/header.jpg?t=1786690574",
     "coop": true
+  },
+  {
+    "appId": 1668420,
+    "name": "Detective AI",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Become a detective and confront an assassin controlled by an artificial intelligence that evolves with each case you investigate.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1668420/header.jpg?t=1632839867",
+    "coop": false
+  },
+  {
+    "appId": 1448880,
+    "name": "Unity Invaders",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Space Action,Casual game,Arcade",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448880/header.jpg?t=1718277758",
+    "coop": false
   }
 ];
