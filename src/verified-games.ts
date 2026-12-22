@@ -34899,8 +34899,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Saddle up for the ultimate survival adventure in the untamed Wild West! Build your homestead, tame the wilderness, bounty hunt the outlaws, and duel against the dangers that lurk on the frontier. Do you have what it takes to be a legend of the West?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730970/1f033c6192211576ae80d2200eafb6cadd29d566/header.jpg?t=1768573233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730970/1f033c6192211576ae80d2200eafb6cadd29d566/header.jpg?t=1768573233",
+    "coop": true
   },
   {
     "appId": 3919020,
@@ -35540,15 +35540,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore the first two puzzle-box dungeons of this hand-drawn RPG with reactive turn-based combat, where bizarre characters each play differently. In search of her father, Charlie has found herself in a world of surreal wonder and BUGS. Finding him is one thing. Leaving is another...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072490/52682b4b3ed4db84febe8d096b88c35255e9fdef/header.jpg?t=1791737584"
-  },
-  {
-    "appId": 4602740,
-    "name": "白銀のユークロニア Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "”Silver Eucronia” is an exploration RPG where you wander through a post-apocalyptic world covered in white. Through interactions with allies, world exploration, and deadly battles against threats, you will witness the conclusion of your own world and carve out the future beyond.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602740/67db5128d8c611732800ad659f90cdbc37f5f1df/header.jpg?t=1793703510"
   },
   {
     "appId": 5067480,
@@ -66606,8 +66597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast paced action RPG where you will fight increasingly difficult waves of enemies, each with unique abilities! You will be fighting various bosses, work on your secondary skills, collect cosmetics for your character and work on your very own island!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730800/bbba8e759e35c5c116599ad525eb7956a97dc9cf/header.jpg?t=1776951507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730800/bbba8e759e35c5c116599ad525eb7956a97dc9cf/header.jpg?t=1776951507",
+    "coop": true
   },
   {
     "appId": 2910500,
@@ -75795,8 +75786,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "FOR LIVE STREAMS ONLY! Coin Pusher Live lets streamers host an interactive arcade coin pusher where viewers drop coins, trigger events, win rewards, and climb the boards using commands like !drop. Customize the machine, fire up Twitch, Kick or YouTube, and let the coin chaos begin.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2731830/79c5e1237074931f3448ae82c8a00d4bcdf7be51/header.jpg?t=1782172022"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2731830/79c5e1237074931f3448ae82c8a00d4bcdf7be51/header.jpg?t=1782172022",
+    "coop": false
   },
   {
     "appId": 2647300,
@@ -76200,8 +76191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Furballer is an arcade game where you take on the role of a puppet football player. Navigate the stage, kicking the ball into the enemy puppets to rack up points and secure the best show. The public will rate your performance live so be sharp, don't miss and keep on kicking ass... or heads !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730090/header.jpg?t=1711662168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730090/header.jpg?t=1711662168",
+    "coop": false
   },
   {
     "appId": 2577320,
@@ -76245,8 +76236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Satori is a Hack &amp; slash game made as a final Master Degree project. Immerse yourself in a world of samurai and mystical creatures in this Japanese Hack &amp; Slash. Master deadly skills as you unleash mayhem and honour in epic battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730020/header.jpg?t=1704823918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730020/header.jpg?t=1704823918",
+    "coop": false
   },
   {
     "appId": 2483250,
@@ -76353,8 +76344,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Thrust into the fray of Blaster Multiplayer, a tactical third-person shooter where strategy meets intense combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2731180/header.jpg?t=1712331386"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2731180/header.jpg?t=1712331386",
+    "coop": true
   },
   {
     "appId": 2727550,
@@ -92823,7 +92814,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nazi Zombies is a cooperative survival game where players fend off escalating waves of Nazi zombies, earning points by killing zombies and repairing barriers to buy weapons, upgrades, perks, and unlock new map areas to maximize their survival.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044350/459aa5c8dd39c8f2cfec052233af0970623d269d/header.jpg?t=1797451924",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044350/459aa5c8dd39c8f2cfec052233af0970623d269d/header.jpg?t=1797793102",
     "coop": true
   },
   {
@@ -133678,15 +133669,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4596760,
-    "name": "Empire Water Works Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4596760/d3dd943d7d7c538c6acf6aa27716b2d1e11a84e5/header.jpg?t=1781869219",
-    "coop": false
-  },
-  {
     "appId": 4725580,
     "name": "Forbidden Love Demo",
     "kind": "demo",
@@ -134181,15 +134163,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4601730,
-    "name": "CryptidCam Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Head into the spooky woods to lure out and take photos of creatures like The Loch Ness Monster, The Loveland Frogman, Jackalope, and more fan favorite cryptids in this short, light hearted photography adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601730/eeee955bf9ef0170c3f9b2bda83c9ccd61e165aa/header.jpg?t=1791981501",
-    "coop": false
-  },
-  {
     "appId": 4842770,
     "name": "Thirsty Snail Demo",
     "kind": "demo",
@@ -134631,15 +134604,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4601050,
-    "name": "County of Fortune Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build an entire medieval county, not just a city. Found villages across a wide, varied landscape, weave trade along rivers and roads, and guide mayors, noble houses, and cultures as your region comes to life. A city-builder on a much bigger scale, no two counties are alike.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601050/6b8c2dd52dacc41d94cebf167ff0ba00fdacd661/header.jpg?t=1797854371",
-    "coop": false
-  },
-  {
     "appId": 4729840,
     "name": "GemCraft - Legacy Collection Demo",
     "kind": "demo",
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "chess simulator game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788710/header.jpg?t=1640900259",
+    "coop": false
+  },
+  {
+    "appId": 4753390,
+    "name": "Bloody Grids Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A single move to carve a path through blood.Use the information on the grid to avoid, fight, and devour unseen enemies in this Minesweeper-style puzzle adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753390/061e4ceeb80a5674c349ed0b46407dd04b480049/header.jpg?t=1783466854",
+    "coop": false
+  },
+  {
+    "appId": 4787990,
+    "name": "VESSOUL Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787990/4fe6b22a96120798999afd7142e3e6db8a5e2a0c/header.jpg?t=1780841652",
+    "coop": false
+  },
+  {
+    "appId": 4643450,
+    "name": "Construcubes Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Grab, move, rotate and connect bricks to build many cute objects ! Follow instructions to build things such as a flower, a robot or a little wood shack ! Available for PC, and for VR with Oculus Quest 2 and 3.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4643450/70c540a38420451a35c4c8d3f16359f8b889a8f8/header.jpg?t=1780835878",
+    "coop": false
+  },
+  {
+    "appId": 4738870,
+    "name": "Directive 220 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738870/ba0c12e6bcdec521214ca9e79ee75e20f9aaf5cf/header.jpg?t=1788372311",
     "coop": false
   }
 ];
