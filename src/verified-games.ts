@@ -55905,8 +55905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play the first game of many! Wittle Mistakes is a mechanics-based third-person 3D adventure where players navigate the trials of infancy within the Mother Corporation. Unveil the dark secrets that Mother has been hiding. The playpen awaits! Built by an insane two-man team.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2798430/header.jpg?t=1731539761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2798430/header.jpg?t=1731539761",
+    "coop": false
   },
   {
     "appId": 2351660,
@@ -70431,8 +70431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "IntroSpection is a top-down bullethell-like action game about a man forced to confront his past. Delve into memories and blast through waves of inner demons as you explore one man's mental purgatory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2796590/header.jpg?t=1714936793"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2796590/header.jpg?t=1714936793",
+    "coop": false
   },
   {
     "appId": 2899060,
@@ -74454,8 +74454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Icy Incline&quot; is a experience where you control a penguin sliding through 24 icy trails. Race against time, avoid obstacles, and find the best route for the fastest time and reach the end of each trail. See your performance with stats like best score, worst score, and crashes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2797900/header.jpg?t=1744945918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2797900/header.jpg?t=1744945918",
+    "coop": false
   },
   {
     "appId": 2785800,
@@ -74526,8 +74526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an online game about the scene of the High School Affiliated to the Normal University. If you meet a classmate of the Middle School Affiliated to the Normal University in the scene, remember to say hello.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2797170/header.jpg?t=1789535852"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2797170/header.jpg?t=1789535852",
+    "coop": true
   },
   {
     "appId": 2634770,
@@ -74598,8 +74598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Sci-Fi Mystery Visual Novel. Nine people are trapped in an underground research facility, forced to play a game of life and death. Check your log to find the truth that connects those apparent strangers - if you even want to, that is.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799320/header.jpg?t=1787433153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799320/header.jpg?t=1787433153",
+    "coop": false
   },
   {
     "appId": 2491720,
@@ -74733,8 +74733,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Want to open a blind box? Want to DIY match equipment? Do you want to hatch phantom beast elves? Are you bored and even want to catch a big lobster? Become the Phantom Beast Knight, and you will personally compose the adventure and thrilling fantasy of the other world continent!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799740/header.jpg?t=1709279836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799740/header.jpg?t=1709279836",
+    "coop": true
   },
   {
     "appId": 2785480,
@@ -74886,8 +74886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A turn-based strategy game. Command a team with swordsmen, archers, and mages, strategically navigating grid maps. Unleash unique actions to defeating enemies. Master tactics, minimize damage, and conquer in this immersive strategy adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2798420/header.jpg?t=1715789929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2798420/header.jpg?t=1715789929",
+    "coop": false
   },
   {
     "appId": 2778980,
@@ -97039,15 +97039,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835940/feb5ac595c643b581e170e5f851e2ab381617e0f/header.jpg?t=1781218103"
   },
   {
-    "appId": 4725850,
-    "name": "Pubes Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A 3D action game where you control a strand of body hair and move around a 3D room! Use the unique fluffy floating and sticking abilities of body hair to safely reach your destination!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725850/d1793beeb31b9c37a00d37e538f26e6489b3edf5/header.jpg?t=1781209012"
-  },
-  {
     "appId": 4621160,
     "name": "CyberZ: Energy Wars Demo",
     "kind": "demo",
@@ -106341,7 +106332,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Stalks Stalks Stalks is a turned based, competitive, &quot;stock simulation&quot; where you hope to make more money than every one else. If you play by yourself, you'll always win! Try your luck against friends or strangers, and you'll likely lose!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1821800/header.jpg?t=1795797134",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1821800/bdc6ae7313cae6d3eab3d44bf1e61d56244c454b/header.jpg?t=1797815616",
     "coop": true
   },
   {
@@ -133426,15 +133417,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4720420,
-    "name": "Синеморск oil inclusive Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A visual novel about an environmental disaster. Coordinate volunteers, make difficult decisions, and try to survive as you try to save a coastal town dying from an oil spill.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720420/4511604dd536a825e1d76d1a429b691c3c7d49ab/header.jpg?t=1783327990",
-    "coop": false
-  },
-  {
     "appId": 1929630,
     "name": "Eragon's Tale",
     "kind": "free",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766350/9317ce9275cc383c9258f101e45d3b40e5a7e456/header.jpg?t=1780550317",
+    "coop": false
+  },
+  {
+    "appId": 1682490,
+    "name": "Slender Threads: Prologue",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In this paranormal point-and-click adventure, a traveling salesman races to stop a string of horrific deaths in a quiet seaside town—before he’s next.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682490/header.jpg?t=1730128160",
+    "coop": false
+  },
+  {
+    "appId": 1739400,
+    "name": "Chicken Duty",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You've agreed to watch over the neighbor's chicken while they're away, and now you must lead it to safety as quick as possible!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739400/header.jpg?t=1631705345",
     "coop": false
   }
 ];
