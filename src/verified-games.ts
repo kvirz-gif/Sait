@@ -29372,9 +29372,9 @@ export const verifiedGames: Game[] = [
     "name": "Crystal Conquest",
     "kind": "free",
     "genre": "Action",
-    "description": "Crystal Conquest is a free-to-play VR game where you control the elements and battle for victory. Harness the power of fire, water, earth, and air in epic 3v3 MOBA-inspired combat or intense dueling modes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1797536168"
+    "description": "Crystal Conquest is a free-to-play VR game where you control the elements and battle for victory. Harness the power of fire, water, earth, and air in epic 3v3 MOBA-inspired combat, intense duels, and a soloable tower defense mode!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786380/9bd4ac4923e45376ff61f5590cad0382104a39ba/header.jpg?t=1797536168",
+    "coop": true
   },
   {
     "appId": 4191440,
@@ -71421,8 +71421,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You play in a SciFi environment with LowPoly graphics, engaging in Tower Defense. Manage resources! Each round introduces more enemies that you must defeat. Build resource ships in the factory and simultaneously construct towers on the platforms to fend off the adversaries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786490/header.jpg?t=1712914650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786490/header.jpg?t=1712914650",
+    "coop": false
   },
   {
     "appId": 2825180,
@@ -71862,8 +71862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A former agent. A past that won't stay buried. Your choices shape Blake Turner's mood and his mood reshapes the story, the world, and even the music itself. A psychological, choice-driven adventure of betrayal, identity, and redemption.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788060/header.jpg?t=1781888505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788060/header.jpg?t=1781888505",
+    "coop": false
   },
   {
     "appId": 2253160,
@@ -72042,8 +72042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the fictional, baby themed chatbot, ChatBBT, in this short, story driven adventure to the heart of the psyche, led by none other than software's leading assistant, Binderclippy. Go ahead... Ask 'BBT something! Anything!!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788340/header.jpg?t=1713714136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788340/header.jpg?t=1713714136",
+    "coop": false
   },
   {
     "appId": 2692210,
@@ -72159,8 +72159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Loop Theory is a horror game in which every minute spent in the game changes your idea of the story. Take on the role of a character with a mysterious past and find out about what happened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787960/header.jpg?t=1764296211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787960/header.jpg?t=1764296211",
+    "coop": false
   },
   {
     "appId": 2837470,
@@ -74121,8 +74121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Mrs. Chen is asked to pick up some documents; these documents reside at the University of Tokyo where she used to work. Upon her picking up these documents, she engages with audio recordings and diary entries that tells her what exactly took place in the experimentation room.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787890/header.jpg?t=1719015844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787890/header.jpg?t=1719015844",
+    "coop": false
   },
   {
     "appId": 2831340,
@@ -74661,8 +74661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the enchanting 'Kittenrock Cats - A Hidden Object Game' resort! Uncover hidden kitties in a captivating mountain setting, complete with nature, cabins, and campgrounds. Delve into charming mini-stories and find surprises in a world that's playfully inviting!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786450/79b17044427bb375606b94dca287a0865750fc20/header.jpg?t=1772033260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786450/79b17044427bb375606b94dca287a0865750fc20/header.jpg?t=1772033260",
+    "coop": false
   },
   {
     "appId": 1678150,
@@ -74832,8 +74832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Battle Babes is a fast-paced, free-to-play single-player turn-based strategy card game. Collect, strategize, and battle your way to victory with 3+ hero powers! Experiment with 600+ unique cards, each with their own special abilities. Customize your decks and challenge AI decks to a fight!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787350/d4261813beb5be9f5b03e53b18a22d8d156bbf83/header.jpg?t=1793137287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2787350/d4261813beb5be9f5b03e53b18a22d8d156bbf83/header.jpg?t=1793137287",
+    "coop": false
   },
   {
     "appId": 2732970,
@@ -104020,7 +104020,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "《新熱血江湖：世界》是由熱血江湖IP正版授權的武俠大世界MMO，暌違20年，它不僅是情懷的迴響，更是一段重燃熱血、再續前緣的全新江湖傳奇！那些曾陪伴你度過無數日夜的經典特色，將在《新熱血江湖：世界》中以全新的面貌一一重現，帶你再次蒞臨熱血沸騰、恩怨分明的江湖世界。",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3923300/396b4b980a92191cdb1fdacf74931625fd2a5836/header.jpg?t=1791443482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3923300/59388460cfc71d1084c0fec3d18726b8dbd8cb9f/header.jpg?t=1797930098"
   },
   {
     "appId": 5255280,
