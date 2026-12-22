@@ -2315,8 +2315,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GOALS is a fast, responsive football game built for pure skill, real competition, and a global community. Gameplay first, free to play, crossplay and unique players. No excuses - just football.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753000/fcf6189d8220eb23dc5db0d19a1dc0c70e018f3b/header.jpg?t=1797418421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753000/fcf6189d8220eb23dc5db0d19a1dc0c70e018f3b/header.jpg?t=1797418421",
+    "coop": true
   },
   {
     "appId": 1292630,
@@ -28986,8 +28986,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up as 3, fight 4 rival parties for treasure and escape alive! Dungeon RPG",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753740/a0d499459156ac34bce35147622ea46052f5fbc0/header.jpg?t=1795604132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753740/a0d499459156ac34bce35147622ea46052f5fbc0/header.jpg?t=1795604132",
+    "coop": true
   },
   {
     "appId": 3396120,
@@ -57718,15 +57718,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262820/eb2e4e804a71ee621169eafedbf216d65c6fa3d6/header.jpg?t=1796080799"
   },
   {
-    "appId": 4650540,
-    "name": "Dino Epoch: Fantasy Tale Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "《Dino Epoch Fantasy Tale》A boy who chases mythical beasts in ring-toss adventures explores a brand-new world of fantasy creatures, awakens dormant unknown powers, captures companions across the uncharted realm, uncovers the technological secrets of this fantasy world, builds an ideal homeland.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650540/2bfb3d3dcb48f4c58d1ed4a41070fd80b0832253/header.jpg?t=1792553607"
-  },
-  {
     "appId": 5214440,
     "name": "Mortal Realm Survivors Demo",
     "kind": "demo",
@@ -70161,8 +70152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse in a virtual world, battle hordes, and level up in our roguelike game. Face intense challenges, upgrade your character, unlock unique abilities, and acquire powerful gear. Ready for the adventure? Gear up, and explore this captivating roguelike realm for a new challenge in every game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753130/header.jpg?t=1739866923"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753130/header.jpg?t=1739866923",
+    "coop": false
   },
   {
     "appId": 2900060,
@@ -71826,8 +71817,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The protagonist, Fish Xiaoshan, returns from his studies abroad, but finds that his sister has disappeared for no apparent reason. ... He suspects that there is another reason for her disappearance, so he begins to investigate. ... In the face of the many obstacles, what should he choose to do?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752840/header.jpg?t=1712194718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752840/header.jpg?t=1712194718",
+    "coop": false
   },
   {
     "appId": 2570390,
@@ -74517,8 +74508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Discover a world overrun with robots, and play as a defective bot who tries to find a way to flee the facility. Find others who are the same kind, free them, and escape the laboratory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752930/header.jpg?t=1708690024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752930/header.jpg?t=1708690024",
+    "coop": false
   },
   {
     "appId": 2240300,
@@ -74796,8 +74787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Meteora's Mystic Merge is a puzzle game based on the famous Suika game but with abilities added on top. Instead of fruits it uses a variety of vtubers as assets. Combine two characters to slowly get to the final one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751810/header.jpg?t=1718981543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751810/header.jpg?t=1718981543",
+    "coop": false
   },
   {
     "appId": 801550,
@@ -74868,8 +74859,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Adapta Solva is a short puzzle platformer adventure. Play as an Adaptarian to absorb elements from magical shrines to solve puzzles and overcome obstacles. Uncover the truth behind your creation in a world laid to ruin by an unknown cause.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752680/77d63c33f6580d5c9348d53bc3d02e54c1530a1a/header.jpg?t=1787921727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752680/77d63c33f6580d5c9348d53bc3d02e54c1530a1a/header.jpg?t=1787921727",
+    "coop": false
   },
   {
     "appId": 2801010,
@@ -75840,8 +75831,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore Melior's military base in Secrets Under Eco; a 3D FPS pure metroidvania experience. Find equipment and fight enemies with unique wall-bouncing combat to escape the building and country that was once called home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751850/header.jpg?t=1718364545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751850/header.jpg?t=1718364545",
+    "coop": false
   },
   {
     "appId": 2619250,
@@ -75948,8 +75939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A fast-paced, challenging 2D top-down mini-roguelike with random levels and 30+ powerups. No two plays are ever the same and completely free-to-play. Avoid the many perils, collect copious loot and slay the final boss to escape the mini dungeon in Bitty Knight...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751370/header.jpg?t=1707884403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751370/header.jpg?t=1707884403",
+    "coop": false
   },
   {
     "appId": 2722310,
@@ -96910,7 +96901,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to Baking Master! This is a co-op roguelike management simulation game with a warm and comforting art style. Become an adorable animal chef and run a busy bakery with friends locally or online.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807940/1223ee4069194b49d29a942646ed655beac2768d/header.jpg?t=1781434725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807940/1223ee4069194b49d29a942646ed655beac2768d/header.jpg?t=1797681777"
   },
   {
     "appId": 4822280,
@@ -96991,7 +96982,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fan-made 3D fighting game set in the Touhou Project universe! Unease once again shrouds Gensokyo, as terrifying rumors intertwine with the rising craze of 'Celestial Cultivation'!? End this chaos with dazzling combos and tactical mastery！",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797760/59080aa88a41c23d5abe9a6530311a68b1d9ceeb/header.jpg?t=1781578978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797760/45bb4ee4e60b30118afedbda45cfeb485e8318ce/header.jpg?t=1797835702"
   },
   {
     "appId": 4625930,
@@ -133507,15 +133498,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4653500,
-    "name": "Zentrya Dungeon Dive Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4653500/567e3a4ae646dc43019d4c3a8db1bc44a587c6b1/header.jpg?t=1782143402",
-    "coop": false
-  },
-  {
     "appId": 4632930,
     "name": "Sun Catcher Demo",
     "kind": "demo",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "FLOW is an extremely short psychological horror adventure video game. Wake up in the shoes of Flo, a 19-year-old, and embark on an adventure into a strange and wonderful world. The more you investigate, the more you can learn about the truth behind the universe.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1617390/header.jpg?t=1688497297",
+    "coop": false
+  },
+  {
+    "appId": 4752320,
+    "name": "ELEMENTAL RUN Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "ELEMENTAL RUN is a first-person 3D endless runner. Navigate through increasingly dense traffic and survive as long as possible. By jumping, sliding,at the right moments.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752320/38765c8b06aa0b6c926cc36991c89072a90b8cad/header.jpg?t=1780671789",
+    "coop": false
+  },
+  {
+    "appId": 4806400,
+    "name": "Forest of Numbers Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Guide a hungry little monster through arcade-style number challenges by eating correct answers, avoiding danger, and building high scores in a colorful educational adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806400/75a2f67c6e30fc09f14ca8b1de71a706f9278ab3/header.jpg?t=1780669417",
     "coop": false
   }
 ];
