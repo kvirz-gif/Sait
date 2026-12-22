@@ -58551,8 +58551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defend the Oval Office from an endless alien invasion by harnessing the abilities of your favorite (or least favorite) U.S. Presidents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2761240/header.jpg?t=1729302456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2761240/header.jpg?t=1729302456",
+    "coop": true
   },
   {
     "appId": 2840800,
@@ -70809,8 +70809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Compete in an online multiplayer game to build the tallest tower within the time limit! Once your tower is built, it will undergo a durability test. If you prioritize height too much, your carefully constructed tower might topple during the test... The key to victory is combining various blocks!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2762530/header.jpg?t=1721392545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2762530/header.jpg?t=1721392545",
+    "coop": true
   },
   {
     "appId": 2455080,
@@ -70917,8 +70917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Toing's Pops 2 is a singleplayer adventure horror game. Save your friend from his isolation while unlocking the secrets to Chardonnay's plans. Become empowered, and prepare to end this all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2759820/header.jpg?t=1751023624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2759820/header.jpg?t=1751023624",
+    "coop": false
   },
   {
     "appId": 2839600,
@@ -71052,8 +71052,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Aurora Hills: Chapter 1 is the first part in series of point and click puzzle adventure games. Follow the journey of Ethan Hill, a park ranger tasked with investigating strange disappearances from the region to uncover the mystery of Aurora Hills!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2762230/4dfcf2bda1e9aa0a18852baee8d036e854ea58ba/header.jpg?t=1788448302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2762230/4dfcf2bda1e9aa0a18852baee8d036e854ea58ba/header.jpg?t=1788448302",
+    "coop": false
   },
   {
     "appId": 2905940,
@@ -75039,8 +75039,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Gothic Virtual Tabletop is a virtual tabletop application that can be customized to support nearly any TTRPG or Wargame.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2757850/header.jpg?t=1760806395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2757850/header.jpg?t=1760806395",
+    "coop": true
   },
   {
     "appId": 2461070,
@@ -75642,8 +75642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fantastic but difficult Bullet Hell. Shoot enemies all around. Experience the unique 'Bullet Absorb' system by stop firing, change threaten to your energy. Get ability upgrade through 8 levels with well-designed atmosphere.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763200/header.jpg?t=1706101327"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763200/header.jpg?t=1706101327",
+    "coop": false
   },
   {
     "appId": 2626910,
@@ -75750,8 +75750,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this twist on minesweeper, find all treasures while avoiding mines to clear stages. Use items, deduce from nearby counts, or guess to identify tiles. Features a large-scale mode with multiple stages leading to a final treasure, and a small-scale mode focused on deducing a single stage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2758320/header.jpg?t=1706000550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2758320/header.jpg?t=1706000550",
+    "coop": false
   },
   {
     "appId": 2731830,
@@ -75849,8 +75849,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ingression: The Portal Trial offers a sneak peek into the immersive world of precision platforming with portals. Experience the prologue of the full game for free, tackling not only the initial levels but also venturing into more challenging stages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2761970/header.jpg?t=1725135326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2761970/header.jpg?t=1725135326",
+    "coop": false
   },
   {
     "appId": 2560120,
@@ -98035,7 +98035,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build miniature diorama scenes, piece by piece. Complete beautiful book nooks as you place furniture, decorations, and small details. Relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530570/0b37e5a78e82b7c76d5d133508e3115fedf58267/header.jpg?t=1792063809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530570/0b37e5a78e82b7c76d5d133508e3115fedf58267/header.jpg?t=1797240734"
   },
   {
     "appId": 4800140,
@@ -128224,15 +128224,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4666690,
-    "name": "The Assessment Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An archaeologist is hired to assess a forgotten castle and uncovers the truth behind the human sacrifices entombed within its walls. Perform rituals, release trapped souls, and explore Gabrielle's most painful memories, corrupted by the castle's spirits.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666690/969432b0a08c007050ead09964331b169dbb56fe/header.jpg?t=1790107330",
-    "coop": false
-  },
-  {
     "appId": 5049690,
     "name": "Pixel Ball Demo",
     "kind": "demo",
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Guide a hungry little monster through arcade-style number challenges by eating correct answers, avoiding danger, and building high scores in a colorful educational adventure.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806400/75a2f67c6e30fc09f14ca8b1de71a706f9278ab3/header.jpg?t=1780669417",
+    "coop": false
+  },
+  {
+    "appId": 4784990,
+    "name": "American Revolutionary War Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784990/d9ec82f191a314ff3f17732b6ebd103c3526b9b9/header.jpg?t=1780613771",
     "coop": false
   }
 ];
