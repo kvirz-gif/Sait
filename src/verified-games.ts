@@ -74121,8 +74121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "NOVA CORE CHAOS is a chaotic co-op cooking game for one to five players. Play as one of five unique classes and follow the recipes to make energy cores. Give these to your customers to help them evolve into Novas!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738480/header.jpg?t=1709568013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738480/header.jpg?t=1709568013",
+    "coop": true
   },
   {
     "appId": 2843090,
@@ -74607,8 +74607,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Moon Rider is a road adventure not only through picturesque landscapes but also within the depths of the human soul. You are a motorcyclist fleeing from your problems. Encounter strangers in visual novels and answer soul-searching questions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736200/header.jpg?t=1708580489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736200/header.jpg?t=1708580489",
+    "coop": false
   },
   {
     "appId": 2387280,
@@ -75111,8 +75111,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "YOU CONTROL THE FOUND FOOTAGE. Another tape has been leaked, this time a recording of a training protocol. By answering questions and resisting jumpscares, can you beat the Entity Exam?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2737580/header.jpg?t=1707335101"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2737580/header.jpg?t=1707335101",
+    "coop": false
   },
   {
     "appId": 2749060,
@@ -75975,8 +75975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "“A retro-pixel arcade game, where the objective is to transport Czech ships to an island while other players or AI try their best to prevent him from doing so, utilizing obstacles such as sharks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2737160/header.jpg?t=1705703619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2737160/header.jpg?t=1705703619",
+    "coop": true
   },
   {
     "appId": 2018820,
@@ -76083,8 +76083,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Legendary Hoplite: Arachne’s Trial is a combination of Tower Defense and Action RPG. Upgrade your army, get the best gear, and craft unique strategies across 10 levels. Face Arachne, and seamlessly transfer progress to the main game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738430/header.jpg?t=1743024284"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738430/header.jpg?t=1743024284",
+    "coop": false
   },
   {
     "appId": 2700510,
@@ -93652,7 +93652,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fast paced FPS roguelike with an emphasis on movement. Imbue your weapon with unique effects that make each run different. Survive a variety of arenas, enemies, and boss fights. Are you able to stay ahead of the curve and complete all your trials?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686760/9aff1c5f93aa85f262731be9f6a7c659970f223a/header.jpg?t=1791630934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686760/add7756baf6d0491ee5c56f3e9a6b9fe53382dfd/header.jpg?t=1797583078"
   },
   {
     "appId": 4809840,
@@ -94156,7 +94156,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "You are the cursor. Swarms of corrupted processes want you deleted. A bullet-heaven roguelite where upgrades read like code, your Twitch chat votes on your build and a hidden room leads where no bullet heaven goes. Then the machine itself wakes up. Survive the swarm. Break the system.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828970/7cbe4e4159c1c293d8903a6c3ffafda597b2f692/header.jpg?t=1793981643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828970/7cbe4e4159c1c293d8903a6c3ffafda597b2f692/header.jpg?t=1797772741"
   },
   {
     "appId": 4523540,
@@ -130348,15 +130348,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4615390,
-    "name": "Blind Phobia Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You are blind and trapped in an infinite hospital corridor. Use your guide cane and other senses to detect anomalies, question illusions, and find a way out.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4615390/13f040a8dd40831c7b7c48feed9d021eb4663c76/header.jpg?t=1787836015",
-    "coop": false
-  },
-  {
     "appId": 5039250,
     "name": "Spell Unbound Demo",
     "kind": "demo",
@@ -134667,15 +134658,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4618490,
-    "name": "Cubepathy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn yourself into a platform so your teammate can reach impossible jumps. Become a bouncy cube and launch them across huge gaps. Work together to solve platforming challenges that neither of you can overcome alone.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618490/464b336ba8b06ff827c0274687cd9578bf5b3157/header.jpg?t=1781261959",
-    "coop": true
-  },
-  {
     "appId": 4781410,
     "name": "Catnip Craze Demo",
     "kind": "demo",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Little girl, her stick and an adventure in a 2D card collecting action platformer!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788700/header.jpg?t=1678245872",
+    "coop": false
+  },
+  {
+    "appId": 4794800,
+    "name": "A Knight of Lothen Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Hack n Slash your way out of the first level of the game with some epic metal music.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794800/19898270cd3c9e04860775ddb0887b3105b3a63b/header.jpg?t=1780763081",
+    "coop": false
+  },
+  {
+    "appId": 4774330,
+    "name": "Do NOT Press Me Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774330/2c22e96aae82975a7bec40018d49055bae2a1a71/header.jpg?t=1780762666",
     "coop": false
   }
 ];
