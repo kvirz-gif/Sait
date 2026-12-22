@@ -58587,8 +58587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the past, the world was almost invaded by zombies.You will play the commander of the remaining survivor camp, searching for hope for the last surviving companions, forming and assigning your special police squad to explore this post-apocalyptic world filled with zombies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2705230/header.jpg?t=1794316689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2705230/header.jpg?t=1794316689",
+    "coop": false
   },
   {
     "appId": 2595160,
@@ -59901,8 +59901,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Inspired by old-school platforming games, On the Bubble is an action-packed 3D platformer for fans of fast-paced games. The level editor allows anyone to make and share their own creations to be completed at breakneck speeds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707350/header.jpg?t=1750195506"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707350/header.jpg?t=1750195506",
+    "coop": false
   },
   {
     "appId": 3199040,
@@ -67434,8 +67434,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scale a massive colossus in this action-adventure climbing game. Find your way through atmospheric scenery and master your climbing skills. Atan was made by third year students of Breda University. Winner of the 2025 BAFTA Student Award!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707360/header.jpg?t=1751467821"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707360/header.jpg?t=1751467821",
+    "coop": false
   },
   {
     "appId": 2997240,
@@ -71673,8 +71673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "The official game of the America’s Cup e-Series. Experience the power of yacht racing in a world class sailing simulation! Take the helm of high-tech foiling AC40 yachts in fleets of up to 8 players, with this authentic pro sailing experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706370/c0d4a2a31d02b6a087eb1f982715b93a0410a27a/header.jpg?t=1763411500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706370/c0d4a2a31d02b6a087eb1f982715b93a0410a27a/header.jpg?t=1763411500",
+    "coop": true
   },
   {
     "appId": 2632080,
@@ -71709,8 +71709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alice Through the Fey Realm is an enchanting isometric narrative adventure that puts you into the shoes of Alice. A compelling adventure unfolds as you awaken in the mysterious Fey Realm and embark on a quest to discover the key to your journey home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707340/header.jpg?t=1758809573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707340/header.jpg?t=1758809573",
+    "coop": false
   },
   {
     "appId": 2784540,
@@ -75759,8 +75759,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A concise VR experience inspired by the game &quot;Aviators.&quot; Take control of the upper turret gun on a bomber and fend off attacks from German fighters. Visit a virtual hangar of the Polish air wing and learn more about the events depicted in the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707150/header.jpg?t=1727877836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707150/header.jpg?t=1727877836",
+    "coop": false
   },
   {
     "appId": 787760,
@@ -76461,8 +76461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A childhood friend has been missing for as long as you can remember. You decide to investigate the abandoned town in which he used to live only to find something truly unexpected and even more so unexplainable. Have you got what it takes to find out what happened to Chris Williams?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706960/header.jpg?t=1706819508"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706960/header.jpg?t=1706819508",
+    "coop": false
   },
   {
     "appId": 2061750,
@@ -78378,8 +78378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Liam FitzRoy kills everyone The game Part Zero is a 2d shooter with enemies that will attack you in their own way while you have dialogues, choose different endings and try to understand why you are shooting at them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704290/header.jpg?t=1797377338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704290/header.jpg?t=1797377338",
+    "coop": false
   },
   {
     "appId": 2573610,
@@ -78468,8 +78468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prepare for an interstellar showdown like no other in a gripping roguelike top-down twin-stick shooter set in the vast depths of space. Pilot your advanced starship, engaging in relentless battles against hordes of alien adversaries. Destroy, Collect, Upgrade, Die, Unlock, Repeat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704660/header.jpg?t=1702338161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704660/header.jpg?t=1702338161",
+    "coop": false
   },
   {
     "appId": 2451730,
@@ -85831,7 +85831,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "1990. End of an era. Glam metal is on the ropes and one band is thrashing the local music scene. Fight for freedom from the mediocrity of your high school life, turning foes into fans while making lyrical choices during battle to create your own rock anthems. Turn-based tactics turned up to eleven!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831790/cce8b33323fc3291cb3370c5120d284231a19927/header.jpg?t=1795096029"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831790/cce8b33323fc3291cb3370c5120d284231a19927/header.jpg?t=1797525372"
   },
   {
     "appId": 4855470,
@@ -85993,7 +85993,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Hi, down for some bugs and unfinished features? Perfect! Play our community game, craft your world, be part of the development and have fun! We create what we want. Thanks, let's make a cool game together! :)",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/aaa7750334b4aa4ee9bc6ae58c6cf00029fc789b/header.jpg?t=1797461699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/3efce0eb760c7dd52666d73a46d4574af77d73b5/header.jpg?t=1797870698"
   },
   {
     "appId": 4858920,
@@ -86200,7 +86200,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight your friends as clumsy, half-boiled eggs in this fast, chaotic physics-based party game for 1-4 players. Fire your yolk or grab whatever you can to knockout your enemies and scramble your way to victory across compact, hazardous arenas built for short, ridiculous rounds!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791950/3b4c0bef406a2eca42a32a7a797ad86548e49c9c/header.jpg?t=1796909322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791950/3b4c0bef406a2eca42a32a7a797ad86548e49c9c/header.jpg?t=1797550798"
   },
   {
     "appId": 4923670,
@@ -94051,15 +94051,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4550160/e59dad8f58b702270161a88e0c68487dbc3fafce/header.jpg?t=1794634869"
   },
   {
-    "appId": 4445980,
-    "name": "Educational Family Games Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play 10 selected games on Candy Land in this 1–4 player local family demo, solo against AI or together on the same PC. Fully voiced in 19 languages. The full game includes 80 games, 5 boards, Quick Games Championship, achievements, and many more options.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4445980/35779bdec6a6ae79643c186060d85100c197f12a/header.jpg?t=1784287423"
-  },
-  {
     "appId": 4800710,
     "name": "The Letter Demo",
     "kind": "demo",
@@ -101348,15 +101339,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785650/0cb0582610a785fd02e98f7c3cf91dc5beb14a94/header.jpg?t=1781719792"
-  },
-  {
-    "appId": 4441050,
-    "name": "AKIBA LOST Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Thirteen years ago, six girls vanished in Akihabara in the unsolved case “The Akiba Vanishing”. Daiki Shinjo announces a live-action game based on the incident, gathering six women who embody Akihabara’s subculture. But their story begins to seep into reality. Can AKIBA LOST be finished?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4441050/fd7c66f078eca6d2eba04cf046d1228874a3280f/header.jpg?t=1792483989"
   },
   {
     "appId": 4750080,
@@ -129655,15 +129637,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4445890,
-    "name": "DRAGON QUEST MONSTERS: The Withered World DEMO",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "The free playable demo of DRAGON QUEST MONSTERS: The Withered World allows you to experience the game from the start of the story up to the conclusion of events in Witherwood as you get to grips with recruiting, raising, and synthesizing monsters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4445890/35e661519ea0bd8eab3d771b21dac1d66babba88/header.jpg?t=1795769284",
-    "coop": false
-  },
-  {
     "appId": 5216660,
     "name": "Anthill Wars: Ant Colony Sim Demo",
     "kind": "demo",
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Nia and The Abyss is an Underwater Creature Collector, Cleanup, Farming, and Ecosystem Sim. Clean pollution, cultivate plants, attract and evolve marine life. Restoring balance to a responsive ocean.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4756530/4b29e87e544a466ad2def4813715580537953a2c/header.jpg?t=1793551742",
+    "coop": false
+  },
+  {
+    "appId": 1839960,
+    "name": "Dead End Aegis: Gaiden",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A squad of magical girls are the Earth's only defense against an alien invasion.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839960/header.jpg?t=1730123341",
+    "coop": false
+  },
+  {
+    "appId": 1844340,
+    "name": "超越海盗",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "《超越海盗》是一款一款策略类冒险游戏，玩家通过管理船员，探索岛屿，挖掘宝藏，探索各个地区，不断收集新的设备与武器，击败更强的敌人，深挖背后关于神的故事。目前无力维护中，仅作纪念。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844340/header.jpg?t=1779030436",
+    "coop": false
+  },
+  {
+    "appId": 1769510,
+    "name": "FEWAR-DVD",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A rapid arcade game. Avoid the swords. Find the key. Enter the portal. It's a migraine.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769510/header.jpg?t=1691493223",
     "coop": false
   }
 ];
