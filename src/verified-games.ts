@@ -19392,8 +19392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "We combined various novel chess variants together in a single game. Time travel your pieces to new timelines! Cast spells to secure an advantage! Navigate around slimes following cellular automata rules!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790870/889d68d097d9f73850f3f9f8f83edff2756ec52e/header.jpg?t=1792207354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790870/889d68d097d9f73850f3f9f8f83edff2756ec52e/header.jpg?t=1792207354",
+    "coop": true
   },
   {
     "appId": 4598810,
@@ -24423,8 +24423,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A tactical turn-based board game where two players duel 1v1 using movement cards instead of fixed rules. Each turn, cards are exchanged, forcing constant adaptation as you maneuver your pawns to capture the enemy King or invade their Base before they outplay you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2789730/c9134e4433701daf785b3eb2ac87adc1b49bfeea/header.jpg?t=1772762421"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2789730/c9134e4433701daf785b3eb2ac87adc1b49bfeea/header.jpg?t=1772762421",
+    "coop": true
   },
   {
     "appId": 4414420,
@@ -45870,8 +45870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sirocco is an infinitely replayable 5v5 arena. Rally your team as you swap abilities mid-match, craft unique builds and load up auto-firing weapons as you craft strategies on the fly. No rules — just fun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790090/header.jpg?t=1770067372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790090/header.jpg?t=1770067372",
+    "coop": true
   },
   {
     "appId": 3394250,
@@ -49866,8 +49866,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game that was created 20 years ago with RPG MAKER 2000 has been remade in the latest RPG MAKER UNITE!(←the story setting, but it's true that RPG MAKER UNITE was made!) Let's enjoy this new RPG Maker experience, which fuses nostalgia and chaos!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788440/aa1499926d65e0e7fa96996ee5f1a2e36f560cdf/header.jpg?t=1743738863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788440/aa1499926d65e0e7fa96996ee5f1a2e36f560cdf/header.jpg?t=1743738863",
+    "coop": false
   },
   {
     "appId": 3432510,
@@ -70773,8 +70773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Mini Settlers: Prologue is a free version of Mini Settlers. In this minimalist city builder, settle islands, construct cities, and design efficient logistic networks to fulfill your buildings' needs and fuel population growth to adventure into new worlds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788870/header.jpg?t=1778506149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788870/header.jpg?t=1778506149",
+    "coop": false
   },
   {
     "appId": 2868260,
@@ -71277,8 +71277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Only a few will make it to the top! Ride, jump, and fly either solo or with friends, in this virtual reality game! Mastering your cart control skills is essential to reach the island's highest peaks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2789400/header.jpg?t=1721235289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2789400/header.jpg?t=1721235289",
+    "coop": true
   },
   {
     "appId": 2558560,
@@ -75003,8 +75003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the adrenaline-fueled world of Neon Nova, a cutting-edge Neon Arena Ship Shooter! Experience intense arena battles, unlock customizable ships with vibrant neon skins, and dominate diverse game modes. Are you ready to be the master of the neon universe? Jump in now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790830/header.jpg?t=1707871807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2790830/header.jpg?t=1707871807",
+    "coop": false
   },
   {
     "appId": 2453570,
@@ -75201,8 +75201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A game about doing Nothing Together",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788630/header.jpg?t=1717545774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2788630/header.jpg?t=1717545774",
+    "coop": true
   },
   {
     "appId": 2742620,
@@ -104604,7 +104604,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project XMAS is a retro style, horror, single - player game where you need to return to your home... The map is completely procedurallygenerated so every approach will be differend and specific.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/header.jpg?t=1740121909",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/header.jpg?t=1797966799",
     "coop": false
   },
   {
