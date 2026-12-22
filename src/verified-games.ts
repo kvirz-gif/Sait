@@ -42810,8 +42810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Change your surroundings in the blink of an eye. Wield powerful glasses that let you see and interact with the world in new ways. Spectacle is a surreal first-person puzzle game about observation, spatial reasoning, and lizards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700150/header.jpg?t=1784225023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700150/header.jpg?t=1784225023",
+    "coop": false
   },
   {
     "appId": 3541650,
@@ -53578,15 +53578,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4638350/67c0bdf8c60cd17dc0d5b84f2ce6ce7e63c84e0c/header.jpg?t=1795063951"
   },
   {
-    "appId": 4407750,
-    "name": "EA SPORTS FC™ 27 Lite",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "EA SPORTS FC™ 27 Lite is a free-to-download preview of EA SPORTS FC™ 27 available at launch. Players can explore select game modes, such as Kick-Off, with the opportunity to upgrade at any time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407750/afcf2336eb859ec13afb8c209a9cf64c10d759fe/header.jpg?t=1791488825"
-  },
-  {
     "appId": 4687410,
     "name": "Numbers Go Up: The 2048 Roguelike Demo",
     "kind": "demo",
@@ -61633,15 +61624,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225350/61ef8b71d6d0d5fc8211241929608595797c2aa1/header.jpg?t=1795140276"
   },
   {
-    "appId": 4406810,
-    "name": "Imperial Kingdoms Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build. Supply. Conquer. Master the logistics of a medieval kingdom in this 4X grand strategy game. Optimize production estates, design custom military templates, and expand your empire through strategic sieges and raids. Deep strategy in pausable real-time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406810/4614071c21b74bd775150b734657b80406326db0/header.jpg?t=1796014764"
-  },
-  {
     "appId": 4644560,
     "name": "Foundlings Demo",
     "kind": "demo",
@@ -68550,8 +68532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Heaven, mistakes have been made. In this story inspired by TMC, follow Archangel Gabriel through a trial of corruption and feigned purity as he explores celestial realms and the rekindling of lost friendships. Will you save the Heavens, or will you see them fall?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700570/header.jpg?t=1716375630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700570/header.jpg?t=1716375630",
+    "coop": false
   },
   {
     "appId": 2928340,
@@ -68766,8 +68748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Build your pigeon loft above the neighbourhood. Care for your birds, choose breeding pairs, raise squabs and follow their bloodlines. Develop different breeds' flying abilities through training, enter weekly competitions and grow your loft over time.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700640/c67ded34ff678065ade31a9e33d68b8933ed7ac6/header.jpg?t=1793300389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700640/c67ded34ff678065ade31a9e33d68b8933ed7ac6/header.jpg?t=1793300389",
+    "coop": true
   },
   {
     "appId": 4997370,
@@ -74679,8 +74661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A tower defense game with RTS elements about gathering cheese in space, where mobile carriers are able to deploy smaller spacecraft. Collect cheese to buy and upgrade spaceships and use each type to customize your playstyle and defend your base!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700650/header.jpg?t=1768488135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700650/header.jpg?t=1768488135",
+    "coop": false
   },
   {
     "appId": 1749030,
@@ -75264,8 +75246,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Set over the course of roughly a week, you play as a young girl who has been living in a shelter all her life. The outside world is infected with a deadly disease. Society is in chaos. Fortunately, your papa is protecting you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700780/header.jpg?t=1707016954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700780/header.jpg?t=1707016954",
+    "coop": false
   },
   {
     "appId": 2766480,
@@ -76191,8 +76173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Rocco prepare for the winter season by gathering and sorting fruit at his Tree House in the autumn season. Plant new fruit trees in the spring season, to make sure Rocco has even more food next winter! A relaxing experience for cozy gamers who seek a delightful escape into the charming seasons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700510/header.jpg?t=1706098798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700510/header.jpg?t=1706098798",
+    "coop": false
   },
   {
     "appId": 2734750,
@@ -76389,8 +76371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "LUCKCATCHERS2 is a massive multiplayer online game in an open world inhabited by fire-breathing dragons. Travel using various aircraft. Choose your path. Become a brave adventurer, pirate, bounty hunter, transporter or manufacturer. Live in cities or build your own settlements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700970/header.jpg?t=1715871555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700970/header.jpg?t=1715871555",
+    "coop": false
   },
   {
     "appId": 2611590,
@@ -78378,8 +78360,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a magical journey as a young fox in Harmony in the Wild, an enchanting open-world adventure where nature's balance is in your paws. Explore vibrant forests, navigate icy terrains and unravel the secrets of dying nature through various quests to restore harmony back to your new home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700090/header.jpg?t=1749214961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700090/header.jpg?t=1749214961",
+    "coop": false
   },
   {
     "appId": 2700100,
@@ -78387,8 +78369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Last Minute Shopping is a chaotic “first-person shopper” where players must face one of mankind’s most difficult tasks: Getting lost in a legally distinct furniture store. Filled to the brim with wacky physics, procedurally generated layouts, and Swedish!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700100/header.jpg?t=1702747765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700100/header.jpg?t=1702747765",
+    "coop": false
   },
   {
     "appId": 2704290,
@@ -78414,8 +78396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Damaaz The Barbarian Warlock is a single player fast-paced Beat 'em Up action game with unique, comic style line art. Inspired by Sword and Sorcery, plunge into the dark fantasy world of Damaaz the Barbarian Warlock.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700120/header.jpg?t=1702548374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700120/header.jpg?t=1702548374",
+    "coop": false
   },
   {
     "appId": 2700080,
@@ -84805,7 +84787,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play Chapter One: The day Arthur met Murray! A comedy adventure game featuring classic inventory-based puzzles. Arthur is a professional debunker who dedicated his life to denying the paranormal. Murray is the electric Imp he accidentally summoned. You can finally see the impossibile duo in action!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730030/c7bbd9c1c350720241b6fb74f0782e43bc3509cf/header.jpg?t=1784640687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730030/92ceba97a6dbac8ccfe29069c29b98df31e390bd/header.jpg?t=1797863231"
   },
   {
     "appId": 4686830,
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "ORBTRUDER is a tactical roguelite action platformer about a ricocheting killer robot ball. Climb ever higher up a mysterious skyscraper. Slow down time, aim, ricochet and try again.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4790570/08de37befce81d16f4b14bfcd8db498186f07f84/header.jpg?t=1784729631",
+    "coop": false
+  },
+  {
+    "appId": 1595230,
+    "name": "Lottery Center Simulator",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "You will act the administrator of a lottery center.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1595230/header.jpg?t=1723809007",
+    "coop": false
+  },
+  {
+    "appId": 1854430,
+    "name": "How Fish Is Made",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Are sardines trustworthy? Are you? Do you want to be? How Fish is Made is a janky little jaunt through the world of surrealist storytelling. Now featuring a Katamari-like DLC!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854430/header.jpg?t=1738335580",
     "coop": false
   }
 ];
