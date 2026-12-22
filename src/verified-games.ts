@@ -1308,8 +1308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mahjong Soul is an online game that adopted the classic Japanese Mahjong gameplay. Here, you can hone your mahjong skills with players from worldwide or spend leisure time with friends, bond with various charismatic characters, and experience an abundance of unique stories.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739990/30f6fa7ca8ef3b0fc173072f1c1b6a5066346558/header.jpg?t=1796787919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739990/30f6fa7ca8ef3b0fc173072f1c1b6a5066346558/header.jpg?t=1796787919",
+    "coop": true
   },
   {
     "appId": 3354750,
@@ -55824,8 +55824,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Saturn is a tactical RPG set on the moons of Saturn and on Earth. The protagonist controls robots on the moons of Saturn and explores an underground city where one can find keys to the secrets of deep space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742840/header.jpg?t=1745857729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742840/header.jpg?t=1745857729",
+    "coop": false
   },
   {
     "appId": 3235040,
@@ -70251,8 +70251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready to earn while you learn in Oil Strike ’75, a fun, exciting, and educational new game from Cadal Corp! Run an oil rig and discover new oil deposits at the bottom of the sea – no matter the cost. Who knows what you’ll find in the official prequel to Still Wakes the Deep?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2740090/856c9ce8ca1f1c9e309b7bb2565ab269cef76055/header.jpg?t=1762336814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2740090/856c9ce8ca1f1c9e309b7bb2565ab269cef76055/header.jpg?t=1762336814",
+    "coop": false
   },
   {
     "appId": 2880650,
@@ -72348,8 +72348,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;Forest of Perdition&quot; is a horror and mystery game that plunges players into a tranquil park, progressively transformed by supernatural events. Each step forward is a step closer to the terrifying truth that awaits at the heart of this haunted forest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2741230/header.jpg?t=1740053847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2741230/header.jpg?t=1740053847",
+    "coop": false
   },
   {
     "appId": 2757630,
@@ -74976,8 +74976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the mystery behind a once-loved and hugely popular children's toy, also known as MUZY, in this terrifying horror adventure game. Several reports detail frightening incidents connected to accidents. Your job is to solve the puzzles and find the cause of these unsettling occurrences.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742150/header.jpg?t=1783583835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742150/header.jpg?t=1783583835",
+    "coop": false
   },
   {
     "appId": 2696170,
@@ -75237,8 +75237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The mysterious cat offer help to guide you. The room with puzzle awaits you and when you solve it, you will regain your memory. To reclaim your identity, you choose to follow mysterious cat and solve all puzzle in the rooms of question.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742620/header.jpg?t=1709570996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742620/header.jpg?t=1709570996",
+    "coop": false
   },
   {
     "appId": 2776950,
@@ -75336,8 +75336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《剑气劫》是一款新国风题材的PVPVE游戏，生存斗法是游戏的唯一目标！ 游戏开放全地图探索掉落，装备全靠自己刷。但仙途险恶，无论是奇魔异兽还是路过的修士，皆可成为狩猎的目标。成王败寇，修仙乱世当以实力为尊，望各位道友好自珍重！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739600/8db69f35370d1949098822effe92ee27df99ea26/header.jpg?t=1749519796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739600/8db69f35370d1949098822effe92ee27df99ea26/header.jpg?t=1749519796",
+    "coop": true
   },
   {
     "appId": 2627550,
@@ -75813,8 +75813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🐱💼 100 Capitalist Cats - Join the cutest adventure in the Wall Street! 😻💰💵 Explore the charming hand-drawn artwork of New York, heart of Capitalism, as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743080/header.jpg?t=1772113826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743080/header.jpg?t=1772113826",
+    "coop": false
   },
   {
     "appId": 2745900,
@@ -76056,8 +76056,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this small visual novel, lay down and relax with Sakuya Izayoi. Talk to her, kiss her or just simply enjoy each other's presence! Chose between 3 different locations featuring stunning artwork in this Touhou Project Fangame.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739620/header.jpg?t=1713221810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739620/header.jpg?t=1713221810",
+    "coop": false
   },
   {
     "appId": 1676380,
@@ -76362,8 +76362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A topdown and 3rd person game for ideally 5 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739120/header.jpg?t=1704154771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739120/header.jpg?t=1704154771",
+    "coop": true
   },
   {
     "appId": 2621460,
