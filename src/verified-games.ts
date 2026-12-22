@@ -41541,8 +41541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Atuel is an award-winning surrealist documentary game in which you explore beautiful, dreamlike landscapes inspired by the topography and wildlife of the Atuel River Valley in Argentina.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2794330/0700f5e3430c9fed522ee3e9c9bde25ffd9acf0f/header.jpg?t=1776268366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2794330/0700f5e3430c9fed522ee3e9c9bde25ffd9acf0f/header.jpg?t=1776268366",
+    "coop": false
   },
   {
     "appId": 3791940,
@@ -56184,8 +56184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Brighter Shores is an all new adventure from award winning MMORPG designer Andrew Gower. It is an enchanting point-and-click style RPG with hundreds of hours of gameplay, set in a land of magic and mysteries, with a huge number of professions to try, and something new to find around every corner.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791440/header.jpg?t=1770640588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791440/header.jpg?t=1770640588",
+    "coop": true
   },
   {
     "appId": 2962720,
@@ -62646,8 +62646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You've stolen Death’s scythe in an attempt to cheat your fate. Now you must escape Purgatory by brewing combo-building potions and reaping hordes of creatures in this hack and slash Roguelike!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793110/header.jpg?t=1724545794"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793110/header.jpg?t=1724545794",
+    "coop": false
   },
   {
     "appId": 2398520,
@@ -70359,8 +70359,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kyle is a Janitor. He's also a Werewolf. And now he's got the night shift. Try not to kill anyone while working to get your paycheck - in a stealth-comedy game with surprises around every corner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2795000/header.jpg?t=1743640867"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2795000/header.jpg?t=1743640867",
+    "coop": false
   },
   {
     "appId": 2844950,
@@ -72213,8 +72213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "METAL BEANS is a 3D Action-Arcade game where you control two desktop buddies in a computer space. Protect the PC from digital threats by charging up your way through virus creatures and upgrading Catbot and Robitz in the system!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2792960/header.jpg?t=1750297550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2792960/header.jpg?t=1750297550",
+    "coop": false
   },
   {
     "appId": 639230,
@@ -72357,8 +72357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Resttolandia: A thrilling adventure as you embody a determined streamer aiming for the top. Master precision jumps, dodge obstacles, and climb closer to streaming stardom. Can you reach the summit and join the elite? Jump into action now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793860/header.jpg?t=1710523665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793860/header.jpg?t=1710523665",
+    "coop": false
   },
   {
     "appId": 2805910,
@@ -74202,8 +74202,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "All City King is a stealth game where you take the role of an up-and-coming street artist. Your target is the subway trains and your goal is to make your art travel all over the city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793820/header.jpg?t=1709246974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793820/header.jpg?t=1709246974",
+    "coop": false
   },
   {
     "appId": 2668330,
@@ -74904,8 +74904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "On the farm, amidst green pastures and picturesque meadows, our little heroes will meet Vanessa – a clever and friendly cow-guide. She will enthusiastically explain the rules of the game and help children develop their logical abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2795840/header.jpg?t=1754321554"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2795840/header.jpg?t=1754321554",
+    "coop": false
   },
   {
     "appId": 2479670,
@@ -105324,7 +105324,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Line Strike game, you get the role of the commander of a small army. All you need to do is select the type of troops and install it on the battlefield. The game does not require a quick reaction and microcontrol, only knowledge of the stats of your units and tactical ingenuity.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1796742703",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1766160/header.jpg?t=1797588431",
     "coop": true
   },
   {
@@ -134865,15 +134865,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4711540,
-    "name": "GameZone Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run your own game store, by yourself or with your friends! Stock shelves, sell games, and serve customers in this 1-4 player co-op simulator.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711540/c62bdf7d577aede6d5c0ce15838e06278db1a66c/header.jpg?t=1786690574",
-    "coop": true
-  },
-  {
     "appId": 1668420,
     "name": "Detective AI",
     "kind": "free",
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Space Action,Casual game,Arcade",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448880/header.jpg?t=1718277758",
+    "coop": false
+  },
+  {
+    "appId": 4766350,
+    "name": "Three Kingdoms Stratagems Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766350/9317ce9275cc383c9258f101e45d3b40e5a7e456/header.jpg?t=1780550317",
     "coop": false
   }
 ];
