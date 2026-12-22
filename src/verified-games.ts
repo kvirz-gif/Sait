@@ -32275,15 +32275,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196970/43ba6da3c87e6ade98b7f4fb990a53a9aa0360e0/header.jpg?t=1791935055"
   },
   {
-    "appId": 4611620,
-    "name": "ARKEVIL Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A frenetic action-shooter inspired by the arcade classic *Super Pang*! Battle floating heads—skulls, zombies, and vampires—and collect bonuses. Use a wide array of weapons and power-ups to progress through increasingly challenging levels. Features hand-painted graphics and a Rock-Punk soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4611620/e95a052a5721344c2e0c3a601839033addf35e12/header.jpg?t=1791933042"
-  },
-  {
     "appId": 5394330,
     "name": "Water & Healing Demo",
     "kind": "demo",
@@ -71016,8 +71007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lewis, an intelligent detective, finds himself on a mission to uncover the truth behind the many disappearances including his sister's. With the help of Joy, Lewis is going to explore what lies behind these walls. only to realize that there's much more to discover than he initially thought.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2734830/header.jpg?t=1747827524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2734830/header.jpg?t=1747827524",
+    "coop": false
   },
   {
     "appId": 2925430,
@@ -71160,8 +71151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready for an endless challenge as you climb to the top. Speed is key to setting records, but staying calm is just as important. The journey ahead won't be easy, so brace yourself for a test of skill and determination!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732870/header.jpg?t=1791213411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732870/header.jpg?t=1791213411",
+    "coop": false
   },
   {
     "appId": 2892470,
@@ -72267,8 +72258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Embark on a unique gaming experience that delves into thought-provoking themes... this SHMUP/Visual Novel hybrid offers a compelling narrative interspersed with addictive arcade gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732630/header.jpg?t=1742729201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732630/header.jpg?t=1742729201",
+    "coop": false
   },
   {
     "appId": 2456070,
@@ -74877,8 +74868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a strange island and discover the secret of the mysterious human civilisation. Restore artefacts and uncover the past in this serious game about ecology, archeology and what will remain after we are gone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732970/header.jpg?t=1707946188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732970/header.jpg?t=1707946188",
+    "coop": false
   },
   {
     "appId": 2752680,
@@ -75732,8 +75723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore three captivating games in one free package! Bird Paradise, Turtle Bay, and Hummingbird Haven await with an array of puzzles, adventures, and mini-games. Dive into a world filled with challenges and exciting discoveries!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735090/header.jpg?t=1720349039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735090/header.jpg?t=1720349039",
+    "coop": false
   },
   {
     "appId": 2248950,
@@ -76110,8 +76101,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gun vs. Zombies is a thrilling showdown where precision meets undead mayhem. Take control of a dynamic gun affected by physics as you fend off waves of zombies hungry for a brain feast. Compete against others on the global leaderboard by showcasing your shooting skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2734750/header.jpg?t=1706747276"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2734750/header.jpg?t=1706747276",
+    "coop": false
   },
   {
     "appId": 2361240,
@@ -76173,8 +76164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Be the last train conductor roaming the postapocalyptic frozen world! Expand, strengthen, and build synergies on your train. The promised land beyond the toxic zone awaits you and your passengers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735630/header.jpg?t=1784341922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735630/header.jpg?t=1784341922",
+    "coop": false
   },
   {
     "appId": 2735870,
@@ -76182,8 +76173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Underminer, an underground adventure game set in a subterranean world. Mine minerals, earn money, upgrade your drill machine and descend deeper into the earth. The truth about 'legendary minerals' and an exciting underground world are waiting for you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735870/header.jpg?t=1784345812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735870/header.jpg?t=1784345812",
+    "coop": false
   },
   {
     "appId": 2730090,
@@ -93166,7 +93157,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Rogue Kingdom is an Online Roguelike with every dungeon persistently simulated! Claim dungeons, settle colonists, and defend!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803790/a82852d2eef3cd8d22f5539e331032668e6ebab7/header.jpg?t=1791088160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803790/a82852d2eef3cd8d22f5539e331032668e6ebab7/header.jpg?t=1797908597"
   },
   {
     "appId": 4574260,
@@ -93211,7 +93202,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Newport, 1997. Waterside gang member Henry Gallagher is thrust into a lethal spiral after a failed deal. Trapped between a police crackdown and the Sorvino Mafia, Henry must navigate a city ignited by &quot;Pulse&quot;—a volatile new drug turning every street into a warzone.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1797438881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1797683886"
   },
   {
     "appId": 4821640,
@@ -97820,15 +97811,6 @@ export const verifiedGames: Game[] = [
     "description": "Pulse Armed is a wasteland strategy game: connect modules on a grid, route elements through pipelines into a production chain, test your build in arena combat, and balance resources, pipes, and gear—wire, tune, and prove it in fights.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4728910/925903d4d4292c08806b7e1899cea6581fb1b29e/header.jpg?t=1780930113"
-  },
-  {
-    "appId": 4607010,
-    "name": "Moss: The Forgotten Relic DEMO",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Get a first look at Moss: The Forgotten Relic, an emotional and atmospheric puzzle-adventure set within a living storybook, where a tiny hero and a watchful spirit must work together to overcome challenges far greater than either alone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4607010/f349e5d90b86a3383372750000419d57a2d3bd84/header.jpg?t=1786051328"
   },
   {
     "appId": 4560270,
@@ -131788,15 +131770,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4610200,
-    "name": "Angel Guardian Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Angel Guardian is a sci-fi side-scrolling action shooter set in a space station under attack. Play as Kita, a warrior guardian on a mission to rescue the young prince while fighting hostile enemies. Use shooting, stealth and hacking to face powerful bosses and prove yourself as a true guardian.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610200/3f8e4fcb920a4b041513d3df8e33ece801e62309/header.jpg?t=1797521145",
-    "coop": false
-  },
-  {
     "appId": 4923320,
     "name": "Impossible Wonders Demo",
     "kind": "demo",
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738870/ba0c12e6bcdec521214ca9e79ee75e20f9aaf5cf/header.jpg?t=1788372311",
+    "coop": false
+  },
+  {
+    "appId": 1773320,
+    "name": "Coin Treasures",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Coin Treasures is a Coin Pusher/Coin Dozer on Steroids including incremental progress, realistic physics, numerous upgrades &amp; unlocks and stunning graphics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1773320/header.jpg?t=1650642932",
+    "coop": false
+  },
+  {
+    "appId": 1780300,
+    "name": "Hello World",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Hello World 是一款以复制道具和推动NPC来与场景交互为核心的横版解谜游戏，背景设定在有中传校园和动画学院元素的幻想咖啡园中，你将扮演一位某天发现咖啡树枯萎的小机器人，于是带着NPC小伙伴们踏上了一路解谜拯救咖啡树的旅程。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1780300/header.jpg?t=1653674783",
+    "coop": false
+  },
+  {
+    "appId": 1788700,
+    "name": "Stella's Spikey Dream",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Little girl, her stick and an adventure in a 2D card collecting action platformer!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1788700/header.jpg?t=1678245872",
     "coop": false
   }
 ];
