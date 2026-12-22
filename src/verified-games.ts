@@ -15864,8 +15864,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A cross-platform 2D pixel-based MMORPG set in medieval times with many turns and twists to spice up your adventure. Join other players in your adventure of defeating bosses, completing quests, discovering achievements, and so much more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716120/header.jpg?t=1796169191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716120/header.jpg?t=1796169191",
+    "coop": true
   },
   {
     "appId": 5638690,
@@ -66462,8 +66462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An open-world entrepreneurial sandbox game. Sell resources, purchase properties, become rich.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716030/header.jpg?t=1767274575"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716030/header.jpg?t=1767274575",
+    "coop": true
   },
   {
     "appId": 3030590,
@@ -67479,8 +67479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Manage and grow your own virtual airline in this business simulation. Plan operations by acquiring aircraft and scheduling flights. Monitor finances using realistic tools as you cooperate and compete with other players on a real-time market and turn your company into a flourishing business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715810/header.jpg?t=1776780883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715810/header.jpg?t=1776780883",
+    "coop": false
   },
   {
     "appId": 1412990,
@@ -67803,8 +67803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A build-your-own-gun FPS! Play online, splitscreen or vs. AI in this goofy party game with over 600 unique weapons! Outbid your opponents and assemble the wildest weapon on Mars!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2717710/header.jpg?t=1794689133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2717710/header.jpg?t=1794689133",
+    "coop": true
   },
   {
     "appId": 2964410,
@@ -70683,8 +70683,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "No Strings Attached is a puzzle platform thriller where you play as Pavo, a newly-sentient puppet, in a struggling circus. Marionette Pavo’s arms to swing, climb, and more to escape your Master’s true intentions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716540/header.jpg?t=1759088139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716540/header.jpg?t=1759088139",
+    "coop": false
   },
   {
     "appId": 2868060,
@@ -72060,8 +72060,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight your way through endless waves of holoX's minions! Gear up with all sorts of equipment and items in this action packed beat-em-up to reach the 5 bosses of hololive's &quot;holoX&quot;, and put a stop to their plans!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719150/header.jpg?t=1721708266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719150/header.jpg?t=1721708266",
+    "coop": true
   },
   {
     "appId": 2309230,
@@ -72456,8 +72456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Museum Mystery is a deck-building, story-driven roguelite adventure where museum exhibits come to life, wreaking chaos. Explore halls from different eras, battle works of art, collect your own deck of artifacts, and solve the mystery!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2717450/header.jpg?t=1710453320"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2717450/header.jpg?t=1710453320",
+    "coop": false
   },
   {
     "appId": 2786250,
@@ -75678,8 +75678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defend your settlement against the corrupting forces of Malice by gathering materials and constructing defenses. In this post apocalyptic VR tower defense game, learn to wield your gravity glove to collect scrap metal, build turrets, and repel enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715290/header.jpg?t=1706599635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715290/header.jpg?t=1706599635",
+    "coop": false
   },
   {
     "appId": 2756190,
@@ -76236,8 +76236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rally your band of rogues to battle the spooky monsters haunting the Pirate's galleon! In this top-down shooter + rogue-lite game, power up with temporary upgrades, then spend gold on permanent power once you fall in battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716750/header.jpg?t=1704914290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716750/header.jpg?t=1704914290",
+    "coop": false
   },
   {
     "appId": 2654910,
@@ -76254,8 +76254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MechAvenger is a fast paced VR shooter and platformer about fighting robots after the end of humanity. Shoot, punch, jump and climb your way through the enemy horde, and shut down their factory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716730/header.jpg?t=1704898938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716730/header.jpg?t=1704898938",
+    "coop": false
   },
   {
     "appId": 2730020,
@@ -88693,7 +88693,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free-to-play arcade volleyball. Time every pass, set and spike, aim past the block and win the rally. Team up online in co-op, go 2v2 with friends or random players, play a 12-team Championship and the World Tour across four stadiums from the beach to a neon night court.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345030/a4b7ad7df0558fae4b9f48b31735c2f3d85646f8/header.jpg?t=1796377201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345030/a4b7ad7df0558fae4b9f48b31735c2f3d85646f8/header.jpg?t=1797875500"
   },
   {
     "appId": 4729580,
@@ -89098,7 +89098,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lay tracks through the fog of the White Alkali Flats in this tower defense roguelite. Your turrets ride the rails, defending the extraction rig from every side. The floating city of Skyspine runs on the Source Fluid you extract there.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/0da84f7fc99fddfdeb0ab6becc4e67878d8ffa59/header_alt_assets_0.jpg?t=1797419426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/71d59ce0f69edbf1fb61b474b8555e70da515382/header.jpg?t=1797419426"
   },
   {
     "appId": 4605790,
@@ -101222,15 +101222,6 @@ export const verifiedGames: Game[] = [
     "description": "The Remains is a 1-4 player co-op survival horror where an intelligent AI enemy hunts your team whilst adapting to your tactics. Stay quiet and out of sight, or get picked off one by one.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791420/bad09981f116cd2cb9b6c580d7f2115347c52356/header.jpg?t=1783673975"
-  },
-  {
-    "appId": 4542200,
-    "name": "Data Center Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Step into a realistic first-person data center simulator. Badge in, diagnose faults, replace hardware, configure networks, and manage critical infrastructure. 45 training scenarios across 9 categories teach real-world skills that prepare you for data center technician careers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542200/6a1b3f84849eb9e43aa2c743b435ae2ee915d172/header.jpg?t=1780593285"
   },
   {
     "appId": 4731190,
@@ -122563,15 +122554,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4539010,
-    "name": "TRAUMATA Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "TRAUMATA Demo - just a Clicker, no more! Click, click &amp; click! ...and one more click! ...Or is it? The full game drops the casual facade and hits you with pure, unadulterated action on steroids!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539010/c9637a0032b6df5930c5bfcf76495962a0bff615/header.jpg?t=1797421733",
-    "coop": false
-  },
-  {
     "appId": 5062930,
     "name": "命运星轨 Demo",
     "kind": "demo",
@@ -130627,15 +130609,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4533640,
-    "name": "Veil of Remorse Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "A retro inspired roguelike bullethell where you battle against hordes of enemies and against rising corruption, and multiple game modes. Can you manage to survive and make it to the end?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4533640/16c7ef519c91b98a964dd1992ddcdab0be40c2c4/header.jpg?t=1787735689",
-    "coop": false
-  },
-  {
     "appId": 4988870,
     "name": "Mowties Demo",
     "kind": "demo",
@@ -134890,5 +134863,32 @@ export const verifiedGames: Game[] = [
     "description": "A bite-sized incremental idle game about cats, catnip, and numbers going up. Harvest catnip, hire cats, unlock production tiers, and prestige to witness the inevitable conclusion of the craze.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781410/3d9a5471b29b5f41b4892e422fb8fecbb09246c5/header.jpg?t=1781015745",
     "coop": false
+  },
+  {
+    "appId": 1783470,
+    "name": "Experiment Of Being",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Escape the room game with a story",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1783470/header.jpg?t=1682525207",
+    "coop": false
+  },
+  {
+    "appId": 991710,
+    "name": "GunboundM",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "GunboundM is the latest version of the world famous turn-shooter, Gunbound. Gamers from all over the world on Steam and mobile platforms can compete or collaborate together. Enjoy over 40 tanks and over 100 avatars with unique weapons and skills.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/991710/header.jpg?t=1764188912",
+    "coop": true
+  },
+  {
+    "appId": 1805080,
+    "name": "Reta Tus Habilidades",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Multi-game platform specialized in the improvement and development of soft skills: Teamwork, Creativity and Communication that includes a series of 4 games in three levels.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805080/header.jpg?t=1639429382",
+    "coop": true
   }
 ];
