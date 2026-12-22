@@ -2226,8 +2226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the world of The Eminence in Shadow: Master of Garden, a multiplayer, narrative driven, action-RPG where players form their own party from a deep roster of unique characters, voiced by the actors from the anime, and engage in new stories, to take down the world-threatening Cult of Diabolos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776900/bc105acf1d037b25730a483f59c5ff759d242d2d/header.jpg?t=1760412784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776900/bc105acf1d037b25730a483f59c5ff759d242d2d/header.jpg?t=1760412784",
+    "coop": true
   },
   {
     "appId": 1537830,
@@ -47463,8 +47463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Deconstruction Simulator: Prologue is the ultimate demolition simulator, offering you complete freedom of action and a wide array of contracts to complete. Get ready for spectacular destruction.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778430/header.jpg?t=1786021960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778430/header.jpg?t=1786021960",
+    "coop": false
   },
   {
     "appId": 3246420,
@@ -66606,8 +66606,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "GameArtopia - Virtual Playable Archive of Catalan, Latin American and International GameArt, is the first playable catalog on the subgenre of Game Art. The game, developed with Godot Engine software, allows access to more than 50 works of art.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777240/header.jpg?t=1719783532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777240/header.jpg?t=1719783532",
+    "coop": false
   },
   {
     "appId": 2512510,
@@ -71268,8 +71268,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version of the game. Run your pet shop! Find new homes for pets, thus fulfilling the dreams of your customers. Take care of the needs of animals by selling the right items and get involved in matters related to the pets home life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778420/header.jpg?t=1743592286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778420/header.jpg?t=1743592286",
+    "coop": false
   },
   {
     "appId": 2870810,
@@ -74076,8 +74076,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Number Grid Coloring Puzzle Game! Color Hunt is a fun and relaxing puzzle game. It’s more than just coloring- it's a randomly generated number block jigsaw game that'll take your brain to another level!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777670/header.jpg?t=1709586635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777670/header.jpg?t=1709586635",
+    "coop": false
   },
   {
     "appId": 2327030,
@@ -74373,8 +74373,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to a bone-chilling horror experience set a world inspired by the iconic Steamboat Willie cartoon and Slender: The eight pages. You are a daring cargo collector, navigating through an eerie forest, collecting valuable cargo while desperately avoiding the nightmarish duo, Mickey and Minnie.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778480/header.jpg?t=1715376928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778480/header.jpg?t=1715376928",
+    "coop": false
   },
   {
     "appId": 2552340,
@@ -75228,8 +75228,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DON'T FACE UP is a first-person horror game. Never make eye contact with them. They may appear and disappear. They may be standing in the direction you suddenly turn your eyes. Even in such a situation, you must proceed with your search for the building. Therefore, &quot;DON'T FACE UP.&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776950/header.jpg?t=1774516314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776950/header.jpg?t=1774516314",
+    "coop": false
   },
   {
     "appId": 2459610,
@@ -75336,8 +75336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A Nightmare on GuyGamez Street: The Cursed Forest of Doom is a 2D game where you face random horrors. Get keys from foes and upgrade your gear. Find new levels, enemies, items, and terrain. Survive as long as you can in this nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777410/header.jpg?t=1716418163"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777410/header.jpg?t=1716418163",
+    "coop": false
   },
   {
     "appId": 2777720,
@@ -75345,8 +75345,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Players, please break the chains of Amy's nightmares with DR3AMy!&quot; Break free from nightmares with the lovely DR3AMy android and Amy. This game contains visual and auditory horror elements. It is not recommended for the elderly or those with a weak heart.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777720/header.jpg?t=1706702356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777720/header.jpg?t=1706702356",
+    "coop": false
   },
   {
     "appId": 2755700,
@@ -75453,8 +75453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a short yet captivating journey in &quot;In The Shadows&quot;. Player must manipulate abstract objects, harnessing the power of light and shadow, to cast silhouettes that form familiar shapes and objects.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777030/header.jpg?t=1707830481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2777030/header.jpg?t=1707830481",
+    "coop": false
   },
   {
     "appId": 2707410,
