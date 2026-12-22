@@ -159,10 +159,10 @@ export const verifiedGames: Game[] = [
     "appId": 2767030,
     "name": "Marvel Rivals",
     "kind": "free",
-    "genre": "Экшен · Командный шутер",
-    "description": "Командные сражения с героями вселенной Marvel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207"
+    "genre": "Action",
+    "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+    "coop": true
   },
   {
     "appId": 1172470,
@@ -1684,8 +1684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starward is a 3D fighting game that integrates mecha girls and classic GVG combat gameplay, with 1V1 and 2V2 mode as the core gameplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764370/72d3798617671fc2e6d0f58a846fd4d82b852039/header.jpg?t=1796882753"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764370/72d3798617671fc2e6d0f58a846fd4d82b852039/header.jpg?t=1796882753",
+    "coop": true
   },
   {
     "appId": 2072560,
@@ -50406,8 +50406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join One Man Makes Games for the release of my latest title &quot;Lazer Tag Arena&quot;.  A free-to-play, multiplayer, peer-to-peer, free-for-all Arena Shooter, which is heavily inspired by the laser tag aesthetic and playstyle. Play with up to 6 friends people per lobby.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766890/header.jpg?t=1740373048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766890/header.jpg?t=1740373048",
+    "coop": true
   },
   {
     "appId": 2319490,
@@ -72141,8 +72141,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "ELECTROBASIS is a 3d dialogue-driven game, sprinkled with platforming and puzzle quests. Meet a cast of heavenly hosts that come with a MYRIAD of issues, and help to fix (most of) them! The casino yearns for a savior - she awaits a restoration.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766540/header.jpg?t=1719229448"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766540/header.jpg?t=1719229448",
+    "coop": false
   },
   {
     "appId": 963400,
@@ -74184,8 +74184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dungeon Chamber is an action game, with an isometric view and character evolution. Three playable classes, MAGE, BARBARIAN and ROGUE(DLC). Acquire exclusive powers and adventure through 10 chambers for each hero. Unique ranking system for each chamber and hero.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764680/header.jpg?t=1709291366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764680/header.jpg?t=1709291366",
+    "coop": false
   },
   {
     "appId": 2784660,
@@ -74418,8 +74418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Browse the Bible in most languages and many versions! Pick up where you left off by choosing &quot;Resume on Start&quot;. Set/change default language. Reading mode or typing mode. Type verses, improve typing speed and store your best and average WPM. I love Jesus!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764720/header.jpg?t=1712142408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764720/header.jpg?t=1712142408",
+    "coop": false
   },
   {
     "appId": 2597450,
@@ -74994,8 +74994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A multiplayer roguelike about teamwork, survival...and cute animals in space! Play with a few friends or join a streamer's crew of dozens as you work together to battle aliens across the vast Rogue Space.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2765860/header.jpg?t=1726583464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2765860/header.jpg?t=1726583464",
+    "coop": true
   },
   {
     "appId": 2765300,
@@ -75003,8 +75003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the Smash Cup universe! This genre-blending top-down shooter allows you to craft your own base, combining MOBA, tower defense and deck-building elements for a unique battle experience!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2765300/header.jpg?t=1710779733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2765300/header.jpg?t=1710779733",
+    "coop": true
   },
   {
     "appId": 2790830,
@@ -75156,8 +75156,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your crew is on a mission to collect cargo. As you are going from moon to moon, there are creatures who will try and stop you. How long will you survive ?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766480/header.jpg?t=1713439069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766480/header.jpg?t=1713439069",
+    "coop": true
   },
   {
     "appId": 2667100,
@@ -75417,8 +75417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore fantastic creatures called &quot;Adorimon&quot; in a new 2D turn-based strategy game! Collect and train your Adorimons to discover the world, climb Challenge Tower, and duel other players in Arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767160/header.jpg?t=1707235953"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767160/header.jpg?t=1707235953",
+    "coop": true
   },
   {
     "appId": 2580210,
@@ -122113,15 +122113,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4670990,
-    "name": "Witch Please! Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Help Petra navigate her new life as Head Witch of Fenloft Academy! Juggle classes, train skills, make friends, and solve mysteries in this charming choose-your-own-adventure-style visual novel.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670990/a71ea8c23aeec13882e541f0139d2e9e8b97d220/header.jpg?t=1792770837",
-    "coop": false
-  },
-  {
     "appId": 5401880,
     "name": "The Lost Within II Demo",
     "kind": "demo",
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784990/d9ec82f191a314ff3f17732b6ebd103c3526b9b9/header.jpg?t=1780613771",
+    "coop": false
+  },
+  {
+    "appId": 964910,
+    "name": "Sunshine & Overcast",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Sunshine &amp; Overcast is a visual novel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/964910/header.jpg?t=1636400555",
     "coop": false
   }
 ];
