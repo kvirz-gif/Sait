@@ -35133,8 +35133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FROM THE GROUND is a third-person PvP Multiplayer shooter. Play as juicy characters and face off yourself on the battlefield in a wacky universe.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696930/header.jpg?t=1757933572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696930/header.jpg?t=1757933572",
+    "coop": true
   },
   {
     "appId": 3744230,
@@ -42675,8 +42675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Super Cloud Fight allows you to experience a unique way of aerial combat with customizable planes, special combat maneuvers and powerups. Play with AI bots, friends or competitors!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697730/9b9c293734e8c9cf8ada0f4506325987c29c4afc/header.jpg?t=1796545865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697730/9b9c293734e8c9cf8ada0f4506325987c29c4afc/header.jpg?t=1796545865",
+    "coop": true
   },
   {
     "appId": 3557480,
@@ -54042,8 +54042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome To Eden is a narrative driven adventure RPG set in a utopian city, Eden. Take on quests to help your fellow residents, while learning about the more secretive side of Eden in this psychological adventure. And maybe, just maybe, everything isn't as it seems...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699870/header.jpg?t=1734992738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699870/header.jpg?t=1734992738",
+    "coop": false
   },
   {
     "appId": 3388150,
@@ -63294,8 +63294,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zomcats Invasion is a coop online multiplayer game! Play with up to 10 friends and fight endless hordes of Zomcats! Choose between a variety of maps, difficulties and weapons. Unlock abilities and customize your cat to fit your style!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699240/header.jpg?t=1786541723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699240/header.jpg?t=1786541723",
+    "coop": true
   },
   {
     "appId": 3056870,
@@ -64509,8 +64509,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A game of strategy and management. The Sumerian Game is one of the earliest computer games. Developed and programmed between 1963 and 1965, it was designed to teach children math, economy and ancient history. The source code was lost but now you can play it again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699250/header.jpg?t=1745597162"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699250/header.jpg?t=1745597162",
+    "coop": false
   },
   {
     "appId": 3070330,
@@ -73180,15 +73180,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105030/d82e21622607a5146ba74ba254482a6574aa48ee/header.jpg?t=1787416160"
   },
   {
-    "appId": 4385350,
-    "name": "Code My Robot Vacuum Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Code My Robot Vacuum (Demo) lets you learn the basics of coding while cleaning! Program your robot vacuum through introductory tutorial levels, solving simple cleaning challenges and learning core mechanics. Navigate early puzzles and get a taste of logical problem-solving.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385350/06443f370728d5d4f95a9a66ac4e3822568ba56e/header.jpg?t=1787411787"
-  },
-  {
     "appId": 5101910,
     "name": "CHIP & THE RED STORM Demo",
     "kind": "demo",
@@ -78144,8 +78135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Set in the vast expanse of Norse mythology, this MMORPG thrusts you into a world on the brink of apocalypse. As an intrepid hero, you must navigate the realms of the Aesir and Vanir, battling fearsome giants, mythical beasts, and treacherous gods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697890/header.jpg?t=1777368258"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697890/header.jpg?t=1777368258",
+    "coop": false
   },
   {
     "appId": 2542860,
@@ -78432,8 +78423,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The fun and refreshing tower defense, tasked with controlling and commanding a squadron of specially trained frogs, your mission is to thwart the relentless bug invasion. Brace yourself, as each wave increases in difficulty with bosses that tanks damage for days.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700080/header.jpg?t=1702753958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700080/header.jpg?t=1702753958",
+    "coop": false
   },
   {
     "appId": 2499950,
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "a reverse space shooter where you choose who lives and dies. can you survive 7 nights?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1862030/header.jpg?t=1642867417",
+    "coop": false
+  },
+  {
+    "appId": 4790570,
+    "name": "ORBTRUDER Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "ORBTRUDER is a tactical roguelite action platformer about a ricocheting killer robot ball. Climb ever higher up a mysterious skyscraper. Slow down time, aim, ricochet and try again.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4790570/08de37befce81d16f4b14bfcd8db498186f07f84/header.jpg?t=1784729631",
     "coop": false
   }
 ];
