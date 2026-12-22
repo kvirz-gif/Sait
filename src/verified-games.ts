@@ -58029,8 +58029,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Bonerooms is a goofy horror-themed multiplayer game about surviving in a living maze. What will be your downfall? The spooky inhabitants of the maze, or your fellow players?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719940/a353f741f52f0ee873e5559d5464ebc36537bc5f/header.jpg?t=1785525016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719940/a353f741f52f0ee873e5559d5464ebc36537bc5f/header.jpg?t=1785525016",
+    "coop": true
   },
   {
     "appId": 2438270,
@@ -59631,8 +59631,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the peculiar tale of Droste Effect, a captivating 2D puzzle game. Confront the mysterious past of your new home with Alexandra, uncover secrets, and manage your sanity in an intense adventure. Rediscover the power of memories as you dive into a past that will reshape your present.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720070/header.jpg?t=1727382085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720070/header.jpg?t=1727382085",
+    "coop": false
   },
   {
     "appId": 3213300,
@@ -68406,8 +68406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Join the online Football Revolution and become the best Manager ever. Striker Manager 3 represents the nextgen of Football Manager games. Control all the management tools that Striker Manager 3 puts at your fingertips to take your team to the top.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719830/header.jpg?t=1752154928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719830/header.jpg?t=1752154928",
+    "coop": true
   },
   {
     "appId": 2937710,
@@ -71502,8 +71502,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Fumo&quot; is a 3D MMORPG with the theme of Eastern Immortal Heroes. The game is set in &quot;Fengshen Yanyi&quot; as the story background, showcasing the increasingly fierce struggle between Buddhism, demons, and Taoism in the human world 1500 years after being Fengshen.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719240/ecbaba979f013cde13be41326b1e15f0f1d50623/header.jpg?t=1741949521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719240/ecbaba979f013cde13be41326b1e15f0f1d50623/header.jpg?t=1741949521",
+    "coop": true
   },
   {
     "appId": 2587450,
@@ -76038,8 +76038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You have been accepted to Polter High. As a ghost in training, you will learn how to scare people away from your assigned manor. At the end, it will be time for your final test before becoming a fully certified poltergeist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719710/header.jpg?t=1705757509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719710/header.jpg?t=1705757509",
+    "coop": false
   },
   {
     "appId": 2754840,
@@ -78198,8 +78198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "VFurrika! is an addictive puzzle game that combines the charm of your favourite VFur streamers with strategic gameplay. Drop your favorite furry VTuber into a glass and witness them merging into other VTubers upon contact!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720270/header.jpg?t=1702886644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720270/header.jpg?t=1702886644",
+    "coop": false
   },
   {
     "appId": 2701170,
@@ -84979,15 +84979,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646770/ef6654aea57f3c15099beedbbca0f1c3db068ba5/header.jpg?t=1784540166"
   },
   {
-    "appId": 4551840,
-    "name": "Factory on a Train Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Mine, craft and extend your Factory on a Train! As you find more resources and unlock increasingly complex recipes, your train grows and your production increases. Choose the right cars to face the challenges of the post-apocalyptic wasteland.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551840/9b6eae2d69c2a7b0b3cab1c2967afa9e0471fc54/header.jpg?t=1791979505"
-  },
-  {
     "appId": 4930570,
     "name": "ESMO: Esports Manager Online Demo",
     "kind": "demo",
@@ -85625,15 +85616,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932960/c4e9369750b780f178a497af767a71bcede6d283/header.jpg?t=1784042517"
-  },
-  {
-    "appId": 4564780,
-    "name": "Void Havoc Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In this sci-fi action/strategy game, you're the only trump card left to stop the Contingency in their destructive march. Man your ship, build your arsenal and blow away the waves sent to stop you in your tracks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4564780/50dbb5f5e8037468e00bfa1d85c5f84281a643e6/header.jpg?t=1788797700"
   },
   {
     "appId": 4898060,
@@ -89755,7 +89737,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Love Potion Sucks is a text-based choice game about heartbreak, jealousy, and magic gone wrong. Make decisions as Rayne navigates school drama, awkward crushes, and a spellbook that promises love at a dangerous cost.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866930/245de4237ddd8a9e3f888433657d4a42a4ce2b21/header.jpg?t=1782259842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866930/245de4237ddd8a9e3f888433657d4a42a4ce2b21/header.jpg?t=1797554455"
   },
   {
     "appId": 4867570,
@@ -89881,7 +89863,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&quot;Deep Space Survivor: Endless Starfield&quot; is a survivor-style game. Your interstellar battleship accidentally enters an unknown universe, fighting its way through endless enemies, roaming multiple star systems, and collecting meteor resources to forge your ultimate orbital weapon.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782110/f7f341f2ebc805ef0d4c96717c684fb9ab9a8ce5/header.jpg?t=1793932463"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782110/f7f341f2ebc805ef0d4c96717c684fb9ab9a8ce5/header.jpg?t=1797762372"
   },
   {
     "appId": 4859560,
@@ -89926,7 +89908,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A 3D incremental lumberjack game where every tree changes the way you play. Unlock unique tree mechanics, control which trees appear with runes and upgrade beavers to automate your harvest.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845410/58e05b12029f3759d3f2c2e0651ba0b1dc0639bf/header.jpg?t=1793179064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845410/58e05b12029f3759d3f2c2e0651ba0b1dc0639bf/header.jpg?t=1797594489"
   },
   {
     "appId": 4862860,
@@ -90025,7 +90007,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In New York, private detective Ikeda Sen happens upon the enigmatic Lila shortly before his client, Walton, hands him a strange device. And in Japan, Izumozaki Neneko stumbles upon a corpse by the canal on her way to school. Two unrelated stories unfold, intersecting in bizarre and unexpected ways.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782040/8f33d5a2b8ceb146695132ce68634dec5b786175/header.jpg?t=1784519445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782040/8f33d5a2b8ceb146695132ce68634dec5b786175/header.jpg?t=1797685182"
   },
   {
     "appId": 4824720,
@@ -90043,7 +90025,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Reunion Fate is a psychological horror game where terror lurks in the places you think are safe. Use the flame to guide you through the darkness. Explore familiar and unfamiliar places. Hide from them. No one will tell you what you want to hear.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816670/f1cc78f41b5f8dca8b0c12346ad2a6981ef9d29b/header.jpg?t=1785171589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816670/9bb5c8d0f2f3d40a6f367d541e1bc1c1a239ddbf/header.jpg?t=1797707966"
   },
   {
     "appId": 4080290,
@@ -101069,15 +101051,6 @@ export const verifiedGames: Game[] = [
     "description": "Pit Wizard is a short top-down shooter with incremental progression where you play as a wizard custodian. Jump into magical pits, clean up hordes of dangerous enemies, and mine rare resources while developing two massive skill trees.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694810/dc30c5b54eda9bc18f90c8c25e8100419eeb71ac/header.jpg?t=1787605954"
-  },
-  {
-    "appId": 4558980,
-    "name": "Frutiger Home Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Decorate your dream frutiger home in this cozy co-op frutiger aero house decorating game. Pick a home layout, add from a wide range of frutiger-themed decor and hang out with your friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558980/361e40f3ffb8bae7f06b95af6fe172243acdf0bb/header.jpg?t=1796719753"
   },
   {
     "appId": 4789930,
@@ -130177,15 +130150,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4551160,
-    "name": "Priestess’s Delusions Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "﻿She turned my summer into a mystical tale — a delusion that melts away like snow the moment I close my eyes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551160/239b872c81fe9777edd8e157197d9d540a361312/header.jpg?t=1790318584",
-    "coop": false
-  },
-  {
     "appId": 5060360,
     "name": "The Deep Calls Demo",
     "kind": "demo",
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Multi-game platform specialized in the improvement and development of soft skills: Teamwork, Creativity and Communication that includes a series of 4 games in three levels.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805080/header.jpg?t=1639429382",
+    "coop": true
+  },
+  {
+    "appId": 4759560,
+    "name": "Purgatory Shift Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759560/573724215cd896365eb95cbc1edb11b3d93a62f8/header.jpg?t=1780948668",
+    "coop": false
+  },
+  {
+    "appId": 4806230,
+    "name": "Silent Terminal Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806230/d7ab34d83552a450e94fe63695af4b0630035eda/header.jpg?t=1794692842",
+    "coop": false
+  },
+  {
+    "appId": 4551650,
+    "name": "Slow Roads Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551650/df097de710488735b456cb1897d253374d50d0a5/header.jpg?t=1780945227",
+    "coop": false
+  },
+  {
+    "appId": 4750710,
+    "name": "Terraclysm Survivors Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Play Terraclysm Survivors after the Full Rework for free. Mow down the doomsday hordes with 4 characters and 8 weapons on the Apocalypse map, solo or in online co-op. The full game has 4 maps, 16 characters and 20 weapons.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750710/ce22735ef181fbd5ed5f669c010fdebc23a6f4a6/header.jpg?t=1797432834",
     "coop": true
   }
 ];
