@@ -51657,8 +51657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Black Market is an item shop simulator where you are a shopkeeper that pawns items and strikes deals with your villainous customers in order to make rent. It’s a cutthroat world out there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713630/header.jpg?t=1737717917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713630/header.jpg?t=1737717917",
+    "coop": false
   },
   {
     "appId": 3328530,
@@ -67461,8 +67461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Step into the dark and unforgiving world of vampires and have the course of your life changed forever. Experience a Rich Narrative Experience with gothic horror, distinct protagonists, interesting characters, and varied locations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715020/51ab5c511dd888844d2d6978102d459b5ff0baef/header.jpg?t=1795542425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715020/51ab5c511dd888844d2d6978102d459b5ff0baef/header.jpg?t=1795542425",
+    "coop": false
   },
   {
     "appId": 2967640,
@@ -70809,8 +70809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing physics-simulation with satisfying visuals. Build piles of coins, then watch marbles smash into them. Collect tickets and redeem them for prizes. Admire those prizes and read fun* lore. *Lore not guaranteed to be entertaining in any way",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2714210/header.jpg?t=1774219761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2714210/header.jpg?t=1774219761",
+    "coop": false
   },
   {
     "appId": 2909650,
@@ -78063,8 +78063,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Few Nights More is a roguelike turn-based RPG based in a world where Vampire Lords seek to conquer lost territories and their place in the world. Design and defend your stronghold, slay your enemies with traps, and fulfill your Lord’s true potential, slowly conquering what is rightfully yours.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713070/header.jpg?t=1795370188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713070/header.jpg?t=1795370188",
+    "coop": false
   },
   {
     "appId": 2697890,
@@ -101377,15 +101377,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438570/cb96c872ff0ea22686fd84b76c29734af19d51a1/header.jpg?t=1792597239"
   },
   {
-    "appId": 4516280,
-    "name": "Kamikaze Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive waves of kamikaze attackers as battleships from the World Wars of last century to the present in this turret-based Roguelite. Gain equipment from underway replenishment and pick up admirals from history to increase the power of your ship.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4516280/b09acccbce049269f6bc6972f8d0a8fc064b48a2/header.jpg?t=1781909234"
-  },
-  {
     "appId": 4632260,
     "name": "Goblins for Good Demo",
     "kind": "demo",
@@ -101555,15 +101546,6 @@ export const verifiedGames: Game[] = [
     "description": "Don’t Touch The Rocks is a fast and punishing, incremental bullet hell. In DTTR, no ship flies alone. When one ship goes down, the next one tags in. Shoot, dodge, accidentally touch rock and break ship, repeat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646700/39000f70f8e9c22dc6b62fa00cb02fa648f084d6/header.jpg?t=1796290147"
-  },
-  {
-    "appId": 4514220,
-    "name": "Culdcept The First Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4514220/604f82a23c51b0ec7e95cf3337a118f047a5e0d6/header.jpg?t=1780541983"
   },
   {
     "appId": 4580530,
@@ -124273,15 +124255,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4530290,
-    "name": "The Christmas Bakeshop Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530290/ac5cf9b9030a7ac72e6c7d1110b90875d9d749a6/header.jpg?t=1791821135",
-    "coop": false
-  },
-  {
     "appId": 4461550,
     "name": "Spice & Grill Demo",
     "kind": "demo",
@@ -134890,5 +134863,32 @@ export const verifiedGames: Game[] = [
     "description": "An epic platform fighter for up to 8 players online. Try casual, or invite friends to a private room. Play cross-platform with millions of players on Android and Steam! Frequent updates. Over Many Characters.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475780/header.jpg?t=1640258170",
     "coop": true
+  },
+  {
+    "appId": 4804410,
+    "name": "Ward Off Evil Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804410/aa5313d8fb30a8aeafce4d44bcd2fb09f72b7bb3/header.jpg?t=1781025984",
+    "coop": false
+  },
+  {
+    "appId": 4618490,
+    "name": "Cubepathy Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Turn yourself into a platform so your teammate can reach impossible jumps. Become a bouncy cube and launch them across huge gaps. Work together to solve platforming challenges that neither of you can overcome alone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618490/464b336ba8b06ff827c0274687cd9578bf5b3157/header.jpg?t=1781261959",
+    "coop": true
+  },
+  {
+    "appId": 4781410,
+    "name": "Catnip Craze Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A bite-sized incremental idle game about cats, catnip, and numbers going up. Harvest catnip, hire cats, unlock production tiers, and prestige to witness the inevitable conclusion of the craze.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781410/3d9a5471b29b5f41b4892e422fb8fecbb09246c5/header.jpg?t=1781015745",
+    "coop": false
   }
 ];
