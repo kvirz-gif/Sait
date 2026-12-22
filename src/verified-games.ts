@@ -58110,8 +58110,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FREE THRILLING FIRST-PERSON HORROR! You will find yourself in a house haunted by ghosts, and there is no help from above. Fear, darkness, and real danger await you, hidden within the walls of the mansion. If you dare to enter, prayers will no longer save you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755310/14ae247cf0f5daf6748d7113073daead160eff84/header.jpg?t=1783623009"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755310/14ae247cf0f5daf6748d7113073daead160eff84/header.jpg?t=1783623009",
+    "coop": false
   },
   {
     "appId": 3145780,
@@ -58353,8 +58353,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mio is a young girl surrounded by death, and after an unexpected accident, she finds out where people go after they die. Maybe Heaven, or Hell...or an Underworld full of demons and mysteries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756910/header.jpg?t=1752101754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756910/header.jpg?t=1752101754",
+    "coop": false
   },
   {
     "appId": 2988440,
@@ -64050,8 +64050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Island Party Chaos: Dive into a hilarious multiplayer adventure! Navigate whimsical obstacles, conquer wild challenges, and outsmart rivals in the race to be the ultimate party champion. Get ready for laughter, strategy, and unpredictable mayhem – let the chaos begin!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755880/header.jpg?t=1721688068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755880/header.jpg?t=1721688068",
+    "coop": true
   },
   {
     "appId": 2846860,
@@ -72339,8 +72339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lonely Knight is a game that combines idle and roguelike elements. Defeat monsters and embark on a journey to find companions for the lonely knight. Experience growth through idle gameplay and test your strength in dungeons!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2757630/header.jpg?t=1773857579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2757630/header.jpg?t=1773857579",
+    "coop": false
   },
   {
     "appId": 2627770,
@@ -74094,8 +74094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a multiplayer action-competitive game where you use mystical powers to become the ruler of the world! Warriors, gunmen, wizards... Dig up treasures buried deep underground. If you can make it out alive, they will all be yours. Gather your friends and join together in a hunting team.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754830/header.jpg?t=1716469779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754830/header.jpg?t=1716469779",
+    "coop": true
   },
   {
     "appId": 2738480,
@@ -74769,8 +74769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After the largest cruise ship in the world suffered a shipwreck and was invaded by ghosts, you must find Captain Blackhood after he disappeared, enter the great Nocturne and investigate all the secrets and mysteries.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756780/header.jpg?t=1739590865"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756780/header.jpg?t=1739590865",
+    "coop": false
   },
   {
     "appId": 2647100,
@@ -75354,8 +75354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beginner friendly 2D vertical and horizontal retro-style little shoot 'em up. Colourful stages with sound and vision inspired by the golden age of video gaming. Totally free introduction to the world of Shmups and Bullet Hell Games!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755700/header.jpg?t=1715420428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755700/header.jpg?t=1715420428",
+    "coop": false
   },
   {
     "appId": 2371110,
@@ -75525,8 +75525,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Get ready for a fruit-fueled adventure! In this fast-paced puzzle game, launch and align fruits to rack up points and rise in the global ranks. With vivid graphics and engaging gameplay, it's a race against time to become the top fruit master. Dive in and challenge the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755870/header.jpg?t=1706848228"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2755870/header.jpg?t=1706848228",
+    "coop": false
   },
   {
     "appId": 2675420,
@@ -75633,8 +75633,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Twilight Witch is a 2D pixel art RPG where you play as Mael, a young man from the village of New Larton. After your home-town is attacked and ravaged by a mysterious figure, you venture forth to tell of what happened and maybe, just maybe, find a way to stop the hooded aggressor…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756190/header.jpg?t=1712708304"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2756190/header.jpg?t=1712708304",
+    "coop": false
   },
   {
     "appId": 2763200,
@@ -75993,8 +75993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A physics &amp; logic puzzler about merging shapes and traits, similar to Suika games. A triangle might be bouncy, your septagon sick &amp; coughing, or an ennenagon defying the laws of physics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754840/header.jpg?t=1721820103"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754840/header.jpg?t=1721820103",
+    "coop": false
   },
   {
     "appId": 2460770,
@@ -97387,7 +97387,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Blosharper is a card-shark noir roguelike deckbuilder: forge Korean Hwatu card combos to smash each round's target score. Don't rely on luck—use illicit &quot;cheat&quot; skills to rig the deck and survive a deadly underground gambling den. Pay off your debt, defeat the bosses, become the ultimate sharp!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770920/c653dde5a53b9d8dc23966af0d5a6b59ba9f15e6/header.jpg?t=1794152769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770920/c653dde5a53b9d8dc23966af0d5a6b59ba9f15e6/header.jpg?t=1797742427"
   },
   {
     "appId": 4737770,
