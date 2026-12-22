@@ -13070,12 +13070,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 4303590,
-    "name": "The Song Of WILL: ACT I",
+    "name": "The Song Of WILL",
     "kind": "free",
     "genre": "Adventure",
     "description": "Arise! This isn't the world you knew, but at least it's a cute one! Explore a turn-based, story driven JRPG that feels alive! Befriend strange, anthropomorphic creatures, wield bizarre, unique weapons, uncover secrets in an interactive world and...pet dancing bats? Just, don't look closer...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/438e88cc8931d2d0260e682df5c66f6f13d2d7f0/header.jpg?t=1797522585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303590/438e88cc8931d2d0260e682df5c66f6f13d2d7f0/header.jpg?t=1797522585",
+    "coop": false
   },
   {
     "appId": 4842460,
@@ -63267,8 +63267,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "It combines the self-driving chess and the classic Warcraft RPG jungle melee gameplay, and has both PC and mobile versions.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701510/header.jpg?t=1733219605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701510/header.jpg?t=1733219605",
+    "coop": true
   },
   {
     "appId": 2699240,
@@ -71637,8 +71637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fractured Horizon is a fast-paced parkour game, where you use Gravity Fields to traverse through a shattered world. Manipulate gravity, leap between the platforms and overcome obstacles in this speedrunning 3D platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704280/header.jpg?t=1713016411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2704280/header.jpg?t=1713016411",
+    "coop": false
   },
   {
     "appId": 2881360,
@@ -78198,8 +78198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Politon: Prologue&quot; is the free prologue version of &quot;Politon&quot;. This prologue includes a tutorial, game mechanics, and the prologue of the main story inside. Only Single-player modes are available.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701730/header.jpg?t=1728935846"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701730/header.jpg?t=1728935846",
+    "coop": false
   },
   {
     "appId": 2655660,
@@ -78225,8 +78225,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hidden Folks in America is a cozy adventure Builder and hidden-object adventure where you build and explore handcrafted lands, discover secrets, and find cleverly hidden items at your own pace in America.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701240/c5cee67facefb3ef1d2d71321c23005d6e23b6a1/header.jpg?t=1781394682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701240/c5cee67facefb3ef1d2d71321c23005d6e23b6a1/header.jpg?t=1781394682",
+    "coop": false
   },
   {
     "appId": 2721880,
@@ -78252,8 +78252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Find and touch the golden cube to exit this abstract labyrinth. When touching a spinning cube all elements with the same color as the cube will disappear and new paths will form. When you touch a portal it will teleport you to the connected portal of the same color.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701170/header.jpg?t=1730551615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701170/header.jpg?t=1730551615",
+    "coop": false
   },
   {
     "appId": 2667970,
@@ -78459,8 +78459,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The 52 Fragments are an experimental, esoteric series of games and experiences. Beginning Nov. 1, 2023, one fragment will be added to the library every few weeks. These games examine themes related to identity, agency, perception, and the creative process.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2702660/header.jpg?t=1785973508"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2702660/header.jpg?t=1785973508",
+    "coop": false
   },
   {
     "appId": 2704660,
@@ -78486,8 +78486,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "In this early release, the game follows the main character on their first outing with the purpose of prepping to rob the great vaults in their city and sew chaos among the nobles of Orichalc, the City of Brass",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701100/header.jpg?t=1702305680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701100/header.jpg?t=1702305680",
+    "coop": false
   },
   {
     "appId": 2701120,
@@ -78495,8 +78495,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Father Giovanni, a devout priest, becomes entangled in mysteries and secrets while overseeing his local church. Explore the dark truths and menacing events behind the serene facade of the parish in the first episode of CURSED ENIGMA: Priest and Prayers",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701120/header.jpg?t=1702301451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701120/header.jpg?t=1702301451",
+    "coop": false
   },
   {
     "appId": 2294330,
@@ -132463,15 +132463,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4435910,
-    "name": "Possessed Kingdom Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A turn-based roguelike deckbuilder. Play cards to balance your economy, defenses and army. Read the enemy, draw your army’s route, and choose when to strike.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435910/247f90474f8bfbc2846721fe418d0caf14b57cda/header.jpg?t=1792577672",
-    "coop": false
-  },
-  {
     "appId": 4959680,
     "name": "Deckrage Demo",
     "kind": "demo",
@@ -134532,15 +134523,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4421410,
-    "name": "The Song Of WILL Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421410/cbcbf85a0c4415536641f080efc83c79673a2869/header.jpg?t=1781510259",
-    "coop": false
-  },
-  {
     "appId": 4812300,
     "name": "GAY IT LOUD Demo",
     "kind": "demo",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Are sardines trustworthy? Are you? Do you want to be? How Fish is Made is a janky little jaunt through the world of surrealist storytelling. Now featuring a Katamari-like DLC!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1854430/header.jpg?t=1738335580",
+    "coop": false
+  },
+  {
+    "appId": 4752230,
+    "name": "Asymptote Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752230/99b92c78880a290cdca7175da60f27124d2e4c4e/header.jpg?t=1781135586",
+    "coop": false
+  },
+  {
+    "appId": 4756530,
+    "name": "Nia and The Abyss Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Nia and The Abyss is an Underwater Creature Collector, Cleanup, Farming, and Ecosystem Sim. Clean pollution, cultivate plants, attract and evolve marine life. Restoring balance to a responsive ocean.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4756530/4b29e87e544a466ad2def4813715580537953a2c/header.jpg?t=1793551742",
     "coop": false
   }
 ];
