@@ -348,10 +348,10 @@ export const verifiedGames: Game[] = [
     "appId": 2707930,
     "name": "Palia",
     "kind": "free",
-    "genre": "Приключение · Симулятор жизни",
-    "description": "Стройте дом, занимайтесь ремёслами и исследуйте уютный мир.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/06ec97ff53fe477519971f4d42fc4182e13d1547/header.jpg?t=1796148255"
+    "genre": "Adventure",
+    "description": "Discover a welcoming world in Palia, a free-to-play fantasy life sim adventure where you can craft, explore, and create the life and home of your dreams. With nearly endless ways to make Palia your home, you’ll find relaxation and joy in every corner of this vibrant, heartwarming world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/06ec97ff53fe477519971f4d42fc4182e13d1547/header.jpg?t=1796148255",
+    "coop": true
   },
   {
     "appId": 291550,
@@ -964,15 +964,6 @@ export const verifiedGames: Game[] = [
     "description": "Исследуйте тревожную историю в ретро-хоррор демоверсии.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011570/13c90bec8e07fe34651cd685e432cbb1faa80f26/header.jpg?t=1791377357"
-  },
-  {
-    "appId": 4480000,
-    "name": "Last Breath Demo",
-    "kind": "demo",
-    "genre": "Хоррор · Экшен",
-    "description": "Попробуйте демоверсию хоррора с экшен-элементами.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480000/e747f9f533742be7945706e87dbb409792621cf8/header.jpg?t=1776130042"
   },
   {
     "appId": 5348110,
@@ -8378,15 +8369,6 @@ export const verifiedGames: Game[] = [
     "description": "Battle dangerous Wanderlings! Explore mysterious floating islands, collect magical Manabies, even the rarest ones, and take care of them. Build your own flying base. Manabies is an action-adventure game where a little logic and mathematical thinking go a long way in battle.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548100/665d21ce27250c6daa53d98614928dde14222bad/header.jpg?t=1796655204"
-  },
-  {
-    "appId": 4463600,
-    "name": "Ball Bugz Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the first three missions of Ball Bugz, an incremental defense game about bouncing balls and bug swarms. Throw stones, place a Core Ball, unlock a Stone Cannon and earn Research to upgrade your setup between attempts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4463600/fcdb6dc60de90417fc722a137566ec00d68d33b3/header.jpg?t=1794865353"
   },
   {
     "appId": 5562790,
@@ -27512,15 +27494,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300930/ebef9682f46ce55b08ad3a85efbe738959d6d9aa/header.jpg?t=1792238667"
-  },
-  {
-    "appId": 4461570,
-    "name": "Chinese Childhood Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Spend an afternoon in a small Chinese town around 1998. Play marbles, buy snacks, and head home when Mum calls. This free demo includes the next school day and an optional Mid-Autumn evening. Choose a boy or girl and take your time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461570/e32fdf68b0c0d1044b3593793971840b0fb9a510/header.jpg?t=1792293355"
   },
   {
     "appId": 5124100,
@@ -66948,8 +66921,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An endless-running on-rail shooter where you pilot a remote-controlled drone into hordes of enemies. Shoot down the invaders, fly through colorful Patagonia, and get the highest score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707380/header.jpg?t=1750195495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707380/header.jpg?t=1750195495",
+    "coop": false
   },
   {
     "appId": 3042720,
@@ -67092,8 +67065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Antwerp 1576, Spanish Fury is putting the city to the sword. You intend to stop the atrocities by eliminating the menace. ​Sicaria is a FREE game made by third year students from Breda University.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707390/header.jpg?t=1750195540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707390/header.jpg?t=1750195540",
+    "coop": false
   },
   {
     "appId": 2991730,
@@ -68109,8 +68082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this 3rd-person action, snowboarding shooter, perform Stylish tricks in the Alaskan mountains while gunning down enemies with an arsenal of ranged weaponry. Shred down the mountain on your snowboard to get a high score while competing against your friends! ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707400/header.jpg?t=1750195520"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707400/header.jpg?t=1750195520",
+    "coop": false
   },
   {
     "appId": 2905290,
@@ -74580,8 +74553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Descend into the underworld of Japanese street racing. Set between 1990-2009, join the local street racing crews in their battle for territory control. Explore the real location open world(s), compete in wager races, battle other crews and upgrade your vehicles with detailed car customization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707900/header.jpg?t=1708958635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707900/header.jpg?t=1708958635",
+    "coop": false
   },
   {
     "appId": 863400,
@@ -75561,8 +75534,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Iron Line is a tower defense game where you are one of a few, train conductors capable of traversing on the Iron Line. Will you survive the onslaught, or get an express ticket to the afterlife?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707410/header.jpg?t=1706431642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707410/header.jpg?t=1706431642",
+    "coop": false
   },
   {
     "appId": 2723360,
@@ -76218,8 +76191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Orienteering Simulator is a Singleplayer-Game that focusses on the same-named sport &quot;Orienteering&quot;. Use a compass and a map to find your targets in a friendly 3D-Environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707860/header.jpg?t=1705012376"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707860/header.jpg?t=1705012376",
+    "coop": false
   },
   {
     "appId": 2365250,
@@ -90026,15 +89999,6 @@ export const verifiedGames: Game[] = [
     "description": "Try the early-game slice of Astaryn: RPG Idler. Pick a class, train professions, craft supplies, grow your hero, and begin a slow-burn idle fantasy campaign with offline progress and preparation-based combat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869780/a74309a1ea3f4130d5cf9eb5b6e48d64bed8b4e3/header.jpg?t=1782142125"
-  },
-  {
-    "appId": 4462540,
-    "name": "High On Life 2 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Uncover part of the intergalactic conspiracy threatening the galaxy in this FREE demo for High On Life 2! Use your alien arsenal of talking guns to save your outlaw sister and reveal the dark secret deep within the bowels of an extraterrestrial zoo...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4462540/ca888e06738df9366033ede7ec209c8ef91cfd50/header.jpg?t=1784740214"
   },
   {
     "appId": 4849320,
@@ -134199,15 +134163,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4465540,
-    "name": "Reapers Reception Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465540/df48991691687628d3bf1208a908acb7b5d6969e/header.jpg?t=1781542832",
-    "coop": false
-  },
-  {
     "appId": 4785140,
     "name": "Neofold Lite",
     "kind": "demo",
@@ -134889,6 +134844,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A rapid arcade game. Avoid the swords. Find the key. Enter the portal. It's a migraine.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769510/header.jpg?t=1691493223",
+    "coop": false
+  },
+  {
+    "appId": 4601050,
+    "name": "County of Fortune Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build an entire medieval county, not just a city. Found villages across a wide, varied landscape, weave trade along rivers and roads, and guide mayors, noble houses, and cultures as your region comes to life. A city-builder on a much bigger scale, no two counties are alike.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601050/6b8c2dd52dacc41d94cebf167ff0ba00fdacd661/header.jpg?t=1797854371",
+    "coop": false
+  },
+  {
+    "appId": 4729840,
+    "name": "GemCraft - Legacy Collection Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Try out the first few levels of the first three games of the best tower defense franchise of all time!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729840/cc574761c79c04552af062b5cc41d5e9d19fe9a4/header.jpg?t=1781100990",
+    "coop": false
+  },
+  {
+    "appId": 4425830,
+    "name": "Flesh Blossom Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Play as Doctor Parsnip Green, treating horrifically beautiful illnesses in this Victorian-inspired investigative point-and-click. How far will you go to save the ones you love — and who will still trust you when your sanity begins to crack?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425830/f83ba80faa9787525935e88a3540483836193e9d/header.jpg?t=1795300750",
+    "coop": false
+  },
+  {
+    "appId": 4636730,
+    "name": "Project P.I.T.T. Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Feed rubber ducks to a corporate void. Build physics contraptions. Chain combos for profit as the Maw grows hungrier... and larger. Brutalist PSX satire meets first-person sandbox chaos.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636730/1c367f5f787066d080fcec857a81fc38ce4d6e27/header.jpg?t=1790073376",
+    "coop": false
+  },
+  {
+    "appId": 4700890,
+    "name": "A Puzzle game where you fold Dice Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Fold a net of a dice into a cube. This is the only video game in existence that relies on your 3D Spatial Reasoning skill.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700890/954e0fc90b70f3b20940fd36e6a9112bd6b3f7bd/header.jpg?t=1781189820",
     "coop": false
   }
 ];
