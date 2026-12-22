@@ -29220,8 +29220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dark Memories is an episodic psychological horror game based on road thriller, slasher, and survival thriller genres. You are currently viewing the prologue episode of the Dark Memories anthology.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725230/a5cce6fd0b89779a65b5301468c62690cf90b534/header.jpg?t=1766156238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725230/a5cce6fd0b89779a65b5301468c62690cf90b534/header.jpg?t=1766156238",
+    "coop": false
   },
   {
     "appId": 4202580,
@@ -53569,15 +53569,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868290/786deb0da8fd1e05475fddd267866f43828c0d1a/header.jpg?t=1790350844"
   },
   {
-    "appId": 4581950,
-    "name": "Crackheads Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Begin a new life in the Crackheads demo, alone or with friends. Scavenge trash, break into ATMs, beg for cash, stay high, and manage a thriving Crack House as you grow your empire.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581950/eb59f72f679107e76a28c0a659cc5d68a9ffceec/header.jpg?t=1793830193"
-  },
-  {
     "appId": 5253670,
     "name": "Malhaar Demo",
     "kind": "demo",
@@ -67524,8 +67515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A minimalist, multiplayer game where you are Bully, the only ball in the world who can play soccer. Host or join sessions for quick, laid-back matches with friends or strangers. Roll, jump, fly, and dash your way to victory in this simple physics based soccer extravaganza. (Good connection required)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2723540/73dae6490c61befb30c89b691b471bd6795c30a4/header.jpg?t=1790894259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2723540/73dae6490c61befb30c89b691b471bd6795c30a4/header.jpg?t=1790894259",
+    "coop": true
   },
   {
     "appId": 2845270,
@@ -75516,8 +75507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A free-to-play text-based cultivation MMO: 64 cultivation systems, 24 dungeons, tribulations and a full social layer. Optional in-game purchases via Steam Wallet.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2723360/header.jpg?t=1790923689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2723360/header.jpg?t=1790923689",
+    "coop": true
   },
   {
     "appId": 2450360,
@@ -93574,15 +93565,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752080/3e7386b73a0380958bd05e206c9ef1d70d21f3e6/header.jpg?t=1781511677"
   },
   {
-    "appId": 4585460,
-    "name": "Killer Aces Volleyball Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "The ultimate 6v6 indoor volleyball game! Build a powerhouse from the ground up to challenge the greatest teams in the world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585460/b7ea7ce8d30678f87152bea078bf7d8519fcf718/header.jpg?t=1793631606"
-  },
-  {
     "appId": 4690460,
     "name": "Bet On It - The Demo!",
     "kind": "demo",
@@ -101411,15 +101393,6 @@ export const verifiedGames: Game[] = [
     "description": "A first-person automation game set in hell. Suck up limbs, feed bodies into the Grinder, fuel your Purifier, and deploy Doombas to build a self-sustaining cleaning operation that slowly reclaims corrupted territory from hells rot.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784910/e2b1375325ec37d33bfb317490987fc4801873e3/header.jpg?t=1781045016"
-  },
-  {
-    "appId": 4587740,
-    "name": "MAaaaaTH! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Defeat the enraged &quot;Math God&quot; and save humanity! &quot;MAaaaaTH!&quot; is a bullet-hell shooter featuring deep build crafting with &quot;Variables&quot; and &quot;Formulas&quot;. Control every spec—speed, size, attack, and time manipulation—to construct the ultimate fighting machine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4587740/4ecc298047345b6918fb064b26a8195d7c2fdf02/header.jpg?t=1780551034"
   },
   {
     "appId": 4267230,
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Multi story collection, experience many different nightmares, integrate physics, plot, battle and other rich content, and provide horror games with continuous content updates.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1807660/header.jpg?t=1681283852",
+    "coop": false
+  },
+  {
+    "appId": 4400690,
+    "name": "Ace Expedition Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Ace Expedition is a deep deck building roguelike where you step into a realm full of unknowns and mysteries.​ Each shuffle starts a new legend. Combine cards to attack and buff, plan your best moves within a limited number of plays, and take on powerful foes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4400690/f3a262ce23123447810789e990f968188f07d5aa/header.jpg?t=1790315345",
+    "coop": false
+  },
+  {
+    "appId": 4416750,
+    "name": "Astro Mouse Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416750/a9203e13c8cd1b091140d7987067977cbee39003/header.jpg?t=1780920174",
+    "coop": false
+  },
+  {
+    "appId": 4791090,
+    "name": "EDEN95 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "EDEN95 is the survivorlike where your gun is your engine. Survive escalating waves using the recoil of your gun, gear up in the shop, and grow stronger with every run.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791090/676eb9a5d687909e74456407dca49173e58e6456/header.jpg?t=1780916344",
     "coop": false
   }
 ];
