@@ -14559,8 +14559,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lumina Veil, a horror game with a modern twist! Step into the shoes of a popular streamer on a journey into a strange new game. As you dive deeper, you'll find yourself escaping the isolation of your own world, only to discover that the lines between fantasy and reality are beginning to blur.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840000/header.jpg?t=1797523161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840000/header.jpg?t=1797523161",
+    "coop": false
   },
   {
     "appId": 4565910,
@@ -50577,8 +50577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survival of your people - that's the only thing that matters. Become the leader of a newly founded Viking settlement and lead it to safety and glory. Gather, build, craft, hunt, raid and follow your Gods to endure hardships of nature and save your clan from violent destruction.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838100/header.jpg?t=1757057294"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838100/header.jpg?t=1757057294",
+    "coop": false
   },
   {
     "appId": 2899410,
@@ -59370,8 +59370,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Civiliuses dropped into unknown, but familiar planet have to rebuild infrastructure from the ground up. Build, fight, craft and explore your area, in a race against your foes or other Civiliuses to become powerfull. Do you have what it takes?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839230/header.jpg?t=1784806989"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839230/header.jpg?t=1784806989",
+    "coop": true
   },
   {
     "appId": 3214000,
@@ -62934,8 +62934,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unlock the Three is about a Police,Medic,Security Worker and a Father trying to escape from a Monster in locked hospital. Each survivor has its own unique skills to perform and survivors must be collaborate with each other to be able to escape.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839090/header.jpg?t=1738862018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839090/header.jpg?t=1738862018",
+    "coop": true
   },
   {
     "appId": 3102380,
@@ -70908,8 +70908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on your TTRPG adventures for free with DFD: Player Edition, where your fantasies come to life. Create up to three heroes, design your own maps, and dive into a world of adventure. The Player Edition is your gateway to an ever-expanding universe of TTRPGs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839600/header.jpg?t=1732658603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839600/header.jpg?t=1732658603",
+    "coop": true
   },
   {
     "appId": 2899660,
@@ -71241,8 +71241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore dungeons, battle hordes of monsters, and defy fate in “Enter The Lost Chamber,” an action-packed pixel art roguelike. Discover new challenges, collect powerful weapons, and prepare to face the final boss at any time. Dive into the darkness!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839290/header.jpg?t=1762871335"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839290/header.jpg?t=1762871335",
+    "coop": false
   },
   {
     "appId": 2778420,
@@ -71817,8 +71817,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Will you be the savior to purify this land? The Monarch is a lane-defense game where you control a monarch, expand your kingdom, and defend against evil by strategically managing gold resources, recruiting diverse units, and exploring a world filled with mythical threats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838550/header.jpg?t=1728071354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838550/header.jpg?t=1728071354",
+    "coop": false
   },
   {
     "appId": 2832490,
@@ -72159,8 +72159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the galactic gridiron field as a Sportsman to beat your opponents in the fast-paced sport of Asterball. Play in a PVP setting where two teams battle it out in the field to see who can win with the most touchdowns.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2837470/header.jpg?t=1770856560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2837470/header.jpg?t=1770856560",
+    "coop": true
   },
   {
     "appId": 2769660,
@@ -72339,8 +72339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Descend into lethal dungeons, bring your loot home, and build a life beyond the gates. A free pre-alpha action RPG with limited daily lives, deep progression, crafting, building, farming, and a 120+ skill passive tree.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839050/header.jpg?t=1792035461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839050/header.jpg?t=1792035461",
+    "coop": false
   },
   {
     "appId": 2793860,
@@ -93502,15 +93502,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817000/b684e1d1ab25ddee3ab9b1a6492c259dd2e9cfff/header.jpg?t=1781491113"
   },
   {
-    "appId": 4770950,
-    "name": "Elemental Master: Heroes Assemble Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A deep idle strategy game with extensive progression: heroes, promotions, arcane arts, gear, spirit beasts, talents, and runes. Create thousands of unique builds to form powerful teams! Experience adventure, team battles, and Demon Tide defense, and win easily with smart strategies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770950/81a0845306da5fb3d028b87ad0611900ed9e50fa/header.jpg?t=1781519061"
-  },
-  {
     "appId": 4800000,
     "name": "Vatan Demo",
     "kind": "demo",
@@ -97280,15 +97271,6 @@ export const verifiedGames: Game[] = [
     "description": "If everything you love is destined to be swallowed by the tide of time, would you still choose to fight for it? The demo version of the ADV game Akiba of time.contains the prologue of the story, introducing its world, character relationships, and the first central mystery.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800670/1a3f7dd86c5c57fe432e2cefc726d00ecdacdb4e/header.jpg?t=1781554587"
-  },
-  {
-    "appId": 4770920,
-    "name": "Blosharper: Battle of Blossoms Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Blosharper is a card-shark noir roguelike deckbuilder: forge Korean Hwatu card combos to smash each round's target score. Don't rely on luck—use illicit &quot;cheat&quot; skills to rig the deck and survive a deadly underground gambling den. Pay off your debt, defeat the bosses, become the ultimate sharp!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770920/c653dde5a53b9d8dc23966af0d5a6b59ba9f15e6/header.jpg?t=1797742427"
   },
   {
     "appId": 4784580,
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Relaxing city builder game where you connect tiles to build a cozy village. Place a tile, rotate to find the best alignment, and earn stars for strategic placement.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740610/2f5b1c4e90ed9869b2ed9cb92faec50c1f4f92ab/header.jpg?t=1780376283",
+    "coop": false
+  },
+  {
+    "appId": 1562510,
+    "name": "Falnarion Tactics: Oathbreaker",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Choose a side and fight a series of action-packed quests to dominate the world of Nerfelo in this SRPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562510/header.jpg?t=1682945055",
+    "coop": false
+  },
+  {
+    "appId": 1658620,
+    "name": "Idle Atomic",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Idle Atomic is an Incremental Idle RPG in a post-apocalyptic world. Level up skills, refine your salvaged materials and hunt mutant creatures to survive!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658620/header.jpg?t=1709315211",
     "coop": false
   }
 ];
