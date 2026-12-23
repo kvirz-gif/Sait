@@ -59199,8 +59199,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast, slide, and tear through waves of monsters in Harbinger's retro-inspired combat, a free boomer shooter bringing '90s combat into the modern era. Fight through waves of enemies in brutal arenas and regroup at the tavern to upgrade your arsenal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859800/header.jpg?t=1768949858"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859800/header.jpg?t=1768949858",
+    "coop": false
   },
   {
     "appId": 3228680,
@@ -66894,8 +66894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fantasy Shootoff is a free PvPvE fantasy game where you fight against enemy creatures and bosses, use crazy weapons, experience a thrilling story, and hang out with your friends on one big map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860850/f2aa33953177cbafd2b5808ad7557330d34cee63/header.jpg?t=1790471632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860850/f2aa33953177cbafd2b5808ad7557330d34cee63/header.jpg?t=1790471632",
+    "coop": true
   },
   {
     "appId": 1303350,
@@ -71448,8 +71448,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Otto escape a tall tower by individually controlling his jetpack's two boosters to steer and climb your way though 20 hazard-filled floors. Just try not to run out of fuel along the way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860580/header.jpg?t=1770660975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2860580/header.jpg?t=1770660975",
+    "coop": false
   },
   {
     "appId": 2888740,
@@ -72042,8 +72042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the real world, the Game of the Year is about who is more fun to play,while in the gaming world,the Game of the Year is about who can fight better.In order to compete for the title of Game of the Year,games transform into fighters and engage in combat.Duel of classic game protagonists,pvp/pve/eve",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859870/header.jpg?t=1796655993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859870/header.jpg?t=1796655993",
+    "coop": true
   },
   {
     "appId": 2610810,
@@ -84862,15 +84862,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930570/dfbf769b1b825a65cce061aaca74dc806a05398f/header.jpg?t=1787288987"
   },
   {
-    "appId": 4789320,
-    "name": "Yokai Idle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Yokai Idle is a relaxing idle RPG inspired by Japanese folklore. Collect over 50 Yokai, train skills, craft equipment with powerful modifiers, and create unique builds as you progress through the historical Ages of Japan and guide the island of Onigashima into a new era 🎎",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789320/3006e9fe338551fa8a67f2de47449c311aef5a32/header.jpg?t=1797207494"
-  },
-  {
     "appId": 4881150,
     "name": "Diary: White",
     "kind": "demo",
@@ -89027,15 +89018,6 @@ export const verifiedGames: Game[] = [
     "description": "Stigmata is a classic survival horror experience where you must fight, explore, and manage your resources to survive. A man finds himself alone in a city where reality is beginning to unfold. Step into the confession booth and face the one who watches. Does judgement await you or something else?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884870/5940428b1b9aa3cd1906a166d2abfb07098470b7/header.jpg?t=1797282920"
-  },
-  {
-    "appId": 4789020,
-    "name": "Figryne Cast Studio Engine Demo",
-    "kind": "demo",
-    "genre": "Animation & Modeling",
-    "description": "An all-in-one VTuber streaming studio that tracks your VRM avatar in real time and takes you live. Its 3D-native engine brings cinematic post-FX and Axis 3D depth, and you can stream straight to YouTube, Twitch, and any RTMP-compatible service. No OBS needed. Buy once and use it forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789020/3a34360c0638f2494bc9d8fa601bcf2e5b613fd2/header.jpg?t=1788560526"
   },
   {
     "appId": 4716130,
@@ -93943,15 +93925,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4137110/44e8b252f93817a7205d973b8496dccd2126b844/header.jpg?t=1781306565"
   },
   {
-    "appId": 4788290,
-    "name": "Reason and Rhyme Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788290/4413bd2ca977162cdebadc91f9a706492b53736e/header.jpg?t=1792520213"
-  },
-  {
     "appId": 4828970,
     "name": "SYSTEM_REBOOT Demo",
     "kind": "demo",
@@ -96830,15 +96803,6 @@ export const verifiedGames: Game[] = [
     "description": "Play as a maiden trapped in a foggy procedural town. Fight mutants with your starter weapon and collect glowing gems. Upgrade gear with gems to unlock new zones and random events: rewards, monster swarms, treasures, cursed trials. Level up for random magic cards;",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801640/5d59ce896946c195dc1f58b1e7d0249fff7cc606/header.jpg?t=1793173303"
-  },
-  {
-    "appId": 4789550,
-    "name": "Eggscape Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A third person surviving action game. You’re a chicken escaping the slaughterhouse factory. Find your stolen chicks and free your fellow chickens as you fight through the factory, and survive the hunt from workers and failed lab creations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789550/9d432e3654367968803aad8bfe54764bb820287f/header.jpg?t=1781222958"
   },
   {
     "appId": 4812680,
@@ -101051,15 +101015,6 @@ export const verifiedGames: Game[] = [
     "description": "She ate me! The indignity of this has seemingly left you immortal. Stored for safekeeping (head being so pretty and all) you team up with a couple of bones from a slain wizard and a stretchy pirate-snake named hook in this diminutive demonstration of deadline destitution (I ran out of time, forgive)",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791260/928d65dd567df1414a35905ace9b7286436530bd/header.jpg?t=1784076873"
-  },
-  {
-    "appId": 4789470,
-    "name": "Age of Resistance Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Age of Resistance is a modern grand strategy set in South America. Manage your economy, internal stability, political ideologies, and regional conflicts in real-time with pause. Will you be able to dominate the continent?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789470/8b00faaf3e695c4ed699bc22f1faf21269f15565/header.jpg?t=1780521716"
   },
   {
     "appId": 4728570,
@@ -134889,6 +134844,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Venture deep into the Cavern of Longing in this short-yet-challenging physics platformer. Plunge your sword deep into the dragon's heart! How deep is your resolve?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647160/header.jpg?t=1630307975",
+    "coop": false
+  },
+  {
+    "appId": 4738070,
+    "name": "Bad Range Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Skewer them all! Control a spear‑wielding tank in this updated single‑screen arcade-like action game. Line up targets and pierce multiple enemies at once. Conquer each stage with a satisfying, steady challenge. 7 interwoven storylines gradually reveal the truth behind the unfolding incidents.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738070/e5e016ff4f67be17af8de4ce1ec1c668fe6ceba5/header.jpg?t=1780124155",
+    "coop": false
+  },
+  {
+    "appId": 4742420,
+    "name": " Ambered: Three Thousand Days & Nights DEMO",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "This is a 2D visual novel featuring gang warfare. You play as Ikay Lu, a genius CFO, teaming up with Maple Ye, a ruthless mob boss, to navigate dangers and daily life in Xiji. With over 300 backgrounds and 100 CGs, uncover Yoo-chun Park’s sinister conspiracy and protect your most precious person.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4742420/80441a3151e0765e9577c9e675fe938520a0d045/header.jpg?t=1780123546",
+    "coop": false
+  },
+  {
+    "appId": 4761000,
+    "name": "SCROLLBOUND Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Simple 3-key controls with fast-paced survival combat.Defend an ancient scroll against endless waves of enemies approaching from both sides in this fast-paced roguelite survival defense game. Master powerful skills, adapt your builds, and survive for as long as possible.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761000/f9785356c112bd4783c0b4d64b78dcca5537a70d/header.jpg?t=1780122829",
+    "coop": false
+  },
+  {
+    "appId": 4779550,
+    "name": "Stip Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Assign, undo, deduce! Solve a series of minimalist number puzzles. Use constraints to assign numbers to the correct stips. Navigate the interconnected puzzles to uncover secrets. Please ignore any odd Stip behavior.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779550/8f538bfc1856a2ea51a7fcf5adb6b595ca28952b/header.jpg?t=1792943571",
+    "coop": false
+  },
+  {
+    "appId": 4593720,
+    "name": "Mahjong Kawuxing Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593720/f4f2c1ec2ff8bc796d72c3e606dd374c9458727b/header.jpg?t=1780547405",
     "coop": false
   }
 ];
