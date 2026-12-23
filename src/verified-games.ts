@@ -20202,8 +20202,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Will you help a serving, chocolate loving and card playing daemon? Will you dance with a gardening space game playing worm? Will you Repair all 50 robots and bring back 600 Machine Bacteria in this first person parkour movement healing shooter and become The Angel of Mars?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801290/header.jpg?t=1792747107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801290/header.jpg?t=1792747107",
+    "coop": false
   },
   {
     "appId": 3812810,
@@ -25700,9 +25700,9 @@ export const verifiedGames: Game[] = [
     "name": "SQUAREG",
     "kind": "free",
     "genre": "Casual",
-    "description": "Squareg is a color-pattern matching puzzle game where you rotate rows and columns to match a target pattern.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802540/845ae1bc4ee9d77af5be8f0c2954a02bad1ba4f0/header.jpg?t=1797558981"
+    "description": "Shift rows and columns of colored squares to reproduce target patterns. Play at your own pace, explore handcrafted challenges, create and share your own puzzles, or enjoy friendly multiplayer races with up to eight players.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802540/845ae1bc4ee9d77af5be8f0c2954a02bad1ba4f0/header.jpg?t=1797558981",
+    "coop": true
   },
   {
     "appId": 4221390,
@@ -30210,8 +30210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Whispering Death: Prologue draws you into a twisted world built from the remnants of your past. Solve puzzles, search for answers, and stay alert - She’s always watching, and one wrong decision can end everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802460/804a28f7087e499658dcb8a1a1c9fc16e5c9e7d4/header.jpg?t=1794238259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802460/804a28f7087e499658dcb8a1a1c9fc16e5c9e7d4/header.jpg?t=1794238259",
+    "coop": false
   },
   {
     "appId": 4144940,
@@ -32883,8 +32883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "HYPER DEMON PVP is a free online 1v1 FPS. Master simple but deep mechanics and defeat opponents in intense duels to climb the global leaderboard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801700/82b4614a2276c0f23273003fbd3662cf2aac18a4/header.jpg?t=1762336440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801700/82b4614a2276c0f23273003fbd3662cf2aac18a4/header.jpg?t=1762336440",
+    "coop": true
   },
   {
     "appId": 3972260,
@@ -47958,8 +47958,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Vollema is a hand-drawn, color-changing RPG featuring a unique pattern memorization-based combat system where you and your classmates uncover a sinister plot involving your school, local politics, and a cult-like paramilitary organization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801710/4265f0172421daa1c99673bc686c5947e5d8c959/header.jpg?t=1784333161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801710/4265f0172421daa1c99673bc686c5947e5d8c959/header.jpg?t=1784333161",
+    "coop": false
   },
   {
     "appId": 3539020,
@@ -63429,8 +63429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Sports",
     "description": "Sporti's Universe is an innovative exergame designed to address the challenge of getting school-aged children to engage in physical activity in today's digital age. It leverages technology to encourage physical movement while providing an engaging and enjoyable gaming experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802350/header.jpg?t=1722594485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802350/header.jpg?t=1722594485",
+    "coop": false
   },
   {
     "appId": 3083880,
@@ -72267,8 +72267,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a free prologue of Forest Ranger Simulator. You have 45 minutes to explore, and have a glimpse of the story and game mechanics. Take care of forgotten nature's treasure. Build, craft, feed, clean, and manage your forest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802660/header.jpg?t=1796600795"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802660/header.jpg?t=1796600795",
+    "coop": false
   },
   {
     "appId": 2540630,
@@ -74859,8 +74859,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kick opponents off rooftops in KICK ME! Multiplayer PvP madness awaits as you strategize, deploy unique abilities, and grab boosts to secure victory. Navigate dynamic arenas, and be the best kicker! Are you up for the challenge?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801010/header.jpg?t=1707931140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2801010/header.jpg?t=1707931140",
+    "coop": true
   },
   {
     "appId": 2636990,
@@ -134424,15 +134424,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4729840,
-    "name": "GemCraft - Legacy Collection Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Try out the first few levels of the first three games of the best tower defense franchise of all time!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729840/cc574761c79c04552af062b5cc41d5e9d19fe9a4/header.jpg?t=1781100990",
-    "coop": false
-  },
-  {
     "appId": 4425830,
     "name": "Flesh Blossom Demo",
     "kind": "demo",
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You've agreed to watch over the neighbor's chicken while they're away, and now you must lead it to safety as quick as possible!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739400/header.jpg?t=1631705345",
+    "coop": false
+  },
+  {
+    "appId": 4523290,
+    "name": "till death ROLLS us apart Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "&quot;till death ROLLS us apart&quot; is a roguelike dice battler where you collect new dice, stack powerful modifiers, and unleash huge combos in stylish, fast-paced duels.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523290/439bc5e893d58ef47d63580d007878bf66c652e7/header.jpg?t=1796503222",
     "coop": false
   }
 ];
