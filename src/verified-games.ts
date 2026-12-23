@@ -3206,9 +3206,9 @@ export const verifiedGames: Game[] = [
     "name": "Viking Rise",
     "kind": "free",
     "genre": "Massively Multiplayer",
-    "description": "Race against other players to explore Valhalla and conquer Midgard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819520/9a78787da5f7feee4ee0431556a74315db268ccf/header.jpg?t=1797402819"
+    "description": "The Dragon-Slaying Festival has begun! Take on the challenge and win rewards!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819520/9a78787da5f7feee4ee0431556a74315db268ccf/header.jpg?t=1797402819",
+    "coop": true
   },
   {
     "appId": 4214820,
@@ -54888,8 +54888,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Preface is an immersive tech demo showcasing Melba, PLAYERUNKNOWN Productions' groundbreaking technology generating an Earth-scale world. In this project still in development, experience our machine learning agents creating a planet in real-time, directly on your GPU.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/header.jpg?t=1766067372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/header.jpg?t=1766067372",
+    "coop": false
   },
   {
     "appId": 2915390,
@@ -55869,8 +55869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In the quiet of conscience and shadows of sin, four souls find themselves entwined in crimes involving a woman. In this narrative puzzle game, you don the sacred robe of a priest, hear the confessions of sinners, uncover secrets, seek the truth behind their crimes and deliver the final judgment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819750/header.jpg?t=1756199477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819750/header.jpg?t=1756199477",
+    "coop": false
   },
   {
     "appId": 2852590,
@@ -60054,8 +60054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Outlive the apocalypse! Dive into intense Encounters and extract the most valuable spoils the Outlands have to offer! Loot, shoot, and build to become the absolute Outlander and explore the landscape of a post-war Norway in Vigor, a free-to-play looter shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818260/b094a53f163355afd252d36feee13e75f94dc4ae/header.jpg?t=1771426885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818260/b094a53f163355afd252d36feee13e75f94dc4ae/header.jpg?t=1771426885",
+    "coop": true
   },
   {
     "appId": 3178910,
@@ -67893,8 +67893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Get ready for endless laughs with The Secret Weapon - a wacky online card game that guarantees non-stop hilarity! Challenge friends, create insane combinations, and become the champion of absurdity!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818390/header.jpg?t=1726421912"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818390/header.jpg?t=1726421912",
+    "coop": true
   },
   {
     "appId": 2456080,
@@ -71583,8 +71583,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Deck of Delirium is a PvE deckbuilding card game where you build your own misfit crew full of animals, pirates, animal pirates, pompous sailors, and even cultists to make your way through the perilous journey across the sea battling rogue pirates, sea monsters, and other uncanny enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816580/header.jpg?t=1712620844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816580/header.jpg?t=1712620844",
+    "coop": false
   },
   {
     "appId": 2539180,
@@ -71916,8 +71916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "[Using Live2D, almost full voice] (Voice is only in Japanese)A mystery that begins with a single invitation received from your uncle.A ``mystery'' that happens to someone who was supposed to be an invited guest. Please try to solve it by yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819070/header.jpg?t=1747747937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819070/header.jpg?t=1747747937",
+    "coop": false
   },
   {
     "appId": 2880990,
@@ -71988,8 +71988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Ocean Desolation is a Free Simple Linear horror game. After falling out of your boat during a thunderstorm you are left stranded in the South Pacific Ocean. Swim your way to different locations and find a way to call for help. But be careful, something lurks at the bottom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2817520/header.jpg?t=1711699772"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2817520/header.jpg?t=1711699772",
+    "coop": false
   },
   {
     "appId": 2719150,
@@ -74058,8 +74058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enter the life of a boy experiencing tragedy for the first time, the burden of his parents’ hopes &amp; dreams, and the struggle to let his emotions in. Deflect the negative emotions coming from outside forces while trying to juggle the ins and outs of childhood, puberty, and relationships.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818560/header.jpg?t=1709589035"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818560/header.jpg?t=1709589035",
+    "coop": false
   },
   {
     "appId": 2777670,
@@ -93194,15 +93194,6 @@ export const verifiedGames: Game[] = [
     "description": "Sea Warden is a survival adventure set on the back of Ao, a giant sea turtle journeying across a shattered world. Build, craft, explore, and defend your living base as you travel between forgotten islands in search of lost knowledge and stranded souls.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832320/3f2fb88506486f08a14272db8f58fbd9eeaf3fd5/header.jpg?t=1788793021"
-  },
-  {
-    "appId": 4750500,
-    "name": "Fractured Realms Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Train classic RPG skills, build and upgrade your own outpost, and progress through a handcrafted fantasy world in this idle-style, UI-driven pixel RPG inspired by RuneScape and Melvor Idle",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750500/9c025f8cb7d1de26803f806cfe070338cd60ee01/header.jpg?t=1781534024"
   },
   {
     "appId": 4810220,
@@ -134460,15 +134451,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4750710,
-    "name": "Terraclysm Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play Terraclysm Survivors after the Full Rework for free. Mow down the doomsday hordes with 4 characters and 8 weapons on the Apocalypse map, solo or in online co-op. The full game has 4 maps, 16 characters and 20 weapons.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750710/ce22735ef181fbd5ed5f669c010fdebc23a6f4a6/header.jpg?t=1797432834",
-    "coop": true
-  },
-  {
     "appId": 1004580,
     "name": "Microwasp Seekers",
     "kind": "free",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build the perfect cereal bowl and score insane amounts of points in this relaxing roguelike deckbuilder. Trigger delicious combos, collect quirky cereals, earn toys by playing rule-twisting minigames and eat tasty snacks to help along the way as you reach the highest points!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769840/6fe56b2de5b9d6970ae1afae2b2623f00678a558/header.jpg?t=1793968098",
+    "coop": false
+  },
+  {
+    "appId": 1599710,
+    "name": "Super Nova Stadium",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Join other alien contestants in a ricochet battle at the Super Nova Stadium! Chose your blaster, harness solar power to charge your weaponry and knock our your opponents to claim victory! Compete as a team in two game modes: Standoff or Overcharge in intense, ricocheting combat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599710/header.jpg?t=1629566867",
+    "coop": true
+  },
+  {
+    "appId": 951930,
+    "name": "Typing Incremental",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "In Typing Incremental, type words to earn money, spend money to unlock new words. Repeat until you can prestige to gain permanent bonuses.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951930/header.jpg?t=1629516213",
     "coop": false
   }
 ];
