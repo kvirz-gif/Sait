@@ -29895,8 +29895,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "AVOID GAME is a simple yet addictive dodge action game! Control the black cat to dodge raindrops. Experience easy controls, infinite survival, and randomly spaced obstacles as you challenge your best high score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879020/7b585fb29c5543cbf7fa6ecff64b5d66b4d92a39/header.jpg?t=1769009984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879020/7b585fb29c5543cbf7fa6ecff64b5d66b4d92a39/header.jpg?t=1769009984",
+    "coop": false
   },
   {
     "appId": 3872230,
@@ -33135,8 +33135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spoop Troop is a 2-4 player couch co-op/pvp asymmetric casual horror game. Got it? Good! Now get in the van - we're busting ghosts!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878670/db7dfd2f0f801388437006d1aa17bb0dd8ec20f4/header.jpg?t=1761760235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878670/db7dfd2f0f801388437006d1aa17bb0dd8ec20f4/header.jpg?t=1761760235",
+    "coop": true
   },
   {
     "appId": 4072010,
@@ -68253,8 +68253,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A physics-based puzzle game where you combine colorful balls to achieve the ultimate form -- Goober! Combine two of a kind until, like I said, Goober… What more to do you freakin’ want?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878140/header.jpg?t=1717083882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878140/header.jpg?t=1717083882",
+    "coop": false
   },
   {
     "appId": 2773680,
@@ -70197,8 +70197,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a quest to unite the forest against the tyrannical king in an hour long, turn based RPG epic! Soul of the Forest was created by a team of 55 students over the course of 2 semesters as a case study of modern turn-based RPGs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880650/header.jpg?t=1715254570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880650/header.jpg?t=1715254570",
+    "coop": false
   },
   {
     "appId": 2672290,
@@ -70431,8 +70431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Crimson Hell is a survival-horror game in which you play as Sae, a journalism student determined to find her missing sister. Traverse through three nightmarish realms, collecting limited resources, fighting monsters, and solving puzzles in order to escape and uncover the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880180/header.jpg?t=1714881586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880180/header.jpg?t=1714881586",
+    "coop": false
   },
   {
     "appId": 2828610,
@@ -70989,8 +70989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Barnacles, Beers, and Brawls is a fast-paced bar management game. You are a tavern bar manager in a world filled with plundering pirates and tentacled monstrosities. This game was part of the University of Utah’s Division of Games program for the class of 2024’s Capstone Project!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878180/header.jpg?t=1714538500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878180/header.jpg?t=1714538500",
+    "coop": false
   },
   {
     "appId": 2668130,
@@ -71286,8 +71286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SMYS : Classic is a 2-4 local multiplayer stairs building race game. This version of SMYS is what the game was planned to be when it was first designed, the Classic version.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879490/header.jpg?t=1726382423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879490/header.jpg?t=1726382423",
+    "coop": true
   },
   {
     "appId": 2856590,
@@ -71898,8 +71898,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Atman Rebel Flame&quot; is a cyberpunk card-building game that supports multiplayer battles with no external numerical growth to ensure fairness . Choose your hero and support cards, elevate your phase and select talents, defeat opponents and claim victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879000/header.jpg?t=1712809474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879000/header.jpg?t=1712809474",
+    "coop": false
   },
   {
     "appId": 2820160,
@@ -72051,8 +72051,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "AX: PORTAL SLAYERS is a free-to-play action PVP third-person FPS game. Set in the realm where reality and fantasy intersect, players defeat monsters to enhance their abilities. Utilize various tactical items to achieve victory in battles against other players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879030/header.jpg?t=1711609977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879030/header.jpg?t=1711609977",
+    "coop": true
   },
   {
     "appId": 1861670,
@@ -93790,24 +93790,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815860/5c860af7487dad13d80496bbedc21d2f08768e74/header.jpg?t=1782535976"
   },
   {
-    "appId": 4800550,
-    "name": "Medieval Tavern Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Transform a run down tavern into the region's most popular gathering spot. Serve beer, manage your customers, and expand your business. Increase your profits while protecting your reputation, because every night brings new opportunities, surprises, and a touch of chaos to your doorstep.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800550/b6fb9f83f545ffccb70e0421c30da4d16a3de7d7/header.jpg?t=1783968069"
-  },
-  {
-    "appId": 4801750,
-    "name": "RETRIEVAL Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "RETRIEVAL is a first-person psychological horror game where you explore a looping house, collect scattered memory fragments, and search extracted keywords in an old computer terminal to uncover a tragic truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801750/936567a50f8f5229e0f2b996dd3f968d34a37319/header.jpg?t=1785856825"
-  },
-  {
     "appId": 4833020,
     "name": "Neon Dreams Demo",
     "kind": "demo",
@@ -93914,15 +93896,6 @@ export const verifiedGames: Game[] = [
     "description": "Build a train set layout where everything runs on its own. Automate points and signals to direct the trains and keep them moving. Get creative and design a huge network that carries a fleet of trains.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815290/2be2373a83c873e67a4d98945d9845ab9669931c/header.jpg?t=1792883794"
-  },
-  {
-    "appId": 4800690,
-    "name": "Streets of Miami VR Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Streets of Miami VR is a gritty 1980s crime-action VR game where you fight, drive, spray paint, shoot, hustle for money, and survive the streets of Miami in a open world sand box experience built for physical VR gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800690/a15ca7535599fd0252e7de74065ec91b1ed197d0/header.jpg?t=1792334406"
   },
   {
     "appId": 4836690,
@@ -96625,15 +96598,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300920/24d45e6dddcdfcc5e92ee038c1db589177f02eeb/header.jpg?t=1781579927"
   },
   {
-    "appId": 4800810,
-    "name": "Desperate Gambling Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800810/5bc8d7c17e4ade41ac1b7e854360f0dc5eecec72/header.jpg?t=1785969056"
-  },
-  {
     "appId": 4819020,
     "name": "Satan's Fall Demo",
     "kind": "demo",
@@ -96704,15 +96668,6 @@ export const verifiedGames: Game[] = [
     "description": "A turn-based hex strategy you can finish over lunch. Outsmart AI rivals, each with their own grudges, ambitions, and breaking points. Conquer provinces, command knights, scouts, assassins, and more. Unlock rule-bending scrolls. Go bankrupt and your own army defects.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686530/694cda6e7773ddcbfb85daf1d9fa7e66c79dd7ee/header.jpg?t=1781548453"
-  },
-  {
-    "appId": 4801640,
-    "name": "迷失小镇 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play as a maiden trapped in a foggy procedural town. Fight mutants with your starter weapon and collect glowing gems. Upgrade gear with gems to unlock new zones and random events: rewards, monster swarms, treasures, cursed trials. Level up for random magic cards;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801640/5d59ce896946c195dc1f58b1e7d0249fff7cc606/header.jpg?t=1793173303"
   },
   {
     "appId": 4812680,
@@ -96848,15 +96803,6 @@ export const verifiedGames: Game[] = [
     "description": "An arcade-style rhythm game featuring EDM. Build combos, chase perfect runs, climb the leaderboards, and experience a soundtrack built for late-night sessions and score chasing.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4820210/64b2bd2dd1d9cd6a0b9a3f7a7a2392e83861edea/header.jpg?t=1796394149"
-  },
-  {
-    "appId": 4801670,
-    "name": "暗层 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Investigate supernatural cases through an archive management system. Read files, find clues, compare contradictions, and decide the truth. This demo includes the first three cases and shows the core archive investigation gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4801670/9103cb38c841dd8d42d1c4cf22ba6ee48f9ab62b/header.jpg?t=1781170449"
   },
   {
     "appId": 4827370,
@@ -125097,7 +125043,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827560/header.jpg?t=1744908032",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827560/header.jpg?t=1798053391",
     "coop": false
   },
   {
@@ -125340,7 +125286,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Strategy",
     "description": "A hidden-movement strategy game: analyze the map, track the thief across Europe, catch them before they escape.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248310/5962e07f5306b036a4212f0c10fd9f4f7672847c/header.jpg?t=1792756925",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248310/5962e07f5306b036a4212f0c10fd9f4f7672847c/header.jpg?t=1798029650",
     "coop": false
   },
   {
@@ -134889,6 +134835,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "One More Core is a 3D incremental game where you carve through planets layer by layer with your flagship, gather resources, upgrade your fleet, and keep advancing until you capture the planet's core. Don't forget to refuel… there's one more core to go!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754950/ce7f1d62bba88240ce307415479f85ef57157181/header.jpg?t=1789373805",
+    "coop": false
+  },
+  {
+    "appId": 1587200,
+    "name": "The OmniGallery",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "The OmniGallery is a VR multiverse of art exhibits",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1587200/header.jpg?t=1771721919",
+    "coop": false
+  },
+  {
+    "appId": 1561010,
+    "name": "Space Ape",
+    "kind": "free",
+    "genre": "Action",
+    "description": "How far can you take Dimitri the Russian Space Ape on his arcade adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561010/header.jpg?t=1619723768",
+    "coop": false
+  },
+  {
+    "appId": 1507600,
+    "name": "Tail Trail",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Follow the story of a Private investigator hired to find a missing person on a mysterious island.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507600/header.jpg?t=1724200395",
+    "coop": false
+  },
+  {
+    "appId": 1600020,
+    "name": "Eddie Hill in the Curse of the Skull Medallion",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Help Eddie to retrieve the Skull Medallion sitting atop a mountain walled by a perilous jungle and an ancient temple full of dangers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600020/header.jpg?t=1727943588",
+    "coop": false
+  },
+  {
+    "appId": 1588460,
+    "name": "Little Traveler",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Little Traveler is a stealth platformer where you play as a 4 inch tall transient who must stay unseen as she tries to bring joy back to a lonely widow’s life.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588460/header.jpg?t=1619642102",
+    "coop": false
+  },
+  {
+    "appId": 1570720,
+    "name": "Praesidium",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Praesidium is a fast-paced, speedrunner, single player experience in a futuristic setting. Run and jump across city rooftops, while dodging incoming turret fire and launching yourself into the air with your high-tech shield.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570720/header.jpg?t=1620040400",
     "coop": false
   }
 ];
