@@ -62403,8 +62403,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 3DMMORPG large-scale online game with Nordic mythology as the background, the game has a total of 4 races, has opened: human, beast; Open: Elves, Dark Elves; Includes upgrade, team, mount, PK, siege and other systems.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2855850/header.jpg?t=1732264815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2855850/header.jpg?t=1732264815",
+    "coop": false
   },
   {
     "appId": 3148650,
@@ -62529,8 +62529,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Veiled Ones is a horror stealth game about a Muslim exorcist trying to save his son from a jinn possession. In this game players will reveal the story behind their son's possession, while avoiding the jinn that haunts them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858390/header.jpg?t=1725146298"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858390/header.jpg?t=1725146298",
+    "coop": false
   },
   {
     "appId": 3034160,
@@ -63132,8 +63132,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Every time we tap in the virtual world, a string of numbers full of hope and wealth will follow. Every click in the virtual world is a challenge and breakthrough in real life. Every click is a knock on the soul; every God of Wealth Coin is hope for the future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857580/header.jpg?t=1723223010"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857580/header.jpg?t=1723223010",
+    "coop": false
   },
   {
     "appId": 2956410,
@@ -70143,8 +70143,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this arcade-style game, chasing higher scores becomes an addictively fast-paced quest for precision. Count to Ten challenges you to tap numbered shapes in sequence, ramping up the challenge with every success. Pure, quickfire fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857690/header.jpg?t=1716342506"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857690/header.jpg?t=1716342506",
+    "coop": false
   },
   {
     "appId": 2398450,
@@ -70161,8 +70161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Brinkmanship is a first person sci-fi mystery about greed, manipulation, and trust. As a spaceborne colonist 20 years into your voyage you’ve just discovered that your ship has secretly altered its heading. Your parents give you a gun. The ship goes into lockdown. What do you do? Who will you trust?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858410/header.jpg?t=1715353328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858410/header.jpg?t=1715353328",
+    "coop": false
   },
   {
     "appId": 2940310,
@@ -71313,8 +71313,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a journey in Obilia, an archipelago of tomorrow dedicated to humanity's legacy and imagination. Explore this evolving world, get to know its legendary figures, and find your own place in this expansive open-world RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856590/header.jpg?t=1715071576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856590/header.jpg?t=1715071576",
+    "coop": false
   },
   {
     "appId": 1963360,
@@ -71331,8 +71331,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Helbreath is a dark medieval MMORPG featuring intense PvP, strategic alliances, and a trade-centric economy. Choose between two warring factions and immerse yourself in epic battles and quests in a vast fantasy world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857560/header.jpg?t=1788721684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857560/header.jpg?t=1788721684",
+    "coop": true
   },
   {
     "appId": 2907220,
@@ -72420,8 +72420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Based on a true story, Acorn Cop is a meme game where you shoot all the acorns, but do NOT shoot any human or other living things. Enjoy and collect easter egg items. Can you do just that for 20 minutes?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857940/header.jpg?t=1797572775"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2857940/header.jpg?t=1797572775",
+    "coop": false
   },
   {
     "appId": 2858130,
@@ -72429,8 +72429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take control, dive into battle, and become a Daemon Lord in Soul Shifters: Online! Download now to unleash epic powers and save humanity. The adventure awaits!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858130/header.jpg?t=1759023450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2858130/header.jpg?t=1759023450",
+    "coop": true
   },
   {
     "appId": 2856090,
@@ -72438,8 +72438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Your place is here.&quot; - &quot;Cyan's Snow House&quot; is a dialogue-free, short indie game set in a snowy village, offering a universal, heartwarming experience in just 10 minutes. Enjoy tranquil moments with Cyan and her animal friends, leaving a lasting impression.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856090/header.jpg?t=1710401829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856090/header.jpg?t=1710401829",
+    "coop": false
   },
   {
     "appId": 2776290,
@@ -77678,15 +77678,6 @@ export const verifiedGames: Game[] = [
     "description": "An idle RPG: train 17 skills, master nine weapons, craft your own gear, unlock seven boss-guarded regions, and raise an Estate that works while you sleep — your progress keeps ticking even offline.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035530/e88f57139c941fe046ac4018b91a306e45ca6140/header.jpg?t=1789019268"
-  },
-  {
-    "appId": 4785700,
-    "name": "Taiyi Saga Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelike deck-building adventure set across multiple worlds corrupted by unknown forces. Each world offers unique mechanics — from cultivation and martial arts to steampunk machinery and cosmic horror.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785700/31a876c52c41f8306a62ec86f107f894bab93292/header.jpg?t=1791868510"
   },
   {
     "appId": 4894090,
@@ -85427,15 +85418,6 @@ export const verifiedGames: Game[] = [
     "description": "Leave on Time is a co-op roguelite dungeon crawler about overtime, office absurdity, and fighting for your right to clock out. Technically up to 32 players depend on network.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920370/d067884eff138520b91c07a78fcbd79fc11f9d54/header.jpg?t=1784081516"
-  },
-  {
-    "appId": 4786320,
-    "name": "Tale Sweeper Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tale Sweeper blends incremental progression with light loot mechanics. Hack and slash monsters, complete quests, and gather gold and materials. Use your loot to upgrade a massive skill tree, craft powerful weapons, and buy potions to gear up for your next adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786320/d08a1ec40e0483e412a7b9e8331fa5601399a940/header.jpg?t=1786426974"
   },
   {
     "appId": 4905970,
@@ -97075,15 +97057,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825340/18009c8c0495848db67536b971c01e6f49adad48/header.jpg?t=1781125752"
   },
   {
-    "appId": 4786560,
-    "name": "TOOSIN : 투신 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A third-person action roguelike where you face AI that adapts to your combat habits. Experience the same core combat and build-crafting as the full game through Stage 15. Ranked Battles are not available in the demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786560/e546df866f32854724bd940da4ce505201f0ac5f/header.jpg?t=1791199044"
-  },
-  {
     "appId": 4812330,
     "name": "Major Hoof Demo",
     "kind": "demo",
@@ -97118,15 +97091,6 @@ export const verifiedGames: Game[] = [
     "description": "FIND A SERIAL KILLER BEFORE YOUR MIND COLLAPSESYou are Jeff Dowliff — a detective whose memory is slowly deteriorating.Investigate murders using:- newspapers- polaroids- evidence boards- handwritten notesBut reality itself becomes unreliable.Doors lead back to your apartment.Televisions speak directly to you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811950/9aa8ea179dd60757776b28a6c921d4bcc3ae6ada/header.jpg?t=1781115486"
-  },
-  {
-    "appId": 4785440,
-    "name": "Cosmic Carl Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The only things between Carl the Alien and the cold, uncaring vacuum of space are his rubbery forcefield, and a powerful rocket placed precariously on his back. Try not to kill Carl as you rocket, bounce, and orbit your way through fast paced, short levels with wacky physics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785440/2942071f1227c1f703b18794bf5aacd8731ce3e2/header.jpg?t=1781501819"
   },
   {
     "appId": 4819150,
@@ -101015,15 +100979,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;A princess who lost everything flees with the Knight Commander!&quot; Become a father to protect the ruined kingdom's last princess. Guide a traumatized girl—caring, teaching, and learning when to let go. Your choices shape her destiny in this emotional raising sim RPG.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768290/5c43bcbfdda11b11ece63c1b97acb5d1ca6513c6/header.jpg?t=1797435501"
-  },
-  {
-    "appId": 4785240,
-    "name": "冥界村 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Death has brought you to the Underworld. To avoid fading into oblivion, you must fight to survive. Hunt, farm, fight, build, and trade as you slowly carve out a place for yourself in Netherworld Village. Seek a way to reincarnate—or stay behind and build a life of your own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785240/209398abb1683dab0c540dd12678d091c7d37370/header.jpg?t=1792317894"
   },
   {
     "appId": 4747070,
@@ -134890,5 +134845,50 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714360/2fd35e0ae7fcda9cd2263d7a6bb5f1e6f6da9e2d/header.jpg?t=1780231388",
     "coop": true
+  },
+  {
+    "appId": 1641270,
+    "name": "枝江往事",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "在枝江市这座繁华的城市，A-Soul五个女孩为了自己的梦想努力奋斗，为了朋友，为了梦想，为了一切未来所希望获得的东西的互相扶持走向前方，最终和粉丝们一同走向明天的励志故事。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641270/header.jpg?t=1623427154",
+    "coop": false
+  },
+  {
+    "appId": 1641210,
+    "name": "莫西比亚岛",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "《莫西比亚岛》是一款怀旧、剧情向的RPG游戏。以少年冒险为主轴，氛围轻松、明亮鲜快。跟着本作一起，畅游架空的大陆斯可维，在帕尔斯王国来一场愉快的冒险征途~重温少年时代的感动~",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641210/header.jpg?t=1667325359",
+    "coop": false
+  },
+  {
+    "appId": 1021940,
+    "name": "Space Warfare",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "2D casual strategy",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021940/header.jpg?t=1623397355",
+    "coop": false
+  },
+  {
+    "appId": 1644010,
+    "name": "vi.dange",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Vi.dange is a contemplative experience where you play a human subject placed in the path of his own light. Discover 25 visual and sound works and find your true identity.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644010/header.jpg?t=1682358428",
+    "coop": false
+  },
+  {
+    "appId": 1647160,
+    "name": "Deepest Sword",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Venture deep into the Cavern of Longing in this short-yet-challenging physics platformer. Plunge your sword deep into the dragon's heart! How deep is your resolve?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647160/header.jpg?t=1630307975",
+    "coop": false
   }
 ];
