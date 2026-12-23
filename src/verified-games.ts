@@ -15126,8 +15126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Terrarium.live is a livestreamed elimination gameshow.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806030/edad6928199fc36d34b118c2c5615b8844ba909c/header.jpg?t=1781285069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806030/edad6928199fc36d34b118c2c5615b8844ba909c/header.jpg?t=1781285069",
+    "coop": true
   },
   {
     "appId": 673560,
@@ -24027,8 +24027,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle your friends in this cozy cartoon multiplayer car shooter! Get unique physics based weapons to destroy your friends and customise your car to suit your style! Get tagging and bagging them kills today!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806140/header.jpg?t=1773289252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806140/header.jpg?t=1773289252",
+    "coop": true
   },
   {
     "appId": 1712320,
@@ -56283,8 +56283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "League of Masters is a new take on the Auto Chess genre. Our game is a dynamic PvP experience with a deep progression system. Challenge friends and foes in an epic battle of wits that will determine who the true strategist is.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2808830/header.jpg?t=1739545385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2808830/header.jpg?t=1739545385",
+    "coop": true
   },
   {
     "appId": 3262490,
@@ -70512,8 +70512,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Do you LOVE Steamboat Willie? Great! He's in this game! Do you HATE Steamboat Willie? great! He's gross and scary and you are trying to dodge him and ultimately get away from him! So basically no matter what this game is for you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2809510/header.jpg?t=1714755764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2809510/header.jpg?t=1714755764",
+    "coop": false
   },
   {
     "appId": 2841830,
@@ -71169,8 +71169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the game &quot;Karga,&quot; players become hero defenders aided by a dragon to battle the witch Hag and her dark army. Armed with elemental revolvers and special skills, they combat various foes. The hero's abilities and weapons strengthen with each battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807190/header.jpg?t=1721042462"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807190/header.jpg?t=1721042462",
+    "coop": false
   },
   {
     "appId": 2745420,
@@ -71232,8 +71232,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome, commander, to Project Entropy- an ultimate Sci-Fi and role-playing game with battles in space. In this immersive MMO experience, you will command alien civilizations, conquer uncharted planets, and build Hero fleets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806410/header.jpg?t=1713337348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806410/header.jpg?t=1713337348",
+    "coop": true
   },
   {
     "appId": 2400960,
@@ -71709,8 +71709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slaughter hordes of zombies and challenging bosses in Bodyrain: a zombie FPS game! Accumulate money to acquire new weapons and gain experience to strengthen your character and clean up Dawn City!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807180/header.jpg?t=1743792307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807180/header.jpg?t=1743792307",
+    "coop": false
   },
   {
     "appId": 2553260,
@@ -74292,8 +74292,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Crack is a text adventure game that combines a profound emotional experience with elements of mystery and puzzle-solving. In this game, players embark on a journey to revisit the past, explore themselves, and uncover hidden secrets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2809370/header.jpg?t=1709176597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2809370/header.jpg?t=1709176597",
+    "coop": false
   },
   {
     "appId": 1361870,
@@ -74571,8 +74571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "I've come to the realization that there's so much about my own country that I don't know. In light of this, I've developed a game to share my journey of discovering Ukraine. Through this interactive experience, I hope to offer insights into the rich culture, history, and beauty of our country.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806830/header.jpg?t=1732962992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806830/header.jpg?t=1732962992",
+    "coop": false
   },
   {
     "appId": 2736200,
@@ -97363,15 +97363,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770920/c653dde5a53b9d8dc23966af0d5a6b59ba9f15e6/header.jpg?t=1797742427"
   },
   {
-    "appId": 4737770,
-    "name": "VOID ARMOR: FORM DRIVE Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A top-down mecha action shooter where you instantly switch between an Energy Blade, rifle, launcher, and defense system to destroy enemy machines. Close the distance to slash, attack from range, or defend against incoming fire. Clear missions, improve your performance, and aim for higher ranks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737770/1d0c43d29637a87dd4b01d868f0e23b13555c4c2/header.jpg?t=1794364560"
-  },
-  {
     "appId": 4784580,
     "name": "STILL WATCHING: The Night Caregiver Demo",
     "kind": "demo",
@@ -108240,7 +108231,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Coronation, an online medieval sandbox with player-built settlements, dungeons &amp; economy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649920/header.jpg?t=1763174486",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649920/8f2a653a2f3eb7e6fc3ee04aee02251a0a0b2d4d/header.jpg?t=1797846090",
     "coop": true
   },
   {
@@ -134676,15 +134667,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4738870,
-    "name": "Directive 220 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738870/ba0c12e6bcdec521214ca9e79ee75e20f9aaf5cf/header.jpg?t=1788372311",
-    "coop": false
-  },
-  {
     "appId": 1773320,
     "name": "Coin Treasures",
     "kind": "free",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&quot;till death ROLLS us apart&quot; is a roguelike dice battler where you collect new dice, stack powerful modifiers, and unleash huge combos in stylish, fast-paced duels.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523290/439bc5e893d58ef47d63580d007878bf66c652e7/header.jpg?t=1796503222",
+    "coop": false
+  },
+  {
+    "appId": 4658660,
+    "name": "Disinherited Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Catch, throw, parry, and parkour your way through a twisting Underworld. Slay the Grim Reaper and reclaim your inheritance!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658660/324d6e05ad0e34c273261c146466f7c0877e50f8/header.jpg?t=1780511344",
+    "coop": false
+  },
+  {
+    "appId": 4779580,
+    "name": "Indian Street Food Simulator Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run your own simple and friendly Indian street food stall. Serve customers from your roadside stand, cook authentic dishes and absurd food combos, manage limited ingredients, and keep up with orders. A chaotic yet warm single-player experience focused on your stall.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779580/8a1748e7d4d80ef14b83aa62e75b4182412176b8/header.jpg?t=1781548516",
     "coop": false
   }
 ];
