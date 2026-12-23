@@ -57034,15 +57034,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153960/91d26ce1fa1f15f4dfa321831740ad4a20d49b96/header.jpg?t=1793385622"
   },
   {
-    "appId": 4800120,
-    "name": "Blank Slate Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Blank Slate is a first-person crime sandbox — craft graded fake IDs, run shady storefronts, launder dirty cash, hire a crew — ID makers, a dealer and a store manager — train them up, pay their wages, and let them lift the work, and outrun the heat in a city that looks the other way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800120/dfa98e698f606199aa9f1e417bf2748d32de9357/header.jpg?t=1795730441"
-  },
-  {
     "appId": 5205580,
     "name": "A Game About Cutting Grass Demo",
     "kind": "demo",
@@ -58074,8 +58065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Collectible card game set in the Bloons universe, featuring unique play mechanics, distinct hero abilities, PvP and PvE modes. Download now and join the Card Storm!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876550/header.jpg?t=1748490668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876550/header.jpg?t=1748490668",
+    "coop": true
   },
   {
     "appId": 2915590,
@@ -70359,8 +70350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Syke is a first-person exploratory puzzle game set in a mysterious and beautifully warped reality. You play as an individual making their way through areas of strange geometry; solving puzzles to piece together the story of their love.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876980/header.jpg?t=1716844407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876980/header.jpg?t=1716844407",
+    "coop": false
   },
   {
     "appId": 858960,
@@ -70935,8 +70926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Operate Hololive's VTuber &quot;Mikochi&quot; and aim to escape from magma! But there are ''35p'' and ''Holomem'' trying to prevent you from going home! ? If you make a mistake, you might have to start from the beginning!? This is a vertical scrolling action game that is very difficult but somewhat addictive.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877240/header.jpg?t=1739577581"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877240/header.jpg?t=1739577581",
+    "coop": false
   },
   {
     "appId": 2918190,
@@ -71043,8 +71034,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unbreaded is a side-scrolling adventure game where you navigate a gingerbread man through a bakery battleground, blending puzzle-solving with dynamic combat against animated kitchenware, all set within a heartfelt story of creation and rebellion against industrialization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877880/header.jpg?t=1754429837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877880/header.jpg?t=1754429837",
+    "coop": false
   },
   {
     "appId": 2910850,
@@ -71817,8 +71808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Players will use a unique dash system to navigate through various obstacles! The main challenges lie in maneuvering skills and reaction speed, utilizing it to complete different levels in the game, gradually piecing together the truth of the story. This is a free-to-play prologue version.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877340/header.jpg?t=1715149637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2877340/header.jpg?t=1715149637",
+    "coop": false
   },
   {
     "appId": 2480260,
@@ -72078,8 +72069,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "You play as a tiny sentient planet. Maintain your ecosystem, create new plant species and discover the hidden powers inside you. You’ll need them soon, because there is a human spaceship approaching with the intention to mine all your resources and they don’t care if it kills you in the process.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878100/header.jpg?t=1772974069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878100/header.jpg?t=1772974069",
+    "coop": false
   },
   {
     "appId": 2883220,
@@ -93754,15 +93745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782350/b3cb08bb0d12fe8d0da0b4ebe031e48ea2d9683f/header.jpg?t=1781624320"
   },
   {
-    "appId": 4800480,
-    "name": "Kings of Antikva - Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800480/461154ab9808947145647458a5e49a0669df8d12/header.jpg?t=1781428865"
-  },
-  {
     "appId": 4436310,
     "name": "Limit Breaker Demo",
     "kind": "demo",
@@ -97561,15 +97543,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530570/0b37e5a78e82b7c76d5d133508e3115fedf58267/header.jpg?t=1797240734"
   },
   {
-    "appId": 4800140,
-    "name": "Rift Rumble Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Rift Rumble is a lightning fast, platform party fighter where fighters from across the universe have come to battle for control of The Rift. Play with unlimited players locally across numerous unique maps.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4800140/ed958fc832c095f1e14de74c8d7a75771971c31f/header.jpg?t=1780754904"
-  },
-  {
     "appId": 4727840,
     "name": "Cosmic Flesh: Overdrive Demo",
     "kind": "demo",
@@ -100511,15 +100484,6 @@ export const verifiedGames: Game[] = [
     "description": "Steampunk pixel-art precision platformer where you toggle platforms on and off using colored crystals. With only one active at a time, each grants a different movement ability, changing how you move and how the level works, blending high-skill platforming with spatial puzzles.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666190/3e4b4c3d76936415f6896b50b536e5c9e0b3daf5/header.jpg?t=1796511618"
-  },
-  {
-    "appId": 4799950,
-    "name": "Conquer the Labyrinth Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Team up with up to 4 players in this anime-inspired Action RPG! Battle monsters, conquer 100 procedurally generated floors, hunt legendary loot, master powerful abilities, summon monster companions, and compete in seasonal leaderboards. Your adventure awaits!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799950/1dbac1febc0a764acb39b39aa08d7c1f5a63ba60/header.jpg?t=1796797122"
   },
   {
     "appId": 4749730,
@@ -134316,15 +134280,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4799770,
-    "name": "Garden Eternal Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799770/9aaf56c4d40ff8cdad01e2582541b3b41680c1b7/header.jpg?t=1780463459",
-    "coop": false
-  },
-  {
     "appId": 4716650,
     "name": "Slaughterhouse Demo",
     "kind": "demo",
@@ -134890,5 +134845,50 @@ export const verifiedGames: Game[] = [
     "description": "A team-based twist on Tic Tac Toe! Every round, all moves are placed on the board at the same time. If X's and O's are placed in the same space, teams have to duke it out on a smaller board to claim it.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583910/header.jpg?t=1778499449",
     "coop": true
+  },
+  {
+    "appId": 4705140,
+    "name": "Temple Maker 64 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705140/4cb4ab6d01c788c199f4afbc89bf06d69a9ea824/header.jpg?t=1779969577",
+    "coop": false
+  },
+  {
+    "appId": 4751700,
+    "name": "Alcurist - Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Lead Curist and a squad of superpowered citizens in this 2D Idle RPG. After a wizard’s betrayal, use tactical formations and knockback mechanics to protect your leader. Master ultimate skills and position-based passives to defeat the rogue mage. Available on PC and Android.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751700/eb703f53d461e50a12875a4dfdf696ed87462709/header.jpg?t=1780250286",
+    "coop": true
+  },
+  {
+    "appId": 4295110,
+    "name": "Ribbit Jump Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A precision platformer where every move counts. Try the initial Ribbit Jump experience. Adjust the power of each jump to progress through an increasingly demanding level design. Master the jump in this trial version that includes the first challenges of the game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4295110/91e0602c897e99677491e956b2c13ed194906fcc/header.jpg?t=1791975762",
+    "coop": false
+  },
+  {
+    "appId": 4511050,
+    "name": "Dicetris Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4511050/dcef80967f3e047d355328629e5a14c5c63b3440/header.jpg?t=1787995175",
+    "coop": false
+  },
+  {
+    "appId": 4754950,
+    "name": "One More Core Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "One More Core is a 3D incremental game where you carve through planets layer by layer with your flagship, gather resources, upgrade your fleet, and keep advancing until you capture the planet's core. Don't forget to refuel… there's one more core to go!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754950/ce7f1d62bba88240ce307415479f85ef57157181/header.jpg?t=1789373805",
+    "coop": false
   }
 ];
