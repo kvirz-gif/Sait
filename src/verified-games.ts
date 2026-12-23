@@ -21012,8 +21012,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A pain worse than death is being sent back to the start. Solar is a precision platformer heavily inspired by the amazing Smilemo. Pay close attention, survive countless traps, and reach the finish line.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850730/4614bdea2c8b30fa2a99794951ebcba6b7182b02/header.jpg?t=1775611982"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850730/4614bdea2c8b30fa2a99794951ebcba6b7182b02/header.jpg?t=1775611982",
+    "coop": false
   },
   {
     "appId": 4309240,
@@ -50955,8 +50955,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast into action with your trusty air cannon with gameplay inspired by Air Hockey and additions like traps and power-ups. Play with your friends in the classic game or go all out in the destructive chaos mode where you have more than your opponent to worry about.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851130/header.jpg?t=1741613850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851130/header.jpg?t=1741613850",
+    "coop": true
   },
   {
     "appId": 3394460,
@@ -66264,8 +66264,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "3D Platformer, MetroidVania style Collect-a-thon, this game will have you hop and bop, whack and vac with your outlet plug tail flail. Defeat bosses to clear boundaries. Unlock extra abilities and play as multiple characters!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2848590/header.jpg?t=1720245451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2848590/header.jpg?t=1720245451",
+    "coop": false
   },
   {
     "appId": 3017540,
@@ -66282,8 +66282,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Adapt and survive against an ever increasing menace! Castaway Soul is a casual Isometric 3D rogue-lite game, with elements of mystery and bullet-heaven like action that combines wave-to-wave upgrades with meta-progression builds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851730/header.jpg?t=1736928813"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851730/header.jpg?t=1736928813",
+    "coop": false
   },
   {
     "appId": 3063900,
@@ -66930,8 +66930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Survive, Dominate and Create the most Chad pigeon in Chadgeon: Enjoyers Edition+",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850650/header.jpg?t=1753567697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850650/header.jpg?t=1753567697",
+    "coop": true
   },
   {
     "appId": 3006510,
@@ -68514,8 +68514,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Date! Fight! Collect! Conflux: Prologue is a collectible visual novel card game featuring a medieval fantasy setting with unique card battle mechanics and character hangout events. This is a prologue to the full version of the game – Conflux.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849430/header.jpg?t=1725461474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849430/header.jpg?t=1725461474",
+    "coop": false
   },
   {
     "appId": 2827530,
@@ -70620,8 +70620,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Riptide, gear up your ship, customize your loadout, and fight for the fleet! Riptide is a spaceship combat game with an emphasis on powerful customizations and utility. Accomplish your mission by loading up and taking out the enemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851690/header.jpg?t=1716215441"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2851690/header.jpg?t=1716215441",
+    "coop": false
   },
   {
     "appId": 822710,
@@ -70989,8 +70989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soulbind: Prologue is an action platformer in the Roguelike genre. The hero is a common skeleton and an outsider. But there is one special feature - you can replace your body parts with parts of your opponents' bodies. Learn the backstory and start your journey in the world of Allaar.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850630/header.jpg?t=1794033605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850630/header.jpg?t=1794033605",
+    "coop": false
   },
   {
     "appId": 2847640,
@@ -70998,8 +70998,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a man in a room. Something feels off. Or maybe it's on. A short existential comedy point-and-click non-adventure about the limitations and imitations of human existence – or, really, whatever you want it to be about.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847640/header.jpg?t=1714036823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847640/header.jpg?t=1714036823",
+    "coop": false
   },
   {
     "appId": 2878180,
@@ -72186,8 +72186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "登录送贵族5！免费元宝福利日常活动即可产出！告别爆肝熬夜打城时代！轻松挂机赚元宝，阵容搭配、城市建设、资源掠夺等多种战略玩法，带主公体验三国沙场的针锋相对。攻城、国战、跨服PK，多样战斗模式给主公前所未有的超燃征战体验！全网跨服PK，真人实时对战，随时随地想战就战！赶快加入《三国之怒》，开启主公的三国霸业！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850350/header.jpg?t=1711422337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2850350/header.jpg?t=1711422337",
+    "coop": true
   },
   {
     "appId": 2792960,
@@ -89686,15 +89686,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4635640/2b78774b403f8cb5d64a0fdaff1915b4003ece12/header.jpg?t=1791476369"
   },
   {
-    "appId": 4781830,
-    "name": "Ape-tite Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Cook through the chaos in an ape‑paced, local co‑op kitchen where everything almost falls apart.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781830/fdb303272585f5b8e6444eff273e6190e7e26256/header.jpg?t=1793840194"
-  },
-  {
     "appId": 4862640,
     "name": "Big Breakfast 2 Demo",
     "kind": "demo",
@@ -96715,15 +96706,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4827630/df119f52bf625dc92a86c8b496da6498aff97fee/header.jpg?t=1781261727"
   },
   {
-    "appId": 4782540,
-    "name": "How Empires Work Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "An incremental strategy game about building the machinery of empire. Build your economy and military, and automate them into institutions of power that expand your reach across centuries of history. Grow from humble beginnings to take your place on the world stage!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782540/2b3d8b63ec7db81bf2660580c05f000defba4ddd/header.jpg?t=1789490652"
-  },
-  {
     "appId": 4366540,
     "name": "Shadow Rush Demo",
     "kind": "demo",
@@ -100637,15 +100619,6 @@ export const verifiedGames: Game[] = [
     "description": "Screenbound lets you discover a dual reality through the Qboy! Navigate challenging puzzles and battle through multiple levels in a blend of 2D and 3D platforming that creates the world’s first '5D' platformer.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796120/155f7ce63a3a906a364b26a37f149f276b3f27f6/header.jpg?t=1792963597"
-  },
-  {
-    "appId": 4781840,
-    "name": "Bullet Train Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Welcome on the Bullet Train: destroy enemy towers, collect powerful orbs and improve your train! Fight through escalating enemy territory to defeat the creatures that destroyed your town!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781840/53109ddbf36af03b62022c7b9620b1679d697777/header.jpg?t=1789658397"
   },
   {
     "appId": 4793540,
@@ -117439,7 +117412,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A gothic arena brawler combining hazard-filled stages with MOBA-style abilities. Battle as unique misfits in a cursed city teetering on the edge of ruin.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1745664247"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1797990804"
   },
   {
     "appId": 1214540,
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450460/92a9c450030f72bcd17ee398d61b2cd0d6091679/header.jpg?t=1780311750",
+    "coop": false
+  },
+  {
+    "appId": 1446670,
+    "name": "Tin Tandem",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Climb the perilous heights with Axle &amp; Arx and don't look down! Through speed, precision and teamwork, conquer their greatest challenge in the formidable platformer - Tin Tandem.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446670/header.jpg?t=1638473262",
+    "coop": false
+  },
+  {
+    "appId": 1600970,
+    "name": "Green Fairy VR",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Follow the Green Fairy’s adventure as she learns to appreciate her unique green glow by finding refuge at the traffic lights in the Big Little City.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1600970/header.jpg?t=1625610274",
+    "coop": false
+  },
+  {
+    "appId": 1545040,
+    "name": "Jump/Die/Live",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Are you ready to beat this game? 50 levels, 2 boss battles. In this unique 2d platformer, you can only move with the mouse, jump, slide, kill the enemies, solve the levels!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545040/header.jpg?t=1709126529",
     "coop": false
   }
 ];
