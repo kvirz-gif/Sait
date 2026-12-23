@@ -42333,8 +42333,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The AI CEO running this place has gone wild. Your handler wants it shut down, permanently. So you’re here to make sure their little leadership experiment ends in a smoking pile of broken servers and twisted steel. Quota goes up. Client’s happy. You get paid.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872510/header.jpg?t=1749812391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872510/header.jpg?t=1749812391",
+    "coop": false
   },
   {
     "appId": 3744220,
@@ -55167,8 +55167,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A game about expression. Build a world, tell your story as you write thoughts into the world you've created and set the atmosphere to fit your mood. Build, write, share and explore. Come be part of the Say Community, and speak your mind!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2873990/header.jpg?t=1762795822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2873990/header.jpg?t=1762795822",
+    "coop": true
   },
   {
     "appId": 2249600,
@@ -56121,8 +56121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Primal chronicles is a prehistoric tribe management roguelike. In real-time, you have to order your tribes men to gather, hunt and craft. Every game is a unique journey across multiple lands filled with spirits. You will either lead your tribe to salvation or doom them all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874210/header.jpg?t=1730922872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874210/header.jpg?t=1730922872",
+    "coop": false
   },
   {
     "appId": 3264610,
@@ -70665,8 +70665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An experiment in letter writing, meant to evoke the distinctly sweet queerness of Victorian and Edwardian literature. Follow the correspondence of two professors, in the months before one of them makes a decision he'll never be able to take back.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874300/header.jpg?t=1788013098"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874300/header.jpg?t=1788013098",
+    "coop": false
   },
   {
     "appId": 2684830,
@@ -71988,8 +71988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this fast-paced difficult platformer, you assume the role of Bernard and his son Poe in an attempt to find each other. Enjoy the short, but sweet story of their paths to each other that are filled with friends, enemies and other obstacles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872890/header.jpg?t=1739399851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872890/header.jpg?t=1739399851",
+    "coop": false
   },
   {
     "appId": 2888730,
@@ -92674,15 +92674,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817100/15062ec781ea9c87af6fc4892bac435a0a912a61/header.jpg?t=1795895942"
   },
   {
-    "appId": 4797480,
-    "name": "LampMan! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "LampMan! is a 2d action-platformer featuring three playable characters you can switch between at any time. Master their abilities, conquer vibrant levels, and restore light to LampWorld!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797480/eed801641f646d4e61b33b0522a111254c19f349/header.jpg?t=1781805487"
-  },
-  {
     "appId": 4800190,
     "name": "KAON : Fragmented Core Demo",
     "kind": "demo",
@@ -93833,15 +93824,6 @@ export const verifiedGames: Game[] = [
     "description": "Originally developed to push the limits of a FPS engine, This is a playable technology showcase demonstrating real-time simulation of thousands of NPCs, a projectile-based ballistic system, and a dynamic sound system.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815860/5c860af7487dad13d80496bbedc21d2f08768e74/header.jpg?t=1782535976"
-  },
-  {
-    "appId": 4796530,
-    "name": "BIBI DICE Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try BIBI DICE free: roll eight dice, build scoring hands with limited rerolls, stack multipliers, and take on Shackle bosses and the Infinite Tower. Complete Challenges and keep your progress. The full game is out now on Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796530/85500ec5e333eeed8445012cbe500dda9ba69134/header.jpg?t=1790783781"
   },
   {
     "appId": 4800550,
@@ -122667,7 +122649,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "your goal is to find your sister that went missing. Solve simple puzzles and avoid being found by the Watcher.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000100/d14c833986c559c8e75dd05fd89f7ed241f899f7/header.jpg?t=1793622015",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000100/d14c833986c559c8e75dd05fd89f7ed241f899f7/header.jpg?t=1797710009",
     "coop": false
   },
   {
@@ -122739,7 +122721,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Check the suspect's status and solve the mystery! A status-checking mystery ADV in which a rookie detective takes on difficult cases that take place in a fantasy world.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956170/45ed64960d9051fd2d57ad009ea686b5bf4532db/header.jpg?t=1763808821",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3956170/45ed64960d9051fd2d57ad009ea686b5bf4532db/header.jpg?t=1797728380",
     "coop": true
   },
   {
@@ -122964,7 +122946,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Trick-or-Treat&quot; doesn't always get you a treat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451930/header.jpg?t=1763934098",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451930/header.jpg?t=1797767395",
     "coop": false
   },
   {
@@ -134109,15 +134091,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4797060,
-    "name": "Alien Apocalypse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In this demo you will be able to try out Alien Apocalypse an open-world sandbox survival game set after a devastating alien invasion. Scavenge for resources, craft, build defenses, and harness alien technology to fight back. Play solo or in co-op and reclaim what’s left of the planet.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797060/6b217165fa21d163a0d8e7597de6e8e9dd43b52d/header.jpg?t=1781736359",
-    "coop": true
-  },
-  {
     "appId": 1617390,
     "name": "FLOW",
     "kind": "free",
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "As a new Pvt on camp Greenwood you will be tested to sharpen your skills as you quickly try to finish each trial. Good luck Pvt as you try your best to work as quickly as possible.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612360/header.jpg?t=1643321084",
+    "coop": false
+  },
+  {
+    "appId": 4666110,
+    "name": "Idle Swimmers Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666110/5eeadfff117baafaf4a6a4ff71d4ba9e6b570e9d/header.jpg?t=1780000819",
+    "coop": false
+  },
+  {
+    "appId": 4770580,
+    "name": "Cloud Runner Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Cloud Runner is a casual First Person 3D platformer that tests your skills with relaxing fun levels and arenas. Collect coins to boost your speed and multiply your combo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770580/a7a4fa0d0f77d4effff72df15172fefeb2a9f810/header.jpg?t=1782921254",
+    "coop": false
+  },
+  {
+    "appId": 4598410,
+    "name": "Pathotaxia: PANDORA Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Pathotaxia: PANDORA is an RPG Maker horror puzzle game where you explore Pathotaxia's setting, interact with strange characters, and view visual novel-like cgs as you progress through the game. Help Pandora as she seals demons back into her dolls and unravels the mystery behind her mother's death.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598410/5c1e1fdf32b28fdff87637673158ec2c9ec5b354/header.jpg?t=1779997905",
     "coop": false
   }
 ];
