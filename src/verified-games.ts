@@ -28752,8 +28752,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build the ultimate number production empire! Automate generators, unlock powerful upgrades, and prestige for permanent bonuses. Compete on global leaderboards and watch your numbers grow to infinity in this addictive idle incremental game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865430/79a105d6061a44048c827befd0c49acad226f8a0/header.jpg?t=1769195625"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865430/79a105d6061a44048c827befd0c49acad226f8a0/header.jpg?t=1769195625",
+    "coop": false
   },
   {
     "appId": 3790060,
@@ -38940,8 +38940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Project Cottontails&quot; is an interactive narrative adventure in the Manduria Civic Museum. Step into the shoes of Alessio, explore the museum, interact with characters and objects to piece together the story of your ancestor, a famous Allied aviator in World War II.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861060/header.jpg?t=1753282442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861060/header.jpg?t=1753282442",
+    "coop": false
   },
   {
     "appId": 3461090,
@@ -59496,8 +59496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to &quot;VRLegs&quot;, where the thrill of parkour meets the immersive world of virtual reality. Step into a realm where your movements are fluid, intuitive, and empowering.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863820/header.jpg?t=1786151644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863820/header.jpg?t=1786151644",
+    "coop": true
   },
   {
     "appId": 3194310,
@@ -64077,8 +64077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Carefully capture tracks of your actions, then play them back to solve puzzles with the aid of your recorded ghosts. Immerse yourself in a cerebral first-person puzzle platformer, where strategically thinking several steps ahead is the key to success.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2862670/header.jpg?t=1724653117"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2862670/header.jpg?t=1724653117",
+    "coop": false
   },
   {
     "appId": 2811860,
@@ -71187,8 +71187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into an exciting journey in Cats Guns &amp; Robots, a rogue-like action game where you are the last hope for the world. In this outlaw-like action game, surviving enemy attacks in each room will require careful choices of upgrading your character abilities and features of weapons in your inventory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865840/header.jpg?t=1716801333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865840/header.jpg?t=1716801333",
+    "coop": false
   },
   {
     "appId": 1958190,
@@ -71673,8 +71673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lead the world to apocalyse with lemonades! Price affects demand, but take into account the cost of each lemonade when selling. Upgrades reduce cost and increase demand. Invest in a factory, and eventually control the politics of the world to increase climate's temperature and beverage consumption.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861560/header.jpg?t=1787099605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861560/header.jpg?t=1787099605",
+    "coop": false
   },
   {
     "appId": 2626960,
@@ -71754,8 +71754,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience a sneak peek of YIIK I.V! Step beyond Alex Eggleston's story and become the Nameless Child, a young girl pushed from a mysterious tower. Guide her through a surreal dimension where she must find a way to save both the Good Brother and the Bad Brother.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863840/header.jpg?t=1730740714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863840/header.jpg?t=1730740714",
+    "coop": false
   },
   {
     "appId": 2614360,
@@ -97372,15 +97372,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750510/aa9903cf6084b2fc882006361ab9f6fad12d3ee2/header.jpg?t=1780942835"
   },
   {
-    "appId": 4790190,
-    "name": "Verdant Requiem Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "“SRPG in Search of Balance&quot; On a continent where three nations’ ideals clash, what will you choose, and what will you protect? Verdant Requiem is a SRPG about a war for balance beyond good and evil, featuring detailed 2D maps, branching storylines, resource management, and elemental balance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4790190/c80e8d473be43d6393da066f11b7c2bed87652ff/header.jpg?t=1792497966"
-  },
-  {
     "appId": 4807180,
     "name": "Hex Tower Boogie Demo",
     "kind": "demo",
@@ -100475,15 +100466,6 @@ export const verifiedGames: Game[] = [
     "description": "A chess-inspired tactical roguelike where every battle becomes a puzzle of sacrifice and manipulation. Evolve chess pieces, build powerful armies, and turn clever sacrifices into devastating synergies.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524620/ef5d098ec8c69a561d036bb222191df66a08cca0/header.jpg?t=1796932940"
-  },
-  {
-    "appId": 4789810,
-    "name": "Defy The Abyss Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive relentless hordes in a dungeon deep within the Abyss. Swap between two heroes, unleash powerful spell combinations, and crush nightmares, demons, and immense horrors to grow stronger with every run.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4789810/1c184aae837659d4b2d9e5eaf2f48e42a7056891/header.jpg?t=1784064969"
   },
   {
     "appId": 2988310,
@@ -121002,7 +120984,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "**Cultivation: Alchemy Simulator** blends Chinese fantasy, incremental growth, management, and light roguelite elements. Grow spiritual herbs, refine pills, recover lost formulas, cultivate techniques, befriend fellow cultivators, and ascend toward immortality.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/a15998b4d80b384a98de88167d0a672a6cf7e38e/header.jpg?t=1797487197",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213270/b1e787fca2556dd2993cd85dc85401769d60e0c9/header.jpg?t=1797906178",
     "coop": false
   },
   {
@@ -121020,7 +121002,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Build your first cottages, add paths and ponds, and welcome villagers in this free CottageCore demo. Explore a small glade, discover five trades from farming to fishing, and enjoy village life at your own pace.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363140/b12c929a79e0aa8ad1c8ed36660ca8caf1a97b2a/header.jpg?t=1794015092",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363140/b12c929a79e0aa8ad1c8ed36660ca8caf1a97b2a/header.jpg?t=1797962846",
     "coop": false
   },
   {
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593720/f4f2c1ec2ff8bc796d72c3e606dd374c9458727b/header.jpg?t=1780547405",
+    "coop": false
+  },
+  {
+    "appId": 1638860,
+    "name": "Noir Punk",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "2D sidescrolling adventure narrative game with puzzle solving and platforming elements.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1638860/header.jpg?t=1660586143",
+    "coop": false
+  },
+  {
+    "appId": 1295260,
+    "name": "Clockwork Calamity in Mushroom World: What would you do if the time stopped ticking?",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A gentle exploration platformer in a vast yet small world where time has stopped, what will happen?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295260/header.jpg?t=1638360281",
     "coop": false
   }
 ];
