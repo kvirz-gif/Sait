@@ -58191,8 +58191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the universe of Circuit Thunder®. Embark on a 2D-platforming adventure with Electrex Bolt® and master the abilities of lightning. Explore vibrant locations, battle novel enemies, unlock new abilities, and experience a powerful story of redemption.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814260/7d938f54b45fe631dfac9279aabafe5c23dddb63/header.jpg?t=1793027892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814260/7d938f54b45fe631dfac9279aabafe5c23dddb63/header.jpg?t=1793027892",
+    "coop": false
   },
   {
     "appId": 3106660,
@@ -71898,8 +71898,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A Roguelike tactics game where you fight hordes of aliens. Your Units evolve and learn new skills as the fight goes on. Manage your squad of 5 specialised mercenaries, and fight a never ending war against the infestation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2815770/header.jpg?t=1722515514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2815770/header.jpg?t=1722515514",
+    "coop": false
   },
   {
     "appId": 2881230,
@@ -74814,8 +74814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a horror adventure game where a girl, devoted to her best friend, searches for her companion in an aquarium that has transformed into a world of horror. While evading the deformed entities known as &quot;Creepies,&quot; the player must unravel the mysteries concealed within the aquarium.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814910/header.jpg?t=1754633746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814910/header.jpg?t=1754633746",
+    "coop": false
   },
   {
     "appId": 2804390,
@@ -97300,15 +97300,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776210/07d0737035336192f7fb13926064a1a7b72a6544/header.jpg?t=1787387946"
   },
   {
-    "appId": 4747890,
-    "name": "Bag and Tag (Demo)",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Bag and Tag (Demo) is a turn‑based, light‑roguelike deck‑builder about digging for items. With a magical backpack that pulls everything back inside, you upgrade your tools, discover fun synergies, and fight to protect the kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747890/b89c6bb7e2b1ede909efdfef5ccb6a0efab330f8/header.jpg?t=1792439125"
-  },
-  {
     "appId": 4800670,
     "name": "Akiba of Time Demo",
     "kind": "demo",
@@ -97514,15 +97505,6 @@ export const verifiedGames: Game[] = [
     "description": "MAGISTAL is a strategic board game where you battle by developing units on the board. Units level up in the order that magic energy is accumulated! Move your units and attack your opponent with arts. The first to destroy a certain number of your opponent's units wins!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809340/dec0a6b43f1c1008c825fa0098a29fc495b07ad5/header.jpg?t=1793668662"
-  },
-  {
-    "appId": 4749540,
-    "name": "Pawns Revenge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The rules on the chessboard have changed! Start as a single pawn, gather roguelike abilities, and take your revenge on the Queen by defeating powerful pieces. Plan your moves wisely, it's your turn to checkmate!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4749540/fbd649b2d12254c4f9721220b5fa09a6c5a82ee8/header.jpg?t=1780993753"
   },
   {
     "appId": 4688040,
@@ -129475,15 +129457,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4748860,
-    "name": "D.A.M.N! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try team play with a friend for free, right now, via Steam Remote Play Together — they don't even need to buy the game. Full online co-op with per-player progression awaits in the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748860/05d9b2953b941569b32f095577422c3f2c79a17d/header.jpg?t=1790843125",
-    "coop": true
-  },
-  {
     "appId": 5194960,
     "name": "Hexforge Demo",
     "kind": "demo",
@@ -133839,15 +133812,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4746580,
-    "name": "Bonki D Bonk Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Pick a weapon, survive waves of enemies, grab loot, and stack stats until you're cooking the screen or the screen cooks you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746580/df51de27652aac1d7496af1e5e8e3f2f3ce3e59e/header.jpg?t=1784192402",
-    "coop": false
-  },
-  {
     "appId": 4756620,
     "name": "Booty Demo",
     "kind": "demo",
@@ -134206,15 +134170,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769510/9e7e6ce88f6351b66b09ad55c44e39c7bcc55184/header.jpg?t=1781276373",
     "coop": true
-  },
-  {
-    "appId": 4746430,
-    "name": "Vampire: The Masquerade - Oaths & Ashes: PROLOGUE",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Paris. One night at the Opéra Garnier. Somewhere in the audience sits a man the Camarilla wants dead, and Alice Lytelton was sent to collect him. So was her rival. Only one walks out with the prize. Play the opening scenes of a Visual Novel set in the World of Darkness.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746430/aabd002a9b52c835ecf4fa9ec46fb72d8272cbc4/header.jpg?t=1794327224",
-    "coop": false
   },
   {
     "appId": 4824360,
@@ -134889,6 +134844,51 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Stellar Raid is a side-scrolling run and gun game inspired by the greatest classic games of the genre! With a variety of weapon upgrades at your disposal (including a support drone) you’ll charge through hordes of enemy mercenaries to take down one of the Universe’s most notorious space terrorists!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585340/header.jpg?t=1630468782",
+    "coop": false
+  },
+  {
+    "appId": 4702850,
+    "name": "LastCrownGambit Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A chess-based roguelike tactics game where you empower pieces with cards, build tag synergies, and shape each run through strategic choices.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702850/4af6f2c7ea64bf3d88734510b1794b0515d10c82/header.jpg?t=1780493098",
+    "coop": false
+  },
+  {
+    "appId": 4750120,
+    "name": "Crystal Harvest: Apex Operator Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Crack, mine, and sell mystical crystals while fighting alien hordes on various planets in this fast-paced incremental mining extraction roguelite hybrid experience. Earn currency to spend across upgrade categories with permanent progression and powerful builds in runs.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750120/fd84cb291a62d89288279e2e07442966b2a8436d/header.jpg?t=1780490772",
+    "coop": false
+  },
+  {
+    "appId": 4746670,
+    "name": "Super Galaxy Gladiator Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Super Galaxy Gladiator is a survivor roguelite focused on buildcrafting and inventory management. Fight waves of enemies, buy and upgrade items mid-run, and arrange your gear to create insane builds and synergies in the galactic arena.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746670/d9a48150a28b6b24e309e4b0deaec527162c3bf8/header.jpg?t=1787844582",
+    "coop": false
+  },
+  {
+    "appId": 4741690,
+    "name": "Paper Carnival Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Paper Carnival is a surreal 2D puzzle platformer. Play as a hammer-wielding clown rabbit exploring interconnected puzzle rooms. Smack props with your giant hammer and use the recoil to jump higher! The demo version includes 20 minutes of meticulously crafted levels",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741690/170a9e5622c174c42b7b76800f8fa21e09d939d1/header.jpg?t=1780490175",
+    "coop": false
+  },
+  {
+    "appId": 4769840,
+    "name": "Flakeparty Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build the perfect cereal bowl and score insane amounts of points in this relaxing roguelike deckbuilder. Trigger delicious combos, collect quirky cereals, earn toys by playing rule-twisting minigames and eat tasty snacks to help along the way as you reach the highest points!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769840/6fe56b2de5b9d6970ae1afae2b2623f00678a558/header.jpg?t=1793968098",
     "coop": false
   }
 ];
