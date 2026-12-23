@@ -43152,8 +43152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced one-versus-one FPS where a single hit means instant death. Destroy opponents in seconds, dashing around tightly-constructed arenas with an ultra-powerful shotgun. Configure *everything* in an extensive in-game console menu. There are two colors - alive and red.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894510/396d5c3d5449ccf1cbb1b061988c058afc7aed51/header.jpg?t=1748628015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894510/396d5c3d5449ccf1cbb1b061988c058afc7aed51/header.jpg?t=1748628015",
+    "coop": true
   },
   {
     "appId": 3502250,
@@ -47940,8 +47940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Builder Edition is all about using various physic game mechanics, like gravity, bouncy blocks, bombs and more to safely get the Stars to the ground floor to solve Physics-based Puzzle levels. Play the 150+ included levels and then try your hand at making your own and sharing them with the community!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894250/header.jpg?t=1771439401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894250/header.jpg?t=1771439401",
+    "coop": true
   },
   {
     "appId": 2801710,
@@ -66039,8 +66039,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather loot and hide from other players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896150/header.jpg?t=1724107125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896150/header.jpg?t=1724107125",
+    "coop": true
   },
   {
     "appId": 2916970,
@@ -66516,8 +66516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up with a friend and play as either the artful wizard Thing or the stalwart golem Fist to pull off the heist of the century in this couch co-op top-down brawler!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894620/header.jpg?t=1719951190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894620/header.jpg?t=1719951190",
+    "coop": true
   },
   {
     "appId": 3022060,
@@ -67011,8 +67011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A party game for 4-10 players. Play as a peasant or werewolf, cooperate with your friends and survive or hunt before all the nights are over.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2895490/header.jpg?t=1728386573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2895490/header.jpg?t=1728386573",
+    "coop": true
   },
   {
     "appId": 2976510,
@@ -71097,8 +71097,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You're a journalist investigating an abandoned house. Armed with only a flashlight, navigate its haunted halls to uncover its secrets. Beware, malevolent forces lurk, blurring reality and nightmare. Will you survive to reveal the truth, or become another victim of its sinister grasp?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892470/header.jpg?t=1713646887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892470/header.jpg?t=1713646887",
+    "coop": false
   },
   {
     "appId": 2895050,
@@ -71106,8 +71106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DreadRun is a top-down bullet hell with roguelike elements. Where you must explore and gather various forms of loot  such as guns, potions, and perks in a limited period of time in order to evade and shoot  hordes of various enemies  while escorting a payload to safety.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2895050/header.jpg?t=1713470183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2895050/header.jpg?t=1713470183",
+    "coop": false
   },
   {
     "appId": 1799530,
@@ -71277,8 +71277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An isometric shoot 'em-up minigame set in an underground bar in 1930s Chicago. Speakeasy combines historical charm with edge-of-your-seat action for a gaming experience that’s as thrilling as it is unique.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2893310/header.jpg?t=1761258144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2893310/header.jpg?t=1761258144",
+    "coop": false
   },
   {
     "appId": 2879490,
@@ -71718,8 +71718,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this fast-paced arcade game, inspired by Pac-Man, you navigate through a dark maze, chasing the highest score. Avoid the lurking dangers, find secrets and game-changing power-ups as you explore the maze. And remember, even your failures can illuminate your path through the darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892300/header.jpg?t=1713207832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892300/header.jpg?t=1713207832",
+    "coop": false
   },
   {
     "appId": 2571170,
@@ -93763,15 +93763,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4744340/36a8a15f547f9a8e948819135e7cc4882acc9707/header.jpg?t=1781317414"
   },
   {
-    "appId": 4811050,
-    "name": "Death's Life 2 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "In this demo you can try a physics-based puzzle game where you play as Death, creating “accidental” deaths through chain reactions. Solve scenarios in multiple ways or survive and escape from deadly trap-filled environments.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811050/d8ddf98e49e0550ebfee9bea81e17aaaef1958aa/header.jpg?t=1781562901"
-  },
-  {
     "appId": 4830040,
     "name": "The Quiet After Demo",
     "kind": "demo",
@@ -97037,15 +97028,6 @@ export const verifiedGames: Game[] = [
     "description": "Lost Dude is an atmospheric 2D platform-adventure game that follows a character who sets out on a journey to find their lost friend, experiences various events along the way, and embarks on new adventures together after reuniting.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737820/0841f5b79489c5c87484838007434a3d874bd437/header.jpg?t=1781445870"
-  },
-  {
-    "appId": 4811220,
-    "name": "Into the End (of the World) Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Drive, maintain, and survive. Explore procedural biomes in a post-apocalyptic world, scavenge for parts, and fight infected zones with friends. Build your survival machine from the chassis up and keep it running - because without it, you won’t get far.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811220/26a4f7787ebf5a8f5371c88738c1746bf0916cbd/header.jpg?t=1781589694"
   },
   {
     "appId": 4809340,
@@ -134890,5 +134872,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769250/d79be8f15e18f290c14497c58fa66fb5d0e18788/header.jpg?t=1791838179",
     "coop": true
+  },
+  {
+    "appId": 1562860,
+    "name": "Distancing",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Distancing is a social distancing game where you are going to a party, but on the way you need to try and keep the social distancing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562860/header.jpg?t=1615987227",
+    "coop": false
+  },
+  {
+    "appId": 1535060,
+    "name": "Incremental Epic Breakers",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Incremental Idle Breakout Japanese Anime RPG! Explore the vast map (~ 10^21 meters) through breaking many blocks and defend your base from various monsters!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535060/header.jpg?t=1658717616",
+    "coop": false
   }
 ];
