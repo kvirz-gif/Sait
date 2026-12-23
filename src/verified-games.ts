@@ -43044,8 +43044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this top-down, sci-fi shoot 'em up, you'll have to solve combat-based puzzles in order to escape the cursed undead. You've only got your laser as a weapon and crystals to change its element. You'll need to figure out matchups that work best against enemies to escape. Good luck, you'll need it!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824760/415b04f91b79b343492ea17f6f5dad40a179a02e/header.jpg?t=1748779809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824760/415b04f91b79b343492ea17f6f5dad40a179a02e/header.jpg?t=1748779809",
+    "coop": false
   },
   {
     "appId": 3687110,
@@ -54501,8 +54501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A story focused, old school, procedural RPG: raise your banner and bring your house to victory in the unique medieval fantasy setting of the Exile Realms. Start out in questing service, gain companions, followers, power and influence, and ultimately through strength or guile learn to rule the lands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824620/header.jpg?t=1769472206"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824620/header.jpg?t=1769472206",
+    "coop": false
   },
   {
     "appId": 3020780,
@@ -59964,8 +59964,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An alarm raised when CIA found that 8 scientists are missing from international virology conference. CIA started investigation and found that North Korean scientists are also missing and suspected North Koreans. Roman, special ops commando has to evacuate scientists from North Korea.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825030/header.jpg?t=1726783807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825030/header.jpg?t=1726783807",
+    "coop": false
   },
   {
     "appId": 1705390,
@@ -71106,8 +71106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Joe ‘n Jo is a challenging physics-based platformer about two giraffes who are strapped together for eternity. Play solo or with a friend and make your way through unique environments that will test your coordination and patience!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2823860/header.jpg?t=1726251594"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2823860/header.jpg?t=1726251594",
+    "coop": true
   },
   {
     "appId": 2261930,
@@ -71430,8 +71430,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A hololive fangame featuring Inugami Korone of hololive GAMERS! Collect as many Korone Boxes as possible while contending with an endless onslaught of enemies and bosses using whatever weapons you happen to pick up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825180/header.jpg?t=1724990912"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825180/header.jpg?t=1724990912",
+    "coop": false
   },
   {
     "appId": 2719240,
@@ -74328,8 +74328,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Simple 2,5D volleyball. Just start game and enjoy it! 2 Game Modes (1vs1, 2vs2) | 4 Arenas (Beach, Castle, School and Mars) | 6 Colours to Choose Prove that you are the best volleyball player in the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824810/header.jpg?t=1709139082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824810/header.jpg?t=1709139082",
+    "coop": false
   },
   {
     "appId": 2694900,
@@ -74517,8 +74517,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Shockwaves is a puzzle game inspired by 2048 where placing numbers creates shockwaves that move across the board. Collisions trigger merges and chain reactions, turning each move into a dynamic and sometimes unpredictable cascade of effects.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824500/header.jpg?t=1797618952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2824500/header.jpg?t=1797618952",
+    "coop": false
   },
   {
     "appId": 2797170,
@@ -74625,8 +74625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CLICK THE BUTTON. click the button. cLiCk ThE bUtToN. The unofficial sequel, of the unofficial sequel, of click to ten. Explore the intriguing story of how you go from 0 to 1. 1 to 2. 2 to 3. and you know the rest.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825210/header.jpg?t=1708531960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825210/header.jpg?t=1708531960",
+    "coop": false
   },
   {
     "appId": 2694210,
@@ -81764,15 +81764,6 @@ export const verifiedGames: Game[] = [
     "description": "This is not just another cozy incremental game. Rather than a single skill tree, rock[et] has cute little characters, all with their own personalities and abilities. Unlock game-changing skills, invent run-breaking synergies, and much, much more.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952010/cdeed26cc7c8e11a190d84928141bda013b332c7/header.jpg?t=1792450496"
-  },
-  {
-    "appId": 4757860,
-    "name": "Inn Over Your Head Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "An incremental game where you run a tavern with a deadly secret beneath it. Serve ale, expand your tavern, dig deeper into the dungeon below, and lure adventurers to their doom with irresistible treasure. Then harvest their souls to do it all over again. Ready to get Inn Over Your Head?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757860/f25bb9a6f29d4a9f0e5ce9014c5f3d89a8567d54/header.jpg?t=1792430092"
   },
   {
     "appId": 4646830,
@@ -133785,15 +133776,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4756620,
-    "name": "Booty Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Booty's a swashbuckling, arcade-y 2D platformer game with Rocket Jumping at its core! Aim, charge, jump, shoot and fly across many islands! Loot treasure, blast enemies and climb to the top! Destroy blocks, speedrun through stages, increase your bounty and unlock gameplay-altering curses! Demo Ver!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4756620/e9f8f197c252c9494ca84c6969939ffa0d87b742/header.jpg?t=1781790311",
-    "coop": false
-  },
-  {
     "appId": 4407150,
     "name": "Outpath VR Demo",
     "kind": "demo",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716650/d41012125d74f2ffbdb463812ba0c9bbfab2290d/header.jpg?t=1781610760",
+    "coop": false
+  },
+  {
+    "appId": 1692430,
+    "name": "Larry The Unlucky Part 1",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Follow Larry's life to find the source of his lack of luck. Discover his intriguing story and solve puzzles to understand how his life plays out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1692430/header.jpg?t=1628492616",
+    "coop": false
+  },
+  {
+    "appId": 1612540,
+    "name": "Dev Inc",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "An in depth game development simulation game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612540/header.jpg?t=1628397822",
     "coop": false
   }
 ];
