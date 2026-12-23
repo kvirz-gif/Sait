@@ -24306,8 +24306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gather resources, craft items, and grow a team of creatures in this relaxed incremental idle RPG. Automate your skills, send creatures on expeditions, and keep progressing even while offline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834700/f4b36829ecaa44dc693df560f4a0887a032d3628/header.jpg?t=1792473605"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834700/f4b36829ecaa44dc693df560f4a0887a032d3628/header.jpg?t=1792473605",
+    "coop": false
   },
   {
     "appId": 4295150,
@@ -29940,8 +29940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Typing Tales is a typing survivors like. Slay enemies to unlock new abilities and upgrade existing ones. Progress to uncover new game modes, maps, characters and abilities. Can you discover all secrets and get all achievements?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834520/6abe873399fb4cc051be1d93920c2595c4497323/header.jpg?t=1764772440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834520/6abe873399fb4cc051be1d93920c2595c4497323/header.jpg?t=1764772440",
+    "coop": false
   },
   {
     "appId": 4165600,
@@ -63600,8 +63600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "On Track is a cozy productivity tracker to help you rejuvenate, relax, and focus on tasks you want to accomplish. Watch a lush landscape roll by as you watch from your cozy train seat. Set a timer to focus, manage a todo list with all your goals, and relax as you stay on track.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836290/header.jpg?t=1726259965"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836290/header.jpg?t=1726259965",
+    "coop": false
   },
   {
     "appId": 3101340,
@@ -67713,8 +67713,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "RS+ is a music learning subscription platform. Practice guitar, piano, and bass at your own pace with an expanding song library and customizable learning tools that automatically adapt to your skill level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834910/b8fa04df5c3ac8d9f537af4b129c6538969a3598/header.jpg?t=1781541147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834910/b8fa04df5c3ac8d9f537af4b129c6538969a3598/header.jpg?t=1781541147",
+    "coop": false
   },
   {
     "appId": 2466520,
@@ -68532,8 +68532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape From Zombietown is an Action Shooter FPS where you collect guns, grenades and consumables to help you fight off the zombies while you make your way out of town. With 20 levels filled to the brim with zombies, this game has all the zombie annihilating action you need.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836810/header.jpg?t=1716198393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836810/header.jpg?t=1716198393",
+    "coop": false
   },
   {
     "appId": 2951560,
@@ -70395,8 +70395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to TRAUMA Pro Wrestling, a promotion that doesn't kiss ass, nor draw money! Your road to stardom begins today, take a look at what we got in store for you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836630/header.jpg?t=1794719719"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836630/header.jpg?t=1794719719",
+    "coop": true
   },
   {
     "appId": 2643810,
@@ -100999,15 +100999,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732160/c1cb1288c515c1bcaacae84cf4d10e2903afc686/header.jpg?t=1781474573"
   },
   {
-    "appId": 4770370,
-    "name": "Gardens Of Lutonia Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Gardens of Lutonia is a contemplative druidic sandbox. Terra-farm a world with your harp-staff and your cat, freeze plants mid-growth to compose living patterns, or build your own dungeon-gardens in the Map Editor. No combat. Just vibes. 🌿",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770370/749b449db306c30b4ce3c468c739ddd733879954/header.jpg?t=1796684946"
-  },
-  {
     "appId": 4745280,
     "name": "Static Line Demo",
     "kind": "demo",
@@ -113866,7 +113857,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Bring your own avatar file and wear it in minutes, no Unity needed. A free social game where VR and desktop players hang out, fight bots, take daily dares and explore worlds built on the Steam Workshop. Meet everyone Saturdays at 3 PM Pacific.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1796850037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1797844127"
   },
   {
     "appId": 5043180,
@@ -113875,7 +113866,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Design, simulate, ride and render your own realistic roller coasters in a 3D theme-park editor, on your own or online with up to 8 friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1797549901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043180/87f0835489e04bf304e1af1eec8b74d928021e10/header.jpg?t=1797992598"
   },
   {
     "appId": 4825990,
@@ -113901,7 +113892,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "That Probably Belongs in a Museum is a chill and cozy tidy up organizing game about cataloging and curating an enormous amount of ancient artifacts! Your job is simple: Catalog ancient artifacts, uncover bizarre stories, and help build a collection of artifacts that probably belong in a Museum!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911180/80829b2c226ff8aa9f8c874445f0551d1e231bf4/header.jpg?t=1794557117",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911180/2e27032baacd55ff0868dade5f6e4c0d1e989a01/header.jpg?t=1797749475",
     "coop": false
   },
   {
@@ -122956,15 +122947,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A short demo for the upcoming game UNDELIVERED. An unfinished glimpse into the final game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410570/8c7aa8a848aac62692ff868c17a7475e44bea41c/header.jpg?t=1792205382",
-    "coop": false
-  },
-  {
-    "appId": 4770710,
-    "name": "Hail of Hexes Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770710/bd8fa7a80b4932c14d34c6a1bc436c6492a8a222/header.jpg?t=1792203722",
     "coop": false
   },
   {
@@ -134100,15 +134082,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4769510,
-    "name": "Can I Take Your Order Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769510/9e7e6ce88f6351b66b09ad55c44e39c7bcc55184/header.jpg?t=1781276373",
-    "coop": true
-  },
-  {
     "appId": 4824360,
     "name": "Lugal: Bronze Age Survival Game Demo",
     "kind": "demo",
@@ -134802,15 +134775,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4769840,
-    "name": "Flakeparty Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build the perfect cereal bowl and score insane amounts of points in this relaxing roguelike deckbuilder. Trigger delicious combos, collect quirky cereals, earn toys by playing rule-twisting minigames and eat tasty snacks to help along the way as you reach the highest points!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769840/6fe56b2de5b9d6970ae1afae2b2623f00678a558/header.jpg?t=1793968098",
-    "coop": false
-  },
-  {
     "appId": 1599710,
     "name": "Super Nova Stadium",
     "kind": "free",
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Economic simulator based on late 1980's game President",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646480/header.jpg?t=1627413163",
+    "coop": false
+  },
+  {
+    "appId": 4784060,
+    "name": "My First 3D Printer Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784060/4562094c3dfb41b4f26af3bdf888df91053e9e29/header.jpg?t=1780378734",
+    "coop": false
+  },
+  {
+    "appId": 4737330,
+    "name": "GANA FORCE Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Gana Force is a Horizontal shooter where you'll unleash powerful firepower, skillfully dodge bullets, and utilize the terrain to maneuver and defeat enemies. Game environments include alien cell levels, scorching sun, space battleships, and more. Powerful bosses and bullet hell challenges await you!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737330/d2272be6998fe10c0628903dd4bdc0d9ff1807e0/header.jpg?t=1780378708",
+    "coop": false
+  },
+  {
+    "appId": 4757370,
+    "name": "Tokamak Hand Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Tokamak Hand is a turn-based monster-taming RPG. Confine wild Thermons within fields, forge bonds of resonance, master diverse builds and battle across a continent teetering on the edge of imbalance. Every capture tips the scales—will you restore order, or unleash chaos?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757370/983eaf1ef9831abbd86eb4f711fd8e735f4776e1/header.jpg?t=1781670589",
+    "coop": false
+  },
+  {
+    "appId": 4740610,
+    "name": "Pinewood Village Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Relaxing city builder game where you connect tiles to build a cozy village. Place a tile, rotate to find the best alignment, and earn stars for strategic placement.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740610/2f5b1c4e90ed9869b2ed9cb92faec50c1f4f92ab/header.jpg?t=1780376283",
     "coop": false
   }
 ];
