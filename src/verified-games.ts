@@ -56238,8 +56238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into the frenetic universe of Spring Dogs and strive to emerge victorious in this locally focused multiplayer battle royale. Customize your character and challenge up to 17 AI-controlled competitors, 8 human players in split-screen, or 16 in team mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822780/header.jpg?t=1734887838"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822780/header.jpg?t=1734887838",
+    "coop": true
   },
   {
     "appId": 3260090,
@@ -62475,8 +62475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Traverse and experience a massive, cohesive 2D world as Squigley. Use your wits, resources and unique movement mechanics in order to explore this dark digital world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822670/header.jpg?t=1736368362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822670/header.jpg?t=1736368362",
+    "coop": true
   },
   {
     "appId": 2916580,
@@ -70548,8 +70548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Launch the SYNC protocol, where you are the ultimate weapon. Your job is to commandeer different robotic synth’s abilities in a high-octane, first-person frenzy. Master the art of SYNCing, and control the pace of battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820790/header.jpg?t=1714747903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820790/header.jpg?t=1714747903",
+    "coop": false
   },
   {
     "appId": 2726130,
@@ -70710,8 +70710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Led to a remote exoplanet by a distress signal, B3-4K discovers a laboratory under the surface of the planet. Push blocks, flip levers, and turn mirrors to solve puzzles and explore the mysteries of the laboratory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820650/header.jpg?t=1715956752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820650/header.jpg?t=1715956752",
+    "coop": false
   },
   {
     "appId": 2920970,
@@ -71943,8 +71943,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Immerse yourself in a world where darkness comes to life, and monsters inhabit every corner. Your journey is a fight for survival in a forgotten village shrouded in a paranormal nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820160/header.jpg?t=1763668675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820160/header.jpg?t=1763668675",
+    "coop": false
   },
   {
     "appId": 2841010,
@@ -72501,8 +72501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "What does it take to be SAFE? Maybe it's all about a person who will come to your rescue no matter what. Or maybe it has to do with a place that you know inside and out. OR, perhaps, (just maybe) a room full of strangers with no entrance might just do the trick.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2823140/header.jpg?t=1710310593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2823140/header.jpg?t=1710310593",
+    "coop": false
   },
   {
     "appId": 5089050,
@@ -74490,8 +74490,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Here, you will become a drifting superstar, challenging various tracks and enjoying the thrilling moments of turning. Very simple operation, but endless driving pleasure. You can also collect various cars and experience the unique handling of each one.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821810/f30a5e03452112c59bf9f4920890b44b85193489/header.jpg?t=1755524447"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821810/f30a5e03452112c59bf9f4920890b44b85193489/header.jpg?t=1755524447",
+    "coop": false
   },
   {
     "appId": 2752930,
@@ -100826,15 +100826,6 @@ export const verifiedGames: Game[] = [
     "description": "Mirth Island is a cozy rhythm adventure game where you play as Dodo, a young duck, who returns home and teams up with his friends to rebuild the island’s legendary theater. Explore a vibrant island, interact with charming locals, and enjoy fun rhythm games.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2470150/cfff63dfd428c015b883f6292732fb0fd174c7ba/header.jpg?t=1780643356"
-  },
-  {
-    "appId": 4753020,
-    "name": "Miraclawns Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A unique roguelite strategy where you strengthen slimes through gambling. As the Demon King, use fate-altering bets to boost your small slimes' stats and deploy them to the frontlines. Will your judgment or overwhelming &quot;luck&quot; overcome the brutal battlefield?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753020/98911e06d16e3657efd82111de593b0019c366db/header.jpg?t=1780643384"
   },
   {
     "appId": 4694810,
@@ -133677,15 +133668,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4754760,
-    "name": "CyberSushi Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play a focused slice of CyberSushi: a fast arcade roguelite where tiny sushi heroes race through collapsing dimensions, chain streaks, fill Sushi Surge, choose run-bending Sushi Hacks, and chase one more impossible run.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754760/4e79dd00120af68ddcbd5d3fad40110dcf5985bc/header.jpg?t=1792207603",
-    "coop": false
-  },
-  {
     "appId": 4802050,
     "name": "Outrange Strike Demo",
     "kind": "demo",
@@ -134532,15 +134514,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4753390,
-    "name": "Bloody Grids Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A single move to carve a path through blood.Use the information on the grid to avoid, fight, and devour unseen enemies in this Minesweeper-style puzzle adventure.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753390/061e4ceeb80a5674c349ed0b46407dd04b480049/header.jpg?t=1783466854",
-    "coop": false
-  },
-  {
     "appId": 4787990,
     "name": "VESSOUL Demo",
     "kind": "demo",
@@ -134889,6 +134862,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "In Typing Incremental, type words to earn money, spend money to unlock new words. Repeat until you can prestige to gain permanent bonuses.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951930/header.jpg?t=1629516213",
+    "coop": false
+  },
+  {
+    "appId": 4662290,
+    "name": "Split Fate Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Split Fate is a 2D co-op game for two players where you control fire and ice characters. Work together to solve puzzles, fight enemies, and progress through levels. Success depends on teamwork, timing, and coordination between both players.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4662290/c319770336f52271d153711fe84299df4160733d/header.jpg?t=1780463876",
+    "coop": true
+  },
+  {
+    "appId": 4799770,
+    "name": "Garden Eternal Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799770/9aaf56c4d40ff8cdad01e2582541b3b41680c1b7/header.jpg?t=1780463459",
+    "coop": false
+  },
+  {
+    "appId": 4716650,
+    "name": "Slaughterhouse Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716650/d41012125d74f2ffbdb463812ba0c9bbfab2290d/header.jpg?t=1781610760",
     "coop": false
   }
 ];
