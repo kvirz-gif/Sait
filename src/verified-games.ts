@@ -32829,8 +32829,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Puppet: Hide And Seek - is a 7 vs 1 multiplayer horror game where one player takes on the role of a brutal Killer and seven other players are Survivors trying to escape from the killer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866420/header.jpg?t=1762425349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866420/header.jpg?t=1762425349",
+    "coop": true
   },
   {
     "appId": 4103700,
@@ -53209,15 +53209,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260700/4366a22d67db2414b45449c9474bbb03562fdd70/header.jpg?t=1796210090"
   },
   {
-    "appId": 4792850,
-    "name": "Phroller - Free Version",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The next generation touchscreen native, controller tested, battery efficient, cross-platform with tablets and mobile, offline enabled, 2.5/3D VTT, Dice Roller and RPG Companion! Featuring a massive library of free assets and models.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792850/69a607595fc67478f5d7f98e09417817177440d4/header.jpg?t=1790483716"
-  },
-  {
     "appId": 5189140,
     "name": "Tactica Arena Demo",
     "kind": "demo",
@@ -63105,8 +63096,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the poolrooms in a inmersive cooperative horror game. Immerse yourself in the story of scientists who are exploring the depths of the poolrooms and end up encountering various obstacles in order to find a way back to reality.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866360/header.jpg?t=1723240949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866360/header.jpg?t=1723240949",
+    "coop": true
   },
   {
     "appId": 3069860,
@@ -66966,8 +66957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ternion is the perfect game for anyone looking for a fast paced hero shooter where all heroes are tailored to unique play styles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868210/header.jpg?t=1720044858"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868210/header.jpg?t=1720044858",
+    "coop": true
   },
   {
     "appId": 2707390,
@@ -67902,8 +67893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Revive the boulder dash spirit with OxRox, a modern remake of the 2001 classic RoX with updated graphics, improved UI, controller support and Steam integration. Tackle new puzzles, compete on leaderboards, and explore bonus levels in this nostalgic yet fresh adventure. Now with Co-op!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/c74d112d846753446df05082e972e7852d6b178b/header.jpg?t=1797615000"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866410/c74d112d846753446df05082e972e7852d6b178b/header.jpg?t=1797615000",
+    "coop": true
   },
   {
     "appId": 2975980,
@@ -70611,8 +70602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "King of Hell is a 6-player, online, Arcade Party Game. You play against your friends in a arena filled with random Items and Jump'n Run obstacles. Try to knock your opponents into the lava to stash points and then climb up to the top platform, to score your points and become King of Hell!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868060/header.jpg?t=1714686116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868060/header.jpg?t=1714686116",
+    "coop": true
   },
   {
     "appId": 2851690,
@@ -70818,8 +70809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As the lone maintenance worker on an unkempt space train station, navigate the chaos unleashed by a catastrophic crash and evade a relentless beast. Armed with scattered tools and state-of-the-art equipment, outsmart your pursuer and secure passage to safety aboard a distant escape pod.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866580/header.jpg?t=1715116233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866580/header.jpg?t=1715116233",
+    "coop": false
   },
   {
     "appId": 2916780,
@@ -72132,8 +72123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "The Raymond Mitchell Association personally invites you to join our new limb regrowth program. Engage in a game of chance against another patient, risking the loss of your fingers. We have provided items to aid in your success waiting to be uncovered as you traverse the game board.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866710/header.jpg?t=1712204994"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2866710/header.jpg?t=1712204994",
+    "coop": false
   },
   {
     "appId": 2787960,
@@ -93223,15 +93214,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809450/502ba4dfb8a402a581ad0386f8c2bda2b14d0221/header.jpg?t=1781618517"
   },
   {
-    "appId": 4791650,
-    "name": "The Dare Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A horror experience where a simple dare leads you into an abandoned construction site hiding something far darker. Explore, solve environmental puzzles, and survive using stealth as every sound and decision shapes your fate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791650/fd9825cc3085f35184efec5d154c0a4c0b0bbc94/header.jpg?t=1783348453"
-  },
-  {
     "appId": 4817420,
     "name": "Alyanom Demo",
     "kind": "demo",
@@ -97255,15 +97237,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815640/e6d11c387c98953224ed4737766d6d7c0872198e/header.jpg?t=1781013643"
   },
   {
-    "appId": 4792020,
-    "name": "Rally TS Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Rally TS Demo - The Ultimate Auto Simulator Experience Embark on an epic journey through the world of rally racing in TS Rally, where your dream of becoming the #1 racer in the Race of Champions begins with a single street car and rise to the global championship glory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792020/0d82ec681cbfafca7cbbc71418a78f2db0136847/header.jpg?t=1781008374"
-  },
-  {
     "appId": 4737820,
     "name": "Lost Dude Demo",
     "kind": "demo",
@@ -97568,15 +97541,6 @@ export const verifiedGames: Game[] = [
     "description": "A sci-fi fantasy Metroidvania where you play as a vampire adrift in space. Awaken in a strange space lab, explore the station, solve puzzles, defeat enemies, find hidden rooms, collect odd items, awaken lost powers, and uncover a secret buried deep within.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792000/6697df42518e010bd7f79a958dd40227d8de0b85/header.jpg?t=1781126033"
-  },
-  {
-    "appId": 4791850,
-    "name": "PhotoGuessr Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Find where each cropped photo piece belongs. In photoGusser, observe the image, place your pin, and score higher the closer you are to the correct spot. Play 5-round solo challenges or compete online with up to 8 players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791850/32a51bebab45034d0cb86f99c7b1aecadd756ba0/header.jpg?t=1781615994"
   },
   {
     "appId": 4690040,
@@ -121326,7 +121290,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast free-to-play retro arcade skating game where you dodge obstacles, keep your speed, and chase a better score in quick single-player runs inspired by classic 90s energy. Many real life skate tricks included!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660760/55cfff9ddcd12444fbe55ce055b693c72dc0a96d/header.jpg?t=1779634889",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660760/55cfff9ddcd12444fbe55ce055b693c72dc0a96d/header.jpg?t=1797667584",
     "coop": false
   },
   {
@@ -121362,7 +121326,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play the first two acts of Gloamfall, a pixel-art dark-fantasy roguelike with twin-stick combat and action-RPG loot. Three heroes, four biomes and four lords to topple, with a new arsenal every run.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/160d8056847bd4c5db82c42415c2652a336682f0/header.jpg?t=1795554816",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/527cffe106b2d8926f4082d78b3f1dc8f022d1e1/header.jpg?t=1798029445",
     "coop": false
   },
   {
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A gentle exploration platformer in a vast yet small world where time has stopped, what will happen?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295260/header.jpg?t=1638360281",
+    "coop": false
+  },
+  {
+    "appId": 4144570,
+    "name": "Flecto Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Flecto is a puzzle game where you place blocks in order to deflect bullets and shatter targets. Strategically use your tiles to split bullets, bounce them around each level, and destroy every target.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144570/52a92912ac37699314de841a108b6e7c9fd2d0e6/header.jpg?t=1796681938",
+    "coop": false
+  },
+  {
+    "appId": 4681290,
+    "name": "Unclouded Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681290/4b856c6e3d9b2332b7b22b6c78e8eb0313b298db/header.jpg?t=1794265737",
+    "coop": false
+  },
+  {
+    "appId": 4505690,
+    "name": "49DAYS Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Become the host of an afterlife teahouse. For 49 days, serve the final cup to the departed. Experience a deep brewing system based on authentic traditions. Listen to the secrets of unique spirits, change their fates, and face the truth of your forgotten past.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4505690/577ffc2db18b806351f9e7bdf103be07905c23ff/header.jpg?t=1780066375",
+    "coop": false
+  },
+  {
+    "appId": 4733210,
+    "name": "Act! Autonomy: Cell-Tones Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Free trial version available! Dive into this rhythm game with fully innovative free-input gameplay — relax, immerse yourself, and tune your unique movement in the ocean of the subconscious.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733210/982c31ebaa154e6e0cf84b342854b60312abe3d0/header.jpg?t=1780417553",
     "coop": false
   }
 ];
