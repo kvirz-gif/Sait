@@ -43494,8 +43494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Sector Unknown - Prologue is a free demo of the story-rich, isometric RPG Sector Unknown. Start on the desolate planet of Maku, establish a stronghold, ally with or dominate local factions, and combat a tyrannical organization set on ruthlessly exploiting the sector's resources and inhabitants.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890980/91e4efca377a20a5f7f2d6fde9b7a7a42d90e9e9/header.jpg?t=1770858233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890980/91e4efca377a20a5f7f2d6fde9b7a7a42d90e9e9/header.jpg?t=1770858233",
+    "coop": false
   },
   {
     "appId": 3713300,
@@ -51405,8 +51405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Sorcerer Smackdown, joining the fight is simple: grab a friend, choose a character, and let the match begin! Unleash both physical and magical attacks using the keyboard for commands, mixing and matching moves to craft devastating combos to prevail against your opponent!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890550/header.jpg?t=1742865477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890550/header.jpg?t=1742865477",
+    "coop": true
   },
   {
     "appId": 3341100,
@@ -59739,8 +59739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Imagine yourself diagnosed with Alzheimer's disease. How would you see the world? What emotions would you experience? What would your symptoms look like? Answer these questions yourself by playing in the shoes of someone with the disease, first-person.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890300/header.jpg?t=1727117254"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890300/header.jpg?t=1727117254",
+    "coop": false
   },
   {
     "appId": 2106290,
@@ -70701,8 +70701,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Warfare: Battleground, an arcade multiplayer first-person shooter! Fight in a variety of modes using a large arsenal of weapons and destroy your opponents with helicopters and air strikes. Are you ready for battle?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890270/header.jpg?t=1726190572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890270/header.jpg?t=1726190572",
+    "coop": true
   },
   {
     "appId": 2714210,
@@ -71466,8 +71466,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Space Cats&quot;: Zip around as a space cat dodging rockets and grabbing Catnip for double points and a trippy speed boost. A fresh, funny game with a nod to internet culture, blending challenge, humor, and nostalgia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892290/header.jpg?t=1712787763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2892290/header.jpg?t=1712787763",
+    "coop": false
   },
   {
     "appId": 2888400,
@@ -71844,8 +71844,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore an epic fantasy medieval world where dwarves fight for survival in a hostile universe. Guide your colony of dwarves through unique challenges, tough moral choices, and unforgettable encounters. Explore, mine, build, trade to ensure the prosperity of your people.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2891200/header.jpg?t=1750167820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2891200/header.jpg?t=1750167820",
+    "coop": false
   },
   {
     "appId": 2874570,
@@ -71997,8 +71997,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Wargame for Grognards, its a little bit complicated for the average user. it is chits representing the units . the combat is decided by dice rolls and modifiers. It is 2D topdown. with a fantastic A.I.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890000/header.jpg?t=1797388049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2890000/header.jpg?t=1797388049",
+    "coop": false
   },
   {
     "appId": 2788340,
@@ -81505,15 +81505,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944730/1ed97fa41c6bf3fbbadd661bd7108d7419eba04f/header.jpg?t=1790487919"
   },
   {
-    "appId": 4809680,
-    "name": "Kumochi Keeper Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Become the keeper of your own Kumochi sanctuary! Collect a myriad of whimsical creatures, place them across hand-illustrated zones, and watch them grow! Open Kumochi packs, decorate your world, and build the coziest collection — all at your own pace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809680/33f7c4d2847403be3cbf6d5c21812ebe45ec8981/header.jpg?t=1787253768"
-  },
-  {
     "appId": 4974260,
     "name": "1 Thousand Deaths Demo",
     "kind": "demo",
@@ -84626,15 +84617,6 @@ export const verifiedGames: Game[] = [
     "description": "FrontierLord is a pixel strategy game to build and guard frontier forts. As lord, build villages, collect wood and ore for production. Place siege gear and wall traps, train troops to repel raiders. Balance building and defense, craft your fort and create your frontier legend.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892090/ea05dbd78357b35253773ab073b0e7386185e22b/header.jpg?t=1785323770"
-  },
-  {
-    "appId": 4810770,
-    "name": "Knightbane Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive 12 minutes. Shatter the terrain to escape, loot its contents, or funnel the horde into a killing trap. Cleanse the lands for boons and ASCEND your abilities: not merely empowered, but altered. An action survivor-like.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810770/e3951a80b9a8581374e3f05aefa8f5badfbc56b6/header.jpg?t=1787579141"
   },
   {
     "appId": 4689100,
@@ -93509,15 +93491,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811150/1a2f66f9ce132f8952faf7fce75c217493f7d11a/header.jpg?t=1781466780"
-  },
-  {
-    "appId": 4809440,
-    "name": "Bee Space Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Plant flowers and deploy tech from orbit in this roguelike deckbuilder! Terraform tiny hex grid islands as advanced space Bees. Contend with fickle weather, strange creatures, mysterious artifacts and meddling bosses as you reclaim Earth for all Bee-Kind!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809440/a0754a86042a6093ce19f8be944064ed1a7396f4/header.jpg?t=1796985406"
   },
   {
     "appId": 4566720,
@@ -128418,7 +128391,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🌸🌹🐾100 March Cats - Join the cutest adventure in the lovely themed 🌷🌸🐈 locations full of cats! Explore the charming hand-drawn artwork of the women day places and Cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845260/header.jpg?t=1744908089",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845260/header.jpg?t=1798056183",
     "coop": false
   },
   {
@@ -128625,7 +128598,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952510/40c725ce14eacecc78709d94d9c94c0515f251f3/header.jpg?t=1788916198",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952510/40c725ce14eacecc78709d94d9c94c0515f251f3/header.jpg?t=1798025662",
     "coop": false
   },
   {
@@ -133389,15 +133362,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4809770,
-    "name": "Dice Tech Dominion - Enter the Shadow Circuit Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Build your dice deck, shape the dungeon board, and command monsters in a 3D tactical dice battler.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809770/77da818e0b9957f9fae2278d7e5de29abd01a133/header.jpg?t=1794514614",
-    "coop": false
-  },
-  {
     "appId": 4838820,
     "name": "Travelling Home: Ever After Demo",
     "kind": "demo",
@@ -133422,15 +133386,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Climb, Surf, Or Push off walls as fast as you can through handcrafted levels that test your speed and skills.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706450/header.jpg?t=1645310014",
-    "coop": false
-  },
-  {
-    "appId": 4810610,
-    "name": "SpiritVale Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A class-based action MMO inspired by classic RPGs. Explore a fractured world of monsters and ruins, build your own playstyle, and fight alongside friends in real-time, cooperative combat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810610/7048933d069ef057bcd5571f99b4e2d5b8744b31/header.jpg?t=1790169807",
     "coop": false
   },
   {
@@ -134890,5 +134845,50 @@ export const verifiedGames: Game[] = [
     "description": "[Single player JRPG] Take your cat on a time-traveling adventure!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252600/b00fd6c1e6ac4b1355f348d95aa930f8dd6b245f/header.jpg?t=1797389126",
     "coop": false
+  },
+  {
+    "appId": 4699580,
+    "name": "Thou Shalt Be Rich Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Interpret the crystal ball's prophecies to find tomorrow's soaring stocks and bet your entire fortune. Survive the madness of skyrocketing and crashing prices to become rich. You need to take revenge on the Fortune Teller Corp that fired you just for a little bit of embezzlement!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699580/09e026eebfd28fafc3ff9193fc69c6f90b24aa1c/header.jpg?t=1779790186",
+    "coop": false
+  },
+  {
+    "appId": 4643540,
+    "name": "WIRED TOKYO 2007 Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "— Dive into Tokyo. Dive into the past. — WIRED TOKYO 2007 is a vertical 3D action game where you climb toward the vast skies above Tokyo. To unlock new abilities, you may have to deliberately “dive” from above. A climbing game where falling has meaning — that’s WIRED TOKYO 2007.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4643540/b627b93847429f21ff64ff970048b4d349e353ae/header.jpg?t=1781143728",
+    "coop": false
+  },
+  {
+    "appId": 4600360,
+    "name": "Pit Panic Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4600360/7d09fa8c9029696e455fa83bf9ea3168478de3b6/header.jpg?t=1779782329",
+    "coop": false
+  },
+  {
+    "appId": 4440600,
+    "name": "Hamsteria Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Hamsteria is a difficult two player co-op game where you play as two hamsters in attached wheels. Online co-op, local co-op, and single player all supported!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4440600/d5d49ea38fb5810773ca086a2a1377e198e8e6d1/header.jpg?t=1779778918",
+    "coop": true
+  },
+  {
+    "appId": 4769250,
+    "name": "Busy Bar - World Tour Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4769250/d79be8f15e18f290c14497c58fa66fb5d0e18788/header.jpg?t=1791838179",
+    "coop": true
   }
 ];
