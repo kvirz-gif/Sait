@@ -46392,8 +46392,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in the electrifying world of Caribbean sound clash culture with SoundKilla. In this dynamic multiplayer experience, you and your crew will battle for sonic supremacy in the ultimate test of rhythm, strategy, and style.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888190/65dc1e583ac1cdcbe1c957ecd95a20d1554ee1d7/header.jpg?t=1745631043"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888190/65dc1e583ac1cdcbe1c957ecd95a20d1554ee1d7/header.jpg?t=1745631043",
+    "coop": true
   },
   {
     "appId": 3517090,
@@ -62970,8 +62970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a quick, goofy game that lasts about ten minutes per play through-unless you choose wrongly-organ music, please! In addition to your choices, there is also the random element of chance that may affect your fate. Due to the constraints of the game engine, can only be viewed in windows mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888590/header.jpg?t=1723568194"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888590/header.jpg?t=1723568194",
+    "coop": false
   },
   {
     "appId": 2957010,
@@ -67227,8 +67227,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turmoil is a 3D isometric top-down action roguelike game. Inspired by a dieselpunk aesthetic, navigate a winding factory space filled with environmental hazards and hostile robot workers with the goal of survival. Rise from the ashes! Show the boss that a worker is more than their mechanical parts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888420/header.jpg?t=1718301066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888420/header.jpg?t=1718301066",
+    "coop": false
   },
   {
     "appId": 2988880,
@@ -67254,8 +67254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shrineflow is a multiplayer (1 vs 1) hide-and-seek game between a Kitsune and a Ninja. The Kitsune uses her magical abilities to track down her opponent. The Ninja uses his stealth skills to stay undetected while he collects enough to coins to break into the treasure trove.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888340/header.jpg?t=1763497090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888340/header.jpg?t=1763497090",
+    "coop": true
   },
   {
     "appId": 3003820,
@@ -71439,8 +71439,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "First-person mod of the Unreal Engine Lyra starter project",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888740/header.jpg?t=1755883417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888740/header.jpg?t=1755883417",
+    "coop": true
   },
   {
     "appId": 2380560,
@@ -71475,8 +71475,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In this twisted horror escape game, play as Cynthia, the doll of a vengeful little girl who wants nothing more than to subject you to horrific traps designed to kill. Use strategic thinking to effectively solve action-oriented puzzles and escape with your life. But be quick, the clock is ticking!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888400/header.jpg?t=1794147278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888400/header.jpg?t=1794147278",
+    "coop": false
   },
   {
     "appId": 2885700,
@@ -71988,8 +71988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《Backrooms:Beyond one year(Prologue)》 Scientists found a new,scary,huge new world named&quot;Backrooms&quot;,then a large number of enterprises, groups, and individuals wanderers are rushing into this world. Nothing stops humanity's desire !You are going to make some money with them....",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888730/header.jpg?t=1729574134"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2888730/header.jpg?t=1729574134",
+    "coop": false
   },
   {
     "appId": 2890000,
@@ -89407,15 +89407,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4850960/d46aef03cb19d7b86e81e072773b7c78fe3c2555/header.jpg?t=1782375579"
   },
   {
-    "appId": 4807830,
-    "name": "DAY BREAKER : Awakening Code Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "DAY BREAKER is Action third-person shooters game, play as Mia a resistance scout arriving on a remote island after a sudden blackout. Armed with only a pistol and grenades, you explore and reach a mountain safe house. you discover a fallen scout, hinting at a deeper and hidden threat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807830/9d63c2a84b790bd7e94cb1eed07635b070360d77/header.jpg?t=1782353499"
-  },
-  {
     "appId": 4825860,
     "name": "Tech Resale Simulator Demo",
     "kind": "demo",
@@ -97028,15 +97019,6 @@ export const verifiedGames: Game[] = [
     "description": "Two frogs, one bar, zero coordination. Bounce up the mountain before your tank breaks... and before you blame each other.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796740/13f668ce46a908ba8900585ea55b24f680cbdc29/header.jpg?t=1781022337"
-  },
-  {
-    "appId": 4807890,
-    "name": "LIGHT FORCE Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "You are a speck of light. Charge to gather power, release to dash — momentum is everything. Master four arcade modes — Race, Dodge, Break, and Battle — across 40 hand-crafted levels, endless survival runs, 10 combat arenas, and online versus.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807890/6a54cba4aa3bcc70bb96f483fffb2bcde1538f52/header.jpg?t=1781021514"
   },
   {
     "appId": 4247830,
@@ -127599,7 +127581,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Embark on an Adventure, Durango! It's Super Durango!!!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239940/a05a367e758fd424c7094337aec40cce0dba29b2/header.jpg?t=1797190837",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239940/a05a367e758fd424c7094337aec40cce0dba29b2/header.jpg?t=1797951808",
     "coop": false
   },
   {
@@ -127626,7 +127608,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262430/6639e7453c923548b8dfa4a1cf0c264075f36f2f/header.jpg?t=1797087381",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262430/6639e7453c923548b8dfa4a1cf0c264075f36f2f/header.jpg?t=1797911226",
     "coop": false
   },
   {
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "2D side scrolling, adventure, horror game where you avoid monsters and solve puzzles.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582570/header.jpg?t=1660586173",
+    "coop": false
+  },
+  {
+    "appId": 1560860,
+    "name": "Necromancer : Winter",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Revive dead enemies and build your army! Necromancer's Adventure Game. You can play 4 Chapters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1560860/header.jpg?t=1788310311",
+    "coop": false
+  },
+  {
+    "appId": 1252600,
+    "name": "ANOTHER EDEN",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "[Single player JRPG] Take your cat on a time-traveling adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252600/b00fd6c1e6ac4b1355f348d95aa930f8dd6b245f/header.jpg?t=1797389126",
     "coop": false
   }
 ];
