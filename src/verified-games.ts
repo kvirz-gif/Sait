@@ -14658,8 +14658,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;PinballRobotDoctor&quot; is a &quot;simple&quot; pinball game. Control the cybernetic pinball &quot;mechanical repair&quot; device, using your fingertips to precisely deflect the metal pinball onto the launcher. Overcome obstacles by colliding with mechanisms and ultimately repair the target to complete the level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794200/4b848634d897a6f9be587c3d60c43056826ab0a8/header.jpg?t=1782100820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794200/4b848634d897a6f9be587c3d60c43056826ab0a8/header.jpg?t=1782100820",
+    "coop": false
   },
   {
     "appId": 4227010,
@@ -25070,9 +25070,9 @@ export const verifiedGames: Game[] = [
     "name": "Euro3v3",
     "kind": "free",
     "genre": "Action",
-    "description": "The ultimate teamwork multiplayer FPS. Heal your teammates by shooting them. Boost them. Build your defense together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870600/6d539110e46c95e6c754fccfff847a8dbe1c0a1f/header.jpg?t=1797349629"
+    "description": "Insanely simple tac FPS. Press shoot to shoot. Shoot your teammates to heal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870600/6d539110e46c95e6c754fccfff847a8dbe1c0a1f/header.jpg?t=1797349629",
+    "coop": true
   },
   {
     "appId": 4216710,
@@ -48165,8 +48165,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Equip various magitech, perks, and weaponry to fight against hordes of creatures beckoned to remind humanity of their hubris. Fight either alone or alongside up to two friends, and employ advanced tactics to defy the forces of fate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869600/header.jpg?t=1768544393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869600/header.jpg?t=1768544393",
+    "coop": true
   },
   {
     "appId": 3366590,
@@ -55473,8 +55473,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bounce to the top in this skill based, roguelite action-platformer! Collect powerful items, pick unique weapons, and fight off a variety of enemies while navigating around with a fun, difficult, and unique movement system. Are you up for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870280/header.jpg?t=1738122170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870280/header.jpg?t=1738122170",
+    "coop": false
   },
   {
     "appId": 3303150,
@@ -70458,8 +70458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cruiser came to a blue planet and found a planet with many ice-blocked caves, which contained frozen animals that were sent in before the catastrophe. Only paired animals could survive after thawing. The expedition team needs your wisdom to help match these animals and restore life to the planet.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868740/header.jpg?t=1714828406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868740/header.jpg?t=1714828406",
+    "coop": true
   },
   {
     "appId": 2389340,
@@ -70755,8 +70755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Urban Nightmare is a Found Footage like First-Person Parkour game where you are trying to get to the heart of the city as fast as you can! Replay levels to see how quickly you can get to the end of each map in this 15 min experience game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868260/header.jpg?t=1716508155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868260/header.jpg?t=1716508155",
+    "coop": false
   },
   {
     "appId": 2370650,
@@ -71241,8 +71241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The game is a short walking simulator that explores a 3D space. However, the controlling character is trapped in the Mirror World, and the player must control him from the real world to lead him to the goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870810/header.jpg?t=1713263537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870810/header.jpg?t=1713263537",
+    "coop": false
   },
   {
     "appId": 2789400,
@@ -72276,8 +72276,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Splash Carnival is roguelike shooting game featuring paintball weapons. Arm yourself with diverse low-durability weapons, splash the enemies and move forward! Welcome to the Splash Carnival~!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870950/header.jpg?t=1711376944"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870950/header.jpg?t=1711376944",
+    "coop": false
   },
   {
     "appId": 2767570,
@@ -96634,15 +96634,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4366540/edef07c3cd942e528d365cf34b6e0e3d3b90d675/header.jpg?t=1782403299"
   },
   {
-    "appId": 4793800,
-    "name": "Hashire HEBEREKE: EX Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4793800/753e38c5783d2a0853a643bf511c19e072694c7d/header.jpg?t=1781255043"
-  },
-  {
     "appId": 4292880,
     "name": "Fowl Brawl: When Chickens Fly Demo",
     "kind": "demo",
@@ -96767,15 +96758,6 @@ export const verifiedGames: Game[] = [
     "description": "A turn-based hex strategy you can finish over lunch. Outsmart AI rivals, each with their own grudges, ambitions, and breaking points. Conquer provinces, command knights, scouts, assassins, and more. Unlock rule-bending scrolls. Go bankrupt and your own army defects.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686530/694cda6e7773ddcbfb85daf1d9fa7e66c79dd7ee/header.jpg?t=1781548453"
-  },
-  {
-    "appId": 4794530,
-    "name": "PinballRobotDoctor Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is a demo version of &quot;Pinball Robot Doctor&quot;, Control the cybernetic pinball &quot;mechanical repair&quot; device, using your fingertips to precisely deflect the metal pinball onto the launcher. Overcome obstacles by colliding with mechanisms and ultimately repair the target to complete the level.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794530/59b6287a20264af9db1b5330fc001a0d41ec2131/header.jpg?t=1781227633"
   },
   {
     "appId": 4801640,
@@ -97379,15 +97361,6 @@ export const verifiedGames: Game[] = [
     "description": "Swing into battle and smash swarms of enemies with an arsenal of web-shooting gadgets and timeline spanning item builds. Websy and the Time Rogues is an action roguelike with expressive movement and dynamic web abilities. Join the Time Rogues and save the world from being frozen in amber!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686920/05f8a629efe721733ec119ddacc2af240ab1f17b/header.jpg?t=1780936708"
-  },
-  {
-    "appId": 4794510,
-    "name": "私たちはどう死のうか Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A story-driven action game in which a hopeless high school girl confronts her life within her dreams as she turns 18, progressing through magnetic movement, exploration, dialogue, and combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794510/9edca6ae501f3c3c100b281b6a08444509be9e9e/header.jpg?t=1780935902"
   },
   {
     "appId": 4772420,
@@ -122100,7 +122073,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Run an airline in Tokyo, New York, or London from 1950 to 1960. Open routes, negotiate airport slots, buy aircraft, and set fares. Three campaigns let you grow your headquarters while keeping the airline solvent in this turn-based management demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1797320216",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1798025672",
     "coop": false
   },
   {
@@ -122262,7 +122235,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dark Spawn: Infestation is a horror adventure game set in a Victorian-era inspired research facility. The protagonist got abducted by evil scientists, and has to solve puzzles and avoid strange creatures to escape.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853830/62ee374ac3160a27e786b817bf140bba89c0afd7/header.jpg?t=1793376069",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853830/62ee374ac3160a27e786b817bf140bba89c0afd7/header.jpg?t=1797756924",
     "coop": false
   },
   {
@@ -127563,7 +127536,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is the free version of the game &quot;Ale &amp; Tale Tavern&quot;. Get ready for a thrilling mix of genres: a cooperative, first-person, open-world fantasy tavern simulator, action, fishing, hunting, exploration, and completing fun and diverse quests. And, of course, COOKING!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870840/header.jpg?t=1795369388",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870840/header.jpg?t=1798035570",
     "coop": true
   },
   {
@@ -134118,15 +134091,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4794800,
-    "name": "A Knight of Lothen Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Hack n Slash your way out of the first level of the game with some epic metal music.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794800/19898270cd3c9e04860775ddb0887b3105b3a63b/header.jpg?t=1780763081",
-    "coop": false
-  },
-  {
     "appId": 4774330,
     "name": "Do NOT Press Me Demo",
     "kind": "demo",
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free trial version available! Dive into this rhythm game with fully innovative free-input gameplay — relax, immerse yourself, and tune your unique movement in the ocean of the subconscious.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733210/982c31ebaa154e6e0cf84b342854b60312abe3d0/header.jpg?t=1780417553",
+    "coop": false
+  },
+  {
+    "appId": 1568500,
+    "name": "Traversing Traveler",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Play as an alchemist named Taylor using various potions find your way around and unlock new areas to talk to various townsfolk who wish to see the path between villages restored.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1568500/header.jpg?t=1621617119",
+    "coop": false
+  },
+  {
+    "appId": 1586830,
+    "name": "Toy Tinker Simulator: BETA",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Have you ever wanted to be a toy tinker? Here you can take the first step to become one! This is a tiny portion of Toy Tinker Simulator, which includes only ten toys.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586830/header.jpg?t=1798039874",
+    "coop": false
+  },
+  {
+    "appId": 1614740,
+    "name": "Ink Paper Minesweeper",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A remake of the classic 'minesweeper' game in paper graphics and ink mines. A casual, stress-free mine hunt.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614740/header.jpg?t=1621575892",
+    "coop": false
+  },
+  {
+    "appId": 1612360,
+    "name": "Pistol Master!",
+    "kind": "free",
+    "genre": "Action",
+    "description": "As a new Pvt on camp Greenwood you will be tested to sharpen your skills as you quickly try to finish each trial. Good luck Pvt as you try your best to work as quickly as possible.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612360/header.jpg?t=1643321084",
     "coop": false
   }
 ];
