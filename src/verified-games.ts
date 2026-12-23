@@ -54015,8 +54015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shelf Life is an action FPS set in a near future conglomerate, that will seem eerily familiar if you spend your time around online dumpster fires. Use your arsenal of weapons to shoot, burn and fungible-ize your way through the Edison facility fighting a lizardy hostile takeover.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814000/header.jpg?t=1777943423"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814000/header.jpg?t=1777943423",
+    "coop": false
   },
   {
     "appId": 3383130,
@@ -58047,8 +58047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Enthralled&quot; is a short game about a man possessed by a demon. It takes place in a desolate world where you balance between looking for a way out, stopping the demon from killing innocent people, and not being completely devoured yourself. Explore the world and find a way to deal with your curse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2812780/header.jpg?t=1730198156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2812780/header.jpg?t=1730198156",
+    "coop": false
   },
   {
     "appId": 3262260,
@@ -59901,8 +59901,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The cat kingdom is in danger. You can use golds that automatically gather to assemble your various 4 typed soldiers. Or use game-changing heroes' skills to win. Collecting equipments to assist in these battles, strengthen the heroes and ultimately reclaim the future of the cat kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813330/header.jpg?t=1727162676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813330/header.jpg?t=1727162676",
+    "coop": false
   },
   {
     "appId": 3111800,
@@ -64095,8 +64095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grow and lead a party of followers to support your quest for the throne. Explore this fantasy land with voiced dialogue and real time choices that can effect other players. This game takes heavy inspiration from Bee Swarm Simulator with an emphasis on combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811860/header.jpg?t=1722129930"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811860/header.jpg?t=1722129930",
+    "coop": false
   },
   {
     "appId": 2653720,
@@ -66876,8 +66876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Survive, craft, and automate in this free prologue set on one of the planets you can transform in Eden Crafters, an open-world game where you play solo or with friends to turn a hostile planet into a habitable haven for humanity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811830/header.jpg?t=1776120454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811830/header.jpg?t=1797878193",
+    "coop": true
   },
   {
     "appId": 2770280,
@@ -70080,8 +70080,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Description: Hunter Beat is an exhilarating virtual reality game designed specifically for people who want to escape from everyday worries, shift to positive emotions, and enhance their concentration.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2812490/header.jpg?t=1715602321"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2812490/header.jpg?t=1715602321",
+    "coop": false
   },
   {
     "appId": 2955410,
@@ -70818,8 +70818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Meow Playground is an online multiplayer game that lets you play as a cute animal character.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813720/header.jpg?t=1714474286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813720/header.jpg?t=1714474286",
+    "coop": true
   },
   {
     "appId": 2536070,
@@ -72258,8 +72258,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on an immersive VR FPS adventure! Customize your guns and outsmart AI foes in exhilarating PVE combat. Get ready for a unique strategic shooting experience, coming soon to Steam. Your ultimate VR battleground awaits – don't miss out!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811940/header.jpg?t=1711339238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2811940/header.jpg?t=1711339238",
+    "coop": true
   },
   {
     "appId": 2802660,
@@ -74391,8 +74391,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Shadowbro overcome a computer worm come to life and save the multiverse from colliding! Collect items, talk to employees, solve puzzles and explore the secrets of a company that caused everything to happen!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813290/d25d59bae135edc1bc00c5b5d47cb7aaf18d4453/header.jpg?t=1766152048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813290/d25d59bae135edc1bc00c5b5d47cb7aaf18d4453/header.jpg?t=1766152048",
+    "coop": false
   },
   {
     "appId": 2779900,
@@ -74706,8 +74706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The band is getting back together! Haven't you heard?! 'Summer Vacation' is reuniting for one last gig! Take part in this artistically diverse visual novel as you explore the new lives of each of the old band members, all whilst you convince each of them to return to the lime light!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813750/header.jpg?t=1773833832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2813750/header.jpg?t=1773833832",
+    "coop": false
   },
   {
     "appId": 2600140,
@@ -81325,15 +81325,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996670/8fa2cd5bb49a1874936f9a1411ad1d6018ef8827/header.jpg?t=1794238690"
   },
   {
-    "appId": 4741220,
-    "name": "Super SteamPuff: Double Reload Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try the Super SteamPuff: Double Reload demo and dive into frantic arcade action! Play as 8 quirky Puffs, battle bizarre bosses, survive Endless Mode, and challenge your friends in chaotic local multiplayer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741220/e7e1f18eb474116fc3453a8f605cc7ea7b9a1499/header.jpg?t=1792433691"
-  },
-  {
     "appId": 4797670,
     "name": "Tower of Gand Demo",
     "kind": "demo",
@@ -85879,15 +85870,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872070/799b50f7c947b5a78bf85bfb64184c74b712bb3c/header.jpg?t=1783703134"
   },
   {
-    "appId": 4739870,
-    "name": "Pistol Cat Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739870/bd0dfdfe7d7872ed2c8fb411ec9d4fa22aef8a1b/header.jpg?t=1795046872"
-  },
-  {
     "appId": 4908660,
     "name": "The Last Frame Demo",
     "kind": "demo",
@@ -85895,15 +85877,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience the opening chapter of The Last Frame. Explore your late father's abandoned workshop, restore your first painting, and enter the first surreal memory. Solve the introductory VR puzzles and discover the beginning of the story before continuing in the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908660/a63fe5a02931ba33f92a2395abd8036e580efa97/header.jpg?t=1783687621"
-  },
-  {
-    "appId": 4743410,
-    "name": "Lifeguard Simulator Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the first steps of a professional lifeguard's career in Lifeguard Simulator. Complete your lifeguard certification, master rescue equipment, patrol the beach, respond to emergencies, and keep visitors safe. The demo offers a glimpse into the daily responsibilities of a lifeguard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743410/110999cd961aad3b43cd318f2afc2b7057f2b0ee/header.jpg?t=1792405183"
   },
   {
     "appId": 4875470,
@@ -93419,15 +93392,6 @@ export const verifiedGames: Game[] = [
     "description": "Dungeon Inspection Guild is a top-down dungeon editor inspired by classic Action-Adventure games. Bring broken dungeons up to code while catering to the whims of the dungeon owners. Create and customize your own dungeons; share them with others; or explore other dungeons from the community!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3953360/86797228ed598ae3baf65bd78eac712f9cbf65b9/header.jpg?t=1781587991"
-  },
-  {
-    "appId": 4743990,
-    "name": "Gawr Gura: Quest for Bread Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Embark on a journey to reunite with your bread in this bite-sized 3D action-platformer featuring everyone's favorite shark! Jump through a lava fortress, fight a cool boss, and snag some hats along the way in this compact demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743990/87c9052c893366f6820522d6f9cdfd213bc631e8/header.jpg?t=1785016330"
   },
   {
     "appId": 4407760,
@@ -108988,7 +108952,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Draw your way through a physics puzzle platformer, even when your doodle is mistaken for something else. Try stages 1-1 to 1-5 with guided tutorials, solo or in two-player online co-op. Keyboard and mouse required.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336120/fec1135b1fa062de849409e40c43882587632524/header.jpg?t=1792588086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336120/fec1135b1fa062de849409e40c43882587632524/header.jpg?t=1797721876"
   },
   {
     "appId": 4859630,
@@ -123958,15 +123922,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4741090,
-    "name": "Hero's Guild Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741090/1f846d302fe25f2467e389393492227065d6908d/header.jpg?t=1796043825",
-    "coop": false
-  },
-  {
     "appId": 3778770,
     "name": "Ignis Dei",
     "kind": "free",
@@ -134889,6 +134844,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run your own simple and friendly Indian street food stall. Serve customers from your roadside stand, cook authentic dishes and absurd food combos, manage limited ingredients, and keep up with orders. A chaotic yet warm single-player experience focused on your stall.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779580/8a1748e7d4d80ef14b83aa62e75b4182412176b8/header.jpg?t=1781548516",
+    "coop": false
+  },
+  {
+    "appId": 1726280,
+    "name": "The Babysitter",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "The incredible story of Alice searching for a kid who got lost in a fantasy world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726280/header.jpg?t=1634458764",
+    "coop": false
+  },
+  {
+    "appId": 1505860,
+    "name": "The SOL Device 2",
+    "kind": "free",
+    "genre": "Action",
+    "description": "After escaping the research ship, Samuel finds himself crash landed on a foreign planet overrun by a hostile organization. Now it's up to Samuel and his trusty SOL equipment to rescue the scientists who also escaped the ship, and find a way off of the planet.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1505860/header.jpg?t=1630501940",
+    "coop": false
+  },
+  {
+    "appId": 1674030,
+    "name": "Custodian: Beginning of the End",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Custodian: Beginning of the End is a brutal and difficult platformer designed for caution and reaction. Explore, seek secrets and collect mechanisms to become even stronger and meet the impending End!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1674030/header.jpg?t=1693237766",
+    "coop": false
+  },
+  {
+    "appId": 1538680,
+    "name": "Blake: The Visual Novel",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Graphic Novel meets Visual Novel in this story-rich, choice-driven thriller. Experience Blake’s journey as he encounters a clandestine nemesis, sparking a series of events that force him to choose between losing his sanity or rising to the challenge. Make the right decisions and save New Stone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538680/header.jpg?t=1702056413",
+    "coop": false
+  },
+  {
+    "appId": 1585340,
+    "name": "Stellar Raid",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Stellar Raid is a side-scrolling run and gun game inspired by the greatest classic games of the genre! With a variety of weapon upgrades at your disposal (including a support drone) you’ll charge through hordes of enemy mercenaries to take down one of the Universe’s most notorious space terrorists!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585340/header.jpg?t=1630468782",
     "coop": false
   }
 ];
