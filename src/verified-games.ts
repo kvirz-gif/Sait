@@ -13632,8 +13632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Harness the Sixth Force: a bond that keeps you close and powers your energy whips. Levitate, swing, freeze obstacles, fight ridiculous enemies, and solve puzzles on the run through sweet chaos in a comedy co-op adventure for two where something stranger waits just beneath the sugar coating.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830090/5bf7181e4108876c5dc1fe2d89b19a91fdbfd5cc/header.jpg?t=1785783392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830090/5bf7181e4108876c5dc1fe2d89b19a91fdbfd5cc/header.jpg?t=1785783392",
+    "coop": true
   },
   {
     "appId": 4789900,
@@ -35902,15 +35902,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100790/a05ada0c02ac02ff666f88675c6eca28da1c5739/header.jpg?t=1791609485"
   },
   {
-    "appId": 4768120,
-    "name": "Skirmish Game Simulator Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768120/309e288cf11f5894f6f8159e317a0ad4fceb7bf4/header.jpg?t=1791608147"
-  },
-  {
     "appId": 5384750,
     "name": "Egg to Monster Demo",
     "kind": "demo",
@@ -41586,8 +41577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Flash may be dead but Millie's back in this action-packed revival! The Mole King is gearing up for war and made the mistake of annoying Millie. Go berserk and massacre your way through mountains of monsters to shut him up for good.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2831730/header.jpg?t=1780687726"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2831730/header.jpg?t=1780687726",
+    "coop": false
   },
   {
     "appId": 3747020,
@@ -62520,8 +62511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Feel the thrill of galactic racing! The most exhilarating grand prix of the spacefaring age is upon us, and the audience is waiting for you. Gear up and start your engines, for the Galaxy Rush is about to blast off!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830540/header.jpg?t=1725677728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830540/header.jpg?t=1725677728",
+    "coop": true
   },
   {
     "appId": 3001280,
@@ -67191,8 +67182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Race through an enchanting carnival and be on the lookout for wacky obstacles and cool shortcuts as you compete against up to three other friends in this cute and cartoony arcade racing game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830700/header.jpg?t=1718385041"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830700/header.jpg?t=1718385041",
+    "coop": true
   },
   {
     "appId": 2636030,
@@ -67578,8 +67569,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A unique musical hidden object game where you search the streets of Paris for singing kittens from a choir and money bags to hire and assemble a cat band. As orchestra conductor, you'll be able to configure the musicians as you wish, creating your own music and choir melodies. Find them all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834400/header.jpg?t=1717761977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834400/header.jpg?t=1717761977",
+    "coop": false
   },
   {
     "appId": 1875100,
@@ -68496,8 +68487,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a deceased man by the name of Peppy who has been recently reincarnated as a freshly baked Pizza mobster. Offered a deal by a &quot;Pizza God,&quot; Peppy must enter the crime den of the House of Unified Triple-Cheeses and engage in combat if he wants any chance of returning to his own world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834430/header.jpg?t=1717415836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2834430/header.jpg?t=1717415836",
+    "coop": false
   },
   {
     "appId": 2916270,
@@ -71295,8 +71286,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Isometric. Massively Multiplayer. Capture The Flag. Skirmish. Bug Hunt. And more. Welcome to FreeInfantry - the world's first massive multiplayer online isometric shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830720/header.jpg?t=1786135394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2830720/header.jpg?t=1786135394",
+    "coop": true
   },
   {
     "appId": 2900530,
@@ -71664,8 +71655,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defeat legions of pirates and marine beasts to emerge victorious! Ruiga Pirates: First Survivors is an adventure with survival elements. Customize your ship, brace yourself for a bullets from myriad foes! Navigate the perilous waters of a ghost-infested realm and Play for Free now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829910/header.jpg?t=1772525365"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829910/header.jpg?t=1772525365",
+    "coop": false
   },
   {
     "appId": 2678140,
@@ -71835,8 +71826,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Plunge into Wizard Combat: PvP battles, leveling, customizable wizards, challenging modes, powerful spells, valuable loot – become the ultimate sorcerer in this mystical world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2832490/header.jpg?t=1717417841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2832490/header.jpg?t=1717417841",
+    "coop": true
   },
   {
     "appId": 2877340,
@@ -74130,8 +74121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rabbit Hole is a fast paced, tough-as-nails 2D RogueLike-Shooter, made with love for the genre. You are Disc, someone who was suddenly brought to the Rabbit Hole. Collect guns, fight foes and meet strange new characters on your descent to the bottom, all in an attempt to find your heart again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2831340/header.jpg?t=1736286472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2831340/header.jpg?t=1736286472",
+    "coop": false
   },
   {
     "appId": 2779390,
@@ -113793,7 +113784,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Behind every great fortune, lies a great crime! Sell drugs, attack with your gang, gamble your CrimeCoins away and hope, that you get that rare item, finally. Free-to-play. Offline Progression. No Microtransactions except 2 optional DLCs.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/84ab94e51a9a64e9657f820483e7894fdabefe3e/header.jpg?t=1797559941",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1481970/84ab94e51a9a64e9657f820483e7894fdabefe3e/header.jpg?t=1797919700",
     "coop": false
   },
   {
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Turn your desktop into a slowly growing water oasis. Typing and everyday PC use generate Inspiration to unlock creatures, boats, decorations, and rare finds. Let it grow quietly while you work, then return to arrange the world and play with drifting objects through real-time water physics.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720580/d1bff781510ba98e38585bcd809c476d7c4bd6b2/header.jpg?t=1788739952",
+    "coop": false
+  },
+  {
+    "appId": 1646480,
+    "name": "Career of the President",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Economic simulator based on late 1980's game President",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1646480/header.jpg?t=1627413163",
     "coop": false
   }
 ];
