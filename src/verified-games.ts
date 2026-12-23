@@ -39165,8 +39165,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mobile and Shooting Players only need to move to play this game. Multiple ability choices Obtain different constructions through upgrades and item drops. Extra limited time capability By picking up limited time ability items, temporary ability bonuses can be obtained.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804440/6b08ad59b3354785f59f706155db69560801849a/header.jpg?t=1784543897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804440/6b08ad59b3354785f59f706155db69560801849a/header.jpg?t=1784543897",
+    "coop": false
   },
   {
     "appId": 3350870,
@@ -63987,8 +63987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the chaotic world of MagFighter! A top-down multiplayer brawler featuring 60+ spells for epic magical battles. Witness dynamic spell collisions, strategically customize your loadout, GBA-era pixel art visuals. Unleash the magic and become the ultimate MagFighter! Join our discord!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805920/364b184c2e80bc370a6173439d28140b0bd571c3/header.jpg?t=1777553931"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805920/364b184c2e80bc370a6173439d28140b0bd571c3/header.jpg?t=1777553931",
+    "coop": true
   },
   {
     "appId": 3067960,
@@ -67371,8 +67371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore a fantastical island where fantastical new creatures await! Run, jump, and glide your way to discover new animals to photograph and become the next great Emergent Organism Researcher in this single-player island exploration game! What surprises await you on the island?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805390/header.jpg?t=1718123175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805390/header.jpg?t=1718123175",
+    "coop": false
   },
   {
     "appId": 2988130,
@@ -72249,8 +72249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Space Hat is an adrenaline-fueled, fast-paced FPS game that combines intense combat with well thought out platforming sequences. In this futuristic sci-fi world, the player assumes the role of a cyber bounty hunter equipped with a special hat that grants the power of teleportation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805210/header.jpg?t=1711350179"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805210/header.jpg?t=1711350179",
+    "coop": false
   },
   {
     "appId": 2811940,
@@ -72366,8 +72366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Circle Tales: Elvenwoods is a free-to-play action-adventure game where you embark on a journey to slay a god. The very first game by Studio Castor, set in a medieval high fantasy open world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805910/header.jpg?t=1710522667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2805910/header.jpg?t=1710522667",
+    "coop": false
   },
   {
     "appId": 2511180,
@@ -74166,8 +74166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Demolish &amp; Build 3 Prologue is a sneak peek at the driving, demolition, building mechanics and physics from the upcoming Demolition &amp; Build 3. In the game, you demolish old structures and build new, both with hand tools and heavy duty machines.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803230/header.jpg?t=1726209983"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803230/header.jpg?t=1726209983",
+    "coop": false
   },
   {
     "appId": 2764680,
@@ -74427,8 +74427,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🦖🐾100 Dino Cats - Join the cutest adventure in the Dino themed 🦕🐈 locations full of cats! Explore the charming hand-drawn artwork of the Dino places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803000/header.jpg?t=1744907999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803000/header.jpg?t=1744907999",
+    "coop": false
   },
   {
     "appId": 2803010,
@@ -74436,8 +74436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🤖🦾🐾100 Robo Cats - Join the cutest adventure in the Robot-themed 🔩🦿 locations full of cats! Explore the charming hand-drawn artwork of the Robo places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803010/header.jpg?t=1744908011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803010/header.jpg?t=1744908011",
+    "coop": false
   },
   {
     "appId": 2537510,
@@ -74823,8 +74823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Recipient of the RPG Maker FES Official Event Grand Prize. This RPG involves character growth and quest progression as you seek treasures hidden in the 'Grand Labyrinth,' aiming to reach the deepest part of the dungeon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804390/header.jpg?t=1724914578"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804390/header.jpg?t=1724914578",
+    "coop": false
   },
   {
     "appId": 2787350,
