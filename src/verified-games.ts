@@ -51693,8 +51693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "撮合金幣對戰、免費好友開房、外部貨幣與帳本記錄功能、昇段檢定賽，還可蒐集「一色卡」、「四喜卡」、「三刻卡」等十餘種大牌卡，在大牌房中感受做大牌的極限挑戰與緊張氛圍。完整國標麻將規則。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886860/header.jpg?t=1741687044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886860/header.jpg?t=1741687044",
+    "coop": true
   },
   {
     "appId": 3114610,
@@ -60189,8 +60189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome back to the heartwarming world of Animal Shelter 2: Prologue! Provide a loving home for every four-legged friend in need – play with them, pet them, even dress them up! Get to know them and find them a loving family. Play with your friends and manage your shelter together in co-op!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887780/header.jpg?t=1753004959"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887780/header.jpg?t=1753004959",
+    "coop": true
   },
   {
     "appId": 3134560,
@@ -70908,8 +70908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bud Masters - 'Peace Edition' is a fun, easy to pick up nostalgic weed lifestyle card game. Free from deck building or any additional complexities, 'Peace Edition' is a casual, chill, yet challenging card game with no additional accounts, no micro-transactions or in game purchases required.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886920/header.jpg?t=1723264570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886920/header.jpg?t=1723264570",
+    "coop": true
   },
   {
     "appId": 2920490,
@@ -126987,7 +126987,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Work your first ten-minute shift in the Korrath Belt. Blast asteroids, haul in ore with your tractor and dodge pirates on the way back to sell it. Beat quota to unlock a 15-minute shift, then earn the Wraith in this top-down mining survival demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120580/5331bcef87eb429a168948b5c15b1fa891d22266/header.jpg?t=1797107169",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120580/5331bcef87eb429a168948b5c15b1fa891d22266/header.jpg?t=1798028071",
     "coop": false
   },
   {
