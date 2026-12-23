@@ -67632,8 +67632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Create four letter words with falling tiles before the screen fills. Utilize powerups and careful preparation to create multiple words at once to achieve multiplier bonuses!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880780/header.jpg?t=1717702835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880780/header.jpg?t=1717702835",
+    "coop": true
   },
   {
     "appId": 2512620,
@@ -71502,8 +71502,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Inspired By the well-known rogue-like game Hades, slash out of the God Field all the way down to the Demon Domain and defy The Overlord Thanatos in the Deep Frost Hell in this rogue-like dungeon crawler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881360/header.jpg?t=1712743343"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881360/header.jpg?t=1712743343",
+    "coop": false
   },
   {
     "appId": 2540490,
@@ -71870,9 +71870,9 @@ export const verifiedGames: Game[] = [
     "name": "100 Funny Cats",
     "kind": "free",
     "genre": "Adventure",
-    "description": "🤡🎪🐾100 Funny Cats - Join the cutest adventure in the funny themed locations full of cats! 🤣🎈🐈 Explore the charming hand-drawn artwork of the Circus and Cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881230/header.jpg?t=1744908096"
+    "description": "🐱 Find 100 cats hidden in one big black and white picture. Look around, zoom in and click on every cat you see. ☕ There is no time limit. 🕵️‍♂️ Can you find them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881230/header.jpg?t=1798056293",
+    "coop": false
   },
   {
     "appId": 2819070,
@@ -71889,8 +71889,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A game about a Knight, a Dog, Climbing and Rage Quitting.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880990/dd45b60290a06654724adc60daa3140c19ced5cc/header.jpg?t=1786093658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880990/dd45b60290a06654724adc60daa3140c19ced5cc/header.jpg?t=1786093658",
+    "coop": true
   },
   {
     "appId": 2879000,
@@ -96832,15 +96832,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754190/eb1015b267e2b4bd1c26edb95d57f36efd23412f/header.jpg?t=1781128695"
   },
   {
-    "appId": 4803240,
-    "name": "十个好人Ten Innocent People Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The Righteous Army has nevertheless issued the &quot;Order of Ten,&quot; granting this fallen nation one final chance. In this portion, the Emissary will establish his base and intelligence network.The demo includes one important hidden side quest,Can you find that young man with the blue eyes?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803240/23b90b42482413711e031a02f23021f1a56e7cee/header.jpg?t=1783569330"
-  },
-  {
     "appId": 4717750,
     "name": "Mushrooms vs Engineers Demo",
     "kind": "demo",
@@ -97532,15 +97523,6 @@ export const verifiedGames: Game[] = [
     "description": "Transcendence in the Poolrooms is an adventure game where you will experience infinite relaxation. Fall into another world where you will explore haunting places beyond reality, a liminal space unlike any you have ever been to and may never escape.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621110/0e77d9abbc3ec14705d90cac2d9944c21c763882/header.jpg?t=1782185676"
-  },
-  {
-    "appId": 4803930,
-    "name": "KILL HIM Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In slaughter and exploration, seek the truth. KILL HIM is a black-and-white Metroidvania game where you will traverse a hostile world, challenge powerful enemies, and uncover the secrets hidden behind everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803930/1e8ca79d281e1ebbeef8bdadf9cdb49739bc3a0f/header.jpg?t=1785136362"
   },
   {
     "appId": 4785680,
@@ -100475,15 +100457,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807340/0505c1336f4ded7a8925608955aeeb0cdbb7e11f/header.jpg?t=1780595673"
-  },
-  {
-    "appId": 4803910,
-    "name": "Horde Reapers Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803910/47e1dd5d87551c1c59fb4a681afe6092a45f1749/header.jpg?t=1787934759"
   },
   {
     "appId": 4791420,
@@ -125691,7 +125664,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Scrub dishes, upgrade your tools, and share your overseas “good life” on an in-game social feed. Try the pixel-art demo of Run Man: Wash the Dish: unlock ten dish types, tackle ten bills, then keep washing in endless mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262830/24f7169d7f92329905c79ab7ea145fa1a687b33b/header.jpg?t=1792428978",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262830/24f7169d7f92329905c79ab7ea145fa1a687b33b/header.jpg?t=1797724478",
     "coop": false
   },
   {
@@ -133956,15 +133929,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4803170,
-    "name": "Substrate: Emergence Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803170/569d8a23f5c62a42457798ef1e32b89217a77d6d/header.jpg?t=1786481184",
-    "coop": false
-  },
-  {
     "appId": 1617390,
     "name": "FLOW",
     "kind": "free",
@@ -134889,6 +134853,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Praesidium is a fast-paced, speedrunner, single player experience in a futuristic setting. Run and jump across city rooftops, while dodging incoming turret fire and launching yourself into the air with your high-tech shield.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1570720/header.jpg?t=1620040400",
+    "coop": false
+  },
+  {
+    "appId": 4609860,
+    "name": "Revertices Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609860/b961d58834102dc606209c7b1a19f5a603227f28/header.jpg?t=1796052755",
+    "coop": false
+  },
+  {
+    "appId": 4770110,
+    "name": "Skills & Raids Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Party-based Extraction RPG with real-time, ability driven combat. Manage cooldowns and react to enemy mechanics. Loot resources to complete quests and craft powerful gear. Combine skills &amp; create unique builds. The world has fallen into the grasp of a creature that erases everything, even thoughts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770110/878e8092aba814afa1604e773700ff35a33dcc55/header.jpg?t=1793750057",
+    "coop": false
+  },
+  {
+    "appId": 4754350,
+    "name": "Rush Hour Relay Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Run your grandfather’s delivery company. His old partner, Sterling, wants it back. Build routes, manage drivers and fuel, keep stock fresh, and climb from Rank 50 to Rank 1 in a city dominated by corporate chains.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754350/b4e7469e37623aa86944da7bc52fb9e682f1795a/header.jpg?t=1784228265",
+    "coop": false
+  },
+  {
+    "appId": 4738250,
+    "name": "Hell's Beasts: Yama Wanted Me Dead, I Left Him Half-Dead Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "In this live-action FMV Hell-office game, become an Underworld Judge deciding fates—watch quirky ghosts pull stunts and talent shows, sling sharp words and cards to shake up the workplace, and unlock your past life to rewrite your present!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738250/e1c2f7876a12d7bb540cfc5d52a0742e0a681227/header.jpg?t=1795085056",
     "coop": false
   }
 ];
