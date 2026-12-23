@@ -29841,8 +29841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Foobar Zero is a fast-paced multiplayer shooter game, with anime characters. Customize your characters with various outfits, create your own loadout with futuristic guns and swords, and dominate your enemies with superior movement!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841320/e51383352aa4543160f54722176aa925eabae5aa/header.jpg?t=1773259238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841320/e51383352aa4543160f54722176aa925eabae5aa/header.jpg?t=1773259238",
+    "coop": true
   },
   {
     "appId": 3644250,
@@ -38418,8 +38418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pair A Dice is a Co-Op Dice Roller where you harness the power of magic dice to create enemies, craft items, and defeat bosses!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842150/header.jpg?t=1753982312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842150/header.jpg?t=1753982312",
+    "coop": true
   },
   {
     "appId": 3769940,
@@ -58551,8 +58551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your wits and iconic ghost hunting equipment to uncover the mystery of what happened to the residents of an abandoned apartment complex in this narrative-driven horror experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840800/header.jpg?t=1762801550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840800/header.jpg?t=1762801550",
+    "coop": false
   },
   {
     "appId": 3197400,
@@ -68568,8 +68568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "[Test Subject Name] is an FPS Platformer that sees you descend through layers of test chambers, fighting multitudes of robots along the way, using weapons taken from enemies, and coming in contact with intelligent machines that want you dead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842570/header.jpg?t=1751728751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842570/header.jpg?t=1751728751",
+    "coop": false
   },
   {
     "appId": 5473870,
@@ -70512,8 +70512,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Molementum is a 3D party action game where you assume the role of a mole criminal to rob mines of their precious gems. Grab up to 3 friends and scramble your way through mines while engaging in various acts of competitive mischief as you try to become the most notorious mole criminal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841830/header.jpg?t=1714754669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841830/header.jpg?t=1714754669",
+    "coop": true
   },
   {
     "appId": 2844620,
@@ -71628,8 +71628,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《勇者斗斗龙Online》是一款Q版仿3D回合战斗类MMORPG，游戏以3D引擎制作2D画面，画面表现更为细腻，战斗感更为逼真，爽快。游戏中的众多特色新颖有趣，如宠物孵化养成、魔法炼金术、召唤兽特技、幻宠军团、强力套装、屠龙之战等等，呈现一个宏伟、庞大、剑与魔法的西方魔幻世界。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842210/45bee7d0d339c8b184c1852e1eb7ebba72094273/header.jpg?t=1785534611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842210/45bee7d0d339c8b184c1852e1eb7ebba72094273/header.jpg?t=1785534611",
+    "coop": true
   },
   {
     "appId": 2430860,
@@ -71943,8 +71943,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Destiny Online is a 2D Fantasy MMORPG and offers free-to-play access. Pet System: Capture monsters, make them pets, and have them aid you in combat. Character Dressing up System: Freely DIY your favorite style with hairstyles, headwear, clothes, back accessories, and tails.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841010/3b795d5571771a11a3db431b339520c98e1f3343/header.jpg?t=1777657338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2841010/3b795d5571771a11a3db431b339520c98e1f3343/header.jpg?t=1777657338",
+    "coop": true
   },
   {
     "appId": 2350700,
@@ -89713,15 +89713,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781830/fdb303272585f5b8e6444eff273e6190e7e26256/header.jpg?t=1793840194"
   },
   {
-    "appId": 4774550,
-    "name": "Destined Notes : The Written Fate Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A massacre. A past that won’t stay buried. As Daniel, dive into a chilling investigation that spirals into pure horror. Explore, solve, survive—but something is watching. The deeper you go, the lesser you escape.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774550/9185ec75379cfb869d119cb702c38ca235d78678/header.jpg?t=1782219889"
-  },
-  {
     "appId": 4862640,
     "name": "Big Breakfast 2 Demo",
     "kind": "demo",
@@ -93185,15 +93176,6 @@ export const verifiedGames: Game[] = [
     "description": "You awaken alone on a deep-sea rig. Your only companion is a decaying AI: LUMEN. In 20 minutes, everything explodes. Die. Wake. Remember. Escape this psychological horror loop—but do you really want to know the truth?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810220/d9ffe8d57ff855b9e463f762df38fd372297948f/header.jpg?t=1781594655"
-  },
-  {
-    "appId": 4774900,
-    "name": "Nanjing Massacre: John Rabe's Diary Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the first 14 in-game days of this interactive historical narrative. Follow John Rabe in the Nanjing Safety Zone, respond to requests for help, and see the consequences of your choices in the diary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774900/f247bf2d13337c121cb4892ca7283b290788afa5/header.jpg?t=1796927166"
   },
   {
     "appId": 4822620,
@@ -97507,15 +97489,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676510/1a9117c27ffffcdca3aa79b5c0ab6228aa7531e7/header.jpg?t=1780971977"
   },
   {
-    "appId": 4776280,
-    "name": "Apocalypse: The Last RV Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Reborn 7 days before the apocalypse, empty the supermarket and modify your RV! Experience the last frenzy before doomsday + 15 days of wasteland survival. Full version is buy-to-play with no ads. Save data can be carried over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776280/b1bfff43d9a6d5525d435bdbaa72e658061402a7/header.jpg?t=1783261520"
-  },
-  {
     "appId": 4808630,
     "name": "Rune Craft Demo",
     "kind": "demo",
@@ -97768,15 +97741,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792000/6697df42518e010bd7f79a958dd40227d8de0b85/header.jpg?t=1781126033"
   },
   {
-    "appId": 4775960,
-    "name": "Runic Curse Remastered Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Runic Curse Remastered is a thrilling action RPG Metroidvania that transports you to a cursed island. Explore dark and diverse locations, battle hordes of enemies and mighty bosses. Forge your own playstyle by combining various weapons with magical runes to overcome all challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775960/1da32e55e416cf94d3dbf90495023eafa350db8e/header.jpg?t=1780835226"
-  },
-  {
     "appId": 4791850,
     "name": "PhotoGuessr Demo",
     "kind": "demo",
@@ -97964,15 +97928,6 @@ export const verifiedGames: Game[] = [
     "description": "A relaxing slice of life adventure game where Tsuki travels between beautiful cities, meets new friends, uncovers stories, and fills out collection logs at his own pace, combining cozy idle activities with short, meaningful bursts of progression.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592230/c8c4bd18d6c0f8eda2c3bb62248073808ce2f199/header.jpg?t=1792340007"
-  },
-  {
-    "appId": 4774710,
-    "name": "The Time‑Stealing Cat Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Side with the Demon Lord and sabotage the hero’s adventure. In The Time-Stealing Cat, you play as the Demon Lord’s pet cat and secretly interfere with the hero’s journey. Block paths, set traps, and create obstacles to slow the hero down and steal time before the final battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774710/209e7e5e98ec202f15bd0df4cfc708e138054ba9/header.jpg?t=1780724476"
   },
   {
     "appId": 1775990,
@@ -130060,15 +130015,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4776260,
-    "name": "HEXHOLD: SIX FORMATIONS Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Hex-grid tower defense set in the Three Kingdoms. Build your deck, summon legendary heroes, and hold the last stronghold through 20 waves of endless night.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776260/b2dbcaa2612a5d675c2f17f2c631e584e1e05af5/header.jpg?t=1787840482",
-    "coop": false
-  },
-  {
     "appId": 5114630,
     "name": "Ghostlock Demo",
     "kind": "demo",
@@ -132397,15 +132343,6 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639500/ff0386de136ebef43b106496a241a749438e47d2/header.jpg?t=1784197214",
-    "coop": false
-  },
-  {
-    "appId": 4774450,
-    "name": "One More Spin Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774450/1455ad3f38bf0a1f4473d931fc51536ae4c633f6/header.jpg?t=1784187399",
     "coop": false
   },
   {
@@ -134889,6 +134826,69 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Idle Atomic is an Incremental Idle RPG in a post-apocalyptic world. Level up skills, refine your salvaged materials and hunt mutant creatures to survive!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658620/header.jpg?t=1709315211",
+    "coop": false
+  },
+  {
+    "appId": 4585480,
+    "name": "Entropy Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Entropy is a tactical turn-based RPG inspired by classic JRPGs. Assemble your party of mercenaries and forge your own path towards an expedition into hell to stop the demonic incursion. Choices you make along the way will determine the fate of your world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585480/774c651c3be6a5c0a44d85a43b0d269b0c620415/header.jpg?t=1780334553",
+    "coop": false
+  },
+  {
+    "appId": 4618000,
+    "name": "Inseco Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618000/569d186f83443b4837aa754bdfef6389ffe17d61/header.jpg?t=1781926568",
+    "coop": false
+  },
+  {
+    "appId": 4686510,
+    "name": "Ctrl+Alt+Defeat Zero Humanity Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A 2D roguelike survivor where robots face absurd human leaders at the end of the world. Waves, builds, epic bosses, and an infinite mode for those who conquer Antarctica. Chaos never felt this good.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686510/9180542ec08066ac0805b2b9d4c033c8539543e1/header.jpg?t=1787753174",
+    "coop": false
+  },
+  {
+    "appId": 4589280,
+    "name": "BRUMLEY Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4589280/89722539d6e32fa7847d0f74a9360c4a65cc6e51/header.jpg?t=1781738040",
+    "coop": true
+  },
+  {
+    "appId": 4752180,
+    "name": "Mym's Sword Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752180/6261a046902fb2278c8961d6af6dde704163e499/header.jpg?t=1780334791",
+    "coop": false
+  },
+  {
+    "appId": 4776750,
+    "name": "Funny Rummy Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776750/22673419fab8213d2929b4e1eb3fd325b44421ef/header.jpg?t=1780332972",
+    "coop": false
+  },
+  {
+    "appId": 4779130,
+    "name": "Seal The Breach Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The Demo for Seal The Breach. A 3D survival experience set within a cramped one-man submarine exploring a hostile ocean trench.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779130/e2d534f513f8517018d48ae78c7ff0736130f4ab/header.jpg?t=1792365210",
     "coop": false
   }
 ];
