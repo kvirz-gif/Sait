@@ -13470,8 +13470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Transform into the ultimate pop bottle hero, obliterating an alien army with your sparkling soda guns! Captain Soda is a fizzy arcade platform shooter boasting soda flavors with unique abilities, powerful upgrades, and pulse-pounding challenges. Chemical warfare just got refreshing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845990/988ed44723ff6cbdc5a1b48e46f4230ae1e31477/header.jpg?t=1785639627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845990/988ed44723ff6cbdc5a1b48e46f4230ae1e31477/header.jpg?t=1785639627",
+    "coop": false
   },
   {
     "appId": 3562500,
@@ -42810,8 +42810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arcane Archer is a 3D platforming FPS speedrun game where you must use explosive arrows to blast yourself across gaps and up walls to reach the goal! Use the power of your explosive arrows to parkour your way through an assortment of stages, and shoot for the top of the leaderboard!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2843080/header.jpg?t=1749147591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2843080/header.jpg?t=1749147591",
+    "coop": false
   },
   {
     "appId": 3411830,
@@ -56022,8 +56022,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mmm... It's Marakudjaaaa! Operation Marakudja is a dynamic multiplayer first-person shooter. What can you do for the divine fruits of Marakudja? Choose your hero and fight against many players around the world to collect the precious fruits and win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844450/header.jpg?t=1767788743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844450/header.jpg?t=1767788743",
+    "coop": true
   },
   {
     "appId": 3292480,
@@ -67470,8 +67470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "👽🛸 100 Aliens Cats - 🐾 Join the cutest adventure in the Aliens themed locations full of cats! Explore the charming hand-drawn artwork of aliens places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845270/header.jpg?t=1744908091"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845270/header.jpg?t=1744908091",
+    "coop": false
   },
   {
     "appId": 2935560,
@@ -68460,8 +68460,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Become the groundskeeper of a neglected graveyard. Find friends amongst the deceased, learn their stories, and give them a peaceful afterlife. Experience the juxtaposition of death in a cute and cozy atmosphere.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845370/header.jpg?t=1716331381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845370/header.jpg?t=1716331381",
+    "coop": false
   },
   {
     "appId": 1836550,
@@ -69272,15 +69272,6 @@ export const verifiedGames: Game[] = [
     "description": "Build stellar rollercoasters across alien worlds, carve tunnels through planets, and launch trains into orbit. Customize every track element, scenery decoration, and environment before subjecting riders to the forces of the universe! The galaxy is your theme park!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007340/482c106250d8ce5b85ccd723b973a801b3d7d375/header.jpg?t=1788113450"
-  },
-  {
-    "appId": 4777710,
-    "name": "口袋修仙 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Pocket Cultivation is a strategy cultivation game centered around “Storage Bag Building.” Journey through a vast world of cultivation, collect items that suit your path, and carefully arrange them within the limited slots of your storage bag.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777710/4492c0387363c08ecd7ffc87c7299851d89a4952/header.jpg?t=1797556141"
   },
   {
     "appId": 5128230,
@@ -70107,8 +70098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mausoleum of Memories is a first-person 3D puzzle adventure game based on Egyptian Mythology. You play as the ghost of a man named Aaru who has been denied entrance to the afterlife and now must reflect on his human existence and any lessons he may have learned so he can finally rest in peace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844250/header.jpg?t=1716169886"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844250/header.jpg?t=1716169886",
+    "coop": false
   },
   {
     "appId": 2689630,
@@ -70359,8 +70350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jumping Steve is a 2d arcade style indy casual roguelike game. Stay on the crows. Collect the thingys to increase your score so you can unlock stuff. MOD machine randomness. With over 2 Achievements. Power ups. 2 player. Lots of items. Visit Camp Aign. Not compatible with the gameboy camera.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844950/header.jpg?t=1764036559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844950/header.jpg?t=1764036559",
+    "coop": false
   },
   {
     "appId": 2571880,
@@ -70521,8 +70512,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A DEMO of &quot;Sincerely, Robin&quot; -- our upcoming management, cooking, and narrative game currently in development! Play as Robin and return to your hometown to regrow your late grandfather's bed and breakfast. Cook meals, connect with the community, and forge lasting relationships!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844620/header.jpg?t=1739325607"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844620/header.jpg?t=1739325607",
+    "coop": false
   },
   {
     "appId": 2946720,
@@ -74094,8 +74085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;ChronoRecorder&quot; is a 3D puzzle game. Players can manipulate time and gravity. And you have to use that ability to solve problems. You might think this game is difficult if you don't use your brain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2843090/header.jpg?t=1709351866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2843090/header.jpg?t=1709351866",
+    "coop": false
   },
   {
     "appId": 2709800,
@@ -84916,15 +84907,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4897590/9ae1ebebcb3a49c7424cd7ce71d416d1b6475e08/header.jpg?t=1784506232"
   },
   {
-    "appId": 4777160,
-    "name": "Shift Chess Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is a chess variant in which players can “control the board” as a move action. The game supports online play, matches against AI, and local analysis.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777160/a9fd4958c70e116d2d551dfd1bc8881bc1f02fc6/header.jpg?t=1784480343"
-  },
-  {
     "appId": 4712010,
     "name": "FLATLINE Demo",
     "kind": "demo",
@@ -93628,15 +93610,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4750640/ac2912b884b1734a86eef720d5c8198c37cb452a/header.jpg?t=1782711061"
   },
   {
-    "appId": 4776950,
-    "name": "Pizza House Simulator🍕 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Cook authentic pizzas, manage your kitchen, serve impatient customers, and experience the first taste of Pizza House Simulator. The full game will expand into automation, customization, disasters, economy systems, and restaurant empire building.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776950/049f4a1e6b311463ccf934f945d68b3f2ec2e26e/header.jpg?t=1787270481"
-  },
-  {
     "appId": 4802590,
     "name": "Symbols Demo",
     "kind": "demo",
@@ -97019,15 +96992,6 @@ export const verifiedGames: Game[] = [
     "description": "Start with a Viking harbor at your command—buy low, sell high, and turn a tidy profit! Identify unknown treasures and strike it rich overnight! Rebuild the blacksmith's forge, enchant mighty artifacts, hire fierce raiders, and make every Viking your loyal customer!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804400/bcc1a08c06527a9794f90878d73f78abc7c8c7fc/header.jpg?t=1782128740"
-  },
-  {
-    "appId": 4776910,
-    "name": "Gnome Glade Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Gnome Glade - a cozy city builder puzzle with deckbuilding. Help gnomes build a village in a magic forest! Grow and merge mushrooms, build your deck of cards, and raise a golden statue. Create a gnome paradise!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776910/7df323d8f4db54b63dabaaa594f978d4dd8fc7d2/header.jpg?t=1781552417"
   },
   {
     "appId": 4806740,
@@ -100970,15 +100934,6 @@ export const verifiedGames: Game[] = [
     "description": "Marbs: Deluxe is a casual puzzle game where you link colourful Marbs to rack up huge combos, equip game-changing modifiers and score big! Give the demo a go with &quot;Classic&quot; mode and a limited &quot;Deluxe&quot; mode with 22 Marbifiers to play around with!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591950/dc6f677ca16565117de9f62ea2efcd461c407ecb/header.jpg?t=1780586878"
-  },
-  {
-    "appId": 4776780,
-    "name": "What The Dog Remembers Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "What The Dog Remembers is a retro style psychological horror roguelike. In this demo, survive a week of curated nights in a claustrophobic trailer. Spot reality breaking anomalies and report your findings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776780/c61cb0e2cf5bfa48a37a325904952b827a736e82/header.jpg?t=1794340238"
   },
   {
     "appId": 4799640,
@@ -116179,7 +116134,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Music plays, chairs appear. Lie, cooperate, deceive. In a closed cylinder, up to 12 players face unpredictable survival rounds. Find a chair or be eliminated. It's more than a chair—it involves rules, order, perception, and lies. Who will you trust, and who is deceiving you?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840330/989bcb0d6bbdcbc617b34a5a2732f4f2faa25eff/header.jpg?t=1793419700"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840330/df0c71b2fe35a61f0b436a62b68aba91a721447c/header.jpg?t=1797928422"
   },
   {
     "appId": 4025050,
@@ -132904,15 +132859,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4776850,
-    "name": "Cover The Background Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776850/98be19aca167fdeb77fd8c2cbae57fc02e871c09/header.jpg?t=1782922383",
-    "coop": false
-  },
-  {
     "appId": 2085970,
     "name": "Cracking the Cryptic",
     "kind": "free",
@@ -134889,6 +134835,60 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "The Demo for Seal The Breach. A 3D survival experience set within a cramped one-man submarine exploring a hostile ocean trench.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779130/e2d534f513f8517018d48ae78c7ff0736130f4ab/header.jpg?t=1792365210",
+    "coop": false
+  },
+  {
+    "appId": 1673540,
+    "name": "Jaunt",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Minimalist Rhythm Clicker. Click the shapes within quick succession to regain health and increase score until you reach the end of the song.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673540/header.jpg?t=1625618330",
+    "coop": false
+  },
+  {
+    "appId": 1406720,
+    "name": "Dire Wolf Game Room",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Collect your favorite tabletop and digital Dire Wolf board games in one convenient virtual place!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1406720/header.jpg?t=1767902274",
+    "coop": false
+  },
+  {
+    "appId": 1667920,
+    "name": "SUPERゆきおんなちゃん",
+    "kind": "free",
+    "genre": "Action",
+    "description": "おばけ山のかわいいおばけたちとたわむれる。横スクロールの2Dアクションゲーム",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1667920/header.jpg?t=1745740252",
+    "coop": false
+  },
+  {
+    "appId": 1649540,
+    "name": "Dash Lamb",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Dash lamb is a single-screen platformer. Dash to avoid the darkness below, your fire is our ruin...our salvation.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649540/header.jpg?t=1625595471",
+    "coop": false
+  },
+  {
+    "appId": 1673600,
+    "name": "Game For Anna",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Hello Anna. I made a game for you. We can play together as we used to.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673600/header.jpg?t=1784815584",
+    "coop": false
+  },
+  {
+    "appId": 1676620,
+    "name": "Kellogg's Gut Bacteria Reef",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore the human gut like never before!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676620/header.jpg?t=1625524958",
     "coop": false
   }
 ];
