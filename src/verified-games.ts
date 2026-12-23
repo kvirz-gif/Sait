@@ -6567,8 +6567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Drag film cards on a 14×6 grid—facing and dyeing shape every hit. Face-up draws; chain Start, Instant, and End timings each turn. A 54-floor roguelike with four camera travelers, ~100 cards, and 119 relics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776360/f7d90d3e9a448c30726c6b4001ba8c717aac17f9/header.jpg?t=1794591258"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776360/f7d90d3e9a448c30726c6b4001ba8c717aac17f9/header.jpg?t=1797669337",
+    "coop": false
   },
   {
     "appId": 5391790,
@@ -19365,8 +19365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blindfire delivers unique FPS action in pitch-black arenas. Rely on sound and high-tech gadgets to develop your skills in new ways. Ideal for quick, high-tension matches with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854480/5de38309f1681e371d93ee853b17ac591c440b85/header.jpg?t=1778252611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854480/5de38309f1681e371d93ee853b17ac591c440b85/header.jpg?t=1778252611",
+    "coop": true
   },
   {
     "appId": 4587790,
@@ -47040,8 +47040,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scrambler is a fast-paced rogue-like wave survival game where you control adorable cartoon characters fighting off endless waves of quirky enemies. Level up, collect power-ups, and survive as the challenge intensifies in procedurally generated levels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2855710/adfc28a4176139bbc882864c47bae79bae686c78/header.jpg?t=1744408015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2855710/adfc28a4176139bbc882864c47bae79bae686c78/header.jpg?t=1744408015",
+    "coop": true
   },
   {
     "appId": 3547830,
@@ -55869,8 +55869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Fatal Falls you explore the dark secrets of &quot;The Grand Elysium&quot;, a posh luxury hotel in the middle of nowhere. Interact with its guests, drink a cocktail at the bar, peruse the noble premises – the choice is yours! Just make sure you don't get entangled in the hotel's dark deeds...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852590/header.jpg?t=1777460637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852590/header.jpg?t=1777460637",
+    "coop": false
   },
   {
     "appId": 2301580,
@@ -62493,8 +62493,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Herta's simulated universe network is interconnected throughout the universe. Pack your luggage and enter Herta's world with your friends. In this fan game, you will use the simulation data of each original character to have a strategic showdown with Herta.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854140/header.jpg?t=1739438024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854140/header.jpg?t=1739438024",
+    "coop": false
   },
   {
     "appId": 3133590,
@@ -66921,8 +66921,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "New Warfare is a modern/sci-fi competitive stylised multiplayer first person shooter with multiple game modes. Use extremely fast arcade movements to annihilate your enemies !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852620/header.jpg?t=1789382038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852620/header.jpg?t=1789382038",
+    "coop": true
   },
   {
     "appId": 2850650,
@@ -67101,8 +67101,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "👨‍🚀🌌Join the cutest space adventure with Cats in Space! 🪐🚀 Explore charming hand-drawn space locations and adorable cosmo-cats on a quest to find 100 hidden kitties. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854290/header.jpg?t=1744908093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854290/header.jpg?t=1744908093",
+    "coop": false
   },
   {
     "appId": 3016640,
@@ -67425,8 +67425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "在毁灭级世界末日来临前夕，扮演人类延续保障组织“全球超自然理事会”的机动特遣队成员，前往异界锚点，浴血奋战杀出异常个体的重围，武力收容强大的异常怪物首领。您可以选择做一位孤胆英雄，也可以与好友并肩作战。通过各种手段搜罗异常道具和异星科技装置，并依靠它们的力量，直到您对决帷幕之下最为可怕的世界真相。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854610/header.jpg?t=1718073890"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854610/header.jpg?t=1718073890",
+    "coop": true
   },
   {
     "appId": 2963990,
@@ -92710,15 +92710,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822200/4d8b8d84fbd9fe6b5d90a3d8e1781a332c675278/header.jpg?t=1789610808"
   },
   {
-    "appId": 4782810,
-    "name": "Welcome Demon Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Judge otherworldly creatures, determine their sentences, and assign them to the correct dungeons using your rulebook. Keep Tempo above zero and Chaos below 100 as you struggle to survive 666 hours as the prison’s new warden.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782810/07df6a6434f7020bea1f2c4fe60389e42d2029fa/header.jpg?t=1786655986"
-  },
-  {
     "appId": 4817100,
     "name": "Birds of War Demo",
     "kind": "demo",
@@ -96670,15 +96661,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4783040,
-    "name": "Fission Mirror Grid Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Drag film cards on a 16×6 grid—facing and dyeing shape every hit. Face-up draws; chain Start, Instant, and End timings each turn. A 54-floor roguelike with four camera travelers, ~100 cards, and 30 relics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783040/f7d90d3e9a448c30726c6b4001ba8c717aac17f9/header.jpg?t=1785224206"
-  },
-  {
     "appId": 3943490,
     "name": "Island Keeper (Demo)",
     "kind": "demo",
@@ -97325,15 +97307,6 @@ export const verifiedGames: Game[] = [
     "description": "Pacebreak is a first-person parkour speedrunning game. Try the demo with 5 official maps and full leaderboard support!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257290/247408d9a547750f1c39d394dea98e4eb10e404c/header.jpg?t=1797449332"
-  },
-  {
-    "appId": 4783600,
-    "name": "Little Elementals Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A chaotic escape of little elementals who want to become human! The Fire Elemental and the Water Elemental secretly visit the human world…but get caught and thrown into prison! Who came to rescue them? Can they escape and reach the human world? Join the little elementals on their adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783600/2a0463c5bf2c84538c66eb8aec43604ee263a4e2/header.jpg?t=1792313513"
   },
   {
     "appId": 4612410,
@@ -101026,15 +100999,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693180/18afd4b3311920258fd579b46fb09d6499daf535/header.jpg?t=1792029583"
   },
   {
-    "appId": 4784910,
-    "name": "Hell Cleaners Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A first-person automation game set in hell. Suck up limbs, feed bodies into the Grinder, fuel your Purifier, and deploy Doombas to build a self-sustaining cleaning operation that slowly reclaims corrupted territory from hells rot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784910/e2b1375325ec37d33bfb317490987fc4801873e3/header.jpg?t=1781045016"
-  },
-  {
     "appId": 4267230,
     "name": "Sunny Side Up Demo",
     "kind": "demo",
@@ -101132,15 +101096,6 @@ export const verifiedGames: Game[] = [
     "description": "She ate me! The indignity of this has seemingly left you immortal. Stored for safekeeping (head being so pretty and all) you team up with a couple of bones from a slain wizard and a stretchy pirate-snake named hook in this diminutive demonstration of deadline destitution (I ran out of time, forgive)",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791260/928d65dd567df1414a35905ace9b7286436530bd/header.jpg?t=1784076873"
-  },
-  {
-    "appId": 4782850,
-    "name": "For The Cat! Sorcerer's Revenge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "They killed your cat. Fatal mistake. In this magic-infused bullet-heaven roguelike, develop your wizard, upgrade and evolve spells, collect items, and create unstoppable builds while battling hordes of enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782850/142aeb0f4196f37dd752174644ff1a935b43786d/header.jpg?t=1790144445"
   },
   {
     "appId": 4789470,
@@ -118437,7 +118392,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Gearsmith is a 99% AI-generated pixel-art action roguelike with 1 to 4 player co-op. Fight from the cellars to the desert with 14+ weapons, each with its own way to fight. Take the gear you find to the forge, socket runes into it and upgrade it into an artifact.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470870/328f704603ceab086ff98462bfb4a090616c9d6e/header.jpg?t=1796189973",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470870/328f704603ceab086ff98462bfb4a090616c9d6e/header.jpg?t=1797915910",
     "coop": false
   },
   {
@@ -118654,7 +118609,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Stream Animals:Free for All brings you closer to your streaming community. You and your viewers try to be the last one standing as the land falls into the water.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029340/header.jpg?t=1729613472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029340/a72e80655400268487a2093899a93b45e2c806b8/header.jpg?t=1797716675"
   },
   {
     "appId": 1152620,
@@ -133434,15 +133389,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4785140,
-    "name": "Neofold Lite",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785140/853ee4b2ffb732350adcdd241b31aba15fe91081/header.jpg?t=1795936199",
-    "coop": false
-  },
-  {
     "appId": 4802050,
     "name": "Outrange Strike Demo",
     "kind": "demo",
@@ -134379,15 +134325,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4784990,
-    "name": "American Revolutionary War Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784990/d9ec82f191a314ff3f17732b6ebd103c3526b9b9/header.jpg?t=1780613771",
-    "coop": false
-  },
-  {
     "appId": 964910,
     "name": "Sunshine & Overcast",
     "kind": "free",
@@ -134890,5 +134827,68 @@ export const verifiedGames: Game[] = [
     "description": "Are you ready to beat this game? 50 levels, 2 boss battles. In this unique 2d platformer, you can only move with the mouse, jump, slide, kill the enemies, solve the levels!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545040/header.jpg?t=1709126529",
     "coop": false
+  },
+  {
+    "appId": 4768560,
+    "name": "Monke Survivor Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768560/17121d2a8730bba0394eff64292cc7a47904b791/header.jpg?t=1784831965",
+    "coop": false
+  },
+  {
+    "appId": 4775500,
+    "name": "Midnight Queue Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775500/fd1113e3daf4d7749fe4cf8dcb6ca322f6ef29c2/header.jpg?t=1780241861",
+    "coop": false
+  },
+  {
+    "appId": 4669170,
+    "name": "Sneaky Tail Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4669170/b37da5256294cf826f1a22098adec5768550f713/header.jpg?t=1783280247",
+    "coop": false
+  },
+  {
+    "appId": 4770450,
+    "name": "Inching Along Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770450/85ee3130f1462d0c6a82324113c250077595e8b5/header.jpg?t=1781374816",
+    "coop": false
+  },
+  {
+    "appId": 4765400,
+    "name": "ANONYMIZED Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Play as a digital rat and hack your way into the retro-futuristic grid-based movement puzzle world of Anonymized, where you shift hues and dive layers deep in search of the one true Source Cheese.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4765400/152a90bbc68b8b71a43608abe87f7f75f8d03e52/header.jpg?t=1793177967",
+    "coop": false
+  },
+  {
+    "appId": 4737490,
+    "name": "Pull Factor Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737490/14b56077460c06fe1c94393c43b17c540f281de9/header.jpg?t=1780232897",
+    "coop": false
+  },
+  {
+    "appId": 4714360,
+    "name": "In The Name Of Fortune Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714360/2fd35e0ae7fcda9cd2263d7a6bb5f1e6f6da9e2d/header.jpg?t=1780231388",
+    "coop": true
   }
 ];
