@@ -37518,8 +37518,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Deck Dash is a PvP auto-card battler. Craft your deck, build your engine, discover countless combos, and defeat all your enemies. Sort your items and create your engines to win epic tactical fights. Explore and upgrade items and become the ultimate survivor of The Island.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829750/header.jpg?t=1760572730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829750/header.jpg?t=1760572730",
+    "coop": false
   },
   {
     "appId": 3064720,
@@ -49929,8 +49929,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Enter Dal Riata, a world inspired by Celtic mythology. Choose your class, build your character, complete quests, join a clan, and take on bosses and raids with other players in this classic open-world MMORPG.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829820/header.jpg?t=1790598758"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2829820/header.jpg?t=1790598758",
+    "coop": true
   },
   {
     "appId": 3075270,
@@ -50172,8 +50172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short visual novel about war, peace and hope. Explore a city after a devastating war. Talk to people, try to understand, try to help. The heroes of war are dead, but you can be a hero of peace!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828660/header.jpg?t=1743413061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828660/header.jpg?t=1743413061",
+    "coop": false
   },
   {
     "appId": 3351150,
@@ -68532,8 +68532,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Trojan&quot; is the first innovative fantasy war chess game to utilize a synchronous turn-based strategy. The victory depends on whose strategy surpasses the other, determined by who can look further into the unpredictable future.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827530/header.jpg?t=1716204178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827530/header.jpg?t=1716204178",
+    "coop": true
   },
   {
     "appId": 2836810,
@@ -70476,8 +70476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pixel-art runner shooter: you're a furious, armed rat racing through monster-filled sewers while a spike wall chases you down. Open chests, switch weapons, smash jars, face the crocodile boss and survive as long as you can.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828610/header.jpg?t=1794464914"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828610/header.jpg?t=1794464914",
+    "coop": false
   },
   {
     "appId": 2868740,
@@ -71394,8 +71394,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A graphical multi-player play by turn war game that simulates combat in space between galactic empires.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828890/header.jpg?t=1712935810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828890/header.jpg?t=1712935810",
+    "coop": true
   },
   {
     "appId": 2612420,
@@ -74355,8 +74355,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Architect beautiful, peaceful worlds in a far-future where Cats rule the universe. Befriend sometimes-naughty spirits of nature. Manage Humans. Join us in this unique planet-building adventure and get a taste of the full journey!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825730/c14fd8d6b31d5aab98e43547fe78e69d286e757b/header.jpg?t=1792290948"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825730/c14fd8d6b31d5aab98e43547fe78e69d286e757b/header.jpg?t=1792290948",
+    "coop": false
   },
   {
     "appId": 2778480,
@@ -97570,15 +97570,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799270/b9b89c729a57c08f535128f0ac8cb31ea432a456/header.jpg?t=1781007149"
   },
   {
-    "appId": 4761430,
-    "name": "Arms Race Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The enemy that kills you robs your grave, takes your build, and comes back next run wearing it. A bullet hell roguelite with no chests, 100+ mutating items, and a different continent's mythology on every floor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761430/9f0812eacd179e68c5e481f2bb992c406659da6b/header.jpg?t=1796607155"
-  },
-  {
     "appId": 4750510,
     "name": "Graveyard Report Demo",
     "kind": "demo",
@@ -112380,7 +112371,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "secretly the most overpowered game in existence",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064340/header.jpg?t=1791731889",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064340/header.jpg?t=1797853884",
     "coop": true
   },
   {
@@ -112830,7 +112821,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Golf Party! Up to 20 Players in all game modes! A true one of a kind Mini golf game that includes various game modes including the new one of a kind racer mode! We are also in development of other game modes that will eventually lead to the release of our Battle Royale!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417000/header.jpg?t=1686190298",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417000/c45328f9d954d58e3aab82e6aafb7018d82b513e/header.jpg?t=1797845073",
     "coop": true
   },
   {
@@ -134889,6 +134880,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An in depth game development simulation game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612540/header.jpg?t=1628397822",
+    "coop": false
+  },
+  {
+    "appId": 4720580,
+    "name": "Desktop Oasis Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Turn your desktop into a slowly growing water oasis. Typing and everyday PC use generate Inspiration to unlock creatures, boats, decorations, and rare finds. Let it grow quietly while you work, then return to arrange the world and play with drifting objects through real-time water physics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720580/d1bff781510ba98e38585bcd809c476d7c4bd6b2/header.jpg?t=1788739952",
     "coop": false
   }
 ];
