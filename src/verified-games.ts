@@ -63807,8 +63807,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An arcade-style top-down shooter where your only weapon is your froggy tongue. Eat hoardes of enemy insects in frantic, high-precision fights that demand clever decision-making. Don't get surrounded - it's one hit and you're croaked.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2846690/header.jpg?t=1721988013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2846690/header.jpg?t=1721988013",
+    "coop": false
   },
   {
     "appId": 2987860,
@@ -64050,8 +64050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prologue for Smash and Bash Monsters. An addicting Clicker-Looter game where you defeat Thousands of monsters to loot equipment and get stronger, that can be as Relaxing or Frenetic as you like!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2846860/header.jpg?t=1726266419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2846860/header.jpg?t=1726266419",
+    "coop": false
   },
   {
     "appId": 3086940,
@@ -70845,8 +70845,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "QUSHA is a Chinese-style roguelike survivor game where you take on the role of a novice Daoist disciple in a world overrun by demons. As you progress through the game, you'll master a variety of talismans and Daoist techniques, unlocking powerful spells to combat evil forces and defend the peace.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847110/header.jpg?t=1793024698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847110/header.jpg?t=1793024698",
+    "coop": true
   },
   {
     "appId": 2327700,
@@ -72105,8 +72105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "If possible, would you like to go back to ancient times to start a factory, refine oil, or even build a large computer? With the accidental fall of a meteorite, you traveled back to River Town a thousand years ago and became a workshop owner. And the story will begin from here……",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847250/header.jpg?t=1712718621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847250/header.jpg?t=1712718621",
+    "coop": false
   },
   {
     "appId": 2766540,
@@ -97588,15 +97588,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369740/8effa733a1a9f0316a5491a31a65527aa8ea2bfa/header.jpg?t=1780922841"
   },
   {
-    "appId": 4779280,
-    "name": "Epic Card Battle Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "a PvP card auto-battler simulator, play solo or with up-to 6 Friends! Play cards to summon little dudes who auto-battle each other to the death!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779280/280c492583e84110e3a0362ea047fedb591bd1f0/header.jpg?t=1783415404"
-  },
-  {
     "appId": 3698450,
     "name": "Street Chef Simulator (Demo)",
     "kind": "demo",
@@ -117133,7 +117124,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Pixel Strike 3D is a Multiplayer First-Person Shooter that features fast-paced gameplay and a wide variety of player customization. Battle friends and foes from all around the world in over 20 unique game modes, with over 70 available weapons.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/915320/0025ef5fb6a6bef8dfee69c5d09aacfdfaf79a54/header.jpg?t=1764876611"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/915320/949c17e2de17109b7e81a012c6fe298ffb78ab19/header.jpg?t=1797641753"
   },
   {
     "appId": 1318420,
@@ -117249,7 +117240,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drop In - VR F2P is a Free to play Low poly social game space. In Early Access players will be able to hang out in a lobby, play mini games, Squad up for Apoc, Zombies or Sandbox. Missions are being actively developed. DLC will be added after the game comes out of early access.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1659568833",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1798002990",
     "coop": true
   },
   {
@@ -126469,15 +126460,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4781240,
-    "name": "ETCH Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781240/f530e4c9c70eb660ae3a082bb464a99daa7f7feb/header.jpg?t=1794709645",
-    "coop": false
-  },
-  {
     "appId": 5007650,
     "name": "Five-Star Courier and the Fog That Reeks of Death",
     "kind": "demo",
@@ -134889,6 +134871,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore the human gut like never before!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676620/header.jpg?t=1625524958",
+    "coop": false
+  },
+  {
+    "appId": 4716100,
+    "name": "Let's Cook It! Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716100/594e3e2ac62cd13a84f2d9874166de990b2f0ead/header.jpg?t=1780312426",
+    "coop": false
+  },
+  {
+    "appId": 4450460,
+    "name": "Empluna – Preview Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450460/92a9c450030f72bcd17ee398d61b2cd0d6091679/header.jpg?t=1780311750",
     "coop": false
   }
 ];
