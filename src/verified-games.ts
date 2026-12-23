@@ -2156,7 +2156,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Endless Idle Tower Defense with deep strategy and RPG progression and combat mechanics. Recruit, upgrade, and position powerful fantasy heroes, discover game-changing synergies, and survive infinite monster waves. Grow stronger every run with literally millions of upgrades and endless auto battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897580/header.jpg?t=1797567027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897580/header.jpg?t=1797567027",
+    "coop": false
   },
   {
     "appId": 2951690,
@@ -50586,8 +50587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up with your wizard friends to pillage the magic tower! Create elemental synergies, defeat powerful bosses and claim the tower's treasure in this rogue-like dungeon-raider.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899410/header.jpg?t=1782365269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899410/header.jpg?t=1782365269",
+    "coop": true
   },
   {
     "appId": 3492860,
@@ -63321,8 +63322,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Drive down a mountain with your friends in this chaotic cult classic kart racer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899320/header.jpg?t=1728563585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899320/header.jpg?t=1728563585",
+    "coop": true
   },
   {
     "appId": 3047580,
@@ -64194,8 +64195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D survival shooter game that controls Goshin to move and shoot to destroy monsters. Looking for NPC dialogue, buying guns in the shop to strengthen myself, and then destroying enemies, I made real-life characters into NPCs in the game to control Goushen Daxia to save the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896990/header.jpg?t=1721468420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896990/header.jpg?t=1721468420",
+    "coop": false
   },
   {
     "appId": 2997410,
@@ -64239,8 +64240,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ascend through a futuristic tower in this fast-paced action platformer. Use your Yokai abilities to move swiftly in the air and pierce through your enemies to defeat them. You are the last Yokai capable of saving your people and liberating your homeland from the Selvo robot control.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2898970/header.jpg?t=1721398540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2898970/header.jpg?t=1721398540",
+    "coop": false
   },
   {
     "appId": 3064660,
@@ -70404,8 +70405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Clash for Crust is a 2-4 Player local multiplayer party brawler. Customize and take control of a Crazy Gull and fight using your Seagull Attacks and Power-Ups to grab the Golden Crust and to battle for the honor of becoming Top Gull.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899060/header.jpg?t=1714933068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899060/header.jpg?t=1714933068",
+    "coop": true
   },
   {
     "appId": 2882450,
@@ -70899,8 +70900,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The smoothest, free to play, movement shooter. Master the art of hydraulic power movement, fly like an angel through the arena and shoot with powerful ricocheting lazerz to obliterate your enemies with style!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896440/header.jpg?t=1714425716"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896440/header.jpg?t=1714425716",
+    "coop": true
   },
   {
     "appId": 2886920,
@@ -71052,8 +71053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rent A Car Simulator. Start by renting your first car. Expand your rental car fleet by purchasing different vehicles and grow your car rental business. Drive your cars and get them fixed when they break down. Find new customers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2898250/473953e029d49fe863b0787930e2dc46c0b4f43c/header.jpg?t=1761657815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2898250/473953e029d49fe863b0787930e2dc46c0b4f43c/header.jpg?t=1761657815",
+    "coop": true
   },
   {
     "appId": 2906710,
@@ -130092,7 +130093,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Disc Treks is a sandbox disc golf game with exploration, gathering, course modification and building. Intuitive physics-based gameplay that captures the feel of the disc flight.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102830/b7d9d86273c514c713f90a6c128e0e0343c7e7a6/header.jpg?t=1794829075",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102830/b7d9d86273c514c713f90a6c128e0e0343c7e7a6/header.jpg?t=1797707599",
     "coop": false
   },
   {
@@ -130137,7 +130138,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Massively Multiplayer",
     "description": "Try HYPER TITAN for up to one hour. Play through Stage 30 in Stage Mode and Defense Stage 30 in Defense Mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024310/5732ea1a47f7c7cfe7c0272345758f103d9620f6/header.jpg?t=1797466095",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024310/957aeb4983c33bd8e5a24d4bab5565605d728a54/header.jpg?t=1797694471",
     "coop": false
   },
   {
@@ -133137,15 +133138,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4813840,
-    "name": "Crystal Breaker Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813840/75e0132a893c1088ac9af236b341384f3d85e821/header.jpg?t=1786955082",
-    "coop": false
-  },
-  {
     "appId": 1932330,
     "name": "Tobor Party",
     "kind": "free",
@@ -134889,6 +134881,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Incremental Idle Breakout Japanese Anime RPG! Explore the vast map (~ 10^21 meters) through breaking many blocks and defend your base from various monsters!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535060/header.jpg?t=1658717616",
+    "coop": false
+  },
+  {
+    "appId": 4049700,
+    "name": "Boxed In Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A Puzzle Game About Boxes. Goal? Find A Way Out. Most Importantly, Think Outside The Box",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049700/cab6247f83f4b427add9cf2cd5556cab728467ed/header.jpg?t=1789168602",
     "coop": false
   }
 ];
