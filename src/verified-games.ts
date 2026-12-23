@@ -9015,8 +9015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Descend the dungeon to collect the 4 rings and defeat the mighty dragon. Supports 1-4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883120/104487f5c3928003b00b2e415d7b7504079d9aa4/header.jpg?t=1788373818"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883120/104487f5c3928003b00b2e415d7b7504079d9aa4/header.jpg?t=1788373818",
+    "coop": true
   },
   {
     "appId": 4560080,
@@ -58119,8 +58119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Celebrate Halloween night with cute capybaras with orange! Find all the hidden capybaras in their Halloween costumes and light up the town on this magical night. A fun-filled adventure awaits you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885610/header.jpg?t=1777904133"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885610/header.jpg?t=1777904133",
+    "coop": false
   },
   {
     "appId": 3099540,
@@ -67488,8 +67488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Fanciful Chronicle is a singleplayer first person narrative game. As Mike, you find yourself at a highschool reunion where all kind of memories return to you as you meet your friend Sam. As you explore these memories, Mike discovers more and more about his past - or lack thereof.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882980/header.jpg?t=1793989563"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882980/header.jpg?t=1793989563",
+    "coop": false
   },
   {
     "appId": 3004500,
@@ -70413,8 +70413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you a challenger? Master obstacles, complete worlds and set new high scores. Play new challenges every day by racing against the clock, collecting stars or crossing mysterious obstacles. Play the current season and get exclusive rewards for your ghost.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882450/header.jpg?t=1786976362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2882450/header.jpg?t=1786976362",
+    "coop": true
   },
   {
     "appId": 2939630,
@@ -71484,8 +71484,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Devil's Wind Mine is a game where you play as an engineer controlling the pumps, seeking to save the son of a desperate mother. You are the decider of this story. It is your duty, as an engineer, to save as many miners as possible, or just one; the devil waits to be fed inside these passages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885700/header.jpg?t=1712754420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885700/header.jpg?t=1712754420",
+    "coop": false
   },
   {
     "appId": 2704280,
@@ -71763,8 +71763,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Put your drone piloting skills to the test in Diamond Drone! Race against the clock to collect all the rubies while keeping an eye on your battery level. Don't forget to search for batteries on the floor to recharge. How skilled are you at maneuvering drones?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881760/header.jpg?t=1714571756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881760/header.jpg?t=1714571756",
+    "coop": false
   },
   {
     "appId": 2752840,
@@ -72042,8 +72042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into HyperBody dungeons: an experimental VR walking simulator blending architectural ruins, cult themes, sensorial vibes, and queer narratives. Navigate mysterious realms and affective tales, and immerse in a psychedelic, rhythm-fueled cosmos. Experience a meditative, aestheticised trance!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2884170/header.jpg?t=1721042709"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2884170/header.jpg?t=1721042709",
+    "coop": false
   },
   {
     "appId": 2879030,
@@ -72078,8 +72078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "String Theory is a colorful puzzle game about matching a given pattern by building it out of different colored shapes.String theory has 60+ handcrafted puzzles, daily challenges, free play modes, and a level editor, making for hours of fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883220/header.jpg?t=1734059639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883220/header.jpg?t=1734059639",
+    "coop": false
   },
   {
     "appId": 2847250,
@@ -89965,15 +89965,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787670/ff86aa6667b92cd92b864b0ec4d56748082c3bfd/header.jpg?t=1791361202"
   },
   {
-    "appId": 4804900,
-    "name": "Roll to Riches Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Gather, Build and Advance your settlement with every roll in the incremental city builder Roll to Riches. Mine iron, gather wood and cut stone to make your settlement prosper. Trade with merchants every minute and transform your small camp into a wealthy Norse empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804900/d8bf617aaa3f3a9f3b4427a6a9a3bf7cdf63aee5/header.jpg?t=1787485129"
-  },
-  {
     "appId": 4822810,
     "name": "城郊主理人从街角小店到区域价格卡特尔实现供应链托拉斯 DEMO",
     "kind": "demo",
@@ -96760,15 +96751,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4375290/5cf66c8fc828dd8f7ea6204d8bd41ad8b6e364f3/header.jpg?t=1794358622"
   },
   {
-    "appId": 4804400,
-    "name": "Viking Vending Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Start with a Viking harbor at your command—buy low, sell high, and turn a tidy profit! Identify unknown treasures and strike it rich overnight! Rebuild the blacksmith's forge, enchant mighty artifacts, hire fierce raiders, and make every Viking your loyal customer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804400/bcc1a08c06527a9794f90878d73f78abc7c8c7fc/header.jpg?t=1782128740"
-  },
-  {
     "appId": 4806740,
     "name": "D-Extinction Demo",
     "kind": "demo",
@@ -96965,15 +96947,6 @@ export const verifiedGames: Game[] = [
     "description": "An exclusive prologue to the interactive horror game. Connect your real smartphone and Twitch chat to the game. Hide, stay quiet on your mic, and survive. Your chat controls your fear in real time, while a call to your real phone will give you away to the monster in the dark.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784580/c9a91234132386a6469ec3611ff14a4ca6f7e957/header.jpg?t=1782730887"
-  },
-  {
-    "appId": 4805630,
-    "name": "Pun Chan Pop Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Think fast, match faster! Chain 5 pieces in any direction to win, or use the Square-Merge to turn 2x2 clusters into massive, high-scoring blocks before clearing them. Battle cute animals to a pulsing Bitpop soundtrack in this frantic puzzle showdown!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4805630/1acf68b6e6125b2f88fdc852110497a29e3cd8b7/header.jpg?t=1781041081"
   },
   {
     "appId": 4802310,
@@ -97237,15 +97210,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772420/ab19afbf603d0395bebcfd4067e9ac8db6636376/header.jpg?t=1780934105"
   },
   {
-    "appId": 4804030,
-    "name": "CoreBreaker: Desktop Swarm Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A corner screen incremental brick-breaker where bouncing cores destroy endless swarms. Let it run in the corner of your screen while you work or jump into fullscreen and take control yourself. Unlock new Cores, expand your skill tree, survive endless waves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804030/56572c18582cda88d7478af49c31eae62120dbe4/header.jpg?t=1782161295"
-  },
-  {
     "appId": 4728910,
     "name": "Pulse Arms Demo",
     "kind": "demo",
@@ -97316,15 +97280,6 @@ export const verifiedGames: Game[] = [
     "description": "Your car breaks down on a deserted road at midnight. As you walk through the fog-shrouded forest, you come upon the entrance to an abandoned factory. But this place isn’t as empty as it seems. Deep within the factory, dark traces of the past and something inexplicable await you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772920/377c1d912bc762f27a20b5ee7217dbbc7dfebd10/header.jpg?t=1780904809"
-  },
-  {
-    "appId": 4805740,
-    "name": "runz Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "RUNZ is a game where every bullet in your magazine matters. Survive as the waves get harder, and master an original upgrade system. Build synergies, combine bullets, manage your economy and upgrade your gun in this twin-stick shooter with auto-battler elements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4805740/1ca3005875f9f578fb45aab386b664a071c95708/header.jpg?t=1791879868"
   },
   {
     "appId": 4766510,
@@ -100088,15 +100043,6 @@ export const verifiedGames: Game[] = [
     "description": "Three games, one world: play Mau-Mau online, enter the arena or enjoy a game of chess. Fenrir’s Ragnarök – The Games of Gods brings cards, combat and strategy together with a collection, chat and 38 achievements. Grow with us in Early Access.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223810/ff776d0a5c67c1cc92f417575beb291d43bd16a1/header.jpg?t=1792454549"
-  },
-  {
-    "appId": 4804740,
-    "name": "GET RAMMED Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "GET RAMMED is a multiplayer party game with up to 8 players where you play as chaotic goats trying to RAM each other off the stage! Challenge each other with a playful mix of unique maps, power-ups and unexpected events!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804740/e6bbab74927a8bf75723de6217eb18ad624f9852/header.jpg?t=1797170637"
   },
   {
     "appId": 5231660,
@@ -126258,7 +126204,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855710/cd71b7b136d4c26ed30bed02973d92097b2c622f/header.jpg?t=1790799865",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855710/149f56208016fe03906f85dc1932702fbce1d8ff/header.jpg?t=1797765232",
     "coop": false
   },
   {
@@ -133722,15 +133668,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4804410,
-    "name": "Ward Off Evil Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4804410/aa5313d8fb30a8aeafce4d44bcd2fb09f72b7bb3/header.jpg?t=1781025984",
-    "coop": false
-  },
-  {
     "appId": 4781410,
     "name": "Catnip Craze Demo",
     "kind": "demo",
@@ -134889,6 +134826,69 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "In this live-action FMV Hell-office game, become an Underworld Judge deciding fates—watch quirky ghosts pull stunts and talent shows, sling sharp words and cards to shake up the workplace, and unlock your past life to rewrite your present!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738250/e1c2f7876a12d7bb540cfc5d52a0742e0a681227/header.jpg?t=1795085056",
+    "coop": false
+  },
+  {
+    "appId": 1419380,
+    "name": "Invisible Wings: Chapter One",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Help Dawn, a young woman of faerie descent, with her first steps into loving and accepting who she is in a modern world where faeries and humans were supposed to live in harmony.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419380/header.jpg?t=1782858593",
+    "coop": false
+  },
+  {
+    "appId": 839640,
+    "name": "Good Guy Card",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "This game is a adv game.says that player go to university and try to find his best lover's story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839640/header.jpg?t=1618551438",
+    "coop": false
+  },
+  {
+    "appId": 1325910,
+    "name": "Trainslation",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "What happens when you try navigate a foreign subway system with only a piece of paper on you without being able to understand the signs?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325910/header.jpg?t=1721230807",
+    "coop": false
+  },
+  {
+    "appId": 1585030,
+    "name": "Dark Forest: Lost Story VR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this horror game we will tell you truthful stories about demons and ghosts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585030/header.jpg?t=1726272972",
+    "coop": false
+  },
+  {
+    "appId": 1451570,
+    "name": "Cosmic Magus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "An arcade spellcasting roguelite experience. Endless waves of enemies come at you, wait for them to use a spell then steal it and use it to eliminate them all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451570/header.jpg?t=1731195059",
+    "coop": false
+  },
+  {
+    "appId": 1448520,
+    "name": "Magicians' Legacy: Prologue",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Magicians’ Legacy is a classic turn-based fantasy strategy. Defeat countless enemies to solve the mysteries of fading magic and bring the ancient empire back to life.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448520/header.jpg?t=1728920462",
+    "coop": false
+  },
+  {
+    "appId": 1582570,
+    "name": "The Little Red Lie",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "2D side scrolling, adventure, horror game where you avoid monsters and solve puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582570/header.jpg?t=1660586173",
     "coop": false
   }
 ];
