@@ -19950,8 +19950,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "CatTag: Create is a multiplayer VR sandbox game where players use hand-based movement to explore, build, and play custom worlds together. Create maps with physics blocks, animations, collision events, and programmable circuits.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874730/617ea45b4e58c9de4f6aa39ad21106643b945ccb/header.jpg?t=1777532427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874730/617ea45b4e58c9de4f6aa39ad21106643b945ccb/header.jpg?t=1777532427",
+    "coop": true
   },
   {
     "appId": 4282510,
@@ -23991,8 +23991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Make your way through the many race cars, wepons and tracks to claim victory among the greatest veg out crew racers there is. A top down racer with it's own blend of personality and style. Choose your racer, choose your weapon, buckle up and prepare to race through the Veg out World.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874380/header.jpg?t=1773311958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874380/header.jpg?t=1773311958",
+    "coop": false
   },
   {
     "appId": 4441140,
@@ -37662,8 +37662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A single or local co-op puzzle platformer with a built-in level editor. Solve creative challenges together or build your own and share them on the Steam Workshop. Tamako is all about relaxed co-op play, clever puzzles, and endless player-made content.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875340/477acefb1e131cb7e224ae74f5b15aefffd0c151/header.jpg?t=1755532499"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875340/477acefb1e131cb7e224ae74f5b15aefffd0c151/header.jpg?t=1755532499",
+    "coop": true
   },
   {
     "appId": 3242090,
@@ -37977,8 +37977,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A voxel-style open-world RPG. Use a variety of melee, ranged and magical combat abilities to smash your way to saving the world. Grow your strength, with powerful abilities and equipment. Learn about the world of Blocc from friendly characters, and try to keep them in one piece.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876060/04f171ecaf301ef7fce0e8b0ac065709d17069e4/header.jpg?t=1754669512"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876060/04f171ecaf301ef7fce0e8b0ac065709d17069e4/header.jpg?t=1754669512",
+    "coop": false
   },
   {
     "appId": 3891440,
@@ -59676,8 +59676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Seaburn is a choice-based political simulator where your choices affect the future of the planet. Play as a policymaker as you sign legislation, respond to events, and compete in high-stakes elections. Earn money, become popular, and save the environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874500/header.jpg?t=1727208117"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874500/header.jpg?t=1727208117",
+    "coop": false
   },
   {
     "appId": 3218320,
@@ -63870,8 +63870,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The mansion stands as a cursed bastion of evil. As the demonologist delves deeper into the mansion's secrets, they uncover a sinister plot that threatens not only their own soul but the very fabric of reality itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875980/header.jpg?t=1721875942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875980/header.jpg?t=1721875942",
+    "coop": false
   },
   {
     "appId": 3041920,
@@ -64329,8 +64329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Every life starts somewhere. Yours starts behind a parcel counter. Serve the queue, then race parcels across a procedurally generated world on foot, by bike, scooter, car or truck. Boxes fly, lamps fall, couriers ragdoll. A free single-player taste of Out For Life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875640/e0b0ea33ef4f8e07b16f75853d0acfb807ecf5bb/header.jpg?t=1795709822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875640/e0b0ea33ef4f8e07b16f75853d0acfb807ecf5bb/header.jpg?t=1795709822",
+    "coop": false
   },
   {
     "appId": 3064160,
@@ -71340,8 +71340,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The rules of the game are simple. Pick cards to get stronger. Be the last wizard standing to win, Win 8 rounds to win the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874610/header.jpg?t=1770953391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874610/header.jpg?t=1770953391",
+    "coop": true
   },
   {
     "appId": 2561090,
@@ -71862,8 +71862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a small single-player platformer. Created by one person in a cartoon style, it tells us a short story about a simple guy who, despite the difficulties encountered along the way, achieves his goal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874570/header.jpg?t=1783884454"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2874570/header.jpg?t=1783884454",
+    "coop": false
   },
   {
     "appId": 2815770,
@@ -81289,15 +81289,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996670/8fa2cd5bb49a1874936f9a1411ad1d6018ef8827/header.jpg?t=1794238690"
   },
   {
-    "appId": 4797670,
-    "name": "Tower of Gand Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "A dungeon-crawling RPG where death means losing everything. Explore a dungeon by revealing 5×5 panels, with enemies and events changing every run. In turn-based battles, strategy decides survival, and madness erodes your sanity. Master over 40 classes and conquer the Tower of Gand.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797670/b78dda992e361cec1246adaab1e40c11a3a16a1d/header.jpg?t=1785399519"
-  },
-  {
     "appId": 4720480,
     "name": "Starway to Urf Demo",
     "kind": "demo",
@@ -85031,15 +85022,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight, build, and survive aboard a ruined interstellar colony ship. Scavenge resources, forge powerful weapons, establish strongholds, and reclaim humanity's last Ark. Master six attribute paths, unlock four technology trees, and shape your own ending through roguelike and relentless combat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916960/31bedb542108d8b37db280cc65e13d7861827bee/header.jpg?t=1785415365"
-  },
-  {
-    "appId": 4798860,
-    "name": "Circuit Keep Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Your towers don't stop anything. Enemies walk straight over them. The only thing that turns them aside is a wall, so you build the maze yourself. Then the intrusions start fighting back. PHASE slides through your walls. HOPPER vaults over them. BREAKER eats them. You built the maze. Now defend it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798860/f6165c009a72c704aa5e3ef252240e046110adaa/header.jpg?t=1784307625"
   },
   {
     "appId": 4913330,
@@ -97246,15 +97228,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581870/dcad4362e9c8c61350615345aaa9b50a10cce913/header.jpg?t=1788036735"
   },
   {
-    "appId": 4799210,
-    "name": "Link Empire Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Link Empire is a real-time strategy game based on a hexagonal grid. In this game, you just need to link nodes to command your forces, not control every unit. Focus on your development, unit combination. Choose your attack timing and path carefully. Defeat your enemies on a truly strategic level!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799210/8e21cf8cd4ef26b9452e3006923459dc22ba018d/header.jpg?t=1780988305"
-  },
-  {
     "appId": 2564620,
     "name": "Denari Demo",
     "kind": "demo",
@@ -97289,15 +97262,6 @@ export const verifiedGames: Game[] = [
     "description": "Barbarian Lands is a challenge hardcore, single-player ARPG set in a barbarian open world. The game features fast-paced combat with a lot of different weapons, exploration to find anything, horizontal and vertical, an unique risk/reward progression system, epic loots and dungeons a dangerous world.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4762090/81811b8a5e200a5820443f2b5244caa206bd38f8/header.jpg?t=1782106823"
-  },
-  {
-    "appId": 4799270,
-    "name": "Sortilege Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799270/b9b89c729a57c08f535128f0ac8cb31ea432a456/header.jpg?t=1781007149"
   },
   {
     "appId": 4750510,
@@ -134890,5 +134854,41 @@ export const verifiedGames: Game[] = [
     "description": "Pathotaxia: PANDORA is an RPG Maker horror puzzle game where you explore Pathotaxia's setting, interact with strange characters, and view visual novel-like cgs as you progress through the game. Help Pandora as she seals demons back into her dolls and unravels the mystery behind her mother's death.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598410/5c1e1fdf32b28fdff87637673158ec2c9ec5b354/header.jpg?t=1779997905",
     "coop": false
+  },
+  {
+    "appId": 1612820,
+    "name": "Frog Hands Steve",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Your hands are now frogs, Steve.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1612820/header.jpg?t=1722782144",
+    "coop": false
+  },
+  {
+    "appId": 1609050,
+    "name": "Unforgettable You",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Unforgettable You is a contemplating platformer game about love.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1609050/2e6508988eb7432c88abbf05862a79af9437291d/header.jpg?t=1796138988",
+    "coop": false
+  },
+  {
+    "appId": 1573970,
+    "name": "Souls of the Wind",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "As the Guardian of the Four Winds, use your unique wind powers to complete the trials of the Wind Temples and free the Souls of the Wind from corruption. This is a tale of a world full of wind magic, through a beautiful 3rd person puzzle-adventure game crafted by Wandering Spirit Games.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1573970/header.jpg?t=1620790464",
+    "coop": false
+  },
+  {
+    "appId": 1583910,
+    "name": "Tic Tac Together",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A team-based twist on Tic Tac Toe! Every round, all moves are placed on the board at the same time. If X's and O's are placed in the same space, teams have to duke it out on a smaller board to claim it.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583910/header.jpg?t=1778499449",
+    "coop": true
   }
 ];
