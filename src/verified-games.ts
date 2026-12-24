@@ -63710,8 +63710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sunset Motel: Prologue is a free motel management game. Ensure customer satisfaction, renovate interiors, design entertainment spaces! Manage your motel in your own style and provide travelers with unforgettable experiences!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905970/a736deb5abc5da48e7ef6a1b75091288273b14e0/header.jpg?t=1756048455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905970/a736deb5abc5da48e7ef6a1b75091288273b14e0/header.jpg?t=1756048455",
+    "coop": false
   },
   {
     "appId": 3059150,
@@ -67175,8 +67175,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Embark on a brief entrepreneurial journey to establish and manage a socially responsible bakery. Obtain permits, prepare the space, choose your equipment, and produce various breads. Aim for profitability while positively impacting society and the environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907700/header.jpg?t=1721300354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907700/header.jpg?t=1721300354",
+    "coop": false
   },
   {
     "appId": 3009330,
@@ -67787,8 +67787,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "IKEV is a furniture assembling simulator in VR where the main antagonist is a lack of manuals! Be creative and resourceful, work through the incorrectly delivered orders, and stay diligent in furnishing your apartment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905680/header.jpg?t=1717546723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905680/header.jpg?t=1717546723",
+    "coop": false
   },
   {
     "appId": 2966620,
@@ -70019,8 +70019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A frantic third-person Team Deathmatch arena shooter. Flank your enemies using hidden teleporters, tunnels, and floating islands. First team to 30 takes the glory. Get your loadout ready, engage in intense matches, and conquer the stars!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907680/header.jpg?t=1715615118"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907680/header.jpg?t=1715615118",
+    "coop": false
   },
   {
     "appId": 2950820,
@@ -70550,8 +70550,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "BobFight is a hilarious party game for 2 to 4 players where you play as quirky characters in a series of chaotic mini-games. Take on your friends in uproarious challenges, earn crowns, and become the undisputed king of the party! Who will be the last Bob standing? Find out in BobFight!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906100/header.jpg?t=1729674151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906100/header.jpg?t=1729674151",
+    "coop": false
   },
   {
     "appId": 2942070,
@@ -70847,8 +70847,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Eris the Chaos goddess has lost her powers source The chaos emeralds by an unknow being at the chaos dimension, now she's got a goal to archive Get back her powers and become the chaos goddess once again but it won't be easy for her, emeralds have taken the form of her most deep dears, dont give up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906350/header.jpg?t=1773193291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906350/header.jpg?t=1773193291",
+    "coop": false
   },
   {
     "appId": 2355220,
@@ -71009,8 +71009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Four Player Party-Shooter Featuring Cute Animals Wielding Wacky Guns! Play as animals and fight your friends to win the tournament, eliminating the most players to win the round!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905940/header.jpg?t=1713635281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905940/header.jpg?t=1713635281",
+    "coop": true
   },
   {
     "appId": 2672170,
@@ -71054,8 +71054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Start your life anew at Heaven's Gates Academy. Learn new subjects, make new friends, experience what you've never before deemed possible. Change your fate, and the fate of those around you- your decisions matter greatly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906710/header.jpg?t=1782143257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906710/header.jpg?t=1782143257",
+    "coop": false
   },
   {
     "appId": 2823860,
@@ -71315,8 +71315,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Steel Symphony is a 2D Action-Strategy platformer where players craft combat sentinels by selecting components and balancing stats like integrity, mobility, and weapon capabilities. Chassis, weapons, and modules shape each sentinel's role with varied abilities for strategic customization.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907220/header.jpg?t=1731284136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2907220/header.jpg?t=1731284136",
+    "coop": true
   },
   {
     "appId": 2874610,
@@ -89265,15 +89265,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867380/bea3b198ae8978f7e555837a3cd52943c91bef03/header.jpg?t=1782436917"
   },
   {
-    "appId": 4817490,
-    "name": "Bounce Arena Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Bounce War Simulator is an auto-battle arena built for streamers! 12 bouncing physics-based weapons clash in customizable personal/team matches. Let viewers predict winners via Discord integration to top the leaderboard, or trigger chaotic events like Meteors and Black Holes via Stream Deck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817490/67a6ce970e020b4e76d09ebec78e61f173173240/header.jpg?t=1782434777"
-  },
-  {
     "appId": 4868490,
     "name": "记忆收藏家 · The Memory Mender Demo",
     "kind": "demo",
@@ -89704,15 +89695,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849320/ceee03c555bdc1c8edd699151c27a618e24d87b5/header.jpg?t=1782134920"
-  },
-  {
-    "appId": 4819000,
-    "name": "Arma: Cold War Assault Remastered Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A genre-defining classic, rebuilt. Arma: Cold War Assault Remastered Demo brings the 2001 original's engine to modern 64-bit Windows &amp; Linux. Free, open-source, and doubling as an official asset pack for your own Arma missions and mods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819000/1d9756ea883a0f4a7af31d400bc0b29f2b3f75c9/header.jpg?t=1784310068"
   },
   {
     "appId": 4796660,
@@ -93763,15 +93745,6 @@ export const verifiedGames: Game[] = [
     "description": "Arc Salvo is a fast-paced online turn-based artillery game featuring explosive team battles, a growing arsenal, and deep character customization.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523540/037038e41a185fa62b73654911f6fb5b46b93790/header.jpg?t=1781302360"
-  },
-  {
-    "appId": 4818080,
-    "name": "SCP: Antimemetics Division Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deadly memory-altering SCPs have breached containment. Most are invisible without special equipment, and can fill your mind with hazardous knowledge…or leave you an empty husk. Scavenge, survive, and escape this procedurally-generated SCP nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818080/ae6e4fd301c7ed667b498b584c52e120ab82856f/header.jpg?t=1791919584"
   },
   {
     "appId": 4578580,
@@ -131394,15 +131367,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4818280,
-    "name": "STEP THEATER - ステップシアター Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818280/7fc2cb0df9426fed83c84addebd06236dae41d7c/header.jpg?t=1785763649",
-    "coop": false
-  },
-  {
     "appId": 4873440,
     "name": "Nocturne Hollow Demo",
     "kind": "demo",
@@ -132002,7 +131966,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Card game mechanics - check. Real time battles - check. Silly humor - check. If this isn't the game of your dreams i don't know what is (Also we have hidden memes everywhere lol)",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113050/header.jpg?t=1795371750",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113050/header.jpg?t=1798038087",
     "coop": false
   },
   {
@@ -134891,6 +134855,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Typer Survivor is a fast-paced typing roguelike that will push your typing to the limit. Battle through monster-filled dungeons, level up, and build a run from dozens of upgrades. Earn letters by defeating enemies and spend them at the shop to unlock new characters and character alterations.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661120/ddd692747fcd80b19f4964a91c8bb2f9f0d5d9cd/header.jpg?t=1779483733",
+    "coop": false
+  },
+  {
+    "appId": 1504630,
+    "name": "Zero-G Revolution",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A single player sci-fi Adventure game for VR device.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1504630/header.jpg?t=1613705706",
+    "coop": false
+  },
+  {
+    "appId": 1485350,
+    "name": "Mech Mechanic Simulator: Prologue",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Become a Mech Mechanic to deconstruct, rebuild, paint and fix gigantic iron machines. You live in an age of enormous machines and you better get ready to get your hands dirty!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1485350/header.jpg?t=1785425073",
+    "coop": false
+  },
+  {
+    "appId": 1512660,
+    "name": "The Light of Summer",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "This is a short horror adventure game. ✳︎a Little Horror ✳︎adventure ✳︎15min~30min ✳︎1map ✳︎a Short Game ✳︎a Few Voices(only Japanese) ✳︎multi-ending(3 Endings)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1512660/header.jpg?t=1777427950",
+    "coop": false
+  },
+  {
+    "appId": 1522860,
+    "name": "flaming/million",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "A NEW RPG FOUND IN THIS FLAMING DUMPSTER: undo this curse of toxic masculinity upon yr college campus through the power of glitches",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522860/header.jpg?t=1613399235",
     "coop": false
   }
 ];
