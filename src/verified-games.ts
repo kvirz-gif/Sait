@@ -3577,7 +3577,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Blue Protocol: Star Resonance expands the Blue Protocol universe with a vibrant MMORPG experience. Create your own hero, team up for strategic raids, or simply relax and have fun with friends fishing, crafting, and endless exploration. Adventure awaits!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681810/3a3427c763656ab0662f669470b178643e71ce21/header.jpg?t=1796815100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681810/2ce39823d546a8071bb25a53e9826c014e157017/header.jpg?t=1798102700"
   },
   {
     "appId": 736590,
@@ -3638,7 +3638,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Honkai Impact 3rd - Ultimate anime action made real! HD cel-shading, infinite combos, explosive feedback... Experience next-gen real-time action! An original tale told across media, immersive stage events, star-studded voice cast... Become part of the legend!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671200/header.jpg?t=1792642194",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671200/header.jpg?t=1798085722",
     "coop": true
   },
   {
@@ -3789,7 +3789,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Collect Marvel characters and upgrade your unstoppable squad in this epic Super Hero Puzzle RPG! Fight on the tactical Match-3 board where every move is crucial, and master head-to-head PvP tournaments alongside high-stakes events all year round!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234330/e18d8dc9583dd5797efbc6bf3ac7712487c8b1dd/header_alt_assets_11.jpg?t=1796814999",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234330/f756b12234c112de461cf740c034429821880df9/header.jpg?t=1796814999",
     "coop": true
   },
   {
@@ -3852,7 +3852,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Tanks: HEAT is the first ever hero-driven tank action game. Choose your Agent, personalize your tank, and combine skill and strategy to dominate the battlefield.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/ebc855a218b28d4ff5ddebc2766f0ad2427f11c9/header_alt_assets_6.jpg?t=1797409162",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/1c81e246ac965f0e37908c4896dad59f4444365e/header_alt_assets_7.jpg?t=1798020695",
     "coop": true
   },
   {
@@ -54395,9 +54395,9 @@ export const verifiedGames: Game[] = [
     "name": "100 Korea Cats",
     "kind": "free",
     "genre": "Action",
-    "description": "🐾 Join the cutest adventure in the 🇰🇷 Korea 🍙, full of cats! Explore the charming hand-drawn artwork of Korean 🥟🥢🍢 themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932930/header.jpg?t=1744908098"
+    "description": "🐱 Find 100 cats hidden in one big hand-drawn picture. Look around, zoom in and click on every cat you see. 🎨 Play in color or in black and white, with no time limit. 🕵️‍♂️ Can you find them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932930/e1aca6881b3dbffef2ccb7f684ea442181a0703a/header.jpg?t=1798103713",
+    "coop": false
   },
   {
     "appId": 3137310,
@@ -55035,8 +55035,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Travellin Cats in Christmas is a FREE hidden object game in which you must find 100 cats hidden in a festive, hand-drawn scene. Can you find them all? A game by Travellin Cats - the original viral hidden cat game creator!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933990/d6fbc796fe1627d04c082a16606dd904a9b23e48/header.jpg?t=1795068438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933990/d6fbc796fe1627d04c082a16606dd904a9b23e48/header.jpg?t=1795068438",
+    "coop": false
   },
   {
     "appId": 2310440,
@@ -70533,8 +70533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Boneless is an experimental Virtual Reality physics sandbox game built to test the limits of what's possible in VR. The game features unique maps, unique weapons, such as guns and swords and multiple enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933590/header.jpg?t=1716441371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933590/header.jpg?t=1716441371",
+    "coop": false
   },
   {
     "appId": 2938550,
@@ -89500,15 +89500,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856740/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1796477336"
   },
   {
-    "appId": 4840600,
-    "name": "宽恕我（Show me mercy） Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "SHOWMEMERCY is mystery otomegame. Play as Lilith, a widowedduchess who must eliminate those threaten herself or others. Choose method, plan thecrime. Every decision leads to different outcome. Build relationships with characters— stepson, priest, sheriff,and apothecary. Trust them, or deceive them",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840600/6815b54d670b2e579a120348f0cb961d50c6abc1/header.jpg?t=1786284584"
-  },
-  {
     "appId": 4845410,
     "name": "Chop Loop Demo",
     "kind": "demo",
@@ -92873,15 +92864,6 @@ export const verifiedGames: Game[] = [
     "description": "Cast, catch, and compete in the most immersive fishing sim ever made. Explore legendary waters, battle over 40 unique fish species, customize real gear, and climb the leaderboards in online tournaments with real-world prizes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506140/99fb0898faf3164e9a18a38d365167f8fa47c7a7/header.jpg?t=1792508923"
-  },
-  {
-    "appId": 4839820,
-    "name": "Rahasya Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Enter a cursed ancestral haveli and uncover the truth behind a forgotten bloodline while surviving a reactive entity that watches, listens, learns your habits, and adapts to how you survive. Explore hidden rooms, solve ritual-based puzzles, and survive",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839820/be9b6895ee3940ae4db13955ad162f75a41dc136/header.jpg?t=1793449607"
   },
   {
     "appId": 4736390,
@@ -134893,5 +134875,23 @@ export const verifiedGames: Game[] = [
     "description": "An online social game about war, teamwork, and deception for 2-4 players.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477320/header.jpg?t=1608739494",
     "coop": true
+  },
+  {
+    "appId": 4658970,
+    "name": "PERSEPHONE Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658970/e564e1cb406d525362189727a5e96bc07a96e7d0/header.jpg?t=1779134152",
+    "coop": false
+  },
+  {
+    "appId": 4657940,
+    "name": "Lured In Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run your own cozy aquarium! Travel to different places to catch all types of fish. Bring them back for idle profits, or sell them for instant cash. Unlock research for new upgrades, and ascend for powerful bonuses. Customize your character and tanks, and make your aquarium your own!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657940/65ff2de41237c9d93153c54fedf6dcb06a170a7b/header.jpg?t=1792708661",
+    "coop": false
   }
 ];
