@@ -2061,7 +2061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "SPAM is a free-to-play online turn-based combat game. Jump into dynamic battles where you’ll have to adapt to your opponents and try to impose your strategy. Earn new cards through your victories and create devastating combos!!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902720/358f282fbcf43a12e08ad2dc3153d11046e2021f/header.jpg?t=1791649882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902720/358f282fbcf43a12e08ad2dc3153d11046e2021f/header.jpg?t=1791649882",
+    "coop": false
   },
   {
     "appId": 4813850,
@@ -32519,15 +32520,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344520/50ad321d20da2b226b881b8a722dd74230f3cd9e/header.jpg?t=1791874535"
   },
   {
-    "appId": 4817140,
-    "name": "Expedition of the Guild Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Lead your guild into epic raid battles! Recruit heroes from different classes, build your own team, and challenge powerful bosses with unique mechanics. Unlock talent trees, collect endgame gear, and grow from a small squad into the strongest guild. Relive the golden age of MMORPGs!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4817140/5f981ec7e06070defcc768530e787bcf59ddc704/header.jpg?t=1793333493"
-  },
-  {
     "appId": 5344200,
     "name": "Aer Isles Demo",
     "kind": "demo",
@@ -36862,8 +36854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Scurri is an action-adventure indie game in which you play as a young squirrel who is searching for the means in which to save your family from certain peril, while you avoid peril yourself from the hunters that hide in the darkness around you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904690/01c7a23f3c54d8d623ff3ba6c9a9abef65ddf186/header.jpg?t=1759864143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904690/01c7a23f3c54d8d623ff3ba6c9a9abef65ddf186/header.jpg?t=1759864143",
+    "coop": false
   },
   {
     "appId": 3846240,
@@ -42163,8 +42155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Custom Party is a free indie party-game. Players can use different powers (dash, explosion...) and have different stats based on their character customization. It introduces an innovative ranking system named «Take a Risk». The game allows everybody to play in the playstyle they want.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904730/header.jpg?t=1750421585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904730/header.jpg?t=1750421585",
+    "coop": true
   },
   {
     "appId": 3278750,
@@ -58507,8 +58499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "What if a game were made not for profit, but purely to spread culture and art? &quot;Along the River During the Qingming Festival&quot; is such a game. The author approaches it with an academic attitude to study this masterpiece, aiming to let more people appreciate the folk customs of ancient China.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904200/header.jpg?t=1732260309"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904200/header.jpg?t=1732260309",
+    "coop": false
   },
   {
     "appId": 3250620,
@@ -58921,8 +58913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Abandon hope and delve into the core of an old nuclear power plant in this psychological survival horror experience. Trust your map and radiation detector to navigate the irradiated plant... And be forced to discover the monstrous cause of its sudden reawakening.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904160/header.jpg?t=1746023781"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904160/header.jpg?t=1746023781",
+    "coop": false
   },
   {
     "appId": 3175630,
@@ -59389,8 +59381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Journey your way through environments both peaceful and harsh, seeking to save the lost ducklings as you fend off wild beasts angered by constant disturbances. Exploit local ecosystems to craft means of protection as you seek to stop the source of the fabled &quot;Earth~Quacks&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904680/header.jpg?t=1727568679"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904680/header.jpg?t=1727568679",
+    "coop": false
   },
   {
     "appId": 3211030,
@@ -67984,8 +67976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Crank the tunes, and hit the open road in Easy Breezy Drive! This relaxing driving experience lets you cruise endless roads behind the wheel of vehicle of your choice. No objectives, no pressure, just you, your tunes, the endless roads, and enough scenery to make your eyeballs happy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905290/header.jpg?t=1772398534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905290/header.jpg?t=1772398534",
+    "coop": false
   },
   {
     "appId": 2378390,
@@ -68389,8 +68381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astrometica: Prologue is the free game about surviving in space. You need to use your skills and tools to stay alive. There are many challenges to face, and you need to fight to survive. You also need to build a new base in space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904320/header.jpg?t=1756047636"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904320/header.jpg?t=1756047636",
+    "coop": false
   },
   {
     "appId": 2700570,
@@ -89759,15 +89751,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824720/3973acebe5a954214cbcfe0bc789646ec35b1af7/header.jpg?t=1782028684"
   },
   {
-    "appId": 4816670,
-    "name": "Reunion Fate Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Reunion Fate is a psychological horror game where terror lurks in the places you think are safe. Use the flame to guide you through the darkness. Explore familiar and unfamiliar places. Hide from them. No one will tell you what you want to hear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816670/9bb5c8d0f2f3d40a6f367d541e1bc1c1a239ddbf/header.jpg?t=1797707966"
-  },
-  {
     "appId": 4080290,
     "name": "Bob's Island Demo",
     "kind": "demo",
@@ -93276,15 +93259,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799520/8eaa53096bea0eb12ad1b81723dbb1f72de01cdb/header.jpg?t=1781498026"
-  },
-  {
-    "appId": 4816890,
-    "name": "Three Kingdoms:BOND Free Version",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Gather your warlords. Take the realm. A Three Kingdoms battle of wits for Auto Chess and auto battler fans. Pick Bases to find Warlords, recruit to meet Stratagem conditions, and storm enemy castles with Placement and March Orders. Combat is automatic. 1v1, about 10 minutes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816890/5c30f18089c0bf116d5459ce913461c925abf8c3/header.jpg?t=1794804671"
   },
   {
     "appId": 4574840,
@@ -131587,7 +131561,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943140/5e029adcf2454e6b022260e015939a4d32acb823/header.jpg?t=1793163972",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943140/5e029adcf2454e6b022260e015939a4d32acb823/header.jpg?t=1797941553",
     "coop": true
   },
   {
@@ -134890,6 +134864,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "2020: THE RIDE is a year in review in the form of the world’s scariest VR roller coaster.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486120/header.jpg?t=1616344691",
+    "coop": false
+  },
+  {
+    "appId": 4737250,
+    "name": "Aetheris Core Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737250/bcc690760e54820a05d2b18d65df9c0b6d5963fa/header.jpg?t=1793079032",
+    "coop": false
+  },
+  {
+    "appId": 4638070,
+    "name": "Once Upon a Time… After the End Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4638070/a8661eb90a36e31cd94100059f178f6524605444/header.jpg?t=1779485095",
+    "coop": false
+  },
+  {
+    "appId": 4661120,
+    "name": "Typer Survivor Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Typer Survivor is a fast-paced typing roguelike that will push your typing to the limit. Battle through monster-filled dungeons, level up, and build a run from dozens of upgrades. Earn letters by defeating enemies and spend them at the shop to unlock new characters and character alterations.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661120/ddd692747fcd80b19f4964a91c8bb2f9f0d5d9cd/header.jpg?t=1779483733",
     "coop": false
   }
 ];
