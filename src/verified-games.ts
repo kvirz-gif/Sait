@@ -6337,7 +6337,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build a maze. Send an army. Win as a team. Try Rampartloom’s free 3v3 tower defense demo with no time or match limit. Draft a faction, grow your income through attacks, and coordinate assaults to break the enemy’s defenses.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629600/b2f306ec2b251279691dfa0adda3bd18a6af57f7/header.jpg?t=1795865996"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629600/b2f306ec2b251279691dfa0adda3bd18a6af57f7/header.jpg?t=1797945270"
   },
   {
     "appId": 5613660,
@@ -6444,7 +6444,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Small choices. Wonderfully weird stories. Meet fictional companions, explore illustrated Solo adventures and keep your favorite endings. Or invite a friend to a private word story in browser Multiplayer. Adults 18+; separate accounts required for Multiplayer.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/20014651e04546a950b95fb9cd4297fce5330d3d/header.jpg?t=1796375890",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/20014651e04546a950b95fb9cd4297fce5330d3d/header.jpg?t=1797911124",
     "coop": false
   },
   {
@@ -6562,7 +6562,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Eight pool rule sets, free online matches. Play with 19 original anime characters with Japanese voice acting and subtitles in seven languages, in three venues—Rooftop Lounge, Moonlit Banquet and Finals Night—and climb from Rookie to Table Sovereign. Real physics: hold to power up, release to shoot.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341010/f0630f4e84bf7d1e2b690da662f1fcc8b9232a83/header.jpg?t=1797273115"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341010/f0630f4e84bf7d1e2b690da662f1fcc8b9232a83/header.jpg?t=1798067916"
   },
   {
     "appId": 4776360,
@@ -6697,7 +6697,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free demo! Throw a blade and cut falling stuff exactly in half. Climb the tower one floor at a time, each with one little rule, take down an elite and the Pumpkin King, race the whole world in RUSH 60, or just chill and cut in ZEN.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373450/10f08ae75de82a152142383d6332c86da0c8fb89/header.jpg?t=1797651204"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373450/10f08ae75de82a152142383d6332c86da0c8fb89/header.jpg?t=1797690811"
   },
   {
     "appId": 5628340,
@@ -6804,7 +6804,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2D action game featuring exhilarating gameplay driven by dashes and combos. Keep an eye on the actions and reactions of Spica—a cool yet adorable boy who wields the power of the stars! With over 30 stages, the game offers plenty of replay value through features like score attacks and time trials.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463830/05d11eed09cbfafe91aa807039dbcf5c14f94f2e/header.jpg?t=1794648961",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463830/05d11eed09cbfafe91aa807039dbcf5c14f94f2e/header.jpg?t=1798113133",
     "coop": false
   },
   {
@@ -43236,8 +43236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "MeowFall is a charming 2D platformer in pixel art style. Take control of an adorable cat, overcome obstacles and uncover the secrets. Are you ready for an adventure to find the best hat ever?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941510/header.jpg?t=1748556763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941510/header.jpg?t=1748556763",
+    "coop": false
   },
   {
     "appId": 3726400,
@@ -50499,8 +50499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An adrenaline-pumping 3v3 class-based shooter sport game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941100/header.jpg?t=1783331403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941100/header.jpg?t=1783331403",
+    "coop": true
   },
   {
     "appId": 3503080,
@@ -57026,15 +57026,6 @@ export const verifiedGames: Game[] = [
     "description": "Grab your tools and start mowing! A Game About Cutting Grass is a cozy, relaxing mowing sim where you cut lawn after lawn, upgrade your tools, unlock new zones, and play at your own pace. Relax, or chase your best times and become the fastest grass cutter!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205580/3beec2aef906590961b2c4cff17b1a708289a8af/header.jpg?t=1796057440"
-  },
-  {
-    "appId": 4852870,
-    "name": "Boltz Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Boltz is a minimalist logic puzzle where you try to remove all the target bolts and nuts on the screen. It offers a rich puzzle experience thanks to new mechanics added approximately every 10 levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852870/b72b90ece5e679536052d4542fb118910c2bf721/header.jpg?t=1796653282"
   },
   {
     "appId": 5198350,
@@ -66096,8 +66087,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A completely free online multiplayer text-based RPG game. No pay to win, no pay for perks, COMPLETELY free. Experience roleplay, PvP, PvE, and more in a vast fantasy world with in-depth history. Enjoy 21 races and 17 classes in an ever-evolving world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940890/header.jpg?t=1720555257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940890/header.jpg?t=1720555257",
+    "coop": true
   },
   {
     "appId": 3017090,
@@ -70218,8 +70209,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is purely for catharsis; there's no main storyline and it will never conclude &quot;9Shot&quot; is a first-person shooter game set in a zombie-infested Tokyo streets. Your objective is simple: survive against waves of zombies for as long as possible. Earn points by killing zombies to upgrade weapons",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941480/header.jpg?t=1717360739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941480/header.jpg?t=1717360739",
+    "coop": false
   },
   {
     "appId": 2946010,
@@ -70623,8 +70614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Universe Wars is a multiplayer game similar to Plants vs. Zombies. Plants become evil Earthlings, and zombies become cuddly three-eyed aliens. And on the basis of &quot;Plants vs. Zombies&quot; and increased the multiplayer online, fashion system, formation evolution, protagonist system.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941600/header.jpg?t=1781015296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941600/header.jpg?t=1781015296",
+    "coop": true
   },
   {
     "appId": 2729940,
@@ -89192,15 +89183,6 @@ export const verifiedGames: Game[] = [
     "description": "Command humanity’s last defenses in a cinematic sci-fi tower defense demo. Build towers, deploy soldiers, choose your nation, and fight back against VAELRA’s hostile AI forces in the first mission of LAST RITE TD.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832690/eef75743a1a4153d7e1cdc8ef73085e9eca94ff8/header.jpg?t=1782386360"
-  },
-  {
-    "appId": 4850960,
-    "name": "The King Got Too Much Gold Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Your royal fountain spits out more gold than anyone could ever spend, and cleaning it up is somehow your job. Sweep coins, sell them, draft upgrades, hire goblins, trolls and a cat, unlock a big web of skills, then feed your whole fortune to the Glutton King. You can never lose. The gold never stops",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4850960/d46aef03cb19d7b86e81e072773b7c78fe3c2555/header.jpg?t=1782375579"
   },
   {
     "appId": 4825860,
@@ -134892,6 +134874,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Enjoy a free shoot'em up side-scrolling mini-game with the characters from the anime and JRPG DanMachi, and fight through stages of bullet hell and bosses!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446720/header.jpg?t=1792071151",
+    "coop": false
+  },
+  {
+    "appId": 4568930,
+    "name": "Scientific project: Optic Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Scientific Project: Optic is a first-person puzzle game that guides you through the history of optical science, from its philosophical origins to our modern understanding. Master the nature of light and solve puzzles inspired by real scientific discoveries.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568930/1bae89c374e1cb0fc8bec12824e7f348b200598f/header.jpg?t=1797841966",
+    "coop": false
+  },
+  {
+    "appId": 4700170,
+    "name": "Pin Money Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Turn a rundown neon bowling alley into a billion-dollar strike empire. Stack absurd multipliers, unlock powerful upgrades, expand to 7 simultaneous lanes, and break the economy in this incremental idle bowling game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700170/978f1ba886871a0a30c626114424b4c954aaf3b0/header.jpg?t=1780570558",
     "coop": false
   }
 ];
