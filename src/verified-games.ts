@@ -567,7 +567,7 @@ export const verifiedGames: Game[] = [
     "genre": "Симулятор · Стратегия",
     "description": "Проверьте свои навыки в симуляторе рынка.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1796978560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115550/972c3bd10f15c4ad5294629a4c56881faefe61f4/header.jpg?t=1797987523"
   },
   {
     "appId": 216150,
@@ -602,7 +602,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pick your favorite character, team up and fight to be the last ones standing in the new 24-player Battle Royale free to play game &quot;MY HERO ULTRA RUMBLE&quot;!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607250/609881717ea2123b86cc44909a60ebbc790e7c39/header.jpg?t=1796872820",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607250/609881717ea2123b86cc44909a60ebbc790e7c39/header.jpg?t=1797929173",
     "coop": true
   },
   {
@@ -674,7 +674,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The tactical depth and iconic heroes of a hardcore MOBA meets the explosive verticality of a 5v5 3D shooter.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/6fe96c50fc8e4bc6f001219761ca2b39784b99df/header.jpg?t=1797330296",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/961200/654fea97b0ca48e8898732810e86c9c14445caf5/header.jpg?t=1797951677",
     "coop": true
   },
   {
@@ -683,7 +683,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into the Musical World of My Singing Monsters! Breed them, feed them, listen to them sing! Breed &amp; collect a menagerie of Monsters, each a living instrument! Build your paradise across 35+ Islands, customize your world, and enjoy endless music! There's never a dull moment in the Monster World!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419170/bc3dd0c5c73e9d7aabcc969d2145af7a4f2bede0/header_alt_assets_61.jpg?t=1796828788",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419170/6071b052c9b0e2787aa24c7af98f6f94ce2d3c30/header.jpg?t=1796828788",
     "coop": true
   },
   {
@@ -701,7 +701,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blow off steam and tank turrets in a free-to-play online 7v7 tank shooter! Drive hundreds of tanks, from museum classics to &quot;did-that-ever-exist?&quot; specials, in quick 5 to 7-minute brawls packed with metal mayhem. Play solo or team up with a friend and enjoy smooth action even on modest hardware!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444200/9146297248ea533e5b7bfd90ddaa1972cec54354/header_alt_assets_23.jpg?t=1797028220",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444200/bd64dd64069d31a55e803ca181f4e1b6df7c9ae5/header.jpg?t=1797028220",
     "coop": true
   },
   {
@@ -863,7 +863,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the coziest way to kill your friends. Super Animal Royale is a 64-player, top-down 2D battle royale where adorably murderous animals fight tooth, claw, and machine gun. Then, relax in Super Animal World with fishing, hamsterball races, and story quests before the next fight to the death.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/56bd5baa509441fb10735b4489ba43ce12f71e3c/header_alt_assets_24.jpg?t=1796752112",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/6b36292298ca7a1daeffa9de2556a0b64e4002dc/header.jpg?t=1796752112",
     "coop": true
   },
   {
@@ -1152,7 +1152,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "AION 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original. PC only, on Unreal Engine 5.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/027b2394776a86e6a089bfc6acf7ea9e538cfdca/header.jpg?t=1797429672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377"
   },
   {
     "appId": 4262460,
@@ -51875,8 +51875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle through a dark fantasy world as a resurrected warrior king. Once loyal friends, you now serve at the mercy of Odious, a brilliant but corrupt sorcerer. Master tactical combat and magical artifacts in this challenging action RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2921550/header.jpg?t=1787547801"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2921550/header.jpg?t=1787547801",
+    "coop": false
   },
   {
     "appId": 3091400,
@@ -66095,8 +66095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mortuar is a 1-4 player Online co-op psychological horror game. Delve deep into Hoia Baciu Forest where eerie sightings and paranormal activity have transpired. Make use of various ghost hunting equipment to first identify the ghost's type, then attempt to banish it back to the afterlife.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2921000/header.jpg?t=1720558263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2921000/header.jpg?t=1720558263",
+    "coop": true
   },
   {
     "appId": 2940890,
@@ -70676,8 +70676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Building on the rich card entries of the first generation, this game innovatively incorporates the concept of projectiles. With strategic card combinations and projectile aiming and bouncing features, it guarantees you a refreshing, one-of-a-kind experience with no alternatives online!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920970/header.jpg?t=1777549635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920970/header.jpg?t=1777549635",
+    "coop": false
   },
   {
     "appId": 2920660,
@@ -70685,8 +70685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The doctors would like create new humans. Stronger, faster humans. But the humans will be zombies. The zombies killing the doctors! Your name is 'Joe'. You are Soldier. You travel the helicopter to Zombie Land, you must save the doctors and kill the zombies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920660/header.jpg?t=1714511652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920660/header.jpg?t=1714511652",
+    "coop": false
   },
   {
     "appId": 2890270,
@@ -70910,8 +70910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Drag objects (wooden boxes and triangles and other objects) to help the little dino throw the wooden ball into the water. And remember that dino can help you with tips (hints), skips and dino coins. 115 levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920490/header.jpg?t=1752801792"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920490/header.jpg?t=1752801792",
+    "coop": false
   },
   {
     "appId": 2877240,
@@ -93513,15 +93513,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831180/0ced4134ac25e50f0b8589ff176c4c67d1ead96f/header.jpg?t=1781562060"
   },
   {
-    "appId": 4829890,
-    "name": "Eatime Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Eatime is a Chinese-cuisine strategy puzzle about planning every minute. Arrange cooking steps on a timeline, manage chefs and cookware, combine tasks, and adapt your schedule so every dish is served at just the right moment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829890/587e607304f536e71acf3e3c4c03a4552af0a637/header.jpg?t=1787413214"
-  },
-  {
     "appId": 4607880,
     "name": "Lunar Chrysalis Demo",
     "kind": "demo",
@@ -93547,15 +93538,6 @@ export const verifiedGames: Game[] = [
     "description": "A card party game for 4 players with hidden roles and infection. One laptop on a shared screen, phones as controllers. No installs — just a browser and Wi-Fi.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843620/19d0a4a50132863d8a9fb7bb88995882e94dea94/header.jpg?t=1781407916"
-  },
-  {
-    "appId": 4829500,
-    "name": "Asteroid 69 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Demo version limits all Game Modes to 20 levels. Master the controls for the unique ships and flex your aim against waves of diverse Asteroids while using a variety of special weapons.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829500/f5c45f31da938f48e8f1fc701f3666d0ff554b53/header.jpg?t=1781402550"
   },
   {
     "appId": 4841050,
@@ -133202,15 +133184,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4830370,
-    "name": "Abyss Forge Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Abyss forge is a sci-fi match-and-merge roguelike set in deep space. Move tiles, create matches, merge modules, gather fuel, efficiency, research, and other resources, then shape your build through random upgrades as you push your ship deeper into unknown sectors.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830370/3e340bde924cbf566626931b8423ce57da269206/header.jpg?t=1781234620",
-    "coop": false
-  },
-  {
     "appId": 3882200,
     "name": "PLATONICA SPACE Demo",
     "kind": "demo",
@@ -134891,6 +134864,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "What if you could create your own constellations? A love story about Asian American identity, mental health, and stargazing.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430240/header.jpg?t=1678751031",
+    "coop": false
+  },
+  {
+    "appId": 4608570,
+    "name": "Screamer - Demo",
+    "kind": "demo",
+    "genre": "Racing",
+    "description": "Jump into the demo of Screamer and get a taste of the most brutal racing showdown!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4608570/76c4792bbdecd24b7156f7abd5a635194af4d76f/header.jpg?t=1779375884",
+    "coop": true
+  },
+  {
+    "appId": 4374560,
+    "name": "虚空斗盘 Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A high-contrast grid-based real-time combat Roguelike. Build unique tactics with attachments that affect all five inventory slots, adapt to timed events, calculate every stamina point, and survive randomized themed stages.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374560/bd838d31ba3ed4f341fea2668b3135c5fd38f6f0/header.jpg?t=1779558547",
+    "coop": false
+  },
+  {
+    "appId": 4748640,
+    "name": "Hanox Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Slide every block at once, stack them in the right weight order, and master elegant grid-based puzzles built around momentum, planning, and chain merges. Avoid invalid stacks, think several moves ahead, and turn each level into a perfectly crafted solution.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748640/50bedbd70a3515bc3af0c6f7413e750074a7b0d9/header.jpg?t=1779444214",
     "coop": false
   }
 ];
