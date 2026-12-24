@@ -5473,7 +5473,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The free demo of Wishing Well, a cozy first-person cleanup game: wake the grumpy old well, clean up the forest, make your first wishes, break the fallen log and meet the goose. Stay and clean the forest to 100%. The pond, the mine and the village wait in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5549340/a8ff0209a97f3d8795b5650e8f3024a77538d48d/header.jpg?t=1795693737"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5549340/a8ff0209a97f3d8795b5650e8f3024a77538d48d/header.jpg?t=1798112169"
   },
   {
     "appId": 5441390,
@@ -5598,7 +5598,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The demo of a pixel-art hack-and-slash: build your circuit, automate the fight, then let her grow stronger while you idle. Arrange glowing cubes to decide how Yura moves, which skills she casts and when. Play Acts 1 and 2 of a dreamlike, bittersweet story, and the rift down to depth 19.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1797140519",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1797958557",
     "coop": false
   },
   {
@@ -5743,7 +5743,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Explore a vast pixel-art MMORPG where adventure, progression, crafting, trading, PvE, and ranked PvP shape your journey. Play alone or with others, master your class, conquer powerful bosses, and build your legacy in the world of Elementys.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300300/2b529bcbcd27f2e44ede2cd1642c036eae54266f/header.jpg?t=1796823075"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300300/2b529bcbcd27f2e44ede2cd1642c036eae54266f/header.jpg?t=1797782306"
   },
   {
     "appId": 3920400,
@@ -5751,7 +5751,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Land of the Valiant blends RPG, survival, and life simulation in a multiplayer medieval world. Build, produce, trade, and survive in a player-driven economy where Khalendor becomes what its inhabitants make of it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/0e09e45adc0b38dceb2bb8221f6fd867f9a6021c/header.jpg?t=1797456063",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/0e09e45adc0b38dceb2bb8221f6fd867f9a6021c/header.jpg?t=1798042404",
     "coop": true
   },
   {
@@ -5796,7 +5796,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starcore is a free-to-play voxel fortress-defense roguelite. Build, mine, research, and fight escalating swarms solo or in four-player co-op. Wage team battles in Corenet, or create and share custom scenarios through Steam Workshop.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/609a030f46b38d1ecd120e3bc355429f5b84c70f/header.jpg?t=1796916717",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/609a030f46b38d1ecd120e3bc355429f5b84c70f/header.jpg?t=1797766921",
     "coop": true
   },
   {
@@ -37917,8 +37917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An idle RPG where your build does the adventuring. Forge and refine gear, grow ingredients, brew powerful cards, and watch your hero gather and fight. Plan each run, study your progress, and return stronger.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940000/09fbe343d6aace522181409550ce6378a448a170/header.jpg?t=1794342802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940000/09fbe343d6aace522181409550ce6378a448a170/header.jpg?t=1794342802",
+    "coop": false
   },
   {
     "appId": 3896240,
@@ -51102,8 +51102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Build and optimize your industrial empire in this grid-based idle game. Place factories, power plants, and research labs strategically to maximize efficiency through adjacency bonuses. Upgrade your buildings, manage power consumption, and watch your profits soar while you're away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940220/header.jpg?t=1739455097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940220/header.jpg?t=1739455097",
+    "coop": false
   },
   {
     "appId": 1827570,
@@ -54914,12 +54914,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 2940620,
-    "name": "Cards of Eternity: The Wheel of Time",
+    "name": "Cards of Eternity",
     "kind": "free",
     "genre": "Massively Multiplayer",
-    "description": "Cards of Eternity: The Wheel of Time is a strategic card game where players harness iconic characters, creatures, and the mystical forces of the One Power from the legendary fantasy world. Build decks, master unique abilities, and outplay opponents in dynamic, lore-rich battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940620/f5d2691dae0e5a4e396c84e9d0a07eb4318bd233/header.jpg?t=1797281066"
+    "description": "Cards of Eternity is a strategic card game where players harness iconic characters, creatures, and mystical forces. Build decks, master unique abilities, and outplay opponents in dynamic, lore-rich battles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940620/f5d2691dae0e5a4e396c84e9d0a07eb4318bd233/header.jpg?t=1797281066",
+    "coop": true
   },
   {
     "appId": 2478290,
@@ -59985,8 +59985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience the wonders of the Bible in a whole new way! Dive into captivating stories alone or with the whole family. Enjoy mini-games such as charades, quizzes, word searches, singing, painting, memorization, and would-you-rather questions. Read, reflect, and have fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938830/header.jpg?t=1748468559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938830/header.jpg?t=1748468559",
+    "coop": true
   },
   {
     "appId": 3172640,
@@ -63126,8 +63126,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Manage your ship and stations, become stronger and synergize ship subsystems to become powerful. Struggle on first levels with one mob of the same tech level for a good minute? Destroy legions of high-tier ships in seconds while tanking all in the late game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940120/header.jpg?t=1792062201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940120/header.jpg?t=1792062201",
+    "coop": true
   },
   {
     "appId": 2701510,
@@ -68472,8 +68472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Originally released in 2012, Loving Life is a non-fictional auto-biographical visual novel about Zhenghua Yang (Z) and the near-fatal incident which led to the founding of Serenity Forge. This is where it all began.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940450/header.jpg?t=1716223016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940450/header.jpg?t=1716223016",
+    "coop": false
   },
   {
     "appId": 2849430,
@@ -70137,8 +70137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Planetoid Evasion is a SCI-FI action shooter. You are controlling a swat member who was kidnapped by aliens and brought to their planet. Your goal is to escape the planet by any means necessary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940310/header.jpg?t=1715345147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2940310/header.jpg?t=1715345147",
+    "coop": false
   },
   {
     "appId": 2578690,
@@ -70164,8 +70164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After being left alone on a delivery ship, you find yourself on a space station that has gone to hell. Navigate through the dark corridors of the station while running and hiding from the dark forces in pursuit. Choose who you can trust, while uncovering the mystery of what happened.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2939780/header.jpg?t=1716395329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2939780/header.jpg?t=1716395329",
+    "coop": false
   },
   {
     "appId": 2740090,
@@ -70407,8 +70407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Cat Meoir: Feline Detective is an open world exploration game based in the heart of New York City during the early 1950's. The player must use their cat-like skills to solve puzzles, string together clues, and navigate the city to solve the case of their owners murder.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2939630/header.jpg?t=1716853698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2939630/header.jpg?t=1716853698",
+    "coop": false
   },
   {
     "appId": 2880180,
@@ -89023,15 +89023,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692930/b234adbffd6aa9270d5616b19b966d65d196585e/header.jpg?t=1796598964"
   },
   {
-    "appId": 4847250,
-    "name": "All But Weak Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "All But Weak is a Couch Coop Roguelite for 1 to 4 players. Mix elements, stack crazy weapon modifiers, and try to survive the madness with your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847250/07ec13a54a0b0a069c2b8bbbef209b7abd8da381/header.jpg?t=1786692624"
-  },
-  {
     "appId": 4882110,
     "name": "Copter Dude Demo",
     "kind": "demo",
@@ -89183,15 +89174,6 @@ export const verifiedGames: Game[] = [
     "description": "Cytokine Storm is a retro survival horror set inside a coma patient's body. Battle parasites, viruses, and a defective immune system to wake yourself up. Explore a surreal biological world where you must use your wits, weapons, and unique costumes to survive grotesque locations and puzzles.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873580/61429bdf7f421f5270ee0bb3d8d0e8f357ce4c09/header.jpg?t=1782400648"
-  },
-  {
-    "appId": 4848800,
-    "name": "Labyrinth of Doom Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dark fantasy dungeon crawler with real-time combat. Fight, scavenge, and outwit cunning bots or your friends in procedurally generated labyrinths. Grab what you can, kill who you must, and be the last one out. Full game: up to 10 players or bots, legendary artifacts, and dungeon co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848800/1903a97cbff6410d705fde929b9ab4568c058e47/header.jpg?t=1795029829"
   },
   {
     "appId": 4841010,
@@ -89759,15 +89741,6 @@ export const verifiedGames: Game[] = [
     "description": "Inspired by a famous poem from a legendary deceased American rapper, Roses In Concrete is an exercise in distilling a literary work into gameplay mechanics that reinforce its core message.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853550/a6f6d7e17de24b46778bc5551e462a5abc0f7152/header.jpg?t=1781668470"
-  },
-  {
-    "appId": 4846900,
-    "name": "Humble Abode & Strays Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A heartwarming idle game. You meet a group of stray cats in a shabby old room.Do nothing — just listen to the rain, rest with their purrs. Or pick up a brush and gently groom them. The fur balls you brush off are their thank-you gift to you.Use them to make this humble room a little warmer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846900/839100b03db5dc533d88a6e81ce192c4d4315f85/header.jpg?t=1787297154"
   },
   {
     "appId": 4850900,
@@ -130081,15 +130054,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4849170,
-    "name": "Diaspora Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849170/f722a3e4c25e9cb665100e79513f2aa1cae81117/header.jpg?t=1790366827",
-    "coop": false
-  },
-  {
     "appId": 5040410,
     "name": "TEXAS DOMINOES Demo",
     "kind": "demo",
@@ -132256,15 +132220,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The Witch’s Garden is a relaxing, slice-of-life gardening and crafting game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929670/header.jpg?t=1679692955",
-    "coop": false
-  },
-  {
-    "appId": 4846750,
-    "name": "World Order: Global Power Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Rule any nation in one of the most detailed geopolitical simulations ever created. Balance economics, diplomacy, military strategy, public opinion, and global power as you guide your country through an ever-changing world shaped by your decisions.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846750/7ef154f442b3efd4440cd2f64f0f71f802b2d4fc/header.jpg?t=1784439850",
     "coop": false
   },
   {
@@ -134892,6 +134847,51 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4718870/ff05190c2448aa601cf12a1713412059c1fe85af/header.jpg?t=1782376487",
+    "coop": false
+  },
+  {
+    "appId": 1425330,
+    "name": "Eye of the Beholder",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Step into war-torn enemy territory in this immersive VR game experience based on the Oscar-shortlisted documentary MY ENEMY, MY BROTHER (2015). EYE OF THE BEHOLDER is a 20 minute beta experience that subverts the war-game genre as players must choose to combat or collaborate with others.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425330/header.jpg?t=1607025308",
+    "coop": false
+  },
+  {
+    "appId": 1210930,
+    "name": "AIR WARS",
+    "kind": "free",
+    "genre": "Action",
+    "description": "AIR WARS is flight simulation game created with the history of air war. Board the aircraft that was actually used and feel the excitement of becoming a hero in history!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210930/header.jpg?t=1723603756",
+    "coop": false
+  },
+  {
+    "appId": 1215060,
+    "name": "A.V.I",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Explore the halls of a decrepit mansion and discover it's horrifying secrets from the lens of a missing man's smartphone, revealing his fate and the fate of the family that populated this ominous manor.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1215060/header.jpg?t=1610482069",
+    "coop": false
+  },
+  {
+    "appId": 1384620,
+    "name": "Ninja Hanrei",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Ninja Hanrei is a 2D run and gun Platformer game inspired on Ancient Japan but with Super Powers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384620/header.jpg?t=1654115665",
+    "coop": false
+  },
+  {
+    "appId": 1446720,
+    "name": "Is It Wrong to Try to Shoot 'em Up Girls in a Dungeon?",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Enjoy a free shoot'em up side-scrolling mini-game with the characters from the anime and JRPG DanMachi, and fight through stages of bullet hell and bosses!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446720/header.jpg?t=1792071151",
     "coop": false
   }
 ];
