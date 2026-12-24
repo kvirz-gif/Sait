@@ -2166,8 +2166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ready, Set, Rumble! Join Sonic in this intense arcade royale game set in Dr. Eggman's diabolical Toy World. Collect legendary skins, all-new emotes, and build skills as you progress through this action-packed game! Mayhem is best with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951690/29a32f8a4774082783c5faf217423d88b78028f0/header.jpg?t=1792742408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951690/29a32f8a4774082783c5faf217423d88b78028f0/header.jpg?t=1792742408",
+    "coop": true
   },
   {
     "appId": 1714040,
@@ -9244,7 +9244,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy desktop companion where your time becomes part of your collection. Decorate your room, collect Steam Inventory collectibles, trade on the Steam Community Market, visit other players' cozy spaces, and grow your collection while you work or study.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957510/400423cdab2d6ae1bd63c94889ba46481eaf2059/header.jpg?t=1797412727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957510/400423cdab2d6ae1bd63c94889ba46481eaf2059/header.jpg?t=1797682501"
   },
   {
     "appId": 4337270,
@@ -9495,7 +9495,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "God's League, a completely free to play game featuring combat, weapons, armors, angels, and supernatural abilities. Bible verses are in the game and as a passion project, I dedicate it to Jesus as my Lord and savior. Also, it is set in a fictional New Jerusalem, which I created as gift to God.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758690/e09e2980d168d118d17322115cdb153d1aa970bf/header.jpg?t=1795224886",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758690/e09e2980d168d118d17322115cdb153d1aa970bf/header.jpg?t=1797864861",
     "coop": false
   },
   {
@@ -9604,7 +9604,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "全球華人專屬！末日廢墟×日系萌娘，打造你的最強戰姬軍團！這是一款獸娘，機械妹，克蘇魯，福利拉滿的美少女養成策略卡牌遊戲！",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977680/b095f28e90f9942985d1b591ee2aaebf166a7a97/header.jpg?t=1795585583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977680/b095f28e90f9942985d1b591ee2aaebf166a7a97/header.jpg?t=1798031411"
   },
   {
     "appId": 4484750,
@@ -46062,8 +46062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Choose from a variety of “Nanika,” each with unique skills, and build your very own original deck to challenge other players. Merge identical Nanika to evolve them, master the perfect timing for skill activation, and aim for victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952070/e90c754234132ae6f7fbe582aae2be1dd9706557/header.jpg?t=1749437153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952070/e90c754234132ae6f7fbe582aae2be1dd9706557/header.jpg?t=1749437153",
+    "coop": true
   },
   {
     "appId": 3645180,
@@ -66321,8 +66321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Survive with Ziggy through the challenges of a carioca marine life in search of its ideal mate. Take the opportunity to learn more about the life of a seahorse and its daily challenges, as well as predators and prey!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950040/header.jpg?t=1720147418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950040/header.jpg?t=1720147418",
+    "coop": false
   },
   {
     "appId": 3044180,
@@ -67311,8 +67311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Archipelago is a fast paced movement roguelike set on a cluster of floating islands. Slash, slice, and dash your way through the sky to challenge the final boss. Will skill alone allow you to prevail?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952580/header.jpg?t=1718159366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952580/header.jpg?t=1718159366",
+    "coop": false
   },
   {
     "appId": 2805390,
@@ -68499,8 +68499,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "'Shoot or Die' is a thrilling 2D shooting game where you take on the role of the last human survivor facing a robotic uprising. Arm yourself with powerful weapons, such as the Fireball and Shield, and utilize game-changing perks, to navigate dynamic battlefields and outwit cunning enemy droids.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951560/header.jpg?t=1732032990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951560/header.jpg?t=1732032990",
+    "coop": false
   },
   {
     "appId": 2942980,
@@ -70011,8 +70011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You're an ex-pirate stranded on a mysterious island and you need to hunt and build houses to survive. You must face challenges and enemies. You must solve mysteries and open locked doors. Explore this mysterious island alone or with other pirate friends",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950820/header.jpg?t=1794429948"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950820/header.jpg?t=1794429948",
+    "coop": true
   },
   {
     "appId": 2812490,
@@ -70038,8 +70038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become a future AI and delve into 3D bullet hell action in an advanced lab. Combine various modules, repeat combat training, enhance stats with research points, and earn achievements to develop your unique combat style. Enjoy overcoming waves of enemies and defeating bosses within time limits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952090/header.jpg?t=1795891555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952090/header.jpg?t=1795891555",
+    "coop": false
   },
   {
     "appId": 1084840,
@@ -76997,15 +76997,6 @@ export const verifiedGames: Game[] = [
     "description": "TowOrbs is an incremental tower defense game where where you face down hordes of wolves. Master unique tower paths, unlock powerful permanent upgrades and slice through your foes with spinning orbs of destruction!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049650/3f4e05c0de859dc4cfa550ae7583c0f947220874/header.jpg?t=1796971922"
-  },
-  {
-    "appId": 4860280,
-    "name": "Marketfield Idle Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Marketfield Idle is all about growing crops, selling goods, cooking recipes, automating production, and prestige into stronger runs in a cozy incremental farming game with strategy paths, and lots of synergies to discover.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860280/96a8b1c9a69f2a8e60153775b602b34970eade13/header.jpg?t=1793717969"
   },
   {
     "appId": 4962110,
@@ -89329,15 +89320,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859560/a2521f684de0b8600dc05b335757d6b9bd493ee1/header.jpg?t=1782199482"
   },
   {
-    "appId": 4860190,
-    "name": "The Boo Club Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/bfbe9fe810a9843c0f88f4809cf6fe739a522ff0/header.jpg?t=1797268195"
-  },
-  {
     "appId": 4845410,
     "name": "Chop Loop Demo",
     "kind": "demo",
@@ -89516,15 +89498,6 @@ export const verifiedGames: Game[] = [
     "description": "Coiled Silence is a psychological horror demo about a night shift that starts ordinary and turns wrong. Work the restaurant, manage orders from your phone, and survive the atmosphere as messages and details stop lining up.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829260/6531732b07f45f316bf0175884d56d57a7e21e46/header.jpg?t=1781893142"
-  },
-  {
-    "appId": 4860300,
-    "name": "Backrooms: Splatter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860300/a19c68981fb5af4e707d6b5db68389d01952fa05/header.jpg?t=1789806829"
   },
   {
     "appId": 4811310,
@@ -134892,6 +134865,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The epic quest to fix a broken toilet seat and save the world is now in your hands! The hit Japanese comedy series &quot;The Benza&quot; continues in this FTP retro JRPG!!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449370/header.jpg?t=1663512320",
+    "coop": false
+  },
+  {
+    "appId": 3347840,
+    "name": "Orcania: Curtain Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Escape from the research facility and fight side by side with adorable android and therian companions against the dark side of the hidden society, and even the horrors that reason cannot contain. Set off change, uncover the truth of therian transformation, and bring a new dawn to the hidden world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347840/header.jpg?t=1786714594",
+    "coop": false
+  },
+  {
+    "appId": 4725390,
+    "name": "Librarian of Aquademia : The Forbidden Grimoire Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "An auto-2D side-scroller shoot'em up game that aims to be beginner-friendly for someone who has never experienced a shoot'em up bullet hell game before.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725390/a8e7ff672f7a701d20e06138dba195604ed16a45/header.jpg?t=1792330083",
+    "coop": false
+  },
+  {
+    "appId": 4720330,
+    "name": "Psalm 2 DEMO",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Demo version of a first-person psychological horror game in which the elevator is the only safe place. On each floor a new reality. On each floor a new inhabitant. Find him to continue the descent down.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720330/07311b83e6dd51942f4a563998300a0b59e4be16/header.jpg?t=1778676427",
     "coop": false
   }
 ];
