@@ -15445,8 +15445,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash the legend in this 3D Action RPG. Explore the American frontier as Paul Bunyan, collecting mystical Amber to fuel your transformation from a nimble woodsman into a colossal giant. Wield an axe and master the scale-shifting power of a folk hero to protect the land from primordial threats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2980140/7a7828fd9410ccc01a884bca4ab1c0913d294aa9/header.jpg?t=1780929429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2980140/7a7828fd9410ccc01a884bca4ab1c0913d294aa9/header.jpg?t=1780929429",
+    "coop": false
   },
   {
     "appId": 4154270,
@@ -17165,7 +17165,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try Gloamfall for free, on your own. Drop into Gloamwood Edge, a forest generated fresh for every round. Fight goblins and skeletons, loot chests and reach an extraction point before the fog closes in. Die, and you lose only what you found that round. Demo progress does not carry over.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585380/bd0fcee7e3ac5067002627beae5822199413ddfb/header.jpg?t=1795189901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585380/bd0fcee7e3ac5067002627beae5822199413ddfb/header.jpg?t=1798045313"
   },
   {
     "appId": 5579250,
@@ -24985,8 +24985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Spectral Realm is a top-down tower defense Rogue game, where players need to play the role of an astronaut who has just landed on a different planet to block a constant stream of attacking native creatures and continuously strengthen themselves with the gems contained within their bodies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978370/14394c8afe7b3ac8dd37701f6de953a822f46639/header.jpg?t=1771773264"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978370/14394c8afe7b3ac8dd37701f6de953a822f46639/header.jpg?t=1771773264",
+    "coop": false
   },
   {
     "appId": 3775160,
@@ -39250,8 +39250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A Wild West PvP shooter for LAN parties. Drunken bounty hunters battle it out in an abandoned forest village - no automatic weapons, just grit, guts, and old-school gunfights.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978120/6f7fd867d9b19bab4916ab3ce5785d180167932c/header.jpg?t=1752532452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978120/6f7fd867d9b19bab4916ab3ce5785d180167932c/header.jpg?t=1752532452",
+    "coop": true
   },
   {
     "appId": 3525350,
@@ -45910,8 +45910,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Build your dream Food Truck, Conversion van, or Trailer! Customization – Resize, recolor, and tweak objects to fit your vision perfectly. Undo &amp; Redo System – Easily correct mistakes or experiment with different layouts.💰 Real-time Price Calculation – Track material costs as you build",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977850/c771c31eca3097267d85a8f62fc47a0774261442/header.jpg?t=1746098055"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977850/c771c31eca3097267d85a8f62fc47a0774261442/header.jpg?t=1746098055",
+    "coop": false
   },
   {
     "appId": 3645090,
@@ -58132,8 +58132,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You've mysteriously awoken on an isolated island on an unknown world. A corrupting force spreads through the island, leaving only a short amount of time to learn about the islands mysteries... Who will you meet? What will you learn? Are you ready to see the world die?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977770/header.jpg?t=1763517450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977770/header.jpg?t=1763517450",
+    "coop": false
   },
   {
     "appId": 2956760,
@@ -59661,9 +59661,9 @@ export const verifiedGames: Game[] = [
     "name": "Gudrun's Solitaire Duel",
     "kind": "free",
     "genre": "Free To Play",
-    "description": "Two-player online solitaire duel.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979890/header.jpg?t=1797001442"
+    "description": "Server is down for the time being. Two-player online solitaire duel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979890/header.jpg?t=1797001442",
+    "coop": true
   },
   {
     "appId": 2543210,
@@ -60166,8 +60166,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Onekind is a 3-10 player social deduction game set on a farm. Among the peaceful animals, there are evil creatures hiding, causing chaos and messing with the hunter’s mind. Luckily, there’s a hunter, a former wizard, ready to hunt them down. Get ready for some fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978220/header.jpg?t=1732304168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978220/header.jpg?t=1732304168",
+    "coop": true
   },
   {
     "appId": 2270570,
@@ -62623,8 +62623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Armadillo Assault is a multiplayer, action-platformer shooter, inspired by the glory days of couch multiplayer fun. Re-creating the magic of local multiplayer in an online environment, Armadillo Assault offers a unique experience for players looking to have action-packed group fun with friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979300/header.jpg?t=1731885317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979300/header.jpg?t=1731885317",
+    "coop": false
   },
   {
     "appId": 3103760,
@@ -62731,8 +62731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Whisker President is a comedic, casual point-and-click game set in a cartoon style oval office. Armed with only a laser pointer and some glue, help the purresident achieve political success by making him stamp the bills, all while ensuring that distractions don't get in the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977800/header.jpg?t=1723878008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2977800/header.jpg?t=1723878008",
+    "coop": false
   },
   {
     "appId": 2684080,
@@ -64306,8 +64306,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take control of a capable combat frigate with your friends in Contingency Plan, a VR multiplayer co-op sci-fi spaceflight game about taking contracts and making money.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978510/header.jpg?t=1797661546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2978510/header.jpg?t=1797916768",
+    "coop": true
   },
   {
     "appId": 2699250,
@@ -129839,15 +129839,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4890300,
-    "name": "Mining Away! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mining Away! is a short incremental game in which you mine ores, collect resources, progress through the vast skill tree, find rare relics, and unlock powerful pickaxes!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890300/b1ea405094a45ad4055664855ebef2f765e2758e/header.jpg?t=1785855543",
-    "coop": false
-  },
-  {
     "appId": 4839980,
     "name": "Starving Shadows Demo",
     "kind": "demo",
@@ -131054,15 +131045,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4888190,
-    "name": "故地春寻 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888190/b5aa53e4c20fb4b228799f02483f80f0e0950f3c/header.jpg?t=1783476003",
-    "coop": false
-  },
-  {
     "appId": 4904610,
     "name": "Memoirs Demo",
     "kind": "demo",
@@ -131348,15 +131330,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Small minigame experiments of differing genres rendered in low poly graphics in Virtual Reality. intended to convey a &quot;retro VR&quot; feel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801460/header.jpg?t=1673114253",
-    "coop": false
-  },
-  {
-    "appId": 4889570,
-    "name": "Catopia Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A desktop pet sim where a pixel cat lives on your wallpaper while you work. Choose one of five cats — Cheese, Cloud, Pumpkin, Cotton, or Oreo. Feed, play, wash, and pet to build affection. Neglect its health and it falls ill; neglect its heart and it walks away for good.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4889570/fbb2ec9e9c9f10f0da9647c8e5df6e93ed3d3ccc/header.jpg?t=1796083543",
     "coop": false
   },
   {
@@ -134893,6 +134866,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "《lovely bakery》 is a cozy decorating game inspired by miniature houses. Step into bakery venues of various themes, arrange all kinds of items freely, turn an empty little house into your own private world, and enjoy relaxing and pleasant leisure time.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668500/4edb07997a7304482bf46eec10edac6101db7dc5/header.jpg?t=1780480010",
+    "coop": false
+  },
+  {
+    "appId": 1389510,
+    "name": "Souls Lore",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "This is a sample game created in &quot;RPG Maker MZ&quot; by Douraku. Equip souls to unlock new powers and fight the aliens in this traditional RPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389510/header.jpg?t=1666080671",
+    "coop": false
+  },
+  {
+    "appId": 1389430,
+    "name": "Trash Can Dungeon - Battle Against The ZOO",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "This is a sample game created in &quot;RPG Maker MZ&quot; by Shitsudo Kei. Keep the peace in Neo Tokyo in this Dungeon Action RPG",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389430/header.jpg?t=1666080591",
+    "coop": false
+  },
+  {
+    "appId": 1389420,
+    "name": "Luise and Secret Basement Rooms",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "This is a sample game created in &quot;RPG Maker MZ&quot; by Sasuke KANNAZUKI. Follow daydreamer Luise in her adventures in this traditional fantasy RPG.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389420/header.jpg?t=1666080510",
     "coop": false
   }
 ];
