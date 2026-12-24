@@ -14132,7 +14132,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Looks Fine on Paper is a spatial logic puzzle game. Deduce each room's shape and position from area requirements and clues. Resolve interconnected constraints involving rooms, doors, windows, and furniture. Every decision can affect the entire layout. Can you satisfy every condition at once?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440040/171ea38a07c4de050c2251914ecec4f15b7dc685/header.jpg?t=1796457270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440040/171ea38a07c4de050c2251914ecec4f15b7dc685/header.jpg?t=1798056742"
   },
   {
     "appId": 5173380,
@@ -14267,7 +14267,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down zombie survival game for solo or online co-op play with up to 8 players. Scavenge a procedural world by day: craft, farm, fortify and level skills as you use them. Five days to prepare, then one night against a horde you can't hide from. Can you make it to sunrise?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372800/bb2cb682210bf3ae355d94c62fcf5910d518e9a0/header.jpg?t=1797093355"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372800/bb2cb682210bf3ae355d94c62fcf5910d518e9a0/header.jpg?t=1798140831"
   },
   {
     "appId": 5483340,
@@ -14276,7 +14276,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Try the opening of Video Game Store: Tidy Up. Clean discs and manuals, rebuild retro games and start putting a chaotic shop in order. The same gameplay as the full game, with an earlier stopping point.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483340/a656ff1c517172a8d1e303eb58fdf366ebcb2436/header.jpg?t=1796388136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483340/a656ff1c517172a8d1e303eb58fdf366ebcb2436/header.jpg?t=1798053572"
   },
   {
     "appId": 5449990,
@@ -14294,7 +14294,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418960/74b3349abe86882369b9ae78a0fb9bbc6393e9f3/header_alt_assets_1.jpg?t=1796552441"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418960/7c83128b5b9c1715db21cac68a6e8f8a6968a872/header.jpg?t=1796552441"
   },
   {
     "appId": 5479200,
@@ -14303,7 +14303,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479200/57f915e34115341b3544994b6c88603a59f1eba8/header.jpg?t=1793301901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479200/4861abccba26fdc7798b6a2bd98c9efaec42932e/header.jpg?t=1797876018"
   },
   {
     "appId": 5490640,
@@ -14312,7 +14312,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The free demo of Mystical II: the filmed tutorial and the 10 stages of the Village. Buy the falling objects for a gold coin each, gather trios and pairs in your bag, then reveal them with the magnifier before a column overflows.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490640/ad6c3b708b7eae070dd2535e02ca8f725422ba5e/header.jpg?t=1795297822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490640/ad6c3b708b7eae070dd2535e02ca8f725422ba5e/header.jpg?t=1797767536"
   },
   {
     "appId": 3990720,
@@ -14510,7 +14510,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run a pirate tavern in this hectic but cozy time management game where everything you do is a minigame. Pour grog, grill your catch, fire kegs out to ships and throw out rowdy drunks.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487700/bd7e233e88e0738939e9070d0f4cacac12e9921c/header.jpg?t=1797547798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487700/bd7e233e88e0738939e9070d0f4cacac12e9921c/header.jpg?t=1797961949"
   },
   {
     "appId": 5435390,
@@ -14645,7 +14645,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Walk through a broken game with Yoka in this psychological horror visual novel. Move dialogue windows, peer through fragmented images, and read records no one answers. What you touch, preserve, or leave behind shapes your conversations and leads to six endings.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797550/6d3a0454709dd2754fd1c2462a9e7561ed316b9d/header.jpg?t=1789730536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797550/6d3a0454709dd2754fd1c2462a9e7561ed316b9d/header.jpg?t=1797942431"
   },
   {
     "appId": 4794200,
@@ -14717,7 +14717,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Friction is a new take on tag. Use your skills to dodge and juke other players in an obstacle filled map. Whoever earns the most amount of points in 2 minutes wins the round.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1783096451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1797709630"
   },
   {
     "appId": 4580920,
@@ -14780,7 +14780,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Dive into a beautiful yet deadly pixel deep sea and track unknown signals from the abyss. Manage oxygen, pressure, currents, and creatures while exploring. Capture life with a harpoon, find relics and chests, upgrade gear, and face hidden giants. The deeper you go, the greater the risk.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777880/80cbf2ad64ec33c91b619375041c20367152a60d/header.jpg?t=1797217673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777880/c7c049b19b6fa5e5b41740b44d2bda50ea511d5b/header.jpg?t=1798022186"
   },
   {
     "appId": 4018020,
@@ -49843,8 +49843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pilot mecha in rhythm-RPG dance battles in this free standalone adventure from the world of Steel Century Groove. Assemble a squad of colossal dancers and groove your way through a neon city where it's always night.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969180/header.jpg?t=1763095007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969180/header.jpg?t=1763095007",
+    "coop": false
   },
   {
     "appId": 3466230,
@@ -55351,8 +55351,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shepherds is a 3D, two-player co-op musical adventure game in which players control unlikely partners - a shepherd girl named Zoe and a magic wolf named Kin. Players must cleverly combining their unique mastery of musical melodies and distinctive movement styles to solve puzzles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969240/header.jpg?t=1756318919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969240/header.jpg?t=1756318919",
+    "coop": true
   },
   {
     "appId": 3214430,
@@ -58861,8 +58861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a cosmic heist in this zero-gravity adventure! Maneuver the galaxy as a sentient robot armed with a magnet, jetpack, and gravity boots. Your mission? Infiltrate facilities, find parts, and return life to your friend - while running from a mysterious company intent on shutting you down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968870/header.jpg?t=1728675822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968870/header.jpg?t=1728675822",
+    "coop": false
   },
   {
     "appId": 3251680,
@@ -67150,8 +67150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Light Reforged features Baldr, the god of wisdom and light, as he travels the Nine Realms to rid the world of technology that was designed by Loki and is slowly bewitching the realms. Exploring vibrant and technological worlds while defeating a variety of opponents.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967000/header.jpg?t=1718318018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967000/header.jpg?t=1718318018",
+    "coop": false
   },
   {
     "appId": 1653880,
@@ -67330,8 +67330,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A lo largo de este juego acompañarás a Galilei a través de ocho mundos para ayudarle a resolver ocho cuestiones relacionadas con el ámbito STEM (Science, Technology, Engineering y Mathematics).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967640/header.jpg?t=1718093490"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967640/header.jpg?t=1718093490",
+    "coop": false
   },
   {
     "appId": 2715810,
@@ -67852,8 +67852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "I like The Three Kingdoms since childhood, read The Three Kingdoms book, but also familiar with every plot, the first contact with the RPG game is deeply fascinated, with this game to express the three countries in my heart,exchange strategy group: 670267116",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967750/header.jpg?t=1717206540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967750/header.jpg?t=1717206540",
+    "coop": false
   },
   {
     "appId": 2603030,
@@ -68320,8 +68320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Phantom Watcher is a chilling horror-strategy game. Survive the haunted hospital’s mysteries, navigating ghostly behaviors in a unique CRT aesthetic. Each playthrough is a new eerie challenge. Dare to uncover the secrets?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968510/header.jpg?t=1719952634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968510/header.jpg?t=1719952634",
+    "coop": false
   },
   {
     "appId": 2549870,
@@ -80960,15 +80960,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4620470/2424bf75fecd5f41555a8ad3c268acbb6944a8aa/header.jpg?t=1785574845"
   },
   {
-    "appId": 4880520,
-    "name": "International Trading League Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "International Trading League is a massively multiplayer economic simulation where you build an industrial empire across the globe. Produce, trade, and dominate markets in real-world cities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880520/cc44a748b005d4970b32136687e33a0659730398/header.jpg?t=1785783773"
-  },
-  {
     "appId": 4911000,
     "name": "Soulcake DEMO",
     "kind": "demo",
@@ -85568,15 +85559,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911800/d001b2f4dd45b4b5d53b9d833f68df464e373333/header.jpg?t=1784281868"
   },
   {
-    "appId": 4878560,
-    "name": "Mind Gazing Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878560/2c165c6d0fb702fd1218584acbad16b405360336/header.jpg?t=1788996021"
-  },
-  {
     "appId": 4847240,
     "name": "Age of Legacy Demo",
     "kind": "demo",
@@ -88896,15 +88878,6 @@ export const verifiedGames: Game[] = [
     "description": "Try a cozy crafting RPG about restoring rough gems by hand, fulfilling guild requests, and growing a humble workshop into a rising atelier. This demo includes the opening stretch of The Crystal Atelier through the end of Act 1.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880710/46d3fc7d72821622223bf444151c20d4dd060308/header.jpg?t=1784783457"
-  },
-  {
-    "appId": 4879440,
-    "name": "1997 Reloaded Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A free 15-minute taste of 1997 RELOADED. Dive into an alternate 90s analog mystery, test the vintage answering machine mechanics, and feel the pulse of the Roxyverse before the first major cliffhanger hits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879440/3f145e411b6e35070831239a1f7236b5dcb80ba6/header.jpg?t=1782403416"
   },
   {
     "appId": 4873580,
@@ -130973,15 +130946,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4879270,
-    "name": "UrbanRail Metro Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879270/d32dc6545635a52ca8ef365dca4e89bae9e4d3d7/header.jpg?t=1784074741",
-    "coop": false
-  },
-  {
     "appId": 1971560,
     "name": "A Steak Temple Panic",
     "kind": "free",
@@ -134893,6 +134857,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fast-paced, Fluid Movement-FPS-Platformer🩸SPLATTER surfaces with your foe’s BLOOD. Move onto Zones of BLOOD to SOAK it up and keep fighting. Touch that BLOOD to ALTER {YOU} and your Weapons. [THE MEGASTRUCTURE] created you to stop them. Beckon our Extinction.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634350/feaa96be8c40d4545b8983f7190d3adfb2599809/header.jpg?t=1794972085",
+    "coop": false
+  },
+  {
+    "appId": 1395630,
+    "name": "Cute dragon Yongyong",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "a simple but difficult puzzle game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1395630/header.jpg?t=1612195159",
+    "coop": false
+  },
+  {
+    "appId": 1397710,
+    "name": "Operation TP",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A Post-Apocalyptic store run gone wrong, keep moving, don't get hit, get that TP!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397710/header.jpg?t=1663867121",
+    "coop": false
+  },
+  {
+    "appId": 838190,
+    "name": "Hidden Protector : ROADTRIP (Preface)",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A cinematographic visual novel, that tells the story of a roadtrip between a man and an artificial intelligence.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838190/header.jpg?t=1625936559",
+    "coop": false
+  },
+  {
+    "appId": 1407240,
+    "name": "Landing",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Conquer gravity and land a rocket on the platform. And over and over again. But conditions will change, and the path is not always clear.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407240/header.jpg?t=1626533637",
     "coop": false
   }
 ];
