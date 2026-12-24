@@ -10062,7 +10062,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Every voice at this table could be lying. Take a hidden role, choose what to reveal, and vote out whoever you can't trust—while secret moves play out at Night. A noir social deduction game played online over voice chat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870940/3eb2ae2c30ee5326955b9496aa93a4eb36e1f27a/header.jpg?t=1796171585",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870940/3eb2ae2c30ee5326955b9496aa93a4eb36e1f27a/header.jpg?t=1797680440",
     "coop": true
   },
   {
@@ -10099,7 +10099,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Play the first three tables of the summer free: the toy town on the playroom rug, the train set in the attic and the kitchen table. Learn every order in BOOT CAMP, then set out your green plastic army against your big brother's tan one - and watch the houses come down.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518550/9e935243bdd88da0798d01f51b3274deca72ca89/header.jpg?t=1796563245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518550/9e935243bdd88da0798d01f51b3274deca72ca89/header.jpg?t=1798111530"
   },
   {
     "appId": 5490490,
@@ -55818,8 +55818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wake up, it’s time for the real nightmare to begin. Make your way through a terrorizing house, uncover the secrets of a haunted hospital, fight through hordes of the undead, and try to escape Nightmare House.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2954780/header.jpg?t=1786144527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2954780/header.jpg?t=1786144527",
+    "coop": false
   },
   {
     "appId": 3099690,
@@ -61222,15 +61222,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089620/5de2649313438eae4d610976f66d5e78675c2da1/header.jpg?t=1792756079"
   },
   {
-    "appId": 4861930,
-    "name": "Mancalero Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Plan one perfect move and watch it chain into millions of points. Mancalero is a roguelike built on Mancala, the board game of moving stones from pit to pit. Collect marbles that burn, multiply and swallow whole pits, build a combo engine and climb 3 tables, each with a boss that changes the rules.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861930/4bab4bcd622d6a88a4d6d461421eaa737990616e/header.jpg?t=1794493489"
-  },
-  {
     "appId": 5088550,
     "name": "linger",
     "kind": "demo",
@@ -62838,8 +62829,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "“WOW,you can really dance!” Welcome to IDOL PARTY. Immerse yourself in dance and song to find friends in this social game. Charm your love with moves and melodies, pledge togetherness, marry, and start a family. Tired? Farm or play mini-games for endless fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955300/d733d703a5f4877476ccff3d649b9e83b86b35b9/header.jpg?t=1761047503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955300/d733d703a5f4877476ccff3d649b9e83b86b35b9/header.jpg?t=1761047503",
+    "coop": true
   },
   {
     "appId": 3068300,
@@ -63198,8 +63189,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this mechanically challenging 2D hack and slash game, survive through waves of enemies in an ever increasing difficulty, having the satisfaction of feeling your improvement as you learn the enemies and adopt new strategies to deal with them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952910/header.jpg?t=1726266320"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952910/header.jpg?t=1726266320",
+    "coop": false
   },
   {
     "appId": 3056310,
@@ -67590,8 +67581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lifting Unlimited is a fun, fast-paced, strategic lifting game. Train in the Bench Press, Squat, and Deadlift to increase your total through difficult progression. Compete in state, national, and international competitions to set Earth-shattering Records! Start your weightlifting journey today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953600/header.jpg?t=1717707597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953600/header.jpg?t=1717707597",
+    "coop": false
   },
   {
     "appId": 2988850,
@@ -67905,8 +67896,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump, slide, and smash your way through an arena of blood thirsty robots in Off Air. A first person shooter where there are only two rule: Survive and Smile for the camera. Use your wits and speed and dodge around waves of enemies in an ever devolving world of chaos and lead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955060/header.jpg?t=1717197524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955060/header.jpg?t=1717197524",
+    "coop": false
   },
   {
     "appId": 2930660,
@@ -68166,8 +68157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Collect banknotes to survive. Deposit 100 million into the ATM to survive. Avoid dangers such as TVs that will kill you if you look at them and floating dangerous objects. Explore while avoiding dangers such as yellow panels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952860/header.jpg?t=1753364809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952860/header.jpg?t=1753364809",
+    "coop": false
   },
   {
     "appId": 2633330,
@@ -68328,8 +68319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to your endless summer! Escape its influence before the town of Siren's Call erases you completely. This version of the game is a free prologue and covers the first part of this story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952590/header.jpg?t=1727853397"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2952590/header.jpg?t=1727853397",
+    "coop": false
   },
   {
     "appId": 2925410,
@@ -70029,8 +70020,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hell Miners is an action-packed 2D platformer roguelite where you dodge traps, defeat monsters and collect gold to build on your arsenal of powers, all while ascending to greater heights!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955410/header.jpg?t=1715588517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955410/header.jpg?t=1715588517",
+    "coop": false
   },
   {
     "appId": 2952090,
@@ -70254,8 +70245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing color by numbers game! Color with your friends! Lots to paint! No hidden fees!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953230/header.jpg?t=1725004184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953230/header.jpg?t=1725004184",
+    "coop": true
   },
   {
     "appId": 2949250,
@@ -85378,15 +85369,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4586150/bf5e51d63b69aa664d59a051c0a440e552ae46df/header.jpg?t=1797451874"
   },
   {
-    "appId": 4861960,
-    "name": "S.K.R.U.B. Squad Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861960/a7d1f3d1f021dd6ff0985c211caf8ce7b6b5d278/header.jpg?t=1790267806"
-  },
-  {
     "appId": 4859410,
     "name": "Sword of Ace Demo",
     "kind": "demo",
@@ -88447,15 +88429,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4283020/7b43f869fa8a1ea787bea717f6fb0bce3d750186/header.jpg?t=1783153138"
   },
   {
-    "appId": 4861940,
-    "name": "Chronocide Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861940/e57f76b68182a37f9426fa084ec99158b1cf7c2b/header.jpg?t=1792191335"
-  },
-  {
     "appId": 4881290,
     "name": "DEMØNS GATE & Paintball Ops Demo",
     "kind": "demo",
@@ -89293,15 +89266,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4635640/2b78774b403f8cb5d64a0fdaff1915b4003ece12/header.jpg?t=1791476369"
   },
   {
-    "appId": 4862640,
-    "name": "Big Breakfast 2 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Play the demo of Big Breakfast 2, featuring the first two dungeons of the game! Play through the first steps of the critically acclaimed turn-based RPG, Big Breakfast 2 In a world without Breakfast, one man decides to challenge fate!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4862640/a3d9fe1a3c425d8a6c697da19e99bb3bd876b8c2/header.jpg?t=1782288620"
-  },
-  {
     "appId": 4782110,
     "name": "Deep Space Survivor: Endless Starfield Demo",
     "kind": "demo",
@@ -89327,15 +89291,6 @@ export const verifiedGames: Game[] = [
     "description": "A 3D incremental lumberjack game where every tree changes the way you play. Unlock unique tree mechanics, control which trees appear with runes and upgrade beavers to automate your harvest.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845410/58e05b12029f3759d3f2c2e0651ba0b1dc0639bf/header.jpg?t=1797594489"
-  },
-  {
-    "appId": 4862860,
-    "name": "Oro Cade Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Master ORO CADE, a relaxing 3D logic puzzler. Target color groups to clear the board, but don’t break the chain or blocks will reappear! Demo contains 10 of 70 handcrafted levels, 3 modes of difficulty and a dynamic soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4862860/f4bce39ee7a240bbf058b1225fab664aaad400e4/header.jpg?t=1790544933"
   },
   {
     "appId": 4843950,
@@ -131998,15 +131953,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4862870,
-    "name": "SYSCALL: RING ZERO Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4862870/63396cba2ef5a6d0570c218ab9da40d56e8f9f14/header.jpg?t=1787732101",
-    "coop": false
-  },
-  {
     "appId": 4860210,
     "name": "Tales of the Trade Demo",
     "kind": "demo",
@@ -134892,6 +134838,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Demo version of a first-person psychological horror game in which the elevator is the only safe place. On each floor a new reality. On each floor a new inhabitant. Find him to continue the descent down.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720330/07311b83e6dd51942f4a563998300a0b59e4be16/header.jpg?t=1778676427",
+    "coop": false
+  },
+  {
+    "appId": 578060,
+    "name": "Noda",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Noda is a space to build and share 3D mental models – mind maps, storyboards, network or flow diagrams, project plans – to enhance productivity, understanding and awareness.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578060/header.jpg?t=1675810088",
+    "coop": false
+  },
+  {
+    "appId": 1419580,
+    "name": "ToVer Defense",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Do your best to defend your virtual castle from enemies trying to invade it! Can you get the most out of resources such as crossbow, teleportation and... magic?!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1419580/header.jpg?t=1603384510",
+    "coop": false
+  },
+  {
+    "appId": 1443190,
+    "name": "Knights of Grumthorr",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Real-time strategy and tactics in a fantasy world of knights and magic! Command heroes, soldiers and mages to battle against the armies of darkness. Grumthorr needs you!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1443190/header.jpg?t=1618382468",
+    "coop": false
+  },
+  {
+    "appId": 1434340,
+    "name": "Insect Adventure Demo",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fast-paced, action packed metroidvania-styled goodness that does not hold back! Explore a massive world as you battle against hoards of crawling, rolling and flying insects.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434340/header.jpg?t=1603252904",
+    "coop": false
+  },
+  {
+    "appId": 1425240,
+    "name": "Match It!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Simple but fun... how fast can you clear the dome of blocks! Built for VR-only, and it's a great game for people who don't like a lot of motion. Requires two controllers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425240/header.jpg?t=1603245750",
+    "coop": false
+  },
+  {
+    "appId": 1432620,
+    "name": "Aimi",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Memories swirl all around you...Or are these memories? Familiar faces and places you think you remember but somehow now seem so different. Why are you here? Where is here?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432620/header.jpg?t=1674634867",
     "coop": false
   }
 ];
