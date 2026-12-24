@@ -54143,8 +54143,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lost and alone in a cave, you start your adventure jumping and ducking your way through enemies and different environments. Collect coins to upgrade your player &amp; unlock new abilities and cosmetics. Maybe then you will become the top traveler...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915060/header.jpg?t=1735275913"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915060/header.jpg?t=1735275913",
+    "coop": false
   },
   {
     "appId": 3116920,
@@ -54872,8 +54872,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Big Chief embarks on a quest for justice &amp; cold hard cash in this retro brawler. Packed with eye-popping pixel art, 8-bit bangers, &amp; a Singaporean twist, it’s as bizarre as beat ‘em ups get. Welcome to Owe Money Pay Money (O$P$)!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915390/header.jpg?t=1737688692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915390/header.jpg?t=1737688692",
+    "coop": false
   },
   {
     "appId": 3252770,
@@ -58067,8 +58067,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deadzone Blackout, the First Game from Mozambique on Steam! Face up to 100 Players, Communicate via VOIP and Activate Your Protection Wall to Dominate the Battlefield. Get Ready for This Intense Shooter Game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915590/feee31eea7df1c7da7a1ac920c0a83099393978b/header.jpg?t=1773473273"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915590/feee31eea7df1c7da7a1ac920c0a83099393978b/header.jpg?t=1773473273",
+    "coop": true
   },
   {
     "appId": 2755310,
@@ -62450,8 +62450,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the magical world of Sorelle: a whimsical 3D puzzle-platformer that immerses you in the magical seaside town of Isola Chiara. Play as sisters Alessandra, Bella, and Capri as you explore the magic of sisterhood in a puzzle-solving adventure to restore magic and save the summer festival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916580/header.jpg?t=1724655623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916580/header.jpg?t=1724655623",
+    "coop": false
   },
   {
     "appId": 3142570,
@@ -66761,8 +66761,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Atlas Online, the 2D MMORPG pirate game! In this exciting pirate adventure, fight for your own glory, conquer islands with your alliance, embark on new adventures, and rule the seas!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916620/header.jpg?t=1737839783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916620/header.jpg?t=1737839783",
+    "coop": true
   },
   {
     "appId": 3001900,
@@ -67598,8 +67598,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A dark, psychological romance VN about a British ghost who has haunted you since childhood. When you get close to a new boy at college, he starts to get possessive, and the mind games begin!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914960/df44ad902ad8f01327f0c81535105640c9ab5c2b/header.jpg?t=1789099191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914960/df44ad902ad8f01327f0c81535105640c9ab5c2b/header.jpg?t=1789099191",
+    "coop": false
   },
   {
     "appId": 2953600,
@@ -68408,8 +68408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Turn-based strategic card battle game. Collect cards, develop your unique deck and strategy, and have a fun PvP match with players all over the world!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915450/header.jpg?t=1716345290"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2915450/header.jpg?t=1716345290",
+    "coop": true
   },
   {
     "appId": 2919980,
@@ -68453,8 +68453,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "There are things that often fail on nothing but themselves. Is there even a way out? Playing Kafka is a narrative adventure full of impenetrable schemes, insidious plot twists and conversations that slip out of hand. Based on Kafka’s life and his work, developed with Kafka experts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2911850/header.jpg?t=1734535695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2911850/header.jpg?t=1734535695",
+    "coop": false
   },
   {
     "appId": 2834430,
@@ -68471,8 +68471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a hauntingly beautiful journey in Interweaver, a whimsical puzzle platformer. Play as the Weaver, a necromancy student on a quest to rescue familiars from the clutches of Sepultus Academia. Unravel mysteries and use magic to weave your way through captivating landscapes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916270/header.jpg?t=1716234603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916270/header.jpg?t=1716234603",
+    "coop": false
   },
   {
     "appId": 2940450,
@@ -81318,15 +81318,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867510/985832d91d1f08cb51229ddc421053a796d702e0/header.jpg?t=1793763297"
   },
   {
-    "appId": 4823860,
-    "name": "Roomrush Racer Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Experience the fast-paced chaos of Roomrush Racer in this free demo. Race across 3 room-sized tracks, choose from several hover racers, use wild items, and play solo or with up to 4 players in local split-screen.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823860/9f3593c700d816a7960d85a6f3e1db99d762444e/header.jpg?t=1790803896"
-  },
-  {
     "appId": 5007130,
     "name": "Ardent Wilds Demo",
     "kind": "demo",
@@ -88939,15 +88930,6 @@ export const verifiedGames: Game[] = [
     "description": "A survivors-like game with side-scrolling action combat. Slash, dodge, and mow down endless monsters in a gothic horror castle. Upgrade with every choice, snowball out of control, and survive until the very end.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844530/9c880185712e605c31b18dcc4d06cf555387991b/header.jpg?t=1794984198"
-  },
-  {
-    "appId": 4823210,
-    "name": "Prison Chain: The Unredeemed Thought Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the demo of Prison Chain: The Unredeemed Thought — a psychological suspense visual novel about sin and redemption. You wake up in an unfamiliar living room. Two silent men stand beside you. Every choice changes their &quot;sin value&quot; and leads to a different ending.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823210/70a1bfabc8c02898bafee9b5449d3c36133664be/header.jpg?t=1782868239"
   },
   {
     "appId": 4884870,
@@ -131277,15 +131259,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4822750,
-    "name": "Gun Restoration Shop Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "In This demo experience the core gameplay of Gun Restoration Shop Simulator. Inspect damaged firearms, remove rust, replace broken parts, and restore them using hands-on workshop tools.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822750/4cd363ba610b5e4a48e7a967647a46f4fb0b731e/header.jpg?t=1792637924",
-    "coop": false
-  },
-  {
     "appId": 2654750,
     "name": "Grimoire Demo",
     "kind": "demo",
@@ -131979,15 +131952,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4823800,
-    "name": "Observe. Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Eliminate multiple levels of anomalies. Find out why you're here and how to get out.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823800/0450ea8ec66be52416b2776f4fd02c651fff2b7e/header.jpg?t=1785067218",
-    "coop": false
-  },
-  {
     "appId": 4904610,
     "name": "Memoirs Demo",
     "kind": "demo",
@@ -132618,15 +132582,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4823760,
-    "name": "Diamond-Die Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823760/92d069cdf2d14654cc0308f1f30719979e3f11c4/header.jpg?t=1781751234",
-    "coop": false
-  },
-  {
     "appId": 4850160,
     "name": "EVIL Agribusiness Simulator Demo",
     "kind": "demo",
@@ -133253,15 +133208,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Climb, Surf, Or Push off walls as fast as you can through handcrafted levels that test your speed and skills.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706450/header.jpg?t=1645310014",
-    "coop": false
-  },
-  {
-    "appId": 4824360,
-    "name": "Lugal: Bronze Age Survival Game Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824360/3d055290b24a8fb10a1895e51d6981bce402cfac/header.jpg?t=1788617814",
     "coop": false
   },
   {
@@ -134891,6 +134837,60 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "This is a pixel-style puzzle game where you can enjoy new gimmicks. Light up the nights of Oenothera, Helian, and Arcanum.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3670430/a3d8a047aa746413e9c6fed48802cf8079fb2395/header.jpg?t=1779424777",
+    "coop": false
+  },
+  {
+    "appId": 1489400,
+    "name": "Fortuito: Lost History",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fortuito: Lost History is an indie adventure first-person horror, face the unknown with classic fps mechanics, solve puzzles and immerse in this bad trip!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489400/header.jpg?t=1622549833",
+    "coop": false
+  },
+  {
+    "appId": 1529810,
+    "name": "Psycholonials",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "While in communication with supernatural forces, two influencers launch a daring new social media brand.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1529810/header.jpg?t=1710292407",
+    "coop": false
+  },
+  {
+    "appId": 1515290,
+    "name": "Boodunnit",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Boodunnit?! is an adventure-sandbox game where you play as a ghost that has to solve the mystery of her own murder!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1515290/header.jpg?t=1612436440",
+    "coop": false
+  },
+  {
+    "appId": 1518140,
+    "name": "Dear Mom",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A short narrative adventure about mom, which will leave you with unforgettable incredible emotions about your mom.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518140/header.jpg?t=1758038599",
+    "coop": false
+  },
+  {
+    "appId": 1378060,
+    "name": "Hidden Lands - Spot the differences",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "These lands are paused in time, split apart. Find their differences to to bring them back to life. Discover ancient civilizations through their lost treasures.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1378060/header.jpg?t=1620411474",
+    "coop": false
+  },
+  {
+    "appId": 1258780,
+    "name": "B100X - Auto Dungeon RPG",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Devilishly addictive RPG presented by Nussygame, the developer of &quot;Buriedbornes&quot;!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1258780/f9e33b546275ef4702abb26d684678a8a7da6eca/header.jpg?t=1779924352",
     "coop": false
   }
 ];
