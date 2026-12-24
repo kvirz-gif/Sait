@@ -1594,8 +1594,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Sea Battle is a free-to-play open-world MMO set in the Age of Sail. Catch the wind and fire a broadside before your enemy does. Rise from a schooner to a ship of the line through PvP and PvE battles, trade, explore the Endless Sea and join guild wars for the Archipelago.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948190/831f39f088adb6b5d69af9602b2067041ccc2783/header.jpg?t=1797517192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948190/831f39f088adb6b5d69af9602b2067041ccc2783/header.jpg?t=1797517192",
+    "coop": true
   },
   {
     "appId": 601510,
@@ -8505,7 +8505,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your mic or type: SAY ANYTHING—the robots understand! In this sci-fi adventure, talk to characters in your own words and command them to manipulate the world as you hunt a spy. Explore a tropical island where machines have real personalities and emotions. Total conversational freedom.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1797625426",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1798087393",
     "coop": false
   },
   {
@@ -8848,7 +8848,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569670/ad4f02c3e6b3bdd064ec4ea16af6bca24dd9612a/header.jpg?t=1794856952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569670/8b250f3aa27f0aaaf412bfa42f22d904ba96963d/header.jpg?t=1797785204"
   },
   {
     "appId": 4416360,
@@ -60354,8 +60354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "❖ 24-hour national wars, with constantly evolving territorial battles ❖ Train your troops for the day they are needed! Beyond managing territories, immerse yourself in a real national war experience accessible on computers, phones, and tablets. Take your battles anywhere!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947940/header.jpg?t=1725619226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947940/header.jpg?t=1725619226",
+    "coop": true
   },
   {
     "appId": 2492600,
@@ -64332,8 +64332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A massive multi-dimensional online concert will be held here.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947620/header.jpg?t=1723190295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947620/header.jpg?t=1723190295",
+    "coop": true
   },
   {
     "appId": 2978510,
@@ -66645,8 +66645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lens Adventure is an action puzzle game where you play as Talia, a Magic Academy graduate student. Use the camera's time-space magic to solve puzzles: create platforms by photographing objects and use time magic to undo mistakes. Can you return to the academy before the dorm lights go out?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949740/header.jpg?t=1720537653"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949740/header.jpg?t=1720537653",
+    "coop": false
   },
   {
     "appId": 3046430,
@@ -66978,8 +66978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Monstrosity is a 2.5D action-platformer inspired by classic 8-bit and 16-bit era games. Explore a planet filled with twisting caverns, hideous creatures and horrifying bosses, while using your mutated arms for weapons! Or blast your friends in our epic PvP mode",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948980/header.jpg?t=1718753460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948980/header.jpg?t=1718753460",
+    "coop": true
   },
   {
     "appId": 2895490,
@@ -67032,8 +67032,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A multiplayer horror where you escape a laboratory at the cost of others.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947840/header.jpg?t=1718617991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947840/header.jpg?t=1718617991",
+    "coop": true
   },
   {
     "appId": 2248400,
@@ -68130,8 +68130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this casual, first-person slicing sim, you take control of a citizen in a small town who is convinced that everything around them is cake. Use your trusty knife to slash your way through books, trees, dumpsters, and just about everything in town to prove what you know to be true: it's all cake.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950030/header.jpg?t=1717033032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950030/header.jpg?t=1717033032",
+    "coop": false
   },
   {
     "appId": 2957940,
@@ -68319,8 +68319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Darkness twists the minds of those who reside in the Ricci Estate. Once a paragon of class and wealth, the land now lies desecrated with darkness-imbued vampiric terrors. Belladonna, mother of the Ricci family, now returns to her old home to face the threat and put an end to the madness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949200/header.jpg?t=1716401143"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949200/header.jpg?t=1716401143",
+    "coop": false
   },
   {
     "appId": 2952590,
@@ -70263,8 +70263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tower defense action roguelike where you control a single tower to fight against hordes of aliens coming from all directions. Pick your tower, equip up to 4 skills, and choose from a variety of traits and items to craft powerful builds that lead you to victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949250/header.jpg?t=1797572877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949250/header.jpg?t=1797572877",
+    "coop": false
   },
   {
     "appId": 2258510,
@@ -70479,8 +70479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the mysterious and haunted island of “Keeper’s Curse”. In this action-packed survival third-person shooter, you’ll face relentless waves of cursed creatures while unraveling the secrets of the island and striving to escape its sinister grasp.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2946720/header.jpg?t=1715297994"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2946720/header.jpg?t=1715297994",
+    "coop": false
   },
   {
     "appId": 2820790,
@@ -85054,15 +85054,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891070/7d9a06b0142d174a7d61ae69217d89f26e0bac0f/header.jpg?t=1795025183"
   },
   {
-    "appId": 4858290,
-    "name": "WARPED Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "WARPED is a fast, retro-inspired twin-stick space shooter where you blast UFOs, destroy asteroids, upgrade your ship, and fight across the solar system with your robot companion Zippy to uncover the source of a mysterious signal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858290/14df6bce9ead5cf8d9681f7c87aafb21106a26f2/header.jpg?t=1784500339"
-  },
-  {
     "appId": 4910190,
     "name": "Flipping Out Demo",
     "kind": "demo",
@@ -88834,15 +88825,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841090/b4985b6f2593317fbc6558923e6bb81c2ba050f9/header.jpg?t=1791261749"
   },
   {
-    "appId": 4858760,
-    "name": "Dark Workshop Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Dark Workshop is a first-person dark fantasy shop sim. Buy from shady suppliers, craft potions and weapons, set your prices, and sell to orcs, plague doctors, and mercenaries. World events reshape the market - read the signs, prepare during rumors, and profit when chaos hits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858760/16cc2bc3d7679c149bc05f2769f7e2b4fdb8b845/header.jpg?t=1793820895"
-  },
-  {
     "appId": 4875260,
     "name": "Accept or Reject Demo",
     "kind": "demo",
@@ -89525,15 +89507,6 @@ export const verifiedGames: Game[] = [
     "description": "Outscratched is a scratchcard roguelike deckbuilder. Assemble your deck from a multitude of powerful cards, collect blessed charms to influence your luck, and discover endless exciting combos to beat the odds against a diabolical lottery.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4728550/91fbb8037af88303cb116a13f5497042b931ec0b/header.jpg?t=1792520656"
-  },
-  {
-    "appId": 4857780,
-    "name": "Cobot-Man Adventure Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cobot-Man Adventure is an action shooter game against evil robots. It offers a fun and entertaining experience. Discover the excitement and amusement it provides with its action-adventure gameplay. Cobot-Man will face bosses of different kind during the adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4857780/e1a67782955889eb475feed554ca9fe96911a325/header.jpg?t=1781903031"
   },
   {
     "appId": 4829260,
@@ -134893,5 +134866,32 @@ export const verifiedGames: Game[] = [
     "description": "In this ruined world, nothing good happens at midnight. We fight, we hunt, we build. We tear from the earth whatever is left, just to buy a few more moments of life. You arrived here believing you were the only one. Maybe you were wrong. Would this be the last night?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4726470/96ca01e3889e524bb28c4b278636d052a85f0729/header.jpg?t=1791167240",
     "coop": true
+  },
+  {
+    "appId": 1434890,
+    "name": "Portable Farm",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 3D idle farming game for VR that uses a portal to allow users to see and interact with the scene presented inside of it, while inside of any other VR game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434890/header.jpg?t=1733957347",
+    "coop": false
+  },
+  {
+    "appId": 1440750,
+    "name": "Splash",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Splash is a third-person splash damage based action RPG where you play as an alchemist traveling the land, creating more potions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1440750/header.jpg?t=1604293286",
+    "coop": false
+  },
+  {
+    "appId": 1449370,
+    "name": "The Benza RPG",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The epic quest to fix a broken toilet seat and save the world is now in your hands! The hit Japanese comedy series &quot;The Benza&quot; continues in this FTP retro JRPG!!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449370/header.jpg?t=1663512320",
+    "coop": false
   }
 ];
