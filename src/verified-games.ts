@@ -1989,7 +1989,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle or play whenever and wherever you want. Customize the looking of your favorite Angels. Automatically accumulate resources all the time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1797573605",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1797841682",
     "coop": true
   },
   {
@@ -2185,7 +2185,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Warface is a tactical team-based shooter featuring four classes, 14 PvP modes, and engaging PvE missions. Join millions of players, build and customize your arsenal from over 300 weapons, and claim victory with your team. Fight hard!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/053130ff106d5a14acf3328aef5475ee71cc7b65/header_alt_assets_7.jpg?t=1797424085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/053130ff106d5a14acf3328aef5475ee71cc7b65/header_alt_assets_7.jpg?t=1797839749"
   },
   {
     "appId": 2923300,
@@ -2266,7 +2266,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A tiny idle RPG that lives next to your taskbar. Build a party of heroes, send them off to fight and get back to work. There's loot waiting when you come back. Twelve times a day, everyone takes on a giant Colossus together.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195600/46a7e932499272c331584e439bb050d4735f347d/header.jpg?t=1795443993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195600/9835a45af4cb819d17d72275e41380a8c10c2e0a/header_alt_assets_1.jpg?t=1797844103"
   },
   {
     "appId": 5504190,
@@ -2327,7 +2327,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "3on3 FreeStyle: Rebound allows players to Team up for fast-paced street basketball, dive into single-player Career Mode PVE, and grow your skills with dynamic gameplay and enhanced Lumen-powered visuals.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1292630/72efb9c5be31fbf9792e1d7f9bfed4482767efef/header.jpg?t=1797578143",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1292630/72efb9c5be31fbf9792e1d7f9bfed4482767efef/header.jpg?t=1797822393",
     "coop": true
   },
   {
@@ -2574,7 +2574,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You are a pawn in an endless but not always fair chess world. Enslave your enemies and turn them into slaves. Build your own army. On the path to glory you will face alcoholism, alligators and ludomania. Test your luck in OVERCHESS.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/cb9162e696ad3053aa36fbecea6f69b25cd60eb5/header.jpg?t=1796993897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/40035c51bf9a179775211a600c1c7ee6d0b1a65d/header.jpg?t=1797976511"
   },
   {
     "appId": 4694840,
@@ -2590,7 +2590,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "An incremental ARPG about rising from a nobody to the most powerful assassin alive. Slash through waves of monsters, collect loot and upgrade your abilities. Get stronger with every run until even bosses become easy targets.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4697990/729ffb0062a93f63a4543af4a63e136125046f05/header.jpg?t=1797036076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4697990/729ffb0062a93f63a4543af4a63e136125046f05/header.jpg?t=1798035355"
   },
   {
     "appId": 4727340,
@@ -5193,8 +5193,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Lead your countryball to glory in a WWII-inspired turn-based grand strategy game. Build your nation, manage resources, recruit armies and generals, forge alliances, and conquer territory across multiple historical campaigns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928640/12b870f6b411fa32ae31e689d2d386202a408dc5/header.jpg?t=1795461040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928640/12b870f6b411fa32ae31e689d2d386202a408dc5/header.jpg?t=1795461040",
+    "coop": false
   },
   {
     "appId": 5517900,
@@ -26136,8 +26136,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Collect the melons. Get to the flag. Sounds simple, right? It took our testers thousands of tries. Melon Man is a challenging 2D platformer with levels to beat and best times to chase. Do you have what it takes to beat it on Insane, where one death sends you back to Level 1?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928490/4fbc36b7397509c9865157c618051c02a3ae1a09/header.jpg?t=1796057874"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928490/4fbc36b7397509c9865157c618051c02a3ae1a09/header.jpg?t=1796057874",
+    "coop": false
   },
   {
     "appId": 3830470,
@@ -51858,8 +51858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Paw Pirates is a multiplayer party game with cute critters! Tackle, Dodge and Blow Up your friends as you compete to take out their pirate ship! Choose team Cat or team Dog to plunder across a multitude of levels!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927380/header.jpg?t=1737123861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927380/header.jpg?t=1737123861",
+    "coop": true
   },
   {
     "appId": 3154520,
@@ -60570,8 +60570,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Arcany is a cozy persistent online world set in the mysterious Realm of Gravenmoor. Train skills, explore a magical land, craft powerful items, and uncover the story behind the forgotten cataclysme.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631100/eb54c7dee9708ed51296ad8066b62817f97eec70/header.jpg?t=1793379648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631100/eb54c7dee9708ed51296ad8066b62817f97eec70/header.jpg?t=1793379648",
+    "coop": true
   },
   {
     "appId": 4902150,
@@ -67518,8 +67518,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This Game is a classic First Person Shooter. As it is still in development features and weapons will be added step by step. We hope you will enjoy our work!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928430/header.jpg?t=1749712038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928430/header.jpg?t=1749712038",
+    "coop": true
   },
   {
     "appId": 2596800,
@@ -67770,8 +67770,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Have you ever struggled to find the second sock? That's because there's no socks! There's No Socks is a hidden object game with a selection of 4 locations and random socks to find for each of them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928610/header.jpg?t=1732084540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928610/header.jpg?t=1732084540",
+    "coop": false
   },
   {
     "appId": 2012590,
@@ -68400,8 +68400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Active Map Enhancements, Castle Wars, Building Improvements. Holy Clash Cards offers an unparalleled gaming experience that will captivate both newcomers and seasoned veterans alike. Will you rise to glory, or will your faith falter in the face of adversity? The fate of your army awaits.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928340/fff85c6014fcaa0fe74f5fec0e4fae45b5795589/header.jpg?t=1792416215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928340/fff85c6014fcaa0fe74f5fec0e4fae45b5795589/header.jpg?t=1792416215",
+    "coop": true
   },
   {
     "appId": 2915450,
@@ -70524,8 +70524,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relict is a sci-fi 3rd person action adventure roguelike shooter with a unique tarot twist on player abilities and enemies. Taking the role of the fool, fight your way through three unique planets to save the universe from a great evil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929410/header.jpg?t=1714746598"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929410/header.jpg?t=1714746598",
+    "coop": false
   },
   {
     "appId": 2933590,
@@ -73055,15 +73055,6 @@ export const verifiedGames: Game[] = [
     "description": "Insomnia Club is a dark, grounded emotional visual novel about early-adult confusion, social issues, intimacy, and self-identity. You play as a long-term insomniac employee whose life gradually slips out of control as reality tightens around you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905590/cab28591db847c987ad409a8801d7a153d12c512/header.jpg?t=1787394632"
-  },
-  {
-    "appId": 4834960,
-    "name": "Astral Forge: Desktop Alchemist Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn your desktop into a self-running astral alchemy workshop. Typing gathers Stardust to fuel the forge. Return to experiment, craft mysterious creations, collect rare relics, handle surprise events, and exchange supplies, items, and greetings with other alchemists asynchronously.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834960/5c1ed77cf8da5eaf3e9f70d6f8be20f40eca9b15/header.jpg?t=1788740696"
   },
   {
     "appId": 5118390,
@@ -81724,15 +81715,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932240/fceeaa160d69ab80caceee0496258a8c57c1e5dc/header.jpg?t=1790762858"
   },
   {
-    "appId": 4833730,
-    "name": "NianNian's Nightmare Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A Cthulhu-inspired survival crafting game mixing modern industry with martial arts. Explore a spore-ravaged otherworld to gather, build, and craft. Make firearms and mechas, or master cold weapons. Farm, tame beasts, and fight horrors to survive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833730/ff0127d6dc34840df9cafd69f2d8c80620902922/header.jpg?t=1787121709"
-  },
-  {
     "appId": 4904160,
     "name": "Roll and Die Demo",
     "kind": "demo",
@@ -85016,15 +84998,6 @@ export const verifiedGames: Game[] = [
     "description": "Travel to the end of the world in this auto scroller RPG. Craft unique builds, discover powerful item combos, and transform your fragile stable boy into the Bestest Knight. In this DEMO version you can explore the first region and play until the rank of Elite Knight.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830460/3307ac2aa33e7f711203fbacb9d045afbc256691/header.jpg?t=1789044797"
-  },
-  {
-    "appId": 4834950,
-    "name": "Dark Rail Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Turn-based management roguelike. Command the Inquisition and rule an industrial city on the empire’s edge. Use your train to meet prisoner shipment quotas by hunting heretics and slaying magical beasts. Produce supplies, contain revolt, and sacrifice prisoners to stop the madness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834950/2dd6a5384cc238d2fd2632a16363bee54380e1f2/header.jpg?t=1792461560"
   },
   {
     "appId": 4915850,
@@ -89356,15 +89329,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735480/2993e84725220bfb3445c7a24b1883c5e69104de/header.jpg?t=1782328963"
   },
   {
-    "appId": 4833550,
-    "name": "Vision Quest: A New Ascent Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Vision Quest: A New Ascent is a challenging twin-stick action-adventure shaped by nature. Master lethal combat with precise, health-restoring critical strikes. Expand your comfort-zone as you conquer mental blocks and connect with bizarre and encouraging characters. The summit is calling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833550/4d60705d0a357805d468b0e11d2b039779691044/header.jpg?t=1787342243"
-  },
-  {
     "appId": 4846130,
     "name": "Dungeons & Dummies Demo",
     "kind": "demo",
@@ -92515,15 +92479,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4067990/086491ab8636ab9b9d0e57107b44469b917211c4/header.jpg?t=1788872066"
   },
   {
-    "appId": 4834940,
-    "name": "Arcany Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834940/9087411e6b8c2fbd241b1804a42d8b619b076545/header.jpg?t=1781543065"
-  },
-  {
     "appId": 4659800,
     "name": "Alchemist's Arcana Demo",
     "kind": "demo",
@@ -93199,15 +93154,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816310/372e9ce3415cd8741b8968a08abe991d074a76a2/header.jpg?t=1796424395"
   },
   {
-    "appId": 4833690,
-    "name": "Hacker Cats Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Who needs human hackers when you have cats? Lead a crew of fluffy cybercriminals, hack servers, steal valuable data, research new technologies, and conquer the Internet one paw at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833690/42a7ce38379a5ba337e95a99d8fb5ff33c714cbe/header.jpg?t=1787937012"
-  },
-  {
     "appId": 4824840,
     "name": "rook Demo",
     "kind": "demo",
@@ -93692,15 +93638,6 @@ export const verifiedGames: Game[] = [
     "description": "Mass Edge Demo is a vibrant 3D puzzle-platformer inspired by the cult 90s classic Game, bringing back that unforgettable feeling of rolling, balancing, and thinking your way through impossible spaces.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558080/c6e345983c3c2664a189ce2250e7dfd53a046e1e/header.jpg?t=1781291338"
-  },
-  {
-    "appId": 4835570,
-    "name": "Big Golden Rock Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Big Golden Rock is a pixel incremental clicker about a huge golden rock. Gather resources, hire shooters and archers, build towers, launch rockets, summon UFOs, and unlock increasingly powerful upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835570/1b6ab8443173d4cf5ce7c61dd7a0e178df0e1fbf/header.jpg?t=1794829620"
   },
   {
     "appId": 2201040,
@@ -132582,15 +132519,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4835580,
-    "name": "Find Cats 7 Art & Alchemy Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835580/4c6ead37246997b3dbc880818a49b8ec00f9e65f/header.jpg?t=1781597467",
-    "coop": false
-  },
-  {
     "appId": 4777050,
     "name": "Cataclysm EscapeDemo",
     "kind": "demo",
@@ -134893,5 +134821,77 @@ export const verifiedGames: Game[] = [
     "description": "Explore the interplays between AI ethics and consciousness in the shoes of a researcher tasked to hack an enemy drone to win a war.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337600/header.jpg?t=1610077397",
     "coop": false
+  },
+  {
+    "appId": 4668070,
+    "name": "Chicken Must Fry Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668070/9315bb7cab89fac325116e9d72940333592ac906/header.jpg?t=1779253221",
+    "coop": true
+  },
+  {
+    "appId": 4741900,
+    "name": "Corporate Climb Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741900/a46ae3cee28ac6f31348bca1ccb9bc497500517b/header.jpg?t=1779251349",
+    "coop": true
+  },
+  {
+    "appId": 4699030,
+    "name": "回魂者 CallBacker Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Join us to playtest, give your thoughts, and help shape the game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699030/0c22ccb055f16f734cc199c742574e74b7fdfe18/header.jpg?t=1779263749",
+    "coop": false
+  },
+  {
+    "appId": 4729390,
+    "name": "白色归途 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729390/29fe8ff0a4dc8aa30489a49a7757ef88728e1585/header.jpg?t=1779251084",
+    "coop": false
+  },
+  {
+    "appId": 4629200,
+    "name": "To-Doodle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4629200/810789afdefde9ab83fe3b213146daef2b3e9920/header.jpg?t=1779246807",
+    "coop": false
+  },
+  {
+    "appId": 4080320,
+    "name": "DEBUG NEPHEMEE Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "DEBUG NEPHEMEE is a top-down 2D adventure game set in a world infested with bugs. Through a unique battle system and encounters with a colorful cast of characters, you will embark on a journey to &quot;Debug&quot; the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080320/1d41698b393a6284a64acf2888e24f6d95bcd282/header.jpg?t=1789008845",
+    "coop": false
+  },
+  {
+    "appId": 2804990,
+    "name": "CODE EXIT Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Enter Pantheon, a futuristic city swallowed by darkness and ruled by a rogue AI. Team up with up to 4 players and survive an adaptive pursuer that learns from every mistake. Complete the mission, uncover Minerva’s secrets, and find a way out before the city consumes you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804990/51b83972dee6bba96e4a2ef80390b32f8d0842e1/header.jpg?t=1792718529",
+    "coop": true
+  },
+  {
+    "appId": 4676090,
+    "name": "Lucky Shot Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A shooting dopamine machine! Lucky Shot is a roguelike mag-builder FPS where you master different weapons, build wild combos, and break the game to reach massive high scores.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676090/adcf71806db0d32ed2e0cc616ba331fbd775f32b/header.jpg?t=1797826080",
+    "coop": true
   }
 ];
