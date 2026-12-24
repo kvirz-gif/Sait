@@ -1576,8 +1576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take the loot, pirates! Bounty Rush is a 4 vs 4 multiplayer team action game. Work with your team to capture the other teams' berries!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918150/header.jpg?t=1796872019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918150/header.jpg?t=1796872019",
+    "coop": true
   },
   {
     "appId": 1282270,
@@ -66041,8 +66041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In 'Private Detective, Freeze,' set in futuristic Korea, you play as Freeze, an amateur detective, solving the murder of Hwang Jong-ha. Explore six rooms, gather clues, and unravel the connections between suspects and victim to uncover the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916970/header.jpg?t=1737120090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916970/header.jpg?t=1737120090",
+    "coop": false
   },
   {
     "appId": 3008970,
@@ -67562,8 +67562,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kemono Girl RPG has topped the free download list on App Store and Google Play in multiple countries or regions! Embark on a journey with 10 million players worldwide in a post-apocalyptic exploration, and stand alongside charming Kemono girls! Enjoy a time-saving and relaxing card battle!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2917030/header.jpg?t=1717748248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2917030/header.jpg?t=1717748248",
+    "coop": false
   },
   {
     "appId": 2937930,
@@ -70802,8 +70802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Digital Audio Wasteland, the apocalypse doesn't have to be bleak. In this comedic first person exploration game, you'll explore the wasteland, collect music from your surroundings, and mix it all together to bring bodacious beats back to the people-- all in the name of the GROOVE!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916780/header.jpg?t=1714434549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916780/header.jpg?t=1714434549",
+    "coop": false
   },
   {
     "appId": 2925340,
