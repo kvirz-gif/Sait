@@ -59902,8 +59902,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Armored of Doom&quot; is a TPS game with &quot;tank vehicle&quot; + &quot;MOBA&quot; gameplay. You will use famous active and retired tanks to compete on the battlefield. The game combines the strategic depth of traditional tank battles with the excitement of MOBA games, bringing an unprecedented gaming experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902000/c60cf58dab9cfee1dac2619d55b8470127b0b53a/header.jpg?t=1765181904"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902000/c60cf58dab9cfee1dac2619d55b8470127b0b53a/header.jpg?t=1765181904",
+    "coop": true
   },
   {
     "appId": 3102440,
@@ -62350,8 +62350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Marriage Impossible! is a real time strategy game playable only for a streamer with 45~ viewers. Gather gold and upgrade chat viewer's Unit! Collaborate with chat and streamers to capture the ❤️Love❤️",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900420/6f91c9bfb8ace7d55478703f81fe2d24706230d6/header.jpg?t=1760101001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900420/6f91c9bfb8ace7d55478703f81fe2d24706230d6/header.jpg?t=1760101001",
+    "coop": false
   },
   {
     "appId": 3077230,
@@ -64429,8 +64429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Players take turns in a race against the clock, utilising an array of spells to defeat their opponents in battle! Victory is accomplished by becoming the 'last man standing' (or last team) after all other players have been reduced to zero hitpoints.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2901550/header.jpg?t=1781810786"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2901550/header.jpg?t=1781810786",
+    "coop": true
   },
   {
     "appId": 2769580,
@@ -70117,8 +70117,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Role-playing board game. Your fate is in your own hands. Join together with others who want to test their abilities in a challenging situation and use the right arguments to convince others of your worth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900060/header.jpg?t=1715368750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900060/header.jpg?t=1715368750",
+    "coop": true
   },
   {
     "appId": 2857690,
@@ -70468,8 +70468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready for Trash Pandamonium: the ultimate couch co-op party game! Control colorful raccoons, beat the trash out of opponents, and dominate dynamic maps full of hazards. Customize your raccoon, gather your crew, and prepare for pandamonium!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900780/header.jpg?t=1716823034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900780/header.jpg?t=1716823034",
+    "coop": true
   },
   {
     "appId": 2809510,
@@ -70891,8 +70891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《热血街头》是个人基于Flash小游戏重制的一款回合制RPG游戏。游戏使用本人最熟悉的UE4引擎进行开发，全面参考Flash游戏的制作流程，玩家仅需要鼠标点击按钮即可全程游玩。通过升级、加点、强化技能等方式，玩家可以搭建自己的流派进行攻略。整个游戏的设计安排类似于黑社会电影，熟练的小伙伴或许可以在一场电影的时间内通关，也期待给大家带来紧凑节奏的刺激与酣畅淋漓的享受。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899660/header.jpg?t=1714145559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2899660/header.jpg?t=1714145559",
+    "coop": false
   },
   {
     "appId": 2896440,
@@ -71152,8 +71152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gym Manager: Prologue is a free simulation game where you can build, expand and manage your own Gym. To attract more clients - invest in new equipment, keep the room clean and sabotage your competitors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902070/header.jpg?t=1753286869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2902070/header.jpg?t=1753286869",
+    "coop": false
   },
   {
     "appId": 2721260,
@@ -71269,8 +71269,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rule the god of thunder and challenge all the gods of the nine realms! In this Rogue-like, hack and slash game, develop your strategy and skills, subject all the gods who challenge you to your wrath, and become the only god of the universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900530/header.jpg?t=1713359080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900530/header.jpg?t=1713359080",
+    "coop": false
   },
   {
     "appId": 2893310,
@@ -89948,15 +89948,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822810/c360aecddbe9d61d342b335890c0870e4dbeb003/header.jpg?t=1792556988"
   },
   {
-    "appId": 4815090,
-    "name": "FILENDS Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815090/dbab3a8b3e87f6ea99f5871171e154cb01fbf10d/header.jpg?t=1781761246"
-  },
-  {
     "appId": 4849340,
     "name": "Magma Karta Demo",
     "kind": "demo",
@@ -96651,15 +96642,6 @@ export const verifiedGames: Game[] = [
     "description": "CyberZ: Energy Wars Demo is a fast-paced third-person shooter PvP. Every match drops you into a war zone where two things matter: your aim and your economy. At the start of each round, spend your earned credits on weapons and gear or save up for something devastating next round.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621160/064f12da919031753c2c1a95d31efe647cb27991/header.jpg?t=1796907721"
-  },
-  {
-    "appId": 4816360,
-    "name": "Real Life Simulator Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Rise to the top of trade with your friends! Buy and sell second-hand goods, establish a car dealership, manage the real estate market, and own the biggest businesses in the city. Real Life Simulator combines all trading simulations in a 2D Co-op world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816360/b623d9cd380acbdff9e22ede8ff580f1e4750572/header.jpg?t=1781207174"
   },
   {
     "appId": 4833200,
@@ -134890,6 +134872,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "A Puzzle Game About Boxes. Goal? Find A Way Out. Most Importantly, Think Outside The Box",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049700/cab6247f83f4b427add9cf2cd5556cab728467ed/header.jpg?t=1789168602",
+    "coop": false
+  },
+  {
+    "appId": 1548320,
+    "name": "GET OUT!",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A 2D noir, point and click game where you uncover clues and solve puzzles in a world of espionage and international intrigue.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1548320/header.jpg?t=1667072730",
+    "coop": false
+  },
+  {
+    "appId": 1486120,
+    "name": "2020: THE RIDE",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "2020: THE RIDE is a year in review in the form of the world’s scariest VR roller coaster.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486120/header.jpg?t=1616344691",
     "coop": false
   }
 ];
