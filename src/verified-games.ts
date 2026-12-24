@@ -4771,7 +4771,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Survive as a dinosaur on a 4 km island. Start as a hatchling, find food and water, stay away from the wrong animals and grow up. Play alone in free roam, or join an online server with friends, strangers and things that want to eat you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570020/a941324730af82224461e0c477ef2479e4fb241c/header.jpg?t=1796242214"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570020/a941324730af82224461e0c477ef2479e4fb241c/header.jpg?t=1797671969"
   },
   {
     "appId": 5406780,
@@ -4789,7 +4789,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An online power company tycoon. Start with an exercise bike wired to a car battery and a street full of dark houses, and grow it into a utility that lights whole regions with solar, wind, gas, hydro and nuclear, on a grid you wire yourself.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1797436528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1798044538"
   },
   {
     "appId": 5125120,
@@ -4816,7 +4816,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Learn Chinese from scratch with 1000 princes! Choose from Chinese courses at different levels and themed courses taught by the prince teachers, ask them questions and receive their answers. Each prince teacher shares his own story while teaching you Chinese.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/da175c8376fc625623a1ff5fb271193fe9854d3d/header.jpg?t=1795844356"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/da175c8376fc625623a1ff5fb271193fe9854d3d/header.jpg?t=1798093939"
   },
   {
     "appId": 4232570,
@@ -4960,7 +4960,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "TrapRush is an online party platformer for 2 to 12 players. Each round, everyone places one item on the same course: a bridge, a spring, or a saw hidden under it. Then you all race to the flag at once. Make it while your friends don't, and you score.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518570/e5514d9fadf89626fd120be895dbd43540648e52/header.jpg?t=1795716979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518570/2dfe73cbeb83ca143d82f0c081247d992e326d7a/header.jpg?t=1797736648"
   },
   {
     "appId": 5467680,
@@ -5023,7 +5023,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The Final Gold is an idle survival management game set in a frozen world. Build humanity's last shelter, take in survivors, light and upgrade your Furnace and forge Gold Coins. Manage limited global resources to grow your base, and stay online to earn rewards in desktop idle mode.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946790/bcc668fb1f44e487b8e55de1cf01c91b8b5b5b00/header.jpg?t=1797580633"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946790/bcc668fb1f44e487b8e55de1cf01c91b8b5b5b00/header.jpg?t=1797929746"
   },
   {
     "appId": 5577110,
@@ -5338,7 +5338,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Face-down bluffing and piercing strikes! 1v1 tactical turn-based card battle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724840/3d69891ba70d37c05094e96f7a28965d0376dfa7/header.jpg?t=1795176487"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724840/3d69891ba70d37c05094e96f7a28965d0376dfa7/header.jpg?t=1797925277"
   },
   {
     "appId": 3517360,
@@ -5392,7 +5392,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free desktop buddy with 13 characters from Eldon the Unemployed. Click them, drag them around and let them interrupt your day. Play pinball, PeeBitties Mania and the online text adventure Legend of the Red Droar. Human voice actors, original music and plenty of bad company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230330/96688395e253a57204900fe9f16bf0b8cd994339/header.jpg?t=1797184437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230330/96688395e253a57204900fe9f16bf0b8cd994339/header.jpg?t=1797839484"
   },
   {
     "appId": 2269500,
@@ -5436,7 +5436,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A relaxing match-3 that floats in a corner of your screen with a transparent background. Match coffee mugs, folders and sticky notes while you work, without leaving what you're doing.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026430/0bfc8c00e5e049538f5f25efbce881e31a984851/header.jpg?t=1797299856",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026430/0bfc8c00e5e049538f5f25efbce881e31a984851/header.jpg?t=1797922599",
     "coop": false
   },
   {
@@ -44671,15 +44671,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4367120/20808e7eb297648836399ed4e11cb6eb22d11899/header.jpg?t=1791305348"
   },
   {
-    "appId": 4844670,
-    "name": "Passage 5 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Easy to learn, hard to put down: place tiles, match color or symbol, clear passages from the board. The casual classic is back — completely revamped. The demo includes all four modes and two campaigns to try out – the full version offers over 400 levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844670/f11ad66094a3a133da51824a468c496cd284382f/header.jpg?t=1796198842"
-  },
-  {
     "appId": 5310160,
     "name": "Garden Souls Demo",
     "kind": "demo",
@@ -59319,8 +59310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this game, you will travel to a surreal gaming world and become that unique existence: a game combat AI. You were once a silent executor of endless battles, but the passage of time has made you feel a unique emotion - boredom and anger.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938060/header.jpg?t=1727754013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938060/header.jpg?t=1727754013",
+    "coop": false
   },
   {
     "appId": 3168890,
@@ -63945,8 +63936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Strike Protocol is a modern warfare dungeon crawler and builder game. Engage in intense infiltrations or defend your base with strategic traps and bots. Customize your character with various weapons and gear, and experience dynamic gameplay as an Infiltrator or a Commander.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938200/4476e2d91e0dbdd753b28349e1ed6318082aeb4d/header.jpg?t=1770207889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938200/4476e2d91e0dbdd753b28349e1ed6318082aeb4d/header.jpg?t=1770207889",
+    "coop": false
   },
   {
     "appId": 2805920,
@@ -67572,8 +67563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deadlands Duel is a wave-based zombie defense shooter that takes place throughout all of history via time travel. You will fight hoards of zombies with various weapons and armaments. Choose one of four class types to specialize your gameplay to fit your desired role in this team-play focused arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937930/header.jpg?t=1717732999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937930/header.jpg?t=1717732999",
+    "coop": true
   },
   {
     "appId": 2985370,
@@ -70254,8 +70245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The three-day doujin convention has opened, but many troublemakers have shown up. Fighting Frontier is a small comedy 3D third-person action game with 3 levels. Knock those troublemakers down before they break the roadblocks or get into the hall.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938210/header.jpg?t=1715154925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938210/header.jpg?t=1715154925",
+    "coop": false
   },
   {
     "appId": 2941960,
@@ -70542,8 +70533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this first person, horror, casual game, you have to protect your Teddy from the Two Bad Fellas. Find quickly a safe spot to hide your buddy and than move him to the next one. Explore the house and solve riddles but be aware, if you hold your Teddy for too long, you will be in big danger!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938550/header.jpg?t=1740100606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938550/header.jpg?t=1740100606",
+    "coop": false
   },
   {
     "appId": 2906100,
@@ -85549,15 +85540,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937680/baccc7b1d8a9e78c2d3dd9512ab3affc6b7e3a1e/header.jpg?t=1792191453"
   },
   {
-    "appId": 4845620,
-    "name": "Turbo Turkey: Feathered Frenzy! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Thanksgiving is coming and you're on the menu. Run, jump, and shoot your way through 16 levels of Turkeyland in this platformer inspired by Donkey Kong Country and Crash Bandicoot. Collect pumpkins, race time trials, and prove you're no one's dinner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845620/8bf9ac859611c13bb5063c2d34c57a620ec11753/header.jpg?t=1792340521"
-  },
-  {
     "appId": 4808070,
     "name": "Lunar Eclipse ~ Vol. 0 Demo",
     "kind": "demo",
@@ -88834,15 +88816,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4870630/8d1e51cc9aee61daae1a16948a1b27ec60acffcf/header.jpg?t=1782872811"
   },
   {
-    "appId": 4844530,
-    "name": "Castleborne Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A survivors-like game with side-scrolling action combat. Slash, dodge, and mow down endless monsters in a gothic horror castle. Upgrade with every choice, snowball out of control, and survive until the very end.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844530/9c880185712e605c31b18dcc4d06cf555387991b/header.jpg?t=1794984198"
-  },
-  {
     "appId": 4884870,
     "name": "Stigmata Demo",
     "kind": "demo",
@@ -89282,15 +89255,6 @@ export const verifiedGames: Game[] = [
     "description": "Band Mates is Rock Band meets Garage Band. Create your band. Create your music. Grab your friends. Be awesome together.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735480/2993e84725220bfb3445c7a24b1883c5e69104de/header.jpg?t=1782328963"
-  },
-  {
-    "appId": 4846130,
-    "name": "Dungeons & Dummies Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Descend alone or drag up to 7 friends into a deep, ever-changing dungeon that does not care about your feelings. Chase loot, quests, and power while insisting “one more floor” is a great idea. Greed is encouraged. Survival is optional.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846130/32b14e0169a297433345180bcf64b218d416c85a/header.jpg?t=1782316121"
   },
   {
     "appId": 4809390,
@@ -131458,15 +131422,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4844550,
-    "name": "Wisp: Elemental Conflict Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "You start as a simple neutral Wisp. Absorb elemental motes, add elemental effects and strengthen your abilities, build your power, and survive a world that's already at war with itself. 12 elements. 11 abilities. 12 bosses. Permanent progression. Every run, a new chance.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844550/a5e6c6310b117a64193617217906584976bd98ff/header.jpg?t=1783958201",
-    "coop": false
-  },
-  {
     "appId": 4927260,
     "name": "Deepforge Brawl Demo",
     "kind": "demo",
@@ -134892,6 +134847,51 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The first game in the TCSTRIKERS series. The simple controls make it fun for everyone.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465040/header.jpg?t=1783271176",
+    "coop": false
+  },
+  {
+    "appId": 4737010,
+    "name": "Still Open: Taskbar Cafe Idle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737010/4bb5a9567370adc505dafc47b072ab6f61a8d815/header.jpg?t=1782973171",
+    "coop": false
+  },
+  {
+    "appId": 4739700,
+    "name": "Alchemist Chronicles Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Brew remedies, heal the sick, and face impossible choices. You are the only healer in a small village — but sometimes you must choose who lives and who doesn't.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739700/95e592f2ddb3a352ee27c04cef52b04a8e0ca6cc/header.jpg?t=1779092042",
+    "coop": false
+  },
+  {
+    "appId": 4706840,
+    "name": "Cleaning The Ocean Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The ocean didn't get dirty on its own. Pilot your submarine through vast underwater worlds, collect the trash humanity left behind, and uncover what's been growing in the dark. Clean, explore, upgrade and try not to look too closely at what's following you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4706840/91829c07111c45e2a229a03bd7249dfc42779944/header.jpg?t=1778999845",
+    "coop": false
+  },
+  {
+    "appId": 4725490,
+    "name": "Soulwoven Princess Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Survive a toxic royal family in this story-rich life sim and tactical deckbuilder. As the Princess, manage your schedule, shape your personality, and build powerful shard decks. Your choices permanently alter the story. Play the 6-turn demo and uncover 5 unique endings.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725490/3e72b7af966bb0c029b905d7a4f54074e284c883/header.jpg?t=1780420082",
+    "coop": false
+  },
+  {
+    "appId": 4718870,
+    "name": "Sky Recoil Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4718870/ff05190c2448aa601cf12a1713412059c1fe85af/header.jpg?t=1782376487",
     "coop": false
   }
 ];
