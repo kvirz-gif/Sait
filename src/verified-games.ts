@@ -7704,7 +7704,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Play the first three battles of the Chu–Han War, three tournament rounds, four lessons and 20 stratagems free, with Sun Tzu as your teacher. Your progress carries over to the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1797353251",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632840/6bb9c2dc2dbf8d42e712a312494fad29d6bbedb3/header.jpg?t=1797832458",
     "coop": true
   },
   {
@@ -7894,7 +7894,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "One gun from another world changed everything. The wizard became the Demon King, and his dungeon filled with armed monsters. Now four animals give chase. Play solo or in 2-player online co-op. Pick a new path each run, grab powerful weapons and hunt the Demon King deep in the dungeon!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386330/976f36d53a9b2a60eef9b375f31fd2cafa753cb3/header.jpg?t=1797621780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386330/976f36d53a9b2a60eef9b375f31fd2cafa753cb3/header.jpg?t=1797689447"
   },
   {
     "appId": 5593900,
@@ -7930,7 +7930,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fallgate is a dynamic multiplayer arena FPS inspired by classic arena shooters, featuring advanced movement, projectile-based weapons, wallbangs and competitive PvP combat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1797084629"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1798119898"
   },
   {
     "appId": 5230000,
@@ -59256,8 +59256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pick up the mantle of the plucky maiden getting ready for her date night that is unceremoniously interrupted by the dastardly duo of Countess Bathory and Baron de Blonde in this prologue to the colourful Janosik 2 retro action-platformer…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2945900/header.jpg?t=1728917241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2945900/header.jpg?t=1728917241",
+    "coop": false
   },
   {
     "appId": 3150720,
@@ -67806,8 +67806,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hamstörm is a turn-based puzzle game where you play as a dwarf hamster who must go warn his people of the imminent invasion by the Chedd'Ore clan. Help Hamstörm make his way through the various mines, now infested with terrible rats!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944680/header.jpg?t=1717509607"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944680/header.jpg?t=1717509607",
+    "coop": false
   },
   {
     "appId": 2989400,
@@ -67995,8 +67995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Ad Agency Simulator: Prologue offers a short simulation experience for those who want to pursue a career in advertising. Are you ready to create your own ad designs and manage your ad agency starting from a small ad office?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2945260/header.jpg?t=1717138820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2945260/header.jpg?t=1717138820",
+    "coop": false
   },
   {
     "appId": 2970080,
@@ -70218,8 +70218,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Overcome your crippling hangover and work out how to get the Narwhal back! Point-and-click your way around town, run errands, and uncover the mystery. But choose who you help carefully - your decisions may come back to bite you! Think outside the box and brace yourself for a fever-dream adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2946010/header.jpg?t=1730371057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2946010/header.jpg?t=1730371057",
+    "coop": false
   },
   {
     "appId": 2929830,
@@ -85540,15 +85540,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939910/044b14b683a2aa9adc6491455fd584e6081ad3a4/header.jpg?t=1784735955"
   },
   {
-    "appId": 4856560,
-    "name": "Dice Ark Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The free Dice Ark demo is a single-player tutorial. Learn how to move around the board, assign dice to cards, and fight battles through hands-on lessons. The demo does not include the regular adventure mode or multiplayer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856560/bc730a83fba4c054ce7d8acaddb45c347fceaf15/header.jpg?t=1796152545"
-  },
-  {
     "appId": 4901300,
     "name": "生存的抉择 Demo",
     "kind": "demo",
@@ -89365,15 +89356,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4860190/bfbe9fe810a9843c0f88f4809cf6fe739a522ff0/header.jpg?t=1797268195"
   },
   {
-    "appId": 4856740,
-    "name": "Spin Cycle Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A roguelite strategy game where you keep the books for the criminal underworld. Take contracts from cartels and sanctioned regimes, route money through 20+ jurisdictions, play the market of sanctioned coins. And don't poke Interpol.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856740/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1796477336"
-  },
-  {
     "appId": 4845410,
     "name": "Chop Loop Demo",
     "kind": "demo",
@@ -89489,15 +89471,6 @@ export const verifiedGames: Game[] = [
     "description": "The Last Market is an open-world game set in a post-apocalyptic world where you build a safe zone for survivors and defend it against zombies. It combines survival content with a simulation of managing. Fight zombies, collect sellable items, and grow your safe zone and market by selling them.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746880/d72248cc7a2c3fc0ffb3f68c794fedcbb682beef/header.jpg?t=1781959942"
-  },
-  {
-    "appId": 4857680,
-    "name": "Diamond Island Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dive into the thrilling world of our First Person Shooter Game, where survival is your only mission. Navigate through intense environments as you hunt for hidden diamonds, each one a step closer to victory",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4857680/6f10d334f3a90dded16c658140b17a1eb1fdb57f/header.jpg?t=1781940927"
   },
   {
     "appId": 4850910,
@@ -134893,5 +134866,32 @@ export const verifiedGames: Game[] = [
     "description": "PC game with 2D graphics. The player controls the bat and must remove all blocks from the level using the ball, which he must not miss. Each of the 96 levels contains one verse of motivational poems. Can you clear all the blocks and get all the poems?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450070/header.jpg?t=1797943988",
     "coop": false
+  },
+  {
+    "appId": 4731740,
+    "name": "Eternal Fracture Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "In Eternal Fracture, you play as officer T. A grieving police officer that gets dispatched to the Bayou Mall in Louisiana to reset a known malfunctioning security system. What was supposed to be just another late-night routine sweep turns into dread. You are being watched.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731740/c0cfed0b809c09aafffbfde3ba6d9e7a39eba822/header.jpg?t=1791475084",
+    "coop": false
+  },
+  {
+    "appId": 4626630,
+    "name": "Softscape Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626630/0abdde5be0eebd4f0395e432a2d058a1f0d3cafe/header.jpg?t=1778780642",
+    "coop": false
+  },
+  {
+    "appId": 4726470,
+    "name": "END US Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "In this ruined world, nothing good happens at midnight. We fight, we hunt, we build. We tear from the earth whatever is left, just to buy a few more moments of life. You arrived here believing you were the only one. Maybe you were wrong. Would this be the last night?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4726470/96ca01e3889e524bb28c4b278636d052a85f0729/header.jpg?t=1791167240",
+    "coop": true
   }
 ];
