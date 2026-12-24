@@ -4161,8 +4161,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into the dangerous world of The Walking Dead: No Man's Land. Lead survivors in turn-based strategy battles, manage resources, and make tough choices to ensure their survival. Fight walkers, build your base, and face endless dangers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936310/header.jpg?t=1729482112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936310/header.jpg?t=1729482112",
+    "coop": true
   },
   {
     "appId": 577940,
@@ -4447,7 +4447,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bulgasari: Blocks &amp; Bullets is a multitasking action roguelike where combat and block puzzle happen at the same time. Devour scrap to grow stronger, create your own build, and survive against endless machine hordes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1797077929"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572290/71b8fa758ad86cecedaecc6e189e793b170b5e56/header.jpg?t=1798023665"
   },
   {
     "appId": 5566520,
@@ -4483,7 +4483,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Master the four elements in this incremental bullet heaven. Defeat waves of monsters before an arcane defense system floods the dungeon, and uncover what’s causing chaos in your village.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1797642200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1797700739"
   },
   {
     "appId": 5530640,
@@ -4501,7 +4501,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sail a bluewater cruising yacht through real currents and tides. Plot your course on the chart, then take the helm yourself or engage the autopilot. Dock to resupply and rest before setting sail again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1797310202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404300/2d6852b354ebff3ce69134a5499b58e396442318/header.jpg?t=1797764849"
   },
   {
     "appId": 5536390,
@@ -4564,7 +4564,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "AI Mogul is a management sim about running an AI company. You start with a small team, find enough GPUs and power to train your models, and then try to sell them in a market where several other AI companies want the same customers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584050/dab16959ae54c24e4707d40e07b6e44ad461a69e/header.jpg?t=1796081472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584050/dab16959ae54c24e4707d40e07b6e44ad461a69e/header.jpg?t=1797776047"
   },
   {
     "appId": 3784840,
@@ -4591,7 +4591,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An incremental planet-eating game. Kidnapped by MunchCorp, you herd hungry animals across doomed worlds, click up the coins they drop and upgrade your herd until every last leaf is gone and the meteor hits. Pay off an absurd debt before your home planet goes boom.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357280/9c34f6bb3e2bce4777b5fc714c49ae612147a5ab/header.jpg?t=1796025618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357280/e7b10b155e317d4fc77cbd3ecbccd36eee152603/header.jpg?t=1797775221"
   },
   {
     "appId": 5520640,
@@ -9981,8 +9981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A strange mix of autobattler, async PvP, weird creatures and ridiculous builds that somehow became way more fun than we expected. Take a seat, stranger. Madhearts is free-to-play and Paradise stays open late.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937240/70696040ca06cc53b78233e5fc8c3d06b5ace687/header.jpg?t=1787355614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937240/70696040ca06cc53b78233e5fc8c3d06b5ace687/header.jpg?t=1787355614",
+    "coop": true
   },
   {
     "appId": 4926530,
@@ -25632,8 +25632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A high speed stylish Action Game about 2 girls in the future world! Use your gun, sword, and fist to finish the enemy and save the world! The game also contains many equips and underwears to dress up your character.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934290/018f63d72fd045cd359a913121680d75a605e273/header.jpg?t=1770443740"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934290/018f63d72fd045cd359a913121680d75a605e273/header.jpg?t=1770443740",
+    "coop": false
   },
   {
     "appId": 4281170,
@@ -54711,8 +54711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Trapped in an unknown space for unknown reasons, the two adventurers must now turn their teamwork for finding treasure into one for survival and escape! Will adventurers escape from the unknown space and get treasure again?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934320/header.jpg?t=1733876764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934320/header.jpg?t=1733876764",
+    "coop": true
   },
   {
     "appId": 2981580,
@@ -55368,8 +55368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "快乐对局，尽在玖玖——热血二次元麻将游戏《玖玖麻将》Steam版全新上线！经典立直和热血国标，玩法多样。更有超人气社员等你征集，随心装扮打造专属对局体验。前往山湖城，向联盟最高位进发！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936150/213399cdb52ca43486fd515f972e1d75a6f17b25/header.jpg?t=1757401661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936150/213399cdb52ca43486fd515f972e1d75a6f17b25/header.jpg?t=1757401661",
+    "coop": true
   },
   {
     "appId": 2969240,
@@ -67455,8 +67455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Roll, flip, and problem-solve your way through this geometric platformer. You play as a cube that can change into a sphere to roll through levels to reach a goal. Overcome obstacles and reach the finish line. Will you rise to the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2935560/header.jpg?t=1717940616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2935560/header.jpg?t=1717940616",
+    "coop": false
   },
   {
     "appId": 2631520,
@@ -68319,8 +68319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you ready to start shaping fashion? Start working with Prologue now. Make a brand agreement, order products, fill the aisles, dress the mannequins and start selling. A limited number of products for Prologue are waiting for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937710/header.jpg?t=1791109952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2937710/header.jpg?t=1791109952",
+    "coop": false
   },
   {
     "appId": 2709390,
@@ -70623,8 +70623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The stunning warrior maiden gracefully dances through the battlefield, slicing through demons with her blade, collecting resources, unlocking stunning outfits, and embracing the ultimate thrill of action!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936380/header.jpg?t=1714647662"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936380/header.jpg?t=1714647662",
+    "coop": false
   },
   {
     "appId": 2941600,
@@ -80734,15 +80734,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4394460/6451941774bfb3c58578c856961aa9d40294f8a0/header.jpg?t=1785984676"
   },
   {
-    "appId": 4842360,
-    "name": "Incremental Pain Profit Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Click, topple and profit! Knock over tiny wandering Humans, hire Animals to cause chaos, collect mountains of coins and grow your ridiculous empire. Unlock powerful Rebirth upgrades, defeat Bosses and turn a peaceful board into a glorious mess of falling people.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4842360/1a8b5a061b0ef0b31d3b76d840e010e6c80fef11/header.jpg?t=1785837456"
-  },
-  {
     "appId": 4956570,
     "name": "Survive to Save Demo",
     "kind": "demo",
@@ -88582,15 +88573,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715820/7391f6c93bd50c3420986ea2108af369a084cc06/header.jpg?t=1792684059"
   },
   {
-    "appId": 4841610,
-    "name": "Teen Hustler Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build your digital empire from a cramped room to a high-tech penthouse. Code, hack, mine crypto, and manipulate the dark web in this deep 3D economic sandbox simulator. Stay in the shadows, manage your hardware, and don't get caught by the police!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841610/347b687e7b62302491cf1131aa4b5f0189163800/header.jpg?t=1783548977"
-  },
-  {
     "appId": 4873360,
     "name": "Capy Farm Demo",
     "kind": "demo",
@@ -88760,15 +88742,6 @@ export const verifiedGames: Game[] = [
     "description": "Outspin Champions is a local competitive PvP / Co-op brawler where the spinning never stops. It blends party-game chaos with Souls-like precision, mastering physics-driven weapon weight to deflect foes. Outspin. Outsmart. Outlast.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899290/8a8f27d8aff8434cc877f9e4b75066cfea0e5b93/header.jpg?t=1787655976"
-  },
-  {
-    "appId": 4841900,
-    "name": "A Simple Square Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A Simple Square is a minimalist puzzle game where every move changes the level. Slide in straight lines, erase the tiles behind you, plan your path, and reach the exit without trapping yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841900/31a1dd31d3c9393fc1060f88c6066344b80c66b8/header.jpg?t=1782977991"
   },
   {
     "appId": 3841850,
@@ -89759,15 +89732,6 @@ export const verifiedGames: Game[] = [
     "description": "Magma Karta is a satisfying strategy card game with roguelite and gambling elements. The rules can switch at any turn, challenging you to adapt your builds and your playstyle.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849340/ffe67db43d5f6b8a6e95ae3ca274b116501d2ab9/header.jpg?t=1791574993"
-  },
-  {
-    "appId": 4841970,
-    "name": "Crescent Creek Survival Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Crescent Creek: Survival Demo plunges you into a desolate farm, cut off from civilization and steeped in mystery. As you explore its winding corridors and ominous rooms, you’ll need to make critical choices, as each path could lead to salvation or peril.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841970/b9e5ca755d8968c47e6f04302dfad63976b4d50f/header.jpg?t=1788256835"
   },
   {
     "appId": 4816580,
@@ -93422,15 +93386,6 @@ export const verifiedGames: Game[] = [
     "description": "An idle clicker about training and breaking your limits! Gain power with every press, evolve into stronger forms, and push beyond your boundaries. Limit Breaker is currently in development — this is its official demo version on Steam.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4436310/f4283bb1f6e576b654187e54f69675ff87395bcd/header.jpg?t=1781376274"
-  },
-  {
-    "appId": 4843410,
-    "name": "The Glitch Prison Together Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843410/ecfce225c7ec8bc97100a6cf61066f8de42bd285/header.jpg?t=1781375737"
   },
   {
     "appId": 4626540,
@@ -134892,6 +134847,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run your own cozy aquarium! Travel to different places to catch all types of fish. Bring them back for idle profits, or sell them for instant cash. Unlock research for new upgrades, and ascend for powerful bonuses. Customize your character and tanks, and make your aquarium your own!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657940/65ff2de41237c9d93153c54fedf6dcb06a170a7b/header.jpg?t=1792708661",
+    "coop": false
+  },
+  {
+    "appId": 1397980,
+    "name": "THE NORMAL THING",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "THE NORMAL THING is a story about a dog who lost his memory. Sunless forests, strange gardens, weird inhabitants... Start a little journey to retrieve your memory.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1397980/header.jpg?t=1607666505",
+    "coop": false
+  },
+  {
+    "appId": 1307780,
+    "name": "Kinda Heroes: The cutest RPG ever!",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Side-View &amp; Scroll RPG made with love!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307780/header.jpg?t=1626875979",
+    "coop": false
+  },
+  {
+    "appId": 1332490,
+    "name": "Chroma",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Set out on a mission to stop the attacks of the tyrannical machines. Fight your way through a dystopian city and stop them. You are the city's only hope...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332490/header.jpg?t=1607516055",
+    "coop": false
+  },
+  {
+    "appId": 1109220,
+    "name": "Pencil Fantastic",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is currently just an art game, you create single line drawings by controlling a pencil from the third person. Levels, collectible items and even shooter elements are all in development so stick around!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1109220/header.jpg?t=1607430412",
+    "coop": false
+  },
+  {
+    "appId": 1465040,
+    "name": "TCSTRIKERS1",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The first game in the TCSTRIKERS series. The simple controls make it fun for everyone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465040/header.jpg?t=1783271176",
     "coop": false
   }
 ];
