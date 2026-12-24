@@ -3361,8 +3361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fantasy comes alive in this vast yet cozy free-to-play MMORPG! Choose between 4 classes and 8 subclasses, explore hundreds of locations, thousands of quests, dive into varied PvE and PvP modes, enter the unique vibrant world, and trade with other players. Play, explore, fight and be victorious!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/216ed73556b1145893cd6f2e3cf1d609c7117c6b/header_alt_assets_7.jpg?t=1797319730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/216ed73556b1145893cd6f2e3cf1d609c7117c6b/header_alt_assets_7.jpg?t=1797319730",
+    "coop": true
   },
   {
     "appId": 705210,
@@ -62379,8 +62379,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Engage in intense warfare like never before in &quot;War Sniper&quot; the ultimate war game. Immerse yourself in the adrenaline-pumping action of a battlefield where snipers, tanks, and drones are your tools of destruction.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960870/header.jpg?t=1732634706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960870/header.jpg?t=1732634706",
+    "coop": true
   },
   {
     "appId": 3120980,
@@ -63495,8 +63495,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a journey through tunnels, caves and ancient temples, solving puzzles and fighting all kinds of hostile creatures. Be smart - avoid traps and think carefully. They say it doesn't hurt ;)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960090/header.jpg?t=1784278599"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960090/header.jpg?t=1784278599",
+    "coop": false
   },
   {
     "appId": 3096840,
@@ -66600,8 +66600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to the planet, Triangulus. Can you solve the hidden mysteries of each island and escape with your brain intact? Scan these ancient runes to decode a new alien language. Use this alien language to grow plants, move trains, and even save the Trilings of the planet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2961000/header.jpg?t=1719590932"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2961000/header.jpg?t=1719590932",
+    "coop": false
   },
   {
     "appId": 2997310,
@@ -68229,8 +68229,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Magic Lantern Festival is a hyper multitask 2D bullet hell. Players are required to recreate their brain in order to dodge all the magic bullets and answer random quizzes simultaneously.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962210/header.jpg?t=1761089172"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962210/header.jpg?t=1761089172",
+    "coop": false
   },
   {
     "appId": 2973950,
@@ -68265,8 +68265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue of the Union of Gnomes awaits your daring and brave gaze. Twisted and broken, it stands — a reflection of what was never meant to be. The threads of destiny fray, and reality splinters like a shattered mirror.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960560/header.jpg?t=1768397112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960560/header.jpg?t=1768397112",
+    "coop": false
   },
   {
     "appId": 2719830,
@@ -76727,15 +76727,6 @@ export const verifiedGames: Game[] = [
     "description": "Turn the galaxy into a chaotic pinball machine in this physics-based incremental game. Rack up millions of points and do your best to keep the all-consuming space cat fed. Use planets, black holes, and manipulate space and time. Can you fill the cat to the brink of a big bang?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997820/9a9f6f3f56d6764c06fba04440d5cec19e408516/header.jpg?t=1793019896"
-  },
-  {
-    "appId": 4872480,
-    "name": "NARNOK: Little Bean Glandoid Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dig deep, collect buried treasures, return to the surface, trade with charming friends, unlock upgrades, and keep going deeper as you search for a way home in this cozy digging adventure as Little Bean Glandoid!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872480/4e5200bd04632afa1e105d3ea5cc37af24623226/header.jpg?t=1786695742"
   },
   {
     "appId": 5003230,
@@ -85567,15 +85558,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567940/e15f5285fbe0d0509c4c0ddf57478d03c235bb85/header.jpg?t=1784584732"
   },
   {
-    "appId": 4872070,
-    "name": "The Missing Rune Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "This is a Demo for The Missing Rune:The Missing Rune is a psychological horror simulation. [“The Missing Rune” executable may also be designated as OBJ-SP-611. The following is an instructional guide.] You will simulate a low level researcher in the O.B.J.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872070/799b50f7c947b5a78bf85bfb64184c74b712bb3c/header.jpg?t=1783703134"
-  },
-  {
     "appId": 4908660,
     "name": "The Last Frame Demo",
     "kind": "demo",
@@ -88465,15 +88447,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715820/7391f6c93bd50c3420986ea2108af369a084cc06/header.jpg?t=1792684059"
   },
   {
-    "appId": 4873360,
-    "name": "Capy Farm Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A short incremental game where you build a farm run entirely by capybaras. Expand your fields, automate production, earn massive profits, and outperform rival farms to win the Grand Harvest Competition.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873360/2e8cee073724f6e77bfaeb41e8e9837cd0d225ca/header.jpg?t=1796297505"
-  },
-  {
     "appId": 4888570,
     "name": "Leukocyte Demo",
     "kind": "demo",
@@ -88924,15 +88897,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839830/c227b7c92e341ba88947b82ea5c8a3da1eb846c5/header.jpg?t=1782985798"
   },
   {
-    "appId": 4871250,
-    "name": "Night On Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "RPG game of explore a video game arcade called Game On, a place filled with arcades and video game rooms where a boss who rules the place wants to destroy everything, except you... Can you save Game On?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871250/960b0110389e5a33e04fa9d068666c64140e1b54/header.jpg?t=1783073359"
-  },
-  {
     "appId": 4781480,
     "name": "No Exit : Anomaly Demo",
     "kind": "demo",
@@ -88985,15 +88949,6 @@ export const verifiedGames: Game[] = [
     "description": "Try a cozy crafting RPG about restoring rough gems by hand, fulfilling guild requests, and growing a humble workshop into a rising atelier. This demo includes the opening stretch of The Crystal Atelier through the end of Act 1.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880710/46d3fc7d72821622223bf444151c20d4dd060308/header.jpg?t=1784783457"
-  },
-  {
-    "appId": 4872100,
-    "name": "Ghost Exorcist Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "This is the demo version of Ghost Exorcist.Experience the core gameplay loop by playing through the entirety of Stage 1. Purify ghosts, collect souls, strengthen your abilities, and grow into a powerful exorcist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872100/bf13c3a9f876f13bef296222bebe9f3b6a53407c/header.jpg?t=1782419500"
   },
   {
     "appId": 4879440,
@@ -134893,5 +134848,50 @@ export const verifiedGames: Game[] = [
     "description": "Epicinium is a strategy game where nature is a finite resource. No need to wait for your move, thanks to fast, simultaneous turns. Your economy and troops are influenced by the environment and increasingly severe weather effects. Is it worth winning a war when you end up conquering dirt and ash?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286730/header.jpg?t=1687611671",
     "coop": true
+  },
+  {
+    "appId": 4636350,
+    "name": "Station Nexus Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "A survey vessel bound for a destination 84,000 km away. While investigating a destroyed spacecraft, you encounter an unexplained spatial anomaly. Manage power and resources to continue your journey, and uncover the truth behind a phenomenon that is slowly consuming reality itself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636350/5f6c03309e03be80e15841eaa8e337f38dcf7921/header.jpg?t=1782267203",
+    "coop": false
+  },
+  {
+    "appId": 4489550,
+    "name": "Rogues of Titan Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Descend into the hellish underworld of a moon ruled by a psychic order, where transcendent horrors have broken free. Play as two outcasts as you invoke psionic powers, harness otherworldly technology, and uncover the prophesized death of a goddess.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489550/1c37d3b163ae17d158cc8212bda54c5047ba1451/header.jpg?t=1781654243",
+    "coop": false
+  },
+  {
+    "appId": 4706310,
+    "name": "Big Bad Soccer Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4706310/49ade9cfcf3fd753e2092a786b349709f231078e/header.jpg?t=1778327530",
+    "coop": true
+  },
+  {
+    "appId": 4711560,
+    "name": "Red Recon: 1944 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Red Recon is an isometric real-time tactics game with stealth elements, where you command a squad of Soviet scouts deployed into East Prussia in the autumn of 1944, on the eve of the Red Army’s strategic offensive. Be the first in the enemy’s lair!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4711560/0f8bcf880df46817fc830cdb260f085ef414d650/header.jpg?t=1791821433",
+    "coop": false
+  },
+  {
+    "appId": 4674050,
+    "name": "WalkWalkWalk Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Hardcore Action Side-Scroll Platformer, WalkWalkWalk",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4674050/e206bef7d6ebe31c512ff3bff6ab228fcff1afb5/header.jpg?t=1778316677",
+    "coop": false
   }
 ];
