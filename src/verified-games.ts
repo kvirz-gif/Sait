@@ -16373,7 +16373,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Trap the cubes before they crush you. A rhythm-puzzle game where rolling waves of cubes dance to the music: lay mines, dodge the forbidden black ones, climb towers and face bosses who fight to the beat of their song. Inspired by I.Q.: Intelligent Qube (PlayStation).",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449210/c75d8b34d1049b8733ee910a9120458cfdb75b50/header.jpg?t=1793111177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449210/c75d8b34d1049b8733ee910a9120458cfdb75b50/header.jpg?t=1798135265"
   },
   {
     "appId": 5470270,
@@ -16526,7 +16526,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Control, I'm Not Coming Back is a short and emotional narrative game about a lost astronaut searching for a reason to keep going forward while facing the emptiness of space. Inspired by the Hopecore aesthetic, it’s a story about positivism, friendship and our human connection with Voyager 1.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4515660/4e7f6f7276749c6f97cf7a31bf9b0fa8254b6c8f/header.jpg?t=1790087405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4515660/4e7f6f7276749c6f97cf7a31bf9b0fa8254b6c8f/header.jpg?t=1798078742"
   },
   {
     "appId": 4685890,
@@ -16553,7 +16553,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Online voxel sandbox where you can build anything imaginable. Forget simple cubes – sculpt slopes, curves, and structures of any size with many realistic materials. Your imagination is the only limit!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707120/7cee767f9577db45bf2991faebd86d0707f7b1e6/header.jpg?t=1797063635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707120/67a35d879ead0d1610e821829e6b021b2a8d345d/header.jpg?t=1798040822"
   },
   {
     "appId": 3263400,
@@ -16814,7 +16814,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Explore unique &amp; immersive booths from your favorite games. Watch exclusive trailers, compete in mini-games, and connect with players, creators &amp; developers from around the world. All inside a living, free multiplayer experience.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356840/bd5749a25a866efe2652aac705f3fd8d057a4a0a/header.jpg?t=1796662208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356840/bd5749a25a866efe2652aac705f3fd8d057a4a0a/header.jpg?t=1797872751"
   },
   {
     "appId": 4701700,
@@ -16949,7 +16949,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A multiplayer idle RPG. Queue gathering, crafting, and combat — your character keeps going on the server. Standard and Hardcore are separate paths; five classes fight on autopilot.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248030/6914630a75a3f7d6f83c3079fe4071a74ceb2171/header.jpg?t=1796735232"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248030/6914630a75a3f7d6f83c3079fe4071a74ceb2171/header.jpg?t=1797693014"
   },
   {
     "appId": 5111020,
@@ -48088,8 +48088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Work! Wan Wan Human is an [ADV Novel Game of Human Gachi-Inukenka] that educates sinners and turns them into adorable dogs. Become a correctional officer in a city of chaos where humans, demons, and angels are all mixed together and get the job done.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973410/header.jpg?t=1741878023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973410/header.jpg?t=1741878023",
+    "coop": false
   },
   {
     "appId": 3508740,
@@ -50059,8 +50059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A unique, stylish platformer based around flinging yourself as fast as possible in any direction. Venture deep into the &quot;Songbird Short Stop&quot; to fix a cash register that won't scan milk in this exhilarating precision platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973960/header.jpg?t=1740762071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973960/header.jpg?t=1740762071",
+    "coop": false
   },
   {
     "appId": 2516940,
@@ -63847,8 +63847,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight against your friends in this multiplayer arena combat game and choose between different characters with occult skills.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975350/header.jpg?t=1721829591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975350/header.jpg?t=1721829591",
+    "coop": true
   },
   {
     "appId": 2909680,
@@ -66961,8 +66961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Bruce's love for PB&amp;J sandwiches has entangled him in a spellbinding predicament. Venture into the enchanted forest to help Bruce lift the witch’s curse. Tread carefully, though—the woods are fraught with dangers for the unprepared. The game is designed to be difficult",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2976510/header.jpg?t=1720033521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2976510/header.jpg?t=1720033521",
+    "coop": false
   },
   {
     "appId": 2987730,
@@ -66988,8 +66988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Heroes Survival is a shooting roguelike game where you become a hero, grow and survive by hunting monsters. Become the strongest hero among players by creating various builds using various skills, weapons, and items!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973520/header.jpg?t=1718619183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973520/header.jpg?t=1718619183",
+    "coop": false
   },
   {
     "appId": 2947840,
@@ -67834,8 +67834,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Origin Theory Episode One is a lighthearted story driven survival horror experience. Game has its classic bad guy, zombies, guns and nasty stuff, but the emphasis is on unraveling the mystery and not grinding down hordes of enemies and surviving bullet soaking boss fights.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975980/header.jpg?t=1748545080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975980/header.jpg?t=1748545080",
+    "coop": false
   },
   {
     "appId": 2967750,
@@ -68221,8 +68221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "DeafBlind offers an immersive sensory deprivation experience, simulating what life might feel like if you were both deaf and blind. This game invites you to navigate a world shrouded in silence and darkness, challenging you to adapt and explore in entirely new ways.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973950/header.jpg?t=1717039761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973950/header.jpg?t=1717039761",
+    "coop": false
   },
   {
     "appId": 2972810,
@@ -77205,15 +77205,6 @@ export const verifiedGames: Game[] = [
     "description": "Chess meets Tetris in a series of handcrafted puzzles. Drop chess pieces to checkmate rival kings while avoiding checkmating your own. Your choices in and out of puzzles shape your destiny: become a beloved champion or a despised victor, find true love or ruin friendships.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014090/967f281616e1f7aa8d1a05407f624d9087eca943/header.jpg?t=1795869110"
-  },
-  {
-    "appId": 4888020,
-    "name": "One More Pearl! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "One more Pearl! is a relaxing and casual incremental auto-clicker game that combines auto-clicking with pinball elements. Play as a little sea otter, tap on shells, sell pearls, upgrade your talents, pay off your loans, and eventually become the richest on the island!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888020/30498de278c145d739a0343ffba7e9aefa9e64e6/header.jpg?t=1786408295"
   },
   {
     "appId": 4136020,
@@ -88383,15 +88374,6 @@ export const verifiedGames: Game[] = [
     "description": "A minimalist physics-based climbing puzzle game where every move matters. Plan your moves, manage stamina, and master different climbing disciplines. The demo will include 20 routes within the first two environments: Gym and Granite.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484650/be8ff5b404c3ee057b919e15628be2a6ee6cd6d3/header.jpg?t=1783084154"
-  },
-  {
-    "appId": 4886820,
-    "name": "Little Battle Simulator Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "DEMO Create the battlefield of your dreams and fight! Monsters, vast armies, rivers and forests, multiple teams… Anything goes! Create your own battle in &quot;Sandbox&quot;. Witness the chaos in &quot;Random Battle&quot;, Achieve the highest possible score in &quot;Challenge&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886820/2e54c038001853b02b0f764743efc4c01ed7c281/header.jpg?t=1783508757"
   },
   {
     "appId": 4904000,
@@ -130604,15 +130586,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4887690,
-    "name": "Hidden Turtle Puzzle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887690/312765ba6180bc5df6a9a806517f63643276cd39/header.jpg?t=1784569862",
-    "coop": false
-  },
-  {
     "appId": 2190420,
     "name": "ALLON3",
     "kind": "free",
@@ -131351,15 +131324,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4887590,
-    "name": "The Hope Incident Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887590/8a0f792035d473669ed6d8c497c051a3345798d7/header.jpg?t=1782809977",
-    "coop": false
-  },
-  {
     "appId": 2062930,
     "name": "Owinka Shooter",
     "kind": "free",
@@ -131385,15 +131349,6 @@ export const verifiedGames: Game[] = [
     "description": "Small minigame experiments of differing genres rendered in low poly graphics in Virtual Reality. intended to convey a &quot;retro VR&quot; feel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1801460/header.jpg?t=1673114253",
     "coop": false
-  },
-  {
-    "appId": 4886530,
-    "name": "SHARDS Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "An asymmetric co-op horror puzzle for 2–4 (best as a duo). One works the board, the rest hold the rules — you never see each other's screen, only your voices connect. The symbols you must describe have no names. Convey them before the caged core collapses. Miscommunication is fatal.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886530/4698b998049688fd9b9cc69423ba0bf687d6e605/header.jpg?t=1783320075",
-    "coop": true
   },
   {
     "appId": 4889570,
@@ -134893,6 +134848,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Based on simple inputs, amazing patterns can be achieved!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123090/header.jpg?t=1598702679",
+    "coop": false
+  },
+  {
+    "appId": 4344530,
+    "name": "AFRA Survivor: Adventure Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A post-apocalyptic game set in a world overtaken by a machine and artificial intelligence revolution, driven by the goal of exterminating humanity. Featuring multiple game modes, including classic beat 'em up / hack and slash combat and arena-style survival.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344530/d660fd7f19ef5cbd0666c5a24d003ed626b7d1f5/header.jpg?t=1796179065",
+    "coop": false
+  },
+  {
+    "appId": 4695070,
+    "name": "Empire Deck Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4695070/f109025dd148ae7d8175fe712ba54413577d751c/header.jpg?t=1778030733",
+    "coop": false
+  },
+  {
+    "appId": 4697940,
+    "name": "100 for Justice Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Experience up to 10 lives of resistance in this text-driven political roguelite. Play Tier 1 professions, manage each month, build permanent legacies, help people in need, and risk opposing oppressive laws. Higher tiers and the complete campaign are in the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4697940/327ac2e4ea76142660f4d468428c5f4efdd0f454/header.jpg?t=1792188651",
+    "coop": false
+  },
+  {
+    "appId": 4672640,
+    "name": "TargetedByHer Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4672640/45706a97d0ebc790af4cb6aba3dfcaacc9db21a0/header.jpg?t=1778758748",
+    "coop": false
+  },
+  {
+    "appId": 4668500,
+    "name": "方寸甜序lovely bakery Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "《lovely bakery》 is a cozy decorating game inspired by miniature houses. Step into bakery venues of various themes, arrange all kinds of items freely, turn an empty little house into your own private world, and enjoy relaxing and pleasant leisure time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668500/4edb07997a7304482bf46eec10edac6101db7dc5/header.jpg?t=1780480010",
     "coop": false
   }
 ];
