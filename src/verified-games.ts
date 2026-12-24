@@ -15158,7 +15158,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Pull up a chair at the table. Twelve classic card games: Setback, Hearts, Cribbage, No-Limit Hold'em, Spades, Euchre, Golf, Gin Rummy, Blackjack, Casino, Thirty-One and Solitaire. Wrapped in a cozy cocktail-lounge hub.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/db9d0bbe0d7a76e90ac185ef4a86f33746915d03/header.jpg?t=1797277836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4761270/db9d0bbe0d7a76e90ac185ef4a86f33746915d03/header.jpg?t=1797904734"
   },
   {
     "appId": 4696950,
@@ -15428,7 +15428,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A single-player business sim set in Tang Chang’an. Start as a street vendor: trade (buy low, sell high), manage shops, invest to grow wealth. Handle market changes, build connections, rise from commoner to Chang’an’s richest tycoon—casual management, strategy, satisfying progression.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625240/bde3e543ddc655736f9731186f0ba58fc3a10c66/header.jpg?t=1793176873"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625240/bde3e543ddc655736f9731186f0ba58fc3a10c66/header.jpg?t=1798100266"
   },
   {
     "appId": 3987410,
@@ -28576,8 +28576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a conductor trapped in a haunted and crazy mansion! As a concert begins, a jealous ghost appears and takes possession of your orchestra. To free them, you must explore every corner of the mansion, complete musical challenges, and rebuild your troupe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969590/757826b2952820b35d2eea1614ad011085ee2f9b/header.jpg?t=1770017759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969590/757826b2952820b35d2eea1614ad011085ee2f9b/header.jpg?t=1770017759",
+    "coop": false
   },
   {
     "appId": 4220180,
@@ -29476,8 +29476,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A jump-action game where you control Hololive members and aim for the goal!! With simple controls, just keep climbing higher and higher! Play the entire story for free in the free version!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971290/95b03199db9dd18f4c93c2b7f92922bd17b8caa7/header.jpg?t=1793152592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971290/95b03199db9dd18f4c93c2b7f92922bd17b8caa7/header.jpg?t=1793152592",
+    "coop": false
   },
   {
     "appId": 4112660,
@@ -30763,8 +30763,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Enjoy character development. Over 100 character slots. Auto-progression dispatch system. Over 50 stages. Auto-progression is also possible. `tactical role‑playing game (tactical RPG)` `strategy RPG (SRPG)` `grid‑based turn‑based tactics game` `Japanese turn‑based tactical RPG series`",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369110/10f5591781d339b0d6aa7a9fd2a0c0a0e59858c3/header.jpg?t=1795143113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369110/10f5591781d339b0d6aa7a9fd2a0c0a0e59858c3/header.jpg?t=1795143113",
+    "coop": true
   },
   {
     "appId": 4706390,
@@ -42472,8 +42472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You've got a Tindermatch! Sadly she lives very far away so you decide to fly to her and take your friends with you! Plays like Super Mario, but you only have a limited amount of restarts. Play with up to 7 people. Reach the End to win the game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971300/f88f16614a75ecf3d16aff7d91f15c60d4e65d30/header.jpg?t=1764958588"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971300/f88f16614a75ecf3d16aff7d91f15c60d4e65d30/header.jpg?t=1764958588",
+    "coop": true
   },
   {
     "appId": 3753010,
@@ -45273,15 +45273,6 @@ export const verifiedGames: Game[] = [
     "description": "Steal cheese from the Cat Empire in an incremental bullet hell. Dodge deadly bullet patterns, collect resources, and invest your haul in permanent upgrades. Unlock dozens of weapons and perks, experiment with powerful builds, and take on increasingly dangerous bosses.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040020/cacf3942187eb1525e90eb9fc0e2ecbc2458a1a6/header.jpg?t=1796971543"
-  },
-  {
-    "appId": 4882390,
-    "name": "Rekindled: Cozy Tavern Life Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Rekindled is a co-op tavern game with a twist - there's no stress! Forage, Fish, Farm and Cook at your own pace, then decorate your dishes and tavern before welcoming your customers in.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882390/61ccfde925ff48842f56cdbffcc021e8aaba4270/header.jpg?t=1791198573"
   },
   {
     "appId": 5317010,
@@ -63721,8 +63712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the post-extinction world of Mycelium. With humans extinct, take control of a new, sentient species of fungi–Spores. Grow your Spore community, grant them powerful abilities, and battle against evolved insects in this Action Roguelite, Pet-Simulator game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969710/header.jpg?t=1768749262"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969710/header.jpg?t=1768749262",
+    "coop": false
   },
   {
     "appId": 3094550,
@@ -67978,8 +67969,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are a small goldfish who has to protect a youngling while discovering how unforgiving the ponds in the wilderness are. Your objective is to defend a baby fish from predators while out maneuvering them while evading other obstacles that may be in your way while searching for safer waters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2970080/header.jpg?t=1717135630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2970080/header.jpg?t=1717135630",
+    "coop": false
   },
   {
     "appId": 2971980,
@@ -68005,8 +67996,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "In the flooded future world, mankind has built floating islands where electricity is harnessed during the raging thunderstorms. This unstable energy is crucial for survival, but also poses the greatest risk in this Tower Defense game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969320/header.jpg?t=1717135579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2969320/header.jpg?t=1717135579",
+    "coop": false
   },
   {
     "appId": 2529590,
@@ -77630,15 +77621,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941880/e0a0c118d16d1de1a8d3339db300abc657721ec8/header.jpg?t=1786114180"
   },
   {
-    "appId": 4881470,
-    "name": "HueTrix Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "HueTrix is a colorful block-stacking puzzle with a roguelike twist: clear lines to earn cash, then spend it in the shop on powerful mythic relics. Chain combos across seven colors, stack permanent upgrades, and build a game-breaking run. Easy to learn, endlessly deep, full controller support.ㄴ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881470/3b9752a1a335e876400e6102b43ee95c69322dc0/header.jpg?t=1792145024"
-  },
-  {
     "appId": 4983640,
     "name": "Anchor To Live - Demo -",
     "kind": "demo",
@@ -80913,15 +80895,6 @@ export const verifiedGames: Game[] = [
     "description": "Transport cargo in this challenging journey through space! Listen to your co-pilot's warnings; manage your fuel; and contend with gravity, physics, and meteors. Use the money you earn from deliveries to expand your fleet with brand-new, massive ships!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974800/66e4240560831af3e63a875d888da9bd59d60807/header.jpg?t=1785520827"
-  },
-  {
-    "appId": 4882630,
-    "name": "Voidrend Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882630/c97e216274a2984b5674eaa4d6d468b6791cc76d/header.jpg?t=1785517638"
   },
   {
     "appId": 4895130,
@@ -88358,15 +88331,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4283020/7b43f869fa8a1ea787bea717f6fb0bce3d750186/header.jpg?t=1783153138"
   },
   {
-    "appId": 4881290,
-    "name": "DEMØNS GATE & Paintball Ops Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881290/fd64166a3c47ecbf53ae04aba52407b6ab862fa8/header.jpg?t=1795143146"
-  },
-  {
     "appId": 4875210,
     "name": "Huiyu AI Trip Demo",
     "kind": "demo",
@@ -88736,15 +88700,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854570/f55e7eed220c70ac01cba22d6bc68d685e65179b/header_alt_assets_0.jpg?t=1793533362"
   },
   {
-    "appId": 4882510,
-    "name": "Hexa's Gone Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882510/fd6d666da4b4b92fc1805156f6f5acc0ef87e5ad/header.jpg?t=1782749666"
-  },
-  {
     "appId": 4857770,
     "name": "Area 75 Demo",
     "kind": "demo",
@@ -88797,15 +88752,6 @@ export const verifiedGames: Game[] = [
     "description": "Uncover secrets in this dark academia-inspired 2D point-and-click adventure. Solve puzzles, explore atmospheric locations, and engage in immersive mini-games as you piece together the mystery of a hidden library filled with forbidden Soviet-era books",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4692930/b234adbffd6aa9270d5616b19b966d65d196585e/header.jpg?t=1796598964"
-  },
-  {
-    "appId": 4882110,
-    "name": "Copter Dude Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Short one level demo of the Copter Dude game. This level is not in the full game and its purpose is to show the main action and to put a funny start  to the story - find and save the dude's wife. The game is 2D action arcade. You fly a copter with just a hook - every crash is fatal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882110/a0f45bab4f2a3bc968a34ffdd501debca6282e16/header.jpg?t=1783069759"
   },
   {
     "appId": 3379320,
@@ -124673,15 +124619,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4883170,
-    "name": "Nanoquarium Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try the desktop aquarium free. The demo opens the tropical tank: collect and breed its first two tiers of real fish, aquascape it your way, and run the click-through overlay while you work. No clock, no pressure — and your whole tank carries straight into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883170/1abf027f0320b75de01e0c6dc0387a1ff8302fd7/header.jpg?t=1791105723",
-    "coop": false
-  },
-  {
     "appId": 5262830,
     "name": "Run Man: Wash The Dish Demo",
     "kind": "demo",
@@ -134893,6 +134830,69 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Conquer gravity and land a rocket on the platform. And over and over again. But conditions will change, and the path is not always clear.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407240/header.jpg?t=1626533637",
+    "coop": false
+  },
+  {
+    "appId": 4585240,
+    "name": "Urbexophobia Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Urbexophobia is a survival horror game for 1 to 4 players. Survive. Loot. Escape… AND BET IT ALL AT THE CASINO!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585240/39981c97dda2a54c6f559d61ed964bd055313067/header.jpg?t=1793038604",
+    "coop": true
+  },
+  {
+    "appId": 2735900,
+    "name": "Wilderdark Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Something dangerous is lurking in the wilderness. Wilderdark is a first-person survival horror game where you must navigate a strange island inhabited by ectoparasitic dinosaurs and organisms. You must remain vigilant to stealthily obtain evidence, samples, and craft tools to survive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735900/6d638060b559dd7b177cf72a95e16ef64cbad951/header.jpg?t=1794627502",
+    "coop": false
+  },
+  {
+    "appId": 4684100,
+    "name": "Moonfrost Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4684100/ba4a6a43b5aaae5bbe8e69efbc09ecfb6dd98cff/header.jpg?t=1778158984",
+    "coop": false
+  },
+  {
+    "appId": 4698320,
+    "name": "Namto (Ñamto) Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4698320/f1db8af4b32b1cffc913d117e1e4844ba31de765/header.jpg?t=1778156672",
+    "coop": false
+  },
+  {
+    "appId": 4506480,
+    "name": "Pixel Aquarium Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "In this casual idle simulator, you take care of charming pixel-art fish, collect coins to buy decorations that provide uniques bonusses, and create your dream Pixel Aquarium!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506480/429fc7b607d0889d48404ddc6ef70fa5c7ebf9d1/header.jpg?t=1778154769",
+    "coop": false
+  },
+  {
+    "appId": 4665530,
+    "name": "Brigador Killers Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Isometric insurgent simulator. Fight on foot and in vehicles, build and steal a private arsenal and bring the war home to the businessmen who started it all in this continuation of the Brigador saga.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665530/37030acefb6359b97c413236200a9070f6883bf3/header.jpg?t=1780564936",
+    "coop": false
+  },
+  {
+    "appId": 4596450,
+    "name": "Space Race Demo",
+    "kind": "demo",
+    "genre": "Racing",
+    "description": "Fly in zero gravity where inertia controls every movement. Drift around obstacles and avoid obstacles like lasers, aliens, black holes, and chasing rockets.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4596450/a87d0ac4508b51150b25d4622e42b7d9a2dd9567/header.jpg?t=1778152446",
     "coop": false
   }
 ];
