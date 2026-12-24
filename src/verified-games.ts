@@ -3060,7 +3060,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Caliber is a team-based online shooter focused on special forces units from all over the world. More than 70 operators with unique abilities and weapons as well as various game modes and maps are waiting for you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/c5ca8e2794436388f94f6abc8f338f0cb404ca9b/header.jpg?t=1796298367",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307950/e42fa574304214e6829716b93153da2fd80e7d99/header_alt_assets_5.jpg?t=1798032468",
     "coop": true
   },
   {
@@ -3140,7 +3140,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A desktop idle RPG where monsters battle on their own while you work or study! Recruit a colorful cast of monsters, build your own squad, and reclaim the Dungeon Cores stolen by humans.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135440/7b9d76b4d75c0c8ba2941c6b91c3c1e1338a3e90/header.jpg?t=1797007749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135440/7b9d76b4d75c0c8ba2941c6b91c3c1e1338a3e90/header.jpg?t=1798076060"
   },
   {
     "appId": 4212480,
@@ -3263,7 +3263,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Might &amp; Magic Fates TCG is an original card battle game where you command Heroes, summon iconic creatures, cast devastating spells, and build tactical structures. Collect tons of cards, build unique decks and crush rivals in epic duels to become a legend of the Sea of Fates.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3918850/67121365c0521073b5e0ad00a8d0b2c6fdfac32b/header.jpg?t=1796226142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3918850/67121365c0521073b5e0ad00a8d0b2c6fdfac32b/header.jpg?t=1797872653"
   },
   {
     "appId": 1473480,
@@ -10179,8 +10179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle across arenas where gravity plays by different rules — flat ground, cube faces, or planet curves. Kick, grab, grapple, and shoot enemies into their doom, then grab mid-match upgrades to power up your build on the fly.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932480/2e54a8bc1e9913642f03da95e85adee60723180e/header.jpg?t=1787173219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932480/2e54a8bc1e9913642f03da95e85adee60723180e/header.jpg?t=1787173219",
+    "coop": true
   },
   {
     "appId": 4560710,
@@ -30078,8 +30078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Netcode Conflict is a community-event-driven online multiplayer game. Our goal is to develop and improve the game together with the community. We host regular events where players can win in-game rewards. TNC is still actively in development, and your ideas and feedback help shape its future!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929550/header.jpg?t=1764886238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929550/header.jpg?t=1764886238",
+    "coop": true
   },
   {
     "appId": 4129000,
@@ -42714,8 +42714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free-to-Play Text-Based Mafia MMO Set in the Eastern Bloc. A gritty text-based MMO where you rise through the ranks of organized crime in the Bloc. For 18 years, players have forged criminal empires, fought brutal turf wars, and survived in a world where betrayal is currency.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930110/2faa95f0088c6c3b75bcc21e5112389125a5bab9/header.jpg?t=1749237065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930110/2faa95f0088c6c3b75bcc21e5112389125a5bab9/header.jpg?t=1749237065",
+    "coop": true
   },
   {
     "appId": 3365840,
@@ -58266,8 +58266,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Build and manage your own supermarket. Place orders for seasonal products, stock them on the shelves, and get ready to survive a workday full of surprises. Hire employees and keep your customers happy in Mercapolis.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930040/header.jpg?t=1729782281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930040/header.jpg?t=1729782281",
+    "coop": false
   },
   {
     "appId": 3261500,
@@ -62667,8 +62667,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "A 3D RPGMaker Horror game about exploring a weird bunker. The bunker will have different horrors or surreal worlds waiting within it, all depending on how you broke into it! 6 different bunkers! 16 unique endings!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2931160/header.jpg?t=1724264918"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2931160/header.jpg?t=1724264918",
+    "coop": false
   },
   {
     "appId": 2979300,
@@ -67725,8 +67725,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Zoom through gothic streets in this horror themed vehicular combat racing game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930160/header.jpg?t=1717637713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930160/header.jpg?t=1717637713",
+    "coop": true
   },
   {
     "appId": 2419710,
@@ -67932,8 +67932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A retro arcade experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930660/header.jpg?t=1723618396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930660/header.jpg?t=1723618396",
+    "coop": true
   },
   {
     "appId": 2294950,
@@ -68112,8 +68112,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are Spark, an animated and bright bundle of energy. Through exploring an electronic maze in the depths of a computer, you come to understand your purpose in life of bringing connection, vitality, and exuberance to those around you. Spark: Virtue Through Voltage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932020/header.jpg?t=1722484175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932020/header.jpg?t=1722484175",
+    "coop": false
   },
   {
     "appId": 2955960,
@@ -70092,8 +70092,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;No Way Out&quot; is an intense and thrilling survival horror game where players take on the role of a volunteer trapped in a panic-stricken hospital. Players must bravely face their fears, explore various areas of the hospital, and search for a way to escape while uncovering the truth behind the events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930010/header.jpg?t=1715445151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2930010/header.jpg?t=1715445151",
+    "coop": false
   },
   {
     "appId": 2753130,
@@ -70245,8 +70245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Megan's Adventure is a 2D platform game, you just have to move, dodge, shoot and enjoy (optional)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929830/header.jpg?t=1777751613"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929830/header.jpg?t=1777751613",
+    "coop": true
   },
   {
     "appId": 2938210,
@@ -73676,15 +73676,6 @@ export const verifiedGames: Game[] = [
     "description": "Trouble on Campus is a chaotic multiplayer social deduction game where students complete tasks, act suspicious, and try to survive while one of them secretly turns the campus into a disaster.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053780/781d2801ec73117ee6da41a5da8b419d76aea90f/header.jpg?t=1787131087"
-  },
-  {
-    "appId": 4836940,
-    "name": "Ghost Receipt Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Run a cyberpunk grocery store and pawn shop in a neon-soaked city. Buy, sell, negotiate deals, investigate mysterious items, and piece together customer stories through the items they bring, the secrets they hide, and the risks you choose to take.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836940/6de7fd2e531a6a0e7de7c7f4b592d49f6f9f60f2/header.jpg?t=1793899864"
   },
   {
     "appId": 5073220,
@@ -88501,15 +88492,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900580/5c4401cae75b5d45b564e8f7c003f6cef14d8e2e/header.jpg?t=1783255019"
   },
   {
-    "appId": 4835820,
-    "name": "Re:collect Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "In a postwar world where even memories can be used as collateral, you become the owner of a small pawnshop. Speak with customers, judge the value of their memories and belongings, and over 30 days of running the shop, uncover forgotten truths and the story of the protagonist.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835820/a808a0de62f4ce487db6f66ffe3fd74f59cc39ef/header.jpg?t=1792333532"
-  },
-  {
     "appId": 4257610,
     "name": "Dodgeball Blast Demo",
     "kind": "demo",
@@ -89554,15 +89536,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843950/a8ca4c489a2b58312bb1c591054bf714ae259484/header.jpg?t=1782478502"
   },
   {
-    "appId": 4836950,
-    "name": "Carmilla : Crimson Moon Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dark yuri horror visual novel inspired by a classic gothic novella. When the enigmatic Carmilla arrives, Laura is swept into a fever dream of obsession. Is this stranger the cure for her loneliness or a herald of corruption? And what caused the mysterious deaths of two girls in the nearby village?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836950/3a8d81789bc71534b6316deb67824efd968250af/header.jpg?t=1785632333"
-  },
-  {
     "appId": 4844170,
     "name": "Dungebra Demo",
     "kind": "demo",
@@ -89768,24 +89741,6 @@ export const verifiedGames: Game[] = [
     "description": "The theme is literally zombie survival. No Humans Allowed, except as the main course. An apocalyptic city building survival game where you grow the zombie horde and take over the world.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675490/10c0ebc6d33c204fbbe1e1b9e9a5fc0bfcc95abc/header.jpg?t=1781869235"
-  },
-  {
-    "appId": 4836430,
-    "name": "Traders Life Together Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Start your supermarket business and make your own trading Journey! With Co-op support Play solo or team up with friends, featuring over 300 items you can make your dream store, enjoy it with your friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836430/e2efee967e6e7e68c91039945225d6f6888004d3/header.jpg?t=1782249410"
-  },
-  {
-    "appId": 4836710,
-    "name": "7 Millimeters Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Start your journey as a carpenter in a new neighborhood. Take measurements, install furniture and fulfill customer orders. But success attracts trouble; a local gang demands a fee. Refuse, turn your shop into a fortress, and arm yourself to defend your life. will you pay or resist?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836710/89f07d0d45737589320cc659f128c484cf83f4de/header.jpg?t=1782249408"
   },
   {
     "appId": 4787670,
@@ -92585,15 +92540,6 @@ export const verifiedGames: Game[] = [
     "description": "Stranded on a mysterious alien world, you must climb ever higher through a surreal parkour of floating ruins, ancient structures, and magical forces. Every fall costs time. Every move requires skill. How fast can you reach the top?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831100/21edc4c50d8928f6e9c1d6a8fbbf41b0a62e0538/header.jpg?t=1781898224"
-  },
-  {
-    "appId": 4835970,
-    "name": "FootBall Card Battle Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A real-time strategic football card game where you face your opponent head-on. Build tactics, boost your players with magic cards, and score 5 goals before your rival. Every decision matters—manage fatigue and limited cards to secure victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835970/8e56d4dcb974177903c15260ab8edb7db674baeb/header.jpg?t=1785152342"
   },
   {
     "appId": 4776680,
@@ -134892,6 +134838,60 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A shooting dopamine machine! Lucky Shot is a roguelike mag-builder FPS where you master different weapons, build wild combos, and break the game to reach massive high scores.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676090/adcf71806db0d32ed2e0cc616ba331fbd775f32b/header.jpg?t=1797826080",
+    "coop": true
+  },
+  {
+    "appId": 1489880,
+    "name": "Orange Cast: Prologue",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Prologue to Orange Cast, an atmospheric adventure in a large-scale setting where Soviet and Western science fiction are combined itself. As a humanity’s elite space trooper, you take on a heroic, action-packed adventure throughout the galaxy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489880/header.jpg?t=1785428428",
+    "coop": false
+  },
+  {
+    "appId": 1489810,
+    "name": "I Want to Fly",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "This is the story of Evie Maine, a shy girl with a difficult past. Evie is just starting her first year of university away from home. At first she's worried about fitting in, but once she sees a glider flying high above, her priorities quickly change. My name is Evie, and I want to fly.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1489810/header.jpg?t=1667135141",
+    "coop": false
+  },
+  {
+    "appId": 1494920,
+    "name": "星帷之瓣",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "與少女絲碧佳和少年艾倫一同踏上旅途。 經典回合制RPG，探索故事中豐富的世界，和人們一同編織你的冒險。 自由地學習與升級技能，打造自己心儀的戰鬥隊伍。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494920/header.jpg?t=1664982061",
+    "coop": false
+  },
+  {
+    "appId": 1275810,
+    "name": "Stan Lee's Verticus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You are Verticus, a superhero equipped with a high tech, heat-resistant jump suit who must prevent the Earth’s destruction at the hands of an evil alien race known as The Obliterators!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1275810/header.jpg?t=1624696144",
+    "coop": false
+  },
+  {
+    "appId": 1491640,
+    "name": "Understanding, The Game",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "'Understanding, the game' it's a suspense/investigation horror indie game inspired in classic horror games! Full Game coming as soon we can! Help us grow the game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491640/header.jpg?t=1645847369",
+    "coop": false
+  },
+  {
+    "appId": 1477320,
+    "name": "Warring States",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "An online social game about war, teamwork, and deception for 2-4 players.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477320/header.jpg?t=1608739494",
     "coop": true
   }
 ];
