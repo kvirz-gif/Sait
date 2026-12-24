@@ -11521,7 +11521,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A civilian survival sim in a collapsing dynasty. Chop wood, break rocks, pick herbs, farm — but this is no cozy farming game. Fight tooth and nail for every grain of food. Villagers aren't there to be befriended: only barter, deceit, robbery. To survive, will you do wrong — or stay human?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250740/cffcf5f5ce3ca519302c4a00d2d0cf42de128649/header.jpg?t=1797405761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250740/cffcf5f5ce3ca519302c4a00d2d0cf42de128649/header.jpg?t=1797909887"
   },
   {
     "appId": 5499230,
@@ -11719,7 +11719,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A document inspection sim in a fantasy republic gripped by reform. Check papers from humans, elves, orcs, trolls, and beastfolk against rules that change every day. Follow the law, or your conscience? Every issuance has a cost.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/c46faecdc8aa4c84a7f2d60ad0ff8eb8cbb4988e/header.jpg?t=1797239174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477120/a508c38a0d8ccb30d67ec428219971bc576e6e36/header.jpg?t=1798118380"
   },
   {
     "appId": 5184470,
@@ -11845,7 +11845,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In this Seoul noir mystery, a fox-spirit investigator starts her D-10 countdown to becoming human as the prime suspect in a murder. Play the free first episode as Baek Yeoul. Compare testimony with evidence, choose whom to trust, and keep your hunger in check.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453080/3c55ef9b36933ae514284854c0e206fdfc4b9aad/header.jpg?t=1796488617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453080/3c55ef9b36933ae514284854c0e206fdfc4b9aad/header.jpg?t=1797773091"
   },
   {
     "appId": 5483510,
@@ -46260,8 +46260,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Risse &amp; Fall is a game involving strategic units positioning, territory control and opportunity seizing designed by Christophe Boelinger (Dungeon Twister, Earth Reborn, Archipelago, Living Planet...). Each player leads a nation trying to expand and progress in a fantasy world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956790/header.jpg?t=1745695863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956790/header.jpg?t=1745695863",
+    "coop": true
   },
   {
     "appId": 3621150,
@@ -47997,8 +47997,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Assemble a team of four brave heroes and embark on a nightmarish journey through the circles of Hell, filled with demons and ancient horrors! The free tactical game Guards II: Prologue will immerse you in battles inspired by myths from various cultures. Are you ready to challenge the darkness?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958580/header.jpg?t=1768390812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958580/header.jpg?t=1768390812",
+    "coop": false
   },
   {
     "appId": 3366060,
@@ -50634,8 +50634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Become The Astral Hound, play as Howard, a man who can project himself into the astral plane, as he traverses the Astral Realm to find and rescue Allie who has been kidnapped by a supernatural organization BIO.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2959710/header.jpg?t=1739852227"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2959710/header.jpg?t=1739852227",
+    "coop": false
   },
   {
     "appId": 3384270,
@@ -54405,8 +54405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fantasmigon is an original turn-based strategy set in a vibrant fantasy world. Engage in thrilling battles and tactical gameplay as you lead your band of characters through challenging encounters",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958300/header.jpg?t=1734194664"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958300/header.jpg?t=1734194664",
+    "coop": true
   },
   {
     "appId": 1837670,
@@ -62937,8 +62937,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into what lies below in “Beneath the Cherry Blossom Tree” an immersive visual novel where every choice carves a path through a tapestry of mystery, romance, and intrigue. Unravel a story that intertwines destiny, personality, and local folklore",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957010/header.jpg?t=1748990294"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957010/header.jpg?t=1748990294",
+    "coop": false
   },
   {
     "appId": 3049550,
@@ -66420,8 +66420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lil Johnny, armed with a watermelon gun, defends his tranquil world from the malevolent dragon Steve. To reach Steve’s lair, he faces nineteen timed levels, honing his skills through target practice. Panther Game Design Studio’s legacy is a high school class from Ottawa Canada.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958250/header.jpg?t=1720015667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958250/header.jpg?t=1720015667",
+    "coop": false
   },
   {
     "appId": 1092610,
@@ -67095,8 +67095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Fight off your body's invaders using the combined strengths of your immune system's defenders! Immunity Wars is a turn-based tactics, classic hex grid, strategy game. Wield your units together effectively to fight off all kinds of bacteria, viruses, and even your own corrupted cells.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957280/header.jpg?t=1718420344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957280/header.jpg?t=1718420344",
+    "coop": false
   },
   {
     "appId": 2990390,
@@ -68121,8 +68121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jurig Escape is a 15-minute Free Third-Person Survival Horror game. You will play as the unnamed high-schooler trapped in a looping nightmare: An &quot;empty&quot; school with a revolver in your hand. Shoot the ghost and collect lost souls and escape this never-ending nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957940/header.jpg?t=1791973736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957940/header.jpg?t=1791973736",
+    "coop": false
   },
   {
     "appId": 2628460,
@@ -70128,8 +70128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a caffeine-fueled escapade! Play as a brave coffee cup reclaiming stolen treasures from tea slimes. Navigate charming landscapes, overcome obstacles, and solve puzzles. Join the whimsical adventure and taste victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957560/header.jpg?t=1722379647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2957560/header.jpg?t=1722379647",
+    "coop": false
   },
   {
     "appId": 2939780,
@@ -88519,15 +88519,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484650/be8ff5b404c3ee057b919e15628be2a6ee6cd6d3/header.jpg?t=1783084154"
   },
   {
-    "appId": 4869330,
-    "name": "Ultimate Guess Game Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Ultimate Guess Game is a thrilling digital social game. Challenge a friend and race to identify the mystery image you are holding using strategic &quot;Yes/No&quot; questions. With diverse categories to choose from, use your deduction skills to win! Can you solve the puzzle before your opponent does?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869330/1f830712f285395358a6e944b08740f9dd7034de/header.jpg?t=1783269500"
-  },
-  {
     "appId": 4886820,
     "name": "Little Battle Simulator Demo",
     "kind": "demo",
@@ -88825,15 +88816,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4793810/295307e64679e3605ab3df784abdc7c4eb6984a8/header.jpg?t=1782784212"
   },
   {
-    "appId": 4869520,
-    "name": "Maul Tactics Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4869520/ec7bfedae78470de69c95fe6a9ded9ffccc6e6bd/header.jpg?t=1782774323"
-  },
-  {
     "appId": 4871070,
     "name": "Shine on Savior Demo",
     "kind": "demo",
@@ -88978,15 +88960,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195180/f11bb1a383d8718e581399bf778cf6509ce84682/header.jpg?t=1782437411"
   },
   {
-    "appId": 4868490,
-    "name": "记忆收藏家 · The Memory Mender Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "You run the Hall of Gathering Light — a house between memory and forgetting. Dive into broken memories, and repair what grief left behind: piece faded scenes back together, pull buried voices from the rain. No fail states — just gentle rituals of letting go.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868490/b9c90b54a53e885247195981478955a40c62329f/header.jpg?t=1782700283"
-  },
-  {
     "appId": 4869820,
     "name": "Re.DiligentMinoriko ~Sister's Trial~ Demo",
     "kind": "demo",
@@ -89129,15 +89102,6 @@ export const verifiedGames: Game[] = [
     "description": "Spell Circle Mage is a 2D adventure game that combines action, puzzle, and roguelite elements. Players control the mage Elana, placing spell circles to unleash magic and defeat enemies!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4583210/9c4193165844b58180b328e5b17dcef437486d49/header.jpg?t=1784289066"
-  },
-  {
-    "appId": 4867570,
-    "name": "Secret Dice Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Combine dice and items to create powerful synergies and unique builds. Secret Dice is a roguelike strategy game where every run plays out differently. Roll, combine, and stack your score as you push for new heights.It's not just luck. The choices you make — which dice to pick, which items to use — determine the outcome.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867570/459fdf925a6c18085673dcd4ff58c365ea1ebbcc/header.jpg?t=1782259708"
   },
   {
     "appId": 4858400,
@@ -134893,5 +134857,41 @@ export const verifiedGames: Game[] = [
     "description": "I HATE SNAKE is a high-difficulty snake simulator inspired by early 2000s mobile gaming. This demo features the first 25 levels of the core Challenge Mode. Experience increasing speeds and tight navigation in an authentic LCD aesthetic.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712090/f69391370daf58a34edd50cec9a3157623bd2486/header.jpg?t=1778530896",
     "coop": false
+  },
+  {
+    "appId": 1430310,
+    "name": "NetGunner",
+    "kind": "free",
+    "genre": "Action",
+    "description": "NetGunner delivers intense multiplayer competition in the style of a twin-stick shooter, with a theme based around computer hacking. Players have access to multiple types of weapons to damage and throw opponents around the map. The last surviving player wins the round.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430310/header.jpg?t=1670244549",
+    "coop": true
+  },
+  {
+    "appId": 715810,
+    "name": "Project Amalthea: Battlegrounds",
+    "kind": "free",
+    "genre": "Action",
+    "description": "There is a quarantine declared throughout the orbit so all the pilots are grounded except for the few ones allowed to participate in training battles. Join their ranks for blazing fast space battles with another players in this top-down shooter game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/715810/header.jpg?t=1657308427",
+    "coop": true
+  },
+  {
+    "appId": 1315710,
+    "name": "Move 'n' Bloom",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A simple but also challenging puzzle game about moving, pushing and matching colors.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315710/header.jpg?t=1732217364",
+    "coop": false
+  },
+  {
+    "appId": 1286730,
+    "name": "Epicinium",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Epicinium is a strategy game where nature is a finite resource. No need to wait for your move, thanks to fast, simultaneous turns. Your economy and troops are influenced by the environment and increasingly severe weather effects. Is it worth winning a war when you end up conquering dirt and ash?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286730/header.jpg?t=1687611671",
+    "coop": true
   }
 ];
