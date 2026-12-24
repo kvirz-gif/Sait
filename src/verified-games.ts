@@ -1953,8 +1953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FragPunk is a thrilling 5v5 hero shooter where Shard Cards allow you to break the rules of combat and ensure that no two rounds are ever the same. Get ready to unleash your skills!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943650/01250bedebbbe6825d6806a115707b4887452a7e/header.jpg?t=1797562377"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943650/01250bedebbbe6825d6806a115707b4887452a7e/header.jpg?t=1797562377",
+    "coop": true
   },
   {
     "appId": 3983810,
@@ -7003,7 +7003,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529700/708ac1d0b0195096a7b4cc26617603b466a2bbba/header.jpg?t=1796159516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529700/ac6bb0aaed6c80ae5246068868b3e3acb409fe4b/header.jpg?t=1797790960"
   },
   {
     "appId": 3242050,
@@ -7020,7 +7020,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "A 10,000-ton dam to drain. One paper cup to start. Play with up to 4 players, sell water, buy pumps, build a filtering and bottling plant, and find out what lies at the bottom. An incremental game about one extremely bad plan.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561170/0501a96eb018c83e618f6ae4abe950384277eb41/header.jpg?t=1796289614",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561170/2012b118685f57e9da527359dd4350a7a6561e1d/header.jpg?t=1798039626",
     "coop": true
   },
   {
@@ -7047,7 +7047,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "An enormous narrative idle game with tons of systems: farming, logging, fishing, cultivation, reincarnation, recruiting heroes, building a town, armies and conquering nations to unify the continent. Plus 300,000+ words of story, a full world, yuri romance and a visual novel to read while idling.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618180/a9e0289ddd20fcf46e3ed17d9b54903042f6df1f/header.jpg?t=1795605804",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618180/a9e0289ddd20fcf46e3ed17d9b54903042f6df1f/header.jpg?t=1797741519",
     "coop": false
   },
   {
@@ -7102,7 +7102,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/2210fcedfe8c7f81aa62774e0500e301f2acef8c/header.jpg?t=1797625504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/028785eb5d5e66a87a3030b6d22461e8ad2a91c5/header.jpg?t=1797702721"
   },
   {
     "appId": 5582440,
@@ -7363,7 +7363,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A persistent space MMO that runs in your browser. No download. No installation. Open a tab and you are in the Frontier. Trade, mine and fight across 2 universes and 12,000 sectors, in an economy that players build. And one mechanic that no other MMO has: war rewrites the map.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731070/ac71c3e4b05eb6bdc59e082cef36c34cbc67466a/header.jpg?t=1796160825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731070/ac71c3e4b05eb6bdc59e082cef36c34cbc67466a/header.jpg?t=1797771169"
   },
   {
     "appId": 3323980,
@@ -14805,8 +14805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Prologue: Go Wayback! is a single-player open-world emergent survival roguelike where every journey is unique. Traverse a new wilderness that is generated for you every time you play. Chart your path, overcome the elements, and write your own story of exploration.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474",
+    "coop": false
   },
   {
     "appId": 3083810,
@@ -42075,8 +42075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A story-driven 2D bullet hell shooter set in the afterlife. An emotional journey of young heroines as they confront the science worshippers known as &quot;Chemistians&quot; Vibrant pixel art vividly portrays the world and narrative. &quot;Welcome to 'The Crystal Palace'...&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941950/header.jpg?t=1750286615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941950/header.jpg?t=1750286615",
+    "coop": false
   },
   {
     "appId": 2290520,
@@ -62730,8 +62730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Scary Horror&quot; is an innovative game in the analog horror genre. Immerse yourself in the atmosphere of an abandoned and cordoned off neighborhood! The only way out is to collect all the bottles along the way. Explore the city district and enjoy breakthrough graphics!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943950/header.jpg?t=1735835899"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943950/header.jpg?t=1735835899",
+    "coop": false
   },
   {
     "appId": 3071170,
@@ -63441,8 +63441,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fly frantically between fast-approaching obstacles by typing classic poems! Put your skills of both typing and timing to the test in this new spin on an old favorite! Prefer to fly casual? Try relaxed mode instead and take in the beauty of balladry!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942420/header.jpg?t=1726927130"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942420/header.jpg?t=1726927130",
+    "coop": false
   },
   {
     "appId": 3102030,
@@ -67932,8 +67932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beat Battle is a local multiplayer rhythm game for 2-4 players! Hit the arrows in time with the music to earn power-ups that can sabotage your opponents and help you emerge from the dance battle victorious.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944430/header.jpg?t=1717773975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2944430/header.jpg?t=1717773975",
+    "coop": true
   },
   {
     "appId": 2562810,
@@ -68508,8 +68508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "UPUPUP is a jumping action game. Go up to the sky with the lonely protagonist. Navigate through multiple obstacles, try not to fall, and reach your destination. To reward your efforts, your jumping power will increase as you jump. It is not saved. Fail, adapt, and try again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942980/header.jpg?t=1716182888"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942980/header.jpg?t=1716182888",
+    "coop": false
   },
   {
     "appId": 2640800,
@@ -70245,8 +70245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Depths of Despair, a thrilling solo/multiplayer game where you must fight off waves of enemies to survive for a set amount of time. With each wave, the enemies become stronger and more challenging to defeat. Can you and your team hold out long enough?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941960/header.jpg?t=1785778807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941960/header.jpg?t=1785778807",
+    "coop": true
   },
   {
     "appId": 2953230,
@@ -70542,8 +70542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a nostalgic journey with Memory Quickie, the classic card-matching game reimagined for the digital era. Test your memory and concentration as you uncover pairs of cards in this timeless pastime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942070/header.jpg?t=1772573115"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2942070/header.jpg?t=1772573115",
+    "coop": false
   },
   {
     "appId": 1996230,
@@ -81130,15 +81130,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991450/1ba42a7ac7fe1bdc95f4d9e1531613491a219059/header.jpg?t=1792706088"
   },
   {
-    "appId": 4852920,
-    "name": "Space Tenacity Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Chuck space aliens into each other! Dodge giant asteroids! Engage your tractor beam, force field and phase shifting technology to navigate the unknown in this 2D side scrolling physics based space adventure. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852920/08f2b996b53fb496b011db6796e6c486bc7d5733/header.jpg?t=1792842374"
-  },
-  {
     "appId": 4799650,
     "name": "Rabbits From The Gas Planet Demo",
     "kind": "demo",
@@ -84593,15 +84584,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957220/7e656f3fb6fb5227571a3a34e760c44b1005f85b/header.jpg?t=1784585917"
-  },
-  {
-    "appId": 4853430,
-    "name": "The Underground Press Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An atmospheric first-person psychological horror. You are a journalist who descended into an abandoned metro for the sake of a sensation. In the demo version, exploration of the first closed station, interactive puzzles, and an encounter with the unknown await you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853430/59079750fe5057c9826d8edaf6f9d241cc388b9f/header.jpg?t=1785053285"
   },
   {
     "appId": 4932390,
@@ -89023,15 +89005,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882110/a0f45bab4f2a3bc968a34ffdd501debca6282e16/header.jpg?t=1783069759"
   },
   {
-    "appId": 4853750,
-    "name": "DAWN CAR Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "“Pixel art” is too soft a word! This is the story of the Pre-Pixel Age… A dazzling world built entirely from 8×8 character graphics— the vibrant construction set of a Digital Tangram World.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853750/b4d4fa179211a57123376506f09cba93361a2988/header.jpg?t=1782480460"
-  },
-  {
     "appId": 3379320,
     "name": "powerless Demo",
     "kind": "demo",
@@ -89680,15 +89653,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851690/973a04168e03a79b7e7c937209736301f9c34178/header.jpg?t=1781712615"
   },
   {
-    "appId": 4853890,
-    "name": "The Lost Within Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A paranormal investigator enters an ancient forest shrouded in rumors of a mad woman. In this first-person horror, players explore dark thickets for clues and hidden evidence. Solving atmospheric puzzles reveals the truth as the boundary between sanity and madness collapses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853890/4ec45e9109a2a0122fc6a059db28f82ec9062bcd/header.jpg?t=1782119174"
-  },
-  {
     "appId": 4852660,
     "name": "Rebirth: Denied Protocol Demo",
     "kind": "demo",
@@ -89714,15 +89678,6 @@ export const verifiedGames: Game[] = [
     "description": "Bounce, blast, and outlast in Spheromania. A fast-paced arena shooter where drones duel with blasters, mines, and mid-air hops. Manage your energy, dodge the shrinking arena, and be the last sphere hovering. Solo mode or online multiplayer.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4837160/79b1b642e3f15fe2a0c23dc594351b38da01c2eb/header.jpg?t=1783449708"
-  },
-  {
-    "appId": 4853550,
-    "name": "Roses In Concrete Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Inspired by a famous poem from a legendary deceased American rapper, Roses In Concrete is an exercise in distilling a literary work into gameplay mechanics that reinforce its core message.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853550/a6f6d7e17de24b46778bc5551e462a5abc0f7152/header.jpg?t=1781668470"
   },
   {
     "appId": 4850900,
@@ -134892,6 +134847,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Turn a rundown neon bowling alley into a billion-dollar strike empire. Stack absurd multipliers, unlock powerful upgrades, expand to 7 simultaneous lanes, and break the economy in this incremental idle bowling game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700170/978f1ba886871a0a30c626114424b4c954aaf3b0/header.jpg?t=1780570558",
+    "coop": false
+  },
+  {
+    "appId": 1278880,
+    "name": "DeLight: The Journey Home",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "DeLight tells the story of a blind girl, a stray dog, and their unexpected journey during wartime.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1278880/header.jpg?t=1664385717",
+    "coop": false
+  },
+  {
+    "appId": 1315100,
+    "name": "Jumping Jax",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Exploit interesting movement mechanics to chase after your teleporting cyber-corgi!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315100/header.jpg?t=1605565755",
+    "coop": false
+  },
+  {
+    "appId": 1424520,
+    "name": "Astria",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Enter the doomed world of Astria, a land destroyed by Cataclysm where all living things are dying. Play as Gwen, an Astrian willing to make his last move before everything ends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424520/header.jpg?t=1606066821",
+    "coop": false
+  },
+  {
+    "appId": 1455380,
+    "name": "Quiet Godo",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You're home alone. Explore the rooms, find the keys, and, most of all, watch your tongue!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455380/header.jpg?t=1638465931",
+    "coop": false
+  },
+  {
+    "appId": 1450070,
+    "name": "Dark Blocks",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "PC game with 2D graphics. The player controls the bat and must remove all blocks from the level using the ball, which he must not miss. Each of the 96 levels contains one verse of motivational poems. Can you clear all the blocks and get all the poems?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450070/header.jpg?t=1797943988",
     "coop": false
   }
 ];
