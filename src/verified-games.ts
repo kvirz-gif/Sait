@@ -90,7 +90,7 @@ export const verifiedGames: Game[] = [
     "genre": "Стратегия · Выживание",
     "description": "Защищайте деревню, развивайте ферму и переживайте атаки монстров.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/8de57b24ef5140ca5247f7d4eb0a33879583f064/header.jpg?t=1797374761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152610/8de57b24ef5140ca5247f7d4eb0a33879583f064/header.jpg?t=1797847585"
   },
   {
     "appId": 4126500,
@@ -144,7 +144,7 @@ export const verifiedGames: Game[] = [
     "genre": "Выживание · RPG",
     "description": "Пробивайтесь через опасное подземелье в пошаговом приключении.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300460/7425947eca9ffaa47993c4de15478c94cbef7130/header.jpg?t=1794253521"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300460/7425947eca9ffaa47993c4de15478c94cbef7130/header.jpg?t=1797817186"
   },
   {
     "appId": 730,
@@ -188,7 +188,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join now and take part in major battles on land, in the air, and at sea.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
     "coop": true
   },
   {
@@ -224,7 +224,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Once Human is a Strange Worlds Survival Game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human. Now, you have the power to remake the world.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/93033ad793fb6edf344a947d01cc886201fb3b15/header.jpg?t=1797820936",
     "coop": true
   },
   {
@@ -243,7 +243,7 @@ export const verifiedGames: Game[] = [
     "genre": "Экшен · RPG",
     "description": "Исследуйте открытый мир и сражайтесь в динамичной RPG.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/e8eba9795ee09675873ba60232a7ddcc4f222ad9/header.jpg?t=1794439536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/0824607929996717a3e4a2506668567fbef60517/header.jpg?t=1797895525"
   },
   {
     "appId": 1973530,
@@ -359,7 +359,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation, Xbox, Nintendo Switch, iOS, Android &amp; Steam! Frequent updates. Over sixty Legends.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_14.jpg?t=1796849878",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_15.jpg?t=1796849878",
     "coop": true
   },
   {
@@ -459,7 +459,7 @@ export const verifiedGames: Game[] = [
     "genre": "Физическая песочница",
     "description": "Стройте дороги, перемещайте камни и экспериментируйте с физикой.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471710/f6f7bd0685a71735fbd79045666ed019f5d6139b/header.jpg?t=1794878040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471710/f6f7bd0685a71735fbd79045666ed019f5d6139b/header.jpg?t=1797984099"
   },
   {
     "appId": 5208630,
@@ -3770,8 +3770,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to join the multiplayer social deduction game - Super Sus! Engage in intense gameplay with global players, as you strategize to safeguard your spaceship from the cunning Impostors determined to sabotage the mission and eliminate everyone aboard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920270/header.jpg?t=1725626076"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920270/header.jpg?t=1725626076",
+    "coop": true
   },
   {
     "appId": 3706810,
@@ -43523,8 +43523,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A quiet night turns to horror as strange lights fill the sky and Gleam City falls apart. Play as Sarah, an ex-soldier fighting to survive, searching for her missing father, and facing something the world wasn't meant to see.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920120/3ea32a592ea09c48d4548874bcb82ee339f8c975/header.jpg?t=1785843439"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920120/3ea32a592ea09c48d4548874bcb82ee339f8c975/header.jpg?t=1785843439",
+    "coop": false
   },
   {
     "appId": 3680090,
@@ -43622,8 +43622,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SPLITGATE: Arena Reloaded fuses the best of Splitgate 1 &amp; 2, bringing back that classic arena shooter feel. Jump into fast-paced arena modes or drop into Arena Royale, a battle royale built on arena DNA. Play Season 2 now.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg?t=1774641182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg?t=1774641182",
+    "coop": true
   },
   {
     "appId": 3601420,
@@ -59084,8 +59084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the maze, run for your life and aim your arrows carefully in this minimal top down survival game.Use the layout of the maze to sneak around, take your shot and run before you get spotted by the monster you are trying to take down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2919340/header.jpg?t=1728286698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2919340/header.jpg?t=1728286698",
+    "coop": false
   },
   {
     "appId": 2580000,
@@ -63728,8 +63728,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this modern urban-themed RPG, you can collect 80+ different dragon spirits, experiment with skill setups, assemble teams, and devise strategies to build your dragon spirit squad. Adventure through the virtual spaces in Metapolis, and uncover the conspiracy behind it all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918520/header.jpg?t=1790018013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918520/header.jpg?t=1790018013",
+    "coop": false
   },
   {
     "appId": 3088420,
@@ -68417,8 +68417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game is a 2D Pixel Art Narrative Puzzle Platformer created by Quantum Lemon Interactive in cooperation with the talented artists at Xueshu Game Studios. Game Features: 2D Platforming; Single Player Co-op Gameplay; Puzzle-Solving; NPC Interactions;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2919980/header.jpg?t=1716327730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2919980/header.jpg?t=1716327730",
+    "coop": false
   },
   {
     "appId": 2584530,
@@ -70307,8 +70307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "EOEOnline is a fantasy MMORPG in a vast world with quirky and humorous characters and a depth of unique lore and world building. The game takes place in a dynamic world we're in game events become canon and build onto the game's lore and world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918450/header.jpg?t=1718925129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918450/header.jpg?t=1718925129",
+    "coop": false
   },
   {
     "appId": 2795000,
@@ -70928,8 +70928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Game includes 7 funny roach birthday party pictures as puzzles. Each puzzle is available as 25, 49 or 100 pieces. There is no time limit, reference image is always available during assembling. Take your time, enjoy assembling and have a fun with roach party pictures!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918190/header.jpg?t=1714117510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918190/header.jpg?t=1714117510",
+    "coop": false
   },
   {
     "appId": 2734830,
@@ -76600,15 +76600,6 @@ export const verifiedGames: Game[] = [
     "description": "ROBOSCAV is a turn-based extraction RPG where you command fully customizable robots into raids. Explore the planet, Scavenge for loot, Fight robots and aliens, Extract. After crash landing on a hostile planet, you must rebuild your spaceship from scratch, to escape.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619270/9686c541ccf09b109b61d77bb89e6bfd7887a627/header.jpg?t=1797466762"
-  },
-  {
-    "appId": 4826980,
-    "name": "Lightspire: Cards Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Lightspire Cards is a dark fantasy tactical card battler where deckbuilding meets board control. Summon units, fuse cards, exploit terrain, complete quests, and battle through Luna’s story-driven campaign of saints, schemers, monsters, exiles, and broken vows.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826980/7466536a86aa07158b5be72a5ba59363b08aa83e/header.jpg?t=1786793727"
   },
   {
     "appId": 5065070,
@@ -89436,15 +89427,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876880/1db7a8403e9239b0747da47df944bed025cb22b4/header.jpg?t=1782286947"
   },
   {
-    "appId": 4828750,
-    "name": "Jigsaw Puzzle Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Your digital version of this beloved classic game, designed for ease of use. Connect up to 4 mouse devices for a local multiplayer fun. Full version will store 100+ puzzles, each with 4 save game slots. Use your own images.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828750/9cd4c89e62b57728169d45442f1c607212b8f20c/header.jpg?t=1782270801"
-  },
-  {
     "appId": 4583210,
     "name": "Spell Circle Mage Demo",
     "kind": "demo",
@@ -89812,15 +89794,6 @@ export const verifiedGames: Game[] = [
     "description": "Coiled Silence is a psychological horror demo about a night shift that starts ordinary and turns wrong. Work the restaurant, manage orders from your phone, and survive the atmosphere as messages and details stop lining up.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829260/6531732b07f45f316bf0175884d56d57a7e21e46/header.jpg?t=1781893142"
-  },
-  {
-    "appId": 4828290,
-    "name": "Cricket Captain 2026 Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828290/75bb6ee707e96e21ee0defa6eac2f47a86b223e5/header.jpg?t=1781887022"
   },
   {
     "appId": 4860300,
@@ -96625,15 +96598,6 @@ export const verifiedGames: Game[] = [
     "description": "An arcade-style rhythm game featuring EDM. Build combos, chase perfect runs, climb the leaderboards, and experience a soundtrack built for late-night sessions and score chasing.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4820210/64b2bd2dd1d9cd6a0b9a3f7a7a2392e83861edea/header.jpg?t=1796394149"
-  },
-  {
-    "appId": 4827370,
-    "name": "Chiggas - Survival of the Mitiest Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive the swarm, recruit Chigga Soldiers, unlock wild powerups, and fight through chaotic stages in Chiggas: Survival of the Mitiest, a fast arcade survival game packed with weapons, boosts, bosses, and Legendary Chigga Wear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4827370/4a7bdc76ca2f23f18e7c95d8a4add38095d650e6/header.jpg?t=1781148385"
   },
   {
     "appId": 4752170,
@@ -105562,15 +105526,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251270/32c6e02467a6334867c97e3252bb011d850ff3ce/header.jpg?t=1791381247"
-  },
-  {
-    "appId": 4827890,
-    "name": "Infinite Einstein Tiles Together Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4827890/2782cbc08ab83a978ebd7f803dbff8fbf3e4820f/header.jpg?t=1791371517"
   },
   {
     "appId": 5337490,
@@ -134891,6 +134846,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Devilishly addictive RPG presented by Nussygame, the developer of &quot;Buriedbornes&quot;!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1258780/f9e33b546275ef4702abb26d684678a8a7da6eca/header.jpg?t=1779924352",
+    "coop": false
+  },
+  {
+    "appId": 1447920,
+    "name": "Video World",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "​Video World is a Halloween synth-pop musical about working at a video store. It is a companion video-game to the EP 'Video World' from Australian synth-pop artist Monster Mansion.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1447920/header.jpg?t=1633556887",
+    "coop": false
+  },
+  {
+    "appId": 888140,
+    "name": "Quatris",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Simple rules, surprising results: challenge yourself with a novel twist on a classic.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/888140/header.jpg?t=1611167162",
+    "coop": false
+  },
+  {
+    "appId": 1417970,
+    "name": "Surprise Party!",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Save the world as a Balloon(!?) in this story driven horror/stealth puzzle game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1417970/header.jpg?t=1732143405",
+    "coop": false
+  },
+  {
+    "appId": 1480630,
+    "name": "Memory Maze",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Memory Maze is a new maze game with an original concept. Designed for all types of players and all ages.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480630/header.jpg?t=1611970484",
+    "coop": false
+  },
+  {
+    "appId": 1430240,
+    "name": "The Space in Between",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "What if you could create your own constellations? A love story about Asian American identity, mental health, and stargazing.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430240/header.jpg?t=1678751031",
     "coop": false
   }
 ];
