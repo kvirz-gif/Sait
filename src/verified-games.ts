@@ -2007,8 +2007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join this free-to-play PvP online naval shooter with fast-paced combat, easy-to-learn gameplay, intuitive controls, and cross-platform play on Steam, console, and mobile. Choose from 600+ warships and 150+ Commanders, and master tactics on diverse maps. Play now and become a legend!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/f24fed2493978ceedae780a4d3923ab95774ad43/header.jpg?t=1797603136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964090/f24fed2493978ceedae780a4d3923ab95774ad43/header.jpg?t=1797603136",
+    "coop": true
   },
   {
     "appId": 3028330,
@@ -3879,7 +3879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on an interstellar journey with Galaxy Idle Clicker! Conquer galaxies, upgrade your spaceship, and face off against a myriad of enemy ships. With engaging minigames, powerful upgrades, GIC delivers an unparalleled idle space adventure. Join the cosmic conquest today and dominate the universe!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962810/d6fc4de48e33a56bdfed87b4d124ca7028c47afc/header.jpg?t=1786114440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962810/d6fc4de48e33a56bdfed87b4d124ca7028c47afc/header.jpg?t=1786114440",
+    "coop": false
   },
   {
     "appId": 4517460,
@@ -4179,8 +4180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Metal Slug: Awakening continues the classic gameplay loved by fans, with exciting new features like World Adventure, 3-player Team-up, and Roguelike challenges. Join forces with your friends online to take on powerful bosses anytime, anywhere!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963870/header.jpg?t=1737939922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963870/header.jpg?t=1737939922",
+    "coop": true
   },
   {
     "appId": 5321540,
@@ -13294,7 +13295,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Build your kingdom, train armies, forge alliances, and fight for the throne in Solderia: Fall of Kings, a medieval strategy game where every decision shapes your rise to power.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450300/d27326a063ccb6344cb2218040fe8a2751b83a0c/header.jpg?t=1782491221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450300/bf420a5845efe85c0c9d30bcb426132139e959b7/header.jpg?t=1797796990"
   },
   {
     "appId": 4738420,
@@ -56151,8 +56152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Become a twin star and go on adventures in various stars. In the adventure, you are reborn as a absolute star, leaving a number of stories. Collaborate with your companion, take chances, and leave a story!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962720/header.jpg?t=1730882058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962720/header.jpg?t=1730882058",
+    "coop": true
   },
   {
     "appId": 3293150,
@@ -58905,8 +58906,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A light-hearted, fun, simple RPG where you play as bedroom hero Pippa Pillowfeather and try and beat lights out by using her Pillow to defeat any monsters in the bedroom! Use new pillow attack abilities as she progresses to different bedroom scenes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963730/header.jpg?t=1728636550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963730/header.jpg?t=1728636550",
+    "coop": false
   },
   {
     "appId": 3160240,
@@ -63324,8 +63325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Ghostbane: Prologue&quot; is a multiplayer horror game that you can play with your friends. Detect paranormal activity, collect evidence of ghosts, hunt ghosts by rituals, and conduct detailed investigations about ghosts in your main base.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962750/header.jpg?t=1764663217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962750/header.jpg?t=1764663217",
+    "coop": true
   },
   {
     "appId": 2673430,
@@ -64107,8 +64108,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Once a teacher, Choon-sam Choi attends a reunion at Dongil High School, where he worked as a teacher. There, he hears the news about Lee Jin-woo, a student he especially cared about, and he runs a hip cafe because he meets Jin-woo through an accidental opportunity...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964060/header.jpg?t=1721551871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964060/header.jpg?t=1721551871",
+    "coop": false
   },
   {
     "appId": 2632920,
@@ -67374,8 +67375,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relive the golden age of gaming with this challenging 1980s-style platformer for the Nintendo Entertainment System® and Famicom, blending nostalgic action with a gripping story! The game is initially beginner-friendly with a nice learning curve and will always be fair but challenging.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963990/a8a493ce9a1ef4871732abf7221a1109500c0aa5/header.jpg?t=1778067700"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963990/a8a493ce9a1ef4871732abf7221a1109500c0aa5/header.jpg?t=1778067700",
+    "coop": false
   },
   {
     "appId": 2997400,
@@ -67680,8 +67681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in Nether Heroes, an intense action-platform roguelike game. Conquer challenging dungeons, face menacing creatures, and defeat powerful bosses on your epic adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964410/header.jpg?t=1717597395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964410/header.jpg?t=1717597395",
+    "coop": false
   },
   {
     "appId": 2930160,
@@ -88744,15 +88745,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841090/b4985b6f2593317fbc6558923e6bb81c2ba050f9/header.jpg?t=1791261749"
   },
   {
-    "appId": 4875260,
-    "name": "Accept or Reject Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Review hundreds of bizarre dating profiles, play mini-games, survive office drama, and try to romance your boss in this dating app management comedy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875260/af53b7545d8871a67e7ad90dcc5940d010a2b6b6/header.jpg?t=1782818328"
-  },
-  {
     "appId": 4895100,
     "name": "Stewart The Fox: Swing it! Demo",
     "kind": "demo",
@@ -89030,15 +89022,6 @@ export const verifiedGames: Game[] = [
     "description": "Earth destroyed by nuclear disaster. For 150 years, humanity's last hope, the 'Ark', drifts through space. Food dwindles, distrust grows. As leader, your mission: secure provisions, maintain order. Can you and 500 crew members survive to rekindle humanity's flame?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809390/fa29c766260df719e6f7cef1a9b2d6698c376e4a/header.jpg?t=1784034265"
-  },
-  {
-    "appId": 4874890,
-    "name": "Teckel Adventure Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the start of Luna's adventure for free: the first 3 levels (village, forest, cave), the Skyward mini-game and the voice-acted intro. Run, double-jump, slide — and a stolen ball to chase. The rest awaits in the full game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874890/a87ee663f174d0be92e7fd22005c3b7834282755/header.jpg?t=1793899774"
   },
   {
     "appId": 4876880,
@@ -112445,9 +112428,9 @@ export const verifiedGames: Game[] = [
     "name": "VR Realms",
     "kind": "free",
     "genre": "Casual",
-    "description": "Bring your own avatar file and wear it in minutes, no Unity needed. A free social game where VR and desktop players hang out, fight bots, take daily dares and explore worlds built on the Steam Workshop. Meet everyone Saturdays at 3 PM Pacific.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1797844127"
+    "description": "Meet friends in VR or on desktop. Race above the skyline, shoot pool, and explore worlds built by other players. Import your own avatar or pick one from the Steam Workshop. Free to play, with or without a headset.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1797844127",
+    "coop": true
   },
   {
     "appId": 5043180,
@@ -130657,15 +130640,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4873440,
-    "name": "Nocturne Hollow Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Nocturne Hollow is a gothic mystery visual novel demo featuring the complete opening and Episode One. Explore the currently available areas of Hollow Veil, uncover memories and supernatural clues, and begin the introductory paths for Lucian, Evelyn, and Damien.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873440/42d893d0560064e35fb34dd7c98e76aca2343143/header.jpg?t=1784798028",
-    "coop": false
-  },
-  {
     "appId": 2162220,
     "name": "CRAP",
     "kind": "free",
@@ -134892,6 +134866,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Hardcore Action Side-Scroll Platformer, WalkWalkWalk",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4674050/e206bef7d6ebe31c512ff3bff6ab228fcff1afb5/header.jpg?t=1778316677",
+    "coop": false
+  },
+  {
+    "appId": 1383920,
+    "name": "Shattering Obsidian",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "An RPG inspired by the classics, and based upon a series of published stories. A deep, character-driven adventure, in a Fantasy-Steampunk world of betrayal and intrigue.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383920/header.jpg?t=1668383475",
+    "coop": false
+  },
+  {
+    "appId": 1391090,
+    "name": "BUGWORLD:ONLINE PRESENTS MITCH MAKER",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Create your own Mitch in this first preview module from the upcoming test launch of BUGWORLD:ONLINE. There might even be a secret concert from Bug Mane himself!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391090/header.jpg?t=1601298536",
+    "coop": false
+  },
+  {
+    "appId": 1121000,
+    "name": "Bhavacakra Maco",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Not wanting to contest a title with her elder brother who is 11 years senior, she chooses to leave her hometown behind.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121000/header.jpg?t=1625968258",
     "coop": false
   }
 ];
