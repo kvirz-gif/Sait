@@ -13430,7 +13430,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starvault VR is the first true VR MOBA shooter, blending classic MOBA strategy with explosive hero-shooter action. Squad up, master unique heroes, unlock insane skins, and jump into intense 5v5 battles. Step into the arena!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4020320/609648b5615b1b4527c1d2793ce72ee5a827d639/header.jpg?t=1796928534"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4020320/609648b5615b1b4527c1d2793ce72ee5a827d639/header.jpg?t=1797764496"
   },
   {
     "appId": 4672520,
@@ -13520,7 +13520,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In this tense first-person mystery and exploration game, you are thrown into an isolated setting where the atmosphere takes center stage. Leave safety behind and venture through ancient ruins, forgotten crypts, and the surroundings of an abandoned power plant consumed by the darkness of the forest.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798010/1d0cef02c2c1519f7c49fdada87ba1fcb76b39e4/header.jpg?t=1793234618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798010/df6ad766a5d46910dc3fe4b745b41aa7ded5da25/header.jpg?t=1797806904"
   },
   {
     "appId": 4420570,
@@ -13619,7 +13619,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Rewrite history in a free-to-play card battler built for competitors. Shift the Timeline to change the rules for both players, Immortalize your agents into their ultimate forms mid-match, and win deliberate, skill-first duels. Made by CCG champions, creators and community leaders.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221310/a9dd09cd8c0179374327c62adcf1c1a423b13881/header.jpg?t=1796713286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221310/a9dd09cd8c0179374327c62adcf1c1a423b13881/header.jpg?t=1798028955"
   },
   {
     "appId": 2830090,
@@ -13700,7 +13700,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/8574dcabda6cb342b251cac272ba4a0821d8b90b/header.jpg?t=1797149452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680720/8574dcabda6cb342b251cac272ba4a0821d8b90b/header.jpg?t=1797986268"
   },
   {
     "appId": 5629520,
@@ -13754,7 +13754,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Start a game studio in your mom's garage in this first-person tycoon. Make and publish games, decorate your office, hire unpredictable employees, and grow from broke indie developer to AAA studio. Play solo or with up to 3 friends—just don't let Mom pull the plug.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406130/c05f2f72e90c6f498d26da8082681b52e345e819/header.jpg?t=1795618736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406130/bba2db5b7849c770e622d56467c40057c79bc05f/header.jpg?t=1798139754"
   },
   {
     "appId": 4905830,
@@ -13853,7 +13853,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Arcade car combat. Pick your armed car and battle bot cars until one is left running. Boost, jump and double jump through six arenas, survive waves with a boss every five, or settle it with a friend in split screen.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501840/2780d93cda7e4efe03686742452fa02383fd3c5b/header.jpg?t=1793380147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501840/2780d93cda7e4efe03686742452fa02383fd3c5b/header.jpg?t=1797908701"
   },
   {
     "appId": 5392970,
@@ -31235,15 +31235,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405580/8a8295170bfad73d15586f57d9ff7a34d943d703/header.jpg?t=1793815270"
   },
   {
-    "appId": 4876660,
-    "name": "Orb Rush VR Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Orb Rush VR for free! Hit incoming orbs, dodge bombs, and chase new records in Rush, Combo, and the Side Switch challenge. An interactive tutorial helps you get started, while dedicated demo leaderboards keep the competition going.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876660/a4c452309519f1d9899475be572157b6d74429d4/header.jpg?t=1794174319"
-  },
-  {
     "appId": 5376870,
     "name": "Omega 3 Demo",
     "kind": "demo",
@@ -46594,8 +46585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Impostor Online is a 4–16 player social deduction game of murder, lies, and paranoia. Every match you're dealt a secret role: investigate, heal, deceive—or kill. Someone at the table wants you dead. Find them first, or make sure they never find you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966570/bbe0774538a49047102c874b14185074a6b76b1d/header.jpg?t=1797660301"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966570/bbe0774538a49047102c874b14185074a6b76b1d/header.jpg?t=1797937370",
+    "coop": true
   },
   {
     "appId": 3516270,
@@ -55189,8 +55180,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Are you ready to help free Peter Pear, creator of the Fruity Friendz, who is locked up in a castle, by defeating Villainz and annoying Crumbleez, face many challenges and collect coins and fruit to earn one of a kind items?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966610/header.jpg?t=1732697822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966610/header.jpg?t=1732697822",
+    "coop": false
   },
   {
     "appId": 2988400,
@@ -58690,8 +58681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Upgraded is a PVP game where you fully customize your equipment with many options and also mechs sometimes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966680/header.jpg?t=1788867015"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966680/header.jpg?t=1788867015",
+    "coop": true
   },
   {
     "appId": 1204040,
@@ -66619,8 +66610,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "May’s Journey is a 2.5D puzzle game where players use pseudo code to solve environmental mazes and learn programming basics, guiding protagonist May to restore balance in a fractured, fictional world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966790/header.jpg?t=1719583382"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966790/header.jpg?t=1719583382",
+    "coop": false
   },
   {
     "appId": 2949740,
@@ -67393,8 +67384,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a game that combines mining and tower defense elements. Players need to build defense towers by digging and gathering minerals underground to resist a constant stream of monsters!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964990/header.jpg?t=1739915386"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964990/header.jpg?t=1739915386",
+    "coop": false
   },
   {
     "appId": 2723540,
@@ -67762,8 +67753,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "While fleeing from the Kexxrans, Isla falls deep into a cave. As she searches for a way out, she encounters mysterious beings trapped there that may be able to help her get out. Discover the mysteries of Vribyss in this short-action role-playing story-driven game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966620/header.jpg?t=1764473911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2966620/header.jpg?t=1764473911",
+    "coop": false
   },
   {
     "appId": 2983300,
@@ -69636,15 +69627,6 @@ export const verifiedGames: Game[] = [
     "description": "Lyden Lys Demo is a knowledge-based metroidvania about an existential journey through a lost homeland. Control the surroundings through music, explore a smoldering world and find yourself. Experience a touching standalone story written specifically for this demo.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132950/60652ec2d309b2817fb1eef51435546e4a94f3ca/header.jpg?t=1789219686"
-  },
-  {
-    "appId": 4877360,
-    "name": "Idle Camp Tale Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A fantasy idle RPG. Manage your camp, recruit heroes, and let auto-battles fight for you. Farm gear and materials from every fight, then strengthen, enchant, and customize affixes to forge your own powerful equipment as you conquer the frontier stage by stage!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4877360/a3e37e6edc01f33019d644096c65cc0042cba6c3/header.jpg?t=1787925636"
   },
   {
     "appId": 5086130,
@@ -80942,15 +80924,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882630/c97e216274a2984b5674eaa4d6d468b6791cc76d/header.jpg?t=1785517638"
   },
   {
-    "appId": 4877130,
-    "name": "clear cherry ice Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Did I really save this pretty boy ten years ago...? A fresh summer youth BL visual novel about memory, promises, and mutual salvation. [clear cherry ice.] Get closer to Jiwon and Chaehyun, and see whether your bond becomes friendship—or something more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4877130/b1cd748903aedba99bbb4089116ecc0629f4e9f8/header.jpg?t=1785516405"
-  },
-  {
     "appId": 4895130,
     "name": "Medieval Ascendant - Prologue",
     "kind": "demo",
@@ -88412,15 +88385,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881290/fd64166a3c47ecbf53ae04aba52407b6ab862fa8/header.jpg?t=1795143146"
   },
   {
-    "appId": 4877510,
-    "name": "Paironix Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A fast-paced, rogue-like tile-matching adventure! Connect identical pairs to unleash powerful magic spells, adapt to shifting grids, and draft game-changing upgrades. Can you survive the ever-evolving trials in this striking minimalist vector world?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4877510/fcd1fe41715ea6022fd902e2e551cdfba4fb1d2a/header.jpg?t=1783428366"
-  },
-  {
     "appId": 4875210,
     "name": "Huiyu AI Trip Demo",
     "kind": "demo",
@@ -88572,15 +88536,6 @@ export const verifiedGames: Game[] = [
     "description": "Cold Sweat is a PvE single player extraction shooter set in a post-apocalyptic world. Collect loot, complete missions for traders, upgrade your base, customize your firearms, and shoot your way through other survivors and the undead.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875130/2367dca2eacd782d3c3d639c3d9b5854c8973b60/header.jpg?t=1783563494"
-  },
-  {
-    "appId": 4876680,
-    "name": "Froggy Works Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Froggy Works is a desktop companion farming game you can play actively, or let it do its own thing in the background or on the side of the screen as an idler. Build your farm, hire frogs, decorate and fully customize your island with a ton of different decorative tiles and structures!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876680/9a5e857532ba0b326c662df26ae82c9bc4c58a34/header.jpg?t=1784911490"
   },
   {
     "appId": 4891490,
@@ -89022,15 +88977,6 @@ export const verifiedGames: Game[] = [
     "description": "Earth destroyed by nuclear disaster. For 150 years, humanity's last hope, the 'Ark', drifts through space. Food dwindles, distrust grows. As leader, your mission: secure provisions, maintain order. Can you and 500 crew members survive to rekindle humanity's flame?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809390/fa29c766260df719e6f7cef1a9b2d6698c376e4a/header.jpg?t=1784034265"
-  },
-  {
-    "appId": 4876880,
-    "name": "Cube Fold Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Cube Fold is a relaxing minimalist puzzle game where every move unfolds the cube into new shapes. Solve handcrafted levels filled with teleporters, jump tiles, moving platforms, bridges, and clever mechanics. Easy to learn, challenging to master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876880/1db7a8403e9239b0747da47df944bed025cb22b4/header.jpg?t=1782286947"
   },
   {
     "appId": 4583210,
@@ -131711,15 +131657,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4878260,
-    "name": "EmptyEgg-Puzzle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878260/79205769facb15a121b55130846c072070164d83/header.jpg?t=1792191386",
-    "coop": false
-  },
-  {
     "appId": 4849550,
     "name": "Silent Dread: Last Order Demo",
     "kind": "demo",
@@ -134893,6 +134830,69 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Not wanting to contest a title with her elder brother who is 11 years senior, she chooses to leave her hometown behind.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121000/header.jpg?t=1625968258",
+    "coop": false
+  },
+  {
+    "appId": 4636250,
+    "name": "Tribots Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636250/5cc6e673488aed1da8b609af1f8c733c8ae7b50c/header.jpg?t=1778239902",
+    "coop": true
+  },
+  {
+    "appId": 4591770,
+    "name": "Blind Touch VR Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Experience blindness in VR. Navigate a world of darkness using your guide cane, immerse yourself in a sensory journey through sound and touch.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591770/65e2d7bc498e1b6e80fa25860293aca60d472c4f/header.jpg?t=1778289867",
+    "coop": false
+  },
+  {
+    "appId": 4422450,
+    "name": "DAICE Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "DAICE is a unique merge of turn-based dice-powered combat with inventory management, a roguelite where you control an evergrowing AI Core. Purchase and pilot unique spaceships, load your dice into weapons and systems, and unleash devastating combos and shape your own strategy-driven story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4422450/c9f0f1a2e6da465964aec6bd17f2a828bc00579e/header.jpg?t=1778234312",
+    "coop": false
+  },
+  {
+    "appId": 4428290,
+    "name": "Eclipse Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You wake up in an abandoned mansion, alone. You don't know how you got here, but now your only mission is to escape. A terrifying short horror experience set before the events of Eclipse.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428290/cdd021d9d0666fe7e77325703996f9fc02c33f19/header.jpg?t=1778232665",
+    "coop": false
+  },
+  {
+    "appId": 4093910,
+    "name": "Gift of the Primordials Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A fantastical ecology restoration puzzle game that requires management of soil nutrients while planting. Foster a sustainable ecosystem in which plants compliment each other, and support the creatures that call it home! Uncover the mystery behind the crisis of the Kaanvell plateau!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4093910/9713aeb6ee2569e642cb13f078aea98498c10ff6/header.jpg?t=1789451809",
+    "coop": false
+  },
+  {
+    "appId": 4676390,
+    "name": "Monst Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Players take on the role of an alien monster, devouring humans on Earth with various transformations, fighting against human armed forces, and annihilating the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676390/b93df54f1175658a356969349a05ef1ba960e2b8/header.jpg?t=1778224959",
+    "coop": false
+  },
+  {
+    "appId": 4634350,
+    "name": "ALTEREDBLOOD+ Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Fast-paced, Fluid Movement-FPS-Platformer🩸SPLATTER surfaces with your foe’s BLOOD. Move onto Zones of BLOOD to SOAK it up and keep fighting. Touch that BLOOD to ALTER {YOU} and your Weapons. [THE MEGASTRUCTURE] created you to stop them. Beckon our Extinction.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634350/feaa96be8c40d4545b8983f7190d3adfb2599809/header.jpg?t=1794972085",
     "coop": false
   }
 ];
