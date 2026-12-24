@@ -894,15 +894,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4867020,
-    "name": "Myriad Strategy Demo",
-    "kind": "demo",
-    "genre": "Стратегия",
-    "description": "Проверьте тактические решения в демоверсии.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867020/480a7fce7c2b374602f25e3280a496631b2ae376/header.jpg?t=1796526550"
-  },
-  {
     "appId": 5081050,
     "name": "Project 9 Demo",
     "kind": "demo",
@@ -10755,7 +10746,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play solo against bots in a voxel arena where every hit knocks pieces off a fighter. Pick a sword, bow, or gun, then fight alongside your bot teammates to take the hill or finish the match with more of your team intact.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596960/096aef6092ec319be4b8d3a822ca92cbf540a00a/header.jpg?t=1796166130",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596960/e8fa98815e8053311dd4c4e278cef89c4426e110/header.jpg?t=1797870957",
     "coop": false
   },
   {
@@ -10954,7 +10945,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Vexbound is a free tactical puzzle-battler RPG where one slide can chain into a storm. Line up troops, raise walls, summon elites and champions, and break the enemy hero across a story campaign, AI duels, private rooms, and ranked online PvP.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891140/178f5582e1e30f4a73f85faa5137eec9ec71a5c6/header.jpg?t=1793522568"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891140/9a4fe85056de8a63eaf1e19b9b40249b93c567fb/header.jpg?t=1797771657"
   },
   {
     "appId": 4866650,
@@ -11044,7 +11035,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A hardcore economic and political sim of the Industrial Revolution. Start in raw materials, production, transport or retail, take the whole chain, build a trust. Hunt on the exchange, bribe officials for contracts, buy lawmakers. Fight the other capitalists or join them? Found a city in your name.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356230/60ffa09c9655657ff1445d5bdc9b6c72f162d219/header.jpg?t=1795049441"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356230/60ffa09c9655657ff1445d5bdc9b6c72f162d219/header.jpg?t=1798119269"
   },
   {
     "appId": 5497290,
@@ -11161,7 +11152,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Desktop Gugu Demo lets you care for two tiny desktop workers. Derpquack mines crystals and Leafbud Gugu gathers timber from a lasting divine tree. Collect and sell resources, recruit, build, and finish six demo goals in English or Simplified Chinese.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260980/4943a69b13cb0d2df9091a48c1eb7b0ca62f8d6f/header.jpg?t=1797312149"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260980/56a819ab858470beef74ef583bd9b6ce0d5dfa50/header.jpg?t=1798133154"
   },
   {
     "appId": 5351790,
@@ -11206,7 +11197,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A rhythm-integrated roguelike that fuses survivor-style gameplay with dynamic music mechanics. Your firepower flows directly from the rhythm, meaning your combat build is also your custom game music. It’s time to conquer the universe with your own rhythmic symphony of destruction!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4138880/7f87308c3796ee0a2ac3f060ae54d2d7c49bc327/header_alt_assets_0.jpg?t=1796617311"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4138880/7f87308c3796ee0a2ac3f060ae54d2d7c49bc327/header_alt_assets_0.jpg?t=1798107613"
   },
   {
     "appId": 5335290,
@@ -11215,7 +11206,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Party chaos for up to 8 friends! Pilot a DiscPod, a small hover-robot that leaves a solid trail behind it. Touch any trail and you're out! Cut friends off, slip through the gaps, bounce discs off walls and raid the Overlord together. Online, 4 on one screen, or against Bots.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/b63deaae06edd82519a6f1e8b0d2339e4c462a0f/header.jpg?t=1797496313"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335290/b63deaae06edd82519a6f1e8b0d2339e4c462a0f/header.jpg?t=1798050786"
   },
   {
     "appId": 5495730,
@@ -47421,8 +47412,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A VR educational puzzle game where players explore constellations from different cultures, solve escape room-style riddles, and apply real-world knowledge to progress. Designed to promote cultural awareness through immersive, hands-on learning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956690/1e9e7ab02ae113bc05d44c49a9d889d405fe38a9/header.jpg?t=1744315459"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956690/1e9e7ab02ae113bc05d44c49a9d889d405fe38a9/header.jpg?t=1744315459",
+    "coop": false
   },
   {
     "appId": 3533130,
@@ -58167,8 +58158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an exciting journey with Flynn, a brave bird whose peaceful life is interrupted when his son is captured. Determined to retrieve him, Flynn plunges into a dangerous quest through stunning lands fraught with peril.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956760/header.jpg?t=1788666414"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956760/header.jpg?t=1788666414",
+    "coop": false
   },
   {
     "appId": 3280560,
@@ -63090,8 +63081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Game Builder Tycoon - Prologue is a free simulation game in which you begin your journey as an indie game developer. Personalize your character, craft hit games, manage marketing and research stuff. Create best game on the planet!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956410/header.jpg?t=1726927717"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2956410/header.jpg?t=1726927717",
+    "coop": false
   },
   {
     "appId": 3114230,
@@ -68094,8 +68085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Enter the world of Brickorium, an exhilarating rogue-lite brick-breaker game! Take on increasingly challenging waves of bricks, earn gold, and unlock a variety of bonuses to enhance your abilities. Test your reflexes in this thrilling arcade challenge where every playthrough is unique.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955960/header.jpg?t=1717087184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955960/header.jpg?t=1717087184",
+    "coop": false
   },
   {
     "appId": 2726320,
@@ -88852,15 +88843,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871070/6153b64b2321adf45ff8007459b3d787b369db38/header.jpg?t=1792876707"
   },
   {
-    "appId": 4866760,
-    "name": "Bikini Island Cricket Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A third-person sports party game that blends cricket with playful island mini‑games, stamina challenges, and popularity‑boosting antics, offering emergent mechanics and lighthearted chaos on Bikini Island.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866760/5dafb1dfc6f4a9e245497906d9a7f257d1c0bdf1/header.jpg?t=1786391921"
-  },
-  {
     "appId": 4854570,
     "name": "PAGANS Demo",
     "kind": "demo",
@@ -88996,15 +88978,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195180/f11bb1a383d8718e581399bf778cf6509ce84682/header.jpg?t=1782437411"
   },
   {
-    "appId": 4867380,
-    "name": "Into Black Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867380/bea3b198ae8978f7e555837a3cd52943c91bef03/header.jpg?t=1782436917"
-  },
-  {
     "appId": 4868490,
     "name": "记忆收藏家 · The Memory Mender Demo",
     "kind": "demo",
@@ -89048,15 +89021,6 @@ export const verifiedGames: Game[] = [
     "description": "This is the demo version of Ghost Exorcist.Experience the core gameplay loop by playing through the entirety of Stage 1. Purify ghosts, collect souls, strengthen your abilities, and grow into a powerful exorcist.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872100/bf13c3a9f876f13bef296222bebe9f3b6a53407c/header.jpg?t=1782419500"
-  },
-  {
-    "appId": 4867040,
-    "name": "Polychoron Explorer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Tired of 2D and 3D games? Check out this puzzle game and sandbox for people curious about Euclidean 4D space. Solve Magic Manycell puzzle inspired by Magic Cube. Explore all 6 known regular polychorons (4D figures made of 3D bodies for faces), or create your own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867040/7a4c01dea3d97edc9f994fd29bf4514bae359115/header.jpg?t=1792191356"
   },
   {
     "appId": 4879440,
@@ -89165,15 +89129,6 @@ export const verifiedGames: Game[] = [
     "description": "Spell Circle Mage is a 2D adventure game that combines action, puzzle, and roguelite elements. Players control the mage Elana, placing spell circles to unleash magic and defeat enemies!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4583210/9c4193165844b58180b328e5b17dcef437486d49/header.jpg?t=1784289066"
-  },
-  {
-    "appId": 4866930,
-    "name": "Love Potions Suck: A Text Romance Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Love Potion Sucks is a text-based choice game about heartbreak, jealousy, and magic gone wrong. Make decisions as Rayne navigates school drama, awkward crushes, and a spellbook that promises love at a dangerous cost.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866930/245de4237ddd8a9e3f888433657d4a42a4ce2b21/header.jpg?t=1797554455"
   },
   {
     "appId": 4867570,
@@ -131485,15 +131440,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4866740,
-    "name": "Silly Typing Game Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A typing action roguelike of arcade survival, shifting systems, and brutal pressure. Every keystroke feeds something watching from behind the HUD. Type well enough, and the C.O.R.E. starts looking back.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866740/673e3e66c3476fa13f86b1a85b25552f92867c4b/header.jpg?t=1793316644",
-    "coop": false
-  },
-  {
     "appId": 4822850,
     "name": "Flat Mars Demo",
     "kind": "demo",
@@ -134892,6 +134838,60 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Memories swirl all around you...Or are these memories? Familiar faces and places you think you remember but somehow now seem so different. Why are you here? Where is here?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432620/header.jpg?t=1674634867",
+    "coop": false
+  },
+  {
+    "appId": 4696990,
+    "name": "HOLER! Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dig, dig, and DIG! Plunge into an endless underground world in this relentless mining action game! Break your &quot;Best Record&quot; in an eternal challenge against your past self! *Screenshots feature the Full Version. 4-player local multiplayer is exclusive to the Full Version",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696990/8381cc4077a71f63393ee359422179a4cfd25a11/header.jpg?t=1778543991",
+    "coop": false
+  },
+  {
+    "appId": 4591980,
+    "name": "Dead Wrong Detective　Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Self-proclaimed genius detective Nanko and her assistant tackle 23 cases in this comedy detective ADV. Find clues, shout &quot;The culprit is YOU!&quot; — and get it wrong. Every. Single. Time. The world's worst detective begins her investigation. Skill issue? No. It's a feature. — Demo (Stages 1-3)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591980/b494a9a904d3e05276d20b24465ba795d452a053/header.jpg?t=1778541559",
+    "coop": false
+  },
+  {
+    "appId": 4150150,
+    "name": "Bloody Bunny 3D Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150150/249b369b59e3d4896ba0139a2a179d78349daaba/header.jpg?t=1778541083",
+    "coop": false
+  },
+  {
+    "appId": 4676000,
+    "name": "The Odyssey Of Pebble Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "The Odyssey of Pebble is a cute little puzzle game inspired by Baba Is You, Stephen Sausage Roll, and Snake. Your goal is to get to the fruit, however rocks will be in the way, so you may have to move them to make your way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676000/cd398a33fc84da26f6f148efcc5b00b858d916bb/header.jpg?t=1778540425",
+    "coop": false
+  },
+  {
+    "appId": 4662530,
+    "name": "Zorbo Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Step into the ruthless world of Zorbo. Every corner is full of danger, and every enemy brings a different challenge. Improve your skills, set your strategy, and survive against smart enemies. Discover secrets, choose your weapon, and write your own legend. Are you ready?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4662530/75dfb930af9fe2a993e388ecfb615b7b5faccfa0/header.jpg?t=1778535606",
+    "coop": false
+  },
+  {
+    "appId": 4712090,
+    "name": "I HATE SNAKE: Retro Phone Simulator Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "I HATE SNAKE is a high-difficulty snake simulator inspired by early 2000s mobile gaming. This demo features the first 25 levels of the core Challenge Mode. Experience increasing speeds and tight navigation in an authentic LCD aesthetic.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712090/f69391370daf58a34edd50cec9a3157623bd2486/header.jpg?t=1778530896",
     "coop": false
   }
 ];
