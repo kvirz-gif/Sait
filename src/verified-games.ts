@@ -7307,8 +7307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Retro-inspired tank arena combat where every wall can become a weapon. Master ricochets, random battlefields, powerful pickups, and chaotic multiplayer battles against friends or AI opponents. Supports solo play, team battles, local multiplayer, and Remote Play Together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813620/8c83ad14248302d974bdd687284c77e81645f1cf/header.jpg?t=1792618892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813620/8c83ad14248302d974bdd687284c77e81645f1cf/header.jpg?t=1792618892",
+    "coop": true
   },
   {
     "appId": 5341000,
@@ -63908,8 +63908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Prologue is just part of the gameplay that awaits you in the full version. Battle through hordes of horrific creatures as you hack and slash your way to the top of the Tower in this rogue-like dungeon crawler game. Choose from a variety of upgrades, new weapons, and save the Tower.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909680/header.jpg?t=1744289496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909680/header.jpg?t=1744289496",
+    "coop": false
   },
   {
     "appId": 3073460,
@@ -66536,8 +66536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Whimsical Wizardry is a multiplayer party game about casting spells at your friends. Turn eight maps and four game modes into a chaotic battlefield as you scramble for victory! Who will be the best worst wizard of them all?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910500/header.jpg?t=1739033987"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910500/header.jpg?t=1739033987",
+    "coop": true
   },
   {
     "appId": 3037120,
@@ -67751,8 +67751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beware of Balbazar in this horror/psychological thriller adventure. Evade the enigmatic Balbazar, use your wits and homemade sleuth kit to capture proof that something ominous is happening, and make it out alive. Do not get caught. The cops aren't doing anything... perhaps there's a reason.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909280/header.jpg?t=1748059779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909280/header.jpg?t=1748059779",
+    "coop": false
   },
   {
     "appId": 2496160,
@@ -70217,8 +70217,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Super Hangman: the ultimate kids' word game! With colorful graphics and exciting challenges, it's a fun way to learn new words. Guess right, avoid the hangman, and expand your vocabulary across various topics. Let the word adventure begin!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910810/header.jpg?t=1778689872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910810/header.jpg?t=1778689872",
+    "coop": false
   },
   {
     "appId": 2941480,
@@ -70712,8 +70712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The legendary journalist sets out to investigate an incident that occurred in a laboratory for the study of extraterrestrial technologies. But this trip is not complete without unexpected guests...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909650/header.jpg?t=1765301251"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909650/header.jpg?t=1765301251",
+    "coop": false
   },
   {
     "appId": 2923110,
@@ -71036,8 +71036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Ghost for Hire! As the newest hire for the Ghost Protection Management, your job is to drive off mortal trespassers from various protected properties. Use our state-of-the-art equipment to survey the environment, spook the intruders, and scare them into believing in the supernatural!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910850/header.jpg?t=1713564442"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910850/header.jpg?t=1713564442",
+    "coop": false
   },
   {
     "appId": 2898250,
@@ -92919,15 +92919,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799410/5f5300a60d005f653d4cfa310f77552d3b0309b0/header.jpg?t=1797683886"
   },
   {
-    "appId": 4821640,
-    "name": "Blood Moon Serenade: Complete Edition Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Enter the secret world of vampire aristocracy in this otome visual novel. Read, choose, and shape your heroine’s fate in the Complete Edition, including all three Blood Moon Serenade titles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821640/d6d2a99f189c1595940d1ee9d6985d419451606a/header.jpg?t=1781536439"
-  },
-  {
     "appId": 4829240,
     "name": "BUDGE Demo",
     "kind": "demo",
@@ -92980,15 +92971,6 @@ export const verifiedGames: Game[] = [
     "description": "You awaken alone on a deep-sea rig. Your only companion is a decaying AI: LUMEN. In 20 minutes, everything explodes. Die. Wake. Remember. Escape this psychological horror loop—but do you really want to know the truth?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810220/d9ffe8d57ff855b9e463f762df38fd372297948f/header.jpg?t=1781594655"
-  },
-  {
-    "appId": 4822620,
-    "name": "Top Bins Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An incremental game where you shoot balls at moving goals to earn golden studs. Spend the golden studs on powerful upgrades so you can earn even more golden studs and defeat the goalkeeping bosses in the free kick challenges to rise up the leagues!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822620/58669bde8e88d617e4e132a0c17d80d7a611472e/header.jpg?t=1781532343"
   },
   {
     "appId": 4212360,
@@ -96463,15 +96445,6 @@ export const verifiedGames: Game[] = [
     "description": "Welcome to Baking Master! This is a co-op roguelike management simulation game with a warm and comforting art style. Become an adorable animal chef and run a busy bakery with friends locally or online.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4807940/1223ee4069194b49d29a942646ed655beac2768d/header.jpg?t=1797681777"
-  },
-  {
-    "appId": 4822280,
-    "name": "TankFall Arena Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "TankFall Arena is a fast-paced top-down tank combat game where precision, ricochets, and weapon mastery decide every battle. Fight solo or with a friend, adapt to changing arenas, and outmaneuver opponents using unique weapons and environmental strategy.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822280/8c83ad14248302d974bdd687284c77e81645f1cf/header.jpg?t=1781384290"
   },
   {
     "appId": 4300920,
@@ -134891,6 +134864,33 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A NEW RPG FOUND IN THIS FLAMING DUMPSTER: undo this curse of toxic masculinity upon yr college campus through the power of glitches",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522860/header.jpg?t=1613399235",
+    "coop": false
+  },
+  {
+    "appId": 4586400,
+    "name": "The Calling Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4586400/bd72baf4d07d8022b4e6421efd619908b33f8e1f/header.jpg?t=1779427586",
+    "coop": false
+  },
+  {
+    "appId": 4559790,
+    "name": "Bodybuilder Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559790/380e343eec30c860d1243ae282ebdf65243ab693/header.jpg?t=1779425131",
+    "coop": false
+  },
+  {
+    "appId": 3670430,
+    "name": "Arcanum Nights Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "This is a pixel-style puzzle game where you can enjoy new gimmicks. Light up the nights of Oenothera, Helian, and Arcanum.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3670430/a3d8a047aa746413e9c6fed48802cf8079fb2395/header.jpg?t=1779424777",
     "coop": false
   }
 ];
