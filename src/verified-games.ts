@@ -15842,7 +15842,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A point-and-click adventure set in the Italian underground scene. Navigate the streets of Livorno as a local punk, solve inventory-based puzzles, and use branching dialogues to sneak into a hardcore concert. A short, satirical story featuring item combination and a cynical narrative.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4296980/e21b5f67ed80858ffb2f43b07eeb33cd71e0ad1c/header.jpg?t=1780297390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4296980/e21b5f67ed80858ffb2f43b07eeb33cd71e0ad1c/header.jpg?t=1798063411"
   },
   {
     "appId": 4264680,
@@ -15968,7 +15968,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A hack and slash dungeon crawler with class system, skills, and leveling.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441590/33b37a8dc84842ad615606b326e84ea646401a86/header.jpg?t=1796395586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441590/33b37a8dc84842ad615606b326e84ea646401a86/header.jpg?t=1797998570"
   },
   {
     "appId": 5354090,
@@ -16022,7 +16022,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454700/9dd56b2c82a414e0d64144003ccafb3be19711e9/header.jpg?t=1794768934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454700/9dd56b2c82a414e0d64144003ccafb3be19711e9/header.jpg?t=1797796763"
   },
   {
     "appId": 5351130,
@@ -16175,7 +16175,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fight your way through brutal medieval arenas with physics-driven melee combat, effective armor systems, and violent consequences. Master swords, maces, and shields as you rise from fighter to champion.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880880/48164067117fc0663de6f361dfbb5283b7a0914e/header.jpg?t=1793189595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880880/8bf7585f674600b962664783ce1006daa550660a/header.jpg?t=1798009969"
   },
   {
     "appId": 5232430,
@@ -20971,8 +20971,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Find your community at summer camp, one friendship at a time. Take a beat, enjoy a breath of fresh air - all while playing at the beach, strolling in the woods, and dancing with friends. This short cozy game was created by two dads, celebrating their kids’ journeys to find their voices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971960/b9237ac5779b0f119d4e0e28b6831fd037a1932c/header.jpg?t=1795538816"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971960/b9237ac5779b0f119d4e0e28b6831fd037a1932c/header.jpg?t=1795538816",
+    "coop": false
   },
   {
     "appId": 4450080,
@@ -46756,8 +46756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Dustown is a single-player or cooperative horror game for up to 4 players. Play as field scientists exploring vast labyrinthine cornfields, collecting samples and evidence for a mysterious corporation. Make sure you don't get killed at the crossroads.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971900/header.jpg?t=1744583642"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971900/header.jpg?t=1744583642",
+    "coop": true
   },
   {
     "appId": 3421420,
@@ -63289,8 +63289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the most fun idle fishing arcade game! Manage your Fish Kingdoms with automated fishing, upgrade your boat and gear, invest in passive income, and outsmart the market. Become the ultimate fish tycoon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971510/header.jpg?t=1728905897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971510/header.jpg?t=1728905897",
+    "coop": false
   },
   {
     "appId": 3093850,
@@ -66574,8 +66574,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play against your friends in a group up to 4 Players or as a single player to beat your highscore. Either in a LAN Party or alocal in couch co-op mode. GAMES: Football, Car race, Tennis, Sprint, Parkour, Collect-it, Tower Defense",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971870/header.jpg?t=1719595049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971870/header.jpg?t=1719595049",
+    "coop": true
   },
   {
     "appId": 2961000,
@@ -67978,8 +67978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "TPS, PVP, Online Multiplayer and Single Player with cute stuffed animal characters and Big Guns. Colorful cyberpunk map with hologram surfaces and Red Matrix.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971980/header.jpg?t=1786736449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971980/header.jpg?t=1786736449",
+    "coop": true
   },
   {
     "appId": 2971820,
@@ -67987,8 +67987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Breaking Time is a singleplayer first-person speedrun platformer game where the player's goal is to complete the game level in record time, progressing through a world that itself is fractured in time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971820/header.jpg?t=1717135610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971820/header.jpg?t=1717135610",
+    "coop": false
   },
   {
     "appId": 2969320,
@@ -68158,8 +68158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ABOVE is a challenging climbing game set in a mysterious world. Reach, jump and grab on to rocks and moving objects as you pave your way through the vertical terrain. Experience a mysterious and intriguing world with gameplay that will challenge both your skills and endurance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973240/header.jpg?t=1716970408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2973240/header.jpg?t=1716970408",
+    "coop": false
   },
   {
     "appId": 2987580,
@@ -68230,8 +68230,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Searching for fast money, you stumble upon an ad for a paranormal investigation. Upgrade your office, maintain your systems, and above all else: don't let them get to you. It's easy work, right...?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2972810/header.jpg?t=1740000715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2972810/header.jpg?t=1740000715",
+    "coop": false
   },
   {
     "appId": 2635510,
@@ -72840,15 +72840,6 @@ export const verifiedGames: Game[] = [
     "description": "Start in Tier 2 of Coffin Hunter. Hunt for coffins, harvest rare souls, and grow stronger with ship upgrades, crafted weapons, drones, and tools. Battle against the Gobraaz, the Jingcha, and Bounty Hunters, then survive the Tier 2 Challenge by defeating their Champion.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085490/9dd7636d33a03a1be215df771f888e6bba33aae5/header.jpg?t=1792236748"
-  },
-  {
-    "appId": 4884150,
-    "name": "Dice in Wonderland Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A roguelike deckbuilder that swaps cards for dice. Rebuild your dice face by face, back them with relics, and turn a single poker hand into thousands of times the target score. Not that Wonderland's Queens will stand for it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884150/3dc3806918fd1060af9a5bdff61c7f11eaed0d09/header.jpg?t=1796423957"
   },
   {
     "appId": 5086610,
@@ -84657,15 +84648,6 @@ export const verifiedGames: Game[] = [
     "description": "Build, schedule, and optimize your rail network, with every track reshaping the world. Balance fuel costs, adapt to the terrain, and fulfill demands. Elevate Trains to the ultimate means of transport!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871440/44b8ec1eed6d3d449d12b1d02f4dbe750833399e/header.jpg?t=1784468838"
-  },
-  {
-    "appId": 4884800,
-    "name": "Mafia Hero: Streets of Survival Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survivors-like game with ONLINE CO-OP (1–4 PLAYERS). The man who had always played by the rules was dead.! Mafia Hero: Streets of Survival is an online co-op auto-shooter roguelite for up to 4 players. Build your criminal empire, craft powerful builds, and battle massive bosses.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884800/c6485d24afe28fb2c4948219d158d8c28542fbff/header.jpg?t=1784458896"
   },
   {
     "appId": 4916570,
@@ -134893,6 +134875,24 @@ export const verifiedGames: Game[] = [
     "genre": "Racing",
     "description": "Fly in zero gravity where inertia controls every movement. Drift around obstacles and avoid obstacles like lasers, aliens, black holes, and chasing rockets.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4596450/a87d0ac4508b51150b25d4622e42b7d9a2dd9567/header.jpg?t=1778152446",
+    "coop": false
+  },
+  {
+    "appId": 1202930,
+    "name": "Boom Boomerang",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Master the skill of throwing and catching virtual boomerangs to destroy bombs before they explode in this challenging and unique arcade-style VR game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202930/header.jpg?t=1672851819",
+    "coop": false
+  },
+  {
+    "appId": 1123090,
+    "name": "Langton's Ant",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Based on simple inputs, amazing patterns can be achieved!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123090/header.jpg?t=1598702679",
     "coop": false
   }
 ];
