@@ -17966,7 +17966,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy idle sim about bees and their hives. Plant a wild meadow, send your swarm out to forage, and watch the honey pour in. Grow your hives, breed new bee strains, research upgrades, and re-queen your colony across four biomes. Your hives keep filling up even while you're away.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291800/82c0539ca70d300c31dd3e33c66656240fbb5729/header.jpg?t=1793008199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291800/82c0539ca70d300c31dd3e33c66656240fbb5729/header.jpg?t=1797871372"
   },
   {
     "appId": 5391110,
@@ -18038,7 +18038,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The Ninth Witch's Jail is an anomaly-hunt game with a crunchy retro aesthetic set in the Medieval era. Spot the signs of curses or witchcraft in the prison to break out of an endless loop, continue your exploration and confront the ninth witch.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262320/9e3abd061e996a6b201ce95a422966f1a8f4a146/header.jpg?t=1793034817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262320/e56448aa7157c5f7ed02a9a1858fa649104921fd/header.jpg?t=1798099654"
   },
   {
     "appId": 5395880,
@@ -18074,7 +18074,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A monster-raising autobattler where you hatch, feed, and train your monsters, shape their builds, and discover powerful team synergies.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366760/8edb2d3d612a92d7b9393dbfddad05bd2c5f13a2/header.jpg?t=1796481470"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366760/8edb2d3d612a92d7b9393dbfddad05bd2c5f13a2/header.jpg?t=1797920969"
   },
   {
     "appId": 5272040,
@@ -18173,7 +18173,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A cozy 2D metroidvania about memory. In this free demo, explore the first two connected regions, learn to punch, roll and double jump, use the Whisper to hear what creatures think, and win back two blossoms of the Old Cherry from bosses who forgot who they are.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458700/16ac1eb4b4a04f7d4c49a9f9a5226258fb5c0adc/header.jpg?t=1794080495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458700/efa2fadf8a133886c6e2dff571df986b5df90bfd/header.jpg?t=1797890689"
   },
   {
     "appId": 5439740,
@@ -18290,7 +18290,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The TIC.EXE demo: four of the eight sectors. Three in a row is not a win, it is a discharge — the line detonates into the hostile process. Build a deck and modules, reach the boss. Includes online duels with a friend.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309390/af55ff9ea93c3be84de98a1dbe50f87fc519bba7/header.jpg?t=1793547083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309390/af55ff9ea93c3be84de98a1dbe50f87fc519bba7/header.jpg?t=1797723001"
   },
   {
     "appId": 5416050,
@@ -18407,7 +18407,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Theseus followed Ariadne’s thread, slew the Minotaur, and became a legend. A century later, monsters have returned to the night roads of Crete. Lead a hero and one companion into the ancient maze, solve its puzzles, survive its battles, and uncover the truth buried beneath a forgotten legend.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303020/40ff62ae2b0adbae995ff4c8fb83d72eb00fe552/header.jpg?t=1792751743"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303020/40ff62ae2b0adbae995ff4c8fb83d72eb00fe552/header.jpg?t=1798005233"
   },
   {
     "appId": 5439640,
@@ -38098,8 +38098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soul Brave is a multiplayer action platform MMORPG with anime-style graphics.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2980240/5ff3541c41fc3bdf085d0c907aeb3de174d9f6a6/header.jpg?t=1754950239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2980240/5ff3541c41fc3bdf085d0c907aeb3de174d9f6a6/header.jpg?t=1754950239",
+    "coop": true
   },
   {
     "appId": 2012510,
@@ -40413,15 +40413,6 @@ export const verifiedGames: Game[] = [
     "description": "Upgrade your hobo with bizarre custom parts and fight your way through physics-driven platforming with up to four players in this meaty co-op brawler. Build and share custom levels using the built-in level editor and Steam Workshop.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4877850/3f611892b58f3c2f01d46c0571527711fc9c9cbc/header.jpg?t=1792524817"
-  },
-  {
-    "appId": 4892790,
-    "name": "Wight Butterfly Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Recover your stolen VAMPIRE MECHA POWER CHASSIS suits from 6 deadly monsters sent by your brother, Dark Moth. Toggle through elemental suits and custom Blaster configurations in this punishing retro 8-bit shooter. Earn mobility upgrades from the Reaper and collect what was stolen from you. GO!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892790/15b674988a1e458e772adecb7bfe50fb6de01907/header.jpg?t=1791413903"
   },
   {
     "appId": 5371820,
@@ -54685,8 +54676,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Create, discover and share levels, compete for the best times and discover hidden secrets. In this sandbox platformer, whether you're a triangle, circle or square dictates how you solve puzzles and clear levels! Each shape has their own unique abilities that completely change the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981580/header.jpg?t=1788094387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981580/header.jpg?t=1788094387",
+    "coop": true
   },
   {
     "appId": 3208250,
@@ -58636,8 +58627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Macie wants more plushies! Who could say no to their loving daughter? Battle, dash, and shoot through a magical arena to win. Collect items to boost your odds against the arena's enemies and secure a swift victory. Best of luck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2982650/header.jpg?t=1729108250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2982650/header.jpg?t=1729108250",
+    "coop": false
   },
   {
     "appId": 3255600,
@@ -60193,8 +60184,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "In Death In The Afternoon, throw yourself into a night of drinking. You play as Arthur, a young student who likes to drink a little too much... Try to fight your addiction ! And choose your drinks and interactions carefully, or you might have the worst BlackOut of your life !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2982930/header.jpg?t=1726147545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2982930/header.jpg?t=1726147545",
+    "coop": false
   },
   {
     "appId": 3144410,
@@ -66376,8 +66367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Alone on a plot of land with a few resources and a single building, your civilization will begin here. Exploit resources, explore and conquer other regions, develop technologies, and fend off relentless barbarian attacks. Everything is manageable: they don't have a dragon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981050/header.jpg?t=1720087553"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981050/header.jpg?t=1720087553",
+    "coop": false
   },
   {
     "appId": 3034590,
@@ -66655,8 +66646,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into a fantastical adventure where sport and fantasy come together in a world as delirious as it is enchanting. Welcome to &quot;Golf in Wonderland,&quot; a unique golf game that transports you to the heart of the wonderland.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981300/header.jpg?t=1719493198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981300/header.jpg?t=1719493198",
+    "coop": true
   },
   {
     "appId": 1479480,
@@ -85487,15 +85478,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875470/0a5741877f92b1ce07b1f4e706a3c9745dee3992/header.jpg?t=1793792291"
   },
   {
-    "appId": 4893320,
-    "name": "Crown's Trial Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Crown's Trial is a Souls-Lite Boss Rush where each battle takes place in a different realm. Master tight combat mechanics to defeat legendary heroes inspired from various historical eras like Ancient Rome, Feudal Japan, the Crusades, and many more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893320/38eb5d0687390502b9d2cb1dd90e444453ac48c9/header.jpg?t=1784013331"
-  },
-  {
     "appId": 4911800,
     "name": "Uncast: Duel of Wizards Demo",
     "kind": "demo",
@@ -85530,15 +85512,6 @@ export const verifiedGames: Game[] = [
     "description": "Dyeversion is a color-routing tower defense. Drag liquid hoses from color sources to your towers, mix colors to forge powerful COMBO towers, and route your pipes around the enemy path. Battle dozens of levels, earn tokens, and unlock a deep skill tree.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932430/fa16ff8cb0558235a030c2b5243c1ddc455a1b20/header.jpg?t=1786593025"
-  },
-  {
-    "appId": 4892820,
-    "name": "Ironvale Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "IRONVALE is a survival-crafting roguelike. Gameplay is split into a day/night cycle, where crafting, resource gathering, and building primarily happen during the day -- but at night, swarms of enemies attack the player and they must fight to survive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892820/5f59dda5e38da1bb1e8435d45ff2cc4404b7a974/header.jpg?t=1783646728"
   },
   {
     "appId": 4480440,
@@ -134893,6 +134866,33 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "This is a sample game created in &quot;RPG Maker MZ&quot; by Sasuke KANNAZUKI. Follow daydreamer Luise in her adventures in this traditional fantasy RPG.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389420/header.jpg?t=1666080510",
+    "coop": false
+  },
+  {
+    "appId": 4666940,
+    "name": "Felicity Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Felicity is a &quot;live your life&quot; deckbuilder. Choose your aspirations and achieve them to shape your life in unique ways while facing random events! Build your deck and roll dice to manage resources. How much will you be able to achieve in just one lifetime?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666940/f6578fcc38e496cf8c8de5b74d952ca2f788256c/header.jpg?t=1790632942",
+    "coop": false
+  },
+  {
+    "appId": 4273400,
+    "name": "Empire at Risk Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Expand, conquer and dominate your rivals on dynamic hex maps. Capture regions, secure supply and adapt to every seed. Battle friends or AI in solo and multiplayer matches with up to 4 players and climb the leaderboard.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4273400/14f84248636e229b14614b365a8acf7db4cea5ed/header.jpg?t=1796110681",
+    "coop": true
+  },
+  {
+    "appId": 4538750,
+    "name": "Davy Jones' Deckhand Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Davy Jones’ Deckhand is an adventure deckbuilder where you sail a vibrant pirate world by surviving roguelike voyages. Master the turn-based counter-attack system to conquer eccentric, hand-drawn enemies, and shatter the binding curse of Davy’s resurrection contract.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4538750/0a24de8d6efa8c3b139bfb86ceabc8638d0b074e/header.jpg?t=1797370572",
     "coop": false
   }
 ];
