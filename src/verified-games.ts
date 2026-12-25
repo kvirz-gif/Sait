@@ -43518,8 +43518,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PandaBomber is a fast-paced, competitive Bomberman-inspired game where strategy meets adrenaline. Outwit your opponents, plant bombs, and claim victory in intense multiplayer battles. Master your moves, explode your enemies, and reign supreme in the ultimate explosive showdown!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045010/header.jpg?t=1748018455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045010/header.jpg?t=1748018455",
+    "coop": true
   },
   {
     "appId": 3655710,
@@ -45921,8 +45921,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Diplomacy is Not an Option: Shareware is a free prequel to the original game. In a medieval fantasy world, you are to build settlements, raise huge armies, and defend against massive hordes of enemies. Learn how Ironbrow clan shaped the world's map the first time - if you survive, that is.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3043710/header.jpg?t=1769695902"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3043710/header.jpg?t=1769695902",
+    "coop": false
   },
   {
     "appId": 3472550,
@@ -62058,8 +62058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are the Mayor of Stinkytown. Your town stinks after a bit of a downward spiral you've experienced lately. Solve puzzles, manage energy and clean your surroundings in Stinkytown, a small puzzle game. Coming soon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042810/header.jpg?t=1725009727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042810/header.jpg?t=1725009727",
+    "coop": false
   },
   {
     "appId": 3154360,
@@ -66018,8 +66018,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Flip over cards, find matching pairs, and clear stages to advance. Grow your level, score, and card collection, unlock upgrades and themes, complete rotating challenges, discover cards across six rarities, trigger Collection Rush events, and rise through the leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045510/e2a6dff7d876086f8f687e9b5c57bd557dbad3dc/header.jpg?t=1791086279"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045510/e2a6dff7d876086f8f687e9b5c57bd557dbad3dc/header.jpg?t=1791086279",
+    "coop": false
   },
   {
     "appId": 3020870,
@@ -66207,8 +66207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "this is the prologue version of &quot;Farm Debt Repay Life&quot;, challenge you with randomized resources and buffs. Cultivate farmland, mine minerals, craft tools, and repay a huge debt with wisdom and hard work. Along the way, uncover the secrets of three enigmatic cat girls and forge friendships with them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044180/header.jpg?t=1720137614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044180/header.jpg?t=1720137614",
+    "coop": false
   },
   {
     "appId": 2691980,
@@ -66531,8 +66531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hamster is an idle clicker Game in which you click a Hamster to make him shiver. Each click has a random chance to make him shake a little more, or a little less. Can you make him go crazy?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046430/header.jpg?t=1719558450"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046430/header.jpg?t=1719558450",
+    "coop": false
   },
   {
     "appId": 3023610,
@@ -80402,15 +80402,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940370/72a79e87d0e9ab4e86648ad68d262d6c1042345d/header.jpg?t=1793605564"
-  },
-  {
-    "appId": 4955460,
-    "name": "Ultimate Blacksmith Tycoon　~鑑定スキル持ちの店長が、鍛冶屋経営で無双する~ Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "An appraiser-shopkeeper conquers the blacksmith trade. Read materials, decode Modifiers, bend the rarity table. Craft gear (Artifact 1 in 1,270), arm adventurers across 79 jobs, and dispatch parties into dungeons of 1,270+ monsters. Compound-interest debt, a re-forging workshop, 80+ tech nodes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955460/11a3510e657de43ddeb848beb55a9d8d4b97c0c7/header.jpg?t=1792191463"
   },
   {
     "appId": 5021950,
@@ -123235,15 +123226,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4954190,
-    "name": "Clearance Defence Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Hold the shop for the first three nights of Clearance Defence. The gnomes come for the clearance aisle after dark, and you build a maze of make-do towers out of whatever's on the shelves to keep them off it until morning. Clear a night and its Endless Mode opens, so you can find out how long you can keep the place standing.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954190/7695ddac56ebac6ade8b44be495ebfe6c716b0db/header.jpg?t=1791412310",
-    "coop": false
-  },
-  {
     "appId": 4995270,
     "name": "WorldLattice Demo",
     "kind": "demo",
@@ -129949,15 +129931,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4954020,
-    "name": "Dead Prints Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "PSX style psychological horror where you run an overnight print shop. Identify sinister customers, manage print supplies, make copies, and manage your insanity as your mind gets more and more unstable.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954020/048ffa25eb8f41cac95868833385c731e1fcd229/header.jpg?t=1785474761",
-    "coop": false
-  },
-  {
     "appId": 4974050,
     "name": "Orcs Again Demo",
     "kind": "demo",
@@ -134895,6 +134868,33 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "A minimalistic platformer with a 1x1 tileset. No enemies, no bullets, no lasers. Just sheer platforming.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283130/header.jpg?t=1612269413",
+    "coop": false
+  },
+  {
+    "appId": 4618580,
+    "name": "Czar Ry Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Physically interactive adventure where you must escape a strange abyssal structure inside a batholith by learning its secrets. Use fully interactive physical hands: reach, grab, drag, hold. No action buttons, no clicks, no hotkeys. Every door, lever, and chain requires your hands to move further.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618580/5cc904fd57c399b1d09e533cc2633884a73a1008/header.jpg?t=1794397127",
+    "coop": false
+  },
+  {
+    "appId": 4618720,
+    "name": "Desolation Arcanist Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Craft your own magic in this Action Roguelite. &quot;Program&quot; your wands with varied Spell Cores (Fireballs, Flying Swords... or Watermelons?) and Runes. Raise your companion Dragon, command a Puppet army, and abuse physics to knock enemies off cliffs. Your build is your destiny.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618720/1f86864cd60ab5ea6c07e42379ca781025abd9f4/header.jpg?t=1779124385",
+    "coop": false
+  },
+  {
+    "appId": 4532170,
+    "name": "Unseasonable Flowering Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "&quot;Unseasonable Flowering&quot; is a first-person horror game set in Japan. After moving to a new home, the young protagonist, Mashiro, is met with eerie residents and inexplicable phenomena. Something &quot;sprouting&quot; everywhere quietly erodes her daily life.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4532170/1b11d9c478799ad3c4bb1d9ce2d601b574f0210a/header.jpg?t=1787491218",
     "coop": false
   }
 ];
