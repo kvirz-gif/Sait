@@ -38226,8 +38226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Last Heist is a multiplayer horror-heist game. Looters must steal valuables and escape, but one player is secretly the Killer, sabotaging and eliminating the others to keep the loot for themselves.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015640/ff81f47ac3a1c2100c907b96fd7106a918c058b8/header.jpg?t=1754169135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015640/ff81f47ac3a1c2100c907b96fd7106a918c058b8/header.jpg?t=1754169135",
+    "coop": true
   },
   {
     "appId": 2747470,
@@ -55191,8 +55191,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Immerse yourself in Roman history with this management game! Gain acceptance of the goddess Cybele into the pantheon of Roman gods, influence public opinion, and go through many historical events. Will you be able to get Cybele adopted by the Romans?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3013130/header.jpg?t=1732550384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3013130/header.jpg?t=1732550384",
+    "coop": false
   },
   {
     "appId": 3301070,
@@ -63120,8 +63120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Into the Wild is a tense yet tranquil survival game where nature holds nothing back. Inspired by the Norwegian hinterlands, the haunting valley of Jegersdal offers a faithful survival experience. Witness the magnificent aurora and search for answers amid the ruins of yesterday.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015260/header.jpg?t=1722895258"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015260/header.jpg?t=1722895258",
+    "coop": false
   },
   {
     "appId": 3092540,
@@ -65991,8 +65991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Leglakh Prologue is a single player tribute to Tom Proudfoots 1994 classic Nahlakh. Form your party of eight champions from knights, archers, mages, and clerics. Fight against hordes of various enemies to gather what is needed to defeat the prime demon Leglakh.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012800/header.jpg?t=1720599956"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012800/header.jpg?t=1720599956",
+    "coop": false
   },
   {
     "appId": 3001060,
@@ -66405,8 +66405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Korn Kachakon, a high school student, finds a painting of an ancient emperor at an art gallery. Unfortunately, a guard knocks him unconscious, and his spirit is whisked to the realm of &quot;Pralai,&quot; where he's tasked with changing an ancient kingdom's fate.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012660/header.jpg?t=1719915617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012660/header.jpg?t=1719915617",
+    "coop": false
   },
   {
     "appId": 2992050,
@@ -66513,8 +66513,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lamplight is a 3D mind-bending puzzle platformer where you defy gravity and warp your perception. Navigate a labyrinth of rooms where walls become floors, ceilings become pathways, and time bends unexpectedly. Unravel the secrets hidden within this distorted world - are you ready to be challenged?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011380/header.jpg?t=1719611341"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011380/header.jpg?t=1719611341",
+    "coop": false
   },
   {
     "appId": 3022640,
@@ -66612,8 +66612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A young and promising boy applies for a job at a AAA game development company. As he starts working night shifts on probation, he experiences a series of events that could lead to no good. As the story unfolds, you will be able to choose what you would do in his place.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015460/header.jpg?t=1719498604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015460/header.jpg?t=1719498604",
+    "coop": false
   },
   {
     "appId": 2981300,
@@ -67197,8 +67197,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Banana &amp; Cucumber is a clicker Game, in which you click a Banana &amp; Cucumber! In Banana &amp; Cucumber you click the Banana &amp; Cucumber to gain even more Banana &amp; Cucumber!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015610/header.jpg?t=1749071368"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015610/header.jpg?t=1749071368",
+    "coop": false
   },
   {
     "appId": 2707360,
@@ -67233,8 +67233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BUG is an action clicker game where you just smash pesky bugs and DO YOUR PART! Have you been taken out of action or not allowed to protect SuperDuperEarth? Welcome to the planet Drake, where you can destroy bugs from a remote drone turret FOR FREEdom!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012510/header.jpg?t=1729063600"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012510/header.jpg?t=1729063600",
+    "coop": false
   },
   {
     "appId": 2952580,
@@ -85505,15 +85505,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight your friends as clumsy, half-boiled eggs in this fast, chaotic physics-based party game for 1-4 players. Fire your yolk or grab whatever you can to knockout your enemies and scramble your way to victory across compact, hazardous arenas built for short, ridiculous rounds!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791950/3b4c0bef406a2eca42a32a7a797ad86548e49c9c/header.jpg?t=1797550798"
-  },
-  {
-    "appId": 4923670,
-    "name": "Harvest Havoc Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Harvest Havoc is an auto-fire action roguelike. Move and dodge as swarms sweep across wheat fields, frost, lava, deserts, and the endless void. Choose weapons and passives every level-up, evolve your build, craft companions, and paint your own map to battle on.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923670/939d8ae8ac0ceb28f833d8fe1c96dce23e254149/header.jpg?t=1789036526"
   },
   {
     "appId": 4401900,
@@ -129697,15 +129688,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4923320,
-    "name": "Impossible Wonders Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Oversee a horde of tiny imps as they haphazardly build monuments in the imp lords honor. A cute and short arcade style game with a global leaderboard.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923320/3c7097f7f1e452f5fdf3746e273457be9f18b1b3/header.jpg?t=1794805410",
-    "coop": false
-  },
-  {
     "appId": 2309040,
     "name": "Snow Mountain",
     "kind": "free",
@@ -130525,15 +130507,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4923690,
-    "name": "Market at Moonfall Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a thriving fantasy marketplace by day, then defend it from monsters by night in this cozy management game with action, strategy, and endless customization.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923690/7ada0376d5a7fbb1534096b0ff83589f4fd4b620/header.jpg?t=1787371325",
-    "coop": false
-  },
-  {
     "appId": 4885000,
     "name": "The Fool Protocol Demo",
     "kind": "demo",
@@ -130820,15 +130793,6 @@ export const verifiedGames: Game[] = [
     "description": "Without End is a story heavy, turn based, experimental RPG, following the every day life of a high schooler.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1975170/header.jpg?t=1662090911",
     "coop": false
-  },
-  {
-    "appId": 4922710,
-    "name": "Thugz VS Zombies Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Build your block defense, recruit wild THUGZ, earn cash, upgrade your crew, and survive the first boss fight in this cartoony tactical zombie defense demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922710/7a02cc42f60ada67bc2268c37d551676d125cb04/header.jpg?t=1783476828",
-    "coop": true
   },
   {
     "appId": 4904610,
@@ -134895,6 +134859,42 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A unique game that fuses the “Memory card” card-matching mechanic with RPG. By flipping cards to looting treasures, and synthesizing cards. Your gift of memory may grant you fortune, but true progress comes from mastering skills, wielding relics, and relying on strategy.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559440/362f3fe48d3d1c6daaaae784d802042c02bf007c/header.jpg?t=1785900121",
+    "coop": false
+  },
+  {
+    "appId": 1338250,
+    "name": "Nohra",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fast paced precision platform game where you play as Lupu, a monster looking to make their way out of the abandoned lab and onto the surface!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338250/header.jpg?t=1670244604",
+    "coop": false
+  },
+  {
+    "appId": 1335890,
+    "name": "Fractured Voyage",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In this 2D sci-fi survival based game you must endure the difficulty of surviving on an alien planet, and need to adventure, dig and build your way to freedom.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1335890/header.jpg?t=1690202736",
+    "coop": false
+  },
+  {
+    "appId": 1333940,
+    "name": "Magirune",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Oh no! You got stuck trying to get the chest. Find the way out.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333940/header.jpg?t=1748781612",
+    "coop": false
+  },
+  {
+    "appId": 1253030,
+    "name": "Cubecois",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Cubecois is a fast and challenging arcade style game with great music. You can choose various skins and upgrades for your mission!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1253030/header.jpg?t=1592403718",
     "coop": false
   }
 ];
