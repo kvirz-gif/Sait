@@ -23467,7 +23467,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Jump into Goffy Clash, a chaotic 12-player brawler! Team up, grab weapons, dodge deadly hazards, and transform into a beast. Survive five rival duos, but beware: when only one duo remains, betrayal begins and your teammate becomes your final enemy!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5042380/f57ac63c7030717a54213e2b19d94cefc457cdf4/header.jpg?t=1795935570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5042380/b52f5299896511d68cc125672cda0b877072237f/header.jpg?t=1798098327"
   },
   {
     "appId": 5208320,
@@ -23485,7 +23485,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Celebrating the 20th anniversary of the PixelJunk Monsters series, the legendary series returns to its hand-drawn roots in glorious 4K! Run, dance, and build towers to defend against Monsters, with new roguelike elements adding strategic depth. Play solo or with up to two players online or locally.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246900/827ba1f73de8e033d32a495f5a0b64c5ff80f84c/header.jpg?t=1796864701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246900/b4f743b656b9e03571355c86f40ffb973c4fb696/header.jpg?t=1797922434"
   },
   {
     "appId": 4754070,
@@ -59736,8 +59736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "PWN! is a third-person shooter with a cyberpunk setting. Become a virus invading a computer, defeat anti-virus monsters, and destroy security gimmicks to clear the stage. Four types of guns and several types of skills will make your play more diverse.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3000000/header.jpg?t=1726899083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3000000/header.jpg?t=1726899083",
+    "coop": true
   },
   {
     "appId": 3147260,
@@ -62418,8 +62418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Here is a global multiplayer clicker/idle game where players from all over the world unite for a chance to restore global justice and make their country the greatest among all others. There has never been a game this global and massive!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001280/header.jpg?t=1724490973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001280/header.jpg?t=1724490973",
+    "coop": true
   },
   {
     "appId": 2858390,
@@ -62688,8 +62688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Runeflame is a point-and-click fantasy adventure with an open world and an emphasis on puzzle-solving. Guide your custom character through the immersive world of Runeflame, where secrets and magic have minds of their own.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004560/header.jpg?t=1730856215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004560/header.jpg?t=1730856215",
+    "coop": false
   },
   {
     "appId": 3098430,
@@ -63858,8 +63858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Down the Shaft is a first person horror game where you take on the duty to keep an Elder God forever contain within the cave. In order to do that, you must keep the machines that maim them active. But beware, their minions are on the loose and they won't let you do your job so easy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001760/header.jpg?t=1779549576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001760/header.jpg?t=1779549576",
+    "coop": false
   },
   {
     "appId": 2938200,
@@ -66009,8 +66009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Can Luna navigate this funky world to find Halloween? - Talk to strange and compelling characters! Freeze obstacles and activate the fast Chili Pepper Mode, but beware - it also makes you uncontrollably jumpy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001060/header.jpg?t=1758478682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001060/header.jpg?t=1758478682",
+    "coop": false
   },
   {
     "appId": 2921000,
@@ -66234,8 +66234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Galactic Striker is an action-packed top-down space shooter where you battle enemy fleets, upgrade your spaceship, and save the galaxy. Experience thrilling combat, epic boss fights, and retro-style graphics in this exciting space adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3003660/header.jpg?t=1720177135"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3003660/header.jpg?t=1720177135",
+    "coop": false
   },
   {
     "appId": 3057390,
@@ -66693,8 +66693,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An original story embedded with manga, comic books, video games, and pop culture! Discover manga RGP adventure through the visual novel format with plenty of humor and hilarious references. Enjoy hundreds of original illustrations, accessible to all players for free.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001900/header.jpg?t=1720087153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3001900/header.jpg?t=1720087153",
+    "coop": false
   },
   {
     "appId": 2994430,
@@ -67179,8 +67179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Age of Privateer is a real-time card battle-based roguelike deck-building game. Combine various cards to create a powerful deck and explore the vast seas. Can you uncover the secrets hidden in the ocean and find the ancient treasure?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3003820/header.jpg?t=1718281970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3003820/header.jpg?t=1718281970",
+    "coop": false
   },
   {
     "appId": 2999230,
@@ -67413,8 +67413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Droid Wars is an action-packed game with local multiplayer deathmatch and single-player survival modes. Customize your droid’s loadout, manage health, armor, and stamina, and battle in PvP and PvE environments. Survive waves of enemies or be the last droid standing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004500/header.jpg?t=1777929503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004500/header.jpg?t=1777929503",
+    "coop": true
   },
   {
     "appId": 2404950,
@@ -84067,15 +84067,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5398800/4eed3ccc78c3d40674003aed8fc664a4d846315c/header.jpg?t=1792428708"
   },
   {
-    "appId": 4914120,
-    "name": "Masters of the Universe™: Legends Unite Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Unleash the power of Grayskull and experience Masters of the Universe™: Legends Unite firsthand in this demo that takes you deep into the heart of Eternia. In this cooperative deck builder, both heroes and villains come together as sworn enemies are forced into alliances.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914120/bf11d53ccbacf0429cb3ef67a964d71cedc62ab7/header.jpg?t=1792428556"
-  },
-  {
     "appId": 5240980,
     "name": "WarHarvest RTS Demo",
     "kind": "demo",
@@ -85595,15 +85586,6 @@ export const verifiedGames: Game[] = [
     "description": "You're the new priest at St. Augustine's. Sinners kneel on the other side of the screen and tell you everything. Forgive them and your Faith grows. Work the guilt and the donations roll in. Push it too far and the Bishop starts listening. A voiced dark comedy about other people's sins.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444690/380664754e081a354b5fe53de013052870d29f80/header.jpg?t=1783530049"
-  },
-  {
-    "appId": 4914160,
-    "name": "Borrow or Rob Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Rewind time and fight beside your past self, timing every attack and defense to what you already did. In a world ruled by AI, carry humanity's last hope against the superintelligence Pantheon. A retro-future roguelike deckbuilder.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914160/ce94d75884bea4b5d5a7c852bf86e43757160535/header.jpg?t=1795114069"
   },
   {
     "appId": 4918970,
@@ -126862,15 +126844,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4914990,
-    "name": "Heroes of Retribution Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A rogue-like RPG set in a ruined world. Take on the role of a tank commander. Discover other heroes and factions. Upgrade your tank, acquire new skills, and find forgotten relics in this devastated world. Choose your side, get stronger and become humanity's savior.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914990/1e6ae6ad93727e5f9a2029a756dafa665782454c/header.jpg?t=1792191418",
-    "coop": false
-  },
-  {
     "appId": 5205440,
     "name": "Last Days of Tsufana Demo",
     "kind": "demo",
@@ -134896,5 +134869,32 @@ export const verifiedGames: Game[] = [
     "description": "In this stealth RPG, you play as a deserter who is forced to become a thief. Use a wide array of tools and gadgets to break through any locked doors and choose your destiny: enrich yourself at the expense of the elite or help the oppressed ones.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558420/6918b0885dbc80f4b13da7aa0d91c89256c24dfe/header.jpg?t=1777579910",
     "coop": false
+  },
+  {
+    "appId": 4661700,
+    "name": "Chess Run Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Chess meets endless runner! Play as a King, dodging or capturing enemy pieces on an infinite chessboard. Collect power-ups to transform into stronger chess pieces. Outsmart threats, chase high scores, and survive as long as you can!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661700/9abcf8533fbd188a727f73e07ed7aa0a1454a71f/header.jpg?t=1777499853",
+    "coop": false
+  },
+  {
+    "appId": 4272140,
+    "name": "Alchemy Tunes Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "This demo invites players into the world of Alchemy Tunes, featuring a limited set of monsters, tasks and progression. Alchemy Tunes is a delivery co-op game for up to four players. You play as a desert mage, delivering essences to help nomads survive the hardships of the desert.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4272140/d9ffa6413c9550ef840d9a2a86dca111efccc98b/header.jpg?t=1777573677",
+    "coop": true
+  },
+  {
+    "appId": 4628840,
+    "name": "Soulsworn Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A Yu-Gi-Oh!-inspired roguelike where you create your own custom cards and fuse any two monsters. No mana, no restrictions: combo off, break boards, and OTK your way out of hell.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628840/1a4ae215b455d903a3e6bf74c9b7b5507bca4fd3/header.jpg?t=1797490842",
+    "coop": true
   }
 ];
