@@ -38605,7 +38605,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Gradient Flow Is A Free-to-Play Minimalist Racing Game.Choose from single-player time attack or online multiplayer modes to challenge your skills.Create and share your own racetracks with the community!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457200/header.jpg?t=1794974345",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457200/header.jpg?t=1797904561",
     "coop": true
   },
   {
@@ -38741,7 +38741,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The Little Shelter is a narrative 2D platformer about identity, anxiety, and self-discovery. Guide Lunaaa through surreal dreamscapes and NYC streets in a beautifully hand-drawn journey shaped by emotion, exploration, and resilience.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3583320/0c750d1d4d6d042f7faa912717fd9f14c8426d28/header.jpg?t=1753505531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3583320/0c750d1d4d6d042f7faa912717fd9f14c8426d28/header.jpg?t=1797877423"
   },
   {
     "appId": 3765890,
@@ -46093,8 +46093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Drive Thru Simulator is a simulation game that immerses you in the exciting world of fast food restaurant management. Take customer orders, prepare their meals, process payments, and expand your restaurant!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062050/d8c4d40f4b073aeee560179218ee3815fff979f1/header.jpg?t=1751357917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062050/d8c4d40f4b073aeee560179218ee3815fff979f1/header.jpg?t=1751357917",
+    "coop": false
   },
   {
     "appId": 3572320,
@@ -46642,8 +46642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Galactic-a-Tactic: The Most Diplomatic Solution is a 3D isometric, casual fighting game, where intergalactic leaders from diverse planets clash in a galaxy spanning war. Battle across unique landscapes, with diverse characters and dynamic environments; brawl, and survive in this spectacle of chaos!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060550/header.jpg?t=1744677218"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060550/header.jpg?t=1744677218",
+    "coop": true
   },
   {
     "appId": 3598340,
@@ -54508,8 +54508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short Visual Novel. Player will play as a reclusive writer who explores in her own dreams by moving and clicking, listening to and recording the story of a dream-prisoner. As the story progresses, she can no longer remain detached ...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062010/header.jpg?t=1760849158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062010/header.jpg?t=1760849158",
+    "coop": false
   },
   {
     "appId": 3342640,
@@ -58153,8 +58153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Join the online Basketball revolution and immerse yourself in the ultimate sports simulation, where your decisions on and off the court will define your legacy. iBasket Manager 3 represents the nextgen of online Basketball Manager games. Are you taking the challenge, Manager?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061170/header.jpg?t=1752575963"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061170/header.jpg?t=1752575963",
+    "coop": true
   },
   {
     "appId": 3134730,
@@ -58513,8 +58513,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mash Box is a prototype sandbox game from an indie team, offering endless creative possibilities. Be part of its evolution with regular updates and help shape the tech foundation for future games. Dive in and influence the development of something special!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062380/header.jpg?t=1733684855"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062380/header.jpg?t=1733684855",
+    "coop": false
   },
   {
     "appId": 3133340,
@@ -63535,8 +63535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "JAZZ OUT is a blood-pumping speedrunning FPS platformer where you use enemies as platforms! Punch guards into the air then jump off their heads to gain momentum. Chain gravity-defying combos, master unique moves, and race against time. Perfect your escape and top the global leaderboard!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062440/header.jpg?t=1727700647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062440/header.jpg?t=1727700647",
+    "coop": false
   },
   {
     "appId": 3058790,
@@ -65992,8 +65992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Click to eat delicious pizzas, buy powerful upgrades, and become the ultimate pizza master. Seek out exclusive drops to make your collection unique. Can you get them all? Start clicking now and rise to pizza greatness!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062410/header.jpg?t=1720454926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062410/header.jpg?t=1720454926",
+    "coop": false
   },
   {
     "appId": 3045510,
@@ -66055,8 +66055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Two players take on the roles of Hammer and Gopher. Gopher player: can summon a real or fake gopher by pressing the button corresponding to the cave. Hammer player: Attack by moving and clicking the left mouse button.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061680/header.jpg?t=1720341288"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061680/header.jpg?t=1720341288",
+    "coop": true
   },
   {
     "appId": 3061500,
@@ -66064,8 +66064,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Poke the dungeon and stick around to see what comes out! Every 60 minutes you will receive a tradeable mob in the form of a Steam Item. Grow an impressive collection of unique mobs to show off and trade with other players on the Steam Market!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061500/header.jpg?t=1720431955"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061500/header.jpg?t=1720431955",
+    "coop": false
   },
   {
     "appId": 3034970,
@@ -81087,15 +81087,6 @@ export const verifiedGames: Game[] = [
     "description": "Play the complete first game/chapter of a mystery-comedy deduction adventure inspired by Ace Attorney and Liar Game. Investigate clues, expose contradictions, and survive an unfair rock-paper-scissors mind game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944730/1ed97fa41c6bf3fbbadd661bd7108d7419eba04f/header.jpg?t=1790487919"
-  },
-  {
-    "appId": 4974260,
-    "name": "1 Thousand Deaths Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974260/f78f8cd182445cb0a1b61eaa757d428c4fc33fd7/header.jpg?t=1790676457"
   },
   {
     "appId": 4991230,
@@ -127538,15 +127529,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4973670,
-    "name": "Bato Battle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bato Battle is a chaotic submarine party combat game for 2-8 players. Pilot a whale, ram a shark, dive like a dolphin, and torpedo your friends across a pile of ridiculous gamemodes and maps!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973670/2ce8943f295d19ceaddf483c8300fb8996d94632/header.jpg?t=1792309555",
-    "coop": true
-  },
-  {
     "appId": 5161470,
     "name": "Digital Druid Demo",
     "kind": "demo",
@@ -129587,15 +129569,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953650/5c89264ac3b02d69a585e7a5e80989cd201153d7/header.jpg?t=1794907157",
-    "coop": false
-  },
-  {
-    "appId": 4972630,
-    "name": "L4MB Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972630/9f16460e30c3fe0e9e23a812a29b9026608abb4c/header.jpg?t=1796564165",
     "coop": false
   },
   {
@@ -134897,5 +134870,32 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4517840/ebbb1e35fcf7ca055fba33cfdee37bd46bd418fe/header.jpg?t=1776190471",
     "coop": true
+  },
+  {
+    "appId": 1195220,
+    "name": "Gunman And The Witch",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Wild West City-Builder meets Top-Down Shooter! Challenge your shooting and management skills in this 2D indie game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1195220/header.jpg?t=1581671362",
+    "coop": false
+  },
+  {
+    "appId": 1232830,
+    "name": "BoyandBox",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Boyandbox is a game about a boy and his teleporting box.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1232830/header.jpg?t=1628857755",
+    "coop": false
+  },
+  {
+    "appId": 1167790,
+    "name": "绝望监牢 / 絶望プリズン",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "在某个和平的学园内突然发生了分身灵（ Doppelganger）事件， 主人公所在的神秘学研究部的部员们开始调查背后的阴谋。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167790/header.jpg?t=1649817709",
+    "coop": false
   }
 ];
