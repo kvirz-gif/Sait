@@ -38272,8 +38272,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Slash to the beat in this stylish pixel rhythm game! Battle unique bots across 6 different songs! Climb the corrupt megacorp’s tower and reclaim your stolen volcano! Find out who you're unhinged nemesis is and bring justice.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060110/f10777fe0a649f49b5ad0f4345bf133a881ec6dc/header.jpg?t=1754067198"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060110/f10777fe0a649f49b5ad0f4345bf133a881ec6dc/header.jpg?t=1754067198",
+    "coop": false
   },
   {
     "appId": 3471890,
@@ -49400,15 +49400,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146790/37163633e1374341e4881303038929e186a8ac6f/header.jpg?t=1790824366"
   },
   {
-    "appId": 4972360,
-    "name": "Starfall Samurai Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Starfall Samurai blends slash-based action with incremental progression. Drag the mouse to aim your slash, then release as asteroids cluster together. Clear the screen in one strike, collect carrots, hone your sword techniques, and venture ever deeper into space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972360/e8e9f5d4bc23bfca1d1331cf3fb617153a504365/header.jpg?t=1797325972"
-  },
-  {
     "appId": 5267290,
     "name": "Rulehouse Demo",
     "kind": "demo",
@@ -54688,8 +54679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dogs is a relaxing and fun game where you click on adorable dogs to increase your score. Featuring a variety of cute dog breeds, simple gameplay, and charming visuals, it's perfect for dog lovers and players of all ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060200/header.jpg?t=1733973834"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060200/header.jpg?t=1733973834",
+    "coop": false
   },
   {
     "appId": 1113270,
@@ -62455,8 +62446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this world, simply being near or gently tapping one of my peaches ensures a fresh delivery to your Steam Inventory every 30 minutes. Embrace this future, and taste the excellence of natures blessing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060080/header.jpg?t=1725006638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060080/header.jpg?t=1725006638",
+    "coop": false
   },
   {
     "appId": 3101640,
@@ -64138,8 +64129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Car Clicker is a clicker Game, in which you click a Car! In Car you click the Car to gain even more Cars! Every 1 and 18 hours, you get dropped a car. Each cars is also made by the community in discord. Come hang out with us and let's grow into something awesome ! ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059840/header.jpg?t=1729718703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059840/header.jpg?t=1729718703",
+    "coop": false
   },
   {
     "appId": 3058000,
@@ -64327,8 +64318,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "POOP is a funny clicker game. Earn new poops by playing this game and display them on your profile to become the POOPKING!. You can get unique new POOPs by clicking on the POOPs. Get a random POOP every 3 and 12 hours and grow unique POOPs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060300/header.jpg?t=1720912075"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3060300/header.jpg?t=1720912075",
+    "coop": false
   },
   {
     "appId": 5357500,
@@ -123002,15 +122993,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4971960,
-    "name": "Deadroll Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Roll dice to build poker hands, stack powerful combos, and beat crooked dealers in a dark casino roguelike.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4971960/0b09ebd9582f1cbc1d8cb81f3255a18194a462cd/header.jpg?t=1792480722",
-    "coop": false
-  },
-  {
     "appId": 3362870,
     "name": "SIMPWALK",
     "kind": "free",
@@ -129338,15 +129320,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4970090,
-    "name": "Hexzen Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A hexagonal logic puzzle game set against shifting skies. Play the first region of the handmade campaign and come back for a daily puzzle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970090/dcc9c36ffa591e0a1daaf575f2559e0cde51988b/header.jpg?t=1785849232",
-    "coop": false
-  },
-  {
     "appId": 2322410,
     "name": "Drift Experience Japan: Supporter Edition",
     "kind": "free",
@@ -134897,5 +134870,32 @@ export const verifiedGames: Game[] = [
     "description": "Pilot a mech through the barrens of Texas and fight off the threat of an insect horde. Tex-Mechs was made by students at SMU Guildhall.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062070/header.jpg?t=1709310063",
     "coop": false
+  },
+  {
+    "appId": 4563110,
+    "name": "DISPEL Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563110/6e5d42446a8ebd1c7b36645851a1f14191fbcbdb/header.jpg?t=1776193182",
+    "coop": false
+  },
+  {
+    "appId": 4615980,
+    "name": "HIJACKED Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Play as a rogue digital parasite, surviving by hijacking the minds of cybernetic soldiers in this turn-based tactics roguelike. Leap from mind to mind, weaponizing their bodies and abilities to wipe out the machine forces hunting you 🪱🧠",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4615980/2b8e0f1c03bed21802811c0c2d8a1644a2bf4bfa/header.jpg?t=1776669844",
+    "coop": false
+  },
+  {
+    "appId": 4517840,
+    "name": "Feed the Gods Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4517840/ebbb1e35fcf7ca055fba33cfdee37bd46bd418fe/header.jpg?t=1776190471",
+    "coop": true
   }
 ];
