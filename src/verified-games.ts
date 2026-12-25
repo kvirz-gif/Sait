@@ -1247,7 +1247,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Morimens is a roguelite card-battler inspired by the Lovecraftian mythos. Bond with a diverse cast of Awakeners, build your perfect deck, and battle through the mists of Kadath—facing wild events and uncovering maddening truths at every turn.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3052450/header.jpg?t=1789976563"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3052450/header.jpg?t=1789976563",
+    "coop": false
   },
   {
     "appId": 1286830,
@@ -20460,8 +20461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tokyo Trigger - Free Demo Tokyo 2050 glows with neon, but darkness hides beneath. Akihito, a warrior with a broken past, uncovers a plot threatening the city.Blast through a top-down cyberpunk world in this fast 2D shooter. Can you fight back against the oppression and reclaim your memories &amp; honor?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053130/299146546869922a16f0deb0eefbe0ce4f76edfa/header.jpg?t=1776596779"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053130/299146546869922a16f0deb0eefbe0ce4f76edfa/header.jpg?t=1776596779",
+    "coop": false
   },
   {
     "appId": 4559800,
@@ -32718,8 +32719,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Puddle is a short vertical platformer where you do lots of jumping in different themed levels with various gimmicks. Accompanied by an album of piano pieces, make your way to the top of each level with some help from peculiar birds who will encourage you along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3051950/c0c8eb6ca1e01ed3c0ff5c21900d59d709be0809/header.jpg?t=1762456998"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3051950/c0c8eb6ca1e01ed3c0ff5c21900d59d709be0809/header.jpg?t=1762456998",
+    "coop": false
   },
   {
     "appId": 3925720,
@@ -35203,7 +35204,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free fishing game made by one guy who has been making fishing games since 2008. Catch 100+ weird fish for the fridge door, work your way up from an Oak Branch to the Necro-pole, win the weekly derbies, beat real players 1v1, and tune the deck radio: 4 stations, DJs and 160+ original songs.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/8a2d630522989e541ae0f03c3278f4b46943fbaa/header.jpg?t=1796928608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450430/3614f8bdb69e250911a143229f8335caa39612ee/header.jpg?t=1797542127"
   },
   {
     "appId": 4918260,
@@ -35230,7 +35231,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free-to-play card battler where five rival campus cliques settle every argument with cards. Pick one of 15 Leaders, build a deck from 242 cards and outplay the AI, your friends and ranked rivals in fast, tactical duels. Every card can be earned just by playing.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975050/80517eef5c7075d961790365e5dc16429c5721a2/header.jpg?t=1794764832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975050/084753b354418008bc0c5ede5e8e2b6c3b325aa9/header.jpg?t=1797788697"
   },
   {
     "appId": 5263380,
@@ -35428,7 +35429,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An incremental game where you go from a single-product online store up to global e-commerce domination. Manage your inventory, fulfill and ship customer orders, deal with suppliers, and expand your storefront across a retro desktop operating system, and become the world's #1 online retailer.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333500/0848c052541da3e64409f01b41f0403184796e1f/header.jpg?t=1797691684"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333500/0848c052541da3e64409f01b41f0403184796e1f/header.jpg?t=1797862660"
   },
   {
     "appId": 5313270,
@@ -55128,8 +55129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "■ Everyone is a suspect!? Up to 12 players can compete online! Using the communication function of your device, you can compete online with up to 12 players anytime, anywhere, with anyone, and as many times as you want!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054260/header.jpg?t=1753845253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054260/header.jpg?t=1753845253",
+    "coop": true
   },
   {
     "appId": 3309510,
@@ -58512,8 +58513,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The empire of Hadria has turned its war machine against the vulnerable eastern hinterlands of Altheim. With only your sniper rifle on your back, and a few strips of rabbit meat in your pocket, you must defend the motherland and wage a lone guriella war against the overwhelming tide of invaders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3052700/header.jpg?t=1760169821"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3052700/header.jpg?t=1760169821",
+    "coop": false
   },
   {
     "appId": 3062380,
@@ -63309,8 +63310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast through an army of robots and take down their oppressive corporate empire. Master fast paced movement abilities, combine colors for explosive builds, and make every shot count to beat this back-breaking roguelike shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3050180/header.jpg?t=1722524639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3050180/header.jpg?t=1722524639",
+    "coop": false
   },
   {
     "appId": 3080310,
@@ -66243,8 +66244,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "CAT'S DREAM is a pixel-style puzzle game in which players take on the role of Cat Meow that turns into a human, on a fantasy one-day adventure. The reason for all this seems to have something to do with her owner Song...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054350/header.jpg?t=1720096507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054350/header.jpg?t=1720096507",
+    "coop": false
   },
   {
     "appId": 1490900,
@@ -66333,8 +66334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Platform Control you can control both your player character and the platforms he has to jump on to get to the trophy and complete the level. Unlock more and more unique platforms as you progress through the levels and sharpen your problem solving skills!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3050010/header.jpg?t=1719945394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3050010/header.jpg?t=1719945394",
+    "coop": false
   },
   {
     "appId": 2999540,
@@ -84218,15 +84219,6 @@ export const verifiedGames: Game[] = [
     "description": "Every Sheikh-sized fortune has to start somewhere. Yours starts with a tiny baqala. Manage your shop, meet the locals, build your fortune, and invest across a 2002 Gulf city inspired by Old Dubai &amp; Riyadh. Solo or with friends in online co-op. Become the Souq Boss.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689100/4eb31a879e4f99158d2932ee30db63e4aabac838/header.jpg?t=1792171589"
-  },
-  {
-    "appId": 4959550,
-    "name": "Wildegrove Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Wildegrove is a fast-paced roguelike isometric bullet hell where you wield powerful spells as a gnome chosen by the gods. Battle the relentless waves of enemies, collect runes that compliment your playstyle, and upgrade your favorite spells to unleash devastating blows to save Wildegrove!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959550/ff24071734f60fdba48bbe5d884e3bb1d463900d/header.jpg?t=1792517090"
   },
   {
     "appId": 4633460,
@@ -130174,15 +130166,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4959530,
-    "name": "价值投资者：50年生涯 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959530/0cc5cdc7e5385dfd3bcc48ac842b52ee9b196daf/header.jpg?t=1784292926",
-    "coop": false
-  },
-  {
     "appId": 2170450,
     "name": "Cult, Chapter One",
     "kind": "free",
@@ -134895,6 +134878,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "How do you see the world when nothing is real? An experimental metafictional visual novel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194740/header.jpg?t=1738431587",
+    "coop": false
+  },
+  {
+    "appId": 4605190,
+    "name": "叔父さんを堕とすまで Pursuing My Uncle Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Spend a week at your uncle’s house in this short visual novel.From time to time, a special “Pursue” button will appear, guiding the story toward one of two endings.Approx. 30 minutes playtimeTwo possible endingsRated R12[Features]The “Pursue” button cannot be skipped.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4605190/53327220eaa8ebd2a18d1285fe375d41b2270cb8/header.jpg?t=1776427462",
+    "coop": false
+  },
+  {
+    "appId": 4619520,
+    "name": "Crown & Coin: The Hundred Years（百年戦争） Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Survive the Hundred Years' War in 1355 France. A historical ensemble sandbox RPG demo featuring 1,015 real figures.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619520/64a985759ccb71d848f639d96a6ff0dfb6e78f6d/header.jpg?t=1792060939",
     "coop": false
   }
 ];
