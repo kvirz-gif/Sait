@@ -30100,7 +30100,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy sci-fi idle tycoon about running a coffee station in space. Hire alien baristas, automate brewing across 6 decks, cash in on Rush Hour, then beat the Inspector and prestige for permanent upgrades. 29 alien workers, 5 arcade minigames, free to play.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4089330/1068e6b879e401933e9d2b326a8d1558b55dbad1/header.jpg?t=1797098183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4089330/1068e6b879e401933e9d2b326a8d1558b55dbad1/header.jpg?t=1797727673"
   },
   {
     "appId": 3914720,
@@ -32961,8 +32961,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the FreakShow! A twisted mix of FPS and tower defense set in the aftermath of an apocalypse where post-modern gladiatorial combat, an ever-changing arena, and your own zombies all meet in a chaotic team vs team showdown! Will you survive the arena?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028930/867c308fa602dd1157f55736c968ddd6dd79a556/header.jpg?t=1762000921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028930/867c308fa602dd1157f55736c968ddd6dd79a556/header.jpg?t=1762000921",
+    "coop": true
   },
   {
     "appId": 4087610,
@@ -50313,8 +50313,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Clan War Chess is visually striking with immersive gameplay with custom chess pieces. Each map has its own design theme. There are animated and traditional chess pieces and can be played against AI or battle it out with your friends!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029690/header.jpg?t=1772808166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029690/header.jpg?t=1772808166",
+    "coop": false
   },
   {
     "appId": 2766890,
@@ -51852,8 +51852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a post-apocalyptic world submerged by the sea, the wake of the enemy is apparent at every turn. From turning the tides of naval warfare to dominating the skies in break-neck aerial combat, every decision you make will change the outcome of the battle.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029540/header.jpg?t=1767158024"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029540/header.jpg?t=1767158024",
+    "coop": true
   },
   {
     "appId": 3313350,
@@ -52358,15 +52358,6 @@ export const verifiedGames: Game[] = [
     "description": "Questris is a fantasy roguelite where you place pieces to complete lines that attack, defend, heal, and trigger powerful effects. Shape each run with new pieces, relics, runes, and class abilities, and adapt your strategy to the enemies you face.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175030/0b231d868a2794018885507b73af727362d47674/header.jpg?t=1790981857"
-  },
-  {
-    "appId": 4938700,
-    "name": "PixelRift Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "PixelRift Demo is a demo for PixelRift, the upcoming 2D action-platformer that combines fast-paced gameplay, challenging levels, and powerful creation tools in a game filled with platforming adventures!Explore diverse realms, battle dangerous enemies, and take on epic boss encounters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938700/9deb310004ba895ed2ab70192b32cb621d8fdbde/header.jpg?t=1791033784"
   },
   {
     "appId": 5288970,
@@ -55920,8 +55911,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cute and cozy Visual Novel experience with plenty of choices to make! Come find the Familiar truly meant for you by feeding The Conjuring Cauldron with a multitude of choices, all to a relaxing Original Soundtrack!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030260/header.jpg?t=1763680812"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030260/header.jpg?t=1763680812",
+    "coop": false
   },
   {
     "appId": 2996970,
@@ -58116,8 +58107,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Last Command is a fast-paced Snake x Bullet Hell action game. Maneuver through enemies’ barrage of attacks, collect Data Points to deal damage! Mix and match skill chips as you progress, overcome intense Boss battles, and uncover the secrets of their program world...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029810/header.jpg?t=1730101282"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029810/header.jpg?t=1730101282",
+    "coop": false
   },
   {
     "appId": 3215190,
@@ -62445,8 +62436,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Click Click Dig is an idle mining game that lets you dig deep into the core of several planets. The prologue contains a unique planet, unique digger skins, and a store where you can unlock exclusive items in the main Click Click Dig game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030580/header.jpg?t=1796853439"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030580/header.jpg?t=1796853439",
+    "coop": false
   },
   {
     "appId": 3110130,
@@ -62625,8 +62616,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump, slide and shoot! Kill a player or wipe the entire enemy team with your one-shot-no-scope-super-laser-aiming skills and use gadgets to your advantage, in a 4v4 arena shooter with dynamic game modes and fast paced movement mechanics. May the better team win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029450/header.jpg?t=1724087065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3029450/header.jpg?t=1724087065",
+    "coop": true
   },
   {
     "appId": 1906570,
@@ -66477,8 +66468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "GameplayPlayers have multiple skills and dozens of different equipment, and the special entries of the equipment will directly affect the effect of the skills, and even change the original skill form to become more powerful",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030010/8108d5131510df11643cef068026a26d39582a08/header.jpg?t=1773649778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030010/8108d5131510df11643cef068026a26d39582a08/header.jpg?t=1773649778",
+    "coop": false
   },
   {
     "appId": 3047030,
@@ -66864,8 +66855,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "City find all is an exciting 3D puzzle game for finding objects in a cozy town. There are many objects on the location, there are numerous buildings, benches, signs, and other urban decorations. The player must explore every part of the location to find the necessary items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028600/header.jpg?t=1738668958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028600/header.jpg?t=1738668958",
+    "coop": false
   },
   {
     "appId": 3028680,
@@ -66873,8 +66864,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Madival Hustle is a captivating 3D medival-quest game, where you will immerse yourself in a world of fantasy landscapes, where every hill and castle hides its own secrets and adventures. Follow the storyline completing the quests and find out what awaits you in the finale.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028680/header.jpg?t=1738668910"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028680/header.jpg?t=1738668910",
+    "coop": false
   },
   {
     "appId": 2992180,
@@ -129616,15 +129607,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4939070,
-    "name": "Space Cadets: Engineering Corps Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939070/05f5915d14534a1114056b970712680a40c663ad/header.jpg?t=1787223797",
-    "coop": false
-  },
-  {
     "appId": 4976600,
     "name": "The Christmas Shift Demo",
     "kind": "demo",
@@ -130451,15 +130433,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926670/0485210d0d1eee540283d5b3b4db1e5c73ea197a/header.jpg?t=1784080736",
     "coop": false
-  },
-  {
-    "appId": 4941000,
-    "name": "Witchtower: Spell Siege Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941000/412ee08ca462d9e9d3f1f30d070b295432fd987c/header.jpg?t=1784080102",
-    "coop": true
   },
   {
     "appId": 1971560,
@@ -134895,6 +134868,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Take over the duties of a customs officer in this roguelike-simulation demo of Airport Contraband. Inspect passengers and their luggage, perform body searches and handle the passenger queues of incoming and outgoing flights.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4442880/e293066492343037bf0e23b76c63f3e9f6268739/header.jpg?t=1787844499",
+    "coop": false
+  },
+  {
+    "appId": 1293040,
+    "name": "candle flame in the wind",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "我们是否需要探求一个所谓的答案或者真相？我们为了自已想知道的答案可以付出怎么样的代价？在这普通的一天烛即将迎来自己的命运，发现关于自己的黑暗秘密，而原本平静的生活也变得像风中的烛火一样摇摇欲坠。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1293040/header.jpg?t=1590680512",
+    "coop": false
+  },
+  {
+    "appId": 1266440,
+    "name": "Disarmed",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A satirical fantasy puzzle game about healthcare.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266440/header.jpg?t=1589602211",
+    "coop": false
+  },
+  {
+    "appId": 1292960,
+    "name": "The Magic Storm",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A hiddenobject game from 7-y.o. storyteller. The graphics are based on the works of a young artist.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1292960/header.jpg?t=1646693958",
     "coop": false
   }
 ];
