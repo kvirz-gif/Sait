@@ -38560,8 +38560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ONCE UPON A GALAXY is an easy to learn Card Battler with incredible strategic depth and near infinite fun! Which of your favorite characters from myth and fairy tale will you choose?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062740/header.jpg?t=1790515502"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3062740/header.jpg?t=1790515502",
+    "coop": true
   },
   {
     "appId": 3104410,
@@ -39596,7 +39596,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A tactical RPG in search of hope. You are a traveler who is &quot;no one,&quot; and you can wield every weapon type. Burn your foes on the grasslands, call down lightning on rain-soaked battlefields — or simply drop them into a pit. 11 endings await, and what you wish for decides how your story ends.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345600/0881444728d99c9513ca7510005409d2db1cbbb3/header.jpg?t=1791468704"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345600/0881444728d99c9513ca7510005409d2db1cbbb3/header.jpg?t=1798043018"
   },
   {
     "appId": 5377910,
@@ -39767,7 +39767,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build a T-shirt brand with your friends online, or run the whole shop solo. Draw your own prints, then cut, sew, overlock and press every shirt by hand. Want a real factory? Bring up to 6. Do a bit of everything, or pick one station and master it. The demo covers your first five days.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344470/9aa635c7b4886bec3841b3ec754b56b3875ebec3/header.jpg?t=1792180811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344470/9aa635c7b4886bec3841b3ec754b56b3875ebec3/header.jpg?t=1798226356"
   },
   {
     "appId": 5242500,
@@ -40010,7 +40010,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A cyberpunk bullet-heaven roguelite where the swarm becomes your army. Crack enemy machines with your shots, run through them to make them yours, and unleash a surge of power across five machine cities ruled by giant Wardens. Free the Grid, or claim it for yourself.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988920/8e8b55141bf6491ad9f440a762c0453a69ca8f96/header.jpg?t=1796997275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988920/87a720221a5da5a4a9f8ed978531e427c0484d03/header.jpg?t=1797830659"
   },
   {
     "appId": 5213300,
@@ -63679,8 +63679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Letters is a clicker game where you click a letter to get more letters! Every 3 hours you can get 4 common letters, Every 5 hours you can get 2 uncommon letters and every 24 hours you get a rare letter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064270/header.jpg?t=1721914695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064270/header.jpg?t=1721914695",
+    "coop": false
   },
   {
     "appId": 3090990,
@@ -64174,8 +64174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "SPINNERS. You get dropped a spinner every 2 hours 5 times per day. Each spinner is also made by the community in Discord. Come hang out with us and let's grow into something fantastic. Compete with friends, win the most unique item and become a spin master!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064160/header.jpg?t=1771853453"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064160/header.jpg?t=1771853453",
+    "coop": false
   },
   {
     "appId": 3038820,
@@ -66109,8 +66109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Two Souls, One Path. Not even time can keep them apart.Annelise is the Chosen One of an ancient Prophecy. Cross time and space with her to find and activate the epic Pyrite Talisman in a narrative adventure through two parallel realities.Prequel to Telluria: Forebodings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063900/94116d7739a65ee18e6ceee3a67d6b5e56ca2ad6/header.jpg?t=1751716386"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063900/94116d7739a65ee18e6ceee3a67d6b5e56ca2ad6/header.jpg?t=1751716386",
+    "coop": false
   },
   {
     "appId": 2999270,
@@ -127961,15 +127961,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4977770,
-    "name": "HalfyHalfy Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "One sees but can't walk, the other runs but is blind! Carry your friend in this asymmetric co-op parkour game and overcome deadly obstacles. The seer guides, the blind hears and moves. Lose communication and you both fall! Time to test your friendship.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977770/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1789019651",
-    "coop": true
-  },
-  {
     "appId": 2587630,
     "name": "Blood Knuckle: Rooftop Of The Impossible Skyscraper",
     "kind": "free",
@@ -129347,15 +129338,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4976600,
-    "name": "The Christmas Shift Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Christmas Shift is a cozy horror game where you work the holiday shift at a local café. Prepare hot drinks, serve fresh pastries, and keep your customers happy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976600/9989b81e051dd98961bf47210f1583dda6764474/header.jpg?t=1789385704",
-    "coop": false
-  },
-  {
     "appId": 2177820,
     "name": "Pantazil",
     "kind": "free",
@@ -129668,15 +129650,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959680/0aed75f7f6764188435e49f501f8728049359bf5/header.jpg?t=1785222371",
-    "coop": false
-  },
-  {
-    "appId": 4977240,
-    "name": "cargame123 Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977240/40f7219281dd641092f9b5ee3b76325436186463/header.jpg?t=1785217942",
     "coop": false
   },
   {
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "在某个和平的学园内突然发生了分身灵（ Doppelganger）事件， 主人公所在的神秘学研究部的部员们开始调查背后的阴谋。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167790/header.jpg?t=1649817709",
+    "coop": false
+  },
+  {
+    "appId": 4362740,
+    "name": "Paresis® II Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Paresis® II throws you into a twisted supernatural nightmare. As FBI agent David, you must relive your past, solve sinister ritual-like puzzles, fight off grotesque morphs, and conquer brutal bosses. Survive…if you can.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4362740/d48b41a92343cb76ab9edcba32c357ce0988069c/header.jpg?t=1793494101",
+    "coop": false
+  },
+  {
+    "appId": 4592970,
+    "name": "DOO DOO VILLAGE Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592970/17e54db9cad5d4ed0fe74e15a7fb8d3c6ad84821/header.jpg?t=1776038076",
+    "coop": false
+  },
+  {
+    "appId": 4552420,
+    "name": "Marble Idle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552420/7c87b698b52a5cb13137b5dc2a0b509d3c87cc7d/header.jpg?t=1776038071",
     "coop": false
   }
 ];
