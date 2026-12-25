@@ -34708,7 +34708,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DEADSWITCH COMBAT is a fast-paced 2D multiplayer shooter. Experience action-packed combat with hundreds of weapons, vehicle combat, and plenty of team-based game modes.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/cfe2a2c02354ab673c8504078ec8f43ec23a5931/header.jpg?t=1797264481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/a8258e00bbff6ef2aece19d7616b3829efc04850/header_alt_assets_2.jpg?t=1797264481"
   },
   {
     "appId": 4001580,
@@ -47091,8 +47091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BE A CAT! SAVE YOUR HUMAN! You're a fluffy feline who must save their owner from the hordes of flesh eating greebles which dwell within the bathroom. Will she make it through her morning business alive? Only you can save her!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049450/header.jpg?t=1762882358"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049450/header.jpg?t=1762882358",
+    "coop": false
   },
   {
     "appId": 3379170,
@@ -54030,8 +54030,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Sellsword Sage is a nonlinear turn-based RPG about building your mercenary company. Gather experienced fighters, mages, and everything in between as you travel the world and experience unique storylines containing their own goals and motives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047500/header.jpg?t=1734602294"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047500/header.jpg?t=1734602294",
+    "coop": false
   },
   {
     "appId": 3286110,
@@ -55101,8 +55101,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Tunnels is a procedural maze environment, where everyone loses except grief What can only be the final truth is a mirror showing us what remains of our humanity. There is, however, an end to reach in this hallway.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049130/header.jpg?t=1732721527"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049130/header.jpg?t=1732721527",
+    "coop": false
   },
   {
     "appId": 2966610,
@@ -58854,8 +58854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Start restoring your old family farm and managing your new shop in this free prologue. Grow your crops, sell your goods, and get the taste of what's to come in the full version. Did we already mention it's free?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3048210/header.jpg?t=1737477985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3048210/header.jpg?t=1737477985",
+    "coop": false
   },
   {
     "appId": 3230020,
@@ -60105,8 +60105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A miniature meditative puzzle experience based on the Lithuanian-American environment artist Aleksandra Kasuba’s concept of the Retreat House - a unique, utopian facility used by large corporations to rejuvenate their overworked employees.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047680/header.jpg?t=1739777859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047680/header.jpg?t=1739777859",
+    "coop": false
   },
   {
     "appId": 2982930,
@@ -62850,8 +62850,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pug and Seek is a hide-and-seek game: clever pugs run, hide, and cause chaos, while Jack, the unstoppable streamer, must find, catch, and return them to the pen. Challenge friends online and prove who is the master of hide-and-seek!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049550/header.jpg?t=1723563169"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3049550/header.jpg?t=1723563169",
+    "coop": true
   },
   {
     "appId": 3096700,
@@ -63192,8 +63192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Containment Breach is a wave-based zombie survival game where you can blow the limbs off of enemies. Earn points to unlock doors, buy and upgrade weapons, perks, and equipment. See how fast you can escape the facility or choose to stay and go for the highest round possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047580/header.jpg?t=1722644239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047580/header.jpg?t=1722644239",
+    "coop": false
   },
   {
     "appId": 1425010,
@@ -64263,8 +64263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Discover 2 brand new SmartGames for Tilt Five™! Outsmart your opponent and race across the finish line first in Rat Raze or work together to reach the treasure in Road to Riches",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3048980/header.jpg?t=1721033286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3048980/header.jpg?t=1721033286",
+    "coop": true
   },
   {
     "appId": 2984220,
@@ -66450,8 +66450,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Tapple, the idle clicker game where every tap brings you closer to an ever-growing collection of Tapples. Build your empire one tap at a time, discover unique Tapple drops, and AFK all you want!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047030/header.jpg?t=1759387390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047030/header.jpg?t=1759387390",
+    "coop": false
   },
   {
     "appId": 3011380,
@@ -84263,15 +84263,6 @@ export const verifiedGames: Game[] = [
     "description": "Retromine is an ultra-satisfying tough-as-nails deckbuilding roguelike. Delve into the caves, mine resources, and escape before the caverns collapse! Spend your ore to buy new cards, upgrade your deck, and discover powerful combos on your way to the bottom of the world. Dig, die, learn, repeat!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888480/ff8586e6d04fe37a027c73013da8bbf56e7fe4aa/header.jpg?t=1784839536"
-  },
-  {
-    "appId": 4957220,
-    "name": "Super Arcade Soccer 2026 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957220/7e656f3fb6fb5227571a3a34e760c44b1005f85b/header.jpg?t=1784585917"
   },
   {
     "appId": 4932390,
@@ -130066,15 +130057,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4956010,
-    "name": "ZONE 47 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "ZONE 47 — атмосферный симулятор инспектора контрольно-пропускного пункта, действие которого разворачивается в карантинной зоне отчуждения. Проверяйте документы, обнаруживайте контрабанду, переживайте смертоносные выбросы и решайте, кого пропустить, а кого развернуть.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4956010/66d10fde0edb8dc7000f8dbf01331e4ebfb6f36f/header.jpg?t=1784743718",
-    "coop": false
-  },
-  {
     "appId": 4935840,
     "name": "Ready Set Metro! Demo",
     "kind": "demo",
@@ -134895,6 +134877,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "&quot;Unseasonable Flowering&quot; is a first-person horror game set in Japan. After moving to a new home, the young protagonist, Mashiro, is met with eerie residents and inexplicable phenomena. Something &quot;sprouting&quot; everywhere quietly erodes her daily life.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4532170/1b11d9c478799ad3c4bb1d9ce2d601b574f0210a/header.jpg?t=1787491218",
+    "coop": false
+  },
+  {
+    "appId": 1271050,
+    "name": "Shrine",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Shrine is a retro FPS game about a skinless dude killing eldritch monstrosities with his nightmarish arsenal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271050/header.jpg?t=1624816325",
+    "coop": false
+  },
+  {
+    "appId": 1194740,
+    "name": "MetaWare High School (Demo)",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "How do you see the world when nothing is real? An experimental metafictional visual novel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194740/header.jpg?t=1738431587",
     "coop": false
   }
 ];
