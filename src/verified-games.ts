@@ -32179,7 +32179,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build a deck. Let the cards do the work. Try the demo of this satirical roguelike card game, with automated combat, a guided tutorial, and keyboard &amp; mouse controls. Camera-based gestures are optional. Management accepts no responsibility for your strategy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326360/85a92a23ffe036c06574b9f964bfe6d6350edf0d/header.jpg?t=1797509097"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326360/cb6b47acb00aa2ce97f639e803d6fc67247a51e9/header.jpg?t=1798019142"
   },
   {
     "appId": 5306900,
@@ -32224,7 +32224,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A top-down survival game where you work your way down zombie-infested high-rises, floor by floor from the roof. Lower floors mean more radiation and zombies, but better loot. Stay undetected when you can, and use what you bring back to repair your bunker and recruit survivors. Single-player only.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400320/bb2545e39a251842c845c1b2da0d986b6a22d2ab/header.jpg?t=1795590711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400320/1a59c94a87ff02d5945fb95aa91f5ecb4e32d3df/header.jpg?t=1797965085"
   },
   {
     "appId": 5400760,
@@ -32332,7 +32332,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Jump straight into the heart of the action. Whether you prefer to stay calm and plan your moves or turn everything into absolute chaos, play at your own pace and create your own rhythm. Unlock a variety of new abilities, grow stronger,and turn the battlefield into bloody mess.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269240/86883b9e72639244f49a369f5711a8bc3b47f90a/header.jpg?t=1791915285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269240/86883b9e72639244f49a369f5711a8bc3b47f90a/header.jpg?t=1797778928"
   },
   {
     "appId": 5149710,
@@ -32377,7 +32377,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "At an isolated gas station in the 1990s, Cole takes a night-shift job that comes with a room to stay in. As you serve customers, unexplained events begin to unfold in this psychological horror game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348840/2719a1ef4b2c170065285006a807a5e433f6b100/header.jpg?t=1792666538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348840/2e888f7d1ec6a704d93a0a3d15ebbbb189ee43d2/header.jpg?t=1797966967"
   },
   {
     "appId": 5331730,
@@ -32503,7 +32503,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fast-paced 2D minimalist action platformer where every attack can be parried with precise timing.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263640/7fcacab1f39eeef44552fd8c3ec3929a7154a692/header.jpg?t=1791835789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5263640/7fcacab1f39eeef44552fd8c3ec3929a7154a692/header.jpg?t=1797875670"
   },
   {
     "appId": 5099050,
@@ -44242,15 +44242,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088370/5aa373fea3c19c61870b99299e04428c8d7c4f2a/header.jpg?t=1791341098"
   },
   {
-    "appId": 4948540,
-    "name": "PixelHeroScramble Plus Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Intercept the surging waves of pixels with a variety of units! Experience the ultimate fixed-route tower defense! Summon a wide variety of units to defend and conquer the battlefield. Where and when you deploy, upgrade or replace your units is up to you. Discover synergies and hone your strategy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948540/55401478e339b71ae205135b4f538e6ffe34e369/header.jpg?t=1794818401"
-  },
-  {
     "appId": 5319800,
     "name": "Celestial Sentinel Demo",
     "kind": "demo",
@@ -46416,8 +46407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Doug The Digger is a casual, single-player mining and crafting game where you aim to escape a crash landing by crafting a rocket. The gameplay is simple but addictive—play at your own risk!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037950/header.jpg?t=1749068037"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037950/header.jpg?t=1749068037",
+    "coop": false
   },
   {
     "appId": 3075660,
@@ -55632,8 +55623,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the most fun idle fishing arcade game! Manage your Fish Kingdoms with automated fishing, upgrade your boat and gear, invest in passive income, and outsmart the market. Become the ultimate fish tycoon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037410/header.jpg?t=1740479788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037410/header.jpg?t=1740479788",
+    "coop": false
   },
   {
     "appId": 3127600,
@@ -57990,8 +57981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mason is assigned a new job from the big boss when strange things start happening and he discovers the true meaning of fear... Horror in Da Hood is a gripping first-person horror game set in the hood, where the supernatural lurks around every corner. Are you brave enough to face the real terror?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037620/header.jpg?t=1730134088"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037620/header.jpg?t=1730134088",
+    "coop": false
   },
   {
     "appId": 3277070,
@@ -58997,9 +58988,9 @@ export const verifiedGames: Game[] = [
     "name": "100 Waiting Cats",
     "kind": "free",
     "genre": "Action",
-    "description": "⏳🐾 Join the cutest adventure in the funny waiting situations full of cats! Explore the charming hand-drawn artworks of While Waiting themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game.🕑🐈 🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037060/header.jpg?t=1744908130"
+    "description": "🐱 Find 100 cats hidden in one big hand-drawn picture. Look around, zoom in and click on every cat you see. ☕ There is no time limit. 🕵️‍♂️ Can you find them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037060/header.jpg?t=1798149111",
+    "coop": false
   },
   {
     "appId": 1870930,
@@ -62517,8 +62508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A fanmade visual novel game by Virtual 48Group fans for Virtual 48Group fans, which tells multiple-fanmade-stories about a group of sophisticated 48 Vtuber Idol from Jakarta, Indonesia. You play as a 1st year student where you will interact with friends through multi-ended choice-based storyline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037900/header.jpg?t=1724332897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037900/header.jpg?t=1724332897",
+    "coop": false
   },
   {
     "appId": 3036480,
@@ -62922,8 +62913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Meet Arthur Owl and his clever game Word Block. With around 200 included puzzles and even more in downloadable packs, you'll have plenty to do! If you're addicted to games like Wordle and love VR, this is for you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037000/header.jpg?t=1745497573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037000/header.jpg?t=1745497573",
+    "coop": false
   },
   {
     "appId": 3126050,
@@ -66081,8 +66072,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2D Fantasy game. Chill and easy to play or fast and difficult..? The GREEN circle is for play, the BLUE circle is for controls. Collect all the birds and reach all the levels as fast as possible. Have fun! It goes well with red wine or cold beer...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037200/header.jpg?t=1777546086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037200/header.jpg?t=1777546086",
+    "coop": false
   },
   {
     "appId": 3061680,
@@ -66423,8 +66414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Mercenaries of War, an online hardcore crime based PvP MMO with permanent death and Legacy System.Keep yourself protected by buying weapons and stocking up on bullets. If you die, your character is permanently dead and you will have to start over fresh.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037120/header.jpg?t=1747205829"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3037120/header.jpg?t=1747205829",
+    "coop": true
   },
   {
     "appId": 3022110,
@@ -66621,8 +66612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scrap Down is action shooter arena in the style of a 2D shooter set in a space theme. It offers casual and fast-paced shooting mechanics that are easy to understand. It enhances the fun by allowing players to prank each other with in-game items.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3038790/header.jpg?t=1745237083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3038790/header.jpg?t=1745237083",
+    "coop": true
   },
   {
     "appId": 3028440,
@@ -80440,15 +80431,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021950/5c764fb6ff700ae155bd99987779cdb9c4dc6f75/header.jpg?t=1788337510"
   },
   {
-    "appId": 4948160,
-    "name": "Sack Investigation Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Sack Investigation an online multiplayer co-op casual puzzle platforming game. Join with up to 7 of your friends to explore and investigate the innerworkings of a magical and whimsical wizard tower. Find and destroy the cursed objects to progress and upgrade your Sack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948160/6abc1b33009fc2148e4da9b7960757e16c919264/header.jpg?t=1791447999"
-  },
-  {
     "appId": 5021230,
     "name": "Hollow Hours - Cheap House Demo",
     "kind": "demo",
@@ -84344,15 +84326,6 @@ export const verifiedGames: Game[] = [
     "description": "Forgotten Station is a knowledge-based narrative game, where you travel aboard trains to find your way out of a time loop. Your curiosity and observation skills will be put to the test in this relaxing game, filled with atmospheric places to uncover, characters to meet, and real human stories.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730590/7ce55aa4fce0ae66feee04c1c379f31931d7fa57/header.jpg?t=1795438048"
-  },
-  {
-    "appId": 4948270,
-    "name": "Grimoire of Blanks Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Every spell is unfinished. The consequences are not. Fill the blanks with words, build devastating combos, and play through the first act with 2 of the 4 classes. Play solo or online co-op with up to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948270/cf0d0b3cbbba03f710b6b5e335cc9cc5890da9aa/header.jpg?t=1794203573"
   },
   {
     "appId": 4678120,
@@ -134895,6 +134868,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "3D solitaire includes Klondike, Eight Off, Miss Milligan, Simple Simon, Eliminator, and more",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1213670/header.jpg?t=1758182331",
+    "coop": false
+  },
+  {
+    "appId": 4623470,
+    "name": "Tiny Catcher Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Tiny Catcher is a fishing game where you can keep it open in a floating window mode, so you can place it wherever you want while doing other things on your PC. The idea is to have something cozy running in the background while you work, study, or just relax.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4623470/1312c700ec53698b04bc139e1037ca6de7758a4d/header.jpg?t=1780592458",
+    "coop": false
+  },
+  {
+    "appId": 4582420,
+    "name": "Endacopia Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Endacopia is a Point-and-Click Puzzle Adventure that is visually reminiscent of early computer edutainment games... with underlying horrors.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582420/336522eb1e02f4d212be6a52bffd90e37af5cbeb/header.jpg?t=1776707906",
+    "coop": false
+  },
+  {
+    "appId": 4533040,
+    "name": "Open The Gate Just A Little Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Command armies of Crusaders, Orcs, Undead, and Dynasty warriors in a PvE tower defense where strategy, positioning, and timing decide survival against relentless enemies and mighty dragons.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4533040/2fec41fba7e6936011ddfad8076ed8e2764141ce/header.jpg?t=1782371665",
     "coop": false
   }
 ];
