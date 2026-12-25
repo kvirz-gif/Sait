@@ -1765,8 +1765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Characters from the hit anime series &quot;Puella Magi Madoka Magica&quot; come together! Featuring an all-new story setting and characters from the original ideas of Gekidan Inu Curry (Doroinu), experience the action alongside Magical Girl memories in this battle RPG!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987800/6cb13742467cb4d457c45f58cb6b92a7afcfb52f/header.jpg?t=1772516851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987800/6cb13742467cb4d457c45f58cb6b92a7afcfb52f/header.jpg?t=1772516851",
+    "coop": true
   },
   {
     "appId": 2445260,
@@ -12521,8 +12521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the newly discovered island of Redwood Forest, play as Little Red or the Woodsman, build your wealth and establish a new life in a dangerous world filled with sickness, wildlife and unforgiving laws.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988050/4f52673691454980c237b2b94cf4670d512854cb/header.jpg?t=1794999324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988050/4f52673691454980c237b2b94cf4670d512854cb/header.jpg?t=1794999324",
+    "coop": true
   },
   {
     "appId": 4481560,
@@ -20316,7 +20316,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Study together in a cozy 3D virtual library. Set a Pomodoro timer, listen to lo-fi radio, manage your to-do list and journal, and stay focused alongside up to 120 students worldwide — completely free.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985980/98e6bef96bd2951d50f571e0543f9727cc97f41a/header.jpg?t=1797540871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985980/98e6bef96bd2951d50f571e0543f9727cc97f41a/header.jpg?t=1798142273"
   },
   {
     "appId": 4353340,
@@ -20424,7 +20424,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Brutal arena roguelite with 10 heroes, 11 bosses, and deep progression. Fuse weapons to legendary tiers, stack chips for deadly builds, and master crits. Endless waves grow stronger every minute. Death is certain. Survival is the challenge.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449700/ed0353477fdb32dea30ae72724b8240ea92d214a/header.jpg?t=1794684401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449700/ed0353477fdb32dea30ae72724b8240ea92d214a/header.jpg?t=1797800403"
   },
   {
     "appId": 4523240,
@@ -55163,8 +55163,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join Sebastian Harrington, an archeology student, on a quest to find his missing professor. Explore ancient temple ruins, solve puzzles, and uncover hidden secrets in the Temple of Shadows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988400/header.jpg?t=1732683640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988400/header.jpg?t=1732683640",
+    "coop": false
   },
   {
     "appId": 3054260,
@@ -58268,8 +58268,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Agora Project is a very short horror game (~15 minutes). It's about a girl who was supposed to go to a party with her friends; little did she know what was going to happen later that day.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988440/header.jpg?t=1780972092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988440/header.jpg?t=1780972092",
+    "coop": false
   },
   {
     "appId": 2984520,
@@ -63722,8 +63722,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Team up with friends and dive into adventure! Rescue dwellers, let them work for you so they farm resources and protect you from enemies. Upgrade your equipment, explore new lands, complete quests and fight evil with glory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987860/header.jpg?t=1721983847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987860/header.jpg?t=1721983847",
+    "coop": true
   },
   {
     "appId": 3083890,
@@ -67160,8 +67160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "&quot;Who is the Defendant&quot; is a mystery genre visual novel. Players take on the role of a prosecutor, investigating a case involving &quot;a game with rudimentary art published on STEAM.&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988880/header.jpg?t=1775588349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988880/header.jpg?t=1775588349",
+    "coop": false
   },
   {
     "appId": 3008520,
@@ -67277,8 +67277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Keep an eye on your master, steal his kibble and achieve your dream!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988130/header.jpg?t=1718120696"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988130/header.jpg?t=1718120696",
+    "coop": true
   },
   {
     "appId": 2996520,
@@ -67547,8 +67547,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a cosmic adventure as a duo of two robot crabs stranded in the vastness of space. See the world from a different angle and utilize the power of gravity to escape the space station and return back to Earth!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988850/header.jpg?t=1720871425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988850/header.jpg?t=1720871425",
+    "coop": true
   },
   {
     "appId": 2880780,
@@ -67763,8 +67763,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starstream is a 3D action-adventure shooter. In it, the brave Arlen must reclaim Castle Starstream, seized by the corrupt Lord Nova. Arlen battles through the Keep, Great Halls, and Startower to confront Lord Nova and free the Castle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989400/header.jpg?t=1717505395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989400/header.jpg?t=1717505395",
+    "coop": false
   },
   {
     "appId": 2775690,
@@ -125475,15 +125475,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4902850,
-    "name": "Pulse Drive Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "In PULSE DRIVE, you tap inputs to the beat to drive faster! It's an arcade Rhythm Racing game featuring a music-powered hover vehicle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902850/db11586cebc9e62f3090724caefe40f36f685113/header.jpg?t=1792722651",
-    "coop": false
-  },
-  {
     "appId": 3160360,
     "name": "Cursed Loop",
     "kind": "free",
@@ -134895,5 +134886,14 @@ export const verifiedGames: Game[] = [
     "description": "A visual novel about identity and social validation. Step into Violeta’s life and make choices that shape who she really becomes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4547210/2b2e6d2fc94e325d5889e513b6c40e2e58175940/header.jpg?t=1777821978",
     "coop": false
+  },
+  {
+    "appId": 1368350,
+    "name": "Instability",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A cross-platform competitive multiplayer real time strategy game. Build your base to destroy your enemy!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368350/header.jpg?t=1595941969",
+    "coop": true
   }
 ];
