@@ -42323,7 +42323,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Asteroid Forward is a spin-off video game from the Asteroid series for PC and mobile devices. Battle your way through space in this vertical side-scrolling action arcade game!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754700/653dc327b6d1202e22b54980c46fd00a97c3f31e/header.jpg?t=1766348941"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754700/653dc327b6d1202e22b54980c46fd00a97c3f31e/header.jpg?t=1798116261"
   },
   {
     "appId": 3730580,
@@ -42422,7 +42422,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Tear through waves of enemies in a frantic arena shooter with roguelike mechanics! Slow time, upgrade your mech, combine modules, and break through enemy machines. Every run is a new chance to prove your worth to the Technocracy!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751810/63d586ef87e19d3f80bb076c44dd9173fcfe1b49/header.jpg?t=1770467330"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751810/63d586ef87e19d3f80bb076c44dd9173fcfe1b49/header.jpg?t=1798106186"
   },
   {
     "appId": 2971300,
@@ -42512,7 +42512,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Steer a tiny raft or a battleship through swarms of clownfish, stingrays and sea snakes. Aim your main gun, let the rest fire on their own, and grab upgrades until the giant octopus shows up.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3759610/adb1b450c6fdf7bd3f2b71f02b3b72fb9d6b916d/header.jpg?t=1795981389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3759610/f933c251da3ab377cc987c32a14e411ebe92a8a9/header.jpg?t=1798034921"
   },
   {
     "appId": 3521580,
@@ -55804,8 +55804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After awakening as a forbidden vampire spawn, you're thrown into a cruel world where survival is not guaranteed. Who will you choose as your ally - and will you survive, or betray them yourself? Find out in this horror romance visual novel!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070590/header.jpg?t=1769948606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070590/header.jpg?t=1769948606",
+    "coop": false
   },
   {
     "appId": 3276840,
@@ -62590,8 +62590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face endless waves of monsters in Defenders, a thrilling roguelike game. Use WASD to move and the mouse to attack, battling basic monsters, elites, and bosses. Level up your character after each wave to enhance your abilities and survive the onslaught.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071170/header.jpg?t=1724025543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071170/header.jpg?t=1724025543",
+    "coop": false
   },
   {
     "appId": 3004560,
@@ -62851,8 +62851,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Collectibles! — a true paradise for collectors! Collect unique items, share them with friends, and show off your achievements on the leaderboards!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071010/header.jpg?t=1787562229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071010/header.jpg?t=1787562229",
+    "coop": true
   },
   {
     "appId": 2456090,
@@ -63130,8 +63130,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run, jump, dash, and shoot your way through the planet of Koppun-50, stealing your enemies' weapons to survive! Think you have what it takes to defeat 49 other players in this fast-paced battle-royale?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071290/header.jpg?t=1722673599"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3071290/header.jpg?t=1722673599",
+    "coop": false
   },
   {
     "appId": 1709320,
@@ -64102,8 +64102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Clothing is a clicker Game, in which you click a Clothing! In Clothing you click the Clothing to gain even more Clothings! Every 1 and 18 hours, you get dropped a clothing. Each clothings is also made by the community in discord. Come hang out with us and let's grow into something awesome !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070890/header.jpg?t=1729718681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070890/header.jpg?t=1729718681",
+    "coop": false
   },
   {
     "appId": 3059840,
@@ -64129,8 +64129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A free clicker about one lemon. Click it for lemons, collect lemon skins that drop straight into your Steam inventory, trade spares up for rarer ones, then take your favourite into Lemon Arena, a fast old-school deathmatch where every kill pays into your score.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072100/header.jpg?t=1796315302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072100/header.jpg?t=1796315302",
+    "coop": false
   },
   {
     "appId": 3073720,
@@ -65490,15 +65490,6 @@ export const verifiedGames: Game[] = [
     "description": "Test Specialist Aaron Blonde finds himself in the midst of uncanny and strange events during a routine workday. In this facility where the boundaries of logic are pushed, he must use every detail of his environment to his advantage and overcome the obstacles to escape as soon as possible.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101510/98b33aa3526f588c7c626b5ff3fa42272e561da9/header.jpg?t=1790475689"
-  },
-  {
-    "appId": 4988140,
-    "name": "Legacy Miner Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988140/72cc23bb061fa5f8fc69855b673668c441761406/header.jpg?t=1788545025"
   },
   {
     "appId": 5179900,
@@ -81321,15 +81312,6 @@ export const verifiedGames: Game[] = [
     "description": "Sí Jefe (Yes boss) is a first-person roguelike set in Mexico where drugs will be your best (or worst) ally. Explore a world where every day is a unique, bizarre, and chaotic adventure. No risk, no gain!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780550/643df3928afa2cc0a6070c178f6e85d59266008e/header.jpg?t=1795046536"
-  },
-  {
-    "appId": 4987770,
-    "name": "Move Together! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Move Together! is a puzzle game with a clean, simple style. Every move affects all of the little friends at once. Observe how they influence one another, plan each step, solve evolving challenges, and help everyone reach the goal together.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987770/3a41a13572537ba41ade476f176de1566eba10b7/header.jpg?t=1784834560"
   },
   {
     "appId": 4372360,
@@ -129338,15 +129320,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4987520,
-    "name": "Zombie Tag Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987520/a8f38c14e9c3d5855c27fb9909db46d35948fcd9/header.jpg?t=1785507954",
-    "coop": true
-  },
-  {
     "appId": 4934410,
     "name": "Fully Automated Demo",
     "kind": "demo",
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Hurl meteors, swing or throw your shattering hammer and sweep crowds with fire and ice from your bow. In this free-to-play VR fantasy game, every spell and weapon is a grab away. No menus, no button combos. Dash on the Wheel as an AI prints army after army, each twice the size of the last.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166130/bb46ee2ff3c9b9ae77c2e563d26e9a0a4bff1f3e/header.jpg?t=1798219876",
+    "coop": false
+  },
+  {
+    "appId": 4594510,
+    "name": "Nah, I'd Shotgun Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Nah, I'd Shotgun is a tight hand drawn boss rush game where you fight demons in their special arenas , blast them away of existence , unlock more shotguns, and get good because otherwise you'll be humbled.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594510/6dfb6284c0814f64ff7c72d9fec922cb5dc087b0/header.jpg?t=1780525015",
+    "coop": false
+  },
+  {
+    "appId": 4515930,
+    "name": "Sneaky Bimbuls Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "One team hides among a crowd of NPCs. The other has to figure out who's a player before the map gets sabotaged. A chaotic local party game for 2-8 players on a shared screen.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4515930/015365c14e022b84002ac1a4dbe6a6dbd9d14390/header.jpg?t=1775677661",
+    "coop": true
+  },
+  {
+    "appId": 4427110,
+    "name": "ExoFlora First Seeds Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Free demo of ExoFlora: First Seeds. Play the first two chapters, then keep growing as long as you like: alien plants in an abandoned greenhouse, reactions between neighbors, your first hybrids and robot spheres that bring home new seeds.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4427110/2c4c02e5266579a874e785261e41e8f51899deac/header.jpg?t=1795037511",
     "coop": false
   }
 ];
