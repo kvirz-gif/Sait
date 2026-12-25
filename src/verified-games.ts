@@ -28741,7 +28741,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A mystical visual novel where ordinary school life intertwines with mysterious phenomena. Every decision you make could lead to uncovering secrets... or plunge you into even greater uncertainty.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3790060/9430423821297f5300e0a89cacbf5fe01e097ce1/header.jpg?t=1766699145"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3790060/9430423821297f5300e0a89cacbf5fe01e097ce1/header.jpg?t=1798158067"
   },
   {
     "appId": 3970750,
@@ -46128,8 +46128,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You'll die if you enter a site that you're never supposed to enter. You have to run away from the monster. This game is horror game, you go to the hell and you adventure hell Each building is filled with eerie rooms with traces and stories of past residents. You have to escape hell",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023980/header.jpg?t=1745852449"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023980/header.jpg?t=1745852449",
+    "coop": false
   },
   {
     "appId": 3247200,
@@ -51213,8 +51213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A die (sg.: die or dice; pl.: dice) is a small, throwable object with marked sides that can rest in multiple positions. Dice are used for generating random values, commonly as part of tabletop games, including dice games, board games, role-playing games, and games of chance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024410/header.jpg?t=1738385302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024410/header.jpg?t=1738385302",
+    "coop": false
   },
   {
     "appId": 3438770,
@@ -59412,8 +59412,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "None Shall Intrude: Descent is a free Prologue version of None Shall Intrude. A roguelite deck-builder with tile-based combat where you become a powerful Raid Boss. Epic battles, intricate strategies, and the ever-present threat of heroic challengers seeking to vanquish your reign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024640/header.jpg?t=1728987359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024640/header.jpg?t=1728987359",
+    "coop": false
   },
   {
     "appId": 3209400,
@@ -59664,8 +59664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After a robbery, you find yourself trapped in a stranger's apartment and must escape without being seen by the police. To do this, you will need to gain the help of its strange resident and unravel the mysteries surrounding her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025910/header.jpg?t=1727103615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025910/header.jpg?t=1727103615",
+    "coop": false
   },
   {
     "appId": 2021070,
@@ -62427,8 +62427,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cyber companion for your desktop inspired by LCD virtual pets of old. Collect, train and fight all sorts of Reverians as you take on daring ventures, fun mini-games and fierce battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025320/a25448114f2e45415e5a5d0937d097326c7f8f79/header.jpg?t=1754336080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3025320/a25448114f2e45415e5a5d0937d097326c7f8f79/header.jpg?t=1754336080",
+    "coop": false
   },
   {
     "appId": 3147250,
@@ -66576,8 +66576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Welcome to the back office company. I am your manager, Carl. Please complete the task assigned by your superiors. Oh, by the way, be careful, any possible loss will cause damage to the company's property.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023610/header.jpg?t=1719544090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023610/header.jpg?t=1719544090",
+    "coop": true
   },
   {
     "appId": 1424420,
@@ -66819,8 +66819,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Jump into action in this addictive platformer where your goal is to collect as many coins as you can! Harness the power of mushrooms to find your way out. But beware! Traps and monsters lurk around every corner, ready to challenge your reflexes and strategy. How far can you push yourself?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023100/header.jpg?t=1777525984"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3023100/header.jpg?t=1777525984",
+    "coop": false
   },
   {
     "appId": 2407300,
@@ -84488,15 +84488,6 @@ export const verifiedGames: Game[] = [
     "description": "Diary: White is a 2D psychological horror adventure game. Explore from a collapsing school to a gloomy house, and collect clues to solve mysteries. Hide from dark entities, survive terrifying hallucinations, and make a final life-or-death choice to determine your own fate.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881150/d1cbea70bb49b35b147d256ce366f1a61d54de4d/header.jpg?t=1786695559"
-  },
-  {
-    "appId": 4936350,
-    "name": "Trenchcoat Adventurer Vol 1 : Gone Rogue Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "THE DEMO is the 1st 5 LEVELS to let you explore our unforgiving roguelike permadeath turn-based dungeon crawler that sees Topp, Meedul, and Bawtom fresh out of retirement and back on the hunt for loot and shinies.  Stronger enemies. New dangers. Can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936350/52047e8bad2f0e7772345d791c1a75544b2f0e39/header.jpg?t=1794327052"
   },
   {
     "appId": 4897590,
@@ -126295,15 +126286,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4934700,
-    "name": "FATE PACK Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo. Your skills are permanent, your weapons are not. An anime auto battler where every fight wears your gear down, so you repair, sell or fuse before it breaks. Play 15 stages, finish your first 3-piece set and test your build in async PvP against other players' teams.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934700/b797fe61ebdf22dbdcdad9f23e585efb521a484b/header.jpg?t=1795708287",
-    "coop": true
-  },
-  {
     "appId": 5231110,
     "name": "Happy Project 12 Demo",
     "kind": "demo",
@@ -134895,6 +134877,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Set sail on the dark waters of a forgotten archipelago. Catch mutated monsters with customizable gear, master eldritch magic, and fight for survival. Take up arms to fend off sea beasts in an unforgiving Lovecraftian world.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135340/479ce0c37e700471b8bd3a9c5ed498a5bba2e4fc/header.jpg?t=1792923420",
+    "coop": false
+  },
+  {
+    "appId": 1287850,
+    "name": "Guilded",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Guilded is a procedurally-generated guild management game. Complete quests, make gold, and lead your adventurers as they battle their biggest threat yet - interpersonal conflict!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287850/header.jpg?t=1590606779",
+    "coop": false
+  },
+  {
+    "appId": 1299580,
+    "name": "Agent-00",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Agent-00 is a Game of puzzles and secrecy in isometric view in which the player will have to infiltrate and uncover a secret project during the Cold War.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299580/header.jpg?t=1590923664",
     "coop": false
   }
 ];
