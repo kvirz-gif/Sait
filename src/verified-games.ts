@@ -24196,7 +24196,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "《Immortal Rebirth: Desktop Cultivation》 is a relaxing idle desktop pet game. Watch your character automatically meditate, concoct pills, and fly on a sword right on your desktop. Build your own miniature realm, unlock multiple lives through reincarnation, and accumulate power even while offline.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307060/3741b84f4dadaf14040349d2dc9d992943e8022c/header.jpg?t=1796813484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307060/3741b84f4dadaf14040349d2dc9d992943e8022c/header.jpg?t=1797996305"
   },
   {
     "appId": 4452060,
@@ -46254,8 +46254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tree of Sacrifice is a role-playing game in the Dota tower climbing genre. You will be selected to become an archer/mage/warrior in the giant tree to adventure, constantly update equipment and skills to defeat all enemies that stand in your way, climb to the top of the canopy to save the island.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008270/header.jpg?t=1764271436"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008270/header.jpg?t=1764271436",
+    "coop": false
   },
   {
     "appId": 3432530,
@@ -49962,8 +49962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Rotosaurus Adventure is a puzzle game with a twist. Rotate the world to traverse obstacles and find a way into the goal. Manage boxes, avoid spikes, and use other tools in creative ways to overcome mind-twisting challenges!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005180/header.jpg?t=1778709458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005180/header.jpg?t=1778709458",
+    "coop": false
   },
   {
     "appId": 1111280,
@@ -54354,8 +54354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Indie project in the horror genre, the purpose of which is to solve the big plot of the game universe by searching for notes, talking to people, exploring locations, as well as dreams. The main villain, whose name is &quot;Kili&quot;, will interfere with you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3006100/header.jpg?t=1790336082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3006100/header.jpg?t=1790336082",
+    "coop": false
   },
   {
     "appId": 2958300,
@@ -59349,8 +59349,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Board Wars ToT is a couch-op, local multiplayer board game intended for family/friend game nights. Take turns rolling dice to manually RUN across the board to Trick-Or-Treat and deliver more candy than the other players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005740/header.jpg?t=1727657217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005740/header.jpg?t=1727657217",
+    "coop": true
   },
   {
     "appId": 3205140,
@@ -60078,8 +60078,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A fast-paced, local multiplayer arcade game. Race around a neon grid with your friends, strategically weaving through the trails of light you leave behind. Use clever tactics and special abilities like missiles, bombs, and invisibility to be the last driver standing!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004920/header.jpg?t=1726275755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004920/header.jpg?t=1726275755",
+    "coop": true
   },
   {
     "appId": 1574000,
@@ -63732,8 +63732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Frostflame is a Brazilian Soulslike developed by a single person. In the game you control Chihiro, disciples of the great master Hori Masashi on a mission to advance to the lowlands and bring back peace, ending the war of the five kingdoms and eliminating the power of the Frstlame.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3007130/header.jpg?t=1722914742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3007130/header.jpg?t=1722914742",
+    "coop": false
   },
   {
     "appId": 3082170,
@@ -64931,15 +64931,6 @@ export const verifiedGames: Game[] = [
     "description": "Take on the role of an F.T.I.D. inspector and uncover who truly belongs in the tales. Question characters, examine documents and appearances, find contradictions, and compare every detail with official records. At the end of each inspection, decide who is Original, Impostor, or Aberration.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176450/048965cda8e49b4b35faba2b4dbcef884b074f27/header.jpg?t=1789498287"
-  },
-  {
-    "appId": 4918980,
-    "name": "Sharehouse (Demo)",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An otome horror visual novel set in a mysterious sharehouse filled with strange rules. Forge bonds with your fellow housemates as you unravel the secrets hidden within the house, where breaking the rules may mean losing more than your life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918980/48359a0aa527fd537a943da0758825ad4ede3f73/header.jpg?t=1788885358"
   },
   {
     "appId": 3437430,
@@ -66540,8 +66531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A cult, devoted to the dark god, Chernobog, has opened a rift between the mortal world and Chernobog's realm, where he has been imprisoned for centuries. From within the rift, darkness spreads out and threatens to envelope the entire world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004620/header.jpg?t=1719600593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3004620/header.jpg?t=1719600593",
+    "coop": false
   },
   {
     "appId": 2971870,
@@ -66837,8 +66828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Senile Zombies is a magic-themed zombie survival shooter that can be played alone or in co-operative multiplayer. Shoot your way through multiple rounds of increasingly strong enemies, while upgrading your own powers to keep up.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3006510/header.jpg?t=1720274291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3006510/header.jpg?t=1720274291",
+    "coop": true
   },
   {
     "appId": 3023100,
@@ -66954,8 +66945,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Astro Wars is a Free Multiplayer Space Strategy Game. You start at the edge of the galaxy where you can build up, colonize and take over planets in competition with players from all over the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005540/header.jpg?t=1789901200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005540/header.jpg?t=1789901200",
+    "coop": false
   },
   {
     "appId": 2973520,
@@ -85586,15 +85577,6 @@ export const verifiedGames: Game[] = [
     "description": "You're the new priest at St. Augustine's. Sinners kneel on the other side of the screen and tell you everything. Forgive them and your Faith grows. Work the guilt and the donations roll in. Push it too far and the Bishop starts listening. A voiced dark comedy about other people's sins.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444690/380664754e081a354b5fe53de013052870d29f80/header.jpg?t=1783530049"
-  },
-  {
-    "appId": 4918970,
-    "name": "Miner Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mine. Build. Survive. Defend. A fast-paced survivor defense game where you mine gold, build towers and drones, battle massive enemy hordes, and defeat powerful bosses in an ever-changing underground world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918970/ef98212b8b14571f0adfee47e6a0eef929d0482f/header.jpg?t=1792248930"
   },
   {
     "appId": 4772820,
@@ -129526,15 +129508,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4919600,
-    "name": "VOXSHIFT Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Want to game, stream, or chat with players worldwide without losing your voice? VoxShift translates your speech in real time and plays it back in your own voice — not a robot's. Works with Discord, game chat, and OBS. 10 languages, noise cancellation, and soundboard included. One-time purchase.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919600/96c11ff3227fe3fa6dd0dd86eddb148765ed82cf/header.jpg?t=1792995669",
-    "coop": false
-  },
-  {
     "appId": 2194400,
     "name": "World Of Mystery",
     "kind": "free",
@@ -130522,15 +130495,6 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959530/0cc5cdc7e5385dfd3bcc48ac842b52ee9b196daf/header.jpg?t=1784292926",
-    "coop": false
-  },
-  {
-    "appId": 4919160,
-    "name": "Incremental Frog Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Incremental Frog is a game where you catch insects with your tongue. Catch flies, earn gold and upgrade your tech tree.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919160/3ca133d7ea181d28449b51eb21ed1075a3eab3d5/header.jpg?t=1788520910",
     "coop": false
   },
   {
@@ -134896,5 +134860,41 @@ export const verifiedGames: Game[] = [
     "description": "A Yu-Gi-Oh!-inspired roguelike where you create your own custom cards and fuse any two monsters. No mana, no restrictions: combo off, break boards, and OTK your way out of hell.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628840/1a4ae215b455d903a3e6bf74c9b7b5507bca4fd3/header.jpg?t=1797490842",
     "coop": true
+  },
+  {
+    "appId": 1346240,
+    "name": "Sporadic Spire",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Defeat hordes of enemies in this aesthetic tower defense game. The random terrain generation provides a beautiful environment and a unique experience every time you play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1346240/header.jpg?t=1613924269",
+    "coop": false
+  },
+  {
+    "appId": 1276100,
+    "name": "Clay Game",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Explore a world handcrafted from clay. Make dumb jokes with your Foxcat friend. Use magic to solve puzzles. Can you solve the mystery at the Wizard Tower?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1276100/header.jpg?t=1594264517",
+    "coop": false
+  },
+  {
+    "appId": 1350120,
+    "name": "Story",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Story is one-evening adventure RPG with a great emphasize on player-driven narrative.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1350120/header.jpg?t=1632932143",
+    "coop": false
+  },
+  {
+    "appId": 1340910,
+    "name": "From The Grave",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Zombie Survival Game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340910/header.jpg?t=1593673444",
+    "coop": false
   }
 ];
