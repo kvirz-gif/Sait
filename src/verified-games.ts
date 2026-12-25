@@ -30730,7 +30730,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/b3e5e1178dbddca5dfcd0d5a3224eb6b2b396165/header.jpg?t=1797090900"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575040/b3e5e1178dbddca5dfcd0d5a3224eb6b2b396165/header.jpg?t=1798086185"
   },
   {
     "appId": 5487820,
@@ -30775,7 +30775,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A free dark-fantasy idle RPG that keeps fighting in a strip above your taskbar while you work. One persistent world on Steam, web and Android with a single account: loot, world bosses, the endless Eternal, clan wars. No energy walls. Power is never for sale.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282510/29b55ac4e0ac5ff27139bec2bf0ffb8d9a1ca43b/header.jpg?t=1794615325"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282510/29b55ac4e0ac5ff27139bec2bf0ffb8d9a1ca43b/header.jpg?t=1797984197"
   },
   {
     "appId": 5490450,
@@ -30820,7 +30820,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535590/60a5981d2e71706666717f6dcb9f982864e6dfea/header.jpg?t=1794708257"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535590/3612b363df18ba7dc721138908c536ac687e73b0/header.jpg?t=1798019564"
   },
   {
     "appId": 5391940,
@@ -30838,7 +30838,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Jinjja World is a free online game for learning Korean. Practice your first sentences, audition with your own voice and take on Dokkaebi listening duels. Meet other Korea fans and make a home of your own. No prior knowledge needed.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376100/60be9308bffecea99bf328a1c16a385353b9bee7/header.jpg?t=1794589317"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376100/c524df406546bb77b95f967d29901436d46dc628/header.jpg?t=1797982896"
   },
   {
     "appId": 4977070,
@@ -31099,7 +31099,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "You lost everything at the tavern. Now a witch offers a deal: your soul for a fortune. Roll dice that split, tick and chain-react, hire helpers, merge your dice and watch a single roll turn into a table of hundreds in this pixel-art idle game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180910/ade0d6e7654ae325e91d6a34c4ae6790546b038c/header.jpg?t=1795451369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180910/ade0d6e7654ae325e91d6a34c4ae6790546b038c/header.jpg?t=1798050960"
   },
   {
     "appId": 4900690,
@@ -31207,7 +31207,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A turn-based roguelike deckbuilder where your deck is your health: every hit destroys cards. Descend through the Archive while it erases the floors behind you, gather cards worth keeping, and reach a Point of Return before your last card is gone.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286170/940a85680c074178f0a2590e1a044aa59f454e33/header.jpg?t=1796380201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286170/1a26d4390caac503b6f2da8af15db87db27f312a/header.jpg?t=1797970887"
   },
   {
     "appId": 5405580,
@@ -31351,7 +31351,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "《Billiards Warrior》is a strategy action game that combines billiards physics, roguelite building, and fantasy monster battles. Aim, charge, and strike to launch the cue ball across the table in combos, defeat monster balls, collect relics and skills, and create your own adventure style.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200350/d7b7b0d6f6c35c406190ccef4105b31fb2f04d99/header.jpg?t=1792602672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200350/d7b7b0d6f6c35c406190ccef4105b31fb2f04d99/header.jpg?t=1798187063"
   },
   {
     "appId": 4815150,
@@ -31369,7 +31369,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo. Take control of Palma de Mallorca from Approach/Tower and Ground: vector arrivals onto the ILS through storms, run the taxiways and handle real emergencies. Real ICAO phraseology, real aeronautical data and voice control.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342550/83a2057549e34867eab098d4d9e81c227d9fa747/header.jpg?t=1793026866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342550/83a2057549e34867eab098d4d9e81c227d9fa747/header.jpg?t=1798188003"
   },
   {
     "appId": 5374740,
@@ -37425,8 +37425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "『Astra Moment:DIMENSION』 is a keyboard-type rhythm game with four lanes. Experience the new play experience of SF rhythm games with original music by students from Jeonghwa University of the Arts, a dimension note system with vibes processed in the air, and operators to help you play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034050/header.jpg?t=1755875880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034050/header.jpg?t=1755875880",
+    "coop": false
   },
   {
     "appId": 3700250,
@@ -37749,8 +37749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A bloody, challenging twist on Classic Solitaire. Stack villager cards in order to collect them to their safe spots. Make use of the special Vampire and Priest cards to control the villagers' allegiance. Ensure balance between their forces, or succumb into chaos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032430/header.jpg?t=1789435275"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032430/header.jpg?t=1789435275",
+    "coop": false
   },
   {
     "appId": 3843830,
@@ -55497,8 +55497,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "These sweet animals are ready to fight. The funniest chaos is coming!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032110/header.jpg?t=1732016439"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032110/header.jpg?t=1732016439",
+    "coop": true
   },
   {
     "appId": 3216860,
@@ -57146,15 +57146,6 @@ export const verifiedGames: Game[] = [
     "description": "Mauled Horde is a free-to-play 1–3 player co-op horde shooter. Survive relentless waves solo or with friends. Spend resources at Citadels to buy and upgrade weapons, unlock active and passive skills, activate traps, and shape your build as each round grows more intense.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175320/707c7cffbf36ac7f45c1792a59ba5c1fe7562d63/header.jpg?t=1797098608"
-  },
-  {
-    "appId": 4942610,
-    "name": "Handshakes: Hands On Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Handshakes: Hands On is a wholesome puzzle game all about shaking hands. With puzzles designed to foster discovery and gently guide the player towards their own solution, you can play alone or with a friend and get your hands dirty in this simple and surprising puzzler.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942610/72fbd159e7ae8a0db588b1c4711cb4af352d32fa/header.jpg?t=1792700773"
   },
   {
     "appId": 5247760,
@@ -62472,8 +62463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hotel Tome ws is a short Point-and-Click adventure set in a pop-up book. Puzzle your way out of the hotel room you’re trapped in by combining items cleverly and don’t mind the amnesiac protagonist breaking the 4th wall!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3033490/header.jpg?t=1724430718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3033490/header.jpg?t=1724430718",
+    "coop": false
   },
   {
     "appId": 3065920,
@@ -63939,8 +63930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bring the traditional market experience to the modern world! Arrange vegetables and fruits on stalls and fulfill customer orders. Set prices, hire staff, and expand your market. Online orders, home delivery, and much more coming soon.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3033810/header.jpg?t=1753376621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3033810/header.jpg?t=1753376621",
+    "coop": true
   },
   {
     "appId": 2862670,
@@ -66261,8 +66252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Number Fields is a logic game where players uncover tiles indicating the proximity of hidden bombs and treasures. Choose your difficulty, customize grid sizes, and enjoy. Provides a way to stay fully engaged while calming nervous energy discreetly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030590/header.jpg?t=1720101085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030590/header.jpg?t=1720101085",
+    "coop": false
   },
   {
     "appId": 3054350,
@@ -72959,15 +72950,6 @@ export const verifiedGames: Game[] = [
     "description": "Duco is a survival game set in a post-apocalyptic world, built around card-based roguelike mechanics. Draw from location-based decks to gather resources, loot, craft, build, and survive. Unlock new characters and maps, combine them with traits to create unique runs.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030780/98aa8f935b2615b55235f9ed8e38d6d98416c5f7/header.jpg?t=1794078648"
-  },
-  {
-    "appId": 4941930,
-    "name": "Pinata Smash: Incremental Circus Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Smash piñatas, collect candy, run the show! A fast active incremental game where the crowd throws for you. Upgrade your arena, gamble at the casino, and grow a number that refuses to stop!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941930/36db3acd7a5d776079423f59e40fa6675e06feb6/header.jpg?t=1794704897"
   },
   {
     "appId": 5027630,
@@ -81158,15 +81140,6 @@ export const verifiedGames: Game[] = [
     "description": "Shadow Over Bishkek Demo is a 3D Action/RPG with the top down camera view. A student from Bishkek gains the superpower to travel to the Darkland and interact with ghosts. During the day, he lives an ordinary life of a student, but at night, he fights evil spirits.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945840/c01aab74d5ff47c63f49333cfab370cc28fb1b29/header.jpg?t=1785295996"
-  },
-  {
-    "appId": 4942210,
-    "name": "The Legend of Celia Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "fantasy dungeon RPG. Explore ruins, collect crystals, rebuild civilization. Real-time turn-based combat, 5 heroes front/back rows, magitech support. 11 classes, talent trees, summons. Roguelike: billions random gear stats, rune forging, Obelisk Stones. Hardcore strategy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942210/49f457b4826b21936ddfa2052cdeab59ac8bdf58/header.jpg?t=1786515982"
   },
   {
     "appId": 3923960,
@@ -127942,15 +127915,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4943040,
-    "name": "Clogwork Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "CLOGWORK is a factory automation game. Cut, glue and rotate pieces into the shapes you need. Build conveyor belts and logic circuits, prevent jams, and deliver finished shapes to the Hub. Build in 2D, or switch to 3D at any time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943040/94a8105c4d7d4dec56b052645b4b82775feb3478/header.jpg?t=1794992736",
-    "coop": false
-  },
-  {
     "appId": 4771810,
     "name": "Sellsword Demo",
     "kind": "demo",
@@ -130253,15 +130217,6 @@ export const verifiedGames: Game[] = [
     "description": "A phychological horror experience of voices and screams.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190420/header.jpg?t=1668516052",
     "coop": false
-  },
-  {
-    "appId": 4943140,
-    "name": "Studs Up! Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943140/5e029adcf2454e6b022260e015939a4d32acb823/header.jpg?t=1797941553",
-    "coop": true
   },
   {
     "appId": 4056730,
@@ -134895,6 +134850,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A hiddenobject game from 7-y.o. storyteller. The graphics are based on the works of a young artist.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1292960/header.jpg?t=1646693958",
+    "coop": false
+  },
+  {
+    "appId": 4133530,
+    "name": "Match Morphosis Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A challenging roguelike match-3 deckbuilder inspired by Kamen Rider. Combine the strategic effects of your pieces and master your insectoid kaijin form to unleash satisfying infinite combos!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4133530/05e840cacbe3bcf4f371ba2c93cb9b61e225107c/header.jpg?t=1785598156",
+    "coop": false
+  },
+  {
+    "appId": 4559590,
+    "name": "Max Savage Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559590/7b52fb01de06b2f7325e5bb4d4de49b4145f7dc8/header.jpg?t=1776832640",
+    "coop": false
+  },
+  {
+    "appId": 4609510,
+    "name": "Bootlegger's Bar Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609510/a2f79840d25a76ba2247a4b543fda5fc82080da7/header.jpg?t=1778142925",
+    "coop": false
+  },
+  {
+    "appId": 4643780,
+    "name": "BMX Gravel Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "An action-adventure BMX game with light-hearted humour and arcade controls. Encounter tricks, hoops, ramps, hazards, star ratings and more that escalate as you progress and get ready for the ride of your life!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4643780/0154272982aa1a691181cac0da52cf2cbb6c9dd4/header.jpg?t=1781610192",
+    "coop": false
+  },
+  {
+    "appId": 4185860,
+    "name": "Petting Lover Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Step into a vibrant otome story where your choices shape relationships with a dog senior, rabbit professor, and cat office worker. Play the prologue demo and discover your first crush!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185860/603ac2701312aca9800a3cb31357c3fc73ecec01/header.jpg?t=1776823521",
     "coop": false
   }
 ];
