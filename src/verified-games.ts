@@ -1935,8 +1935,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fast-paced physics-based hockey simulation where precision, strategy, and chaos collide. Control every move, pass, and shot with realistic puck physics, dynamic player movement, and thrilling gameplay. Master the rink with friends or team up with other Puck players for ultimate hockey dominance!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994020/24148cf3fe73bcd5e9d694a2f37be60a4d9a0120/header.jpg?t=1779700778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994020/24148cf3fe73bcd5e9d694a2f37be60a4d9a0120/header.jpg?t=1779700778",
+    "coop": true
   },
   {
     "appId": 2943650,
@@ -21442,7 +21442,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An online role-playing action game that can be played by up to 16 players, offering a constantly varied gameplay experience with its different game modes.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808900/8141382931a2876a9ceaf6c4f4d9d9b047c8f31b/header.jpg?t=1782236727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808900/8141382931a2876a9ceaf6c4f4d9d9b047c8f31b/header.jpg?t=1798060614"
   },
   {
     "appId": 4505110,
@@ -21721,7 +21721,7 @@ export const verifiedGames: Game[] = [
     "genre": "Massively Multiplayer",
     "description": "Jump into a true real-time strategy, and fully 3D battles! Order of Kings is an MMO game mixing RTS and SLG. You can control massive troops, plan combining 3D terrain and physical collision effects, join in alliances with friends, compete with other server players, and build your own legend!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192650/6de951600f667e21e588186b1e2a1de9e1216332/header.jpg?t=1795835005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192650/fdceb62baba30804946195d070bdc3c4c5d6bdf6/header_alt_assets_5.jpg?t=1797906018"
   },
   {
     "appId": 4319100,
@@ -56001,8 +56001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turbo Live is the ultimate party game to play with your community on stream. Save the pedestrians or crush them via chat. In co-op or versus. Grow your audience, have fun, and create connections during chaotic and unforgettable sessions!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994920/header.jpg?t=1738578033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994920/header.jpg?t=1738578033",
+    "coop": true
   },
   {
     "appId": 3261190,
@@ -62751,8 +62751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to your new job. You will be viewing a recording of COS-249. The test subject's is E-376 he will be recording his full experience in the room.The room is full of anomalous objects and entities. The only objective is to stay alive.But don't worry there is cake at the end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992810/header.jpg?t=1723796353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992810/header.jpg?t=1723796353",
+    "coop": false
   },
   {
     "appId": 3066320,
@@ -66702,8 +66702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game unearths the essence of adventure by combining elements of exploration and puzzle-solving. The game’s appeal lies in its interactive gameplay mechanics, where your choices dictate the progression of the story.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994430/header.jpg?t=1732699639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994430/header.jpg?t=1732699639",
+    "coop": true
   },
   {
     "appId": 1481340,
@@ -67017,8 +67017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are hanging out at a festive Christmas party when your eyes discover the most perfect Christmas confectionery ever! You must have it!... but someone already has it! What will you be willing to do, to get your Christmas wish?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992220/header.jpg?t=1718461413"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992220/header.jpg?t=1718461413",
+    "coop": false
   },
   {
     "appId": 3027160,
@@ -67035,8 +67035,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is an exciting 3D shooter game set in an airport that has become the center of a zombie apocalypse. You will have to fight hordes of zombies, gather resources, and build a plane to escape. But will you be able to?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992200/header.jpg?t=1738669213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992200/header.jpg?t=1738669213",
+    "coop": false
   },
   {
     "appId": 2924160,
@@ -67575,8 +67575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "AsiaKingdom is an exciting hidden object 3D puzzle game in an Asian setting. There are many objects on the location, there are numerous pavilions, fountains, bridges and other Asian decorations. The player must explore every part of the location to find the necessary items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995480/header.jpg?t=1738668981"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995480/header.jpg?t=1738668981",
+    "coop": false
   },
   {
     "appId": 2995500,
@@ -67737,8 +67737,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Sandwalkers is a roguelike turn-based strategy game. Convoy goods to neighboring tribes, build relationships, survive hostile creatures, and discover a new world. Inspired by great games like Wartales, Curious Expedition, or For The King.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995230/header.jpg?t=1778506398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995230/header.jpg?t=1778506398",
+    "coop": false
   },
   {
     "appId": 2944680,
@@ -84904,15 +84904,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910190/c4f02bc47cc4768f54032f68409a4589a95f0688/header.jpg?t=1784161299"
   },
   {
-    "appId": 4905300,
-    "name": "Juice Stand Tycoon Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Juice Stand Tycoon is a casual business simulation game about growing a small neighborhood juice stand into a busy local favorite.Each day starts with planning. Buy ingredients, adjust your recipes, set prices, and decide whether to spend money on upgrades or advertising.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905300/24630788f68f30769bd102d15f258883cff62929/header.jpg?t=1784158691"
-  },
-  {
     "appId": 4875080,
     "name": "She Remembers You Demo",
     "kind": "demo",
@@ -88223,15 +88214,6 @@ export const verifiedGames: Game[] = [
     "description": "Loot, fight and extract — or lose everything. A high-risk extraction shooter focused on survival, tactical combat, and meaningful decisions.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4674860/f15caa78904ba5cfbdbf34a4af056b218e76133f/header.jpg?t=1784965378"
-  },
-  {
-    "appId": 4905000,
-    "name": "Son of Beach Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn a filthy, rubbish-choked beach into a bustling seaside destination! Recycle litter, unlock powerful tools and vehicles, and clear rubbish mountains. Build facilities, run stalls and welcome visitors. Reinvest your earnings to bring the beach to life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905000/951dd8177c96d837fe5de4efa9ad235bcd84fbba/header.jpg?t=1795675517"
   },
   {
     "appId": 4283020,
@@ -124185,7 +124167,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience the story of life on Earth like never before with SHADOWBOX: Mausoleum of Natural History, a virtual, interactive, and free-to-play museum featuring 3D scans of real fossils.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993500/header.jpg?t=1788885816",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993500/header.jpg?t=1798001137",
     "coop": false
   },
   {
@@ -131038,15 +131020,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4906700,
-    "name": "Viroblitz Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4906700/d182f77de774c425f0855c6c912f67feb970c5ce/header.jpg?t=1783336362",
-    "coop": false
-  },
-  {
     "appId": 2088080,
     "name": "KEEK",
     "kind": "free",
@@ -134895,6 +134868,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691200/748b1557e9469eaa9f984e78a3f82619a592b19e/header.jpg?t=1777678077",
+    "coop": false
+  },
+  {
+    "appId": 4660670,
+    "name": "Viroblitz",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "a mysterious virus is inhabiting planets around the cosmos.. Together with your dragon Ringo, you voyage through space, dodging projectiles and eliminating the spreading virus.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4660670/6978d583b4ef448e990cdee38328eb375d6bb5d8/header.jpg?t=1783343384",
+    "coop": false
+  },
+  {
+    "appId": 1359440,
+    "name": "The Game of The Playful",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A single-player otome game. Name customization for all major characters, including male characters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359440/header.jpg?t=1777987425",
+    "coop": false
+  },
+  {
+    "appId": 1358770,
+    "name": "The falling tower",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Where did you come from, and where will you go. What's the destination of your journey? Maybe you can find your own answer in this game. -----Welcome, to this magic world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358770/header.jpg?t=1619798182",
     "coop": false
   }
 ];
