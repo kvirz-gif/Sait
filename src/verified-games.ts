@@ -22882,7 +22882,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Play Day 1 of Aster Initiative: navigate a huge mid-90s internet and use a variety of programs on your work computer to take down the pharmaceutical company you work for without getting caught.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310610/336eaab438fbc517f844fb5ba6009ccf0b0a8a25/header.jpg?t=1797485993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310610/301849e0286307da09ba5b1aa0eb7cb73231ded7/header.jpg?t=1797713077"
   },
   {
     "appId": 4729570,
@@ -23233,7 +23233,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414690/0c754c4a1add3bcc6041359863bdc33a0e93cbcc/header.jpg?t=1797404705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414690/0c754c4a1add3bcc6041359863bdc33a0e93cbcc/header.jpg?t=1798167512"
   },
   {
     "appId": 5310170,
@@ -23251,7 +23251,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The dragon's hoard has gotten out of hand. Sit back, sweep up mountains of gold coin by coin, fill chest after chest, and give every buried treasure its rightful place on the shelves. Watch chaos turn into order, piece by piece. A cozy organizing game. There are cats.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072370/2114fbeb7b82e4e017d6aecf397eac8223832a6d/header.jpg?t=1792864847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072370/2114fbeb7b82e4e017d6aecf397eac8223832a6d/header.jpg?t=1797975410"
   },
   {
     "appId": 5398240,
@@ -50880,8 +50880,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an odyssey into the unknown! Behold the tale of Toadman, an enigmatic being born from alien tech and the mysteries of Radiant Verde. Witness his perilous quest through treacherous jungles to confront Captain Croak in an epic showdown! Welcome to &quot;Spawn of the Spore Spectre&quot;!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997920/header.jpg?t=1790175068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997920/header.jpg?t=1790175068",
+    "coop": false
   },
   {
     "appId": 2851130,
@@ -51663,8 +51663,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Astro Arena is a fast-paced, team-based space battleground where Rock, Paper, and Scissors clash. Choose your character, gather resources, and earn points to unlock powerful abilities like invisibility and speed. Outsmart your opponents and lead your team to victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997190/header.jpg?t=1738674032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997190/header.jpg?t=1738674032",
+    "coop": true
   },
   {
     "appId": 3222960,
@@ -64119,8 +64119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ashes Of Idunn: Tales Of Fimbulwinter is a small sneak peek into the future of the Ashes Of Idunn Metaverse. In this experience, you will follow the Berserker into battle in search of his people. After the fight with the Troll, the Berserker seeks the Voelver to get answers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997410/header.jpg?t=1721412006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997410/header.jpg?t=1721412006",
+    "coop": false
   },
   {
     "appId": 2572990,
@@ -66198,8 +66198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Find your way through a puzzle filled manor while barely dodging human-eating monsters. You wake up in a dark room with one objective: escape those sharpened teeth. However, you should not worry; you will meet friends along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999270/header.jpg?t=1746527099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999270/header.jpg?t=1746527099",
+    "coop": false
   },
   {
     "appId": 3058130,
@@ -66342,8 +66342,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Katto: Rising Tides is a funny and dynamic platformer game! Enter the kingdom of Egatlea, face terrible Nari enemies, move and jump between floors and obstacles, and do your best to restore peace for your kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999250/header.jpg?t=1755422322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999250/header.jpg?t=1755422322",
+    "coop": false
   },
   {
     "appId": 2981050,
@@ -66405,8 +66405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A creature-collecting teambuilding autobattler with over 130 unique elemental creatures to collect and battle with! Assemble a team of Pixelitos to face opponents in 6v6 auto battles. Face off in online asynchronous multiplayer, online versus with friends, or in the single-player campaign.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999540/header.jpg?t=1729435402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999540/header.jpg?t=1729435402",
+    "coop": true
   },
   {
     "appId": 3012660,
@@ -66567,8 +66567,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Up to four player retro arcade style twin-stick shooter featuring a colorful cast of monsters inspired by Japanese folklore.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997310/header.jpg?t=1748646057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997310/header.jpg?t=1748646057",
+    "coop": true
   },
   {
     "appId": 2966790,
@@ -67188,8 +67188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An exciting intellectual fishing game, where you need to catch words (as a “fish”) and earn coins!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999230/header.jpg?t=1718351028"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2999230/header.jpg?t=1718351028",
+    "coop": true
   },
   {
     "appId": 2396670,
@@ -67224,8 +67224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Drop coins, discover treasures and unleash the volcano! 🌋 Experience a free-to-play arcade coin pusher featuring 40 mastery-enabled coin types, 30 random events, 60 collectibles, 200 achievements, powerful abilities and endless progression. Play actively or relax with Auto Play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997240/94dd56b11612c81ef0b835f4db19a1d789884fa5/header.jpg?t=1796171715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997240/94dd56b11612c81ef0b835f4db19a1d789884fa5/header.jpg?t=1796171715",
+    "coop": false
   },
   {
     "appId": 2985300,
@@ -67341,8 +67341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game is a roguelike horror game. Beyond the door lies a completely white space where you must pick up items, offer them as sacrifices, and survive for as long as possible.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997400/header.jpg?t=1732100541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997400/header.jpg?t=1732100541",
+    "coop": true
   },
   {
     "appId": 2964990,
