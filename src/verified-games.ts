@@ -2445,14 +2445,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4505330/04ea13e22b61f5d8714eb3f71959b184c076fb4d/header.jpg?t=1773423541"
   },
   {
-    "appId": 4893870,
-    "name": "The Serena Villa Files Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "'FMV Queen' Wang Han's First K-FMV! At your new job as a security guard in a women's only residence, feelings blossom between you and the charming residents, but strange events also haunt you from your first day. What mystery awaits you and the five ladies of Serena Villa?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893870/b2d27a8cb20b31721ac67518a677e673a7fd8498/header.jpg?t=1797290817"
-  },
-  {
     "appId": 5066740,
     "name": "Ballistic.exe Demo",
     "kind": "demo",
@@ -6715,8 +6707,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "RHYTHM x HYPNOSIS. You are forced into being the manager of the brand new music game arcade, HYPNOSYNC! With your newfound hypnosis ability, hypnotize customers to the beat and turn them into your very own mindless employees!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986590/4d8e9203f5db107c6a147ddd9a715f11acc4f75c/header.jpg?t=1793434577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986590/4d8e9203f5db107c6a147ddd9a715f11acc4f75c/header.jpg?t=1793434577",
+    "coop": false
   },
   {
     "appId": 4693550,
@@ -18506,7 +18498,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Are you capable of mastering your own body? Do you know what you need to eat? Move and build the protein your body needs before you run out of time. Face your dreams and obtain the necessary nutrients, avoid the monsters, and run. You are not alone.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206540/b505eacd0d64d9023fff1782a64f019f004aa966/header.jpg?t=1792702121"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206540/31092f06837cf5af8ed5b4086c86945614cde8ab/header.jpg?t=1798076790"
   },
   {
     "appId": 5436300,
@@ -18668,7 +18660,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Experience the opening chapter of My Funeral Is Sunday, a Japanese-inspired, slice-of-life visual novel about friendship and the things left unsaid. Spend an ordinary Friday with Haruto and his friends before an unexpected invitation changes their weekend.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432210/54273d4831176ea0f47d9a7b88d97f297e29dae1/header.jpg?t=1797131064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432210/a050d11c350e8059b24d1ad555d7e0139f46cb33/header.jpg?t=1798101461"
   },
   {
     "appId": 5306740,
@@ -18929,7 +18921,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434760/ddaf83db6dd6cd5c67a080bf03aadcdf5e001c04/header.jpg?t=1794674491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434760/6118d1558116a78d1fb9d578ef2a8ceac864f934/header.jpg?t=1797721153"
   },
   {
     "appId": 5434270,
@@ -19073,7 +19065,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350370/254df9767b740fdbcd992635d97ba80ce14569c8/header.jpg?t=1793429099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5350370/2d114f75b4c22b8ea0476333d99d490f08bef001/header.jpg?t=1797778390"
   },
   {
     "appId": 5416980,
@@ -19109,7 +19101,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try REFLECT89, a fast-paced arcade roguelite, for free. Choose CORE or AURA, reflect enemy projectiles and chain Perfect Reflections. Clear the waves, defeat the 1980 boss, beat your high score and compete on the global Steam leaderboard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/db9e223313e3b620347abc2fde60696d8b1b4857/header.jpg?t=1797447846"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/db9e223313e3b620347abc2fde60696d8b1b4857/header.jpg?t=1798138617"
   },
   {
     "appId": 5425500,
@@ -19118,7 +19110,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A turn-based world-conquest strategy game on a ruined Earth. Recruit heroes sponsored by spirits of history and myth, unify your region, then fight across the world in 3x3 formation battles where every unit is led by a hero.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1797538437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425500/9e036424aa80f57bffa28e88d886b948ce4383c0/header.jpg?t=1797947260"
   },
   {
     "appId": 5430290,
@@ -58285,8 +58277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Digbeat: Godot Deeper is a rhythm digging arcade game. Move to the beat and try to reach new depths!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984520/header.jpg?t=1729718733"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984520/header.jpg?t=1729718733",
+    "coop": true
   },
   {
     "appId": 3197730,
@@ -58807,8 +58799,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "On the Continent, girls gather at the Magic Academy where they learn magic and combat skills,and embark on various adventures. An ancient prophecy circulates within the academy: when the new moon rises again, the world will face an unprecedented crisis, and only the academy girls can save it.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985050/header.jpg?t=1728701272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985050/header.jpg?t=1728701272",
+    "coop": true
   },
   {
     "appId": 3229620,
@@ -64342,8 +64334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join forces and put an end to the revolution! In this local co-op 3D action-adventure game, you will control two wizards who were once one. Combine your skills and solve puzzles as you work side by side to restore balance at the office.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984220/header.jpg?t=1770237960"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984220/header.jpg?t=1770237960",
+    "coop": true
   },
   {
     "appId": 2984210,
@@ -64351,8 +64343,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the waters of Scyla, a third-person 3D exploration adventure inspired by Lovecraft's universe. Discover the mysteries hidden into the depths as you pilot a submarine through a strange cave system. Run away from a criature that stalks you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984210/header.jpg?t=1738667085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984210/header.jpg?t=1738667085",
+    "coop": false
   },
   {
     "appId": 2901550,
@@ -67249,8 +67241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《GASPING.2》is a single player survival game, with only you and your robot companions in a dangerous and abandoned game world. The open world and lonely gameplay require your patience.Are you ready to challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985300/header.jpg?t=1720785129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985300/header.jpg?t=1720785129",
+    "coop": false
   },
   {
     "appId": 3012510,
@@ -67519,8 +67511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The world is finally in an unreturnable condition. war, chemicals, nuclear, global warming, and widespread plastic pollution causing problems that are too late to fix, and now all humanity pays the price for it. Play as a survivor in Post-apocalypse 'Phuket'. Find resources in the MMO world of VAL.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985370/header.jpg?t=1717742690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2985370/header.jpg?t=1717742690",
+    "coop": true
   },
   {
     "appId": 2506740,
@@ -67744,8 +67736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Spice Trade offers a chance to rewrite history with Abu, a young man challenging European dominance. As he inherits land in Baghdad, Abu enters the spice trade to thwart European trade monopoly. Can he reshape Europe's fate? You decide the outcome in this game of strategy and empire-building!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983300/header.jpg?t=1793279484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983300/header.jpg?t=1793279484",
+    "coop": false
   },
   {
     "appId": 2995230,
@@ -67933,8 +67925,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It is a cozy puzzle game in which you search for the differences between two pictures. Restore 26 animated artworks in the public domain, such as &quot;A Sunday Afternoon on the Island of La Grande Jatte&quot; and &quot;The Great Wave off Kanagawa.&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983630/header.jpg?t=1794640475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983630/header.jpg?t=1794640475",
+    "coop": false
   },
   {
     "appId": 2987680,
@@ -77655,15 +77647,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034700/9425bd7ead2bfcecd3d0edfd179c82eb61613f2f/header.jpg?t=1787016257"
-  },
-  {
-    "appId": 4894830,
-    "name": "Sandcastle Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "On a sun-warmed tropical shore, quietly craft a mighty sandcastle. Carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. Gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment. This is the demo for Sandcastle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894830/aaa98cf31bc0708c6b767b5be4f668cc9814c93a/header.jpg?t=1797341669"
   },
   {
     "appId": 5002670,
@@ -120758,15 +120741,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4895950,
-    "name": "She Was King Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dark, witchy pixel-art RPG dungeon crawler about hexed bonds, curious creatures, and finding your way home. Run, as fast as you can. Can you outfox what's coming, or will you let it consume you?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895950/8c96b2163ea2f20de40c43049f715ee554d5edcd/header.jpg?t=1792795549",
-    "coop": false
-  },
-  {
     "appId": 4751440,
     "name": "Caravanserai Simulator Demo",
     "kind": "demo",
@@ -134893,6 +134867,33 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Davy Jones’ Deckhand is an adventure deckbuilder where you sail a vibrant pirate world by surviving roguelike voyages. Master the turn-based counter-attack system to conquer eccentric, hand-drawn enemies, and shatter the binding curse of Davy’s resurrection contract.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4538750/0a24de8d6efa8c3b139bfb86ceabc8638d0b074e/header.jpg?t=1797370572",
+    "coop": false
+  },
+  {
+    "appId": 1338420,
+    "name": "A Night In Berlin",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A Night in Berlin is a narrative-driven third-person shooter featuring brutal fast-paced gameplay in a dark and atmospheric world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338420/header.jpg?t=1596820339",
+    "coop": false
+  },
+  {
+    "appId": 1354300,
+    "name": "Club Soccer Director 2021",
+    "kind": "free",
+    "genre": "Sports",
+    "description": "Take control of a Real Football Club or create your very own club in Club Soccer Director 2021 a new super realistic football club management game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1354300/header.jpg?t=1596706545",
+    "coop": false
+  },
+  {
+    "appId": 1289300,
+    "name": "Bubble With Djealy",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Bubble With Djealy Its a bubble game Shoot the bubbles and by 3 bubbels or more they wil remove and you get points",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289300/header.jpg?t=1639035641",
     "coop": false
   }
 ];
