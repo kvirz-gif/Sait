@@ -20037,8 +20037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《The Ninth Floor》On your way home in the elevator, something strange seems to be happening. The elevator doors keep opening inexplicably on every floor, yet there are no passengers waiting outside.From a first-person perspective, you will face a series of bizarre anomalies in the elevator.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996330/4a2c236e2ff299a9f1db176d5e7be16d52535e9b/header.jpg?t=1777446045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996330/4a2c236e2ff299a9f1db176d5e7be16d52535e9b/header.jpg?t=1777446045",
+    "coop": false
   },
   {
     "appId": 4089640,
@@ -22054,7 +22054,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "A 3D automation game in an asteroid belt for 1 to 4 players. Mine and crack open asteroids, automate production with belts and drones, and keep your turrets supplied when announced raids hit, even while you work in another sector.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584760/db65e481d23477eb55497f2ecff6c558d1fbedc4/header.jpg?t=1796635151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584760/db65e481d23477eb55497f2ecff6c558d1fbedc4/header.jpg?t=1798115029"
   },
   {
     "appId": 5556470,
@@ -22063,7 +22063,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of Desert Diggers: grab up to 3 friends, dig through deformable sand, carry fragile finds without dropping them (you will) and dig your way into the temple to the Golden Sarcophagus.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556470/69ace3d5bf8877be91b737d297ad7c01ca340c2e/header.jpg?t=1794943446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556470/69ace3d5bf8877be91b737d297ad7c01ca340c2e/header.jpg?t=1797723043"
   },
   {
     "appId": 5590450,
@@ -22612,7 +22612,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "SKULL CRUSHER is a retro/PSX-style round-based survival FPS. Face endless waves of skeletons, earn money to open new paths and upgrade your arsenal, and stay standing for as long as you can. Become the terror other skeletons fear.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369760/dc6da241274183bc0d97eb76776a4615bc198eac/header.jpg?t=1797355310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369760/dc6da241274183bc0d97eb76776a4615bc198eac/header.jpg?t=1797723923"
   },
   {
     "appId": 4953080,
@@ -55938,8 +55938,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Breadborn is a crazy action game where you command an army of crumb minions that came from very own body. Branches, axes, or a killer mini-gun? It's up to you to decide how to equip your army in order to sow chaos among the peasants and get to the PRINCE himself!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996970/header.jpg?t=1731365752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996970/header.jpg?t=1731365752",
+    "coop": false
   },
   {
     "appId": 2844450,
@@ -67278,8 +67278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dummy Guyz is a multiplayer physics sandbox with no predefined rules. Get creative by building or breaking things your way. The game is bare-bones with no theme and minimal graphics, focusing solely on physics interactions!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996520/header.jpg?t=1719996999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996520/header.jpg?t=1719996999",
+    "coop": true
   },
   {
     "appId": 2715020,
@@ -67584,8 +67584,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "FantasyKingdom is an exciting hidden object 3D puzzle game in a fantasy–medieval setting. There are many items on the location, like numerous trading tents, fortress walls, village houses and other medieval decorations. The player must explore every part of the location to find the necessary items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995500/header.jpg?t=1738668928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995500/header.jpg?t=1738668928",
+    "coop": false
   },
   {
     "appId": 2995530,
@@ -67593,8 +67593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Escape from Horn head is 3D horror game. You need to find the keys and potions before he catches up with you. Explore the rooms, look for objects and avoid the pursuer. Try to find the best way, remember the movement of the Horned-headed demon chasing its victim, that is, you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995530/header.jpg?t=1738668943"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995530/header.jpg?t=1738668943",
+    "coop": false
   },
   {
     "appId": 2995550,
@@ -67602,8 +67602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Office Dreaming is an exciting 3D puzzle game for finding objects in a cozy office. There are many items on the location, there are numerous tables, office equipment, gaming tables and other office decorations. The player must explore every part of the location to find the necessary items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995550/header.jpg?t=1738669039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995550/header.jpg?t=1738669039",
+    "coop": false
   },
   {
     "appId": 2834910,
@@ -85568,15 +85568,6 @@ export const verifiedGames: Game[] = [
     "description": "This is an AVG storyline visual game novel, with the addition of ARPG's 2.5D gameplay. You will be the desperate third prince of the Northern Liang Dynasty.You can also control the plot direction through different plot choices, unlock NPC favorability, and unlock new storylines. ﻿",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4401900/09200d6aa89a23e0b286a2b347ef1a85b9aca57b/header.jpg?t=1783480173"
-  },
-  {
-    "appId": 4907990,
-    "name": "Throughput Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build the city. Watch it breathe. A city sim stripped to its essentials and pushed somewhere new. No popups. No budget spreadsheets. No fires to put out. Just zoning, roads, and a city that responds. Every vehicle, every commuter, every truck calculates its own path.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907990/82ad09c8c40754f149b9680c41b606afb834d975/header.jpg?t=1791290445"
   },
   {
     "appId": 4858890,
@@ -134895,6 +134886,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Where did you come from, and where will you go. What's the destination of your journey? Maybe you can find your own answer in this game. -----Welcome, to this magic world.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1358770/header.jpg?t=1619798182",
+    "coop": false
+  },
+  {
+    "appId": 4558420,
+    "name": "Deserter Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "In this stealth RPG, you play as a deserter who is forced to become a thief. Use a wide array of tools and gadgets to break through any locked doors and choose your destiny: enrich yourself at the expense of the elite or help the oppressed ones.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558420/6918b0885dbc80f4b13da7aa0d91c89256c24dfe/header.jpg?t=1777579910",
     "coop": false
   }
 ];
