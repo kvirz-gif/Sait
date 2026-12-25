@@ -15070,8 +15070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BladeFall is a fast-paced hack-and-slash game featuring fluid melee combat, 2.5D movement, and challenging battles against varied enemies and powerful bosses. Master timing and skill-based attacks as you fight through an evolving system built to test your abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066110/365ced68b4c2cb56355c3b66522450f7ecdcb761/header.jpg?t=1781382235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066110/365ced68b4c2cb56355c3b66522450f7ecdcb761/header.jpg?t=1781382235",
+    "coop": false
   },
   {
     "appId": 4624670,
@@ -40766,7 +40766,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An open-world souls-like built around the parry. Switch weapons mid-parry to counter, build Almighty Power, and unleash supernatural abilities. Play as Emerald, a rebellious hero called by a prophecy, searching the Baransu Realm for the Almighty Gemstones to free her father from an eternal curse.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342390/216cfd0744ae4e08f2b4f6e67dcb47269c3494b4/header.jpg?t=1792587078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342390/216cfd0744ae4e08f2b4f6e67dcb47269c3494b4/header.jpg?t=1798026149"
   },
   {
     "appId": 5200720,
@@ -40793,7 +40793,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Start as a nobody and become a legend before old age claims you in this incremental RPG. Fight hordes in idle combat, plan your days, and train your skills. Grow your soul and unravel a dark plot across generations. Every life reshapes the world, and one will finish what the rest began.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694760/c8119347d181a1088598382bf63069b70e2582f5/header.jpg?t=1797530972"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694760/c8119347d181a1088598382bf63069b70e2582f5/header.jpg?t=1797981593"
   },
   {
     "appId": 3791580,
@@ -40811,7 +40811,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Is it a board? Is it a plane? Is it the coolest, fastest piece of alien technology from the future that you and your friends have ever been riding?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187170/b9754b44ab1803bd49422070019ca24a67019344/header.jpg?t=1791745098"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187170/9fcae1e5ab92ac8b7d697e25bbfcf144aa081605/header.jpg?t=1797789655"
   },
   {
     "appId": 5338330,
@@ -40847,7 +40847,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Become a hacker building cyber defense systems in this retro-futuristic strategy tower defense game. Build your firewall using limited compute power and sector space, connect mods, fight along your defenses running programs and expand to new sectors to protect the Grid from ever-growing chaos.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797595455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751840/13b49be074af311a476a365ebaabcc416a1b1fc6/header.jpg?t=1797786725"
   },
   {
     "appId": 5088330,
@@ -41027,7 +41027,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Psychological horror collection, which includes 5 games: GambleHeart, ROMASHKA, You Are Doxxed, B*tch!, LOOP and COLORFOOD Inc. These are stories about anxiety, pressure, and internal tension linked by a shared atmosphere.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642150/b9dc13dae3abeeecc5fa217ad75f56be57cb2dcf/header.jpg?t=1796201654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642150/b9dc13dae3abeeecc5fa217ad75f56be57cb2dcf/header.jpg?t=1798193930"
   },
   {
     "appId": 5348710,
@@ -41063,7 +41063,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Provoke explosive chain reactions and experiment ever-evolving combat strategies in this mech-building roguelike auto battler. Mix and match components and mech modules to discover powerful synergies, then watch each creation spring to life in satisfying combat sequences.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822560/f16ea3b144412a577f7799d93dd571ed81db5dd0/header.jpg?t=1793848787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822560/f16ea3b144412a577f7799d93dd571ed81db5dd0/header.jpg?t=1798010940"
   },
   {
     "appId": 5289430,
@@ -41081,7 +41081,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Merc Commander is a real-time tactical RPG where you lead a company of mercenary mech pilots. Command your forces in battle, customize and upgrade your mechs, salvage enemy machines, and manage your growing outfit. Inspired by the classic era of mech command games.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192660/f492a7e3e14f8abee79001b2ea9a44b1546a710a/header.jpg?t=1795114674"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192660/f492a7e3e14f8abee79001b2ea9a44b1546a710a/header.jpg?t=1798218109"
   },
   {
     "appId": 5231870,
@@ -58117,8 +58117,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Are you a parking expert aiming to be the best in town? Start as a beginner with your own valet company. Park cars with precision, deliver top-notch service, and grow your business. This prologue version offers limited opportunities, a smaller area, and a preview of the full version's features.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066490/header.jpg?t=1737237007"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066490/header.jpg?t=1737237007",
+    "coop": false
   },
   {
     "appId": 2930040,
@@ -62680,8 +62680,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Plant seeds, and reap valuable plants in this relaxing idle game. Collect rare varieties and build your virtual garden empire, then sell your bountiful harvest on the Steam Marketplace!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066320/header.jpg?t=1723780274"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066320/header.jpg?t=1723780274",
+    "coop": false
   },
   {
     "appId": 3095380,
@@ -63454,8 +63454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Pug'llector is a clicker game where you can invest into various upgrades, buy backgrounds and all about collecting a diversity of pugs, you'll get pugs while you play. Become a Pug'llector yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3067050/header.jpg?t=1723907318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3067050/header.jpg?t=1723907318",
+    "coop": false
   },
   {
     "appId": 3101670,
@@ -63805,8 +63805,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embrace the fitness revolution! Workouts become fun games. Say goodbye to boring routines and hello to thrilling, sweat-filled adventures. Get fit and have fun! Join now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3067960/header.jpg?t=1721787151"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3067960/header.jpg?t=1721787151",
+    "coop": true
   },
   {
     "appId": 3058210,
@@ -65902,8 +65902,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Lemon, the clicker game more addictive than cat videos! Click your way to Lemon glory, gathering Lemons faster than you can say &quot;Lemon counter.&quot; Unlock mysterious inventory drops with golden Lemons, magic Lemons. Dive in and may the Lemons be ever in your favor!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066830/header.jpg?t=1720644404"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066830/header.jpg?t=1720644404",
+    "coop": false
   },
   {
     "appId": 3012800,
@@ -80322,15 +80322,6 @@ export const verifiedGames: Game[] = [
     "description": "Game Breaker is a humorous, story-driven dark fantasy RPG with a massive 119-track original soundtrack, where every character knows they're in a video game. Exploit glitches and cheats to rewrite the game as you like. Play the free demo now and experience the first 1-2 hours!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969940/ef51ee56563a5b742429117458f75b52a40b8dc4/header.jpg?t=1785850907"
-  },
-  {
-    "appId": 4981650,
-    "name": "Loop Defense: Acquisition Protocol Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A sci-fi tower defense built around loadouts, base economy, and careful placement. Bring a limited set of tools into each mission, build a defense that works under pressure, and keep the core alive against increasingly dangerous enemy forces.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981650/0186312c476428e1f8d7bc1b7303eb7c50971124/header.jpg?t=1785846362"
   },
   {
     "appId": 4982490,
@@ -134896,6 +134887,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Lumin's Path is an atmospheric 3D platformer using light and darkness to impact the world in mysterious ways.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210740/header.jpg?t=1579984517",
+    "coop": false
+  },
+  {
+    "appId": 4561100,
+    "name": "Forsaken Shores Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Forsaken Shores demo is an RPG style game. It is a limited version of the full game Forsaken Shores, which you can Wishlist now.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561100/de3774a8fb7f3b62aaf7a6a1ab6219ff4781c1db/header.jpg?t=1787077130",
     "coop": false
   }
 ];
