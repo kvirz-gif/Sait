@@ -3372,8 +3372,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dark Hours: Prologue is a free co-op survival horror game for 1-4 players. Your heist has been disrupted by a supernatural event, and your team of robbers is now trapped with a monster. Forget your plan, your mission: survive! Explore and cooperate to find a way out or hide and wish for daylight.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064370/bb714006813574d21467e5d32950c3b3d084fb58/header.jpg?t=1796210323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064370/bb714006813574d21467e5d32950c3b3d084fb58/header.jpg?t=1796210323",
+    "coop": true
   },
   {
     "appId": 5052450,
@@ -26365,8 +26365,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Max's Adventure is a fun 2D platformer where you guide Max, a playful dog, through fun levels full of obstacles and threats. Play as Max or his friends Cheddar and Brian, each with their own advantages and disadvantages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065120/5ed067d921e25aebc5d0f1639966040dd08e0dfc/header.jpg?t=1769083471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065120/5ed067d921e25aebc5d0f1639966040dd08e0dfc/header.jpg?t=1769083471",
+    "coop": false
   },
   {
     "appId": 3271000,
@@ -37480,8 +37480,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Balloon Warfare is a first-person arena shooter with a twist: you become stronger by hunting down specific colored balloons to upgrade your weapon. Together with your team, you must take out the Boss Balloon that spawns on the map.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064720/header.jpg?t=1755760995"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064720/header.jpg?t=1755760995",
+    "coop": true
   },
   {
     "appId": 3813470,
@@ -40055,7 +40055,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Dark demons swept across the entire continent, and the princess embarked on the road of escape. Along the way, she encountered many cats and dogs that had been ostracized and abandoned by the world. In the end, these cats and dogs voluntarily transformed into guard towers to protect the princess",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265400/eee0f3a64e15250733958db845966d093717e59d/header.jpg?t=1794996753"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265400/eee0f3a64e15250733958db845966d093717e59d/header.jpg?t=1797944146"
   },
   {
     "appId": 5297020,
@@ -40280,7 +40280,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370980/2ffdebab5b5c5480e87c1a5f9252fafbff3233fa/header.jpg?t=1797560626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370980/2ffdebab5b5c5480e87c1a5f9252fafbff3233fa/header.jpg?t=1798156649"
   },
   {
     "appId": 5162110,
@@ -40514,7 +40514,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Try Jingle Balls in this free demo, a first-person co-op horror game for 1–4 players. Become a Christmas elf, search eerie homes for clues, choose the right gifts and deliver them without being caught. Work together to make it back safely.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169190/560e4e30c70b5b2bd647417b28c16a9aafded464/header.jpg?t=1791582852"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169190/c7b410b63040e02466e0ef607c49925384266483/header.jpg?t=1797966734"
   },
   {
     "appId": 5294150,
@@ -40532,7 +40532,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Dig a tunnel to the core of planets and build a factory inside of it. Drill deeper to unlock space as you grow your factory in the tight geometry of your mining shaft. Purchase alternate building shapes and production upgrades from your Capytalist oligarchs to harvest the galaxy for minimum wage.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132530/0198dc0c62f813516566578f718098428db7eade/header.jpg?t=1797094564"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132530/740264177a464382212bc7d459dd2d29b770f81f/header.jpg?t=1797864514"
   },
   {
     "appId": 5170880,
@@ -44115,15 +44115,6 @@ export const verifiedGames: Game[] = [
     "description": "In this gorgeous FTL-inspired tactical RTS, you and your crew must take command of a flying castle, and defend it from sky pirates while fighting enemies of increasing difficulty. Originally developed for Gameboy Advance, now available on Steam!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2263050/header.jpg?t=1788106328",
     "coop": false
-  },
-  {
-    "appId": 4978310,
-    "name": "Geometry TD Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "The free demo of Geometry TD: tower defense on a starship you build and fly yourself. Fly through open space, put your crew to work, and stop a pirate boarding with geometric towers. Play time is limited to 15 minutes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978310/90301673cab0e2581db62612db95767236e0efd9/header.jpg?t=1791356329"
   },
   {
     "appId": 5231410,
@@ -62437,8 +62428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Inspired By the well-known rogue-like game Hades, slash out of the God Field all the way down to the Demon Domain and defy The Overlord Thanatos in the Deep Frost Hell in this rogue-like dungeon crawler.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065920/header.jpg?t=1726210630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065920/header.jpg?t=1726210630",
+    "coop": false
   },
   {
     "appId": 3060080,
@@ -62545,8 +62536,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PEPEZ: Meme Warfare - Dive into the ultimate meme shooter! Battle iconic memes and crypto giants. Ally with legends like John Wick for epic rewards. Are you ready to rule the meme-verse?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064850/header.jpg?t=1730123672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064850/header.jpg?t=1730123672",
+    "coop": false
   },
   {
     "appId": 3107250,
@@ -64093,8 +64084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gravity Sphere is a 3D puzzle game where you use gravity fields to manipulate and guide projectiles through increasingly difficult levels. Strategize, aim, and solve challenging puzzles in a futuristic, physics-based environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064660/header.jpg?t=1721397001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064660/header.jpg?t=1721397001",
+    "coop": false
   },
   {
     "appId": 3064990,
@@ -64102,8 +64093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cart To The End is a First-Person Multiplayer Game where you need to avoid different kinds of obstacles and other players to make it to the end. Shouldn't be that hard. Right?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064990/header.jpg?t=1748345108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064990/header.jpg?t=1748345108",
+    "coop": true
   },
   {
     "appId": 3073860,
@@ -65965,8 +65956,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "We provide you with the experience of facing your inner child and healing the pain of the past through conversation. Let's go down into the deep, dark places of our hearts, into the room of our inner child.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065460/header.jpg?t=1720515318"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065460/header.jpg?t=1720515318",
+    "coop": false
   },
   {
     "appId": 3041960,
@@ -65976,15 +65967,6 @@ export const verifiedGames: Game[] = [
     "description": "Have your games become bland and fruitless? Help Pina, the terrified pineapple, to dodge and leap over obstacles so that he can outwit the dastardly Chef Joe Colada in this rear-facing endless runner. Can you outpace his culinary madness, or will you end up in a fruity predicament?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041960/header.jpg?t=1723162597",
     "coop": false
-  },
-  {
-    "appId": 3064800,
-    "name": "Kizunare Fable",
-    "kind": "free",
-    "genre": "RPG",
-    "description": "An RPG/adventure-filled fantasy game about self, friends, and family. Help Damon and his two friends Riley and Sierra to explore a world unfamiliar to them while on a quest to reunite Damon with his mother and father. What awaits the trio as they venture off into the unknown?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3064800/header.jpg?t=1796178909"
   },
   {
     "appId": 3062410,
@@ -66253,8 +66235,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Meh is a game where you click on a computer to earn random computers from time to time. Collect them all!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065090/header.jpg?t=1725823579"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065090/header.jpg?t=1725823579",
+    "coop": true
   },
   {
     "appId": 2999250,
@@ -81330,15 +81312,6 @@ export const verifiedGames: Game[] = [
     "description": "[DEMO] A mystery comedy visual novel game told strictly through the eyes of a news anchor. Learn about the city of Brookside, report the news as best you can, and guide the citizens toward a happy ending.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987690/0f12e3ade79e53dac80a0567f08f674799044c0a/header.jpg?t=1784857625"
-  },
-  {
-    "appId": 4979260,
-    "name": "Beat Slicer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Slice through the rhythm in Beat//Slicer, a hyper-reactive synthwave rhythm game where your music controls the action. Load any track, customize your grid, and choose from three distinct game modes. Slice with precision, build your multiplier, and master the neon horizon.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979260/3c5316e554db26e9021e7858484c2a7c1da189c6/header.jpg?t=1784843824"
   },
   {
     "appId": 4788660,
@@ -129095,15 +129068,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4980150,
-    "name": "Pixel Motion Studio Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980150/6a38fea6faeae610b38369a1ce5e394e625f2bd4/header.jpg?t=1787441817",
-    "coop": false
-  },
-  {
     "appId": 2194400,
     "name": "World Of Mystery",
     "kind": "free",
@@ -134896,6 +134860,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552420/7c87b698b52a5cb13137b5dc2a0b509d3c87cc7d/header.jpg?t=1776038071",
+    "coop": false
+  },
+  {
+    "appId": 1178050,
+    "name": "狐の旅路",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "The white hair fox girl, Shirakami Fubuki, will take an adventure in a different world with her companions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178050/header.jpg?t=1580787268",
+    "coop": false
+  },
+  {
+    "appId": 1208370,
+    "name": "DUMB Infernal",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Enter the infernal hellscape as a lone warrior fending off an army of monsters in arcade style combat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1208370/header.jpg?t=1669157856",
+    "coop": false
+  },
+  {
+    "appId": 1180360,
+    "name": "Two Love",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "文字冒险 英格兰贵族洛各斯·因瑟恩再也忍受不了疾病的折磨，正当他决定自主了断生命时，遇到了一名黑发红瞳的旅人······吸血鬼安克里蒂·沃该依然在寻觅她想要的，在坎维岛上，她见到了一丝可能性······塔莉亚特·阿道尔追寻着她的仇人，一则消息传来······来自东方的杀手欧瑞特见证着。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180360/header.jpg?t=1764242114",
+    "coop": false
+  },
+  {
+    "appId": 1210740,
+    "name": "Lumin's Path",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Lumin's Path is an atmospheric 3D platformer using light and darkness to impact the world in mysterious ways.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210740/header.jpg?t=1579984517",
     "coop": false
   }
 ];
