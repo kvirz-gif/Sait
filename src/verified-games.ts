@@ -4066,8 +4066,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "One cucumber. One space bar. Every three hours of in-game activity earns you one cucumber item. Jump, collect and craft. Drop designs and recipes change regularly. Once a design leaves the drop pool, it never drops again. Free to play, with optional cosmetic shop items.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/bf4429234fa2896922416fa2b0c18860abd0eb7f/header.jpg?t=1796322152"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/bf4429234fa2896922416fa2b0c18860abd0eb7f/header.jpg?t=1796322152",
+    "coop": true
   },
   {
     "appId": 1478220,
@@ -37237,7 +37237,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as VTuber Grimmi and friends as she attempts to escape an endless cursed forest. Enjoy a blend of Action, RPG progression, and Sandbox elements for a unique take on the Survivor-like genre.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068630/92ab7c7fb33f54406d3e272b732aa4ef11f2ef9d/header.jpg?t=1797556697",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2068630/92ab7c7fb33f54406d3e272b732aa4ef11f2ef9d/header.jpg?t=1797773562",
     "coop": false
   },
   {
@@ -37499,7 +37499,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "MachineGunner 2 is a 2d top-down shooter game that Player controls four characters to clear stages and complete them as fast as possible. One hit will make you restart the stage. So push it at your own pace.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3868270/eff03fd094d62915a9a8865990759918a369b920/header.jpg?t=1793536219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3868270/eff03fd094d62915a9a8865990759918a369b920/header.jpg?t=1798015866"
   },
   {
     "appId": 3827600,
@@ -37643,7 +37643,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A simulation puzzle game where everyday life and mystery intertwine on a farm as you uncover secrets beyond the books.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3702320/40b202badd50f72c482ed6f1210154ab243cd4e6/header.jpg?t=1795669248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3702320/40b202badd50f72c482ed6f1210154ab243cd4e6/header.jpg?t=1797836103"
   },
   {
     "appId": 3840810,
@@ -61478,15 +61478,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065330/24b73de96197905e8126e85a8302c72fbbdf6c42/header.jpg?t=1793099261"
   },
   {
-    "appId": 4967140,
-    "name": "Out Of Sync Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Keil, a junior employee at Vanta Inc., has been searching for his missing friend Marcus. As he finds a note in Marcus's handwriting, Keil steps into a parallel world, only to face an unforgettable reality at the final door.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967140/ae95d7e14f4cccf31725fe195a5f54bf5f090708/header.jpg?t=1789388346"
-  },
-  {
     "appId": 5108160,
     "name": "Forklift Logistics Simulator Demo",
     "kind": "demo",
@@ -63562,8 +63553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Diamond is the NEW interactive clicker game in town! Simply click the diamond and every 15 minutes you will get a diamond with the chance of receiving one of the ultra rare coveted diamonds!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058790/1f8030134d9296b1d988d3047e1b8fc434862668/header.jpg?t=1790587798"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058790/1f8030134d9296b1d988d3047e1b8fc434862668/header.jpg?t=1790587798",
+    "coop": false
   },
   {
     "appId": 3090980,
@@ -63589,8 +63580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A non-linear action-adventure heist game with destructible buildings, use stolen loot to buy bigger explosives and access higher value loot. Buy and customize cars. Invest in military equipment such as helicopters and tanks. Get your mansion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059150/header.jpg?t=1778796872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059150/header.jpg?t=1778796872",
+    "coop": true
   },
   {
     "appId": 2918520,
@@ -63715,8 +63706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Goddess Connect is a cute anime-style idle game where you dive into a never-ending adventure to collect Heroes, defeat Devils, and become a Legend. Your actions will influence the world around you—come meet these heroes now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058520/header.jpg?t=1777366922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058520/header.jpg?t=1777366922",
+    "coop": false
   },
   {
     "appId": 2875980,
@@ -64210,8 +64201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dragrave Marauders is a fantasy RPG inspired by a beloved game, which blends parody with a deeper story. It offers turn-based RPG combat and a decent amount of play-time across 6 Chapters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058770/header.jpg?t=1788096715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058770/header.jpg?t=1788096715",
+    "coop": false
   },
   {
     "appId": 2947620,
@@ -66046,8 +66037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Banana Cat is a simple clicker in which you click a “catnana” (a fusion from a cat and a banana). If you wait a specific amount of hours you’ll obtain cat bananas, some cat bananas will also be drawn by YOU in our discord server. What are you waiting for? Come and click banana cats with us!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058700/header.jpg?t=1721226811"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058700/header.jpg?t=1721226811",
+    "coop": false
   },
   {
     "appId": 3042630,
@@ -73167,15 +73158,6 @@ export const verifiedGames: Game[] = [
     "description": "Clicky Keys is a tower defense game where your keyboard is the battlefield. Every key activates a weapon. Fight off enemies and make the right upgrade choices to survive. Can you reach day 20?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803800/6f73ac8ffcdec3a9daecdcd6a22e3c7509face55/header.jpg?t=1787248864"
-  },
-  {
-    "appId": 4967590,
-    "name": "BURIED INSIDE ME Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "What if you couldn’t wake up from your worst nightmare? BURIED INSIDE ME is a first-person psychological horror experience where you find yourself trapped within your own dream. Explore, solve puzzles, and survive yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967590/9d381d21ed96bdcfccc420eeb68bd08ca1a1a83e/header.jpg?t=1791373844"
   },
   {
     "appId": 5011940,
@@ -81168,15 +81150,6 @@ export const verifiedGames: Game[] = [
     "description": "Idle Golf is a laid-back idle game where you upgrade your golfer, unlock powerful balls, and watch the money roll in as shots fly automatically down the range. Retire your runs to earn medals, unlock new gear, and push your earnings further with each swing.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886210/726ab1fd0aca316836057890a163c8e9e728932b/header.jpg?t=1785208427"
-  },
-  {
-    "appId": 4966800,
-    "name": "Handslayer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Handslayer is a single-player roguelike built around 3 poker hands per battle. Every battle is a tactical duel where you build not one, but three hands to defeat your opponent. Collect powerful relics, discover ancient artifacts, and forge game-breaking synergies. Every hand matters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966800/74413f047db992c6063cd99b94538c6ecc3c8f60/header.jpg?t=1794284182"
   },
   {
     "appId": 4958860,
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "The free demo of Hackflesh, a Cookie Clicker-style idle game in a cyberpunk world. Play the whole first run with no time limit: click the terminal, grow your network, catch Glitch Signals and unlock up to 572 in-game achievements. Your progress carries over to the full game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4623790/94ddd4d43a2e9b3453cca6a756ef754ce98d7266/header.jpg?t=1798085570",
+    "coop": false
+  },
+  {
+    "appId": 1229650,
+    "name": "Shitty Cactus",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Help the grumpy cactus reach the stars! Find your way all the way up! Upgrade your way up until you reach the best view of the night sky.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229650/header.jpg?t=1651438016",
+    "coop": false
+  },
+  {
+    "appId": 763680,
+    "name": "Miney Company: A Data Racket",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Data mining takes on a new dimension in Virtual Reality!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763680/header.jpg?t=1582358632",
+    "coop": false
+  },
+  {
+    "appId": 1062070,
+    "name": "Tex-Mechs",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Pilot a mech through the barrens of Texas and fight off the threat of an insect horde. Tex-Mechs was made by students at SMU Guildhall.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062070/header.jpg?t=1709310063",
     "coop": false
   }
 ];
