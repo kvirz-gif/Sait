@@ -6582,8 +6582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Journey into the world of Kando. Take on creatures, craft awesome weapons, help villagers and cut down tree's. Will you slay your way to the top? Or become a master craftsman. It's all down to you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017040/ae87b2c3be8b949bb27581b0e0d4b9ab5fbf6f54/header.jpg?t=1793559589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017040/ae87b2c3be8b949bb27581b0e0d4b9ab5fbf6f54/header.jpg?t=1793559589",
+    "coop": true
   },
   {
     "appId": 5386310,
@@ -26500,7 +26500,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Become a secret-agent duo in a two-player online co-op puzzle adventure. Investigate a strange experiment, exchange clues across different perspectives, and talk your way through puzzles neither agent can solve alone.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257090/2200ed45db730f5cebf8b8e3b2ad25c9936f90f9/header.jpg?t=1795019161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5257090/2200ed45db730f5cebf8b8e3b2ad25c9936f90f9/header.jpg?t=1798187357"
   },
   {
     "appId": 5451960,
@@ -26544,7 +26544,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Start with one five-a-side pitch. Answer the phone, haggle over the price, fill the hours. Reinvest: more pitches, more land, more staff. Grow enough and the neighbourhood league plays its season on your grass.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099380/63b07c2e93174a6b9ddbea3189a1af05c0f3c500/header.jpg?t=1796315199",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099380/82a58fb50d17e9b8d9e4fccf90cb7e756e423c81/header.jpg?t=1798144437",
     "coop": false
   },
   {
@@ -26553,7 +26553,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Pomodoro timer &amp; calendar app where a character you made cheers you on and even chats with you via AI whenever you need to focus. Freely customize everything from Pomodoro backgrounds to to-do management, alarms, and stickers, then share your cheer packs and alarm packs with others on the Workshop",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940360/5e86cdbf0cf55820d4b0b4b31cd5b547465623ae/header.jpg?t=1797640788",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940360/5e86cdbf0cf55820d4b0b4b31cd5b547465623ae/header.jpg?t=1797935731",
     "coop": false
   },
   {
@@ -26815,7 +26815,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cozy jigsaw puzzle demo for solo play or online co-op with up to 8 players. Assemble puzzles together in real time, import your own images, and get a taste of what’s coming in the full release, including more content, features, and Steam Workshop support.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375280/0c78499ed4ca6d434e8f774c3b42295ca21715bc/header.jpg?t=1793242711"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375280/0c78499ed4ca6d434e8f774c3b42295ca21715bc/header.jpg?t=1797994919"
   },
   {
     "appId": 5237050,
@@ -51834,8 +51834,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《A Cat's Way Home》 is a relaxing cat simulation game. Explore China as a cat with cute graphics. Receive personalized letters from the cat and respond using advanced language technology. Enjoy the journey with your virtual cat friend in this busy world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017180/header.jpg?t=1736994205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017180/header.jpg?t=1736994205",
+    "coop": false
   },
   {
     "appId": 2094930,
@@ -55884,8 +55884,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The starlight is our hope, an RPG where hope and sin collide.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017110/header.jpg?t=1731403535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017110/header.jpg?t=1731403535",
+    "coop": true
   },
   {
     "appId": 2337170,
@@ -66027,8 +66027,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is the free Prologue of Crack it Up!, a trading card collecting game. Order booster packs from your 90s computer, crack them up, sell your duplicates and rarest cards for profit and complete your collections!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017090/header.jpg?t=1729062778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017090/header.jpg?t=1729062778",
+    "coop": false
   },
   {
     "appId": 3065460,
@@ -66999,8 +66999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Knock is a Clicker game that challenges you to accumulate points by tapping on the lid of your coffin. Get ready to immerse yourself in the eerie yet captivating world of Knock!&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3016640/header.jpg?t=1718528872"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3016640/header.jpg?t=1718528872",
+    "coop": false
   },
   {
     "appId": 2992220,
@@ -80404,15 +80404,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984000/cd78c35f818f79347ca391aec896d4b2580e09fc/header.jpg?t=1797138377"
   },
   {
-    "appId": 4928140,
-    "name": "Fire Vow: Dark Fantasy Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dark fantasy card-based survival game. Explore the cursed land, gather resources, craft tools, manage hunger and thirst, and survive through difficult choices. Every decision—from who to help to who to kill—shapes your journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928140/64e3b36f85d4b523d23c6e75a60de16cc3f13835/header.jpg?t=1785858279"
-  },
-  {
     "appId": 4899310,
     "name": "Portal Time Traveller Demo",
     "kind": "demo",
@@ -80897,15 +80888,6 @@ export const verifiedGames: Game[] = [
     "description": "From dogfights to eject-dive-kicking into your enemies at sonic speeds, LANCETTA is a high-mobility third person shooter inspired by Mecha Pilot themes. Discover and purchase random pilots, experiment and build the ideal squadron for their ultimate challenge yet.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1797657033"
-  },
-  {
-    "appId": 4926510,
-    "name": "MMOS: MMO Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run your own fantasy MMO in a single-player management sim. The demo is the full sandbox, no time limit: design the world, classes, pets, loot, dungeons and raids, then watch simulated adventurers play, guild up and chase rare drops. Full game adds scenarios, expansions, cash shop and more.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926510/bf22e7b803782430c50d9fabd553aeb0627ff1f6/header.jpg?t=1792518674"
   },
   {
     "appId": 4665710,
@@ -85444,15 +85426,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480440/e75eee9b66d5bf1ea4f83e0fab502b587f834b63/header.jpg?t=1784415107"
   },
   {
-    "appId": 4927810,
-    "name": "Sacred Echoes Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Sacred Echoes is a story-driven souls-like action adventure. Play as The Shattered One and fight alongside your gang of swordsmen and gunslingers across floating islands to confront the man who shattered the Crystal Bound Island. Experience the exclusive prologue section in the demo!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927810/d1ff4ce46f2f5e1533d85e5e5bcfb504ce893c56/header.jpg?t=1783624907"
-  },
-  {
     "appId": 4840910,
     "name": "Kill The Sea Demo",
     "kind": "demo",
@@ -85478,15 +85451,6 @@ export const verifiedGames: Game[] = [
     "description": "She never meant to love a monster. She only meant to find her truth. Play the demo for Violet Requiem, a spicy otome game with 18+ illustrated cryptid romance, paranormal investigations, and 5 supernatural love interests to sink your teeth into.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4888370/ccf4c0ee67d15939bcb896ed1074f5e4fd5ae80f/header.jpg?t=1796317570"
-  },
-  {
-    "appId": 4927390,
-    "name": "Darning Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy game about quietly putting the world back together. Stitch torn, faded cloth and watch hidden color bloom beneath your needle — every piece a small surprise, endlessly new, and yours to keep. No timers. No scores. No failing. Just you, a thread, and the calm of mending.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927390/f655646382dee7e422a0c02eb229fc5965e53334/header.jpg?t=1783541512"
   },
   {
     "appId": 4924730,
@@ -130597,15 +130561,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4927260,
-    "name": "Deepforge Brawl Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deepforge Brawl is a dwarven arena roguelite where your weapons fire themselves — you just have to survive. Charge your beard, chug your ale, dash through goblin hordes. The free demo is your first five waves: all eight dwarves, the full Forge, your first boss. Your records carry into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4927260/885b8eedf399ed386081e48e169ed262a93bfb11/header.jpg?t=1791217396",
-    "coop": false
-  },
-  {
     "appId": 4903840,
     "name": "Railflow Demo",
     "kind": "demo",
@@ -134895,6 +134850,51 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Cubecois is a fast and challenging arcade style game with great music. You can choose various skins and upgrades for your mission!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1253030/header.jpg?t=1592403718",
+    "coop": false
+  },
+  {
+    "appId": 4658440,
+    "name": "Chess Master Quest - Idle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Learn Chess. Real Progression. Idle Mode.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658440/dcc4490aa32be534938051232637a22346ac932f/header.jpg?t=1779403987",
+    "coop": false
+  },
+  {
+    "appId": 4523690,
+    "name": "Smile And Play Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523690/6b21bddc3f1ca0d1834ac01851c3e4e4269145d4/header.jpg?t=1777170702",
+    "coop": false
+  },
+  {
+    "appId": 4648310,
+    "name": "AfterMove Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Move one piece. Everything else moves with you. AfterMove is a minimalist puzzle game where every piece on the board follows its own rule — find the sequence that wins. 180+ hand-crafted levels. Quietly merciless, deeply satisfying.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4648310/3abb85533e8954efce38f0f51c091ea24adcb6e3/header.jpg?t=1780100121",
+    "coop": false
+  },
+  {
+    "appId": 4638100,
+    "name": "Family Reunion: The Appetizer (Demo)",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Your typical incremental family dinner table simulator where you play as a very bored child trying to speedrun THE APPETIZER.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4638100/bcf4c6dc095eec98ab1419ae9a98026629234dbe/header.jpg?t=1796332629",
+    "coop": false
+  },
+  {
+    "appId": 4654790,
+    "name": "Chiasmus Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Viktor finds himself in a mysterious apartment with no way out. He discovers an amazing ability to move between two parallel worlds. This discovery helps him piece together the scattered fragments of what is happening and find the key to solving the mystery.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654790/0eaaedfec99a8dd5a48d16b5fd7952d83d0b57a9/header.jpg?t=1777141313",
     "coop": false
   }
 ];
