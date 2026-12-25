@@ -27859,7 +27859,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "This free demo of [b]The Beaten Track[/b] takes you to a single island: some 20 km² of land with nothing but sea around it. It's the same island for everyone, and you share it with every other driver playing the demo.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399960/ab33855383921c83cf5ceffcccb83d2f82114278/header.jpg?t=1794779269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399960/712b72cca4be67f5d65aee6805f4c2d056dcf906/header.jpg?t=1798134399"
   },
   {
     "appId": 5412070,
@@ -27994,7 +27994,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Forge your legacy as both merchant and hero. Explore Zoldar, battle monsters for rare materials, and craft epic gear. Team up with friends to build a thriving shop in the village markets or arm yourselves to conquer the dangerous depths of the wild.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665220/783c479014c6e39fce3145ca55d5508b8d1469cf/header.jpg?t=1794892332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665220/783c479014c6e39fce3145ca55d5508b8d1469cf/header.jpg?t=1798189428"
   },
   {
     "appId": 4565950,
@@ -49732,15 +49732,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5314840/2065a722c7399789e052970d33bff8debc94f403/header.jpg?t=1794963415"
   },
   {
-    "appId": 4933490,
-    "name": "S.O.N.A.R. - Submarine Operators Not Actually Ready Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "S.O.N.A.R. (Submarine Operators Not Actually Ready) is a 1–6 player co-op submarine sim where teamwork is essential, panic is inevitable, and sinking is always one wrong button away. Use sonar, pilot, fight, repair, and pray your friends know what to do.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933490/37b57102a8a188244b5fa4c8f6e889e454231caa/header_alt_assets_1.jpg?t=1797506011"
-  },
-  {
     "appId": 5288240,
     "name": "Cozy Plates Demo",
     "kind": "demo",
@@ -56552,15 +56543,6 @@ export const verifiedGames: Game[] = [
     "description": "Craving that classic DVD corner-hit satisfaction? Sit back, relax, and speed up the bounces in this early preview. This demo offers a quick taste of the core gameplay and initial upgrades, with way more upgrades, cosmetics, and features coming in the full release.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283760/16eb1381f9fd215d401263f96d7e7a934931407f/header.jpg?t=1792332479"
-  },
-  {
-    "appId": 4933340,
-    "name": "Tunnelborn Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Dig for fossils under a volcano, one tile at a time. Nothing moves until you do — but then the lava creeps closer, your lamp burns lower, and something in the dark takes another step towards you…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933340/20873d89ee2b22e446d7639921cf833b26bf5ecf/header.jpg?t=1791466104"
   },
   {
     "appId": 5235930,
@@ -63480,8 +63462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Join the green revolution! 🌱 Relax and learn about clean energy in this cozy, minimalist 2D city-building clicker game. Build windmills, solar panels, and more to provide energy to villages and cities while protecting the environment. Let's work together to make 'A Better Tomorrow'!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022780/header.jpg?t=1768466137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022780/header.jpg?t=1768466137",
+    "coop": false
   },
   {
     "appId": 3076350,
@@ -66432,8 +66414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Golf Around! Lite is a free, fun multiplayer Mini Golf game, for up to 12 players! Can you beat your friends or will your golf ball be roasted to a crisp?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022060/header.jpg?t=1786326370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022060/header.jpg?t=1786326370",
+    "coop": true
   },
   {
     "appId": 2730800,
@@ -66468,8 +66450,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Break a Leg is a series done over YouTube shorts where the top comment got the next addition to the game. Break a Leg is a game where your primary goal is to break your leg. Once you do, you did it. You won. Therefore, there's no more reason to keep playing this game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022110/header.jpg?t=1719792021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022110/header.jpg?t=1719792021",
+    "coop": false
   },
   {
     "appId": 2777240,
@@ -66522,8 +66504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Loud Run&quot; is a 2-12 player fun multiplayer game. The Chaser tries to catch all the Runners within the range of their voice. When the Chaser runs out of breath, it's the Runners' turn to take down the Chaser. Prepare your breath; a looooong adventure awaits you!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022640/header.jpg?t=1742007465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022640/header.jpg?t=1742007465",
+    "coop": true
   },
   {
     "appId": 3004620,
@@ -66774,8 +66756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Heart Clicker is a free-to-play clicker/idle game where you start with nothing and build your way up to a vast collection of hearts! Click to generate hearts, invest them in powerful upgrades, and watch your heart count soar.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022740/header.jpg?t=1792818047"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3022740/header.jpg?t=1792818047",
+    "coop": false
   },
   {
     "appId": 2860850,
@@ -85028,15 +85010,6 @@ export const verifiedGames: Game[] = [
     "description": "[1.5 ACT DEMO] A point-and-click horror/tragedy visual novel about melding your perception of the world around you. Walk around, drive people to their death, and shape Perdita's existence. Remember: The flesh-sin is nothing. Before she can become everything, you must make her into something.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780890/b57165f5cbc4bcabe82d5463d4dddc58439639b3/header.jpg?t=1784077364"
-  },
-  {
-    "appId": 4932960,
-    "name": "Chihuahua Racing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932960/c4e9369750b780f178a497af767a71bcede6d283/header.jpg?t=1784042517"
   },
   {
     "appId": 4898060,
@@ -134896,5 +134869,32 @@ export const verifiedGames: Game[] = [
     "description": "'The Luna Expeditionary Force's Dimension Crack Adventure!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218360/header.jpg?t=1591341605",
     "coop": true
+  },
+  {
+    "appId": 4636000,
+    "name": "Apple Man Sam Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636000/32374a7b3ce444be1ea2c84f90eeacbd8bf80d5a/header.jpg?t=1777044327",
+    "coop": false
+  },
+  {
+    "appId": 4618630,
+    "name": "1B1E Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618630/564281b4694e1cfe9e9d98d7bd0871d227e40d28/header.jpg?t=1781226173",
+    "coop": false
+  },
+  {
+    "appId": 4135340,
+    "name": "The Wake (Demo): A Lovecraftian Fishing Tale",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Set sail on the dark waters of a forgotten archipelago. Catch mutated monsters with customizable gear, master eldritch magic, and fight for survival. Take up arms to fend off sea beasts in an unforgiving Lovecraftian world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135340/479ce0c37e700471b8bd3a9c5ed498a5bba2e4fc/header.jpg?t=1792923420",
+    "coop": false
   }
 ];
