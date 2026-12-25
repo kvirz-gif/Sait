@@ -54454,8 +54454,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "How well do you know your Bible Trivia? Bible Trivia has never been so much fun. Challenge yourself or have a Bible Trivia night with friends and family in Party Mode!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058190/f949c4b76004c0cf5d838cacb43f77136d864036/header.jpg?t=1770996281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058190/f949c4b76004c0cf5d838cacb43f77136d864036/header.jpg?t=1770996281",
+    "coop": true
   },
   {
     "appId": 3367590,
@@ -63841,8 +63841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Musa Inc.! We are a revolutionary company that wants humanity to evolve to a peak potassium state. A race against time, solve puzzles the fastest to reach the end of our testing facility and gain your freedom... from being a pineapple.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058210/header.jpg?t=1721780212"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058210/header.jpg?t=1721780212",
+    "coop": false
   },
   {
     "appId": 2176900,
@@ -66145,8 +66145,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "It is a 2D action adventure in pixel graphics. Combines the Metroidvania, platformer and puzzle platformer genres. Experience great fantasy worlds, challenging boss fights and exciting puzzles. Gradually learn new skills and become a master of magic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058130/header.jpg?t=1720185023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058130/header.jpg?t=1720185023",
+    "coop": false
   },
   {
     "appId": 1587070,
@@ -66190,8 +66190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Learn your basic colors and shapes in Star Beads, an educational PC game for three-five-year-olds from Cellec Games! Select your shape, then click and drag beads of various colors to the correct location on the bracelet. Practice sketching the shapes and colors in the Free-play Drawing Mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058200/header.jpg?t=1720149260"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058200/header.jpg?t=1720149260",
+    "coop": false
   },
   {
     "appId": 2950040,
@@ -66307,8 +66307,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Final Act is a mix of visual novel and puzzle game where you assist writer Rebecca Carter in overcoming her writer's block by crafting the perfect murder plot for her novel. Solve intricate puzzles, adjust crime scenes, and navigate immersive storytelling to uncover the perfect crime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058180/header.jpg?t=1720056173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058180/header.jpg?t=1720056173",
+    "coop": false
   },
   {
     "appId": 2958250,
@@ -80376,15 +80376,6 @@ export const verifiedGames: Game[] = [
     "description": "A sci-fi tower defense built around loadouts, base economy, and careful placement. Bring a limited set of tools into each mission, build a defense that works under pressure, and keep the core alive against increasingly dangerous enemy forces.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981650/0186312c476428e1f8d7bc1b7303eb7c50971124/header.jpg?t=1785846362"
-  },
-  {
-    "appId": 4965080,
-    "name": "Mini Mart Survivors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mini Mart Survivors is a bullet heaven roguelite set in the mysterious SHIFT24 convenience store chain. Survive the night shift using convenience store items like cup noodles, snacks and coffee as weapons to fight off waves of strange customers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965080/58d635f3cdf487d9cb4737eb19063b277e89166c/header.jpg?t=1796409230"
   },
   {
     "appId": 4982490,
@@ -124874,15 +124865,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4962300,
-    "name": "Potion-making: Path of the Alchemist Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Welcome to the demo of Potion Making Practice - the digital version of the cult classic board game! Brew elixirs, earn movement tokens, and reach three Places of Power to reignite the Flame of Life.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962300/e6d725d6ef965d55a409e41ca9a345360d7e9ed6/header.jpg?t=1796054859",
-    "coop": true
-  },
-  {
     "appId": 3211700,
     "name": "mirror insideout",
     "kind": "free",
@@ -128426,15 +128408,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Mine Collector is a casual collection game inspired by Gold Miner.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060500/884a0ea46e8457c15ec7ec1737b3f173601e2868/header.jpg?t=1787347049",
-    "coop": false
-  },
-  {
-    "appId": 4964910,
-    "name": "Incremental RTS Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow your army from single scouts to floods of tanks, artillery, and engineered mega units. Build factories, choose upgrades and watch hundreds of units collide in wild auto-battles. Hold the line against relentless enemy surges and scale fast enough to survive.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4964910/7c229dcffed8dae6f42ebf72f326ae66665bfa58/header.jpg?t=1787346396",
     "coop": false
   },
   {
@@ -134897,5 +134870,32 @@ export const verifiedGames: Game[] = [
     "description": "完全免费的休闲网络游戏,游戏中也不存在内购内容.作者承诺该游戏将一直免费.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255640/header.jpg?t=1583987174",
     "coop": true
+  },
+  {
+    "appId": 4621150,
+    "name": "Paws VS Paws Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621150/b7c3c32b1baa3859bf8cfe7d42f74908f334e333/header.jpg?t=1782728027",
+    "coop": false
+  },
+  {
+    "appId": 4611000,
+    "name": "Crimson Broadcast Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Survive relentless enemy waves by broadcasting on risky frequencies. Upgrade, adapt, and defend your radio station in this post-apocalyptic top-down survival game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4611000/dbf250d2c49d6c40273ccaac751da7b093ddcacd/header.jpg?t=1792441119",
+    "coop": true
+  },
+  {
+    "appId": 4623790,
+    "name": "Hackflesh Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The free demo of Hackflesh, a Cookie Clicker-style idle game in a cyberpunk world. Play the whole first run with no time limit: click the terminal, grow your network, catch Glitch Signals and unlock up to 572 in-game achievements. Your progress carries over to the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4623790/94ddd4d43a2e9b3453cca6a756ef754ce98d7266/header.jpg?t=1798085570",
+    "coop": false
   }
 ];
