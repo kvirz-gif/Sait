@@ -2016,8 +2016,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Now entering REDSEC, the ultimate free-to-play FPS destination built on Battlefield’s iconic DNA. Featuring Battle Royale, Rapid Royale, &amp; the power of Portal.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028330/7f156ef258b0b34011363f8da61b7e2a714232c7/header.jpg?t=1796745565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028330/7f156ef258b0b34011363f8da61b7e2a714232c7/header.jpg?t=1796745565",
+    "coop": true
   },
   {
     "appId": 1367080,
@@ -5160,8 +5160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Drop a bomb, paint the board your colour and grab more land than your friends in this free-to-play online party game for 1 to 4 players. Race for flags, snatch gems or team up against a giant boss in 9 modes. Bots fill every empty seat, and phone players join the same matches.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3026390/ae02c42658827acbce5c0f0351c7ed95765f76d7/header.jpg?t=1796915565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3026390/ae02c42658827acbce5c0f0351c7ed95765f76d7/header.jpg?t=1796915565",
+    "coop": true
   },
   {
     "appId": 5510730,
@@ -29263,7 +29263,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212340/1d6a82c6cce8d37e53b2f9e4fb384fa28c042093/header.jpg?t=1765900760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212340/7b988f25388abbbbd84327727a7a2916882df022/header.jpg?t=1798148803"
   },
   {
     "appId": 4154430,
@@ -29686,7 +29686,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Control gravity, not the player, in Chronomaze: Gravity Maze—a 2D minimalist physics puzzler. Can you navigate 8 challenging, high-speed levels to beat the clock? A stylish, free game with a hypnotic soundtrack and a high-score chase.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180250/59834a2c6a033092f3ffded8c9a169d5c91d3d01/header.jpg?t=1784908066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180250/59834a2c6a033092f3ffded8c9a169d5c91d3d01/header.jpg?t=1797946426"
   },
   {
     "appId": 3181870,
@@ -58692,8 +58692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A dark, witty, psychological thriller in the horror genre, A Work of Art presents a 1-2 hour story-driven experience with Visual Novel features and RPG elements. Follow a colorful cast of quirky characters through a twisted tale of beauty and darkness; All to the sound of a Dark Original soundtrack.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027780/header.jpg?t=1763679218"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027780/header.jpg?t=1763679218",
+    "coop": false
   },
   {
     "appId": 3241910,
@@ -64019,9 +64019,9 @@ export const verifiedGames: Game[] = [
     "name": "Nexus Rumble: The Ultimate Showdown",
     "kind": "free",
     "genre": "Action",
-    "description": "Free-to-play 30-player party royale where every round is a different game. Sprint, slide and shove through 35+ knockout mini-games, from Kart Racing, Prop Hunt and Deathmatch to Glass Bridges and Mingle. With proximity voice chat, friends and clans, custom lobbies and cross-play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027820/3c9ab009c49d4c0611aa2fd1cb2a22662cc45e96/header.jpg?t=1796234675"
+    "description": "Free 30-player party game where every round is a different mini-game. Unmask the killer in Murder Mystery, dodge the UFOs in Alien Invasion, hide as a chair in Prop Hunt, race karts and survive the Backrooms. 38 mini-games, private lobbies, and cross-play between PC and Android.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027820/624bcb6a11b6753618b6119c7c61c2af3a0dea44/header.jpg?t=1798099734",
+    "coop": true
   },
   {
     "appId": 3072280,
@@ -66648,8 +66648,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the enchanting world of &quot;Secret Cats - Pirates&quot; a hidden object game where your mission is to uncover every cat hidden within stunning hand-painted artwork. Let your keen eye and curiosity guide you through this captivating journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028440/b0ea6656e355318db7c190e1fdca3ff025e4d0f4/header.jpg?t=1771609370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3028440/b0ea6656e355318db7c190e1fdca3ff025e4d0f4/header.jpg?t=1771609370",
+    "coop": false
   },
   {
     "appId": 2916620,
@@ -66720,8 +66720,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jigs4w3D Puzzle Challenge is a casual single-player experience. Chill, enjoy the immersive 3D environments and complete a fine selection of your favourite puzzles. Choose from different categories and solve all 31 puzzles on 5 difficulty settings for completely free or grab your favourite DLC.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3026980/header.jpg?t=1736875152"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3026980/header.jpg?t=1736875152",
+    "coop": false
   },
   {
     "appId": 3035180,
@@ -66999,8 +66999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lost Girl Platformer is a thrilling 2D platform game where you play as a courageous girl. Your task is to jump from platform to platform to survive and escape. But be careful: time is limited, and every jump must be precise!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027160/header.jpg?t=1738669190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3027160/header.jpg?t=1738669190",
+    "coop": false
   },
   {
     "appId": 2992200,
@@ -130345,15 +130345,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4937350,
-    "name": "Mindscape Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937350/e2398caf7564073404abb3ddc0d617f25c28c42f/header.jpg?t=1784432644",
-    "coop": false
-  },
-  {
     "appId": 2170450,
     "name": "Cult, Chapter One",
     "kind": "free",
@@ -130487,15 +130478,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903840/6087eb236d3f82ec73cb4c12176760bc42158a81/header.jpg?t=1783955637",
     "coop": false
-  },
-  {
-    "appId": 4938510,
-    "name": "Descent of Yomi Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The free demo of Descent of Yomi, a Japanese-folklore roguelike deckbuilder. Play through Chapter 1 — forge your deck, cut down yokai, and master the killing blow and the &quot;rewind of the afterlife.&quot; Enjoyed it? Wishlist the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938510/9657416fe10f08671c22f8a27ebc892dc64c598d/header.jpg?t=1787895001",
-    "coop": true
   },
   {
     "appId": 1901040,
@@ -134895,6 +134877,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Agent-00 is a Game of puzzles and secrecy in isometric view in which the player will have to infiltrate and uncover a secret project during the Cold War.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299580/header.jpg?t=1590923664",
+    "coop": false
+  },
+  {
+    "appId": 4598980,
+    "name": "Negative Space Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598980/a0d8bc5cafe1d8402e163c6f6bd60a0b218a2aae/header.jpg?t=1776954841",
+    "coop": false
+  },
+  {
+    "appId": 4442880,
+    "name": "Airport Contraband Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Take over the duties of a customs officer in this roguelike-simulation demo of Airport Contraband. Inspect passengers and their luggage, perform body searches and handle the passenger queues of incoming and outgoing flights.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4442880/e293066492343037bf0e23b76c63f3e9f6268739/header.jpg?t=1787844499",
     "coop": false
   }
 ];
