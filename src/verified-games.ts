@@ -27364,7 +27364,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Try first-person cinema management for free. Clean up your theater, order supplies, sell tickets, and serve popcorn and drinks. Start with the introduction or skip ahead to supply orders for a shorter demo.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198410/1047bdaf1e4d013315bdfa869b007b6efea45162/header.jpg?t=1794956250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198410/1047bdaf1e4d013315bdfa869b007b6efea45162/header.jpg?t=1797888801"
   },
   {
     "appId": 5077240,
@@ -27454,7 +27454,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet a tiny planet at the corner of your desktop. Every keystroke and click while you work restores blue oceans, lush forests, and warm days and nights to barren stars. Collect uniquely shaped worlds and decorate your mini-monitor with cute plushies and frames!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084120/77b2c5d4c0cf644b44d42a83385e29769089589b/header.jpg?t=1797384861"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084120/77b2c5d4c0cf644b44d42a83385e29769089589b/header.jpg?t=1797943308"
   },
   {
     "appId": 5275270,
@@ -27625,7 +27625,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Ritual Break is a co-op boss rush bullet hell where two heroes combine their abilities, manipulate enemy attacks, and face colossal demonic bosses within an ancient ritual arena.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390410/b71e6fa7c7e2167103dfb17992dc819bcc330e75/header.jpg?t=1794846780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390410/b71e6fa7c7e2167103dfb17992dc819bcc330e75/header.jpg?t=1798127998"
   },
   {
     "appId": 5316630,
@@ -43086,8 +43086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Foxlore is a surreal puzzle-adventure game following Filo, a fox who discovers an ancient relic shrouded in mystery and imbued with immeasurable power. Navigate through a world in decay, solve intricate puzzles, and unravel the story that binds the fate of Filo to the powerful relic.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020130/317b7396fc1ac035afb2f54de7348459ec51bc0c/header.jpg?t=1782423223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020130/317b7396fc1ac035afb2f54de7348459ec51bc0c/header.jpg?t=1782423223",
+    "coop": false
   },
   {
     "appId": 3677620,
@@ -46479,8 +46479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Catacombs, you control Tabby, a street cat on his way to visit a friend in the afterlife. Unfortunately, Osiris himself forbade your entry and ordered his minions to stop you. Venture deep into the catacombs, pouncing to assume control over his minions, all to foil the will of the gods!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017800/dcde7c4ea63e721d3d9bb5a0fc98866b590d975c/header.jpg?t=1745333425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017800/dcde7c4ea63e721d3d9bb5a0fc98866b590d975c/header.jpg?t=1745333425",
+    "coop": false
   },
   {
     "appId": 3631670,
@@ -54426,8 +54426,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The story of Michael D'Amato, a young 23-year-old man who flies to New York with the intention of starring in his uncle's new horror movie. However, he finds himself in a real-life horror scenario as he becomes the target of a 10-foot-tall maniac known as the Abattoir Man.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020780/95360ca5ea811258ce5d1509f84b0231e852c0da/header.jpg?t=1771427845"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020780/95360ca5ea811258ce5d1509f84b0231e852c0da/header.jpg?t=1771427845",
+    "coop": false
   },
   {
     "appId": 2102670,
@@ -58728,8 +58728,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Starborne: Frontiers is a free-to-play tactical autobattler with hundreds of unique ships. Form your fleet, customize it with a variety of equipment, and use strategy to create the perfect battlefield formation. Take on bounties, engage in the PvP arena, and bring order to the Frontier.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3021540/header.jpg?t=1793270898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3021540/header.jpg?t=1793270898",
+    "coop": true
   },
   {
     "appId": 3232460,
@@ -62247,8 +62247,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an original Japanese style slot machine! Reels are stopped by internal flag and your operation. BONUS will be hided at first when you get it. Find out BONUS by patterns, effects and navigation with knowledge and technique, like playing a puzzle game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3019780/48b3754b228eaee0b1b87b4436bcb5febd318b1c/header.jpg?t=1774447760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3019780/48b3754b228eaee0b1b87b4436bcb5febd318b1c/header.jpg?t=1774447760",
+    "coop": false
   },
   {
     "appId": 3117800,
@@ -66081,8 +66081,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Gastro Run is a fast-paced educational adventure game full of obstacles, boss fights, races, withlessons placed throughout the game. You play as Gastro, a witty nano-bot whose goal is to help patients with enzyme deficiency break down food as it travels through the digestive system.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020870/header.jpg?t=1720426729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020870/header.jpg?t=1720426729",
+    "coop": false
   },
   {
     "appId": 3056370,
@@ -66162,8 +66162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A top down action rpg with rougelike elements. You'll encounter plenty of opposition trying to make your way to the Slice of Ages. Slice your way through hordes of enemies with unique relics in order to stop Dastardly Duck.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017540/header.jpg?t=1720227308"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017540/header.jpg?t=1720227308",
+    "coop": false
   },
   {
     "appId": 2851730,
@@ -66639,8 +66639,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is a bow action RPG game, so you can advance without developing your character, and you can easily defeat enemies as you strengthen your character. Features include main quests, daily quests, field hunting grounds, reinforcement, and stores.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3021370/header.jpg?t=1719485430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3021370/header.jpg?t=1719485430",
+    "coop": false
   },
   {
     "appId": 696370,
@@ -81286,15 +81286,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960520/65327f7016bc88bd8332d1b1da3552dba3756e42/header.jpg?t=1788184440"
   },
   {
-    "appId": 4930030,
-    "name": "Crystal Ascend Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A simple incremental game where you nurture crystal elementals by destroying floating crystals and harvesting aether. Upgrade the skill tree, unlock new abilities to gather resources faster, and build your ultimate crystal companions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930030/521777d3bd54474f1c9f0e2239992250cd2ecf84/header.jpg?t=1793758611"
-  },
-  {
     "appId": 4886210,
     "name": "Idle Golf Demo",
     "kind": "demo",
@@ -84641,15 +84632,6 @@ export const verifiedGames: Game[] = [
     "description": "Lethal Signal is a fast paced dystopian FPS where the system built to repopulate the world finds the truth buried in the collapse. What remains of life runs through your blood, yet the system has marked it as a threat.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4270190/a732d537dc265d38c9ca21d236d73d154ed755c0/header.jpg?t=1788139396"
-  },
-  {
-    "appId": 4930460,
-    "name": "FlipBAKA! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Flip floor panels and launch monsters—and friends—into the sea! This free demo includes Dungeon Mode through floor 6 with online co-op, up to four characters in Campaign Mode, and one PvP ruleset. Demo downloads are planned to end with Steam Next Fest.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930460/14bd78c48b61452e2a1133bd2fef2ae58d16054a/header.jpg?t=1793145961"
   },
   {
     "appId": 4931940,
@@ -109479,8 +109461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a young man, accompanied by his friends, who must escape from a school while avoiding Quentin the great during your exploration.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020100/2dc953d24baae85b1b4c16a5bb3531431ef49822/header.jpg?t=1790841129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020100/2dc953d24baae85b1b4c16a5bb3531431ef49822/header.jpg?t=1790841129",
+    "coop": true
   },
   {
     "appId": 5093980,
@@ -129769,15 +129751,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4929440,
-    "name": "Flagfall Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929440/0332bec59fa52c49f267e46db5541db2f6dd94a1/header.jpg?t=1785509679",
-    "coop": true
-  },
-  {
     "appId": 4987520,
     "name": "Zombie Tag Demo",
     "kind": "demo",
@@ -130480,15 +130453,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4929740,
-    "name": "Fire Bug Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Hold the sun in your hand in this fast-paced arcade game. Play as a magnifying glass and cook swarms of bugs before time runs out. Chain ignitions, defeat tier bosses, and spend your Sparks on upgrades tree to unlock explosive criticals, burn trails, and smoldering spore clouds.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929740/2a0db0d043d9bc8febc2b0974520791cef78ee0a/header.jpg?t=1784168538",
-    "coop": false
-  },
-  {
     "appId": 2124570,
     "name": "Dark Throne : The Queen Rises",
     "kind": "free",
@@ -130702,15 +130666,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "About This GameStar Curve is a single-player logic puzzle game.You awaken in a dilapidated, long-abandoned observatory. Its walls are covered in unfamiliar puzzles, its facilities lie in disrepair, and the story buried within begins to emerge as you explore.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912550/d74fcffb6d5d6b4024b8dc4d66a9db9d2d6fe115/header.jpg?t=1783607686",
-    "coop": false
-  },
-  {
-    "appId": 4930230,
-    "name": "Soul Stone Defense Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A dark fantasy tower defense and survival game where you build defenses by day and possess your warriors by night to fight off endless waves of monsters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930230/34f1b6bb095365fe797903a5883434a0e471763a/header.jpg?t=1783607019",
     "coop": false
   },
   {
@@ -134896,5 +134851,50 @@ export const verifiedGames: Game[] = [
     "description": "Viktor finds himself in a mysterious apartment with no way out. He discovers an amazing ability to move between two parallel worlds. This discovery helps him piece together the scattered fragments of what is happening and find the key to solving the mystery.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654790/0eaaedfec99a8dd5a48d16b5fd7952d83d0b57a9/header.jpg?t=1777141313",
     "coop": false
+  },
+  {
+    "appId": 1073130,
+    "name": "Rivals Squad",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Rivals Squad is a game with several exciting game modes that immerse players in a thrilling universe where strategy, competition and power are at the heart of the action. In this game, each participant plays a fearless fighter, seeking to survive in an unforgiving arena!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073130/header.jpg?t=1726139606",
+    "coop": true
+  },
+  {
+    "appId": 1323190,
+    "name": "Sbeve",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A game of immense adventure and fun excavation potential.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1323190/header.jpg?t=1591369477",
+    "coop": false
+  },
+  {
+    "appId": 1311160,
+    "name": "Apollon 88",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Apollon 88 is a 2D Top-Down, survival, shooter game. You play as 88, where your goals are to survive by destroying the one who hunts you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311160/header.jpg?t=1610941383",
+    "coop": false
+  },
+  {
+    "appId": 1279800,
+    "name": "Legend of Towercraft",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "'Legend of Towercraft' is a Free-to-Play Tower Defense/ARPG which has NO Pay-to-Win elements. The world is in ruins and as the Guardian of your community below the mountain, you have the task to rebuild your town and protect it from the growing corruption.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279800/header.jpg?t=1627049271",
+    "coop": false
+  },
+  {
+    "appId": 1218360,
+    "name": "Luna : The Dimension Watcher",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "'The Luna Expeditionary Force's Dimension Crack Adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218360/header.jpg?t=1591341605",
+    "coop": true
   }
 ];
