@@ -23282,15 +23282,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339060/58c46d04e40a0b9c39e35c14248c3f9fb56dd0f6/header.jpg?t=1792667358"
   },
   {
-    "appId": 4985060,
-    "name": "Mimic Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deduce who you can trust in this asymmetrical online survival horror game for up to 10 players. Solve the objectives, survive the killer Android hunting you, and hunt from the shadows as the Mimic; a shape-shifting terror hiding amongst you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985060/5819463c031183093b26bbe7a3844c96b8580511/header.jpg?t=1792419735"
-  },
-  {
     "appId": 5292250,
     "name": "Loulan Kingdom Demo",
     "kind": "demo",
@@ -50818,8 +50809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stranded on a beautiful island, craft tools, battle beasts, and uncover mythical weapons. Fight to survive, conquer ancient ruins, and master the wild in a high-stakes adventure. Will you prevail? - Created by a UC Santa Cruz Student",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070090/header.jpg?t=1742441195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070090/header.jpg?t=1742441195",
+    "coop": true
   },
   {
     "appId": 3367060,
@@ -55966,8 +55957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an idle game! You can randomly drop gold bags and gold when you idle! The value of gold depends on its weight! The heavier the weight, the rarer it is! Come and earn your first pot of gold in life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068100/header.jpg?t=1730982892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068100/header.jpg?t=1730982892",
+    "coop": false
   },
   {
     "appId": 3288190,
@@ -59494,8 +59485,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game adopts a real-time combat system, allowing players to choose to join the navy or pirate guild, presenting a legendary life of the navy fighting against pirates. The game has a rich trading system.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069150/header.jpg?t=1741987998"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069150/header.jpg?t=1741987998",
+    "coop": true
   },
   {
     "appId": 3218820,
@@ -62149,8 +62140,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A standalone action adventure game where you play as a dragon! Use 8 elemental forms with more than 60 different abilities to defeat your foes! Explore the environment, collect crystals, complete puzzles and save other dragons!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069880/header.jpg?t=1745150856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069880/header.jpg?t=1745150856",
+    "coop": false
   },
   {
     "appId": 2187320,
@@ -62707,8 +62698,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Katawa Shoujo is a romantic visual novel set in the fictional Japanese Yamaku High School for disabled children. Hisao's congenital heart defect forces him to move to a new school. Despite his difficulties, Hisao is able to find friends—and perhaps love, if he plays his cards right.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068300/header.jpg?t=1771131019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068300/header.jpg?t=1771131019",
+    "coop": false
   },
   {
     "appId": 2415650,
@@ -62932,8 +62923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An idle/clicker game where the player collects slime inventory items over time. Slimes can vary from size, color, shape, and rarity. Some limited slimes maybe released during certain times of the year for a short time so be sure to stay alert for new announcements.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069860/header.jpg?t=1723230156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069860/header.jpg?t=1723230156",
+    "coop": false
   },
   {
     "appId": 3086850,
@@ -63832,8 +63823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Here's the game: Click on RantCPU cards, and guess what? MORE CARDS! Get daily bonus rewards just for showing up—could be epic, legendary, or the ultimate one-of-one! Plus, join the Hub to create your own cards. Submit ideas, and your masterpiece might be the next big hit!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069990/header.jpg?t=1723926997"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3069990/header.jpg?t=1723926997",
+    "coop": true
   },
   {
     "appId": 1889880,
@@ -64219,8 +64210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Croissant is a clicker game, click the Croissant to gain even more Croissant and become the best in the leaderboard! By spending time on the game, or by clicking on the Croissant, you can obtain skins. Collect them or trade them to expand your collection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070330/header.jpg?t=1778246236"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070330/header.jpg?t=1778246236",
+    "coop": false
   },
   {
     "appId": 3075140,
@@ -77100,15 +77091,6 @@ export const verifiedGames: Game[] = [
     "description": "A tense, real-time squad tactics roguelike inspired by Aliens: Dark Descent. Command up to three soldiers through a procedurally generated facility full of monsters. Plan attacks, slow time for tactical skills, and scavenge to survive. One bad call and your squad is gone for good.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5018460/34b752eeb4119c49a07e70ca0993f52d5d2cc4e7/header.jpg?t=1786398985"
-  },
-  {
-    "appId": 4984880,
-    "name": "DELVERS: Dragon's Hoard Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The complete 2.12 build of DELVERS, free and uncapped. Recruit a roster of hero classes, gear them from a hoard of rolled loot and named legendaries, grow a zodiac skill tree, and send a party of four into the depths to fight on their own. Haul the gold back, reach further. No timer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984880/80d378728376facb6d5feb00963193283cc77742/header.jpg?t=1793387864"
   },
   {
     "appId": 5041420,
@@ -129095,15 +129077,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4983690,
-    "name": "Homicide Desk Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983690/1e3effd7f0099784b5f2d03af60f464e904ece18/header.jpg?t=1786372672",
-    "coop": false
-  },
-  {
     "appId": 4997540,
     "name": "Blokkit Demo",
     "kind": "demo",
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Forsaken Shores demo is an RPG style game. It is a limited version of the full game Forsaken Shores, which you can Wishlist now.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561100/de3774a8fb7f3b62aaf7a6a1ab6219ff4781c1db/header.jpg?t=1787077130",
+    "coop": false
+  },
+  {
+    "appId": 1181750,
+    "name": "THE VR CANYON",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "THE VR CANYON is a canyoning simulation mixed with climbing. - Explore the beautiful canyon in a playful way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181750/header.jpg?t=1769899900",
+    "coop": false
+  },
+  {
+    "appId": 1207770,
+    "name": "Planet Bounce",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Planet Bounce is an action packed arcade-style space game. Navigate solar systems, fire unique weapons, unlock powerful new ships in your quest to conquer the galaxy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207770/header.jpg?t=1618182415",
+    "coop": true
+  },
+  {
+    "appId": 1166130,
+    "name": "Fighting Moore",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Hurl meteors, swing or throw your shattering hammer and sweep crowds with fire and ice from your bow. In this free-to-play VR fantasy game, every spell and weapon is a grab away. No menus, no button combos. Dash on the Wheel as an AI prints army after army, each twice the size of the last.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166130/bb46ee2ff3c9b9ae77c2e563d26e9a0a4bff1f3e/header.jpg?t=1798219876",
     "coop": false
   }
 ];
