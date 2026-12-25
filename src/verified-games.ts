@@ -3415,8 +3415,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Race through Street, Drift, and Drag with real licensed cars. Master every turn, upgrade your ride, and dominate solo or online. The mobile racing hit, now free-to-play on PC.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042650/0370939da7511e544ff5c18f3f9b527475daacd0/header.jpg?t=1792710738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042650/0370939da7511e544ff5c18f3f9b527475daacd0/header.jpg?t=1792710738",
+    "coop": true
   },
   {
     "appId": 3749720,
@@ -12594,8 +12594,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this short visual novel, four prisoners on death row are cleared of all charges. But the prison has a quota to meet. The four are put in a room and asked to decide among themselves over the course of an hour... who will be the one to die?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041280/header.jpg?t=1783501535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041280/header.jpg?t=1783501535",
+    "coop": false
   },
   {
     "appId": 4655610,
@@ -24150,8 +24150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vythzkel of City is in the development phase, so if you'd like to contribute, I'd be delighted to do my best. Please ensure you have Windows 11 Pro or Education x64 bit to launch the game via Steam.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041330/e7caf407250def047a089433069fd0760a0fd3ea/header.jpg?t=1785792159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041330/e7caf407250def047a089433069fd0760a0fd3ea/header.jpg?t=1785792159",
+    "coop": false
   },
   {
     "appId": 4255490,
@@ -32989,7 +32989,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Two detectives. Five eerie levels. One fight for survival. Explore dark locations with a friend in this free two-player co-op horror game. Collect hidden documents and items, survive dangerous creatures, and compete for the fastest Backrooms completion time on a global leaderboard.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1797155346"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1797976785"
   },
   {
     "appId": 3938350,
@@ -33204,7 +33204,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "SNS is a Biopunk table top roleplaying game. On an alternate future earth, after a horrific calamity knocks technological progress into a tailspin, the world is wholly entrenched in a snowy hellscape with Biotechnology at the forefront of the battle against the elements.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1525920/08410ac39dc5500f3db1a38f5723697c39305689/header.jpg?t=1761603271",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1525920/08410ac39dc5500f3db1a38f5723697c39305689/header.jpg?t=1797892133",
     "coop": false
   },
   {
@@ -33402,7 +33402,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Etheria is an Ethereal Hero RPG. To preserve the flame of civilization, humanity transfers their consciousness into the virtual world &quot;Etheria&quot;. And you, as a Hyperlinker, will enter the virtual world to uncover the hidden truths of Etheria.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084970/5fd47a617963e16a5e37347ba94851db8e0935e6/header.jpg?t=1796198970",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084970/537d9d54a2c3e70c4dd3e080eed2cce491826981/header.jpg?t=1797924201",
     "coop": true
   },
   {
@@ -33502,7 +33502,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The fashion world where you matter. Style your avatar, collect rare fits, and trade in a player-run economy worth millions. Voice chat, live events, and a community that actually knows your name. Free to play. Cross-platform with mobile.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474800/header.jpg?t=1790283178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474800/header.jpg?t=1797822957"
   },
   {
     "appId": 1867320,
@@ -40523,15 +40523,6 @@ export const verifiedGames: Game[] = [
     "description": "This is the free demo of Broadband Architect. It is the real game on a smaller map: three real Gloucestershire towns — Bishops Cleeve with Woodmancote, Cheltenham and Tewkesbury — with every system switched on and no time limit.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294150/094b7a21a4776f7baf5a3dd2e50628ffaad2920b/header.jpg?t=1792192568"
-  },
-  {
-    "appId": 4951880,
-    "name": "Calmaria: Wild Growth Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951880/73476d46562f1b33197aa9a353f477b39a17ab67/header.jpg?t=1794755797"
   },
   {
     "appId": 5132530,
@@ -50745,8 +50736,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ARCANE RUSH: Epic Card Battles. Clash, strategize, dominate!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3039040/50fd4ec291127e4a0ec1c3d4a5dafc11b80ed841/header.jpg?t=1789445295"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3039040/50fd4ec291127e4a0ec1c3d4a5dafc11b80ed841/header.jpg?t=1789445295",
+    "coop": true
   },
   {
     "appId": 3445670,
@@ -63552,8 +63543,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The most addicting tower defense game, packed with monsters and tough defenders, all of which fit perfectly into the cartoonish environment. Prehistory is a prologue for the main story Age of Defense.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042480/header.jpg?t=1785501509"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042480/header.jpg?t=1785501509",
+    "coop": false
   },
   {
     "appId": 3062440,
@@ -63741,8 +63732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The biggest karting tournament throughout history is being held, dragging in racers from all over the timeline in order to determine one thing and one thing only: Who is the best racer of all time?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041920/header.jpg?t=1721869622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041920/header.jpg?t=1721869622",
+    "coop": true
   },
   {
     "appId": 2620340,
@@ -64209,8 +64200,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "天下布武への道、すなわち「武士道」なり！ 本作は戦国時代の日本を舞台に、覇を競う大型歴史戦略シミュレーションゲーム。 プレイヤーは主君となり、名だたる武将たちを従え、全国のライバルたちと天下統一を賭けた合戦が繰り広げられる。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3038820/header.jpg?t=1722238278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3038820/header.jpg?t=1722238278",
+    "coop": true
   },
   {
     "appId": 3058770,
@@ -66000,8 +65991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Have your games become bland and fruitless? Help Pina, the terrified pineapple, to dodge and leap over obstacles so that he can outwit the dastardly Chef Joe Colada in this rear-facing endless runner. Can you outpace his culinary madness, or will you end up in a fruity predicament?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041960/header.jpg?t=1723162597"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3041960/header.jpg?t=1723162597",
+    "coop": false
   },
   {
     "appId": 3064800,
@@ -66063,8 +66054,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Führe Chibi durch insgesamt 16 verschiedene Level mit steigendem Schwierigkeitsgrad. Sammle verschiedene Items und stelle dich deinen Gegnern. Achte auf deine Herzanzeige, und lasse Chibi nicht auf dem Schrottplatz enden. 8-bit Hintergrundmusik",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042630/header.jpg?t=1725165756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042630/header.jpg?t=1725165756",
+    "coop": false
   },
   {
     "appId": 3037200,
@@ -66684,8 +66675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "This terrifying first-person horror experience immerses the player into a world of isolation, fear, paranoia and claustrophobia as you make your way through the Oberon Cave. Throughout the game, you will experience atmospheric environments, disturbing audio and horrifying visuals.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042720/header.jpg?t=1720854583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3042720/header.jpg?t=1720854583",
+    "coop": false
   },
   {
     "appId": 3026980,
@@ -81185,15 +81176,6 @@ export const verifiedGames: Game[] = [
     "description": "Swarmhold is a base defense roguelite where you survive the relentless swarm. Gather resources, build your defenses, draft in-game upgrades, and fight alongside your base to hold the line. Play solo or with up to 3 friends.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644300/8758d9fff40a792b6eacaca6445903e0c383dfca/header.jpg?t=1787096177"
-  },
-  {
-    "appId": 4951640,
-    "name": "Railroad Rummy Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A classic multiplayer rummy card game where you draw, discard, build winning hands, and outplay friends and family in tense, easy-to-learn matches inspired by real camping table traditions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951640/6f586ca90da5c40c23c91a266d4e2637216215e5/header.jpg?t=1792191460"
   },
   {
     "appId": 4997070,
@@ -134895,6 +134877,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Command armies of Crusaders, Orcs, Undead, and Dynasty warriors in a PvE tower defense where strategy, positioning, and timing decide survival against relentless enemies and mighty dragons.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4533040/2fec41fba7e6936011ddfad8076ed8e2764141ce/header.jpg?t=1782371665",
+    "coop": false
+  },
+  {
+    "appId": 1281080,
+    "name": "Train Station Renovation - First Job",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to the prologue to Train Station Renovation. This is where you will learn and teach how to renovate these small and the largest train stations in the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281080/header.jpg?t=1672837774",
+    "coop": false
+  },
+  {
+    "appId": 1283130,
+    "name": "Micro Platformer",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A minimalistic platformer with a 1x1 tileset. No enemies, no bullets, no lasers. Just sheer platforming.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283130/header.jpg?t=1612269413",
     "coop": false
   }
 ];
