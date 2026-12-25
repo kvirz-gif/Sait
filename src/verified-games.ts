@@ -4092,7 +4092,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Elevate your desktop experience by adopting a desktop waifu! Similar to a tamagotchi, she will keep you company on your desktop while you work or play other games! Pat her head, feed her snacks, give her plushies, or go fishing. Bring a little joy and cozy vibes to your daily routine!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989820/header.jpg?t=1759832437"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989820/header.jpg?t=1759832437",
+    "coop": false
   },
   {
     "appId": 4264230,
@@ -21198,7 +21199,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Dive into a sunny beach in this cozy hidden object game! Rotate the endless scene, watch funny elves go about their day, and find over 130 hidden objects to the soothing beats of a lo-fi soundtrack. The perfect way to unwind and relax!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4215780/1838a003fa10c3aa071b37eaacf273847eda0178/header.jpg?t=1779656025"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4215780/1838a003fa10c3aa071b37eaacf273847eda0178/header.jpg?t=1797704060"
   },
   {
     "appId": 4529360,
@@ -26698,15 +26699,6 @@ export const verifiedGames: Game[] = [
     "description": "At Ace Academy, rank is won at the table and every debt is written in the Ledger. Gamble, read faces, raise the stakes, catch cheats in the act and cheat back if you dare. Climb a ladder of academy rivals through seven chapters of high-stakes anime drama, or end up expelled.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391550/4725a3acd5a430e2402a20590b5d062ca24f07b5/header.jpg?t=1792374383"
-  },
-  {
-    "appId": 4903490,
-    "name": "Deepest RESEARCH Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Yuji is an elite lawyer. One day, his beautiful wife vanishes without a trace. Searching through her smartphone for clues, he follows the trail to uncover the truth behind her disappearance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903490/b987c19318295b7c424c9aa95ab9721768a3f29a/header.jpg?t=1794316296"
   },
   {
     "appId": 5358940,
@@ -57935,8 +57927,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "日系微操大世界策略戰棋SRPG登場！滿足你的幻想人生演武！重返三國榮耀的起點，見證劉關張三兄弟結拜、親身感受曹操的雄霸崛起！沉浸感、策略感十足！三國歷史由你開拓！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989980/f6c6cc16789c405d4a6e459d7f76e375d0348fed/header.jpg?t=1746685191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989980/f6c6cc16789c405d4a6e459d7f76e375d0348fed/header.jpg?t=1746685191",
+    "coop": true
   },
   {
     "appId": 2211260,
@@ -59978,8 +59970,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Phoenix Contract is an exhilarating MMORPG that immerses you in a world teeming with adventure, mystery, and relentless battles. Your destiny awaits in Phoenix Contract—a realm where heroes rise, legends are born, and the adventure never ends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989670/header.jpg?t=1777369916"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2989670/header.jpg?t=1777369916",
+    "coop": false
   },
   {
     "appId": 3139480,
@@ -66431,8 +66423,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Squids are here - but your soldiers are ready. Grow your squad up to 4 members by rescuing survivors. Obtain the best weapons, support, and equipment you can by gathering Squid Samples. Become a force to be reckoned with, one the Squids will fear for generations to come.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992050/header.jpg?t=1719871882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992050/header.jpg?t=1719871882",
+    "coop": false
   },
   {
     "appId": 2894620,
@@ -66890,8 +66882,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Insert Item Apocalypse - interactive 3D puzzle in genre &quot;find and click&quot;. Explore a world full of many details, conveying the spirit of the aftermath of a major man-made disaster.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991730/header.jpg?t=1738669200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991730/header.jpg?t=1738669200",
+    "coop": false
   },
   {
     "appId": 3028600,
@@ -66917,8 +66909,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Apocalypse Delivery Service is an exciting survival and adventure game. You will enter a post-apocalyptic world where you play as a courier delivering packages. But don't think it will be easy! Your task is to find necessary items, survive, and most importantly, escape from the city.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992180/header.jpg?t=1738669205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2992180/header.jpg?t=1738669205",
+    "coop": false
   },
   {
     "appId": 2948980,
@@ -67070,8 +67062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into the exhilarating world of *Rage*, where you smash everything in sight and gather heaps of gold coins and treasures. Perfect for unwinding after a long day or taking a break from intense gaming, Rage offers satisfying gameplay that lets you release pent-up energy in a fun-filled adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990390/header.jpg?t=1785618456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990390/header.jpg?t=1785618456",
+    "coop": false
   },
   {
     "appId": 1682990,
@@ -67781,8 +67773,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control your player's gravity up and down and all a round! Master your gravity manipulating abilites to outwit your opponents and win the game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990220/header.jpg?t=1721610951"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990220/header.jpg?t=1721610951",
+    "coop": true
   },
   {
     "appId": 2818390,
@@ -68069,8 +68061,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Plot, horror and decryption are the core. Players need to hide and escape to protect their lives, and the interior furniture in the game environment provides a great place to hide and help keep the game going.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991540/header.jpg?t=1717731654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2991540/header.jpg?t=1717731654",
+    "coop": false
   },
   {
     "appId": 2950030,
@@ -85558,15 +85550,6 @@ export const verifiedGames: Game[] = [
     "description": "Heroes and Zombies is a high-octane twin-stick shooter where you fight to survive against endless hordes of the undead. Choose your unique hero, collect devastating weapons, and use your reflexes to hold off waves of enemies in this fast-paced action experience.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924730/00ccab74140c688c1f2fd027416cbe9bcfa074c0/header.jpg?t=1783529469"
-  },
-  {
-    "appId": 4904820,
-    "name": "Rever4 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A new kind of Reversi for up to 4 players. Rever4 supports single-player, local play, LAN play, and online matches, with multiple rule sets including classic Reversi, 3-Way, 4-Way, Duo, and Quartet.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904820/7058f3e3faab6aa8377359e095287dfa5a69e631/header.jpg?t=1785327408"
   },
   {
     "appId": 4791950,
@@ -134895,5 +134878,23 @@ export const verifiedGames: Game[] = [
     "description": "A cross-platform competitive multiplayer real time strategy game. Build your base to destroy your enemy!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368350/header.jpg?t=1595941969",
     "coop": true
+  },
+  {
+    "appId": 4657670,
+    "name": "Zavix Tower 2 Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Zavix Tower 2 is a challenging Party based roguelike with turn-based RPG about Dungeon Crawling through a tower. Recruit Heroes, Upgrade your Town and try to help your mysterious host unravel the mysteries within Zavix Tower!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657670/74445403879d8b234ed2ac3c581b7ba404114dd1/header.jpg?t=1783449828",
+    "coop": false
+  },
+  {
+    "appId": 4691200,
+    "name": "Puck's Pixelizer Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691200/748b1557e9469eaa9f984e78a3f82619a592b19e/header.jpg?t=1777678077",
+    "coop": false
   }
 ];
