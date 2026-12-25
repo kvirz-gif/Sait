@@ -31693,7 +31693,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DeadFront Demo is a 1-to-6 player co-op wave-based zombie survival shooter. Fight off hordes, upgrade weapons at the bench, buy perks from the mystery box, and survive the apocalypse!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338280/0f0afd44d4660029c47fb9b1bfa8fc256b4ab4e0/header.jpg?t=1796492701"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338280/0f0afd44d4660029c47fb9b1bfa8fc256b4ab4e0/header.jpg?t=1797946258"
   },
   {
     "appId": 5367540,
@@ -31783,7 +31783,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Bocage is a cozy isometric puzzle game where every farm piece has its own needs. Fill the grid tile by tile. Fence in the cow. Grow wheat around the windmill. Rethink each move as the constraints pile up. No timer, no game over.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374290/529b9aacc42b17cfda365dea826f79aee8fedda2/header.jpg?t=1796720175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374290/f3376de0b3d324e3ff5fe260144f80ab5830dab5/header.jpg?t=1798122693"
   },
   {
     "appId": 5408460,
@@ -31846,7 +31846,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A psychological horror game where you see and command the fate of living beings. Everything has an inevitable end, but who truly breaks the thread? What if your attempts to alter destiny are merely serving a far more terrifying design?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320490/f67ebadba4611ce1996db1dc1e1b6416980e2a63/header.jpg?t=1794154180"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320490/f67ebadba4611ce1996db1dc1e1b6416980e2a63/header.jpg?t=1798048106"
   },
   {
     "appId": 5372030,
@@ -42393,8 +42393,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Take the wheel in GTR - Garage Town Racing! Manage your garage, build and customize unique cars, challenge friends in PVP races, and create the ultimate workshop!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034980/header.jpg?t=1753302362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034980/header.jpg?t=1753302362",
+    "coop": true
   },
   {
     "appId": 3746260,
@@ -55443,8 +55443,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fan-made, fun-sized version of Samurai GUNN 2",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035660/header.jpg?t=1732125616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035660/header.jpg?t=1732125616",
+    "coop": true
   },
   {
     "appId": 3327370,
@@ -62400,8 +62400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Immerse yourself in a vibrant world overflowing with color and charm as you traverse mountainous woodlands to rejoin with your other half. Seek the aid of the forest as flowers and deer pick you up and carry you along on your journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034160/header.jpg?t=1724443513"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034160/header.jpg?t=1724443513",
+    "coop": false
   },
   {
     "appId": 3025320,
@@ -62526,8 +62526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Entries for the Champion of Hanny Crushing are now OPEN![Alice's Hanny Hanny Crush!] is a casual Hack &amp; Slash game featuring satisfying Hanny crushing!Please show no sympathy. Afterall, they are just ceramics. Share your results on social media to show off your Hanny crushing skills!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3036480/header.jpg?t=1724295760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3036480/header.jpg?t=1724295760",
+    "coop": false
   },
   {
     "appId": 2489560,
@@ -66108,8 +66108,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "“HakkanShogi-Matta-Ari!” is a simple game in which the player only has to look for anomalies in the playing field while playing Shogi. Scores will be added according to the number of turns, the number of abnormalities you found, and the number of victories or defeats in Shogi.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034970/header.jpg?t=1720294991"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034970/header.jpg?t=1720294991",
+    "coop": false
   },
   {
     "appId": 2848590,
@@ -66279,8 +66279,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a Turtle and duke it out in a game of Football. Use your gun to fly around the field or even shoot the ball.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3036380/header.jpg?t=1720094242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3036380/header.jpg?t=1720094242",
+    "coop": true
   },
   {
     "appId": 3065090,
@@ -66315,8 +66315,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chapatriste is an intense FPS that immerses you in an infernal world based on the Spanish Tercios of Flandes. Face hordes of skeleton soldiers in a dark and terrifying environment where survival depends as much on your aim as on your melee combat skills. Fight!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034590/header.jpg?t=1720084123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034590/header.jpg?t=1720084123",
+    "coop": false
   },
   {
     "appId": 3058180,
@@ -66711,8 +66711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "ZombCube is a first-person, cross-platform, zombie survival, wave based game. Play solo or with friends all over the world destroying the evil ZombCube's. Use teamwork, leadership, and skills to be the best and rank on the leaderboards.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035180/866964a47fd8e4f9773f1f707c0700275e65cf5b/header.jpg?t=1795666346"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035180/866964a47fd8e4f9773f1f707c0700275e65cf5b/header.jpg?t=1795666346",
+    "coop": true
   },
   {
     "appId": 2811830,
@@ -84533,15 +84533,6 @@ export const verifiedGames: Game[] = [
     "description": "The Phone Game is a chaotic physics game where you play an old phone, smash through playful levels, trigger chain reactions, use wild powerups, and launch revenge at Bobby who threw you away. Crazy combos, unlock APPs, collect cosmetics, and turn every world into a playground of chaotic destruction.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753440/a00d9025aede4d2e41fa7f90042c574a8bbbf56a/header.jpg?t=1785458510"
-  },
-  {
-    "appId": 4947600,
-    "name": "Melody Explorer Demo",
-    "kind": "demo",
-    "genre": "Audio Production",
-    "description": "Set the Scale. Follow your dopamine. Melody Explorer turns your QWERTY keyboard into an intuitive, harmoniously safe music production tool. Explore beautiful scales and chords instantly without formal training—zero wrong notes, endless creative inspiration.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947600/78ce3ad07a533cf513923798f3f20edef100bfae/header.jpg?t=1784353403"
   },
   {
     "appId": 4878360,
@@ -134895,6 +134886,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Step into a vibrant otome story where your choices shape relationships with a dog senior, rabbit professor, and cat office worker. Play the prologue demo and discover your first crush!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185860/603ac2701312aca9800a3cb31357c3fc73ecec01/header.jpg?t=1776823521",
+    "coop": false
+  },
+  {
+    "appId": 1213670,
+    "name": "Solitaire Forever II",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "3D solitaire includes Klondike, Eight Off, Miss Milligan, Simple Simon, Eliminator, and more",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1213670/header.jpg?t=1758182331",
     "coop": false
   }
 ];
