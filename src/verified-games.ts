@@ -34348,8 +34348,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Sort the Court like, where you play as a Demon Lord in a Dungeon. Fun and simple sound and art design. Make decisions by giving Yes or No answers to every creature that comes to you. Grow your Dungeon, keep your minions happy, earn Gold and be Good or Bad.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056660/204ab02b9d1f6c7a57670c4846d5e53c7fcff1ca/header.jpg?t=1797360396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056660/204ab02b9d1f6c7a57670c4846d5e53c7fcff1ca/header.jpg?t=1797360396",
+    "coop": false
   },
   {
     "appId": 4008720,
@@ -35906,7 +35906,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Ashes of Animara is a top-down ship combat campaign. You are the last survivor of Animara. The Nihilus Order drained your world, and Lia, the atomic AI in your ship, is the only voice still with you. This is not a war. This is vengeance.This demo is the first strike.Create a pilot. Build one ship in the hangar and paint it your way.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349510/cfc287a305cfa8b1387958cd000a143ffcbd5acb/header.jpg?t=1797111445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349510/d9c0e4e5b057a8eaf01ad3ae404a1b9c4eaa6e2b/header.jpg?t=1798129573"
   },
   {
     "appId": 5394420,
@@ -37399,8 +37399,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Gothic Clicker is a ARPG clicker with an emphasis on combat. Hunt and mine for ore, draw your sword and pray to the gods! Develop combat skills and crafts, upgrade weapons and gain gold. Perform harsh rites of rebirth to become stronger and fight ancient evil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055250/header.jpg?t=1797492676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055250/header.jpg?t=1797492676",
+    "coop": false
   },
   {
     "appId": 1850010,
@@ -63031,8 +63031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A multiplayer kitchen-simulator game where you can compete with your friends to find how who is the better chef! Create 10+ different types of pastries including: Waffles, Croissants, Pancakes and more!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056870/header.jpg?t=1722967085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056870/header.jpg?t=1722967085",
+    "coop": true
   },
   {
     "appId": 1199200,
@@ -63094,8 +63094,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Elementyle is a chess-like, turn-based strategy game where players claim tiles with unique pieces and element sets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056310/header.jpg?t=1790484670"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056310/header.jpg?t=1790484670",
+    "coop": true
   },
   {
     "appId": 3097450,
@@ -64156,8 +64156,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into the paws of two brave shar-pei sisters on a daring mission through Stray City. This captivating 2D platformer whisks you away on an adventure with Penny and Lou as they strive to rescue their cherished toys and lend a helping paw to stray puppies in need.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058000/f713e677511c91662cdc5fcf687aa5186566cfd9/header.jpg?t=1781919141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058000/f713e677511c91662cdc5fcf687aa5186566cfd9/header.jpg?t=1781919141",
+    "coop": false
   },
   {
     "appId": 3072100,
@@ -66037,8 +66037,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Honey Peach Clicker is a Clicker game, which you can keep click the honey peach to Relieves stress. And also, Honey Peach Coin (HPC) will drop after a period of time while the game runing. HPC can be used to exchange special items to Enrich your community inventory collection!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056370/header.jpg?t=1720422123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3056370/header.jpg?t=1720422123",
+    "coop": false
   },
   {
     "appId": 3058700,
@@ -66163,8 +66163,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the world of Giraffe Clicker – an addictive clicker game where every click brings you closer to a new giraffe! Tap the screen, earn points, and collect rare and unique giraffes, each with its own special traits and abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055390/header.jpg?t=1720288013"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3055390/header.jpg?t=1720288013",
+    "coop": false
   },
   {
     "appId": 3003660,
@@ -66181,8 +66181,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Banana Monkeys: The Ultimate Monkey Collection.Dive into the enchanting world of Banana Monkeys, where you collect whimsical, quirky monkeys every 3 hours and share the fun with friends through trading and exciting events. Join a vibrant community of collectors!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3057390/header.jpg?t=1721625992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3057390/header.jpg?t=1721625992",
+    "coop": false
   },
   {
     "appId": 3058200,
@@ -80531,15 +80531,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013210/2e9524a4d09f37e05da508c01de61e8842fd0b1d/header.jpg?t=1797420953"
   },
   {
-    "appId": 4960870,
-    "name": "Barnburners Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try old school 5 on 5 Arcade hockey for free! Lay big hits, deke through the defense, and score top shelf! Pick from four teams, take Seattle through a ten game Franchise season and the draft, or play against your friends locally or online!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960870/9742823e75f5d3b9d17669b43e3bd722022531a9/header.jpg?t=1796539724"
-  },
-  {
     "appId": 5006000,
     "name": "Tidy Up Together Demo",
     "kind": "demo",
@@ -81177,15 +81168,6 @@ export const verifiedGames: Game[] = [
     "description": "A twin-stick arena shooter where every run rebuilds the game itself. Collect pixels, survive the constant HP drain, and complete each upgrade checklist to COMPILE the next era — evolving from 1-bit monochrome all the way to 3D, one boss at a time.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997070/f4f8e9c2d0146e330ab4cf924f1a938671b98050/header.jpg?t=1785224320"
-  },
-  {
-    "appId": 4960520,
-    "name": "Grindbound Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A single-player, top-down 3D auto-looter set in a dark fantasy world. Explore dungeons, defeat enemies, collect randomized gear, and combine skills and equipment to create powerful builds. No complex controls or quick reflexes required.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960520/65327f7016bc88bd8332d1b1da3552dba3756e42/header.jpg?t=1788184440"
   },
   {
     "appId": 4886210,
@@ -84498,15 +84480,6 @@ export const verifiedGames: Game[] = [
     "description": "This demo is an early work-in-progress build of Dank Wizard Saga.Everything shown is still being developed and may change as the game continues to grow. I’ll be updating the demo regularly with fixes, improvements, new content, and bigger changes along the way.A major open-world overworld update is also coming soon.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4931940/b1d32004202dfa8efcc9a10e0c5881127ecc74c7/header.jpg?t=1793194635"
-  },
-  {
-    "appId": 4960160,
-    "name": "Wizard Tournament Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Wizard Tournament is a tower-building autobattler where every run is a puzzle of placement, economy, and magical item synergies.Dive into the free demo,  giving you the chance experience every element of the game with only ranked and co-op mode disabled.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960160/7cc666b713cb3e9eca96a087576c0369e01bc597/header.jpg?t=1789016462"
   },
   {
     "appId": 4916960,
@@ -123893,15 +123866,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 4961130,
-    "name": "Ember Camp Knight Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961130/90d6bbd72d845be1abc8957e7f92df88d458547d/header.jpg?t=1791248858",
-    "coop": false
-  },
-  {
     "appId": 5358620,
     "name": "Apocalypse Jumpers Demo",
     "kind": "demo",
@@ -134897,5 +134861,41 @@ export const verifiedGames: Game[] = [
     "description": "Survive the Hundred Years' War in 1355 France. A historical ensemble sandbox RPG demo featuring 1,015 real figures.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4619520/64a985759ccb71d848f639d96a6ff0dfb6e78f6d/header.jpg?t=1792060939",
     "coop": false
+  },
+  {
+    "appId": 1189650,
+    "name": "Post Scriptum CTG: Collectible Token Game",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Post Scriptum Collectible Token Game is a turn based strategy game, which is one of the entertainments that patrons have in taverns of the gloomy post-apocalyptic world Post Scriptum. The game is based on creating your own army of collectible coins, that turn into formidable warriors on the playing field",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189650/header.jpg?t=1726912970",
+    "coop": true
+  },
+  {
+    "appId": 1258950,
+    "name": "SWISCAPE",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Oh, my God! The planet has exploded. The aliens have all gone off somewhere. Everyone is waiting for your help. You manipulate a life-saving ball. Swipe and jump!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1258950/header.jpg?t=1585198449",
+    "coop": false
+  },
+  {
+    "appId": 1217880,
+    "name": "Recluses",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "More than 30 orthodox sectarians underground. They locked themselves in man-made caves. You're a negotiator. Your task is to rescue recluses before Apocalypse.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217880/header.jpg?t=1770725084",
+    "coop": false
+  },
+  {
+    "appId": 1255640,
+    "name": "吞噬追踪",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "完全免费的休闲网络游戏,游戏中也不存在内购内容.作者承诺该游戏将一直免费.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1255640/header.jpg?t=1583987174",
+    "coop": true
   }
 ];
