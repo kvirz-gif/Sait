@@ -39135,8 +39135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prepare to descend into the depths of Dungeon Reborn, a thrilling RPG dungeon crawler that will test your courage and cunning. Explore treacherous dungeons, battle hordes of fearsome foes, and uncover powerful loot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008960/927f96099b126c86e87d384342ed0668980bad5d/header.jpg?t=1763809736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008960/927f96099b126c86e87d384342ed0668980bad5d/header.jpg?t=1763809736",
+    "coop": false
   },
   {
     "appId": 3799310,
@@ -64029,8 +64029,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Whether you're a seasoned gamer looking for a new challenge or someone seeking a relaxing yet engaging experience, Cross Bow Quest promises to deliver an unforgettable adventure. Sharpen your skills, find your zen, and take on the quest of a lifetime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009600/header.jpg?t=1721639231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009600/header.jpg?t=1721639231",
+    "coop": false
   },
   {
     "appId": 3027820,
@@ -65964,8 +65964,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "THE WORST GAME OF ALL TIME :D In this game all you do is click until the center number becomes twelve, play this incredibly engaging experience for about 20 seconds then immediately forget about it’s existence",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008970/header.jpg?t=1720625789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008970/header.jpg?t=1720625789",
+    "coop": false
   },
   {
     "appId": 2199560,
@@ -67098,8 +67098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Solridge is an educational video game aligned with third-grade Common Core competencies. As the player, you will obtain gold by helping the townsfolk with their problems. If you want to save the village from disaster, you must continue gathering gold and growing stronger!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009330/header.jpg?t=1718321252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3009330/header.jpg?t=1718321252",
+    "coop": false
   },
   {
     "appId": 2967000,
@@ -67152,8 +67152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Perfect World is an anti-capitalist art platformer. It is an environmentalist parable that subverts player incentivization and proposes that a sustainable future exists if we declare “I have enough.” It is a hallucination, a dream, a nightmare.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008520/header.jpg?t=1749017770"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008520/header.jpg?t=1749017770",
+    "coop": false
   },
   {
     "appId": 2888340,
@@ -73067,15 +73067,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995160/72f041637252f7a9ed89048faa70a35f3f061a88/header.jpg?t=1794509515"
-  },
-  {
-    "appId": 4920830,
-    "name": "Market Manager Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Build and manage your own market. Fill the shelves, set prices, serve customers, manage online orders and grow your business. Hire employees, check stocks and turn your market into a large business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920830/ea6d2785d0294bf84ff4d52eef77455b120346f9/header.jpg?t=1796302790"
   },
   {
     "appId": 4728430,
@@ -80845,15 +80836,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895130/e747c814cca39d85cc913cef6ad7c313c38ba41f/header.jpg?t=1791074305"
   },
   {
-    "appId": 4921120,
-    "name": "The City Of Akhetaten Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The City Of Akhetaten highoctane Isometric Action RPG that seamlessly fuses fastpaced Hack Slash combat with deep survival resource gathering and sandbox base-building. Choose your class explore ancient lands build your village from scratch and survive against ruthless hordes across mystical realms!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921120/ef2d2e11a396c4413e24ebe384b15621411af0ce/header.jpg?t=1788864364"
-  },
-  {
     "appId": 4986980,
     "name": "Encryptid Demo",
     "kind": "demo",
@@ -85001,15 +84983,6 @@ export const verifiedGames: Game[] = [
     "description": "You complained to a strange roadside statue about being broke—and the next day, a jar of money appeared under your bed. How do you plan to spend this windfall? Of course, you’re free to squander every cent... as long as you can survive until tomorrow.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4883650/dc887ca272c29d63ab2c244ebe7914e4a9225646/header.jpg?t=1796311360"
-  },
-  {
-    "appId": 4921200,
-    "name": "Wall Street Tycoon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Try the free demo of Wall Street Tycoon: click your way from broke intern to your first fortune. Play the full early game up to your first prestige, hit the casino, and ride the markets. Love it? Wishlist the full game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921200/9a0fdb137a3b1f80ac1f58e58f839d899b568c45/header.jpg?t=1784091113"
   },
   {
     "appId": 4869140,
@@ -130498,15 +130471,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4920670,
-    "name": "Keeping Up Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920670/e1637f1548f64e4f8bc02d57f3bfe9bdd5c7b5e1/header.jpg?t=1792191449",
-    "coop": false
-  },
-  {
     "appId": 4937350,
     "name": "Mindscape Demo",
     "kind": "demo",
@@ -134895,6 +134859,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Zombie Survival Game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340910/header.jpg?t=1593673444",
+    "coop": false
+  },
+  {
+    "appId": 4550910,
+    "name": "The Road of Dust and Sorrow Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Dive into a story-driven survival-horror adventure inspired by classics like Resident Evil and Silent Hill. A miracle crop designed to end famine became humanity’s ruin. It twisted people into feral creatures called Dusters, hollowed out by a chemical addiction and driven by primal hunger.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4550910/d758f92bd5427cbec1167c90e96f177a44c2aca3/header.jpg?t=1792137648",
+    "coop": false
+  },
+  {
+    "appId": 4670100,
+    "name": "Formula: RPG Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Experience the story of a struggling team facing bankruptcy in this RPG-themed Racing Sim. Upgrade and tune your car, level up your driver and challenge the competitive world of open-wheel racing. Balance race setup strategies and character progression to find the fastest way around the track.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4670100/2b4cfa98208f8463f1d2b167b4370de00608daf0/header.jpg?t=1777367783",
+    "coop": false
+  },
+  {
+    "appId": 4533090,
+    "name": "Algorithm Prescription Demo",
+    "kind": "demo",
+    "genre": "Simulation",
+    "description": "Xenoria: a city run by AI where reputation, profession, and love are decided by your empathy score. Koh works at Xenoria Hospital, but a transfer to a new department means she's now in charge of creating a PR brochure. The demo has a story that won't be in the main game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4533090/6d96c96a108544d048df89e3ef6f785e2fb2d91f/header.jpg?t=1782984090",
+    "coop": false
+  },
+  {
+    "appId": 4559440,
+    "name": "Phantacall Realm",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A unique game that fuses the “Memory card” card-matching mechanic with RPG. By flipping cards to looting treasures, and synthesizing cards. Your gift of memory may grant you fortune, but true progress comes from mastering skills, wielding relics, and relying on strategy.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559440/362f3fe48d3d1c6daaaae784d802042c02bf007c/header.jpg?t=1785900121",
     "coop": false
   }
 ];
