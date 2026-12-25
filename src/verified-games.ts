@@ -19515,7 +19515,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meow My Crop! is a cozy farming mini-game where every keystroke and click makes your crops grow. Team up or sneak around to steal your friends’ fruits, then trade your hard-earned harvest for cute decorations to style your own little plot.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201710/678c585b5fcbaa1d0adb974fb8f3cd8c573c24e2/header.jpg?t=1793344643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201710/cbafaa7b360f6f78b0cd28f3c6dee87c40c46005/header_alt_assets_4.jpg?t=1798101018"
   },
   {
     "appId": 3871960,
@@ -63362,8 +63362,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Emerald Dreams: Sanity - Platformer Quest is an exciting 2.5D platformer and adventure Metroidvania that takes you on a journey through mysterious worlds. The game offers a rich story set in a dark fantasy universe where every decision you make can lead to one of multiple endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987640/header.jpg?t=1728486481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987640/header.jpg?t=1728486481",
+    "coop": false
   },
   {
     "appId": 3050180,
@@ -66953,8 +66953,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Under the tyranny of the four-throated, magic collapsed and darkness fell. Irang embarks on a journey to find her missing family and uncover her birth's secret. In a Metroidvania-style adventure, she explores a decayed world, enhances envoy powers, and aims to restore the lost light.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987730/header.jpg?t=1718643692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987730/header.jpg?t=1718643692",
+    "coop": false
   },
   {
     "appId": 3005540,
@@ -67439,8 +67439,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Akio's accidental encounter with &quot;Horatio’s Life&quot; leads to a mysterious journey intertwining his past with a parallel world. Unravel secrets, confront otherworldly threats, and uncover the truth in this atmospheric adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987620/header.jpg?t=1717813061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987620/header.jpg?t=1717813061",
+    "coop": false
   },
   {
     "appId": 2928430,
@@ -67934,8 +67934,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "ESCAPE! Collect the 5 tools and escape from this creepy attic. Keep the score high by avoiding ghosts and collecting the ghost diamonds, but keep in mind with every diamond you collect, more ghosts will appear and they will become harder to avoid.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987680/header.jpg?t=1717140850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987680/header.jpg?t=1717140850",
+    "coop": false
   },
   {
     "appId": 2945260,
@@ -68015,8 +68015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A short first person wave defense surrounding mutant creatures invading your town. Collect materials and fire power from the hardware and gun store, build traps to defend yourself, and survive 6 nights. Comes with Unreal Engine 5 project files.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987480/header.jpg?t=1725632402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987480/header.jpg?t=1725632402",
+    "coop": false
   },
   {
     "appId": 2668450,
@@ -68150,8 +68150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "School simulation game 2022 edition. A school simulator game that recreates a girls' school with cherry blossoms on a small anime-style island. You control the yandere-like protagonist and attend classes, participate in club activities, buy sweets, and go to the beach.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987580/header.jpg?t=1749879156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987580/header.jpg?t=1749879156",
+    "coop": false
   },
   {
     "appId": 1203650,
@@ -130614,15 +130614,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4899420,
-    "name": "Columbine Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "&quot;One ending gives rise to the next wish.&quot; A dark story-driven 2D shooter with multiple endings.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899420/5013be5e77e2af667bc69ed64e141251b3abd0f9/header.jpg?t=1784279412",
-    "coop": false
-  },
-  {
     "appId": 4920670,
     "name": "Keeping Up Demo",
     "kind": "demo",
@@ -134894,6 +134885,15 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Bubble With Djealy Its a bubble game Shoot the bubbles and by 3 bubbels or more they wil remove and you get points",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289300/header.jpg?t=1639035641",
+    "coop": false
+  },
+  {
+    "appId": 4547210,
+    "name": "Violeta Artificial Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "A visual novel about identity and social validation. Step into Violeta’s life and make choices that shape who she really becomes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4547210/2b2e6d2fc94e325d5889e513b6c40e2e58175940/header.jpg?t=1777821978",
     "coop": false
   }
 ];
