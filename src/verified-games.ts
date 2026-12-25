@@ -43520,7 +43520,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lock, Load, Click. A slick clicker game where every click pulls the trigger. Earn shells, unlock wild gun cosmetics, and stack permanent multipliers. Simple to play, hard to quit. Lock, load, and click your way to glory.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655710/c900b8773972ab74f9f23865726b105bba2b90be/header.jpg?t=1785557526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655710/ede75c7e24101befb219868c54fda7c503ae4f91/header.jpg?t=1798069136"
   },
   {
     "appId": 3140860,
@@ -54058,8 +54058,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to a playful world of childhood memories!🐱 In this fun hidden-object game, your task is to find all the cats, carefully sketched as if by hand in your favorite drawing notebook. Good luck finding them all! 🐾",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072880/header.jpg?t=1735567332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072880/header.jpg?t=1735567332",
+    "coop": false
   },
   {
     "appId": 3361770,
@@ -54508,8 +54508,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "BOGX emerges from the shadows as a captivating dark-themed Action RPG, marking a thrilling continuation of the Blade of God saga. From Game, Beyond Game. Inheritor, the gods lie vanquished in twilight— You stand as the last sentinel.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074440/header.jpg?t=1755066565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074440/header.jpg?t=1755066565",
+    "coop": true
   },
   {
     "appId": 2339610,
@@ -55930,8 +55930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;West Journey&quot; is an action-adventure game brimming with mystery and challenge, transporting players into an ancient world rich with legend. Here, along the ancient west wind trail, history stretches back eons, concealing countless undiscovered secrets and treasures.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074410/3996f780905c15b43d1efd7771711e3b35af6464/header.jpg?t=1787278206"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074410/3996f780905c15b43d1efd7771711e3b35af6464/header.jpg?t=1787278206",
+    "coop": false
   },
   {
     "appId": 2994920,
@@ -57901,8 +57901,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Kajipeet is a local multiplayer game for 2 to 4 players. In this game you will have to try on the role of a marshmallow/bober/stick samurai and show your friends who is the main marshmallow here. Katanas, maps, bonuses and a lot of fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074230/header.jpg?t=1791899538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074230/header.jpg?t=1791899538",
+    "coop": true
   },
   {
     "appId": 2876550,
@@ -62833,8 +62833,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "5 Crowns is a free turn-based tactical RPG inspired by Fire Emblem: Radiant Dawn. Discover the kingdom of Bianké through multiple characters, factions, and perspectives, and take part in battles with varied objectives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074660/7f72b4cd7be8337916d51319d36cd104b60b600e/header.jpg?t=1794865182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074660/7f72b4cd7be8337916d51319d36cd104b60b600e/header.jpg?t=1794865182",
+    "coop": false
   },
   {
     "appId": 3101720,
@@ -63751,8 +63751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Earn drops for your Steam inventory just by keeping Broccoli open! Collect 128 animated broccolis across 12 rarities, from Common to the one and only Eternal. Craft them, equip your best one, buy upgrades and climb the leaderboards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073460/e45ed10d6f136d639099f358e48a29a8bc773f9c/header.jpg?t=1796144090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073460/e45ed10d6f136d639099f358e48a29a8bc773f9c/header.jpg?t=1796144090",
+    "coop": false
   },
   {
     "appId": 3085950,
@@ -63958,8 +63958,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a game where you guide this crazy looking horse through hurdles to try and gain the best score you can! As you Flap through the game you collect sugar cubes which you use in the shop to buy upgrades to get even better scores an even more sugar cubes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072280/header.jpg?t=1724688336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072280/header.jpg?t=1724688336",
+    "coop": false
   },
   {
     "appId": 3076520,
@@ -64093,8 +64093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Have you ever wanted an idle game without all the pesky obstructions like gameplay and graphics? Introducing Idle Game Simulator! Is it a game? No, it is a very serious and deep simulator. This is idle in its purest form, watch number go up without having to do anything at all!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073860/header.jpg?t=1738596139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073860/header.jpg?t=1738596139",
+    "coop": false
   },
   {
     "appId": 3070890,
@@ -64138,8 +64138,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This virtual table top (VTT) is designed specifically for in-person play on a TV or monitor. Easily import maps into your library, format them, and add them to your campaign. Maps are then displayed along with fog of war, digital tokens, grid overlay, and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073720/3c5c6f3f0aee8819ed9e34a017262a21a1e2d976/header.jpg?t=1792215778"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073720/3c5c6f3f0aee8819ed9e34a017262a21a1e2d976/header.jpg?t=1792215778",
+    "coop": true
   },
   {
     "appId": 2875640,
@@ -80745,15 +80745,6 @@ export const verifiedGames: Game[] = [
     "description": "Incremental game with a calm visual and audio atmosphere. In this demo, you play with numbers by collecting more coins and bills each day. Your goal is simple. Beat debt and interest by turning the trend around. To do this, spend your daily earnings on a skill tree and unlock new possibilities.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996210/8692b9bbffaad41d4424ed5c6ef2c2decb1a3d7a/header.jpg?t=1793966461"
-  },
-  {
-    "appId": 4991450,
-    "name": "FRAGLINE: Esports Manager Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Build an esports org from a scrappy roster into a world champion. Scout raw talent, design your own set plays, and outcoach rivals who adapt to your tactics. Grind from open qualifiers to grand finals in a scene where every win and loss makes headlines.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991450/1ba42a7ac7fe1bdc95f4d9e1531613491a219059/header.jpg?t=1792706088"
   },
   {
     "appId": 4799650,
@@ -129077,15 +129068,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4990810,
-    "name": "1930: Farm Manager Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990810/0a672447d3e165383e704410e5ce41279bb1d1cb/header.jpg?t=1786090237",
-    "coop": false
-  },
-  {
     "appId": 2308520,
     "name": "PoPuP",
     "kind": "free",
@@ -129425,15 +129407,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Arrange cubes, match the shadows, and solve relaxing 3D spatial puzzles.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980320/2c9c66d482cc36219a6c741ac56a892eb5041e3a/header.jpg?t=1786095793",
-    "coop": false
-  },
-  {
-    "appId": 4991740,
-    "name": "Combo Break Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Combo Break fuses the hypnotic pull of a peg-bouncer with roguelite deckbuilding. Load your board with special pegs, chain their effects into screen-filling combos, and watch the payouts explode. One more ball. One bigger combo. One perfect board.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991740/bfd8d6f3ad6b1749d6fbb4ccbb36bccdb652dc44/header.jpg?t=1785353375",
     "coop": false
   },
   {
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of ExoFlora: First Seeds. Play the first two chapters, then keep growing as long as you like: alien plants in an abandoned greenhouse, reactions between neighbors, your first hybrids and robot spheres that bring home new seeds.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4427110/2c4c02e5266579a874e785261e41e8f51899deac/header.jpg?t=1795037511",
+    "coop": false
+  },
+  {
+    "appId": 1200860,
+    "name": "The Good Time Garden",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Explore a throbbing pink world full of strange naked creatures to gather food for your friend in this short, surreal experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1200860/header.jpg?t=1721055245",
+    "coop": false
+  },
+  {
+    "appId": 1089570,
+    "name": "AO Tennis 2 Tools",
+    "kind": "free",
+    "genre": "Sports",
+    "description": "Get ready for AO Tennis 2 with the incredible AO Tennis 2 Tools. Through this, give yourself a head start by creating all your players, venues and much more!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089570/header.jpg?t=1725351528",
+    "coop": false
+  },
+  {
+    "appId": 1157120,
+    "name": "Zombie Season",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Zombie Season is an Open World FPS, made for Oculus Rift. Walk, drive or fly around Pine City, find some weapons and try to stay alive!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157120/header.jpg?t=1586937365",
     "coop": false
   }
 ];
