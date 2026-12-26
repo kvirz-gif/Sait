@@ -33028,8 +33028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tale Smiths invites players to explore the literature, folklore, and traditions of Northern Europe. Journey through authentic 3D worlds, meet lifelike characters, and engage with stories using camera-based motion controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3160560/79a58727934ff6c6f93f42137088c6ab6801376e/header.jpg?t=1787048640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3160560/79a58727934ff6c6f93f42137088c6ab6801376e/header.jpg?t=1787048640",
+    "coop": false
   },
   {
     "appId": 4093920,
@@ -43351,8 +43351,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pocket Garden is a super cute little indie game where you can build the coziest gardens and have the best time ever! No worries about resources, fighting, or health. Just sit back, relax, and enjoy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161430/9d8d2c6a52a5f8b99e05e0d35a15a1015c97c6c2/header.jpg?t=1768765458"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161430/9d8d2c6a52a5f8b99e05e0d35a15a1015c97c6c2/header.jpg?t=1768765458",
+    "coop": false
   },
   {
     "appId": 3683690,
@@ -53881,8 +53881,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tactical multiplayer FPS created by a solo developer as a passion project. Featuring a fully destructible, block-based environment. Gather resources to produce weapons, ammo, and vehicles. Play multiplayer PVP/co-op or singleplayer with bots.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161460/header.jpg?t=1748667134"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161460/header.jpg?t=1748667134",
+    "coop": true
   },
   {
     "appId": 3281960,
@@ -58381,8 +58381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "VHS Collection: Goodnight Me is a short horror game where reality blurs with nightmares over five eerie days. Experience strange events, unsettling dreams, and unravel a chilling mystery in a remote house. Can you survive the madness, or will the nightmare consume you?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162060/b9c3220b1c24b6f4e250668cfbf25ce82f2036ae/header.jpg?t=1757439674"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162060/b9c3220b1c24b6f4e250668cfbf25ce82f2036ae/header.jpg?t=1757439674",
+    "coop": false
   },
   {
     "appId": 3258800,
@@ -58750,8 +58750,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A retro point-and-click horror adventure game that tests the boundries of the genre! In this &quot;found-footage&quot; horror game you have to navigate the rooms and hallways of the mysterious Narrow Woods Hotel. Collect keys and items and use them to find your way out.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3160240/header.jpg?t=1728628050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3160240/header.jpg?t=1728628050",
+    "coop": false
   },
   {
     "appId": 3178830,
@@ -59263,8 +59263,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hello! Hey! Yeah, you! The one behind the computer! Welcome to We are Blob, a chill and cozy point-and-click game that follows our main hero...BLOB! Help Blob navigate their new job as a game developer while trying not to get fired. You only have ONE week to finish this game so...no pressure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161290/header.jpg?t=1745701363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161290/header.jpg?t=1745701363",
+    "coop": false
   },
   {
     "appId": 3082140,
@@ -65225,15 +65225,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121020/00de902be6f819eded313f2eae7cb67d637c0e32/header.jpg?t=1789137066"
   },
   {
-    "appId": 5065360,
-    "name": "Night Portable Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A free demo of Night Portable, a night-shift survival horror set in a 2000s secondhand game store. Clean, restock, and survive until 6 AM. Play three retro handheld games to earn items for the 3D store. The threat keeps moving while you play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065360/59af81ef396e18db5e7368baf2bc76a2d4fe1c9f/header.jpg?t=1788670419"
-  },
-  {
     "appId": 4621770,
     "name": "Misplaced Demo",
     "kind": "demo",
@@ -65357,7 +65348,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Run a space freight company from the dispatcher's desk. Buy ships from five rival yards and plan every burn they make, from the smelters on Mercury out to the moons of Saturn. Your captains fly them, and when something breaks on the way, you're the one who sorts it out.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188890/66efa7da1af5ba5a465cabf488de90604f079090/header.jpg?t=1796328292"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188890/66efa7da1af5ba5a465cabf488de90604f079090/header.jpg?t=1798234760"
   },
   {
     "appId": 5179180,
@@ -65429,7 +65420,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Play solo or in two-player online co-op in this free retro FPS demo. Try seven Lockdown waves and three Infiltrate floors with Skyguard, Breacher, and Deadeye.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153150/94d2df0557a3fe5058d814bd4f301a2470c12255/header.jpg?t=1797013882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153150/94d2df0557a3fe5058d814bd4f301a2470c12255/header.jpg?t=1798289101"
   },
   {
     "appId": 5061500,
@@ -65582,7 +65573,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Build a squad of evolving cats in this free tactical roguelite deckbuilder demo. Share one hand across your team, combine cards and Cat Toys, and explore all three floors. Play manually or use Auto Play. Progress from Normal difficulty through Challenge 2.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/68a2a09b287f870c0da6fb242d0bd3e6f9c61ef3/header.jpg?t=1797796674"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191010/68a2a09b287f870c0da6fb242d0bd3e6f9c61ef3/header.jpg?t=1798151780"
   },
   {
     "appId": 5166320,
@@ -76401,15 +76392,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070000/919495b577265abd49c17e0f3000bbedd7341177/header.jpg?t=1791456159"
-  },
-  {
-    "appId": 5065140,
-    "name": "Robo Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5065140/83a591fa456fabc32aee49e384c6c24c54d98edb/header.jpg?t=1786641730"
   },
   {
     "appId": 5011290,
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "Follow along with the adventures of Dulce as she finds new friends, new fun, and maybe even romance in the world of Dragon Connection, a hot new augmented reality mobile game.A, short, sweet free all-ages GxG visual novel featuring cute girls, friendship, and romance!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034880/header.jpg?t=1556045385",
     "coop": false
+  },
+  {
+    "appId": 4464660,
+    "name": "DEAD COLOR Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "How many rounds can you last? DEAD COLOR is a minimalist survival roguelike where every second counts. Face growing waves of aliens, manage your resources and try to survive another round alone or in local co-op.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464660/b9ee378cb93beabe0d2564af5ea69436f0311054/header.jpg?t=1772740765",
+    "coop": true
+  },
+  {
+    "appId": 4335770,
+    "name": "Loss Prevention Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Loss Prevention is a social deduction game where you can shoplift your local grocery store with up to five friends. Experience the joy of petty crime as a shoplifter, or keep your eyes peeled for suspicious activity as the shopkeeper. Can you grab all the items on the shopping list?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4335770/2d3f7be9bc56f692ec8492f133a7df3bd1e0ced4/header.jpg?t=1781694109",
+    "coop": true
   }
 ];
