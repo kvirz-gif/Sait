@@ -29535,8 +29535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bring your best weapon, this is a massive, ancient structure designed for one purpose: trapping the unwary. This isn't just a maze; it's a living entity, and you are its prey in this action/adventure game !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107140/b649256394265a89ce4472334989a822c38e5828/header.jpg?t=1770146213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107140/b649256394265a89ce4472334989a822c38e5828/header.jpg?t=1770146213",
+    "coop": false
   },
   {
     "appId": 4189740,
@@ -36386,15 +36386,6 @@ export const verifiedGames: Game[] = [
     "description": "Unregistered Scene is a Minesweeper-style anomaly deduction game. As Agent 03, an insurance company agent, investigate scenes where records no longer match reality. Work with a mysterious assistant to identify anomalies and uncover hidden rules.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621760/5af3ead6ee89cdb416f3b9dbc6af990266994660/header.jpg?t=1792504998"
-  },
-  {
-    "appId": 5023900,
-    "name": "Elemental Bomb Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Elemental Bomb‌ is a survivor-like game blended with Bomberman elements. You play as a mushroom in the forest, defeat slimes using bombs, collect drops and wave-clear rewards to grow stronger, and ultimately disrupt the slimes' ritual.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023900/b70204053b3df47ec25f0a99ff583f216e991278/header.jpg?t=1796001559"
   },
   {
     "appId": 5348700,
@@ -50064,8 +50055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "From the genre-defining RTS franchise Command &amp; Conquer comes a unique, free-to-play strategic warfare MMO experience!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106530/header.jpg?t=1779987545"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106530/header.jpg?t=1779987545",
+    "coop": true
   },
   {
     "appId": 3229020,
@@ -53053,7 +53044,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4812920/a87441dad0ebf16c18d90a234cbbd9bac2cf57c5/header.jpg?t=1790493166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4812920/a87441dad0ebf16c18d90a234cbbd9bac2cf57c5/header.jpg?t=1798260364"
   },
   {
     "appId": 5291170,
@@ -53224,7 +53215,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Borrowed Flesh, a body-horror deckbuilding roguelike where your whole party shares one deck. When a hero falls, every card they carried dies with them. Play the entire first act: start with 3 broken souls and earn 2 more by beating the act's boss.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902720/a990e29f3816670c0d780cc7ae23e977abea79ec/header.jpg?t=1796729142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902720/a990e29f3816670c0d780cc7ae23e977abea79ec/header.jpg?t=1798223855"
   },
   {
     "appId": 5217970,
@@ -53584,7 +53575,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "&quot;Wait, this is a game?&quot; A puzzle game played inside a file explorer. Rename files, change extensions, show hidden items and switch view modes to escape each folder your own way. 30 stages, and every fifth one is a .zip that demands all of it at once.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250640/60c74e67d527ff9290222f0f6730a641c4183942/header.jpg?t=1790314190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250640/60c74e67d527ff9290222f0f6730a641c4183942/header.jpg?t=1797916862"
   },
   {
     "appId": 4975080,
@@ -53620,7 +53611,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "This is an asymmetrical multiplayer horror game. Play a 3-minute game of hide-and-seek in an abandoned school at midnight. With only the beam of a flashlight to guide them through the darkness, the children must play KAKUREONI and bring the Ritual of Reincarnation to an end.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052020/e7678f8263a61ff10130393f8c8f7aec4ca8d7fa/header.jpg?t=1792260243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052020/faed03d084e58ac14119d959b35005b6440e3947/header.jpg?t=1798110729"
   },
   {
     "appId": 5196530,
@@ -58020,8 +58011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Until Oblivion is an atmospheric narrative game that follows 17 year old nobody Emma Wilson as she tries to rekindle a dying relationship in a dying world. Join her in an increasingly nightmarish Halloween party and find out if anything (or anyone) is worth anything at all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106660/header.jpg?t=1783322373"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106660/header.jpg?t=1783322373",
+    "coop": false
   },
   {
     "appId": 2977770,
@@ -59001,8 +58992,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Use your mouse to balance a cake that wobbles with every step in this horror game. Escape twisted beings and overcome dangerous traps, uncover the mystery behind the cake, and see the story through to its conclusion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107680/3c781d089e14fe5bc39c8b9e9410378df4cb7e5c/header.jpg?t=1787266134"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107680/3c781d089e14fe5bc39c8b9e9410378df4cb7e5c/header.jpg?t=1787266134",
+    "coop": false
   },
   {
     "appId": 3151160,
@@ -62529,8 +62520,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A relaxing, 2.5D side-scrolling short game set in a unique steampunk/fantasy environment. Find your way through vast fields, magical forests, and giant gears in a steaming factory to reach the twisted circus where your friend is locked up. Jump, find switches, push boxes around to get there.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107250/header.jpg?t=1725002095"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107250/header.jpg?t=1725002095",
+    "coop": false
   },
   {
     "appId": 2485090,
@@ -62754,8 +62745,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Play with 6 unique decks and fight your way through a gauntlet of foes. Not only do you need to fight to survive, but also pull off combos to maximize your spectacle points and please the crowd. Can you make it to the final boss and emerge victorious?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106750/header.jpg?t=1723623690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106750/header.jpg?t=1723623690",
+    "coop": false
   },
   {
     "appId": 3121970,
@@ -63069,8 +63060,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Frog isn't just another low effort clicker game, We're committed to creating an experience that the community loves. We regularly add new features and frogs based on community feedback, ensuring that the game continues to evolve and stay exciting. Frog is built to stay for the long run!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105760/header.jpg?t=1723650757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105760/header.jpg?t=1723650757",
+    "coop": true
   },
   {
     "appId": 3077030,
@@ -63204,8 +63195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Upon abandoning your previous life, you find your past has finally caught up to you. Your world has gone dark, and you aren't alone. You must use your eyes to navigate through the dark and uncover the truth of the Meyer City Prison. You can't escape your inner demons. Your end is near.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108490/header.jpg?t=1722609203"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108490/header.jpg?t=1722609203",
+    "coop": false
   },
   {
     "appId": 2469990,
@@ -128260,15 +128251,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5022760,
-    "name": "Davy bones Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Davy Bones is a strategic roguelike Yacht Dice game. Players roll dice for points and gold, purchasing relics and consumables to create synergies. As you progress, you must adapt to challenging bosses whose unique mechanics nullify specific dice faces or scoring categories.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022760/af558836773748033eeb04ebe6a0292eb43cac5b/header.jpg?t=1790040818",
-    "coop": false
-  },
-  {
     "appId": 5051170,
     "name": "Warehouse Chaos Simulator Demo",
     "kind": "demo",
@@ -128881,15 +128863,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5022450,
-    "name": "Wordventures: The Vampire Pirate Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "On the night of the full moon, a handful of children have seemingly disappeared in the sleepy seaside town of Mistyvale Oaks. Solve word search puzzles to track down leads, uncover clues, and solve the mystery of the ghost ship in this narrative puzzle adventure game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022450/2fa226ae1529507dab2347126eaa3f7ccf2049f6/header.jpg?t=1785940415",
-    "coop": false
-  },
-  {
     "appId": 753970,
     "name": "Mafia Clicker: City Builder",
     "kind": "free",
@@ -128905,15 +128878,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Starving Shadows is a dark fantasy rpg where you must devour your enemies, but every meal changes you.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839980/132eeb3784b4cc7a3b3921fa3c3ac0e299b8f726/header.jpg?t=1785918629",
-    "coop": false
-  },
-  {
-    "appId": 5023040,
-    "name": "Journey to Echo Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023040/c54701ff6bc171cd56d7798b425c832307f5511a/header.jpg?t=1789460670",
     "coop": false
   },
   {
@@ -134898,6 +134862,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Tower of Elyndium is a single-player action RPG featuring souls-like combat, where you ascend a mysterious tower. Face challenging enemies and bosses while exploring puzzle-filled floors and uncovering the secrets hidden at the tower’s peak.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4499750/147d2373e42f6073cc4e1e2fd27188a75295fa69/header.jpg?t=1774469333",
+    "coop": false
+  },
+  {
+    "appId": 1133570,
+    "name": "Shining Starter",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Game development project.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133570/c25bee04502cfa0f962be592ee34c3e048238dbc/header.jpg?t=1797997827",
+    "coop": false
+  },
+  {
+    "appId": 467650,
+    "name": "Demolition",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Have enough of the day? Need some escapism? Go blow up some stuff to relieve the stress but don't break anything or real.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/467650/header.jpg?t=1695402797",
+    "coop": false
+  },
+  {
+    "appId": 1120960,
+    "name": "Crafting Block World",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Crafting Block World is an adventure with sandbox elements that will help you build your ideal world!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120960/header.jpg?t=1757965964",
+    "coop": false
+  },
+  {
+    "appId": 950260,
+    "name": "Divenia",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Divenia is a Retro-Futuristic Hard-to-Beat Action Sidescroller with Comic Style Graphics and SciFi Story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950260/header.jpg?t=1594407256",
     "coop": false
   }
 ];
