@@ -39256,8 +39256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "经典军团自走棋来了，这是一款多人PVP策略游戏，融入了类Rogue和自走棋元素。玩家需要为自动战斗的军团搭配合适的英雄指挥官,神器和法术，最终击败所有玩家夺得冠军",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177210/b9525357c8b0564eefc67e93d0916fb4930fa5fc/header.jpg?t=1764611406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177210/b9525357c8b0564eefc67e93d0916fb4930fa5fc/header.jpg?t=1764611406",
+    "coop": true
   },
   {
     "appId": 3827510,
@@ -44586,15 +44586,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199370/d9ed6748295c9ac46bdaf96a86b014cbf4012d02/header.jpg?t=1791297568"
-  },
-  {
-    "appId": 5076370,
-    "name": "Tower And Dragon Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Retro back to the year 1977! With the Commodore PET, computers finally became accessible to the masses.It only had 8K.Explore the PET with unprecedented depth as you play the 2D RPG. You play the warrior Frederick, driven by steel, dreams, &amp; conviction. The Demo is limited to zone 0 and the village.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076370/efaa3187151511df58f1936b5a6a71e1fef30465/header.jpg?t=1794230329"
   },
   {
     "appId": 5321980,
@@ -53728,8 +53719,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "REVEREX: DX is a 2-player asymmetric experience that blends platforming action and microgames on a visually stunning trip through the mind. Don the roles of Lab Technicians operating an experimental Coma Treatment device, explore the deepest reaches of the subconscious and rescue your patient!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177380/header.jpg?t=1745720170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177380/header.jpg?t=1745720170",
+    "coop": true
   },
   {
     "appId": 3295240,
@@ -55474,8 +55465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into fast-paced WWII combat with Frontline Inferno! Choose your side and engage in chaotic, arcade-style battles with dynamic respawns, customizable loadouts, and vibrant low-poly visuals. Join the fight and dominate the battlefield!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177070/header.jpg?t=1738975539"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177070/header.jpg?t=1738975539",
+    "coop": true
   },
   {
     "appId": 3287610,
@@ -57539,15 +57530,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5058200/ad532e11adadc54d3688dfbe82056ca3385d6a36/header.jpg?t=1795418691"
   },
   {
-    "appId": 5076090,
-    "name": "窗台世界（Sill World） Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Demo saves carry over into the full game. A desktop wallpaper engine, a catgirl companion, and a focus tool. Grow flowers, keep fish, decorate, and press flowers, with over 1,000 collectibles. Almost everything is yours to customize.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076090/541a91a9e74c06f620c9bc9bd6423241f01a36b8/header.jpg?t=1795269778"
-  },
-  {
     "appId": 5077950,
     "name": "Space Gnomes Demo",
     "kind": "demo",
@@ -57706,8 +57688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "COME TO THIS COZY FARM! Plant crops, take care of the plants, go fishing, or whatever you prefer, but have a good time! But be carefull, they say that strange things are happening in the area...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177920/header.jpg?t=1739795156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3177920/header.jpg?t=1739795156",
+    "coop": false
   },
   {
     "appId": 3091660,
@@ -58345,8 +58327,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short, interactive visual novel set in the mid-19th Century, in which a poet fights against time as she's writing the most important work of her life. Poetry is the answer, but what is the question?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175910/header.jpg?t=1791494140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175910/header.jpg?t=1791494140",
+    "coop": false
   },
   {
     "appId": 2250690,
@@ -59560,8 +59542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a roguelike game with card battles as its core. Players need to play as a vampire ancestor to resist the attacks of a large number of adventurers and defeat three great heroes to achieve ultimate victory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178660/header.jpg?t=1727077582"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178660/header.jpg?t=1727077582",
+    "coop": false
   },
   {
     "appId": 3157070,
@@ -60064,8 +60046,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gridlink is a fun, minimalist puzzle game with a simple premise - connect the numbers on a square grid with a single, continuous line that traverses all squares and does not cross itself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3176800/header.jpg?t=1726777824"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3176800/header.jpg?t=1726777824",
+    "coop": false
   },
   {
     "appId": 2595850,
@@ -60208,8 +60190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In a stage where swords, machines, and ponytails appear in modern society A school love comedy visual novel in which you can enjoy a love story This is the third installment of the Gekko series. In this work, you can enjoy the love story of “Yurihime,” the protagonist's older sister and teacher.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175700/header.jpg?t=1730820427"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175700/header.jpg?t=1730820427",
+    "coop": false
   },
   {
     "appId": 3101710,
@@ -68912,7 +68894,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Recruit legendary summons, crush endless hordes and take down brutal bosses. Grow through 300+ upgrades, skills and allies, then put your build to the test in Endless - or in Ascension, a roguelite mode where every run starts from nothing and every card you pick shapes the climb.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/52373f88cf8f768d0aed2dfc2aac5a25b2ce4c5f/header_alt_assets_0.jpg?t=1796678389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/ec76e31a558e3afee9a25b319957b7771766fd70/header.jpg?t=1796678389"
   },
   {
     "appId": 5166640,
@@ -68957,7 +68939,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Your burger was stolen. Now everyone pays. Dash through fast-paced retro-inspired levels, chain kills to survive, unlock new weapons and upgrades, battle dangerous mafia enemies, and fight your way to the final boss in this adrenaline-fueled FPS.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085860/fb3009555157727843dc36f552124e699fac9886/header.jpg?t=1792253538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085860/fb3009555157727843dc36f552124e699fac9886/header.jpg?t=1798043300"
   },
   {
     "appId": 5120060,
@@ -69218,7 +69200,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "FAIRWIND is a relaxing open-world sailing game about delivering cargo to distant ports. Deliver cargo, trade with merchants, upgrade your ship and discover new islands as you build trade routes across a vast archipelago. Play alone or with friends in 4-player co-op!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5091940/e86206578d3bcbf92edf7952616aad21793b6b3c/header.jpg?t=1787939765"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5091940/573614bf375cf62a9dd2d5bcef9a7f064556288a/header.jpg?t=1797990700"
   },
   {
     "appId": 5118890,
@@ -69506,7 +69488,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Digital Hunger is a first-person investigation horror game You've seized the personal computer of a serial killer known only as &quot;Blackbeard&quot; Dig through his files, photos, emails and hidden folders crack his passwords and follow the trail across a haunting recreation of the late 90s Israeli internet",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081840/86d02aaa96d8704a4244a0d5299e30d6997a86a2/header.jpg?t=1787772986"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081840/86d02aaa96d8704a4244a0d5299e30d6997a86a2/header.jpg?t=1798310631"
   },
   {
     "appId": 5127080,
@@ -73019,15 +73001,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084940/a7186e46a6067ac0df1244d7621110fc36288069/header.jpg?t=1787190483"
   },
   {
-    "appId": 5076380,
-    "name": "GO, STOP Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A roguelike deckbuilder played with hwatu, the Korean flower cards. Six nights from Busan to Daegu. Match the months, stack multipliers, and decide whether to call Go and double the pot or stop before the man across the table takes everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076380/2c8b0dff723b0c9908c3cf0fb7f33cab51765014/header.jpg?t=1787578304"
-  },
-  {
     "appId": 4510030,
     "name": "SCP: Overrun Demo",
     "kind": "demo",
@@ -76257,15 +76230,6 @@ export const verifiedGames: Game[] = [
     "description": "Classic Survival Horror / Horror Search Action. Search every room, manage your inventory, solve puzzles and fight dangers spawning from the depths of the facility. Fixed camera angles and Tank Controls. This demo includes the opening 30 minutes of the game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4698490/5c402ba6ea808825e51a048cecd90cea78d219ab/header.jpg?t=1796160489"
-  },
-  {
-    "appId": 5076140,
-    "name": "爆弾天使ボムリエル-FOREVER THE KINGS- Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bomber Angel Bombriel – FOREVER THE KINGS – is a top-down free-scrolling bomb-placement action/shooter that shares the same lineage as classic masterpieces like RoboWarrior (NES). It’s a fresh new game dressed in pastel, cute visuals—nostalgic in spirit, yet with noticeably improved controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076140/553a81ec0d63d1c031f6cb2ba69def12dcf7de8b/header.jpg?t=1789380760"
   },
   {
     "appId": 2609190,
@@ -123293,15 +123257,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5076810,
-    "name": "Req/s Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076810/04260a92e357f2528d9c8f61d6453819d2f5606a/header.jpg?t=1791228532",
-    "coop": false
-  },
-  {
     "appId": 5332300,
     "name": "Lootkeeper: Tidy up the loot Demo",
     "kind": "demo",
@@ -134899,6 +134854,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Death isn’t the end - it’s your last chance. Solve haunting puzzles and make choices that matter as you guide Vale across the underworld. Will regret follow her into eternity?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307610/db90f5c9754fae8d85859c27b7cd57e52d734d12/header.jpg?t=1784722702",
+    "coop": false
+  },
+  {
+    "appId": 4631870,
+    "name": "窗台世界（Sill World）",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A desktop wallpaper engine, a catgirl companion, and a focus tool. Grow flowers, keep fish, decorate, and press flowers, with over 1,000 collectibles. Almost everything is yours to customize. Your wallpaper, your rules!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631870/f37c2c2e5eed3d72f80c2e3927111f5badb34c24/header.jpg?t=1797905166",
+    "coop": false
+  },
+  {
+    "appId": 1028930,
+    "name": "It Moves",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "It Moves is a horror game that will try to scare you without too many of the typical &quot;screamers&quot;, instead relying on atmosphere and suspense. You'll be solving puzzles along the way, and encountering all manner of not-so-friendly creatures.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1028930/header.jpg?t=1563828046",
+    "coop": false
+  },
+  {
+    "appId": 889720,
+    "name": "Crypto Crisis",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Where were you during the rise of Bitcoin? Crypto Crisis is a simulation game which drops you into the beginnings of Bitcoin. Compete for and increase your share of block rewards by building and upgrading your mining rigs while carefully managing your resources.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889720/header.jpg?t=1647215517",
+    "coop": false
+  },
+  {
+    "appId": 949000,
+    "name": "Marble Combat",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Marble combat is a physics based multiplayer game for 2 - 8 people. Players compete as magical marbles racing and fighting to dominate capture points and collect power ups.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949000/header.jpg?t=1584974233",
+    "coop": true
+  },
+  {
+    "appId": 1015650,
+    "name": "The Virtual Reality Museum of Immersive Experiences",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "The (Virtual) Reality Museum of Immersive Experiences is a very special kind of museum. It exhibits projects originally designed for large-scale immersive environments in a simulation that is true to the physical manifestation of these systems.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1015650/header.jpg?t=1602810880",
     "coop": false
   }
 ];
