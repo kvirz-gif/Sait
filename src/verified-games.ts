@@ -14800,8 +14800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Smash through waves of creatures in this dexterity based roguelite where the only move you have is to parry. Synergize your upgrades and perfect your timing to become a monster slapping parry god!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083810/03a31aa873f841d43dcf2b0e065e2397f4e053b0/header.jpg?t=1781715889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083810/03a31aa873f841d43dcf2b0e065e2397f4e053b0/header.jpg?t=1781715889",
+    "coop": false
   },
   {
     "appId": 2599230,
@@ -24952,8 +24952,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Trapped: Forced to Kill is a psychological horror with multiple endings. Ciara Mori awakens in a strange Retreat under a cruel, cunning kidnapper’s control. To survive his deadly games, she must make difficult choices and face the unnerving tension that draws her closer to danger…and him.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082980/f2f1ed926a5634115ae38a0fb40843df8b0e100c/header.jpg?t=1771545422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082980/f2f1ed926a5634115ae38a0fb40843df8b0e100c/header.jpg?t=1771545422",
+    "coop": false
   },
   {
     "appId": 1904680,
@@ -43699,8 +43699,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Follow Sybil in her pursuit for survival, having to sacrifice everything - her culture, her identity, her values - to achieve a single objective: escape from a place that is constantly trying to kill her. A short game about persecution and identity.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086720/ebf4faa362d18202ab2eb7af4058d35b314058fb/header.jpg?t=1747344885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086720/ebf4faa362d18202ab2eb7af4058d35b314058fb/header.jpg?t=1747344885",
+    "coop": false
   },
   {
     "appId": 3212790,
@@ -45968,7 +45968,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The modern way to play NetHack. Master a deep, turn-based traditional roguelike with hand-drawn tiles, full voice acting, and 7 difficulty levels. 100% free and open source with zero ads, paywalls, or microtransactions.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1796654678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1797942319"
   },
   {
     "appId": 2952070,
@@ -62122,8 +62122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ephemeral Night is a challenging, colorful FPS trial game where you travel through extraordinary obstacles to embrace unique, colorful powers and aim to strike down the radiance of fluorescent targets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084500/header.jpg?t=1724878353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3084500/header.jpg?t=1724878353",
+    "coop": false
   },
   {
     "appId": 3129370,
@@ -63238,8 +63238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take control of Gideon Rageblade in this action-filled clicker game. Click to destroy endless waves of enemies, face epic bosses, and earn unique drops. Embrace the rage and irony in a quest that proves dying once was just a fluke—he's too angry to die again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083880/header.jpg?t=1723352269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083880/header.jpg?t=1723352269",
+    "coop": false
   },
   {
     "appId": 3108710,
@@ -63634,8 +63634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a short horror game that does not include anything other than &quot;opening doors&quot; and &quot;walking.&quot; There are no elements like ``escape from monsters'' like in traditional horror games. Just listen and walk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083890/header.jpg?t=1721978382"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3083890/header.jpg?t=1721978382",
+    "coop": false
   },
   {
     "appId": 3007130,
@@ -63652,8 +63652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Skeleton Hell is a cooperative horror game where you and your friends must work together to find your missing organs and reclaim your humanity. Using your skeletal form, you can solve puzzles and collaborate with each other to escape, while avoiding the dangers that lurk within!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082170/header.jpg?t=1727617767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082170/header.jpg?t=1727617767",
+    "coop": true
   },
   {
     "appId": 3064270,
@@ -63760,8 +63760,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Banana-Shape is a clicker Game, in which you click on the banana shape!Win random banana shapes and grow your collection! Come hang out with us and let's become the kings of banana shapes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3085950/header.jpg?t=1726883215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3085950/header.jpg?t=1726883215",
+    "coop": false
   },
   {
     "appId": 3001760,
@@ -63913,8 +63913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Another meeting with a cute dino. Drag objects (wooden boxes and triangles and other objects) to help the little dino throw the wooden ball into the water. And remember that dino can help you with tips (hints), skips and dino coins. 85 levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086010/header.jpg?t=1752137430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086010/header.jpg?t=1752137430",
+    "coop": false
   },
   {
     "appId": 2320250,
@@ -69063,15 +69063,6 @@ export const verifiedGames: Game[] = [
     "description": "Recruit legendary summons, crush endless hordes and take down brutal bosses. Grow through 300+ upgrades, skills and allies, then put your build to the test in Endless - or in Ascension, a roguelite mode where every run starts from nothing and every card you pick shapes the climb.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/52373f88cf8f768d0aed2dfc2aac5a25b2ce4c5f/header_alt_assets_0.jpg?t=1796678389"
-  },
-  {
-    "appId": 5001850,
-    "name": "All Those Dungeons In Alva's Head Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Try the demo and play the entire first dungeon! All Those Dungeons in Alva’s Head is a surreal, skill-based dungeon crawler with quirky characters and an electro-pop soundtrack. Fight wacky creatures, solve mind-bending puzzles, and uncover the strange secrets lurking in Alva’s mind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001850/5426a5ea8eb630e4b4e1a66a32044e98703641d1/header.jpg?t=1793213020"
   },
   {
     "appId": 5166640,
@@ -80549,15 +80540,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003780/5bf857164c043c86e8b6151d809e8ea687825d30/header.jpg?t=1789818717"
   },
   {
-    "appId": 5001670,
-    "name": "sys:tan restore Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A (very) short incremental game where you blast shapes to solve computer problems. Put together a party of computer caretakers with their own unique skill trees and give the system a deep clean!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001670/35f9b14dcca36758c3ba4906de712a8323e541a9/header.jpg?t=1792463919"
-  },
-  {
     "appId": 4941300,
     "name": "Nightmere Demo",
     "kind": "demo",
@@ -80700,15 +80682,6 @@ export const verifiedGames: Game[] = [
     "description": "Fight off an alien rabbit invasion in this ridiculous comedy FPS. Survive toxic fart clouds, dodge explosive poop bombs, earn upgrades, and battle giant rabbit bosses from the Gas Planet.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799650/b8aada6a349efac6bba98ae50fbbeff35c54af34/header.jpg?t=1788049539"
-  },
-  {
-    "appId": 5001830,
-    "name": "FIRE. HOLD. REPEAT. Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Your desktop is now a battlefield! Working? Shooting. Gaming? Shooting. Chatting? Still shooting! A desktop companion shooter where every click and keystroke becomes a shot. Fight off endless waves of enemies, collect loot, and upgrade your gear while going about your day.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001830/cad29909f2f554307badaa0e89180cffbfc518ae/header.jpg?t=1795826277"
   },
   {
     "appId": 4609460,
@@ -129284,15 +129257,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5000480,
-    "name": "Deadline Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Every line you draw stays on the page forever — and becomes solid ground. DEADLINE is a hand-inked precision puzzle-platformer about routing one elegant stroke, outsmarting the Red Pen, and never walling yourself in. The shortest line wins gold. The page remembers everything.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000480/f017aa1fde3c722de0426f34366511f60b2c1957/header.jpg?t=1788267444",
-    "coop": false
-  },
-  {
     "appId": 2209020,
     "name": "Gemstones",
     "kind": "free",
@@ -134896,6 +134860,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Blast Off is a cute space adventure game. You’ve crash-landed in a tiny, strange solar system with only your trusty magnet gun and a sarcastic robot drone at your side. Explore unique planets, solve magnetic puzzles, and collect the scattered parts of your ship so you can get home!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4446900/303b0013902438007816162911e2f4d5e042eba9/header.jpg?t=1775229272",
+    "coop": false
+  },
+  {
+    "appId": 1121190,
+    "name": "Hold Your Ground",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Hold Your Ground is a Virtual Reality Archery Defense game, in which You, the sole defender of your keep, need to hold off multiple waves of increasingly numerous enemies!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1121190/header.jpg?t=1573660392",
+    "coop": false
+  },
+  {
+    "appId": 1172900,
+    "name": "FULFILLMENT",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Exciting Adventure About the Joys of Working at an Amazin' Fulfillment Center! Short, social commentary game that is 100% free, no micro-transactions.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172900/header.jpg?t=1642209376",
+    "coop": false
+  },
+  {
+    "appId": 1119620,
+    "name": "Beyond Shattered Isles",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Beyond Shattered Isles is a fast paced first person parkour game. Grapple, dash and jump through this beautiful broken world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119620/header.jpg?t=1573545774",
+    "coop": false
+  },
+  {
+    "appId": 904700,
+    "name": "Down Ward",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Venture into the haunted wilds with Gable, a little owl, as she sets out to rekindle the dormant relics of a land long abandoned to ruin.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904700/header.jpg?t=1618370945",
     "coop": false
   }
 ];
