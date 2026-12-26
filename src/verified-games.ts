@@ -53782,8 +53782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Im Jahr 2234 kämpfen die 13-jährige Victorique und ihre beste Freundin Zoé im überwachten Frankreich gegen die Human Rescue Organisation. Trotz ihrer durch Schizophrenie verzerrten Wahrnehmung verfolgen die beiden Hackerinnen entschlossen ihren Plan, die Menschheit zu befreien.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167730/header.jpg?t=1754679751"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167730/header.jpg?t=1754679751",
+    "coop": false
   },
   {
     "appId": 3080020,
@@ -58858,8 +58858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A companion app necessary for playing the Toriki: The Castaway Island board game from Lucky Duck Games. Toriki: The Castaway Island is a cooperative family game of adventure, exploration and survival mixing an app with physical components.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167410/header.jpg?t=1772626507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167410/header.jpg?t=1772626507",
+    "coop": true
   },
   {
     "appId": 2124930,
@@ -59137,8 +59137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "In this game, as the protagonist, you can recruit the heroes of the Three Kingdoms, form a dream team, and conquer cities with minimal casualties, minimal time, and optimal strategies, ultimately dominating the world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168890/header.jpg?t=1741754252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168890/header.jpg?t=1741754252",
+    "coop": true
   },
   {
     "appId": 3173940,
@@ -59245,8 +59245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slash and shoot enemies with spoons and use their parts to piece your broken body up! Survive in this 2D pixel-art top-down dungeon crawler game based on chronic mental and physical conditions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170140/header.jpg?t=1727460058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170140/header.jpg?t=1727460058",
+    "coop": false
   },
   {
     "appId": 3133610,
@@ -59344,8 +59344,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Arcade Reflex blends classic arcade feel and modern twists. Control a paddle through fast-paced, evolving levels that start simple but quickly ramp up, testing your reflexes. With minimalist retro-inspired design and surprising depth, it's perfect for quick sessions. Ready to climb the leaderboards?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166950/header.jpg?t=1727415682"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166950/header.jpg?t=1727415682",
+    "coop": false
   },
   {
     "appId": 2655220,
@@ -59901,9 +59901,9 @@ export const verifiedGames: Game[] = [
     "name": "Coreless: Prologue",
     "kind": "free",
     "genre": "Action",
-    "description": "Coreless is a single-player action roguelite where active combat, layered builds, and long-term progression feed into each other. Shape each run with Powers, randomized gear, Talents, and Research, then balance Risk and Treasure Find for stronger rewards.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/9427d5de0939e1431b22c52884efb1f03fe48019/header.jpg?t=1798019974"
+    "description": "Try Coreless for free: a single-player, third-person action roguelite. Tear through swarms of monsters, shape every skill with Gems and elements, equip gear with its own moves, and craft at the Mod Bench. All progress carries over to the full game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/9427d5de0939e1431b22c52884efb1f03fe48019/header.jpg?t=1798019974",
+    "coop": false
   },
   {
     "appId": 3191880,
@@ -66778,7 +66778,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "👨‍🚀🌌Join the cutest space adventure with Cats in Space! 🪐🚀 Explore charming hand-drawn space locations and adorable cosmo-cats on a quest to find 100 hidden kitties. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854290/header.jpg?t=1744908093",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2854290/e235c66cc6101e91cb1098847b5146bcb7ee5b0e/header.jpg?t=1798149118",
     "coop": false
   },
   {
@@ -67147,7 +67147,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "👽🛸 100 Aliens Cats - 🐾 Join the cutest adventure in the Aliens themed locations full of cats! Explore the charming hand-drawn artwork of aliens places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845270/header.jpg?t=1744908091",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845270/38c50dfa68f548f52bd731e93256253ee3227367/header_alt_assets_0.jpg?t=1798149119",
     "coop": false
   },
   {
@@ -68742,15 +68742,6 @@ export const verifiedGames: Game[] = [
     "description": "This world’s mahjong is actually a medium for summoning ultra-powerful familiars?! A mahjong spirit who crossed over from another world, together with a beckoning lucky cat, will set you on your path to becoming the Avian Deity!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980880/187ef5326207e898b1980f090105ec7b204f0843/header.jpg?t=1792399831"
-  },
-  {
-    "appId": 5070870,
-    "name": "Only Love Opening Chests Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "&quot;Only Love Opening Chests&quot; is an incremental casual game, player will use a wide variety of weapons to destroy uniquely styled treasure chests, experiencing the rhythm shifting from slow beginnings to intense excitement, as well as the sense of accomplishment from growing stronger step by step",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070870/d50e57a98baacc050ef0cf9503c229abe8adab9c/header.jpg?t=1788235870"
   },
   {
     "appId": 4956880,
@@ -73424,15 +73415,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016020/6133ed2a2d6bfce0df1e727d785e2e616cd8f891/header.jpg?t=1793971567"
   },
   {
-    "appId": 5070410,
-    "name": "Tidewrack Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070410/db2c8e0559883b3433468b61cd6747cb98324f93/header.jpg?t=1792023282"
-  },
-  {
     "appId": 5022720,
     "name": "NeonBound Demo",
     "kind": "demo",
@@ -76455,15 +76437,6 @@ export const verifiedGames: Game[] = [
     "description": "Step into the shoes of an electronics technician and repair damaged devices: receivers, phones, speakers, and more. Solder, diagnose, replace components, earn money, and grow your workshop!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787060/dab097f4a758042879548bc53e06832fa06300db/header.jpg?t=1792491203"
-  },
-  {
-    "appId": 5070010,
-    "name": "Cozy Home Designer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A cozy decorating game with no pressure and no timers. Furnish rooms and gardens with 2,200+ items in soft pastel colors, invite adorable animals, and watch your home glow at night. Full controller and touch support, 12 languages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070010/7eccd8a1af8c59f9e6a090f0ab02d63cc6e35283/header.jpg?t=1786596310"
   },
   {
     "appId": 5057460,
@@ -125057,15 +125030,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5070430,
-    "name": "Yeet the Demo Chest",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Play as a legless Mimic in a physics-based precision platformer! Aim and yeet yourself upward, but watch your wallet: every bounce off a wall or hit from an enemy knocks gold right out of you. Calculate your momentum, guard your treasure, and help the chest reach the light!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070430/e121929961efd9260a4382644eab85c9ee9b20b1/header.jpg?t=1797192191",
-    "coop": false
-  },
-  {
     "appId": 3059300,
     "name": "DOG",
     "kind": "free",
@@ -134899,6 +134863,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Heroes of Fortunia is an online multiplayer hack ‘n slash game, in which players strive to create their own dungeons, filled with monsters &amp; traps, while at the same time attacking other players’ dungeons in an attempt to beat them.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963290/header.jpg?t=1571936677",
+    "coop": true
+  },
+  {
+    "appId": 4285060,
+    "name": "Lost Chronology Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4285060/bf2a505e23908f833b366dea89a6fbf32e982235/header.jpg?t=1776950641",
+    "coop": false
+  },
+  {
+    "appId": 4299870,
+    "name": "Crystals Bureau",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Command your Escort Cart and navigate freely across the map! Plot your own defense routes, build towers, hunt for powerful artifacts, and defeat Umbra monsters to bring the Crystal Core home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4299870/52fd2ab1440a4e59458ee30f6d74f8adc66b5bc3/header.jpg?t=1781075090",
+    "coop": false
+  },
+  {
+    "appId": 4474810,
+    "name": "Soup Adventure Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A little boy runs errands for his grandma and embarks on an imaginary adventure full of dungeons, monsters to retrieve ingredients for tonight's soup.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474810/08754306cc3a1f57ca68ba5efdbc57ff236e6f61/header.jpg?t=1772619657",
+    "coop": false
+  },
+  {
+    "appId": 4475800,
+    "name": "Masked Ball Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Follow the rhythm and perform actions like Reload, Attack, or Defense exactly on the beat to &quot;cut down&quot; the friend battling you on the same screen. This demo features the full core gameplay and local 2-player versus mode, delivering the pure, original fun of our Game Jam prototype.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475800/9e57495b6306afe621372a7b3b4bd876a33658d1/header.jpg?t=1772612708",
     "coop": true
   }
 ];
