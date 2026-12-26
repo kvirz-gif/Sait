@@ -7135,8 +7135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short narrative adventure about repair, family, and a past left unanswered. Talk to customers, inspect objects, and make simple repairs as seven missed calls draw you back to an old phone. Around 30 minutes. Traditional Chinese only.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138080/0f156c0eeba3e356485e0dd37e4545a69dee014c/header.jpg?t=1792910323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138080/0f156c0eeba3e356485e0dd37e4545a69dee014c/header.jpg?t=1792910323",
+    "coop": false
   },
   {
     "appId": 1930320,
@@ -47626,8 +47626,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Kick back, relax, and grab some snacks as you enjoy a variety of short, indie horror games in the 'Bite-Sized Scares' collection. There's a little something for everyone in this fun and spooky package!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138170/header.jpg?t=1764513958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138170/header.jpg?t=1764513958",
+    "coop": false
   },
   {
     "appId": 740690,
@@ -54277,8 +54277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Team up with your friends in a small space to produce as many resources as you can!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137310/header.jpg?t=1739892943"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137310/header.jpg?t=1739892943",
+    "coop": true
   },
   {
     "appId": 3006100,
@@ -58192,8 +58192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this game, you'll take on the role of a Taoist priest who traverses through the mysterious world of the afterlife in order to find his missing wife. They explore seven distinct realms, combat with various monsters, collect items, unlock new spells, unveil the truth behind the entire event.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137070/header.jpg?t=1729690945"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137070/header.jpg?t=1729690945",
+    "coop": false
   },
   {
     "appId": 3135870,
@@ -59750,7 +59750,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Short dark comady, casual story game about 15 minutes in length for a play through. There're 6 different endings and 8 collectibles, and 3 different mini games. Over 100+ funny quotes to find throughout and loads of side events to interact with.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189150/header.jpg?t=1731217916"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189150/header.jpg?t=1798082379"
   },
   {
     "appId": 2590150,
@@ -59930,7 +59930,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Coreless is a single-player action roguelite where active combat, layered builds, and long-term progression feed into each other. Shape each run with Powers, randomized gear, Talents, and Research, then balance Risk and Treasure Find for stronger rewards.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/7a737776dbf6a732976fa92313400c98e47c2c56/header.jpg?t=1797746184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168820/9427d5de0939e1431b22c52884efb1f03fe48019/header.jpg?t=1798019974"
   },
   {
     "appId": 3191880,
@@ -61274,15 +61274,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189900/b24ae7a4927dc21fa152cdea613c8b969b868ff3/header.jpg?t=1789418794"
   },
   {
-    "appId": 5045590,
-    "name": "여우 퇴마사는 존중받고 싶었다. Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "📌 About the Demo Version&quot;Can Harang protect the little demon from the clan's relentless pursuit?&quot;Welcome to the free demo of *The Fox Exorcist Wanted Respect*! This demo covers the story from the first meeting between a wounded exorcist and a starving demon, right up to the tense moment before a battle against a pursuer from...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045590/f14a2ec9fb074020e0e1a3bc10ac2957ce68c44e/header.jpg?t=1795582010"
-  },
-  {
     "appId": 5171270,
     "name": "Goodnight, B Demo",
     "kind": "demo",
@@ -61990,8 +61981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Can you rule this mighty sea?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136420/header.jpg?t=1725011044"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136420/header.jpg?t=1725011044",
+    "coop": true
   },
   {
     "appId": 3042810,
@@ -62071,8 +62062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You are young man, whose grandfather has shrunk down to use a ‘lab rat’ in his size changing experiments. With the crazy genius grandpa constantly watching, you must complete all of the puzzles in front of him if he is to ever to return to full size – and normal life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137690/header.jpg?t=1726230409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137690/header.jpg?t=1726230409",
+    "coop": false
   },
   {
     "appId": 2243100,
@@ -128216,15 +128207,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5044600,
-    "name": "No More Ground Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Keep climbing higher and higher across the city's rooftops. A high-risk, high-pressure action game where one fall means starting again from the beginning. Tackle obstacles using a variety of parkour techniques, such as wall kicks and wall jumps, and aim for the goal high in the sky.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044600/3b83d198dd60fdb4f1ebb70c5918ae95d0a6407b/header.jpg?t=1786979202",
-    "coop": false
-  },
-  {
     "appId": 5040530,
     "name": "Dice'n'Go Demo",
     "kind": "demo",
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "Valley of Decay is a 2D pixel-art multi-player Hack and Slash game. Trade from self-found items extracted essences at the auction house. Craft your own items with those essences. There are no limits, no highest level, no strongest item. You can always become stronger.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1094080/header.jpg?t=1564483256",
     "coop": true
+  },
+  {
+    "appId": 4505880,
+    "name": "Northanger Abbey Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4505880/0b2789a02393a18d111710ccc699bf25cfdaa12b/header.jpg?t=1773358319",
+    "coop": false
+  },
+  {
+    "appId": 4510760,
+    "name": "Space Salvage Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510760/175ff0fe0603cccf2f9dbdb7f9c6b2b3da23a5ef/header.jpg?t=1773353400",
+    "coop": false
   }
 ];
