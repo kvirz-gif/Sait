@@ -42611,8 +42611,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "That's the final round, I swear this time, one last time for today... Final Rounds is a simple, yet highly addictive arcade game. Avoid the obstacles, enjoy the levels and beat your highscores!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094820/header.jpg?t=1749326241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094820/header.jpg?t=1749326241",
+    "coop": false
   },
   {
     "appId": 3345910,
@@ -49578,7 +49578,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "DUSTBLOOM demo: play the first three nights of a co-op survival game on a dead red planet. Mine, build your base, survive the first skeleton siege and start terraforming. Single-player only — online co-op arrives with Early Access. Demo saves don't carry over.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266370/92bd1b1851591b73015cb415b536327eb7a326c2/header.jpg?t=1796242430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266370/b22888aa97071b116f731a806b87defd0b506f31/header.jpg?t=1798139351"
   },
   {
     "appId": 5322630,
@@ -49614,7 +49614,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Your music. Your club. Your desktop. Desktop Rave is a rhythm-based incremental desktop companion that turns the music you play into resources. Set up your club, get the playlist going, and invest your earnings into upgrading your equipment and attracting better customers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1797492979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987280/70955b84427a772219c8ebfcd01bf07c1806d9c9/header.jpg?t=1798111184"
   },
   {
     "appId": 5213930,
@@ -55634,8 +55634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nether Dungeons is an action-packed dungeon crawler. Battle through procedurally generated dungeons, face relentless enemies, and defeat epic bosses. Customize your hero, wield diverse weapons, and survive intense challenges as you descend into ever-changing, dangerous depths.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096270/header.jpg?t=1731686530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096270/header.jpg?t=1731686530",
+    "coop": false
   },
   {
     "appId": 2180700,
@@ -57839,8 +57839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A team based top-down shooter game. Pick up weapons and fight enemies with allies. Mission-based storyline leads you into this fantasy world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096550/header.jpg?t=1730268105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096550/header.jpg?t=1730268105",
+    "coop": true
   },
   {
     "appId": 2989980,
@@ -59144,8 +59144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "GreenBulb is a vibrant, single-player jump-and-run game for all ages, where players use skill and dexterity to solve puzzles and tackle challenges across 20 exciting levels. GreenBulb offers a delightful and accessible experience for players of all skill levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094610/header.jpg?t=1729077949"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094610/header.jpg?t=1729077949",
+    "coop": false
   },
   {
     "appId": 3182230,
@@ -59990,8 +59990,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game is a point-and-click adventure game in the form of a story with hand-drawn illustrations. Go on an adventure to the planets with various characters and listen to their stories, and find a new planet for Uni to stay on.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096560/header.jpg?t=1770449110"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096560/header.jpg?t=1770449110",
+    "coop": false
   },
   {
     "appId": 3004920,
@@ -62681,8 +62681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ninja Rift: Unleash Your Inner Warrior",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095380/header.jpg?t=1794762016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095380/header.jpg?t=1794762016",
+    "coop": true
   },
   {
     "appId": 2955300,
@@ -63095,8 +63095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Become the hero of a fantasy world and defend against monsters! 'Legacy of Defense - Prologue' is the intro to the innovative game 'Legacy of Defense' combining side-scrolling action and deck-building. Collect cards, use skills, gain experience, upgrade, and defeat the final boss!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096620/header.jpg?t=1781669333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096620/header.jpg?t=1781669333",
+    "coop": false
   },
   {
     "appId": 3092040,
@@ -63356,8 +63356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Earn a crate from a unique collection every 3 hours. When you open a crate, you'll receive one random ball out of 15 possible options. The balls are divided into 5 different rarity levels. Do you have what it takes to collect them all?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095590/header.jpg?t=1723425608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095590/header.jpg?t=1723425608",
+    "coop": false
   },
   {
     "appId": 2960090,
@@ -63482,8 +63482,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Geometry Dabs, a dangerous drug, has brainwashed countless individuals into becoming mindless slaves for its creator, RopTob. The exact purpose of RopTob's control over these victims remains unclear, but it surely cannot be anything good. Your goal is to rescue these people from RopTob",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095010/e0a594ae48ef3894c2f0c1f079418cceff84ca8d/header.jpg?t=1763480856"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3095010/e0a594ae48ef3894c2f0c1f079418cceff84ca8d/header.jpg?t=1763480856",
+    "coop": false
   },
   {
     "appId": 3103830,
@@ -76768,15 +76768,6 @@ export const verifiedGames: Game[] = [
     "description": "A 2D turn-based auto-battler about collecting gods. Summon 432 guardians from Korean, Chinese, Japanese, Egyptian, Norse and Greek mythology, then fuse duplicates into the copies you own to raise their borders from silver to celestial. Your deck decides the fight.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032080/0587eca8db408bd5e31669d85d283f878dfc76e8/header.jpg?t=1786882378"
-  },
-  {
-    "appId": 5013970,
-    "name": "Embermarch Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "An idle guild-management RPG about the people you send into the dark — and what comes back. Draft doctrines, forge gear, and march parties down an endless night road. They level, bond, scar, and fall for good. Progress runs while you're away. The road remembers everyone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013970/360cd9ca967f759bb4332398b939b12325ff95e3/header.jpg?t=1786512190"
   },
   {
     "appId": 5063540,
@@ -120960,15 +120951,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5014340,
-    "name": "Pocket Dinos Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014340/7331fed26eaeffa60c8f8cfbd7e114bb02db38ba/header.jpg?t=1792109320",
-    "coop": false
-  },
-  {
     "appId": 5381440,
     "name": "Highschool Heroes Demo",
     "kind": "demo",
@@ -128682,15 +128664,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5014860,
-    "name": "Dungeon Monster Master Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An action RPG set in an infinitely expanding open-world, randomly generated world where you collect monsters and enjoy boss rush battles Collect monsters to complete your encyclopedia and build your own farm while raising them",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014860/778d66bb1bf822c7421a03188dc8d872bac96d56/header.jpg?t=1794397780",
-    "coop": false
-  },
-  {
     "appId": 2284510,
     "name": "イーシャの魔法図書室",
     "kind": "free",
@@ -129003,15 +128976,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Get the Supporter Edition of Drift Experience Japan and enhance your experience with new maps and extra content!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322410/header.jpg?t=1797464643",
-    "coop": false
-  },
-  {
-    "appId": 5013960,
-    "name": "Strato Alto Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Strato Alto - High Flying Rogue-Lite with Classic Round Survival and Journey Campaign modes. Take to the Skies with a Variety of Aircraft, Weaponry, Special Abilities, and Zap, Blast or Smash your way to Victory! Upgrade, Repair and Outfit your Aircraft to Master the Stratosphere in Strato Alto!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013960/213dff079d0e3fb5dd35d4e4eef2e2fcc37554a6/header.jpg?t=1797402189",
     "coop": false
   },
   {
@@ -134897,6 +134861,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "当前游戏无法正常游玩，正在和steam以及Bluestacks蓝叠的工作人员确认后续该如何操作，详情请见游戏公告。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151610/header.jpg?t=1740477184",
+    "coop": false
+  },
+  {
+    "appId": 4524280,
+    "name": "RE/SUB Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524280/8efd8e5327a47ff1ac615bf58fba770fa426f407/header.jpg?t=1776407334",
+    "coop": false
+  },
+  {
+    "appId": 4426200,
+    "name": "Brewgether: First Batch",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Brewgether – Demo VersionBrew. Sell. Expand. Repeat.Brewgether is a co-op brewery management sim where you and your friends begin building your empire — starting small and learning the foundations of brewing, business, and growth.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426200/47c51a437753139866c850807b3717ee0f154302/header.jpg?t=1774837307",
+    "coop": true
+  },
+  {
+    "appId": 4524770,
+    "name": "PathoBLASTA RK Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Immerse yourself in this Shoot 'Em Up 80s Style Arcade game with unique Graphics &amp; Sound. Shoot waves of virus, protect the Containment Wall, don't let the virus through. Demo is a slice of Level 1 with dual shot power up, enemy Viruses of different types, a Mini Boss and animated Game Over Screen.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524770/7bbc9a900e8cfbabe690cecf30166401d4e855a5/header.jpg?t=1774779864",
+    "coop": false
+  },
+  {
+    "appId": 3231590,
+    "name": "Office Aberrations Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Office Aberrations is a first-person, spot-the-difference game set in a looping hallway. Study your surroundings for changes ranging from subtle to silly. The search area grows as you progress, testing your memory and attention. Knowing whether anything has changed is your only way through.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231590/edca443bf92b812d9518df4a67d58fb676e5715a/header.jpg?t=1795852802",
     "coop": false
   }
 ];
