@@ -1524,7 +1524,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Reverse: 1999 is a 20th Century Time-Travel Strategic RPG developed by Bluepoch. As the Timekeeper, the observer of eras, you will embark on a journey across time and space, from the Roaring '20s to the turn of the millennium, uncovering the truth about the &quot;Storm&quot; and the mystery of the year 1999.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092660/2c48084780e7f80cb8ee2ebb8d0a06bf3e5cedf7/header.jpg?t=1797473259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092660/2c48084780e7f80cb8ee2ebb8d0a06bf3e5cedf7/header.jpg?t=1797473259",
+    "coop": false
   },
   {
     "appId": 2584990,
@@ -37867,8 +37868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hunt for the notorious and unrelenting outlaw Santiago known for his reign over the dystopian city of Dorai. Endure the dangerous desert pushing your way through GDI officers and marauders as you fight for Caloria’s survival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094140/header.jpg?t=1763347306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094140/header.jpg?t=1763347306",
+    "coop": false
   },
   {
     "appId": 2940000,
@@ -48911,7 +48912,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play as a little girl's soul in this atmospheric 2D stealth puzzle game set in a dark dystopia. Wield magical ancestral tools to rescue wandering spirits, uncover a century of tragic family history, and heal your living families.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234680/a454ffc35abdbfd454b6486eaf7363687f04a2aa/header.jpg?t=1792788420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234680/a454ffc35abdbfd454b6486eaf7363687f04a2aa/header.jpg?t=1797829036"
   },
   {
     "appId": 5315590,
@@ -49199,7 +49200,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Become a Lich in a dark fantasy auto-battler roguelite. Raise and equip an undead army, explore procedurally generated lands, and turn battles with powerful spells. Fall, resurrect, and rebuild with the magic and Lich abilities you keep.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309350/6180ec44883f637fb42e2457a04441ccf4219970/header.jpg?t=1795793909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309350/6180ec44883f637fb42e2457a04441ccf4219970/header.jpg?t=1797851059"
   },
   {
     "appId": 4912340,
@@ -49289,7 +49290,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A realistic sawmill automation and management sim, played from a top-down view and made by a real sawmill worker. Logs are physics objects that roll, collide and jam your conveyors. Automate production lines, fight dirt and wear, master the market and turn waste into energy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097880/4ebef50ca453c969c296f289f12bbe7c60d789e7/header.jpg?t=1796982411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097880/4ebef50ca453c969c296f289f12bbe7c60d789e7/header.jpg?t=1798139572"
   },
   {
     "appId": 5212370,
@@ -49352,7 +49353,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The Collective is a horror comedy RPG set in an strange world. You are alone, confused, imprisoned, and your choices matter more than you think. This game fuses elements of Fear &amp; Hunger, Resident Evil, and Disco Elysium together in a fascinating concoction of a J-RPG. ",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022890/b77018e9275f54b027c1c261ecd2e6d9a8397f6f/header.jpg?t=1797457032"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022890/b77018e9275f54b027c1c261ecd2e6d9a8397f6f/header.jpg?t=1798129687"
   },
   {
     "appId": 5112770,
@@ -49361,7 +49362,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Share quiet campus dorm life with Yiling in an idle companion game. Focus with a Pomodoro timer, track plans and ideas, relax to Lofi and white noise, and choose outfits and decor. Explore her future world through stories fully voiced in Chinese, and uncover secrets about yourself.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112770/edaae15db2baf6781af4e6aec4202568a8363fbc/header.jpg?t=1791611107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112770/edaae15db2baf6781af4e6aec4202568a8363fbc/header.jpg?t=1798011371"
   },
   {
     "appId": 5333510,
@@ -55696,8 +55697,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Engage with unique AI characters, each with distinct personalities, in immersive 3D environments. Currently in Early Access, a subscription is required for the full experience. Discover a growing roster of educational, entertaining, gaming, narrative, and creative interactions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093690/header.jpg?t=1734517860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093690/header.jpg?t=1734517860",
+    "coop": false
   },
   {
     "appId": 2954780,
@@ -60115,8 +60116,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hack and Dash through waves of enemies in Project ZipZap, an isometric, fast-paced, movement game. Chain together dash abilities to blitz through levels and race your way up the global leaderboards. Hone your skills and achieve mastery.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093600/header.jpg?t=1743863713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093600/header.jpg?t=1743863713",
+    "coop": false
   },
   {
     "appId": 3176800,
@@ -62113,8 +62114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Haunting Memories is a psychological horror, walking simulator, platforming and puzzle game. You play as a middle aged man that has made a deal with the devil and must now face the consequences. The game takes place in an old mansion with occult themes and a rich story ready to be uncovered.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092680/header.jpg?t=1748533940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092680/header.jpg?t=1748533940",
+    "coop": false
   },
   {
     "appId": 3084500,
@@ -63040,8 +63041,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Plumber Survivors is arena action game with roguelike elements. Parody game of popular vampire genre. You play as powerful guys led by Plumber. Grab you plunger tight and plunge into the fight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092540/header.jpg?t=1726477305"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092540/header.jpg?t=1726477305",
+    "coop": false
   },
   {
     "appId": 2952910,
@@ -63184,8 +63185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Spectralia is a free to play clicker game with collectible items. Get one every hour or by daily entering the game. Items can be deleted, traded or exchanged. Some items can be obtained through opening of a container.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093850/header.jpg?t=1731064385"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093850/header.jpg?t=1731064385",
+    "coop": false
   },
   {
     "appId": 2962750,
@@ -63463,8 +63464,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;NIGHTMARE BREAK&quot; is a single-player 3D action adventure game that pursues the &quot;fun of sword fighting action&quot;. Conquer stages filled with powerful enemies and fragmented stories, and aim to escape from the nightmare world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092960/header.jpg?t=1768026471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092960/header.jpg?t=1768026471",
+    "coop": false
   },
   {
     "appId": 3094590,
@@ -63472,8 +63473,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An anime 2d turn-based fighting game. Fireball away!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094590/header.jpg?t=1722336971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094590/header.jpg?t=1722336971",
+    "coop": true
   },
   {
     "appId": 3095010,
@@ -63607,8 +63608,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cute simple rhythm game! All you have to do is press the falling notes in time with the rhythm! The game can be enjoyed by both sound game beginners and those who are familiar with sound games, with familiar songs and three different difficulty levels. Please try to play this game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094550/header.jpg?t=1734623106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094550/header.jpg?t=1734623106",
+    "coop": false
   },
   {
     "appId": 2846690,
@@ -76994,15 +76995,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970700/ed739e4ae674d26e83c103f469c89ca5be8aff36/header.jpg?t=1791340414"
   },
   {
-    "appId": 5012760,
-    "name": "Ski-E-O! Ski Resort Tycoon Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "You're the Ski-E-O - build the cozy ski resort of your dreams in this management tycoon game. Adapt to ever-changing weather, paint trails, build lifts, and place the lodges and après bars that keep thousands of skiers warm, fed, and happy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012760/24c7c5985e6ad126a4feda8ef93e0b0c5f315c17/header.jpg?t=1797527281"
-  },
-  {
     "appId": 4769830,
     "name": "Pinly: A Plinko Roguelike Demo",
     "kind": "demo",
@@ -77211,7 +77203,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5011740,
-    "name": "Selubra Demo",
+    "name": "Karree Yuvello Demo",
     "kind": "demo",
     "genre": "Adventure",
     "description": "In this 2D sandbox set in a cold lab, explore, grow stronger, and form a squad to survive battles. Over time, raise an army, start a family, build a settlement, and craft to establish your own order.",
@@ -134896,6 +134888,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The frontier does not want to be settled. A narrative roguelite where your choices build a settlement, shape its story, and seal its fate. Every run ends. Every obituary tells a story only you lived.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561810/fec6904c8dfa4e07b1602bccc78f2b5bd7f3eb37/header.jpg?t=1776708598",
+    "coop": false
+  },
+  {
+    "appId": 1151610,
+    "name": "活下去",
+    "kind": "free",
+    "genre": "Action",
+    "description": "当前游戏无法正常游玩，正在和steam以及Bluestacks蓝叠的工作人员确认后续该如何操作，详情请见游戏公告。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151610/header.jpg?t=1740477184",
     "coop": false
   }
 ];
