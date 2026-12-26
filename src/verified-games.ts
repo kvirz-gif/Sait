@@ -47102,7 +47102,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Magic Madness VR is a free-to-play multiplayer game where magic is in YOUR hands! Pick your hero, master five powerful elements, and jump into action-packed PvP battles. Draw spells, dodge attacks, and outsmart your rivals in a world where anything can happen. READY, SET, CAST!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/f17eb511fe0656506824ddbc21e754f3cac951bb/header.jpg?t=1797602452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/f17eb511fe0656506824ddbc21e754f3cac951bb/header.jpg?t=1797860946"
   },
   {
     "appId": 3542960,
@@ -47147,7 +47147,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "It's a traditional Sokoban game where you can rewrite the classic Sokoban gameplay with subversive physics rules in 4 dimensions , 96 brain-burning puzzles! In the symphony of boxes and physical changes, become the ultimate strategist who reconstructs the logic of space!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480830/66804cec594ce6654a931478391b5d35ed212344/header.jpg?t=1793946012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480830/66804cec594ce6654a931478391b5d35ed212344/header.jpg?t=1797851155"
   },
   {
     "appId": 3512780,
@@ -62203,8 +62203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on an educational adventure with VocabVan, the engaging application designed to supercharge your language learning journey! Tailored for language enthusiasts and learners, VocabVan offers a fun and interactive way to master foreign language vocabulary.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088820/header.jpg?t=1724838491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088820/header.jpg?t=1724838491",
+    "coop": false
   },
   {
     "appId": 2855850,
@@ -62932,8 +62932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 2D puzzle-platformer where you light your way through the darkness. Play as the Light, exploring an abandoned civilization where you find a suit of armor that seems to have magical properties. Suit up using the powers of the suit to channel your light magic to see what this strange place hides.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086850/header.jpg?t=1723227624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086850/header.jpg?t=1723227624",
+    "coop": false
   },
   {
     "appId": 2857580,
@@ -63256,8 +63256,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The gaming universe &quot;Pets&quot; is already waiting for you - new active players! Our game is created for all animal lovers and, of course, for those who already have their own favorite pets! Just click and get various pets into your inventory - from cats and dogs to turtles and hamsters!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088990/header.jpg?t=1722528092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088990/header.jpg?t=1722528092",
+    "coop": false
   },
   {
     "appId": 2987640,
@@ -63571,8 +63571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;7th Domain&quot; is a horizontal version action game derived from Roguelike Metroidvania combined with treasure grinding gameplay. You will play a child of destiny who repairs the world and finds the truth of the broken world. You will grow in battle and challenge the unknown and hidden forces.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088420/header.jpg?t=1755072868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3088420/header.jpg?t=1755072868",
+    "coop": false
   },
   {
     "appId": 3078730,
@@ -63868,8 +63868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Bass Defense's rhythm-based and action-packed 'Soundwave' game mode, you must hit the correct buttons in time with the music to clear your NMYs and save your base with the help of your upgradable power-ups or your sense of rhythm. Try your luck and 5 memorythms in this free episode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086940/header.jpg?t=1726250635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086940/header.jpg?t=1726250635",
+    "coop": false
   },
   {
     "appId": 3033810,
@@ -64048,8 +64048,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run your retail company in this free prologue version of the game. Sign contracts with leading brands, order new products, meet customer needs, and never let your customers leave the store empty-handed. Hire new workers, expand your store, and enjoy the growth of your retail company.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089150/header.jpg?t=1777366396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089150/header.jpg?t=1777366396",
+    "coop": false
   },
   {
     "appId": 3081940,
@@ -80529,15 +80529,6 @@ export const verifiedGames: Game[] = [
     "description": "Awakeness is a first-person psychological horror set in Barzakh, a higher layer of reality where space and emotion distort. Explore looping corridors, solve subtle environmental puzzles, and evade an unseen presence using stealth and light.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992360/93da29c0973de273b466b09e4a68374fbc78c4be/header.jpg?t=1789977381"
-  },
-  {
-    "appId": 5003780,
-    "name": "Rewritten:Chasing History Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The year is 2050. You're failing History and P.E. — so your teacher drops you into an AI simulation of the past. Chase down real historical figures, study who they truly were, and decide who history keeps. A cute catch-and-judge game with the soul of an ethics class.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003780/5bf857164c043c86e8b6151d809e8ea687825d30/header.jpg?t=1789818717"
   },
   {
     "appId": 4941300,
@@ -128852,15 +128843,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5003100,
-    "name": "Survival Deck Z Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003100/4266f435c14500cbcae7ff62801eebb3333bbcc8/header.jpg?t=1786382003",
-    "coop": false
-  },
-  {
     "appId": 5008280,
     "name": "Stellar Hustler Demo",
     "kind": "demo",
@@ -134896,6 +134878,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Venture into the haunted wilds with Gable, a little owl, as she sets out to rekindle the dormant relics of a land long abandoned to ruin.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904700/header.jpg?t=1618370945",
+    "coop": false
+  },
+  {
+    "appId": 4561020,
+    "name": "DICEASTER DEMO",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561020/679623fbe994a114de50498a0bc1bf903ddf65e7/header.jpg?t=1792429516",
+    "coop": false
+  },
+  {
+    "appId": 4494810,
+    "name": "Revenge of the Firstborn Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Lead a party of heroes through a long-forgotten valley. Find an ancient mausoleum and destroy the monsters within it to discover a clue to the origins of the mysterious Firstborn.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4494810/62bc2d592f870c747d4d4c067f0428a24e4726b7/header.jpg?t=1789190229",
     "coop": false
   }
 ];
