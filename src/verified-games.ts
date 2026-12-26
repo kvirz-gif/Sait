@@ -23231,15 +23231,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310170/5a3350dc47f6203e12d57423150a5c93699141c4/header.jpg?t=1795692063"
   },
   {
-    "appId": 5072370,
-    "name": "Gildoria - Organize a Dragon's Hoard Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The dragon's hoard has gotten out of hand. Sit back, sweep up mountains of gold coin by coin, fill chest after chest, and give every buried treasure its rightful place on the shelves. Watch chaos turn into order, piece by piece. A cozy organizing game. There are cats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072370/2114fbeb7b82e4e017d6aecf397eac8223832a6d/header.jpg?t=1797975410"
-  },
-  {
     "appId": 5398240,
     "name": "Seabun Demo",
     "kind": "demo",
@@ -41983,8 +41974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hordes of robot marauders have been attacking airships en route to the city. Join the SKYGUARD and shoot bots, buy guns, and fly your way to victory (and a paycheck) in this action-packed, couch co-op, third-person shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173250/d5ba2e79f4ea388b85f1e143af26a09f16cab85e/header.jpg?t=1752534639"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173250/d5ba2e79f4ea388b85f1e143af26a09f16cab85e/header.jpg?t=1752534639",
+    "coop": true
   },
   {
     "appId": 2941950,
@@ -50848,8 +50839,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Wizards in Shorts is a fast-paced online arena shooter. Blast your friends with fireballs, electricity, puffer fish, and mysterious blue orbs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173220/header.jpg?t=1738937889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173220/header.jpg?t=1738937889",
+    "coop": true
   },
   {
     "appId": 3434070,
@@ -51118,8 +51109,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape the treacherous depths of Immanis, where danger lurks at every turn. Navigate through dark and mysterious caverns, harvest valuable resources, and outsmart relentless enemies as you fight to reach the surface. Will you survive the depths and find your way to freedom?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172590/264e6c854f5317704f369196cb12255602f12d8a/header.jpg?t=1797501438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172590/264e6c854f5317704f369196cb12255602f12d8a/header.jpg?t=1797501438",
+    "coop": false
   },
   {
     "appId": 3439250,
@@ -55366,8 +55357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Strategic puzzle-like combat where you mix runes with a magic wheel to defeat goblins, knights, and killer robots. Experiment with magical runes, fight quirky enemies, and defy the will of Death itself, all to rescue your beloved.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170660/header.jpg?t=1772550561"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3170660/header.jpg?t=1772550561",
+    "coop": false
   },
   {
     "appId": 3035660,
@@ -59146,8 +59137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Chopsticks is a logic hand game with its origins in Japan. Players take it in turns to tap each others hands to knock each other out and win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173940/header.jpg?t=1755456460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173940/header.jpg?t=1755456460",
+    "coop": true
   },
   {
     "appId": 2839230,
@@ -59425,8 +59416,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Get ready for some sweet fun with our antistress Jellitito game! Just clicking to collect amazing skins and exchange them with other players. Build your collection of rare skins! It's simple, addictive, and endlessly enjoyable! Start clicking today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173050/header.jpg?t=1774465341"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3173050/header.jpg?t=1774465341",
+    "coop": false
   },
   {
     "appId": 3172040,
@@ -59434,8 +59425,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Chart a course for mystical adventure in this fusion of Tactical Turn-Based RPG and Strategy. Become a Wanderer - explorer, warrior, leader and tactician all in one. This is a small tactical adventure where you have to go through the prologue of the main Story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172040/6afbf51735598da70df36bee1b08d1449113a3c0/header.jpg?t=1769595073"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172040/6afbf51735598da70df36bee1b08d1449113a3c0/header.jpg?t=1769595073",
+    "coop": false
   },
   {
     "appId": 3069150,
@@ -59812,8 +59803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "War Lands is a fast-paced strategy game where you battle for global domination on dynamically generated maps. Expand your territory, manage resources, and outsmart adaptive AI opponents in a constant struggle for supremacy. Think quickly, act decisively, and paint the world in your colors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172640/header.jpg?t=1726662680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172640/header.jpg?t=1726662680",
+    "coop": false
   },
   {
     "appId": 1993560,
@@ -60269,10 +60260,10 @@ export const verifiedGames: Game[] = [
     "appId": 3172790,
     "name": "NOBK Overlay",
     "kind": "free",
-    "genre": "Casual",
-    "description": "Welcome to NOBK Overlay, the ultimate fruit-clicking adventure! Your task is simple: click on delicious, vibrant fruits to generate even more fruits. The more you click, the more your orchard grows, and the juicier your rewards become!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172790/c23417ec1d9b81002c0dfca2d86ae97fd6bc3c24/header.jpg?t=1797568947"
+    "genre": "Free To Play",
+    "description": "Your emulators, ROMs and PC games in one couch-friendly launcher. NOBK Overlay finds your games, downloads their artwork and starts everything through Steam, with the overlay, screenshots, controller support, achievements and Remote Play Together.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3172790/c23417ec1d9b81002c0dfca2d86ae97fd6bc3c24/header.jpg?t=1797568947",
+    "coop": false
   },
   {
     "appId": 3103930,
@@ -64413,15 +64404,6 @@ export const verifiedGames: Game[] = [
     "description": "Dungeon Automata「Algolemeth」is an &quot;autologic&quot;: a JRPG dungeon crawler meets auto battler where you control your party with visual node-based programming. Program your party and conquer dungeons automatically. Master the dungeon through trial and error!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095050/b7852a48b2e59b050cab6b6a16a81624da72d60a/header.jpg?t=1789113752"
-  },
-  {
-    "appId": 5072550,
-    "name": "Ghost in the SQL Data Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Somebody reported the fire fourteen minutes before it started. Prove it in real SQL. Learn the language from your first line, question a live evidence database, and let the records name the culprit for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072550/38f2d8dedb7b4928f8901b3c040cb54036953e7e/header.jpg?t=1793724177"
   },
   {
     "appId": 5115970,
@@ -125795,15 +125777,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5072100,
-    "name": "Tiny Industry Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072100/1517a4f68dbafad19ade32a99f3d5fd127d1c8fd/header.jpg?t=1791906121",
-    "coop": false
-  },
-  {
     "appId": 2934550,
     "name": "箱庭小駅伝2",
     "kind": "free",
@@ -134900,5 +134873,32 @@ export const verifiedGames: Game[] = [
     "description": "Follow the rhythm and perform actions like Reload, Attack, or Defense exactly on the beat to &quot;cut down&quot; the friend battling you on the same screen. This demo features the full core gameplay and local 2-player versus mode, delivering the pure, original fun of our Game Jam prototype.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475800/9e57495b6306afe621372a7b3b4bd876a33658d1/header.jpg?t=1772612708",
     "coop": true
+  },
+  {
+    "appId": 921590,
+    "name": "DISSIDIA FINAL FANTASY NT Free Edition",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Combining seamless gameplay, FINAL FANTASY characters and breathtaking worlds from the past 30 years of the franchise, DISSIDIA® FINAL FANTASY® NT welcomes all gamers to the online battle arena with a new style of competitive gaming!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921590/header.jpg?t=1776136434",
+    "coop": true
+  },
+  {
+    "appId": 793490,
+    "name": "Exocraft",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Design unique spaceships and build the ultimate space mining fleet as you team up to battle for resources and glory in this massively multiplayer action strategy set in an alien wasteland.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/793490/header.jpg?t=1754250037",
+    "coop": true
+  },
+  {
+    "appId": 576650,
+    "name": "Fovos VR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fovos is a post-apocalyptic horror, rail shooter for the HTC Vive, set in a future where an omnipotent AI is taking over human brains through genetic implants.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/576650/header.jpg?t=1744292576",
+    "coop": false
   }
 ];
