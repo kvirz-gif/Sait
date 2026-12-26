@@ -1928,8 +1928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Modern Warships is an online action game about contemporary military vehicles. Join now and detect the enemy with recon aircraft, launch volleys of guided missiles from cruisers, sneak up to surface vessels with submarines, and provide cover to the allied fleet with jet fighters and helicopters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144230/c7d7de121a7329688849256b1dbb9418819c1132/header.jpg?t=1790873757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144230/c7d7de121a7329688849256b1dbb9418819c1132/header.jpg?t=1790873757",
+    "coop": true
   },
   {
     "appId": 2994020,
@@ -57913,8 +57913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Uncover the truth in '[ANOMALY TAPES]: Beyond Reality'. Navigate through haunting levels, survive deadly anomalies with unique mechanics, and piece together a chilling mystery hidden within the tapes. Dare to uncover the secrets?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3145780/header.jpg?t=1754308263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3145780/header.jpg?t=1754308263",
+    "coop": false
   },
   {
     "appId": 3037620,
@@ -58498,8 +58498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Protostar twilight is a fan-made HoloStars EN SRPG. This game includes art entirely made by our extremely talented team, enticing battles, a completely original story, music, and items. This game is available to play only on Windows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143970/header.jpg?t=1729133409"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143970/header.jpg?t=1729133409",
+    "coop": false
   },
   {
     "appId": 2982650,
@@ -60073,8 +60073,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a free, casual item collection game. Every two minutes you will get a treasure chest. Opening it will randomly give you a beautiful pearl. 4 identical pearls can be combined to create a higher-level pearl. You can exchange the pearls you need with your friends",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144410/header.jpg?t=1729082549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3144410/header.jpg?t=1729082549",
+    "coop": false
   },
   {
     "appId": 3175390,
@@ -60947,7 +60947,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Let adorable cats make your desktop their home! Adopt different breeds, care for them, play with toys, prepare meals, and send them on adventures. Whether you’re working or relaxing, enjoy their lively company throughout the day.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087700/cf7b19df4ee84decd464dedd874b046f3fadee6b/header.jpg?t=1793317468"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087700/fa5a537671405b53eb2d78dd2c9201e176b7f209/header.jpg?t=1797889598"
   },
   {
     "appId": 5047010,
@@ -61109,7 +61109,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Groove Core is a rhythm-based bullet heaven roguelike shooter where you arrange your weapons on a sequencer. Mix and match 200+ items, build your ship, and flood the cosmos with bullet storms as deadly as they are beautiful.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703050/7c9dc472bf62ce2348d130b2cb8a172bce301466/header.jpg?t=1796868583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703050/a908c31f903c2752e7cc3e9fe0860bb4d0e4ab4e/header.jpg?t=1798106379"
   },
   {
     "appId": 5054980,
@@ -61271,7 +61271,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Goodnight, B is a single-player 2D puzzle-platformer about a hungry little girl struggling with nightmares. Rotate and place sections of each level to complete them. Explore various environments, meet wacky characters, find secrets, and wall-jump your way towards that coveted midnight snack.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171270/a1e833d569eebabaf19886eaace4506a113967d5/header.jpg?t=1792537879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171270/a1e833d569eebabaf19886eaace4506a113967d5/header.jpg?t=1798097257"
   },
   {
     "appId": 4682680,
@@ -61397,7 +61397,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Paystreak is a top-down gold mining tycoon about running your own modern day gold rush. The demo gives you the start of that journey. Work your way from pans and shovels to your first mechanized production chain. You get four seasons to prove you can run a gold mining company.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152740/884ef47399c9676a942a45f0ca909080efcc9a46/header.jpg?t=1794591987"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152740/884ef47399c9676a942a45f0ca909080efcc9a46/header.jpg?t=1798226785"
   },
   {
     "appId": 5065330,
@@ -61442,7 +61442,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221030/aadb4b5e3b64477655471192e3e1fdb8c9d7c166/header.jpg?t=1797620057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221030/aad14b5112cc572b872be4b1af70243c7cd24171/header.jpg?t=1797857398"
   },
   {
     "appId": 5209860,
@@ -61478,7 +61478,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Wirehawk is a neon vector shmup in the spirit of 80s arcade classics. Play it your way: razor-sharp mouse control, or a dedicated controller mode rebalanced for the stick. Blast asteroids and alien waves, dodge bullet storms, slow time with stasis. Autofire always on.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020210/d108b653a2bb5a28944d9434eb4e0ed0ef595ce2/header.jpg?t=1792665882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020210/d108b653a2bb5a28944d9434eb4e0ed0ef595ce2/header.jpg?t=1797982765"
   },
   {
     "appId": 5200560,
@@ -122933,15 +122933,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5050750,
-    "name": "Fraga Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You are a pilgrim lost in a mysterious forest. Survive in this procedurally generated, turn-based tactical roguelite inspired by Galician mythology. Upgrade your gear, adapt your strategy and remember: something is always lurking in the shadows.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050750/0185acf9b51adb330f566f06db51317a9cbb92ce/header.jpg?t=1791388339",
-    "coop": false
-  },
-  {
     "appId": 5351610,
     "name": "Ragtag Fleet Demo",
     "kind": "demo",
@@ -128078,15 +128069,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Joust friends or random foes online in a horse-back driven rogue-like. Master both your sword and shield, each arm controlled independently.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093130/439a3aea951c4356390883da8a1994163466c0de/header.jpg?t=1787101123",
-    "coop": true
-  },
-  {
-    "appId": 5051170,
-    "name": "Warehouse Chaos Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Sort thousands of scattered products into boxes and onto the right shelves. This free demo gives you two full warehouses to work through — clean a small one end to end, or take a shift inside the 4,000-product mega warehouse. No timers, no failing.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051170/1556f58997df782b16f5d07ff9b413d126ea1902/header.jpg?t=1795148453",
     "coop": true
   },
   {
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Control Orbitron. Collect all the orbs. Make it to the final platform and &quot;Rainen&quot; will advance you to my art Gallery. If you make it to the final platform in the art gallery you have beat the game. And, get ready for Orbitron II. It's Coming Soon.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049360/header.jpg?t=1691634763",
+    "coop": false
+  },
+  {
+    "appId": 4451850,
+    "name": "Spirit Dungeon Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Contract spirits, build your party, and guide their battles with cards in this party-building roguelike RPG. No pact lasts forever, and your party keeps changing. Fight deep into the forest with spirits that are yours alone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4451850/2046ac14941f3d55280450c8bdadc34586f5ddb0/header.jpg?t=1789737931",
+    "coop": false
+  },
+  {
+    "appId": 4488940,
+    "name": "Peppermint Academy Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A cute western bara visual novel with RPG combat, where you can build a party, collect monsters, and have a romance with hot guys.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488940/75a9723303e9d368cf7c51929e93447183e46c7f/header.jpg?t=1773228672",
     "coop": false
   }
 ];
