@@ -3283,8 +3283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a free multiplayer PvP strategy game that incorporates rogue-like and auto chess elements, players need to equip their auto-battling heroes with the right treasures and skills to ultimately defeat all other players and become the champion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114410/bdab359963088e360a334b04b8dbbcb02669d195/header.jpg?t=1793333003"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114410/bdab359963088e360a334b04b8dbbcb02669d195/header.jpg?t=1793333003",
+    "coop": true
   },
   {
     "appId": 1173370,
@@ -37194,8 +37194,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "CROAK CAFE: FROM POND TO PLATE is a thrilling roguelike game where you craft dishes under time pressure to serve demanding frogs. Upgrade your skills and face challenging bosses in this fast-paced culinary adventure. Can you become the ultimate chef?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115890/header.jpg?t=1756230977"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115890/header.jpg?t=1756230977",
+    "coop": false
   },
   {
     "appId": 3884730,
@@ -51549,8 +51549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Free introduction to the full Car Dealer Simulator game takes you on a journey from being Little Sam’s assistant to owning the business. Discover deals, buy low, repair cars, and sell them for a profit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115010/header.jpg?t=1789503971"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115010/header.jpg?t=1789503971",
+    "coop": false
   },
   {
     "appId": 2712600,
@@ -51576,8 +51576,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play for Free !! Enter the world of swords and magic now. Team up with your friends in the fantasy world of your dreams, strategically select your heroes, and conquer your enemies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114610/header.jpg?t=1737551871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114610/header.jpg?t=1737551871",
+    "coop": true
   },
   {
     "appId": 3313140,
@@ -52089,8 +52089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Step into the arena with IDUN: Prologue, a thrilling slice of our full-length defense RTS where real-time strategy meets rogue-lite chaos. Fight your way through unique mission objectives with overwhelming swarms of enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116470/header.jpg?t=1737387265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116470/header.jpg?t=1737387265",
+    "coop": false
   },
   {
     "appId": 2057030,
@@ -54024,8 +54024,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After receiving a mysterious invitation to a summer camp, you are captured by Sister Madeline inside Eagle's Junior High School. Now, your mission is to escape the school before Sister Madeline manages to complete her evil plan.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116920/header.jpg?t=1737531687"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116920/header.jpg?t=1737531687",
+    "coop": false
   },
   {
     "appId": 3213390,
@@ -55356,7 +55356,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Auto battler RPG in ASCII art. Draft a party from 11 hero classes with 8 skill trees, and gear up for a dungeon crawl or a daily async PvP tournament. Want full control? Try live Arena duels. DT is f2p with none of the BS, and never p2w. Solo dev passion project for 10+ years; your feedback matters.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1797412721",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509060/header.jpg?t=1797934191",
     "coop": true
   },
   {
@@ -62070,8 +62070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grimstone Valley is a third-person supernatural action game set in the wild west. Utilize a lasso-like eldritch arm to control your enemies and your environment, taking advantage of deadly and alien objects to defeat your foes in fast-paced, tactical combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115360/header.jpg?t=1724943851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115360/header.jpg?t=1724943851",
+    "coop": false
   },
   {
     "appId": 3137690,
@@ -62151,8 +62151,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The aim of Envguard is to instill environmental awareness in students in a fun and effective way. Competing in two teams at Izmit 30 August Primary School, players collect recyclable waste and perform strategic tasks that encourage environmentally friendly behavior.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3117800/header.jpg?t=1729167869"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3117800/header.jpg?t=1729167869",
+    "coop": true
   },
   {
     "appId": 2900420,
@@ -72739,15 +72739,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689220/088899ab244c34c8612387ff91949c41bf75aa83/header.jpg?t=1788370687"
   },
   {
-    "appId": 5030300,
-    "name": "Galaxy Adventures 3D Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Join Mario Jr. on this galactic adventure liberating worlds from the evil LordUsury. A 3D adventure video game with a fun soundtrack and a welcoming environment. The game is 100% indie developed by a single person over 5 years.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030300/b01741151933fc30ed748aff77e539726906df50/header.jpg?t=1791331511"
-  },
-  {
     "appId": 5105030,
     "name": "Just Press Keys Demo",
     "kind": "demo",
@@ -76787,15 +76778,6 @@ export const verifiedGames: Game[] = [
     "description": "Solve puzzles, uncover riddles, and hunt crows and ravens through layered scenes of mystery. Reveal the hidden truth in a world where every shadow tells a story. Learn about the fabulous corvus.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866980/17c6e59333480f4c7de0cb6815ef04eacf97c010/header.jpg?t=1786669791"
-  },
-  {
-    "appId": 5029970,
-    "name": "Commutator Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A psychological horror you never see — you read it. Blinded, you sense the world through a neural implant: text and touch instead of sight. This free 20-minute prologue is one night in an empty clinic: scan objects, feel your way through dark corridors, earn your callsign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029970/e40a3c7a8d8ae68138b1988d0e427980e86731d0/header.jpg?t=1786478171"
   },
   {
     "appId": 4859600,
@@ -125893,15 +125875,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5030030,
-    "name": "What Killed Rachel Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030030/4d44d63f8685807048ca5286730c96e6d06e248b/header.jpg?t=1789700444",
-    "coop": false
-  },
-  {
     "appId": 5224100,
     "name": "Still Working? Demo",
     "kind": "demo",
@@ -134898,6 +134871,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Top-down 2d dungeon-delving twin-stick shooter with a moody aesthetic, in which the player is a young adult that ventures into danger to defeat evil and put their family to rest.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137880/header.jpg?t=1670242688",
+    "coop": false
+  },
+  {
+    "appId": 4391950,
+    "name": "Shitlings Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Gather resources, build a camp and protect it by constructing defenses. Assign jobs to your Shitlings, take care of their needs, develop new skills and unlock new constructions. Move the camp between locations on a path to the total victory of Shitlingness over the World!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4391950/34009a66d0ff5abf43af6e6ff05c9aa11a65ed44/header.jpg?t=1781443491",
+    "coop": false
+  },
+  {
+    "appId": 3630880,
+    "name": "Destroy the Asteroids Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Defend Earth against asteroids and alien ships!Use powerful weapons like lasers, black holes, and missiles to destroy threats and protect the planet. Challenges grow with each wave – only the fastest and most strategic will survive!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3630880/ba3f3c741753820df620660d70c8ad5807c7e3a0/header.jpg?t=1774017821",
+    "coop": false
+  },
+  {
+    "appId": 4503550,
+    "name": "Destruction of Heavenly Bliss Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503550/8f34fd114ad581569bcaf345688fcb0d573b019c/header.jpg?t=1774995236",
     "coop": false
   }
 ];
