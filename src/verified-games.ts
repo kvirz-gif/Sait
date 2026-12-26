@@ -51621,7 +51621,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "&quot;Eternal Tree&quot; is a turn-based combat role-playing game that tells the story of a journey spanning the Divine Era and the modern age. A grand epic, unknown challenges, and the continent of Titalyera await your exploration. Your adventure will shape the future of this world.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/2ff3f2e7e2dd33838c36cea65b1b49099fe73eb0/header.jpg?t=1797395030"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/2ff3f2e7e2dd33838c36cea65b1b49099fe73eb0/header.jpg?t=1798010367"
   },
   {
     "appId": 1973410,
@@ -54689,8 +54689,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stunning Next-Gen ARPG is coming! One vs thousands, battlefield is waiting! Be the God of War, you're unstoppable!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101800/header.jpg?t=1733726814"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101800/header.jpg?t=1733726814",
+    "coop": true
   },
   {
     "appId": 3340750,
@@ -59162,8 +59162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "With the help of a companion, the program charged with running these simulations. You'll debug viruses by solving puzzles, shooting your way through hostile code, platforming around any number of obstacles, and exploring areas for key items that take you deeper into the simulation!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103230/header.jpg?t=1727755111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103230/header.jpg?t=1727755111",
+    "coop": false
   },
   {
     "appId": 2938060,
@@ -59756,8 +59756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;The Pauser&quot; is a narrative adventure game, developed by a student who drop out to make games. Player can stack blocks or &quot;pause&quot; them mid-air to help the character pass levels.You can choose to watch &quot;ads&quot; to &quot;speedrun&quot; the game. But, is that really what you want? It all depends on you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102440/header.jpg?t=1726838215"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102440/header.jpg?t=1726838215",
+    "coop": false
   },
   {
     "appId": 3189150,
@@ -59936,8 +59936,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "🏆 An indie card game designed for pro play. 🏆 Enjoy ALL CARDS UNLOCKED and tournaments with great prizes for EVERYONE. Embrace 100% skill-based competition with perfect information. Collect, trade &amp; sell Alt Arts + Premium Bosses. Let's build the card game dream!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102240/7f5977ce3d0c2f439fd6d53ca73b6e07f543c8d1/header.jpg?t=1748099800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102240/7f5977ce3d0c2f439fd6d53ca73b6e07f543c8d1/header.jpg?t=1748099800",
+    "coop": true
   },
   {
     "appId": 3168820,
@@ -60278,8 +60278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Come and defeat the evil gods! Create your personal outfit, overcome the siege of numerous monsters and leaders, and usher in a new victory! Gods Wars is a pixel ARPG Rogue like Game. You can obtain epic artifacts, upgrade epic skills, choose your epic pet, face the powerful evil gods!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101710/header.jpg?t=1725519514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101710/header.jpg?t=1725519514",
+    "coop": false
   },
   {
     "appId": 3099770,
@@ -62519,8 +62519,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Animals is an engaging clicker game where every click counts. Explore unique habitats like Aerial, Arboreal, Terrestrial, and Aquatic, and collect diverse animals. Earn regular and rare drops influenced by your click activity. Join our community to help shape the game and build a vast metaverse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103760/header.jpg?t=1725252322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103760/header.jpg?t=1725252322",
+    "coop": false
   },
   {
     "appId": 3064850,
@@ -62753,8 +62753,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Alphabet is an exciting clicker that will immerse you in the world of letters and words. In this game you can get letters of different rarity for the time spent in the game. Collect letters, discover new words and use them to create unique items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102380/header.jpg?t=1748256625"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102380/header.jpg?t=1748256625",
+    "coop": false
   },
   {
     "appId": 3106750,
@@ -62843,8 +62843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "With armor-clad horses and swords in hand, we roam the world, fighting for justice in a martial arts realm full of change and turmoil. Clad in cold garments and wielding iron swords, we march thousands of miles; who in the world does not know of us?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101720/header.jpg?t=1732704245"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101720/header.jpg?t=1732704245",
+    "coop": true
   },
   {
     "appId": 3071010,
@@ -63302,8 +63302,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "GymBro – is a clicker game that immerses you in the world of sports and lets you click a kettlebell! Quickly join our community, play the mini-game where the main object is a kettlebell, change its appearance through the inventory, and earn rewards... Of course, in the form of kettlebell skins!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102030/header.jpg?t=1723476263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102030/header.jpg?t=1723476263",
+    "coop": false
   },
   {
     "appId": 3089760,
@@ -63455,8 +63455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short narrative horror experience, in which you find yourself in the middle of nowhere in a snowstorm without knowing what has happened to the driver or the other passengers in the vehicle, you just know that there is something out there lurking.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101670/header.jpg?t=1750008532"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101670/header.jpg?t=1750008532",
+    "coop": false
   },
   {
     "appId": 3092960,
