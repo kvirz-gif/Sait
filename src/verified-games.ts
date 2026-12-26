@@ -1758,8 +1758,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Try the legendary Texas Poker! Enjoy a real casino atmosphere and superior 3D graphics. Jump into a world of excitement, challenge other players, and show you're a true winner!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174070/header.jpg?t=1781877975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174070/header.jpg?t=1781877975",
+    "coop": true
   },
   {
     "appId": 2987800,
@@ -47617,8 +47617,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control the power of the sun in Solar Collision Control, a thrilling arcade game where you must survive as long as possible by avoiding obstacles, collecting stars, and completing challenging missions to achieve the highest score.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175690/header.jpg?t=1742987289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175690/header.jpg?t=1742987289",
+    "coop": false
   },
   {
     "appId": 3214120,
@@ -51370,8 +51370,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Once human, now frog. Begin this unexpected journey into the land of the unknown in-search of a cure for your froggy state. Explore the world around you while helping others in need as you find new ingredients and potions to help you on your path.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174410/header.jpg?t=1739070410"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174410/header.jpg?t=1739070410",
+    "coop": false
   },
   {
     "appId": 3442890,
@@ -51856,8 +51856,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An open world school game, you can bully your classmates, collect protection fees, go to the supermarket to make zero-dollar purchases, or even blow up the school. Of course, you can also study hard and exchange ideas with your classmates.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174480/header.jpg?t=1791998153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3174480/header.jpg?t=1791998153",
+    "coop": false
   },
   {
     "appId": 3266740,
@@ -57098,15 +57098,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035080/918a165318f00abfd450f2c8323d91e96b4c8641/header.jpg?t=1789967665"
   },
   {
-    "appId": 5074380,
-    "name": "Cleanup on Aisle 3 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo: play ValuCo #3's first five days for real. Throw crates onto empty shelves, chain register combos, wrangle cart trains, survive corporate's nightly &quot;improvements.&quot; Your progress carries into the full game: six more stores, starting with one that never closes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5074380/c61e984f49e5821186693587c702ded0aaa69548/header.jpg?t=1791178135"
-  },
-  {
     "appId": 4946080,
     "name": "Tallawa Game Nights Demo",
     "kind": "demo",
@@ -58723,8 +58714,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Really it's just a Clicker Game.&quot; But.. The thrilling prospect of discovering hidden gold every three hours has captivated both adventurers and wealth seekers. GunStar's Gambit to provide players and sensation of constant and incremental progress.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175630/header.jpg?t=1728644168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175630/header.jpg?t=1728644168",
+    "coop": false
   },
   {
     "appId": 2963730,
@@ -60055,8 +60046,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a mystical journey through the ancient world of Nalani, where forgotten legacies and dark secrets await. Master elemental forces, confront powerful foes, and uncover the hidden truths that shape the fate of the realms. A deeply immersive action-adventure experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175390/header.jpg?t=1726146360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3175390/header.jpg?t=1726146360",
+    "coop": false
   },
   {
     "appId": 3093600,
@@ -68255,7 +68246,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An idle incremental MMORPG that keeps auto battling while you are AFK or offline. Clear mimic maps, hunt bosses, and pour the loot into 7,522 item levels to reach the top. A free incremental idle MMO with RPG depth: no ads, no pay-to-win. Cross-platform: desktop, browser and mobile, one character.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191970/86740b0192e4c684c29f6909b7ec0ba5d28afaf7/header.jpg?t=1797459441"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191970/86740b0192e4c684c29f6909b7ec0ba5d28afaf7/header.jpg?t=1798062689"
   },
   {
     "appId": 4836460,
@@ -68309,7 +68300,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "One war, three ways to fight it. Take the bridge of a warship in 5v5 fleet battles, board an enemy outpost and fight for it on foot, or command a whole fleet across six star systems. Vanguard against Ironsworn: pick your side and get on the line.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475480/9426233530b529639b4ee0ca4ac4a7f7621bbc2d/header.jpg?t=1793812546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475480/32b95deb5e1df2bce83c54240de3e8c1b793fb93/header.jpg?t=1798041580"
   },
   {
     "appId": 5004590,
@@ -68399,7 +68390,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Renewed: Create Sustainable Power is a first-person simulation game where players build and manage their own renewable energy community through the design, construction, and configuration of battery systems, solar infrastructure, and sustainable power networks.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060270/f2119f5ad1e5a7d2a64107f23b3f24844651d844/header.jpg?t=1788348783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060270/f2119f5ad1e5a7d2a64107f23b3f24844651d844/header.jpg?t=1797984249"
   },
   {
     "appId": 5156310,
@@ -68534,7 +68525,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Both halves of your cell move as one, in two arenas at once, sharing a single gun. Whoever holds it fights; whoever doesn't, runs. Sling it over the divider before the far side gets overrun. Twenty rounds to the Gatekeeper, then endless.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085210/472689db3b3f3d0cb0449e8e462fd990c60f60c8/header.jpg?t=1792421958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085210/2da14bd8da8c03fa83f522cd29b06043a6e8b6ca/header.jpg?t=1798082482"
   },
   {
     "appId": 5141200,
@@ -68561,7 +68552,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lead a caravan of survivors fleeing from the Black Breath. Manage your resources, explore, and choose your path carefully, as the journey will be unforgiving. When hardships arise, you will rely on a diverse group of heroes willing to give their lives to defend the caravan.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160770/94a5082391ee711bc27b830f5008ca51d19656d5/header.jpg?t=1797811862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160770/94a5082391ee711bc27b830f5008ca51d19656d5/header.jpg?t=1798061818"
   },
   {
     "appId": 5065600,
@@ -72234,15 +72225,6 @@ export const verifiedGames: Game[] = [
     "description": "A game where players just kill each other. Up to 12 fighters, top-down pixel art, lots of blood. Whatever the dead leave behind is yours to take. Inspired by the deathmatches in Nox.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085200/eb975e94f50b3d4040cb4a8e1a5cd458c68153d6/header.jpg?t=1791809424"
-  },
-  {
-    "appId": 5074290,
-    "name": "钟馗幸存者 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Zhong Kui Survivor Demo unlocks the full Act 1 night-patrol experience. Play as Zhong Kui on haunted routes, facing waves of Chinese spirits with auto-attacking ritual weapons, movement, and upgrade choices. Push the map, light soul lanterns, and challenge the Act 1 ghost king.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5074290/3bb664fad4804ed62b15e395269982ff7cc23026/header.jpg?t=1787645014"
   },
   {
     "appId": 4964770,
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fovos is a post-apocalyptic horror, rail shooter for the HTC Vive, set in a future where an omnipotent AI is taking over human brains through genetic implants.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/576650/header.jpg?t=1744292576",
+    "coop": false
+  },
+  {
+    "appId": 4466660,
+    "name": "Darkened Halls Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466660/5d7f89103591255f57e6507b6565ec18b5137b72/header.jpg?t=1772473570",
+    "coop": false
+  },
+  {
+    "appId": 4307610,
+    "name": "Vale's Echo Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Death isn’t the end - it’s your last chance. Solve haunting puzzles and make choices that matter as you guide Vale across the underworld. Will regret follow her into eternity?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4307610/db90f5c9754fae8d85859c27b7cd57e52d734d12/header.jpg?t=1784722702",
     "coop": false
   }
 ];
