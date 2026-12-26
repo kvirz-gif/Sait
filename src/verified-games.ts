@@ -1731,8 +1731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "Play Together is a popular casual social networking game enjoyed by players worldwide. Express yourself through character customization, decorate your home and host Home Parties for a fun time with friends. Enjoy tons of content with friends from all across the globe!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198850/b3aeeda43b27534a23d438597b503db64b792933/header.jpg?t=1796867833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198850/b3aeeda43b27534a23d438597b503db64b792933/header.jpg?t=1796867833",
+    "coop": true
   },
   {
     "appId": 1056640,
@@ -16702,8 +16702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Butterfly Chase is a casual indie clicker game. The goal is to track and find the target among hundreds of decoys. Find the target, complete runs and earn coins to purchase new levels and power-ups.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198830/52350e95412c29ceff90518eb445380c742f9831/header.jpg?t=1779915363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198830/52350e95412c29ceff90518eb445380c742f9831/header.jpg?t=1779915363",
+    "coop": false
   },
   {
     "appId": 4447830,
@@ -28330,8 +28330,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Glide your way to victory in this enchanting 2D platformer. Master your jetpack’s smooth glide through colorful, floating worlds packed with collectables. A full playthrough takes around 20 minutes, perfect for a quick burst of platforming adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197610/6f560947d41c8bc575c31c2c59a23a377b318c86/header.jpg?t=1767718505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197610/6f560947d41c8bc575c31c2c59a23a377b318c86/header.jpg?t=1767718505",
+    "coop": false
   },
   {
     "appId": 2927100,
@@ -47428,8 +47428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Skylax! The Lab Runner is an FPS game that presents you with tight gameplay and good mechanics. In the game, you can pass levels either by hiding using the invisible mechanic or by fighting against enemies. And after each level you will upgrade your weapons and utilities!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196780/header.jpg?t=1743450852"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196780/header.jpg?t=1743450852",
+    "coop": false
   },
   {
     "appId": 3316090,
@@ -54583,8 +54583,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to 《Duck Eggs》, an innovative game that mixes desktop pet, collection, trading, clicking and surprise elements together. In this world, you'll collect all kinds of rare and fantastic duck eggs . Eventually, you can exchange them for money to help the duck go back to her original world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196080/header.jpg?t=1738173271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196080/header.jpg?t=1738173271",
+    "coop": false
   },
   {
     "appId": 3310190,
@@ -58102,8 +58102,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Under the blue horizon - Aquarium&quot; is a game for those who want to enjoy watching fish. Observe fish in the sea and in aquariums. Discover more types of special fish. Enjoy it while working, relax, or clear your mind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197730/header.jpg?t=1798266011"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197730/header.jpg?t=1798266011",
+    "coop": false
   },
   {
     "appId": 3137070,
@@ -58291,8 +58291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Mariana you are dropped into an unknown trench to explore. You will find fantastical creatures and rare artifacts. Fight bosses and mini-bosses in order to dive as deep as possible and uncover the mystery of the trench.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197400/header.jpg?t=1740547086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197400/header.jpg?t=1740547086",
+    "coop": false
   },
   {
     "appId": 3157260,
@@ -59164,8 +59164,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action-packed 2D platformer fighting game for 2-4 players. Brawl with friends across three unique maps with the first player to win three rounds taking the crown!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198290/header.jpg?t=1727485200"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198290/header.jpg?t=1727485200",
+    "coop": true
   },
   {
     "appId": 3005740,
@@ -59551,8 +59551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An atmospheric, arcade first-person horror game where your sole job is to root out the Veils who take on the identity of humans. Interrogate and execute monsters that hide within people, and protect yourself while managing your ammunition and transfers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199040/header.jpg?t=1793093497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199040/header.jpg?t=1793093497",
+    "coop": false
   },
   {
     "appId": 3000000,
@@ -59641,8 +59641,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "IdleTale is an incremental clicker RPG game. Kill enemies to gain Gold, use it to produce even more Gold while you're not playing and complete quests, explore dungeons, collect loot to gear up and improve your character with all the Talent trees and the further Ascension Upgrades!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196540/header.jpg?t=1781281169"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3196540/header.jpg?t=1781281169",
+    "coop": false
   },
   {
     "appId": 2902000,
@@ -73753,7 +73753,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🦖🐾100 Dino Cats - Join the cutest adventure in the Dino themed 🦕🐈 locations full of cats! Explore the charming hand-drawn artwork of the Dino places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803000/header.jpg?t=1744907999",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803000/9d0d48cdb7e4a85ee238104109e7f00504a277d5/header_alt_assets_0.jpg?t=1798149171",
     "coop": false
   },
   {
@@ -73762,7 +73762,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🤖🦾🐾100 Robo Cats - Join the cutest adventure in the Robot-themed 🔩🦿 locations full of cats! Explore the charming hand-drawn artwork of the Robo places and Cats as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803010/header.jpg?t=1744908011",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2803010/b180c2a7b79578242b472906b9c9ef0e4bee95cd/header_alt_assets_0.jpg?t=1798149191",
     "coop": false
   },
   {
@@ -127478,15 +127478,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5087340,
-    "name": "Hide Your Cash From Broke Roommates Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Hide Your Cash From Broke Roommates Your roommate is broke. Hide your cash so they can't see where, then find your broke roommate's last cash. Most cash wins. A 1–4 player party game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5087340/0c9ad1304078b4d7adc906299b215bde8d322689/header.jpg?t=1795345916",
-    "coop": true
-  },
-  {
     "appId": 5102080,
     "name": "Space Carrier Zero Demo",
     "kind": "demo",
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Deliver mail in a strange little town in the middle of nowhere. Meet a colorful cast of villagers as you try to figure out what happened to the previous postman.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4371470/3843e91e8e56a43fb479b82e74679d9f62011583/header.jpg?t=1795463060",
+    "coop": false
+  },
+  {
+    "appId": 987980,
+    "name": "王者战车",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Kingchariots is a blockchain electronic competitive game, which takes chariots as the main operating body of the game and carries out 5-5 antagonistic competitive games. In the game, there are various types of chariots. From the type of tracked tank to the type of wheeled car, each chariot will carry different weapons and skills.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987980/header.jpg?t=1545622286",
     "coop": false
   }
 ];
