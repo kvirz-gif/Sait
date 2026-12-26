@@ -34108,8 +34108,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "OMUI is a first-person narrative horror game set in an alternate reality 1970s Iran. A playful childhood afternoon in Tehran descends into the trauma of the Iranian Revolution, transforms into a nuclear apocalypse, and concludes with the suicide of my Uncle Ramin.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3192840/header.jpg?t=1759859256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3192840/header.jpg?t=1759859256",
+    "coop": false
   },
   {
     "appId": 4001140,
@@ -36117,15 +36117,6 @@ export const verifiedGames: Game[] = [
     "description": "Creatures Like Us is a queer narrative sim about squatting, solidarity and surviving capitalism together. Follow a group of friends as they make homes in abandoned buildings. They forage, fix stuff, hold meetings and figure out how to live alongside each other with care, conflict and humour.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353870/753915edeee7433d32d722ba22b65669bd3ebfc5/header.jpg?t=1794080469"
-  },
-  {
-    "appId": 5084600,
-    "name": "Rally Point: 3030 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A real-time strategy roguelite where your army fights on its own. Deploy heroes, mechs and support down the lanes, take the control points and break the enemy base. Between missions, enemy factions reinforce, counterattack and fight over territory. Campaign solo or co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084600/0980b8d633aa3afcd4cc603c18554e2185e13f80/header.jpg?t=1797467499"
   },
   {
     "appId": 4776550,
@@ -51900,9 +51891,9 @@ export const verifiedGames: Game[] = [
     "name": "Diamond Board",
     "kind": "free",
     "genre": "Casual",
-    "description": "Hire a hitman, learn to go backwards, buy property to hide, and learn to attack. Acquire currency around the board to buy power ups and bribe the enemy, as well as hide and smuggle. Careful, if you bribe the enemy too often, another enemy will show up on the board. Win by killing all the enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3193540/header.jpg?t=1797710346"
+    "description": "This is the developer’s first ever experimental published video game. Hire a hitman, learn to go backwards, buy property to hide, &amp; learn to attack. Get currency from the board to buy power ups &amp; bribe the enemy, as well as hide &amp; smuggle. Bribe often, you’ll have two enemies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3193540/header.jpg?t=1798314607",
+    "coop": false
   },
   {
     "appId": 3314090,
@@ -58165,8 +58156,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "ALFRED is a BAD GUY is a multiplayer board game that combines dice duelling, lying and investigation. Each player has a secret role and a different objective in the game. Bring out your dice and your lying skills to win in ALFRED is a BAD GUY!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194800/header.jpg?t=1729599496"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194800/header.jpg?t=1729599496",
+    "coop": true
   },
   {
     "appId": 3152970,
@@ -59245,8 +59236,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "With core of Dungeons battle, upgrade Battle Talent's combat thrills, this co-op game brings you into VR Minecraft world to explore the unknown！Epic boss battles, rich weapons &amp; avatars, get full game Pixel Dungeon VR and be ready for more epic dungeon adventures!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194310/8c155cb2aa3d8299440febb650a9c08a8d3f30a5/header.jpg?t=1797511760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194310/8c155cb2aa3d8299440febb650a9c08a8d3f30a5/header.jpg?t=1797511760",
+    "coop": true
   },
   {
     "appId": 3194220,
@@ -59254,8 +59245,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "With the gameplay of Phasmophobia &amp; Lethal Company, Horror Simulator becomes one of the most popular co-op horror games. Play with squad, chase&amp;catch the demon (Easy Peasy!). With cool power-ups &amp; customized avatars. Get full game Horror Simulator VR to unlock more maps＆content and have more fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194220/efdde6178bbd22ae50210ca653a2e70a76623aa3/header.jpg?t=1751451925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194220/efdde6178bbd22ae50210ca653a2e70a76623aa3/header.jpg?t=1751451925",
+    "coop": false
   },
   {
     "appId": 3024640,
@@ -59605,8 +59596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Plumb the depths of a doomed leviathan on a mission to save a dying solar system. Unravel a mystery that could alter the fate of humanity. Created with Adventure Forge, this showcases the power of the no-code tool that lets you craft your own narrative-rich experiences.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194910/header.jpg?t=1726857259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3194910/header.jpg?t=1726857259",
+    "coop": false
   },
   {
     "appId": 3184780,
@@ -59866,8 +59857,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In the future, you must retrieve a stolen hyper-advanced CPU from the CyberQuark Corporation before they use it to create destructive AI robots. In Parkour Chief: Secret Agent, you'll use your parkour and stealth skills to infiltrate CyberQuark's headquarters and recover the CPU.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191880/header.jpg?t=1726398108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191880/header.jpg?t=1726398108",
+    "coop": false
   },
   {
     "appId": 3154450,
@@ -72443,15 +72434,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101160/3fbb8330368a24013296112ff1d489d1e367253a/header.jpg?t=1787532038"
   },
   {
-    "appId": 5085490,
-    "name": "Coffin Hunter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Start in Tier 2 of Coffin Hunter. Hunt for coffins, harvest rare souls, and grow stronger with ship upgrades, crafted weapons, drones, and tools. Battle against the Gobraaz, the Jingcha, and Bounty Hunters, then survive the Tier 2 Challenge by defeating their Champion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085490/9dd7636d33a03a1be215df771f888e6bba33aae5/header.jpg?t=1792236748"
-  },
-  {
     "appId": 5086610,
     "name": "Duelike Demo",
     "kind": "demo",
@@ -72728,7 +72710,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Skip stones as far as you can in this relaxing incremental game. Launch, bounce across the water, upgrade, and go further with every throw. Buy new upgrades and powers to become the ultimate stone skipper.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758450/01f2f365c9f70caed07245f535092bd8a6b79f87/header.jpg?t=1796562425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758450/01f2f365c9f70caed07245f535092bd8a6b79f87/header.jpg?t=1798192499"
   },
   {
     "appId": 4592220,
@@ -72800,7 +72782,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Kittycat Couture is a cozy sandbox dress-up game about making outfits for cats. Style island residents, discover new designers, and fill your closet in this cozy game about appreciating fashion!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1797291033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1798318764"
   },
   {
     "appId": 5046800,
@@ -72809,7 +72791,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lost Mind is a psychological roguelite set inside Ashley’s fractured mind. Explore procedural worlds, collect stars, escape collapsing maps, and face symbolic enemies born from trauma, paranoia, and depression. Every death means she got lost again.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046800/d7096e13a2cbccd656ad22ede5a00d6a3ebe5916/header.jpg?t=1797852195"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046800/d7096e13a2cbccd656ad22ede5a00d6a3ebe5916/header.jpg?t=1798037977"
   },
   {
     "appId": 4750160,
@@ -72899,7 +72881,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Combine cards into powerful spells in this roguelite deckbuilder. Build your strategy around four elements, read enemy intentions in turn-based battles, and grow stronger between runs as Ray climbs the Tower of Starlight to find her missing mother.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1797676474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080900/a6414b0b3c33c6d58422b7ebf7ca846a451772e2/header.jpg?t=1798213518"
   },
   {
     "appId": 5114830,
@@ -72963,15 +72945,6 @@ export const verifiedGames: Game[] = [
     "description": "A lone survivalist, perfectly prepared for the apocalypse, just got bitten. Ridiculous? Yes. But you have zero intention of dying like this. Scavenge your surroundings for supplies to craft vaccines and weapons. Hold back the infection and wipe out the zombies. Survive. That's it.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083530/c17cad9ef00b3c57992b121d0b447d867c4d6e80/header.jpg?t=1791807705"
-  },
-  {
-    "appId": 5084940,
-    "name": "Body Kounts Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Resurrect and Summon Extinct fantastical beasts to do battle on your behalf in this Arcadelike mind game of Life vs Death. Every defeat is fatal, you must use your wit and all the tools at your disposal to overcome challenges and survive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084940/a7186e46a6067ac0df1244d7621110fc36288069/header.jpg?t=1787190483"
   },
   {
     "appId": 4510030,
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Familiar tales can take unfamiliar turns! And it's up to you to reconstruct the story!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969690/header.jpg?t=1634563011",
+    "coop": false
+  },
+  {
+    "appId": 4423960,
+    "name": "You're Invading my Space Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "In this demo version of You're Invading My Space, choose a ship alongside a weapon and upgrade it to help your battle against an infinite onslaught of different enemies. Over 10 different enemies and 5 different weapons to choose from in this demo are just a taste of the full version.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4423960/d4190eee8844095e06f5a4f7671c5fda408ff6e2/header.jpg?t=1771892414",
+    "coop": false
+  },
+  {
+    "appId": 4430080,
+    "name": "Witherwood Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430080/a354b49595d0bc48ee9087c598e9c7441defb59d/header.jpg?t=1790015777",
+    "coop": true
+  },
+  {
+    "appId": 4371470,
+    "name": "The Postman Cometh Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Deliver mail in a strange little town in the middle of nowhere. Meet a colorful cast of villagers as you try to figure out what happened to the previous postman.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4371470/3843e91e8e56a43fb479b82e74679d9f62011583/header.jpg?t=1795463060",
     "coop": false
   }
 ];
