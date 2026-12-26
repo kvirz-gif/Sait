@@ -26948,15 +26948,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147910/84b2ad00e14d08813db062a6f79c663e040bbf37/header.jpg?t=1794260760"
   },
   {
-    "appId": 5081760,
-    "name": "Fate & Felt Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Fate &amp; Felt Demo is a focused slice of a single-player poker roguelite built on Texas Hold'em. Read opponents, judge your hand, manage chips, and decide when to check, call, raise, fold, or go all-in across the Pre-Flop, Flop, Turn, and River.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081760/eccc41a2a774b56dc0e480044740fe098638aeff/header.jpg?t=1794228278"
-  },
-  {
     "appId": 5294110,
     "name": "Absolute Dap Demo",
     "kind": "demo",
@@ -34018,8 +34009,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ferret Frenzy is a compilation of four minigames with variants made for Pirate Software's 2024 Game Jam. Starring Ferrets and made for fun by Team Suspiciously Inconspicuous. It's FREE, what are you waiting for?!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184590/f03761ffc0e0ec014546f27af4b5a814996035c3/header.jpg?t=1770522736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184590/f03761ffc0e0ec014546f27af4b5a814996035c3/header.jpg?t=1770522736",
+    "coop": false
   },
   {
     "appId": 3898000,
@@ -41083,8 +41074,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take control of a powerful steel mech and smash crowds of zombies to pieces with driving heavy metal! Zombie Murder 3 is a new part of the Top Down Shooter game with a bunch of levels, bosses and upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3186250/f346ded8e231b50a41cebdc3d98473a60293e1ce/header.jpg?t=1751873159"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3186250/f346ded8e231b50a41cebdc3d98473a60293e1ce/header.jpg?t=1751873159",
+    "coop": false
   },
   {
     "appId": 3454830,
@@ -48040,8 +48031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive lockdown with 4-16 players in this viral co-op game of tag. Avoid the virus, grab vaccines, and save your fellow humans. But beware - get sick and you'll join the viral invasion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183990/df842cdefc667c21b626523edf268e6767c001d9/header.jpg?t=1741784120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183990/df842cdefc667c21b626523edf268e6767c001d9/header.jpg?t=1741784120",
+    "coop": true
   },
   {
     "appId": 3469820,
@@ -51829,8 +51820,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Alpaca Party is a free VR Party game. In this game, you can enjoy thrilling Werewolf gameplay, strategize with friends. You can also explore mysterious realms through portals,Whether you love strategic puzzles or relaxed social play, Alpaca Party has something for everyone.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185020/a7afc984065c6cf0c1f309060e6616b58263030f/header.jpg?t=1765874549"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185020/a7afc984065c6cf0c1f309060e6616b58263030f/header.jpg?t=1765874549",
+    "coop": true
   },
   {
     "appId": 2403340,
@@ -58741,8 +58732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The sequel to Chess we've all been waiting for! Yes, that's right, 3D chess with Catgirls! Play online with a friend today! A highly refined game for the delight of your intellectual capacity.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185070/header.jpg?t=1786327840"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185070/header.jpg?t=1786327840",
+    "coop": true
   },
   {
     "appId": 3048210,
@@ -59380,8 +59371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Test your skills in this obstacle-packed platformer! Dodge enemies, avoid the terrains features and aim for the highest score!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183960/header.jpg?t=1765019465"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183960/header.jpg?t=1765019465",
+    "coop": true
   },
   {
     "appId": 3173050,
@@ -59623,8 +59614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a cozy post-apocalyptic adventure! Join Alex and his snarky feline companion, Missus Whiskus, as they navigate the bizarre landscape of zombified suburbia in search of the ultimate treasure: MILK! Solve puzzles, engage in witty banter, and keep Whiskus happy in this comedy puzzle game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184780/header.jpg?t=1726857241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184780/header.jpg?t=1726857241",
+    "coop": false
   },
   {
     "appId": 3201630,
@@ -71368,7 +71359,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dave's Fun Algebra Class: Remastered is a strategy-based indie game inspired by Baldi's Basics, featuring chaotic and intense gameplay mixed with an old-school psychedelic artstyle. Solve math problems, meet Dave's friends, and uncover the secrets of Dave's school.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570390/header.jpg?t=1771297718",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570390/header.jpg?t=1798265360",
     "coop": false
   },
   {
@@ -71458,7 +71449,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🐱 Find 100 cats hidden in one big black and white picture. Look around, zoom in and click on every cat you see. ☕ There is no time limit. 🕵️‍♂️ Can you find them all?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881230/header.jpg?t=1798056293",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881230/4e1e8d7a01aed1be7fe0f5d5545343a954b3b016/header_alt_assets_0.jpg?t=1798149154",
     "coop": false
   },
   {
@@ -76059,15 +76050,6 @@ export const verifiedGames: Game[] = [
     "description": "Build your loadout, press Deploy, and watch combat resolve automatically. Solve 60+ deterministic auto-battler RPG encounters with skills, passives, artifacts, gear, damage types, and status effects, then automate conquered nodes for offline loot.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032910/25655b2e9dfb70fab5be75a2a2390f89f85044b7/header.jpg?t=1794348320"
-  },
-  {
-    "appId": 5081660,
-    "name": "DaiDee 大弟 Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A solo Big Two roguelike. Split your 13-card hand into combos and choose the order you play them to beat score targets. Shop for Style cards and upgrades between rounds, then adapt when bosses change how you score.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081660/96c64629298f8ed9e94c472a62cc5b64e249ae22/header.jpg?t=1794468512"
   },
   {
     "appId": 5055020,
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Choconoa is a 3D Platformer in the world of pastries!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1009150/header.jpg?t=1749905343",
+    "coop": false
+  },
+  {
+    "appId": 4424520,
+    "name": "Planet of Lava – Save the Planet Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Alien creatures are melting the planet. Stop the catastrophe! A casual 3D platformer in a world of lava. Save the overheated planet!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4424520/d67290780417fed88663a114e0442d0d2bd3619f/header.jpg?t=1772060727",
+    "coop": false
+  },
+  {
+    "appId": 4455430,
+    "name": "SanGuo Tactics: Touch to Match_Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Pop like bubble wrap, shift like a Rubik's Cube! In this 2x2 Merge game, say goodbye to grinding—all Generals are ready instantly. Fuse Team Building with tactile controls: just tap to merge and deploy troops. Effortless command, instant stress relief!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455430/e8361ba7d76099c7e7a729d26fbf510077796d72/header.jpg?t=1772330647",
     "coop": false
   }
 ];
