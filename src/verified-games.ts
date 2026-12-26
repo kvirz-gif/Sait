@@ -41575,8 +41575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Anthèse, an Action Light RPG, you explore a ruined world alongside your faithful companion. On a mission on a flying island, Emöke must eliminate a particularly dangerous predator that threatens a village under his protection.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077480/44f90953d139c1aa041ad4d23c704c153bf8396c/header.jpg?t=1750873589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077480/44f90953d139c1aa041ad4d23c704c153bf8396c/header.jpg?t=1750873589",
+    "coop": false
   },
   {
     "appId": 3795920,
@@ -44411,7 +44411,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Click on rocks. Dig for ores, smash through boulders and sell precious minerals on a market. Use your hard-earned cash to unlock upgrades, buy better equipment, and expand your operation. Hire workers, customize theirs uniforms, and automate your growing mining empire.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365590/4207905594f599b270022bd566706cbbe815c68c/header.jpg?t=1797451477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365590/4207905594f599b270022bd566706cbbe815c68c/header.jpg?t=1798247615"
   },
   {
     "appId": 5160320,
@@ -44420,7 +44420,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The full game offers multiplayer for up to 16 players. Explore its winter village solo in this demo across two in-game days: roll growing snowballs, build snowmen, throw snowballs and visit the Christmas market.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160320/09d1e0944b1a103b1c26addf20d5fd5a4bae7f8c/header.jpg?t=1793210101"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160320/93ef5be4a409382efd95eada1fd5e20c069b2d94/header.jpg?t=1797952551"
   },
   {
     "appId": 5320950,
@@ -44555,7 +44555,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "COMBINE ELEMENTS into bizarre playstyles. Rip and devour segmented bugs in rooms in a side-scroller mayhem-physics rogue-arcade. No tiny stat boosts/platforming/permadeath. Instead, unlock extreme, double-edged characters, runes, spell combos and synergies to become whole again, through sacrifice",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/d07755d2f4765a8138b02d17c922d4a947cfb260/header.jpg?t=1797731631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164340/d07755d2f4765a8138b02d17c922d4a947cfb260/header.jpg?t=1798001751"
   },
   {
     "appId": 5336200,
@@ -44699,7 +44699,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Blast through enemy barrages in this 2D shooting RPG demo. Play Zone A and Zone B, collect weapons and Fragments, and upgrade your angel and allied formation in town. Break through outfit stages with the firepower you build.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110090/0ae91d270d1cd37aa2084beeb5d996325332011c/header.jpg?t=1797557721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110090/0ae91d270d1cd37aa2084beeb5d996325332011c/header.jpg?t=1797823341"
   },
   {
     "appId": 5322390,
@@ -54904,8 +54904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Flesh is a dark fantasy game where you play as a mage who begins on a path to learn the secrets of necromancy. Journey through the broken world of Alma as you search for the powers locked within the human body. What sort of mysteries will you uncover?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078230/header.jpg?t=1749129634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078230/header.jpg?t=1749129634",
+    "coop": false
   },
   {
     "appId": 2933990,
@@ -58279,8 +58279,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Who's the Chicken?! Introducing a party game that measures your fear level! Online battles for up to 10 players! More than 30 mini-games to test your courage!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076770/header.jpg?t=1729660045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076770/header.jpg?t=1729660045",
+    "coop": true
   },
   {
     "appId": 3098490,
@@ -58603,8 +58603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A mysterious adventure at the old manor begins. Become a detective and solve the vanishing of the elusive Mister X. Uncover the secrets of the manor and its inhabitants. Find hidden objects, solve challenging puzzles and explore all the corners of the estate.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077660/header.jpg?t=1767687485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077660/header.jpg?t=1767687485",
+    "coop": true
   },
   {
     "appId": 3157850,
@@ -62059,8 +62059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced sci-fi first person shooter. EgoVersus: The First Strike aims to bring the old school FPS experience back to the modern gaming industry.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076680/header.jpg?t=1727969809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076680/header.jpg?t=1727969809",
+    "coop": true
   },
   {
     "appId": 2598490,
@@ -62185,8 +62185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Blocks lets you easily create 3D objects in virtual reality, no matter your modelling experience. Using six simple tools, you can bring your applications to life, create a volumetric masterpiece, or simply let your imagination run wild.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077230/header.jpg?t=1792075892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077230/header.jpg?t=1792075892",
+    "coop": false
   },
   {
     "appId": 3136310,
@@ -62779,8 +62779,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "VR Traffic Safety with Polly is an educational program using virtual reality (VR) technology. We provide psychological reports that analyze each child's participation, understanding and responses to identify areas where the child needs further training.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076850/header.jpg?t=1723598230"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076850/header.jpg?t=1723598230",
+    "coop": false
   },
   {
     "appId": 3108900,
@@ -63085,8 +63085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Brings your desktop to life with adorable, interactive pets. Watch as they idle, play, and interact with each other, creating a lively and charming environment. Collect unique pets by hatching eggs and customize your desktop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077030/header.jpg?t=1722796455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077030/header.jpg?t=1722796455",
+    "coop": false
   },
   {
     "appId": 3096620,
@@ -64003,8 +64003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to Just Pizza, a game that turns your love for pizza into an exciting and rewarding experience! This game is all about clicking on a pizza to earn more pizzas. The more you click, the more pizzas you get. It’s as simple and fun as that!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077280/header.jpg?t=1723010230"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077280/header.jpg?t=1723010230",
+    "coop": false
   },
   {
     "appId": 2435980,
@@ -80468,15 +80468,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4709390/b62e9368c158dbd081164c93f951e3afca6b7cdf/header.jpg?t=1792526448"
   },
   {
-    "appId": 4996880,
-    "name": "TCG Shop Life Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Run your dream TCG shop! Stock shelves, open card packs, customize your store, and hire staff. Collect cards, build powerful decks, and even compete in tournaments all the way to the World Championship!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996880/44f28115b6636e873ef723e0633a24b6f80f03fb/header.jpg?t=1792338681"
-  },
-  {
     "appId": 5010290,
     "name": "Teddy's Horde Demo",
     "kind": "demo",
@@ -80727,15 +80718,6 @@ export const verifiedGames: Game[] = [
     "description": "They broke his egg... He took it personally. How much revenge does an egg deserve? Join forces with Kraze in this comedic survivor-like where the enemies are your bullets. Turn chickens into weapons, survive endless chicken hordes, upgrade your chicken and fight... Way too many chickens!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994390/73bf15ded002ce4074c5602d15d1bf8642cf9075/header.jpg?t=1789963452"
-  },
-  {
-    "appId": 4996210,
-    "name": "Debtbound Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Incremental game with a calm visual and audio atmosphere. In this demo, you play with numbers by collecting more coins and bills each day. Your goal is simple. Beat debt and interest by turning the trend around. To do this, spend your daily earnings on a skill tree and unlock new possibilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996210/8692b9bbffaad41d4424ed5c6ef2c2decb1a3d7a/header.jpg?t=1793966461"
   },
   {
     "appId": 4799650,
@@ -134896,6 +134878,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Run your own diner! Cook juicy burgers, crispy fries, and pour refreshing sodas to satisfy your guests. Manage orders, serve hungry customers, and get paid. Keep the kitchen spotless by clearing tables and washing dishes, all while unlocking fresh ingredients to expand your menu!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563020/526960c90ae1d08a12c564d273fd69f758d92d23/header.jpg?t=1791507201",
+    "coop": false
+  },
+  {
+    "appId": 1152210,
+    "name": "Furry Shakespeare: Dashing Dinosaurs & Sexy Centaurs: Winter's Tale",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Do you like sappy holiday movies? Well, now you're in one. Save the day with your band of holiday elves.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1152210/header.jpg?t=1795858287",
+    "coop": false
+  },
+  {
+    "appId": 1144850,
+    "name": "MANIC",
+    "kind": "free",
+    "genre": "Action",
+    "description": "MANIC is a thrilling and brutal action game where you must fight off swarms of enemies whilst seeking vengeance against the mysterious group that murdered your family.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144850/header.jpg?t=1615714610",
     "coop": false
   }
 ];
