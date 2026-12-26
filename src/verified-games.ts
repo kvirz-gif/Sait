@@ -25243,8 +25243,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lost in a magical world where true love is your only escape - form powerful connections, outsmart deadly enemies, and resist the temptation of a dangerous villain who swears you're destined to be his.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3187800/header.jpg?t=1770972095"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3187800/header.jpg?t=1770972095",
+    "coop": false
   },
   {
     "appId": 3576950,
@@ -43243,8 +43243,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pick Me Pick Me throws you into the battlefield of love where you face off against a friend to charm quirky AI characters powered by a Large Language Model. Play your cards right to outflirt your rival to score the perfect date; embarrass yourself or fail to impress, &amp; you'll get kicked to the curb!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189430/721331afa7fe911edf0db05b36d7986c64d475d9/header.jpg?t=1749060718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189430/721331afa7fe911edf0db05b36d7986c64d475d9/header.jpg?t=1749060718",
+    "coop": true
   },
   {
     "appId": 3683410,
@@ -51010,8 +51010,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Anima is a puzzle-platformer in mysterious technological surroundings. Use your controller to move and deconstruct obstacles in an abandoned mining station through two of its robots, Min.I and Andro.ID. Make a path to your goals, run, jump and bounce to discover what became of your creators!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189180/6e4085cf1c5fb5524c7c952c878379b1b97bc488/header.jpg?t=1793895396"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189180/6e4085cf1c5fb5524c7c952c878379b1b97bc488/header.jpg?t=1793895396",
+    "coop": false
   },
   {
     "appId": 3202880,
@@ -55267,8 +55267,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Adventure Book in Dimension is a turn-based RPG based on the novel Wonderful Dimensional Journey. In the game, you as a new member of the human wizard team &quot;Tribal Clan&quot;, experience the main adventure story of the &quot;Tribal Clan&quot; in a magic book given by your predecessors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3190350/header.jpg?t=1787751907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3190350/header.jpg?t=1787751907",
+    "coop": false
   },
   {
     "appId": 3305640,
@@ -59281,8 +59281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "9 Years of Dreaming is an action-adventure game where you explore the subconscious of Jacob, who has been in a coma for nine years after a car accident. Trapped in a surreal dreamscape, Jacob meets Lumby, a mysterious guide who helps him on his journey to wake up.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189460/header.jpg?t=1786622885"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189460/header.jpg?t=1786622885",
+    "coop": false
   },
   {
     "appId": 3182800,
@@ -59677,8 +59677,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Short dark comady, casual story game about 15 minutes in length for a play through. There're 6 different endings and 8 collectibles, and 3 different mini games. Over 100+ funny quotes to find throughout and loads of side events to interact with.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189150/header.jpg?t=1798082379"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189150/header.jpg?t=1798082379",
+    "coop": false
   },
   {
     "appId": 2590150,
@@ -59731,8 +59731,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Take on the role of a Victorian-era Dungeon CEO. Manage resources, recruit monsters, and customize your deck to dominate turn-based fights. Outwit your opponents, acquire coins, and lead the Dungeon Company to victory in a world teeming with adventures and gods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189680/header.jpg?t=1744223658"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189680/header.jpg?t=1744223658",
+    "coop": false
   },
   {
     "appId": 3178760,
@@ -59965,8 +59965,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In STAaRS, you play as a volunteer investigating unknown activities in a simulated environment. During a 24-hour test, events appear randomly, and you enter the virtual house via a portal to investigate. Observe, categorize, and report events based on Space, Time, Anomalies, and Reality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3186340/header.jpg?t=1744390228"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3186340/header.jpg?t=1744390228",
+    "coop": false
   },
   {
     "appId": 2978220,
@@ -64314,15 +64314,6 @@ export const verifiedGames: Game[] = [
     "description": "Still reading? No time to talk. TO THE FRONT. A phosphorescent swarm is devouring everything in its path and Node 52 is next. Your base is a tree: grow it, turn it, dig in, HOLD. A million, a billion, who cares. Kill them all.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169300/440826ab4b58a0179191adafb26a90fc40d96514/header.jpg?t=1796040488"
-  },
-  {
-    "appId": 5082660,
-    "name": "Save the Forest Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Save the Forest is a tactics roguelite where you lead your squad of villagers in a quest to defeat the admittedly pretty silly evil that has corrupted the forest. Choose and create combos with over 25 units and 150+ skills!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082660/bbea2cb15061885394073e735f37a55c7142f543/header.jpg?t=1789042892"
   },
   {
     "appId": 5161010,
@@ -72359,7 +72350,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "ALL OUT WAR is an autobattler RTS, where you create the army, and the units fight autonomously! There are many different robots at your disposal, each with their own designs and quirks. The secret is choosing the right units at the right time, to obliterate the enemy.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097720/34ea681486681d4464efb0419915f8e0644a5fa0/header.jpg?t=1788986371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097720/34ea681486681d4464efb0419915f8e0644a5fa0/header.jpg?t=1798022502"
   },
   {
     "appId": 4919690,
@@ -76032,15 +76023,6 @@ export const verifiedGames: Game[] = [
     "description": "The end has come. Who will save us? You are the &quot;Player&quot; surviving in ruins. No chosen heroes—only the strong remain. Gather them, plan carefully, use gear to change fate. Truth lies in the wreckage. Dare you play?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675070/648c69c1b9829c86a76afb13b949ad1754e2848d/header.jpg?t=1790740600"
-  },
-  {
-    "appId": 5082860,
-    "name": "Insurance Worker Game Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Welcome to Insurance Worker Game, where every claim matters and every decision counts. Work as an insurance employee, review customer claims, inspect documents, and decide which cases deserve approval. Follow company rules, identify suspicious details, and build your career.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082860/bbe218393c11ba34f70f31adfa02a1c9db8c5934/header.jpg?t=1794801413"
   },
   {
     "appId": 5032910,
@@ -125111,15 +125093,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5082940,
-    "name": "FUTURE AXIS BATTLE Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Dive into the captivating sights and sounds of the digital landscape of this new arcade puzzle game. Push the blocks to create combinations and avoid being crushed.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082940/8a5584b04926aa743d252b991ae894891825cf58/header.jpg?t=1790091966",
-    "coop": false
-  },
-  {
     "appId": 5266690,
     "name": "Nozie Tower Defense XL Demo",
     "kind": "demo",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Pop like bubble wrap, shift like a Rubik's Cube! In this 2x2 Merge game, say goodbye to grinding—all Generals are ready instantly. Fuse Team Building with tactile controls: just tap to merge and deploy troops. Effortless command, instant stress relief!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455430/e8361ba7d76099c7e7a729d26fbf510077796d72/header.jpg?t=1772330647",
+    "coop": false
+  },
+  {
+    "appId": 1003940,
+    "name": "Invasion Zero",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Invasion Zero is a multi-player online free to play first-shooter game where you are able to play against enemy AI bots or players from all over the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003940/header.jpg?t=1765054269",
+    "coop": true
+  },
+  {
+    "appId": 529640,
+    "name": "SteamVR Driver for FOVE",
+    "kind": "free",
+    "genre": "Бесплатная игра",
+    "description": "This driver adds support for the FOVE 0 head-mounted display to SteamVR.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529640/header.jpg?t=1547236663",
+    "coop": false
+  },
+  {
+    "appId": 969690,
+    "name": "Brave Hero Yuusha EX",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Familiar tales can take unfamiliar turns! And it's up to you to reconstruct the story!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969690/header.jpg?t=1634563011",
     "coop": false
   }
 ];
