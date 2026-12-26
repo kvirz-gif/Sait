@@ -45627,8 +45627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced Breakout-style arcade with a bold black-and-white aesthetic. Engage in space battles against stunning yet deadly alien foes who are determined to destroy you. Intense visuals, thrilling gameplay, and a challenge that will test your reflexes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109440/header.jpg?t=1785039293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109440/header.jpg?t=1785039293",
+    "coop": false
   },
   {
     "appId": 3557980,
@@ -50172,8 +50172,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Command thousands of cats on their journey to find a new home! Catastrophic Cat Command is an arcade-style game where you manage multiple mini-games at once! It’s the perfect game for a quick 5-minute break from work!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108760/header.jpg?t=1740489147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108760/header.jpg?t=1740489147",
+    "coop": false
   },
   {
     "appId": 3510460,
@@ -54214,7 +54214,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In Undercover, you enter a medieval world as a noble knight among trusted comrades. But beware—one of you is an infiltrator with a deadly mission. While you carry out your knightly duties, deception and danger lurk in the shadows. Can you unmask the traitor before they strike?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321180/header.jpg?t=1734374673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321180/44d05de9e14a02ba2c310ada233804b07edac2e4/header.jpg?t=1798201880"
   },
   {
     "appId": 2526490,
@@ -54267,7 +54267,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🐱 Find 100 cats hidden in one big hand-drawn picture. Look around, zoom in and click on every cat you see. 🎨 Play in color or in black and white, with no time limit. 🕵️‍♂️ Can you find them all?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932930/e1aca6881b3dbffef2ccb7f684ea442181a0703a/header.jpg?t=1798103713",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932930/e1aca6881b3dbffef2ccb7f684ea442181a0703a/header.jpg?t=1798149087",
     "coop": false
   },
   {
@@ -59541,8 +59541,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a cyberpunk-themed pixelated psychological horror, romance, and adventure game. Amidst a chance encounter in the rain and a forced gathering, an unexpected journey unfolds—a humorous romance and adventure story between you, a robot, and your furry companions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110080/header.jpg?t=1727780328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110080/header.jpg?t=1727780328",
+    "coop": false
   },
   {
     "appId": 2979890,
@@ -62385,8 +62385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Saving Diary &quot;is an independent single player storyline card game. A game gift unexpectedly led the female protagonist Hua and her childhood sweetheart Ma Hai into an unknown world. In order to save herself and Hai, Hua embarked on a series of adventures alone in the card world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109990/header.jpg?t=1767471793"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109990/header.jpg?t=1767471793",
+    "coop": false
   },
   {
     "appId": 3033490,
@@ -62772,8 +62772,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dungeon Divers Prologue is a dungeon-themed roguelike puzzle game about clearing derelict dungeons. As the newest employee of Dungeon Divers Inc., you must advance through multiple levels, use your wits, and tools you acquire along the way to get to the core to defuse it and bring home the cash.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108900/header.jpg?t=1770406702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108900/header.jpg?t=1770406702",
+    "coop": false
   },
   {
     "appId": 2888590,
@@ -63231,8 +63231,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The ONLY clicker game with wear value on items! Collect and trade unique items by opening a LOOTBAWX! You'll be occasionally awarded loot boxes that are free to open. Join our discord where you can contribute and have some fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108710/header.jpg?t=1723603837"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3108710/header.jpg?t=1723603837",
+    "coop": false
   },
   {
     "appId": 3088990,
@@ -80216,15 +80216,6 @@ export const verifiedGames: Game[] = [
     "description": "Seeking a fresh start, 25-year-old Ethan buys a quiet house with his savings. But as the sun sets, heavy silence, a strange neighbor, and a forbidden second floor reveal a terrifying truth: some fresh starts come at a horrifying cost.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021230/7015a8b5ed52683465b4b5c5981dcc6d3cc151f5/header.jpg?t=1785827218"
-  },
-  {
-    "appId": 5024410,
-    "name": "TypeSlingers Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024410/a6fa2bf5160a1f40440ea4ed1aa29f0c12533382/header.jpg?t=1785808753"
   },
   {
     "appId": 5001370,
@@ -128305,15 +128296,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5024310,
-    "name": "HYPER TITAN Demo",
-    "kind": "demo",
-    "genre": "Massively Multiplayer",
-    "description": "Try HYPER TITAN for up to one hour. Play through Stage 30 in Stage Mode and Defense Stage 30 in Defense Mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024310/957aeb4983c33bd8e5a24d4bab5565605d728a54/header.jpg?t=1797694471",
-    "coop": false
-  },
-  {
     "appId": 4941120,
     "name": "Pin-Finite Demo",
     "kind": "demo",
@@ -134898,6 +134880,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Divenia is a Retro-Futuristic Hard-to-Beat Action Sidescroller with Comic Style Graphics and SciFi Story.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950260/header.jpg?t=1594407256",
+    "coop": false
+  },
+  {
+    "appId": 4412150,
+    "name": "Concussive Maintenance Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4412150/e8bcc6bc5ba656c996da205a233ab4c5b9ffa9e1/header.jpg?t=1774310874",
+    "coop": false
+  },
+  {
+    "appId": 4531130,
+    "name": "Zero Station: Interval Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531130/1d657943c4992edf4b45a5701214c0715302b8f4/header.jpg?t=1774296334",
     "coop": false
   }
 ];
