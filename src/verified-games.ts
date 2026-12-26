@@ -43897,7 +43897,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "MOBA style champions with roguelite runs/upgrades duking it out on a dang space turtle. In this game turn based doesn't restrict your speed. Play as fast as you want solo or in PVP mode to outbuild AND out speed your opponent. Broken builds await so get on in here and theorycraft something spicy",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1797385515",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1742040/28272ff2c2721c0d6b4e0b172b9cda4a2eb0bf49/header.jpg?t=1798027396",
     "coop": true
   },
   {
@@ -43925,7 +43925,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Starfall Defense is a real-time multiplayer tower defense game blending ancient mythology with cosmic sci-fi. Deploy legendary heroes like Pangu and Nuwa, trigger class synergies, and fend off alien swarms! Features 2-player co-op and ranked PvP. Free to play, pure strategy!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/2851c3dac53ea13d456a6be125b3c5b1ee24e4ef/header.jpg?t=1797547707"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5323250/2851c3dac53ea13d456a6be125b3c5b1ee24e4ef/header.jpg?t=1798078221"
   },
   {
     "appId": 5369820,
@@ -44059,7 +44059,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Describe a battle and AI builds it. Describe a war and get a whole campaign. Command Doctrine is a turn-based wargame with endless generated scenarios. Command armies across seven eras and outthink your enemy with supply, morale and terrain. Will your doctrine hold?",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882890/054fe8ba82491cd47a10b97fae653c20985f106f/header.jpg?t=1793712380",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882890/054fe8ba82491cd47a10b97fae653c20985f106f/header.jpg?t=1798215845",
     "coop": false
   },
   {
@@ -44095,7 +44095,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SPLIT FPV is a dynamic game about FPV drones featuring high-quality flight physics and a drone customization system. Here, you can learn to fly in different flight modes. Explore the drone’s design, experiment with the detailed customization system, build your drone, give it a try, and win!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1797429941",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348580/ec0d3df322dd0ce562d1b22a83de2c874b17d549/header.jpg?t=1797947127",
     "coop": false
   },
   {
@@ -44249,7 +44249,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Spin to summon minions and join the fight with Demon Skills. The DEMON JACKPOT demo takes you through Kingdoms 1 and 2 on Normal difficulty, with minion evolution, rune progression and Demon's Revelation cards to explore.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367050/0c046f7b2ba4ea7efdb297c528a2da051b9265ca/header.jpg?t=1796558962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367050/0c046f7b2ba4ea7efdb297c528a2da051b9265ca/header.jpg?t=1797907255"
   },
   {
     "appId": 4681750,
@@ -46390,8 +46390,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In einem Universum mit getrennten Filmgenre-Welten kontrolliert ein Regime die Grenzen. Donnie entwickelt ein Gerät für unerkanntes Springen, wird aber gefasst. Widerstand und andere Gruppen versuchen, ihn zu retten. Wird er entkommen oder der Regierung in die Hände fallen?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075660/header.jpg?t=1745402659"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075660/header.jpg?t=1745402659",
+    "coop": false
   },
   {
     "appId": 3639280,
@@ -49810,8 +49810,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A battle of hiding and seeking, masterful disguises and clever captures—all in《Gawaii Go》!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075270/header.jpg?t=1742377333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075270/header.jpg?t=1742377333",
+    "coop": true
   },
   {
     "appId": 2220730,
@@ -55066,8 +55066,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Combat Zone Operation - This is a dynamic tactical multiplayer first-person shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075390/header.jpg?t=1796066312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075390/header.jpg?t=1796066312",
+    "coop": true
   },
   {
     "appId": 3049130,
@@ -63400,8 +63400,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Every item you collect is a fighter. Build a squad of five, climb a weekly league against other players' squads, and keep collecting while you're away. Your Pixel Collector items from before come with you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076350/5be65c110a99f69143ebf4cb77a8a932b1101fb8/header.jpg?t=1793529788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076350/5be65c110a99f69143ebf4cb77a8a932b1101fb8/header.jpg?t=1793529788",
+    "coop": false
   },
   {
     "appId": 2836290,
@@ -63967,8 +63967,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The ultimate idle clicker game! Tap to collect adorable pups, upgrade your canine companions, and build a thriving dog park empire. Earn tradable Steam items every 40 minutes of play. Join thousands in this free, paw-some adventure. Start your doggy journey now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076520/header.jpg?t=1722006431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076520/header.jpg?t=1722006431",
+    "coop": false
   },
   {
     "appId": 2964060,
@@ -64219,8 +64219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Heart of the Abyss, you play as the Sea watcher, who has been awakened following the emergence of a mysterious and dangerous force that corrupts the depths. Your role will be to find a way to halt its progression as it possesses creatures and turns them into monstrous beings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075140/header.jpg?t=1721034408"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075140/header.jpg?t=1721034408",
+    "coop": false
   },
   {
     "appId": 3048980,
@@ -72971,15 +72971,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118840/decbdb8cead58ee5a88f0b84a8fa782bb893513a/header.jpg?t=1788290174"
   },
   {
-    "appId": 4993090,
-    "name": "Shadow War Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "&quot;Shadow War&quot; is a 2D action game focused on combat with a Japanese-inspired atmosphere. Enjoy a variety of combat actions by combining normal attack combos, parries, guarding, and skills that consume Spirit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4993090/a114aad2aa4000f4be86ac9df7002582eefea64d/header.jpg?t=1787311575"
-  },
-  {
     "appId": 4899230,
     "name": "Outpost Simulator (Demo)",
     "kind": "demo",
@@ -81213,15 +81204,6 @@ export const verifiedGames: Game[] = [
     "description": "In this DEMO you will get a feel of the starting mechanics of the game, the starter npcs and also a part of the town, market, different neighbors and some lands for you to buy and try out the vehicles and mechanics of the game!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923570/83df5d585256c184eb2ebcde6a6e995826058366/header.jpg?t=1795790566"
-  },
-  {
-    "appId": 4992980,
-    "name": "Shawarma Hell Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "In Shawarma Hell, you play as a teenage part-timer trying to make ends meet by working late shifts at a grimy shawarma joint tucked away in ║̴̟͈͑▌̷̝̥̌║̷̫̳̔̔▌̸̢̅͠║̴̳͉̿͊█̵̢̣͘│̴̮͊͌▌̸̖̩̈̂. At first, the job seems boring—greasy grills, weird customers, and endless orders.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992980/778c55cbd370e0f05c44f4c298e00046620fcba4/header.jpg?t=1785078953"
   },
   {
     "appId": 4932240,
@@ -129329,15 +129311,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4993820,
-    "name": "Out Of Order - A Vending Machine Roguelike Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4993820/9f254af86ddc9e8b75623005f7b4af4eec853d1e/header.jpg?t=1797206487",
-    "coop": false
-  },
-  {
     "appId": 4962250,
     "name": "Sweep Protocol Demo",
     "kind": "demo",
@@ -134896,6 +134869,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Zombie Season is an Open World FPS, made for Oculus Rift. Walk, drive or fly around Pine City, find some weapons and try to stay alive!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157120/header.jpg?t=1586937365",
+    "coop": false
+  },
+  {
+    "appId": 4569010,
+    "name": "决战-勋章 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Welcome to Decisive Battle: Medals! A fantasy realm fusing lite-Roguelike and auto-battler, blending tower defense with army spamming. Each medal brings a unique experience. Command 80+ units, master 16 synergies, and craft 10+ exclusive medals. Explore, conquer all lands, and drive out the invaders",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4569010/63c2115baeb7b6fa6627058b6801f81bab1e977d/header.jpg?t=1781569999",
+    "coop": false
+  },
+  {
+    "appId": 4535120,
+    "name": "Discovery Islands Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A cozy hidden-object puzzle game inspired by classic browser games. Explore tiny handcrafted islands, interact with the environment, and uncover cleverly hidden secrets.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535120/8bbdb037ef0060228b25def60693fa78cebe2e22/header.jpg?t=1785502908",
+    "coop": false
+  },
+  {
+    "appId": 4563020,
+    "name": "Dinerz Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Run your own diner! Cook juicy burgers, crispy fries, and pour refreshing sodas to satisfy your guests. Manage orders, serve hungry customers, and get paid. Keep the kitchen spotless by clearing tables and washing dishes, all while unlocking fresh ingredients to expand your menu!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563020/526960c90ae1d08a12c564d273fd69f758d92d23/header.jpg?t=1791507201",
     "coop": false
   }
 ];
