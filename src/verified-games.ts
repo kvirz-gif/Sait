@@ -26214,8 +26214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a journey to learn the fundamentals of financial literacy through the practice of starting a cottage industry, managing resources, restoring the environment, and participating in a multi-regional economy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110980/f9b26181cd43580a47c9e962cc25aa6945c89fb6/header.jpg?t=1770087764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110980/f9b26181cd43580a47c9e962cc25aa6945c89fb6/header.jpg?t=1770087764",
+    "coop": false
   },
   {
     "appId": 3110970,
@@ -26223,8 +26223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Terracian Trails: Profit Playground teaches the abstract fundamentals of financial concepts while highlighting the beauty of the natural world. Join a collection of colorful characters to play through a series of minigames that support pre-literacy, memory, and cognitive development.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110970/3b45da07844bcd48e5552d0fd848a004734a420c/header.jpg?t=1769569631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110970/3b45da07844bcd48e5552d0fd848a004734a420c/header.jpg?t=1769569631",
+    "coop": false
   },
   {
     "appId": 3376480,
@@ -49821,8 +49821,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on a free, exciting roguelike adventure with Gumballs &amp; Dungeons! Collect and find hundreds of Gumballs, all with their own unique abilities, and create a synergistic team to tackle procedurally generated dungeons, discovering secrets and a trove of easter eggs as you explore!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3112010/header.jpg?t=1764738164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3112010/header.jpg?t=1764738164",
+    "coop": false
   },
   {
     "appId": 3519130,
@@ -54691,7 +54691,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "🐾 Join the cutest adventure in the 🍾 New Year 🌲, full of cats! Explore the charming hand-drawn artwork of New Year🥂 themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340750/header.jpg?t=1744908153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340750/9fb1c9982bfdb50d92b0adaa2482d36f54002cc9/header.jpg?t=1798149088"
   },
   {
     "appId": 3153960,
@@ -55041,7 +55041,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A one-of-a-kind drag racing game. Sprint duels that will determine the greatest racer of all time.Think your car can win? Show it!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249600/3c6a1a22a3a5b6df6f754c61f619b719780cfaca/header.jpg?t=1794213763",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249600/3c6a1a22a3a5b6df6f754c61f619b719780cfaca/header.jpg?t=1797933214",
     "coop": true
   },
   {
@@ -59721,8 +59721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The experiment has failed. The facility that was supposed to control the monster has stopped working, and now your only hope is to escape the facility before the monster hunts you down.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111800/header.jpg?t=1726820071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111800/header.jpg?t=1726820071",
+    "coop": true
   },
   {
     "appId": 3196540,
@@ -60162,8 +60162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Join Amalia on her journey to confront her inner Shadows! Complete errands for town residents, build your deck, face Shadows in gripping card battles, and uncover Amalia’s memories in this cozy, narrative-driven, deck-building RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111140/header.jpg?t=1791234608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111140/header.jpg?t=1791234608",
+    "coop": false
   },
   {
     "appId": 2568960,
@@ -62214,8 +62214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "DOOMBA is a sci-fi cleaning simulator adventure made from Ringling College. Your job? Clean the infected cargo ship and eliminate the source of the infection. Led along by the snarky ship AI, you'll pick up tools and upgrades along the way. Just be careful- In space, no one can hear you clean.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111630/header.jpg?t=1724767690"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111630/header.jpg?t=1724767690",
+    "coop": false
   },
   {
     "appId": 2689380,
@@ -62367,8 +62367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Recycling Center Simulator: Prologue is a free business simulator game in which you make money from garbage. Collect raw materials for your recycling center from different locations, recycle them, make money by producing new products and improving your factory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110130/header.jpg?t=1728899473"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110130/header.jpg?t=1728899473",
+    "coop": false
   },
   {
     "appId": 2257910,
@@ -62943,8 +62943,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An exploration and building game inspired by games like &quot;Minecraft&quot;, &quot;LSD: Dream Emulator&quot;, and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114230/1923350315155244433abb33e3e87dba5f8b91ca/header.jpg?t=1794276787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114230/1923350315155244433abb33e3e87dba5f8b91ca/header.jpg?t=1794276787",
+    "coop": true
   },
   {
     "appId": 2940120,
@@ -63096,8 +63096,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Learn to master the art of spreading and compete for the best times in the online leaderboard to prove you are the master spreader in this groundbreaking, never-before-seen spreading experience. Develop new strategies and execute them perfectly to have a chance for a top spot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110740/header.jpg?t=1722683349"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3110740/header.jpg?t=1722683349",
+    "coop": false
   },
   {
     "appId": 2582100,
@@ -76787,15 +76787,6 @@ export const verifiedGames: Game[] = [
     "description": "Solve puzzles, uncover riddles, and hunt crows and ravens through layered scenes of mystery. Reveal the hidden truth in a world where every shadow tells a story. Learn about the fabulous corvus.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866980/17c6e59333480f4c7de0cb6815ef04eacf97c010/header.jpg?t=1786669791"
-  },
-  {
-    "appId": 5025510,
-    "name": "Odysseus' 13th Ship Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Paddle a canoe up a mountain of abstract geometric shapes with your friends, as the forgotten 13th Ship of Odysseus. Online multiplayer only, with the goal of reaching Ithaca.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025510/aa7876d5bc5daacaa76cf635cab4240c8f3337da/header.jpg?t=1794932238"
   },
   {
     "appId": 5029970,
@@ -128818,15 +128809,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5027130,
-    "name": "Naughty Nurse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A moody nurse is hunting you. Grab ten overdue medical bills and get out, alone or with up to 3 friends. Get caught and she injects you with something random: a flipped screen, a gibberish HUD, hiccups that give away your hiding spot. Hide, jam the doors, tase her, banish her.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027130/d899fc1b6bf42d5cd4d51b1643236253eec244eb/header.jpg?t=1797437035",
-    "coop": false
-  },
-  {
     "appId": 2343570,
     "name": "Bullet Runner: The First Slaughter",
     "kind": "free",
@@ -134898,6 +134880,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531130/1d657943c4992edf4b45a5701214c0715302b8f4/header.jpg?t=1774296334",
+    "coop": false
+  },
+  {
+    "appId": 1137860,
+    "name": "Fowl Magic",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fowl Magic is a 2D vertically-scrolling arcade action-platformer where a chicken navigates a perilous wizard tower.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137860/header.jpg?t=1670243812",
+    "coop": false
+  },
+  {
+    "appId": 1137880,
+    "name": "Beyond",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Top-down 2d dungeon-delving twin-stick shooter with a moody aesthetic, in which the player is a young adult that ventures into danger to defeat evil and put their family to rest.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137880/header.jpg?t=1670242688",
     "coop": false
   }
 ];
