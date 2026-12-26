@@ -29471,8 +29471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "UniqKiller is an intense F2P topdown tactical shooter, PvP, with automatic shooting. Combine different types of bodies, classes, skills, weapons, skins, to create unique heroes, both in appearance and gameplay, for battles in urban environments.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099330/1008701ba8c5942fdad3d1da2f5b9d76211617d2/header.jpg?t=1770322536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099330/1008701ba8c5942fdad3d1da2f5b9d76211617d2/header.jpg?t=1770322536",
+    "coop": true
   },
   {
     "appId": 3178900,
@@ -29732,8 +29732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Will you survive in the Mortal Valley? A fantasy open world where you can find your way to vanguish the evil forces that have corrupted the Mortal Valley. Fight alone or alongside your friends. Create massive structures, or keep it simple with just a small house. Are you ready for the Mortal Valley?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097720/248a0876ec43ca28013b28442313e293d2cf7619/header.jpg?t=1765465614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097720/248a0876ec43ca28013b28442313e293d2cf7619/header.jpg?t=1765465614",
+    "coop": true
   },
   {
     "appId": 4101680,
@@ -55157,8 +55157,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enjoy a modern take on timeless arcade action with Bat Bots, a nostalgic shooter inspired by the classics. Take down waves of robotic bats using precise aim and quick reflexes. Engage in solo play, challenge your friends and family, or work together to defend against the oncoming waves.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099010/header.jpg?t=1732511196"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099010/header.jpg?t=1732511196",
+    "coop": true
   },
   {
     "appId": 3290210,
@@ -58289,8 +58289,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Monkey Mischief is a online multiplayer VR game that is dependent on the locomotion of your hands. Run to the top of the mountains when lava is rising, fly like a racing car across the map with friends, or run from two twins with tentacles in a underground advanced cave system!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098490/header.jpg?t=1783531595"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098490/header.jpg?t=1783531595",
+    "coop": true
   },
   {
     "appId": 1460550,
@@ -60026,8 +60026,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Choose your spirit animal. Relic is a treasure adventure quest where you search and dig for treasure. Gain loot, obtain wearable outfits, complementary companions, motions such as dances, and emotions to show your feelings, and find the Relics to traverse the different terrains of The Island!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099370/header.jpg?t=1727239369"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099370/header.jpg?t=1727239369",
+    "coop": true
   },
   {
     "appId": 2887780,
@@ -62609,8 +62609,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "NokNok is a unique cross-platform open world idle game with elements of self-governance. As a player, you're tasked with earning coins and treasure chests through idle mechanics, which in turn allow you to unlock and upgrade a variety of rare hammers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098430/header.jpg?t=1723964468"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098430/header.jpg?t=1723964468",
+    "coop": false
   },
   {
     "appId": 2977800,
@@ -62735,8 +62735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Hello! Welcome to the wonderful world of capybara clicker! Here you will become a true friend of the capybaras, clicking on the screen and calling the cutest and sometimes special capybaras! Don't forget to keep clicking to attract even more capybaras to you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097670/header.jpg?t=1724007363"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097670/header.jpg?t=1724007363",
+    "coop": false
   },
   {
     "appId": 2839090,
@@ -62825,8 +62825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Face the Dark Forest of the Divine Comedy in this action platformer inspired by the Sommo Poeta’s masterpiece! Help Dante avoid pitfalls, spikes &amp; specters using double jumps, magical attacks and dashes. Find the scrolls containing the triplets of the Canto exploring this gloomy, pixelart forest!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096700/8ef60e10cf1f69b816a29476fe8aa3c843b0b42f/header.jpg?t=1763895192"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096700/8ef60e10cf1f69b816a29476fe8aa3c843b0b42f/header.jpg?t=1763895192",
+    "coop": false
   },
   {
     "appId": 3074660,
@@ -63068,8 +63068,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Your city is under attack Warmage ! In this grid-based turn-based roguelite, defend the many different districts of your city against waves of enemies with the help of one of your students, and in between, buy and upgrade spells to prepare for the worst.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097450/header.jpg?t=1724429892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097450/header.jpg?t=1724429892",
+    "coop": false
   },
   {
     "appId": 3105760,
@@ -63374,8 +63374,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You are a ball, and you have to use your finger skills to reach the green zone, where you win and move on to the next level. The ball has gravity and you have to be careful that you might not be careful and break it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096840/header.jpg?t=1740174550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3096840/header.jpg?t=1740174550",
+    "coop": false
   },
   {
     "appId": 2670940,
@@ -65464,15 +65464,6 @@ export const verifiedGames: Game[] = [
     "description": "You are a medieval king. Keep your treasury, army, granary and church in balance with every decision. Repel invaders on the war map, pass the throne to your heir, grow your dynasty for generations.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206360/2601c17d2924d069094eb8080d9942af5ae0ceef/header.jpg?t=1788554472"
-  },
-  {
-    "appId": 5015920,
-    "name": "The Ape Tales - DEMO",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Step into the shoes of a heroic ape in The Ape Tales, an epic 2D action-adventure! Try the free demo to experience combat across different eras, unique weaponry, and intense boss battles. If you're up for the challenge, jump into The Ape Tales today!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015920/3c95a38e85a1b4bd47c583d1336e8064a94e8143/header.jpg?t=1788554383"
   },
   {
     "appId": 5196820,
@@ -80485,15 +80476,6 @@ export const verifiedGames: Game[] = [
     "description": "What happened during the filming? Stan doesn't remember. Explore the decaying depths of an abandoned subway station, piece together a fragmented reality, and discover the horrifying truth behind his last film. Some memories are better left unmade.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991600/242f4e3e6e56e3a33c089999d7947dcf6c981c36/header.jpg?t=1793050361"
-  },
-  {
-    "appId": 5016610,
-    "name": "Chrome Circuit Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Neon twin-stick roguelite. Fight through three cyberpunk districts with an infinite-ammo sidearm and a five-slot arsenal of looted guns. Bait bosses into mistakes, beat the clock in timed encounters, sign cursed contracts. This demo is the full game — saving unlocks at launch.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016610/7195bfd8a39b04effafad02a8190b9b1cffa2466/header.jpg?t=1785528420"
   },
   {
     "appId": 4974800,
@@ -134898,5 +134880,23 @@ export const verifiedGames: Game[] = [
     "description": "Office Aberrations is a first-person, spot-the-difference game set in a looping hallway. Study your surroundings for changes ranging from subtle to silly. The search area grows as you progress, testing your memory and attention. Knowing whether anything has changed is your only way through.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231590/edca443bf92b812d9518df4a67d58fb676e5715a/header.jpg?t=1795852802",
     "coop": false
+  },
+  {
+    "appId": 1144080,
+    "name": "Overboard",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A ridiculous VR game about fighting bloodthirsty and increasingly deadly sharks using makeshift weapons. Elevate the battle from the open ocean to the skies, and even into space! The sharks will stop at nothing to devour a tasty human.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144080/header.jpg?t=1633792956",
+    "coop": false
+  },
+  {
+    "appId": 1131690,
+    "name": "Xentripetal Force",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Play Xentripetal Force while sitting on a couch with your family or friends to experience survival in outer space. Xentripetal Force supports up to 4 players. Use your character's ability and score in your friends' goal in order to win.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131690/header.jpg?t=1736166295",
+    "coop": true
   }
 ];
