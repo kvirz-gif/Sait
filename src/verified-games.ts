@@ -4736,15 +4736,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583950/b3e68771e722d004f5b560df5bfcf2aae225ae7d/header.jpg?t=1796001813"
   },
   {
-    "appId": 5052730,
-    "name": "Lich Demo",
-    "kind": "demo",
-    "genre": "RPG",
-    "description": "A first-person, grid-based dungeon crawler powered by full D&amp;D 5th Edition rules. Lead a party of four through one level of a gothic dungeon in turn-based combat against the undead, in this demo for The Lich - A Dungeon of Despair, releasing December 2026.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052730/a26a106bb868943cb7cb98ad88e30eaa81822506/header.jpg?t=1796871346"
-  },
-  {
     "appId": 5460070,
     "name": "Lootbox Inc.: The TCG Card Battler Demo",
     "kind": "demo",
@@ -47248,8 +47239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Embark on a relaxing yet challenging journey to manage your own supermarket. Grow organic crops, care for your animals, and sell products to your customers. Build and expand your shelves. Can you transform your supermarket into an empire?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147710/header.jpg?t=1789058483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147710/header.jpg?t=1789058483",
+    "coop": false
   },
   {
     "appId": 3459210,
@@ -54250,8 +54241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Just Squat is a shmup and visual Nobel game that focuses on boss fight by growing up a boy. Grow the boy by encountering various events at the gym and school, and push Babel out with all your might! The difficulty of boss fight and the boy's growth will be determined by the exercise you choose!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148550/header.jpg?t=1791892678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148550/header.jpg?t=1791892678",
+    "coop": false
   },
   {
     "appId": 2671720,
@@ -55852,8 +55843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "It's time for the Food Rush! Customize your very own restaurant to your liking, provide fast service and get high streaks of customers served for some extra cash! Hire staff to keep your franchise running and manage your ever-increasing upkeep and other financial matters. Oh.. and rush that food!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146710/header.jpg?t=1753878204"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146710/header.jpg?t=1753878204",
+    "coop": true
   },
   {
     "appId": 3030260,
@@ -58246,8 +58237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A two time manipulation puzzle game. Two robots, Heavy and Light, have their own timelines that can independently record and rewind actions. Solve hundreds of puzzles across 12+ chapters, learning increasingly time-bending mechanics in the process.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147300/header.jpg?t=1744626468"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147300/header.jpg?t=1744626468",
+    "coop": false
   },
   {
     "appId": 3076770,
@@ -59074,8 +59065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Click to grow dinosaurs and earn gold to unlock upgrades that enable you to purchase new dinosaurs and fill out the viewing scene. Explore the viewing scene to play minigames and unlock powers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147390/header.jpg?t=1727841461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147390/header.jpg?t=1727841461",
+    "coop": false
   },
   {
     "appId": 3165120,
@@ -59641,8 +59632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A feel-good MMO with rich mechanics. Paint with your friends, play a cube violin in the woods, discover an ancient ruins, fight valiant knights and dangerous mobs, become a fox sacrificing yourself to a dangerous altar at midnight, chill with a fishing rhythm game, upgrade your gear and character.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147260/header.jpg?t=1740802084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147260/header.jpg?t=1740802084",
+    "coop": true
   },
   {
     "appId": 3183270,
@@ -61658,7 +61649,7 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Every point has hooves—and every point can be stolen. Charge a weaponized bark, scatter rival flocks, and herd sheep home in chaotic third-person matches. Play Solo Practice or compete online with up to four human players in this free demo.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036020/2a0bea74e9c1c9837b1d48262eff306c9eed69f4/header.jpg?t=1791115084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036020/2a0bea74e9c1c9837b1d48262eff306c9eed69f4/header.jpg?t=1797836931"
   },
   {
     "appId": 5180820,
@@ -61910,7 +61901,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Paint yourself to match the scenery and sneak past guards. Explore an island of magical paintings, help its residents save their homes, or bring friends for online hide-and-seek and Prop Hunt. Create your own maps and share them on Steam Workshop.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180490/63e46a2fa726c092e4e8fbc899f072062038851c/header.jpg?t=1794811942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180490/63e46a2fa726c092e4e8fbc899f072062038851c/header.jpg?t=1798173479"
   },
   {
     "appId": 5157850,
@@ -62323,8 +62314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A freely navigable and open first-person real-time 3D reflective experience. Come see what you see in you. Explore a beautiful and immersive environment that touches on lots of areas of life. See what resonates.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147250/header.jpg?t=1724438622"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3147250/header.jpg?t=1724438622",
+    "coop": false
   },
   {
     "appId": 3030580,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A cute western bara visual novel with RPG combat, where you can build a party, collect monsters, and have a romance with hot guys.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488940/75a9723303e9d368cf7c51929e93447183e46c7f/header.jpg?t=1773228672",
+    "coop": false
+  },
+  {
+    "appId": 800700,
+    "name": "Project Hastur",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Defend humanity against the ever changing threat of the alien Proteans. Project Hastur combines elements of 3D tower defense and real-time strategy with models of biological evolution to create a uniquely challenging experience.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800700/header.jpg?t=1656418650",
     "coop": false
   }
 ];
