@@ -54439,8 +54439,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Loot post-apocalyptic metro tunnels in side-scrolling mode and survive waves of monsters at stations in top-down twin-stick shooter mode. Upgrade your skills and weapons endlessly. How far will you get?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136130/header.jpg?t=1734019957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136130/header.jpg?t=1734019957",
+    "coop": false
   },
   {
     "appId": 3275890,
@@ -57985,8 +57985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cursed Ones is a co-op horror stealth survival game. Play as the Crane siblings as you hunt down the worst kinds of spirits and continue your late parents' legacy. Make sure you both don't die in the process.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3135050/header.jpg?t=1729877665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3135050/header.jpg?t=1729877665",
+    "coop": true
   },
   {
     "appId": 2814260,
@@ -58129,8 +58129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a gambling and exciting clicker for memorization and luck. Click on the doors and collect all the crystals before the time runs out. Roll the dice. It will open the randomly dropped number of doors. Remember what's behind them, open others at your own risk.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134730/header.jpg?t=1729756278"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134730/header.jpg?t=1729756278",
+    "coop": false
   },
   {
     "appId": 3243920,
@@ -58201,8 +58201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become a Little Knight and use your oversized weapon to fling, slash and dash around 2D arenas set in a medieval blacksmith. Master the goofy physics to beat your family and friends and claim the crown.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3135870/header.jpg?t=1729680668"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3135870/header.jpg?t=1729680668",
+    "coop": true
   },
   {
     "appId": 3153190,
@@ -59029,8 +59029,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash your aim in this free, hand-drawn arcade game! Fire from a moving cannon, break various shapes, and rack up crazy combos in a puzzling and exciting gameplay experience. Can you master the art of the perfect shot?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136030/header.jpg?t=1732084788"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136030/header.jpg?t=1732084788",
+    "coop": false
   },
   {
     "appId": 3212240,
@@ -59281,8 +59281,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sivi's Factory is a single player first-person horror game in which you play as Felix. You are looking for your brother on the scientific factory. Solve puzzles on the locations, explore new rooms, fight your enemy and go deeper into factory.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133610/header.jpg?t=1727563724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133610/header.jpg?t=1727563724",
+    "coop": false
   },
   {
     "appId": 3161290,
@@ -60028,8 +60028,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Totomi trainer is a trainer simulator in which You will become a trainer of runners. But there is one small detail, you will train monsters :) But don't worry, they are cute and don't bite at all ! i guess...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134560/header.jpg?t=1726238938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134560/header.jpg?t=1726238938",
+    "coop": false
   },
   {
     "appId": 3186340,
@@ -62170,8 +62170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enjoy playing Scorpion Solitaire from the #1 Classic Card Game Collection for free. Customize your game with awesome card designs, backgrounds and win animations adding even more fun to this classic game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136310/header.jpg?t=1729800640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3136310/header.jpg?t=1729800640",
+    "coop": false
   },
   {
     "appId": 3088820,
@@ -62287,8 +62287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Lost Gorga is a captivating puzzle adventure where players collect translation tokens to understand hints that help you progress. Immerse yourself in a world of exploration and brain-teasing challenges as you uncover the mysteries of Lost Gorga.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133590/header.jpg?t=1752754866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133590/header.jpg?t=1752754866",
+    "coop": false
   },
   {
     "appId": 2830540,
@@ -62467,8 +62467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Prepare to immerse yourself in a dynamic and spellbinding world of magical mayhem. As a powerful mage, you'll engage in intense battles against other skilled sorcerers, wielding an arsenal of enchantments and elemental forces.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133570/header.jpg?t=1724248877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133570/header.jpg?t=1724248877",
+    "coop": true
   },
   {
     "appId": 2931160,
@@ -123140,15 +123140,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5041510,
-    "name": "Idle Clicker Tower Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041510/7003e176e70c6ecceb71f74eb217cbdd4cec1dd2/header.jpg?t=1791347443",
-    "coop": false
-  },
-  {
     "appId": 5376660,
     "name": "Mortal Chess Demo",
     "kind": "demo",
@@ -127955,15 +127946,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5041340,
-    "name": "Long Rescue Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041340/38cb365ee7d36961e657c751c0e42fbc14ebab85/header.jpg?t=1787304382",
-    "coop": true
-  },
-  {
     "appId": 5121800,
     "name": "Circulo Demo",
     "kind": "demo",
@@ -128520,15 +128502,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4859350/13847d5e26effc99ff088845c87885bdb83ae963/header.jpg?t=1786459895",
     "coop": false
-  },
-  {
-    "appId": 5040410,
-    "name": "TEXAS DOMINOES Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play classic All Fives dominoes with a Texas twist. Score in multiples of five, control the Spinner, draw from the Boneyard, or block the game.  Play against friends or solo. Relive your best rounds with game replays, stats, and badges.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040410/1bf9588e14cf8f373c732a6cabc4558d48159ffd/header.jpg?t=1791142083",
-    "coop": true
   },
   {
     "appId": 1953000,
@@ -134900,5 +134873,32 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4501110/9b4b34f4c46bdd51d4ec84c2a78ac6ece6c64a31/header.jpg?t=1773526386",
     "coop": false
+  },
+  {
+    "appId": 1093720,
+    "name": "SlipSlop: World's Hardest Platformer Game",
+    "kind": "free",
+    "genre": "Action",
+    "description": "One button platformer nightmare",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1093720/header.jpg?t=1592132880",
+    "coop": false
+  },
+  {
+    "appId": 976800,
+    "name": "九劫曲：诅咒之地 NINE TRIALS",
+    "kind": "free",
+    "genre": "Action",
+    "description": "There are immortals everywhere in Shenzhou. One day, A curse comes. The cursed people will have a mark on their body, known as &quot;indescribable mark&quot;.Until the full moon night,the cursed person will be inhaled into the alien world. Players play one of the immortals and start their own journey to survive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976800/header.jpg?t=1624584458",
+    "coop": true
+  },
+  {
+    "appId": 1094080,
+    "name": "Valley of Decay",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Valley of Decay is a 2D pixel-art multi-player Hack and Slash game. Trade from self-found items extracted essences at the auction house. Craft your own items with those essences. There are no limits, no highest level, no strongest item. You can always become stronger.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1094080/header.jpg?t=1564483256",
+    "coop": true
   }
 ];
