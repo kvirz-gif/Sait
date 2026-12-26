@@ -1211,8 +1211,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a cozy open-world adventure filled with vast landscape, mystical puzzles and unexpected platforming challenges. Dress up not just for style, but to unravel hidden mysteries, interact with a vibrant environment, and experience the freedom to explore at your own pace.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164330/ee0d5a2846a181ea16104ee1b7b65be982bef9e8/header.jpg?t=1795748716"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164330/ee0d5a2846a181ea16104ee1b7b65be982bef9e8/header.jpg?t=1795748716",
+    "coop": true
   },
   {
     "appId": 3224770,
@@ -3108,8 +3108,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Avakin Life is an endless social world waiting for you. Live your dream life, from unique and customizable avatars to stylish fashion outfits and personalized dream homes. Hang out with friends, join parties, and embark on adventures in a world where you are in control of everything.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165680/header.jpg?t=1796321156"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165680/header.jpg?t=1796321156",
+    "coop": true
   },
   {
     "appId": 1948800,
@@ -43036,8 +43036,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Guide Ninami on a heartfelt journey through the realms of a fractured planet. Solve intricate puzzles, uncover hidden secrets, and piece together the truth of a shattering past with a mysterious raven.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162120/header.jpg?t=1748635329"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162120/header.jpg?t=1748635329",
+    "coop": false
   },
   {
     "appId": 3020130,
@@ -49840,8 +49840,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A very minimalistic TCG card battler featuring creatures called Fomons. Grow your collection and discover a new unique Fomon every hour NOT DURING DEMO PLAY! Each Fomon comes with a tier and has its own attributes. Compete with others climbing the leaderboard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166930/header.jpg?t=1741185374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166930/header.jpg?t=1741185374",
+    "coop": false
   },
   {
     "appId": 3352180,
@@ -59065,8 +59065,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sime Is Back 3D Old School is a retro-inspired action-platformer set on the Adriatic coast. Play as Sime, an old fisherman with a heart of gold but no swimming skills, as he uses a fish to hilariously battle through obstacles, rescue his cats, and outwit greedy villagers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165120/header.jpg?t=1781039933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165120/header.jpg?t=1781039933",
+    "coop": true
   },
   {
     "appId": 3217360,
@@ -59182,8 +59182,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Dangerous Back-to-School Season is a pixel RPG where players guide the protagonist through cybersecurity threats . Using dialogue choices and mini-games, players must help the protagonist make the right decisions to ensure a safe enrollment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3163610/header.jpg?t=1727617141"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3163610/header.jpg?t=1727617141",
+    "coop": false
   },
   {
     "appId": 2904680,
@@ -59641,8 +59641,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Frontier is a classic battle royale game where you fight to be the last one alive. Play with friends, randoms, or bots as you explore a stylized map, loot up weapons, and rack up eliminations. Unlock skins as you level up—no microtransactions, just pure gameplay!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166520/header.jpg?t=1741836012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3166520/header.jpg?t=1741836012",
+    "coop": true
   },
   {
     "appId": 3194910,
@@ -59875,8 +59875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Is an immersive adventure that challenges you to explore unknown dimensions, solve intricate puzzles, and make choices that impact the unfolding mystery. Dive into the unknown, uncover hidden secrets, and prepare for an experience that could change everything you thought you knew.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165610/header.jpg?t=1770134893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3165610/header.jpg?t=1770134893",
+    "coop": false
   },
   {
     "appId": 3225260,
@@ -59974,8 +59974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Protect your Boss, a necromancer, from waves of incoming enemies in the deepest of dungeons. Buy Towers. Upgrade your abilities. Throw your enemies. Do whatever you can to keep the ritual going!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162350/header.jpg?t=1726254732"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3162350/header.jpg?t=1726254732",
+    "coop": false
   },
   {
     "appId": 3099370,
@@ -66229,7 +66229,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast paced action RPG where you will fight increasingly difficult waves of enemies, each with unique abilities! You will be fighting various bosses, work on your secondary skills, collect cosmetics for your character and work on your very own island!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730800/bbba8e759e35c5c116599ad525eb7956a97dc9cf/header.jpg?t=1776951507",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730800/fd8dbfe0f0342cae625174594eeccb32f07a7f2e/header.jpg?t=1798041664",
     "coop": true
   },
   {
@@ -69435,15 +69435,6 @@ export const verifiedGames: Game[] = [
     "description": "Ascend without stopping in Scrap Ascent! A fast-paced vertical arcade platformer featuring vibrant pixel art. Jump, dodge, and survive a constant rain of chaos as you climb a mountain of scrap that won't give you a single second to breathe.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138680/fe9458135e04022f292b05ea84687a3e1d20bbfd/header.jpg?t=1787870503"
-  },
-  {
-    "appId": 5067430,
-    "name": "TerraLounge Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A taste of a relaxing slime terrarium, with some match-3 puzzles when you're ready for them. A small neon world built to sit alongside whatever else you have going on, whether you're working or relaxing.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067430/6cfffc62ca5a7f5461ef64c612b8e6fc049f1b38/header.jpg?t=1793210178"
   },
   {
     "appId": 5086820,
@@ -76482,15 +76473,6 @@ export const verifiedGames: Game[] = [
     "description": "Pachinko meets horde survival in a tactile cardboard diorama. Drop balls into cascading peg boards to trigger runaway chain reactions before the climbing army breaches your wall. Draft game-breaking ball synergies, level up RPG stats, and survive the climb.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057460/74c37fc56ae0b34828231d1a1b121949908f1b07/header.jpg?t=1793395156"
-  },
-  {
-    "appId": 5067720,
-    "name": "Puzzle Cottage Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Four of Puzzle Cottage's sixteen daily logic puzzles, free and complete: Weave, Bloom, Forage and Bramble. Plus Chalk, a hot-seat game for two on one keyboard. A fresh board every day, three difficulties, a streak to keep. Your progress carries into the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067720/940c128d12b821120d3e135462953d2bd3b2599d/header.jpg?t=1789058251"
   },
   {
     "appId": 5017160,
@@ -128252,15 +128234,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5066300,
-    "name": "Go Next! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Grow exponentially stronger as you survive hordes of monsters across 9 different worlds. Gather resources, level up, build your skill tree, and parkour your way out of chaos!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066300/fd2ef71b9537f3fff25f47e9ec5ea92ae290b7b8/header.jpg?t=1792604144",
-    "coop": true
-  },
-  {
     "appId": 2330400,
     "name": "I Have No Nose and I Must Climb",
     "kind": "free",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Loss Prevention is a social deduction game where you can shoplift your local grocery store with up to five friends. Experience the joy of petty crime as a shoplifter, or keep your eyes peeled for suspicious activity as the shopkeeper. Can you grab all the items on the shopping list?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4335770/2d3f7be9bc56f692ec8492f133a7df3bd1e0ced4/header.jpg?t=1781694109",
+    "coop": true
+  },
+  {
+    "appId": 1053960,
+    "name": "Bot Battles",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Build your bot and battle against other players. Be the last bot standing to win the game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053960/header.jpg?t=1554452835",
+    "coop": true
+  },
+  {
+    "appId": 1038680,
+    "name": "凯旋岛",
+    "kind": "free",
+    "genre": "Action",
+    "description": "《凯旋岛》是一款由独立游戏团队“君悦互动工作室”所开发的一款PC枪战游戏，集战场、冒险、休闲于一体的游戏世界。采用了虚幻4引擎制作。玩家可以在战场上多人对战，竞技人数40vs40，可以选择多种战场参战，可以使用多种武器，可以驾驶多种车辆飞机坦克，含有完善的社交系统、评价系统、荣誉系统。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038680/header.jpg?t=1723076159",
+    "coop": true
+  },
+  {
+    "appId": 963290,
+    "name": "Heroes of Fortunia",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Heroes of Fortunia is an online multiplayer hack ‘n slash game, in which players strive to create their own dungeons, filled with monsters &amp; traps, while at the same time attacking other players’ dungeons in an attempt to beat them.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963290/header.jpg?t=1571936677",
     "coop": true
   }
 ];
