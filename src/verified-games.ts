@@ -2124,7 +2124,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The ultimate Super Hero fighting game is now on Steam! Collect and upgrade iconic Super Heroes and Villains from the Marvel Universe, engage in fast-paced 1v1 battles, and unleash powerful abilities in Marvel Contest of Champions!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127280/e44e59af57bfda1c569602213fca7dcb93433734/header.jpg?t=1776814556"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127280/e44e59af57bfda1c569602213fca7dcb93433734/header.jpg?t=1776814556",
+    "coop": false
   },
   {
     "appId": 3553500,
@@ -19617,8 +19618,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A short first-person exploration experience where you walk through a modern house in the woods and interact with paintings and notes that present real software, game, and hardware projects.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127100/a64dcb48838da1e282f4201ee38014b0a562aa9d/header.jpg?t=1777833780"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127100/a64dcb48838da1e282f4201ee38014b0a562aa9d/header.jpg?t=1777833780",
+    "coop": false
   },
   {
     "appId": 4327890,
@@ -28248,8 +28249,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a different chicken eating game, where you can choose a main battle character to fight, defeat other players and monsters in the scene to earn currency, form your team lineup, and have rich combos to bring a different experience.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3128530/dfca2ef974f58b2d2fb83c50c9dddd51efcc73fe/header.jpg?t=1776397728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3128530/dfca2ef974f58b2d2fb83c50c9dddd51efcc73fe/header.jpg?t=1776397728",
+    "coop": true
   },
   {
     "appId": 3766190,
@@ -50550,8 +50551,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Who said that old age is no fun? Grandpa: Bread Adventure is a crazy reimagining of the runner genre. Run around the city, overcoming obstacles, dodging hated scooter riders and geese.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3131250/header.jpg?t=1739265590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3131250/header.jpg?t=1739265590",
+    "coop": false
   },
   {
     "appId": 3444690,
@@ -55590,8 +55591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Boned is a silly, fast-paced multiplayer party game, inspired by arcade beloved Killer Queen and other multi-player frenzies. Take the role of a canine cadet and get into space-- collect toys, eliminate opponents, and get that bone!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127600/header.jpg?t=1741552265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127600/header.jpg?t=1741552265",
+    "coop": true
   },
   {
     "appId": 3304030,
@@ -57626,15 +57627,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243550/bf37ea0e517f8ef3b9846d89a9c2639739851ab0/header.jpg?t=1789748520"
-  },
-  {
-    "appId": 5037520,
-    "name": "Loadout Rush Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The free demo of a roguelike where a well-packed bag clears the screen for you. Your weapons fire on their own, so you only decide what goes where. Chicken + Molotov Cocktail + Heart = Dragon. Take the Knight and the Wizard all the way through wave 12.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037520/ddedb2a5d0ed5a2bdc61f958f6e0c43888a43313/header.jpg?t=1794412010"
   },
   {
     "appId": 5260130,
@@ -62061,8 +62053,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this free version of our game, turn your e-commerce business, which you started in a small office, into a huge online e-trading network. Order new products, set product prices, carefully box incoming orders, prepare the boxes and deliver them to the cargo vehicle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3130730/header.jpg?t=1725278516"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3130730/header.jpg?t=1725278516",
+    "coop": false
   },
   {
     "appId": 3115360,
@@ -62115,8 +62107,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience a short co-op Escape Room set in the Malum universe. Trapped in an atmospheric horror house, you and your team must solve puzzles to escape. Will you make it out alive?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129370/header.jpg?t=1725059693"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129370/header.jpg?t=1725059693",
+    "coop": true
   },
   {
     "appId": 3069880,
@@ -62709,8 +62701,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Return to the kitchen as fast as possible using your chef's knife on a chain to whip through living vegetables to pass your first trial in this kitchen-themed 2D platformer. Obtain all the stars with the fastest times to surpass the other competitors! How fast will you rush back to the kitchen?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132110/header.jpg?t=1736530080"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132110/header.jpg?t=1736530080",
+    "coop": false
   },
   {
     "appId": 3097670,
@@ -69391,15 +69383,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071600/a750efa9783c63a092ea55936c2d32c57786ef4a/header.jpg?t=1787936465"
   },
   {
-    "appId": 5037610,
-    "name": "TinyChip Workstation Demo",
-    "kind": "demo",
-    "genre": "Audio Production",
-    "description": "Create retro-inspired game music from the sound up. Build layered synth instruments, shape sampled sounds and drum kits, compose in a modern timeline and piano roll, use Composer Clips that follow your chords and key, then export audio, stems, MIDI or Track Data for Unity and Unreal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037610/17b33e0fa6e2ea17aac9aac16bf81f4fa90690b6/header.jpg?t=1787934547"
-  },
-  {
     "appId": 5128670,
     "name": "Disc Out! Demo",
     "kind": "demo",
@@ -73295,15 +73278,6 @@ export const verifiedGames: Game[] = [
     "description": "Manage the Lone Sprout outpost as Sylvain. Balance your needs, optimize the cultivation of precious Claritea, and trade with Eve. Use a gramophone to listen to tracks with unique gameplay effects and unravel an ancient mystery in this 3D low-poly rural survival game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021970/f4c5037d235eac6957f5d4417ade6a4500c367dd/header.jpg?t=1791478678"
-  },
-  {
-    "appId": 5037480,
-    "name": "Syr and The Stars' Revival Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Join the new Nextuber “Syr” and help revive the once-thriving Cyber World!Stream and gain fans to help the Cyber World flourish once again!A brand-new streamer raising simulation where building your room is the key to streaming success!“I'm going to become a Nextuber too — just like Spica!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037480/99b3d288977acb505c14cf0c48ca27ce865878d2/header.jpg?t=1787142858"
   },
   {
     "appId": 5048710,
@@ -128431,15 +128405,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5036890,
-    "name": "FlashTrainer Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "FlashTrainer is a standalone utility designed to build FPS anti-flash muscle memory and reactions. By overlaying a transparent, top-most window on your screen, it simulates incoming flashbang throws and detonations. Currently supports most mainstream FPS games running in borderless or windowed mode.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036890/d576259870dd3b4d68aeedebd8e6fdc4228e2091/header.jpg?t=1786759428",
-    "coop": false
-  },
-  {
     "appId": 2356930,
     "name": "Roguebot",
     "kind": "free",
@@ -134899,5 +134864,41 @@ export const verifiedGames: Game[] = [
     "description": "Seven beautiful calamities are all that stand between you and godhood. Train, flirt, and survive divine tribulations in this live-action romantic fantasy where every choice tests your heart and your immortality.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4483110/c630632dbc9e6341b54086229ee1390f14aa4454/header.jpg?t=1774404495",
     "coop": false
+  },
+  {
+    "appId": 1115660,
+    "name": "Apollo 11 VR HD: First Steps",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "To mark the 50th anniversary of the iconic lunar moon landing, you can now relive humanity's first steps on the Moon in Apollo 11 HD : First Steps.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115660/header.jpg?t=1563435374",
+    "coop": false
+  },
+  {
+    "appId": 1111210,
+    "name": "The Backrooms Game FREE Edition",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Nothing but the stink of old, moist carpets, the madness of mono-yellow, and the blinding light of fluorescent bulbs at maximum hum-buzz. Over 600 million sq. miles of randomly segmented rooms. God save you if you hear something wandering nearby, because it sure as hell has heard you.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111210/e2668915117fc9fee2db6a39218c2141dc623326/header.jpg?t=1781097722",
+    "coop": false
+  },
+  {
+    "appId": 390560,
+    "name": "Fantasy Strike",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A fighting game designed from the ground up to be so easy to control that even non-fighting game players can play it, yet deep enough to play in tournaments. Vibrant graphics and excellent online play.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/390560/header.jpg?t=1776975922",
+    "coop": true
+  },
+  {
+    "appId": 1041100,
+    "name": "LocoMotives",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "LocoMotives™: Town Building, Track Laying, Gun Slinging",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041100/header.jpg?t=1564016885",
+    "coop": true
   }
 ];
