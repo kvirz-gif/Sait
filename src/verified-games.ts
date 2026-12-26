@@ -50801,8 +50801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Beat Around the Bush is a series done over YouTube shorts where the top comment got the next addition to the game. Beat Around the Bush is a game where your primary goal is to Beat around the Bush. Once you do, you did it. You won. Therefore, there's no more reason to keep playing this game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099730/header.jpg?t=1738993606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099730/header.jpg?t=1738993606",
+    "coop": false
   },
   {
     "appId": 3070090,
@@ -55715,8 +55715,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A highly addictive survival crafting tower defense game! Gather, craft, build turrets, shoot guns, and expand the land to defend against waves of enemies! The prologue for the full game, World Crafter TD!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099690/header.jpg?t=1732605381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099690/header.jpg?t=1732605381",
+    "coop": false
   },
   {
     "appId": 2819750,
@@ -57974,8 +57974,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hero Pack lets you build a powerful team from a diverse roster of heroes. Equip them with items, conquer levels, and compete in tournaments. Enjoy idle gameplay, collect new heroes and items, and earn free tournament tickets every hour. Prove your strategy and emerge victorious!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099540/header.jpg?t=1731475023"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099540/header.jpg?t=1731475023",
+    "coop": false
   },
   {
     "appId": 3217180,
@@ -59981,8 +59981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a Yandere Yuri horror game where character sprites and still images move smoothly, created using Live2D and TyranoScript. If you enjoy Yandere Yuri horror filled with obsessive love, we highly recommend giving it a try.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099840/header.jpg?t=1785370574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099840/header.jpg?t=1785370574",
+    "coop": false
   },
   {
     "appId": 3096560,
@@ -60206,8 +60206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Banana &amp; Tomato is a fun clicker game! Click Banamatos, get and collect unique items, play minigames and get even more, click and level up for better rewards, change Banamato skins, earn rare achievements, and much more! Read the full description to learn about all the exciting features!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101160/header.jpg?t=1725632440"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101160/header.jpg?t=1725632440",
+    "coop": false
   },
   {
     "appId": 3120700,
@@ -60287,8 +60287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "《海战前线》是一款策略海战游戏，玩家在游戏中将化身海军司令官，组建属于自己的无敌舰队，以敏锐的洞察和高明的战术，改变海洋势力格局。游戏中不仅有超多知名战舰等待玩家收集，还有丰富的系统玩法保证游戏乐趣，更有全新0.1版本，不肝不氪，福利满满！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099770/header.jpg?t=1734429008"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099770/header.jpg?t=1734429008",
+    "coop": true
   },
   {
     "appId": 3154950,
@@ -62438,8 +62438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Rayadium is a 2D Platformer about overcoming weaknesses in which the protagonist, Raya, must save time-traveling miners from a cave after a radioactive explosion occurred from the innermost core of a mysterious new crystal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101640/header.jpg?t=1724381066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101640/header.jpg?t=1724381066",
+    "coop": false
   },
   {
     "appId": 2793110,
@@ -63419,8 +63419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore the infinite world! Play with the fully destructible voxel terrain! Craft and split items! Build and customize a house or any building! And many more! This is the ultimate sandbox survival game where you can do almost anything you can dream!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101340/header.jpg?t=1722413237"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101340/header.jpg?t=1722413237",
+    "coop": false
   },
   {
     "appId": 2720620,
@@ -76372,15 +76372,6 @@ export const verifiedGames: Game[] = [
     "description": "Draw a circle, reel up whatever is inside, and stock the fish shop on the beach. Your starfish cashiers sell your catch while you are still out fishing. Reinvest every coin into bigger circles, longer trips and a busier shop. This demo covers the first three fishing spots.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072880/7567667c2eccb6fcc1dda1d36c5dea0a5b3b6206/header.jpg?t=1793251125"
-  },
-  {
-    "appId": 5018900,
-    "name": "Crave New World Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Crave New World is a strategy sim about building an addictive drink. Buy compounds, rebuild the formula, collect Thirst from demand, open routes country by country, and turn consumers into addicts before Heat brings the operation down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5018900/16dd2c7322abaa1acf0329998e98adad557995b0/header.jpg?t=1786726657"
   },
   {
     "appId": 5052530,
@@ -128772,15 +128763,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5017690,
-    "name": "Pest Protocol Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017690/73fbb73442b63f26c20e76a97aa8f9690e7d541a/header.jpg?t=1795179531",
-    "coop": false
-  },
-  {
     "appId": 4928660,
     "name": "Carrier Wing Ypsilon Demo",
     "kind": "demo",
@@ -128887,15 +128869,6 @@ export const verifiedGames: Game[] = [
     "description": "A moody nurse is hunting you. Grab ten overdue medical bills and get out, alone or with up to 3 friends. Get caught and she injects you with something random: a flipped screen, a gibberish HUD, hiccups that give away your hiding spot. Hide, jam the doors, tase her, banish her.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027130/d899fc1b6bf42d5cd4d51b1643236253eec244eb/header.jpg?t=1797437035",
     "coop": false
-  },
-  {
-    "appId": 5017420,
-    "name": "Beekeeper Simulator Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Beekeeper Simulator puts you in the shoes of a dedicated beekeeper, where you'll care for buzzing hives, harvest a variety of honey types, and expand your operations to build a thriving beekeeping empire. Nurture your bees, optimize your apiary, and turn your passion into profit!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017420/e3216eeabd57d283c577db2737080cf20cb5bfb2/header.jpg?t=1792430165",
-    "coop": true
   },
   {
     "appId": 2343570,
@@ -134898,5 +134871,32 @@ export const verifiedGames: Game[] = [
     "description": "Play Xentripetal Force while sitting on a couch with your family or friends to experience survival in outer space. Xentripetal Force supports up to 4 players. Use your character's ability and score in your friends' goal in order to win.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131690/header.jpg?t=1736166295",
     "coop": true
+  },
+  {
+    "appId": 4506970,
+    "name": "Rackpunk: A Wasteland Hustle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "RACKPUNK: A Wasteland Hustle is a physics-based, roguelike rack-builder where you battle post-apocalyptic gangs in a deadly game of pool. Build a rack of complimentary balls, line up your shot, and wreck the enemy’s turf.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506970/a15dd5736a14bc142d91f5844dfb45ea44999b0b/header.jpg?t=1781491643",
+    "coop": false
+  },
+  {
+    "appId": 4548180,
+    "name": "Before 6 PM Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are trapped in the new company by Lao Liu, and you need to carefully observe whether there are any abnormalities every day, make the right choice within the limited time, and break the cycle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548180/8cdaf262b671f966ce9397bc041bf917415d2d01/header.jpg?t=1775057274",
+    "coop": false
+  },
+  {
+    "appId": 4521290,
+    "name": "Find Cats:World Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Meow!In Find Cats-World, start from calm monochrome scenes and relax as you discover every hidden cat one by one. Try different game modes, discover special cats, and unlock bonus levels in this cozy and relaxing hidden cat adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4521290/7a943c6764b05728135eb98a586a7dd19853a15c/header.jpg?t=1774583403",
+    "coop": false
   }
 ];
