@@ -29455,8 +29455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A fantasy boardgame where you play an intrepid hero on a mission to free the kingdom from evil. Guide your adventurer through a dark abandoned castle filled with monsters, traps, and rival other paladins racing for glory. So, roll the dice. Your quest awaits!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178900/2206527ca5c3a614e8c64fa72581c664fc711908/header.jpg?t=1765449828"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178900/2206527ca5c3a614e8c64fa72581c664fc711908/header.jpg?t=1765449828",
+    "coop": true
   },
   {
     "appId": 4042990,
@@ -56149,8 +56149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In ArsGoetia, a thrilling platformer, you must navigate through treacherous traps and perilous landscapes to rescue kidnapped children and escape a dark, mysterious realm. Can you overcome the dangers and save them all?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178950/header.jpg?t=1730765119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178950/header.jpg?t=1730765119",
+    "coop": false
   },
   {
     "appId": 3232010,
@@ -58723,8 +58723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《王牌星舰》是一款以宇宙科幻为题材的挂机类战舰手游，游戏包含卡牌、放置、SLG、Roguelike等多元玩法。在诺亚宇宙，玩家扮演的指挥官可以通过巡航、任务、虫洞、活动等获取强力的星舰、装备、僚机等，以此来逐渐增强舰队的实力；也可以结识朋友，加入阵营，参与星系的资源掠夺；还有更多精彩副本，派遣，挑战等PVE/PVP玩法等待指挥官们的探索体验！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178830/header.jpg?t=1728627155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178830/header.jpg?t=1728627155",
+    "coop": true
   },
   {
     "appId": 3222680,
@@ -59749,8 +59749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Joseph and his two friends set out for their village to attend his sister's funeral. However, they strangely have an accident on the way. After the accident, Joseph's friends go missing. While trying to find his friends in an abandoned town, Joseph encounters strange events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178760/header.jpg?t=1726758129"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178760/header.jpg?t=1726758129",
+    "coop": false
   },
   {
     "appId": 2348070,
@@ -59803,8 +59803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A fast-paced action-survival game where you fend off hordes of zombies by typing words, level up to unlock powerful items, and strategize to survive as long as possible in an ever-challenging environment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178910/header.jpg?t=1729104269"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3178910/header.jpg?t=1729104269",
+    "coop": false
   },
   {
     "appId": 2989670,
@@ -72351,15 +72351,6 @@ export const verifiedGames: Game[] = [
     "description": "A game about hanging out with friends as a cute ball and relax. Relaxy Rubber Ball Simulator gives you an out of the world experience of the life of a happy ball. Do nothing or do the ball thing.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094430/1d425d8f3ffca9224dda8384f1cdd2ae3792dd06/header.jpg?t=1787634647"
-  },
-  {
-    "appId": 5079010,
-    "name": "Twin-stick Japanese Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Choose a deck, blast words, and turn correct answers into power. Shooting a word presents four choices. Pick the right one to earn a power-up and strengthen your build. Survive increasingly intense waves while mastering your Japanese, with study progress saved between runs.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079010/afdc36b0226ca537c4fd7abe3a6de49259991739/header.jpg?t=1792865575"
   },
   {
     "appId": 4862900,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The (Virtual) Reality Museum of Immersive Experiences is a very special kind of museum. It exhibits projects originally designed for large-scale immersive environments in a simulation that is true to the physical manifestation of these systems.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1015650/header.jpg?t=1602810880",
+    "coop": false
+  },
+  {
+    "appId": 4435020,
+    "name": "Unsound Love Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Unsound Love is open-world horror escape room where nothing is explained. You are born into a new world through the backseat of a wrecked car. Trapped in a time loop. Understand it — or stay trapped forever.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435020/e373e06beecaa7347f5c2f9500675caabd050a38/header.jpg?t=1794827866",
     "coop": false
   }
 ];
