@@ -24612,8 +24612,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Monday Left Me Broken is finally on Steam. In this massive collection of every Monday Left Me Broken game to date, you get to solve difficult puzzles; survive a rampage from an evil cat; and collect all of the MLMB cats.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124920/879ef2f50e27efccd51a0114902b2a5f5500e125/header.jpg?t=1772499824"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124920/879ef2f50e27efccd51a0114902b2a5f5500e125/header.jpg?t=1772499824",
+    "coop": false
   },
   {
     "appId": 4293970,
@@ -29976,8 +29976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "There is no Escape is a storyless 2D side-scrolling puzzle platformer, it was inspired by early to late 2000's flash games of a similar nature. Jump, fail, repeat! Experience the nostalgia of the classic platforming genre.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125370/2eae722b42e8a1e81b87c2a7a3b99a54d3ac76b0/header.jpg?t=1773774683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125370/2eae722b42e8a1e81b87c2a7a3b99a54d3ac76b0/header.jpg?t=1773774683",
+    "coop": false
   },
   {
     "appId": 4131560,
@@ -34224,8 +34224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Landon's Puzzle ParTAY™ is a game where you complete puzzles as fast as you can without running out of time! Enjoy all of the fun and wacky minigames with a C.I. Puppet Friends™ flair! Create your own profile and compete for the high score!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125230/6acf5615bbdc1cb99daa815683909cd2f80904ba/header.jpg?t=1794412736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125230/6acf5615bbdc1cb99daa815683909cd2f80904ba/header.jpg?t=1794412736",
+    "coop": false
   },
   {
     "appId": 3907820,
@@ -34791,8 +34791,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This game is made my students from De Montfort University over approximately 7 weeks. A First Person Arena Shooter with a conglomerate twist! Arm yourself with staplers and sharpeners to bash and shoot your way through the hordes of employees like your life (and your job) depend on it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123990/8834dd3901226d9fe2ec56521092e62fc3ae19ed/header.jpg?t=1779805824"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123990/8834dd3901226d9fe2ec56521092e62fc3ae19ed/header.jpg?t=1779805824",
+    "coop": false
   },
   {
     "appId": 3350160,
@@ -56662,7 +56662,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Frostward is a turn-based 4X survival strategy game set on a frozen hex world, where you plan districts, work toward monumental Wonders, command armies in battle, and decide whether humanity will endure, escape, or restore warmth to the world.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135140/cc6253870395e268984f64257c93bebfa7a03f7d/header.jpg?t=1797681019"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135140/c77cdda297238de596afe1f12de9682882db2f72/header.jpg?t=1797987462"
   },
   {
     "appId": 5154710,
@@ -56707,7 +56707,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Demo version of Coup de Grass. Start with a single sickle and a small field. Cut and sell grass, automate your workforce, optimize supply chains, and build a sprawling incremental empire.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269490/11606a1151616a06d8f5eb49da9ee48d28708691/header.jpg?t=1796291804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269490/11606a1151616a06d8f5eb49da9ee48d28708691/header.jpg?t=1797937578"
   },
   {
     "appId": 5253980,
@@ -56743,7 +56743,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "A first-person tactical dungeon crawler inspired by 1990s classics. Explore two full levels, choose from 9 playable species and all 12 classes, and experience tactical combat, spells, abilities and dice-driven adventuring.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233210/58fcb221a68e10c644728a73ec1af2cda4631eee/header.jpg?t=1790093326"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233210/58fcb221a68e10c644728a73ec1af2cda4631eee/header.jpg?t=1798125533"
   },
   {
     "appId": 5144430,
@@ -56770,7 +56770,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free demo of Capivara Companion: a riverbank with Brazilian capybaras at the bottom of your screen, following your real clock and your city's weather. The demo includes up to 4 capybaras and 4 outfits; everything else is in the full version. Your progress carries over to the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254370/419ef211349a98f731da1c2aab17935f6496d8aa/header.jpg?t=1790091307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254370/419ef211349a98f731da1c2aab17935f6496d8aa/header.jpg?t=1797879636"
   },
   {
     "appId": 5260970,
@@ -56923,7 +56923,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Sentenced to death, then pardoned... into a mining sentence. 1-8 player co-op with proximity voice: dig, pay the prison, come back up alive. You do not kill the monsters here: you understand them, or you die. And something down there blows out the torches, one by one.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236860/f646a462bb5645310564eba3691297585a992aad/header.jpg?t=1791650986"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236860/f646a462bb5645310564eba3691297585a992aad/header.jpg?t=1797962544"
   },
   {
     "appId": 5238180,
@@ -56941,7 +56941,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Mine your way through a vast cave system that watches as you dig deeper each day. Explore diverse biomes, collect valuable resources and craft increasingly powerful tools and upgrades until you are strong enough to reach the end of the tunnel before it collapses on you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243740/93f42557316906b07992b94124782e59941d8b55/header.jpg?t=1797451038"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243740/93f42557316906b07992b94124782e59941d8b55/header.jpg?t=1797943609"
   },
   {
     "appId": 5208570,
@@ -57049,7 +57049,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A classical guitarist slowly losing his senses. Drifting between dream and reality, he meets three people — each carrying their own silence. A 2D visual novel about what remains when everything fades away.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667350/7da54f0712a93ddd1cec7c0785ec90d96f3a6939/header.jpg?t=1792889475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667350/7da54f0712a93ddd1cec7c0785ec90d96f3a6939/header.jpg?t=1798264599"
   },
   {
     "appId": 5180500,
@@ -57094,7 +57094,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Mauled Horde is a free-to-play 1–3 player co-op horde shooter. Survive relentless waves solo or with friends. Spend resources at Citadels to buy and upgrade weapons, unlock active and passive skills, activate traps, and shape your build as each round grows more intense.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175320/707c7cffbf36ac7f45c1792a59ba5c1fe7562d63/header.jpg?t=1797098608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175320/3acb3dcc519f35f286129fbd3d3fef7040044876/header.jpg?t=1797972460"
   },
   {
     "appId": 5247760,
@@ -62556,8 +62556,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You've clicked on so many bananas, but have you clicked on peaches? 🤔 In Peach Clicker you smack a Peach to get even more Peaches! 😍 Every 3 hours, you get a new peach! 🍑 Come smack some peaches with us!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125030/header.jpg?t=1735727171"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125030/header.jpg?t=1735727171",
+    "coop": false
   },
   {
     "appId": 2943950,
@@ -62862,8 +62862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ninja: Shadow of the Dash is a speedrunner. Just speedrun the whole game as fast as you can. Most fun is the normal game mode and trying to beat the whole game in a very fast time makes a lot of fun (it is fr, trust me, just buy the game). So it's basically all about speedrunning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126050/header.jpg?t=1775586632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126050/header.jpg?t=1775586632",
+    "coop": false
   },
   {
     "appId": 3122120,
@@ -63006,8 +63006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Year 2979, the cosmic entity &quot;IT&quot; threatens to destroy Earth. Take command of the Valkyria Zenith Serenity and use all your skills to face this threat alongside your beautiful operators.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125260/header.jpg?t=1722951943"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125260/header.jpg?t=1722951943",
+    "coop": false
   },
   {
     "appId": 3015260,
@@ -73079,15 +73079,6 @@ export const verifiedGames: Game[] = [
     "description": "“Chronoscript: The Endless End” is an exploration-based action-adventure game where you, an editor trapped within a manuscript, must unravel a thousand-year story that writes itself beyond its end—across 2D pages and a 3D manor.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676630/fbfce415c9c296dda5d94f95cef4c28013328535/header.jpg?t=1790584738"
-  },
-  {
-    "appId": 5035290,
-    "name": "White Hound Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Run WHITE HOUND from a living guild office in the Free City of Azalea. Hire heroes, choose quests from the board, watch parties march a miniature quest map, pay salaries, fight Guild Wars, and chase fame in the Gazette... without leaving your desk of course!!!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035290/e289fe117c82dbb37e70d3911601ff1bf8b20175/header.jpg?t=1787229445"
   },
   {
     "appId": 5035010,
@@ -128116,15 +128107,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5034580,
-    "name": "Dive Log: A Focus Voyage Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034580/0d95c3ed77c97600200ca2ede5f042a330624dbc/header.jpg?t=1787158123",
-    "coop": false
-  },
-  {
     "appId": 2447580,
     "name": "疾风猎人-上线送V10，超变独家版本",
     "kind": "free",
@@ -134898,6 +134880,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Tower VR is a virtual reality based tower defense game. It is a strategy game where you open the monster gate and build and upgrade the tower by selecting the appropriate location and type to stop the monsters from running all over the place. But Tower VR is not just a strategy game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124070/header.jpg?t=1565349834",
+    "coop": false
+  },
+  {
+    "appId": 4514250,
+    "name": "Red Passport: Deported Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4514250/fc5b07ddd7da8f03aff52f40af189e03c88f7145/header.jpg?t=1773833325",
+    "coop": false
+  },
+  {
+    "appId": 4483110,
+    "name": "Ladies, Don’t Tempt My Immortality Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Seven beautiful calamities are all that stand between you and godhood. Train, flirt, and survive divine tribulations in this live-action romantic fantasy where every choice tests your heart and your immortality.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4483110/c630632dbc9e6341b54086229ee1390f14aa4454/header.jpg?t=1774404495",
     "coop": false
   }
 ];
