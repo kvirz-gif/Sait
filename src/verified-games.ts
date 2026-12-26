@@ -21472,8 +21472,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The dead don’t rest, and neither can you. In Necrotide, every wave grows stronger, quick reflexes and smart upgrades are your only hope. Survive the hordes, stock up between rounds, and confront the ultimate boss.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159640/6f0ab9409bd5cd7a72b39ed11abac1e08c47fcca/header.jpg?t=1774890204"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159640/6f0ab9409bd5cd7a72b39ed11abac1e08c47fcca/header.jpg?t=1774890204",
+    "coop": true
   },
   {
     "appId": 2585660,
@@ -25414,8 +25414,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“Lone Bird in the Tree” is an adventure game featuring male and female versions of each of the four characters. The story alternates between the main character’s “future,” in which they are deeply traumatized by the loss of their best friend, and the events leading up to that loss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158450/9caedce7e9291e29a2d703d9bcc0ce5d45677c27/header.jpg?t=1794026233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158450/9caedce7e9291e29a2d703d9bcc0ce5d45677c27/header.jpg?t=1794026233",
+    "coop": false
   },
   {
     "appId": 4337220,
@@ -41542,8 +41542,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The ChessThemed Chess offers a relaxing, minimalist chess experience with multiple boards, piece sets, AI opponents, and multiplayer. Play in 3D or 2D, learn the game’s history, and explore RPG-themed DLC. Free to Play – Download now and enjoy endless strategy!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158990/header.jpg?t=1777930065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158990/header.jpg?t=1777930065",
+    "coop": true
   },
   {
     "appId": 3077480,
@@ -43702,8 +43702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Almohadin: escape from the basement (AEFTB) is an indie fast-paced 2D precision platformer packed with colorful visuals and bullet hell action. Face a story-rich cartoony adventure inspired by difficult retro side scroller arcade games!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157360/afb9307943be0d3810658799ee28b012c7539976/header.jpg?t=1768310336"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157360/afb9307943be0d3810658799ee28b012c7539976/header.jpg?t=1768310336",
+    "coop": false
   },
   {
     "appId": 3365860,
@@ -54511,8 +54511,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Terror on the Bayou is a 3rd person, exploration horror game where you must navigate your canoe through a hostile bog, alone and afraid. Will you take up the mantle of lighthouse keeper to keep the bayou safe, or will you become prey along the way?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157700/header.jpg?t=1733947781"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157700/header.jpg?t=1733947781",
+    "coop": false
   },
   {
     "appId": 3362260,
@@ -55591,8 +55591,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Step into the tiny metaphorical shoes of a Muri, entrusted with the important task of exploring, cleaning, and restoring a corrupted and decaying beach, one sparkling satisfying patch at a time, in this cute cozy mini-adventure - Project Shoreline!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158500/header.jpg?t=1790782187"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3158500/header.jpg?t=1790782187",
+    "coop": false
   },
   {
     "appId": 3245050,
@@ -58570,8 +58570,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《洪荒西行录》是以暗黑西游为题材的动作角色扮演游戏。猴哥挥棒斗神魔，逆命战洪荒。爽快的游戏体验带你探寻暗黑神话的真相！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157850/header.jpg?t=1734430552"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157850/header.jpg?t=1734430552",
+    "coop": true
   },
   {
     "appId": 2632190,
@@ -60154,8 +60154,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defeat HUGE waves of enemies as Bob, The Viewer's Game is a very satisfying but hectic game where you can Shoot, Burn, and smash into hundreds of enemies and bosses! Each run you get to choose a Class for Bob and discover what each subclass and unlockable weapon does!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159050/header.jpg?t=1725637728"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159050/header.jpg?t=1725637728",
+    "coop": false
   },
   {
     "appId": 3101160,
@@ -64673,7 +64673,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "[Distrail] features a protagonist who suddenly becomes the 'director' of the final escape vessel project,and This is a visual novel game that tells the story of the 80 days the project takes place.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1788931287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1797911408"
   },
   {
     "appId": 5128490,
@@ -64691,7 +64691,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Poker solitaire with an arcane twist. Every row and column of the 5x5 grid is a poker hand, scoring the moment it fills. Repeat a hand, and it's worth half. This free demo is the opening three antes: draft Jokers, purify cursed tarot cards, and try to beat The Empress.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171500/7d463325c4614c36b16d08e0dff455e382829c90/header.jpg?t=1791834526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171500/7d463325c4614c36b16d08e0dff455e382829c90/header.jpg?t=1798086804"
   },
   {
     "appId": 5019240,
@@ -64826,7 +64826,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "clicko redefines clicker games. Place squares on screen, avoiding overlaps and collisions in this progressively challenging test of accuracy. Earn points to access a market for vital boosters. Discover unpredictable in-game effects for unique advantages.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174370/71658ec8986ca2ffc4600f161704c3ac3ab680dc/header.jpg?t=1797513003"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174370/2dd13e825bf7ff6380bf76376bd15fab1fc9eeba/header.jpg?t=1798109167"
   },
   {
     "appId": 5188420,
@@ -64835,7 +64835,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free beta of Synapse Grid: your trail is the arena. 8 missions, arena vs AI, Steam online and local split-screen. 1.89.0 live: Ring Circuit start is clean, Vantablack at 60, QUICK MATCH finds a host. SPACE opens the bug camera; SAVE sends the report to us.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1797542800"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1798004873"
   },
   {
     "appId": 4400230,
@@ -64898,7 +64898,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209720/707785800419a7ae58290248534477d7ac333bd0/header.jpg?t=1788794799"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209720/707785800419a7ae58290248534477d7ac333bd0/header.jpg?t=1798305563"
   },
   {
     "appId": 5182570,
@@ -64934,7 +64934,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Torizon Telecom is a text-based FPS game set in a vast world composed entirely of text. “Telecom”—a world where everything is text. “Telecom”... But does any other world exist beyond “Telecom”...? Or is “Telecom” the only one that exists...?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599570/2e5bb69fc2544fd2eb6a3bed9e0ef69587694e4a/header.jpg?t=1797321455"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599570/2e5bb69fc2544fd2eb6a3bed9e0ef69587694e4a/header.jpg?t=1798295546"
   },
   {
     "appId": 5027820,
@@ -64943,7 +64943,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Meet Lofelia, your dreamy desktop companion who writes books as you work, study or game. In this cozy clicker game, every time you press a key Lofelia continues to write her stories. How will you decorate Lofelia's Cozy Corner?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027820/d300347ab161d700176b89899e0b516ca00fc83b/header.jpg?t=1796730286"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027820/832a5dafb0835440a57a3125fc3a8866fe7d1f64/header.jpg?t=1797850298"
   },
   {
     "appId": 5193710,
@@ -64989,15 +64989,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Armored Clash&quot;isamoderntankbattlegame.You will control the current main battle tanks from various countries and engage in combat with the enemy forces on the battlefieldWehave simplified the complex ballistic calculations, allowing you to focus more on thebattlefieldsituationandfirepowersuppression",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974310/42e983f7dd55170f844aede2da578a2a2b473c76/header.jpg?t=1788770758"
-  },
-  {
-    "appId": 5063310,
-    "name": "Life Is a Dungeon: Lean into It. Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Treasure chests, foes, ore, or materials—each adventurer follows their own compulsion. Set a destination to guide their automatic movement, weigh the risks of shortcuts and detours, and grow through skills combining powerful abilities with troublesome quirks in this dungeon-crawling roguelite RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5063310/7c239fc52c5ded8dfefdf2f3c11aa2e216c3922c/header.jpg?t=1793582247"
   },
   {
     "appId": 5186680,
@@ -65195,7 +65186,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A Touhou Project fan-made anomaly-spotting game. Control Reimu Hakurei and inspect the shrine grounds. If you find an anomaly, turn back. If everything looks normal, ring the bell at the worship hall. A wrong choice sends you back to the start. The demo includes Stage 1.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180670/3bee513cee8772662ca6699be21b57584f6ecd25/header.jpg?t=1788621378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180670/3bee513cee8772662ca6699be21b57584f6ecd25/header.jpg?t=1797868263"
   },
   {
     "appId": 5177760,
@@ -69264,15 +69255,6 @@ export const verifiedGames: Game[] = [
     "description": "Precise character slashing, scavenge resources along the way, and upgrade absurd gear. In this Roguelite loop, every escape is a brand-new journey. A demo version created using only some levels.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4366950/a355f8b6cbebb58121ff400bd53c8d11bd52298a/header.jpg?t=1797424523"
-  },
-  {
-    "appId": 5062280,
-    "name": "HAIGLA Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the opening chapter of HAIGLA. Confined to a wheelchair, explore a hospital consumed by an impossible world, solve environmental puzzles, survive terrifying encounters, and uncover the truth behind the anomaly",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062280/6ef3ef469ad5fbfb76f6f78fb20b751a8adf4c46/header.jpg?t=1787940618"
   },
   {
     "appId": 5091940,
@@ -127820,15 +127802,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5060500,
-    "name": "Mine Collector Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Mine Collector is a casual collection game inspired by Gold Miner.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060500/884a0ea46e8457c15ec7ec1737b3f173601e2868/header.jpg?t=1787347049",
-    "coop": false
-  },
-  {
     "appId": 4036370,
     "name": "Risk it Little Biscuit",
     "kind": "free",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "In this demo of Pelikeeper, you will defend fallen stars from an onslaught of shadow creatures, strategize with unique animal towers, and upgrade your lighthouse community as you adventure through the first season and get an introduction to this cosmic adventure.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3657330/f075b226f5abef76c651f1b67c8f2b094bd9d8e6/header.jpg?t=1792594569",
+    "coop": false
+  },
+  {
+    "appId": 1027990,
+    "name": "Antenna Dilemma: Prologue",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Antenna Dilemma is a short and witty point&amp;click in which you'll follow the story of C432632, a finicky grey cube that sure doesn't want to miss his favorite TV show.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1027990/header.jpg?t=1755107568",
+    "coop": false
+  },
+  {
+    "appId": 1061790,
+    "name": "Chopper To Hell",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Chopper To Hell is a top down twin stick shooter, where big and large spiders are coming in via portals and your job is to kill them all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061790/header.jpg?t=1725713469",
+    "coop": false
+  },
+  {
+    "appId": 1034880,
+    "name": "DoraKone",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Follow along with the adventures of Dulce as she finds new friends, new fun, and maybe even romance in the world of Dragon Connection, a hot new augmented reality mobile game.A, short, sweet free all-ages GxG visual novel featuring cute girls, friendship, and romance!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034880/header.jpg?t=1556045385",
     "coop": false
   }
 ];
