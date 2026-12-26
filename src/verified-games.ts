@@ -16891,8 +16891,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Planet Gemini is a factory-building and tower defense game. After crash-landing on two planets during an interdimensional journey, fend off waves of enemies and research a portal to survive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183170/c986d9c03b360de1826dd5e797b470f4ec28c899/header.jpg?t=1779364113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183170/c986d9c03b360de1826dd5e797b470f4ec28c899/header.jpg?t=1779364113",
+    "coop": true
   },
   {
     "appId": 4636860,
@@ -29662,8 +29662,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Blocky Ball OT! The long awaited sequel to Blocky Ball is here! Take your game to new heights as you compete against other players in 1v1 and 2v2 matches. Additionally, there are several mini-games to refine your skills! Dunk on your opponents and become the blocky baller you were born to be!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3181870/01096b64f4f588b08f22dae1a9b0567f164d4a03/header.jpg?t=1765229452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3181870/01096b64f4f588b08f22dae1a9b0567f164d4a03/header.jpg?t=1765229452",
+    "coop": true
   },
   {
     "appId": 4189800,
@@ -41470,8 +41470,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore Natal in an immersive way! Discover iconic tourist spots, participate in cultural events, and connect with players from around the world in an interactive and engaging Virtual Reality experience. 🎭🌍✨",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3181940/header.jpg?t=1751138163"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3181940/header.jpg?t=1751138163",
+    "coop": false
   },
   {
     "appId": 2831730,
@@ -55879,8 +55879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "《逗鱼达人》2024年全新捕鱼大作震撼面世！完美还原经典捕鱼玩法，旨在带给您捕鱼真正的快乐！超高倍率，爆金不停，打哪爆哪，拒绝铁鱼，让您享受轻松秒鱼的快感！国内顶尖美术团队倾力打造，渔场全面升级，特效精美创新，给您前所未有的视觉盛宴！应接不暇的古老神秘国风BOSS，全新独特玩法超高翻倍，持续享受金币爆屏的爽快体验！盘踞神域的四象圣兽，圣兽修炼越强大特权越惊人，每升一级都有无限可能！独家炮台翅膀，让您一进房间就成为全场视线的焦点！所有炮台均有独特攻击特效，给您酷炫畅爽的体验!怀旧千炮捕鱼，还是熟悉的味道！不氪，不肝，不卷，不耗时，真正畅快玩捕鱼！",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183020/header.jpg?t=1731326825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183020/header.jpg?t=1731326825",
+    "coop": false
   },
   {
     "appId": 3074410,
@@ -59074,8 +59074,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play backgammon, acey-deucey and tabula online.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182230/header.jpg?t=1765235371"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182230/header.jpg?t=1765235371",
+    "coop": true
   },
   {
     "appId": 3103230,
@@ -59299,8 +59299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Eat ice cream with absurdly inefficient utensils in this silly and chaotic physics game with clicker elements. Get drops. Open chests. Recycle what you don't want. Progress further and further into the unknown.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182800/header.jpg?t=1727421796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182800/header.jpg?t=1727421796",
+    "coop": false
   },
   {
     "appId": 3166950,
@@ -59596,8 +59596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join Basil in this 3D platforming adventure as she runs, jumps, and glides through the Isles of Spice on her journey to become the new Shaman of her village. While collecting mystical crystals, she'll meet a colorful cast of characters who help her uncover the secret of the caldera!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183270/header.jpg?t=1728768886"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183270/header.jpg?t=1728768886",
+    "coop": false
   },
   {
     "appId": 3166520,
@@ -76041,15 +76041,6 @@ export const verifiedGames: Game[] = [
     "description": "The end has come. Who will save us? You are the &quot;Player&quot; surviving in ruins. No chosen heroes—only the strong remain. Gather them, plan carefully, use gear to change fate. Truth lies in the wreckage. Dare you play?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4675070/648c69c1b9829c86a76afb13b949ad1754e2848d/header.jpg?t=1790740600"
-  },
-  {
-    "appId": 5079960,
-    "name": "Walk in PENUMBRA Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Penumbra is a shadow-manipulating rogue-lite shooter. Step into the shadows for double damage. Navigate procedurally generated maps, create your own dark zones, and exploit the shadows of your enemies. A strategic &quot;shadow-shooter&quot; where positioning changes everything!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079960/5586db611201a0139f56b46e4152175ef93c0b4a/header.jpg?t=1787991247"
   },
   {
     "appId": 5082860,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Unsound Love is open-world horror escape room where nothing is explained. You are born into a new world through the backseat of a wrecked car. Trapped in a time loop. Understand it — or stay trapped forever.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435020/e373e06beecaa7347f5c2f9500675caabd050a38/header.jpg?t=1794827866",
+    "coop": false
+  },
+  {
+    "appId": 1009150,
+    "name": "Choconoa",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Choconoa is a 3D Platformer in the world of pastries!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1009150/header.jpg?t=1749905343",
     "coop": false
   }
 ];
