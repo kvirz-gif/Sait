@@ -21190,8 +21190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "chess...expect no more,no less.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091300/995b246854c19dae099cfc7cfd20a5db53956ec9/header.jpg?t=1775233646"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091300/995b246854c19dae099cfc7cfd20a5db53956ec9/header.jpg?t=1775233646",
+    "coop": true
   },
   {
     "appId": 4215780,
@@ -47533,8 +47533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A strategy card game where players use scarecrow cards to deceive each other about the number of their soldiers. With unique yet simple rules, strategic scarecrows, and quirky, hideous mercenaries, players must survive a dreadful battle where losing means being devoured by Water Deers!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091420/header.jpg?t=1743137553"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091420/header.jpg?t=1743137553",
+    "coop": true
   },
   {
     "appId": 3477880,
@@ -51772,8 +51772,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "新派超写实风格3D国创仙侠手游《刀剑神魔录》，全3D打造仙城蓬莱、4大悬浮仙岛，一山一木均精雕细琢，致力还原上古神话中两仪二圣、四凶四灵等数十种猛兽，皆可追寻猎杀夺取宝物，更有悟道、天命、道德等原汁原味的修行玩法，为你带来更有仙味的修仙体验。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091400/header.jpg?t=1737006188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091400/header.jpg?t=1737006188",
+    "coop": true
   },
   {
     "appId": 3017180,
@@ -56119,8 +56119,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome back to the RACING BROS World! Are you ready to get own4d by the Mafia in this physic based piece of chaos?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089850/header.jpg?t=1736356140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089850/header.jpg?t=1736356140",
+    "coop": true
   },
   {
     "appId": 3237590,
@@ -58918,8 +58918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Greengrocer's is a clicker game where you click vegetables! In Greengrocer's, you click vegetables to gain even more vegetables! For every 3 clicks, you get a new vegetable! You will also receive extra vegetables for the time you spend managing your Greengrocer's.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090870/header.jpg?t=1735566081"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090870/header.jpg?t=1735566081",
+    "coop": false
   },
   {
     "appId": 3199440,
@@ -62635,8 +62635,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore this strange world using portals to shift between the light and dark dimensions. Navigate the world, transforming it as you progress. Illuminate the void to reveal what has been abandoned in the shadows. And remember, don't linger in the darkness...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091540/header.jpg?t=1723835342"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091540/header.jpg?t=1723835342",
+    "coop": false
   },
   {
     "appId": 2585840,
@@ -63310,8 +63310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Experience the addictive joy of a chilled, pixel clicker game where capturing different monsters in varied weather feels as fun as popping bubble wrap. Level up by clicking monsters or passively over time, increasing your chance to encounter rare Shinys that reward you with Steam Marketplace items.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089760/header.jpg?t=1722513600"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089760/header.jpg?t=1722513600",
+    "coop": false
   },
   {
     "appId": 2750980,
@@ -63535,8 +63535,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Build your own dungeon and attract heroes from all over the realm in this free version of Dungeon Tycoon. Grow your business by exploiting every facet of your visitors' dungeon exploration experience. Will you be able to keep your evil dungeon business going?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090980/header.jpg?t=1729324066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090980/header.jpg?t=1729324066",
+    "coop": false
   },
   {
     "appId": 2905970,
@@ -63670,8 +63670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join the community of Phat Phrog Clicker enthusiasts today and become the ultimate cute creature collector! Earn 28 unique Steam inventory skins, dropping every 30 minutes of gameplay. These skins can be traded or sold on the Steam Marketplace. Can you collect them all?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090990/header.jpg?t=1721901405"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3090990/header.jpg?t=1721901405",
+    "coop": false
   },
   {
     "appId": 3058520,
@@ -68496,15 +68496,6 @@ export const verifiedGames: Game[] = [
     "description": "An AI-driven freeform narrative engine. Pick a world, pick a companion, pick a GM persona — then the world is created. Every choice matters, and no two journeys are the same.Free to play.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763330/b3a502d4635f3b03afb07f320b3a12b096109c24/header.jpg?t=1789567499",
     "coop": false
-  },
-  {
-    "appId": 5006380,
-    "name": "仙路烟尘 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Path of Immortal Dust is a text-based cultivation sim. Train your techniques, break through realms, and explore a world of sect politics and turn-based combat. Every action costs time. Every choice shapes your fate. Immortality is but a thought away.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006380/4c33aba369fda31a0f74dc48818f1eb4a76f612f/header.jpg?t=1788359723"
   },
   {
     "appId": 5099950,
@@ -80315,15 +80306,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024000/f40a2d31053f1bb78d23ef311490a3e0be734fc1/header.jpg?t=1791384266"
   },
   {
-    "appId": 5006340,
-    "name": "What the Buck?! Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "What the Buck?! is a satisfying incremental game about destroying money. Shred stacks of cash, set off chain reactions across the table, prestige for permanent upgrades and automate your money destruction. Your demo progress carries over to the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006340/ed62607b2b309bfd36bf34e5bd765558bea73307/header.jpg?t=1797856371"
-  },
-  {
     "appId": 4958020,
     "name": "The Last Admiral Demo",
     "kind": "demo",
@@ -80394,15 +80376,6 @@ export const verifiedGames: Game[] = [
     "description": "In Christopher Ledger, you play as an auditor investigating companies with something to hide. Interrogate executives, collect evidence, and correct misstatements one contradiction at a time.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013210/2e9524a4d09f37e05da508c01de61e8842fd0b1d/header.jpg?t=1797420953"
-  },
-  {
-    "appId": 5006000,
-    "name": "Tidy Up Together Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Catastrophe! An evil wizard has cast a tornado spell on your shop, and now all your products are on the floor. Maybe you'll ask some friends for help to tidy up?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006000/415b10972f465c07217ef7257a7ef5736adc1023/header.jpg?t=1786604501"
   },
   {
     "appId": 5015070,
@@ -129023,15 +128996,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5006640,
-    "name": "Lilifel Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "High roll your way through an everchanging dungeon in this rune-building, turn-based dungeon crawler. Fight enemies using your elemental runes to conjure powerful spells. Synergize your elements as you loot items that combo with just about everything. Ever Low roll? Just SLAM your way out of it! ",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006640/2063f36c6e2380b762b3241c1d1c234a795c117e/header.jpg?t=1792520807",
-    "coop": false
-  },
-  {
     "appId": 5022450,
     "name": "Wordventures: The Vampire Pirate Demo",
     "kind": "demo",
@@ -129174,15 +129138,6 @@ export const verifiedGames: Game[] = [
     "description": "受那些全球受欢迎的集换式卡牌的启发，制作的一款3D卡牌游戏，包含召唤怪兽，魔法，AI等系列元素，玩家可修改规则，设计卡牌。",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191400/1c6a0345b5f578df727f2a03df48812fdf2159b3/header.jpg?t=1794911314",
     "coop": false
-  },
-  {
-    "appId": 5005220,
-    "name": "Duelgrounds Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005220/a6a4d4eb5976033a0ecd3547580a8fd4cd295832/header.jpg?t=1786194442",
-    "coop": true
   },
   {
     "appId": 4934410,
@@ -134896,6 +134851,51 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lead a party of heroes through a long-forgotten valley. Find an ancient mausoleum and destroy the monsters within it to discover a clue to the origins of the mysterious Firstborn.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4494810/62bc2d592f870c747d4d4c067f0428a24e4726b7/header.jpg?t=1789190229",
+    "coop": false
+  },
+  {
+    "appId": 1147020,
+    "name": "Quest for Conquest",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Gather your troops and embark on a journey! The capital awaits you, but will you have what it takes to survive the journey, or will you fail like many others before you?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147020/header.jpg?t=1745491470",
+    "coop": false
+  },
+  {
+    "appId": 1150140,
+    "name": "Just Spin",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A minimalist arcade game with a challenging twist.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150140/header.jpg?t=1613354402",
+    "coop": false
+  },
+  {
+    "appId": 1169490,
+    "name": "Interactive Horror Stories",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;Choose your own adventure&quot; style nightmares",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169490/header.jpg?t=1591722167",
+    "coop": false
+  },
+  {
+    "appId": 1158770,
+    "name": "1BIT CASTLE",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "1BIT CASTLE is a little tower defense game in which we are defending castle from the monsters.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158770/header.jpg?t=1712418545",
+    "coop": false
+  },
+  {
+    "appId": 1167430,
+    "name": "The Loopholes Chronicles",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "The Loopholes Chronicles is an escape game in virtual reality. In a futuristic fantasy universe, you will travel through time and time to solve unique riddles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167430/header.jpg?t=1694762682",
     "coop": false
   }
 ];
