@@ -47428,8 +47428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One Shot Arena is a multiplayer game of precision and perfect timing, where quick reflexes and sharp strategy make all the difference. Are you ready to outsmart and outplay your rivals?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133110/header.jpg?t=1743185665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133110/header.jpg?t=1743185665",
+    "coop": true
   },
   {
     "appId": 3566070,
@@ -51694,8 +51694,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Amatsuki Mahjong is a ACG style mahjong game that offers real-time multiplayer online matches. It features four styles of mahjong: Japanese, Sichuan, Taiwanese, and Hong Kong Mahjong. Enjoy a variety of play styles tailored to your preferences.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132860/0e6550287e4b37c2e126124c606e053306c57d82/header.jpg?t=1797396925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132860/0e6550287e4b37c2e126124c606e053306c57d82/header.jpg?t=1797396925",
+    "coop": true
   },
   {
     "appId": 3441540,
@@ -54673,8 +54673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Island Clicker: Embark on a thrilling adventure! Collect resources, upgrade tools, and tame loyal companions. Uncover hidden secrets, explore mysterious bunkers, and battle fierce enemies. Every click reveals new challenges. Are you ready to discover what this island hides?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133180/header.jpg?t=1793467871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133180/header.jpg?t=1793467871",
+    "coop": false
   },
   {
     "appId": 3101800,
@@ -58184,7 +58184,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "&quot;Under the blue horizon - Aquarium&quot; is a game for those who want to enjoy watching fish. Observe fish in the sea and in aquariums. Discover more types of special fish. Enjoy it while working, relax, or clear your mind.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197730/header.jpg?t=1729706166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3197730/header.jpg?t=1798266011"
   },
   {
     "appId": 3137070,
@@ -58489,8 +58489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "How did the communist regime in Czechoslovakia fall? This hidden-object game tells the story of ordinary people taking part in the peaceful demonstrations that changed the course of history. Big crowds hide those, who want to tell you why they took to the streets.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133340/header.jpg?t=1762788161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133340/header.jpg?t=1762788161",
+    "coop": false
   },
   {
     "appId": 3251080,
@@ -60334,8 +60334,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A crazy, single- or multi-player spleef game. Die the least amount of times to win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132240/header.jpg?t=1745708263"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132240/header.jpg?t=1745708263",
+    "coop": true
   },
   {
     "appId": 5377440,
@@ -73197,15 +73197,6 @@ export const verifiedGames: Game[] = [
     "description": "One of you is Medusus! Survive the deadly hunt before the monster petrifies the team. Hide by climbing walls and ceilings in the dark. Scavenge fruit to quiet your stomach, and hunt Medusus with ancient weapons!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5075910/3ae9a885450e8e9ac1fd6727f711ed68f132aaa0/header.jpg?t=1794129309"
-  },
-  {
-    "appId": 5039920,
-    "name": "Bloody Lens Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Risk everything for content as you fight to survive a terrifying night in the yard of Hiraldo's Hospital. Escape the grounds to complete your first run, then re-enter the nightmare to hunt for your lost keys—a special, hidden secret is waiting to be uncovered!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039920/9191a04bb5c726f22a9ccfae91899ab1babe7280/header.jpg?t=1792471552"
   },
   {
     "appId": 5059240,
@@ -127550,15 +127541,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5039250,
-    "name": "Spell Unbound Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Spell Unbound, a pixel-art roguelite where your only spell is the circle you draw. Bind your way down the whole descent, five acts and five bosses, and find the way into a secret area.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039250/25ca9972e315abe03bb5d8c4261937839c4aa877/header.jpg?t=1792420515",
-    "coop": false
-  },
-  {
     "appId": 2587630,
     "name": "Blood Knuckle: Rooftop Of The Impossible Skyscraper",
     "kind": "free",
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "LocoMotives™: Town Building, Track Laying, Gun Slinging",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041100/header.jpg?t=1564016885",
     "coop": true
+  },
+  {
+    "appId": 4503820,
+    "name": "Hook Line Ball Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "This is a platform action game. But unlike conventional platform action games, here you cannot move by running and jumping. Instead, you have a hook line. You need to use the hook line to move and attack, and all actions can be performed using just two fingers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503820/ea3c209e81f6a7f06bbedade2ca61431a243b888/header.jpg?t=1773553042",
+    "coop": false
+  },
+  {
+    "appId": 4501110,
+    "name": "The Deep Library Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4501110/9b4b34f4c46bdd51d4ec84c2a78ac6ece6c64a31/header.jpg?t=1773526386",
+    "coop": false
   }
 ];
