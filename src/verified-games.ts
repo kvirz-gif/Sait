@@ -48290,7 +48290,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Step into the shoes of a bounty hunter in a PvPvE backpack auto-battler. Combine and upgrade gear, obliterate your foes, and... Find Roselle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398230/2e62bde9f151802a0f372b304e4781db64b5273e/header.jpg?t=1794867559"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398230/2e62bde9f151802a0f372b304e4781db64b5273e/header.jpg?t=1797890757"
   },
   {
     "appId": 5553460,
@@ -48470,7 +48470,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "《BOP&amp;POP》is a satisfying roguelike that blends blind-box matching with deckbuilding. Hatch mysterious eggs, collect cute and powerful Slimes, and pull off Pairs, Triples, Full House, and Board Clears on a 3×3 board. Build your run, multiply your Slimes, and overwhelm BOSSes!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352070/92d0e58acfcf2527911c60c8a254cd9bc2141e5b/header.jpg?t=1797185938"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352070/92d0e58acfcf2527911c60c8a254cd9bc2141e5b/header.jpg?t=1798113853"
   },
   {
     "appId": 5094710,
@@ -48488,7 +48488,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A turn-based, first-person dungeon crawler in the spirit of Bard's Tale. This free demo starts in the town of Grubenrast and takes you into the first level of the Rat Cellar, with a party of four from 8 races and 10 classes.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291990/f7e8b88e8557d0c771507980fbe46f6c0c9bb603/header.jpg?t=1792227529"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5291990/f7e8b88e8557d0c771507980fbe46f6c0c9bb603/header.jpg?t=1798025842"
   },
   {
     "appId": 5325300,
@@ -48533,7 +48533,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Experience the official single-player Prologue of MAEVOR. Journey on horseback through a cursed forest as an intensifying storm, disturbing hallucinations, and a terrifying, winged Demon threaten your survival. Your journey into the nightmare has only just begun.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211470/fdd3b300669401d3a02a3a975dad8c6eda8247eb/header.jpg?t=1796397072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211470/fdd3b300669401d3a02a3a975dad8c6eda8247eb/header.jpg?t=1797995085"
   },
   {
     "appId": 3857520,
@@ -48542,7 +48542,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Switch between two fighter aces in this 3D side-scrolling shooter! Roll your ship to rotate the screen, revealing gaps in enemy fire and terrain. Life regenerates over time, and the frontal shield blocks all fire. Lock on, use special weapons, and sidestep through 3D space to save the solar system!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3857520/df8fc2b0c840fc954e1bd5a2c2d48318551d352a/header.jpg?t=1791276425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3857520/df8fc2b0c840fc954e1bd5a2c2d48318551d352a/header.jpg?t=1798003032"
   },
   {
     "appId": 5325770,
@@ -50746,8 +50746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Move through the rooms of the lab in this short but replayable horror game. Debug the computers in each room, watch out for errors, and fix sabotages. Make sure you always know where you are... and where other things are.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091930/header.jpg?t=1739124004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091930/header.jpg?t=1739124004",
+    "coop": false
   },
   {
     "appId": 3455330,
@@ -57775,8 +57775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Through is a multiplayer arcade hack and slash with social cooperative mechanics in which players face challenges in different dungeons to reach the exit.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091660/header.jpg?t=1730326058"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091660/header.jpg?t=1730326058",
+    "coop": true
   },
   {
     "appId": 3253300,
@@ -62905,8 +62905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Journey through a distorted theatre held together by the fragile mind of a grieving puppet master. With only a needle and thread, traverse through this world and evade twisted and terrifying creations. Shatter the delusion and unravel the truth behind it all.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091940/header.jpg?t=1723662354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091940/header.jpg?t=1723662354",
+    "coop": false
   },
   {
     "appId": 2866360,
@@ -63103,8 +63103,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Have you noticed how everyone acts like whoever is most offended, wins? Society bends over backward for fragile feelings—but not here. Introducing the most offensive game ever—where nobody cares about your feelings. Shove ‘em up your ASS!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092040/header.jpg?t=1787215306"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3092040/header.jpg?t=1787215306",
+    "coop": false
   },
   {
     "appId": 3110740,
@@ -73196,15 +73196,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107150/7b1d031dfd5f9f29dae1a6c9225bcd1f3a31ae56/header.jpg?t=1787197048"
   },
   {
-    "appId": 5010190,
-    "name": "Trails in the Sky 2nd Chapter Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Turn the page on the explosive 2nd chapter of Nihon Falcom’s legendary Trails saga! Estelle Bright sets out on a new journey across Liberl to uncover the truth behind Joshua’s disappearance and defeat the sinister Ouroboros organization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010190/ed6da30bdc46ae78f97b834dd609ced48fc80afa/header.jpg?t=1788921515"
-  },
-  {
     "appId": 5063510,
     "name": "BreathBound Demo",
     "kind": "demo",
@@ -80403,15 +80394,6 @@ export const verifiedGames: Game[] = [
     "description": "Try the first 6 wave-physics puzzles in this atmospheric 3D demo. Explore the mysterious island of Roursus and begin uncovering the fate of a vanished research team. Master reflection and resonance in a calm world where science meets philosophy.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4709390/b62e9368c158dbd081164c93f951e3afca6b7cdf/header.jpg?t=1792526448"
-  },
-  {
-    "appId": 5010290,
-    "name": "Teddy's Horde Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A top-down arena survival brawler. Pick a bear, drop into the arena, and hold out against escalating waves of wardens. demo  plays in ~5 minutes a run. Full game includes endless mode and local coop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010290/83b5fb85319c08e3b1d02b8979f7e9573f5373ef/header.jpg?t=1786317205"
   },
   {
     "appId": 4886730,
@@ -128816,15 +128798,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5008280,
-    "name": "Stellar Hustler Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008280/8b82bdf999d9f0d5afa4d207bcbc79011b62df27/header.jpg?t=1786379923",
-    "coop": false
-  },
-  {
     "appId": 1814920,
     "name": "Bombyx",
     "kind": "free",
@@ -129173,15 +129146,6 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962250/53682a797c85b4b694efa0a4ba554dff3ed991f4/header.jpg?t=1785447425",
-    "coop": false
-  },
-  {
-    "appId": 5008710,
-    "name": "Kubo Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A sci-fi 3D puzzle game demo, where you place and rotate route cards across the faces of a rotatable cube to connect stars, fill every Kube, and restore a fractured cosmic network level by level.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008710/f1b43961c3caecc120cba732dae8de41df57d131/header.jpg?t=1785442685",
     "coop": false
   },
   {
@@ -134896,6 +134860,42 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "The Loopholes Chronicles is an escape game in virtual reality. In a futuristic fantasy universe, you will travel through time and time to solve unique riddles.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167430/header.jpg?t=1694762682",
+    "coop": false
+  },
+  {
+    "appId": 4566100,
+    "name": "BROKEN SOUL : Boss Rush Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Step aside or hold your ground for a last-second parry? Read each boss on a 5×2 grid in this free 2D soulslike boss rush demo. Start as Nyra, recruit Jiny and fight your way through stage 2-5.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4566100/106312e3dbfa4ab9f9f7b6238a0453136949ab8d/header.jpg?t=1797419975",
+    "coop": false
+  },
+  {
+    "appId": 4432390,
+    "name": "Myriad Realms Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Rare pure single-player retro 2D side-scroller on Steam. Recreates classic MMO golden-era vibe, no pay-to-win, no IAPs, no forced social. Enjoy pure, stress-relieving fun of slaying monsters, hunting loot, and free exploration.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4432390/e5eb13b0df0898aec67ae2a3c7256f797470675d/header.jpg?t=1776580750",
+    "coop": false
+  },
+  {
+    "appId": 4535420,
+    "name": "Orbosis Gloriosis Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535420/ab9afff9e39793dd0613649d32bf55c6d07f9c05/header.jpg?t=1775914169",
+    "coop": false
+  },
+  {
+    "appId": 4561810,
+    "name": "We Were Here Before Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "The frontier does not want to be settled. A narrative roguelite where your choices build a settlement, shape its story, and seal its fate. Every run ends. Every obituary tells a story only you lived.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4561810/fec6904c8dfa4e07b1602bccc78f2b5bd7f3eb37/header.jpg?t=1776708598",
     "coop": false
   }
 ];
