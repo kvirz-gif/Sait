@@ -46789,8 +46789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Play as a cat in this 2D world where you discover new abilities and paths to finally reach the summit. What's there? Even I don't know. Yet. Oh, it now has local co-op.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149660/header.jpg?t=1748489995"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149660/header.jpg?t=1748489995",
+    "coop": true
   },
   {
     "appId": 3599070,
@@ -48031,8 +48031,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2D Survival Arcade Game packed with Action and Dark Magic. You cannot survive the relentless Forces of Good alone. Better call allies from the Abyss!! Gather Resources and Summon them from your Cauldron. Conquer the worldwide Leaderboard. Completely FREE TO PLAY!! For now...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149360/header.jpg?t=1745538105"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149360/header.jpg?t=1745538105",
+    "coop": false
   },
   {
     "appId": 3326810,
@@ -54466,8 +54466,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Poker Train is a VIDEO POKER game where you play scoring hands to keep the wheels turning. Use your best combinations to build steam and run the train as far as you can. Complete quests and find all the secrets the railroad has to offer!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149430/header.jpg?t=1774113942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3149430/header.jpg?t=1774113942",
+    "coop": false
   },
   {
     "appId": 3062010,
@@ -58975,8 +58975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Climb Quest is a challenging vertical platformer where you navigate through a fragmented world of floating islands and overcoming devious traps. Your goal is to ascend to the top, close the source of destruction solo or with your 3 friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3151160/header.jpg?t=1781851303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3151160/header.jpg?t=1781851303",
+    "coop": true
   },
   {
     "appId": 3222660,
@@ -59101,8 +59101,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mint’s Hints is a cancelled children’s show, and you’ve found yourself on the old set. Find paw-shaped Hints with special ghost-detecting Flashbrights, and discover the secret behind the show’s closure with your Happy-Go-Lucky Notebook, but be careful, the stars of the show are after you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150720/header.jpg?t=1763528391"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150720/header.jpg?t=1763528391",
+    "coop": false
   },
   {
     "appId": 3094610,
@@ -59497,8 +59497,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Find the hints to your past and bring back life to your village in this small indie 2D platformer. Enjoy stunning artwork and an original soundtrack while unravelling the story of the mysterious village Taru in six increasingly challenging levels.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150260/header.jpg?t=1727189957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150260/header.jpg?t=1727189957",
+    "coop": false
   },
   {
     "appId": 1612570,
@@ -60118,8 +60118,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Kidnapped by someone! You have to escape no matter what! This is a lateral scroll 2d escape game. Use/combine items, solve puzzles, and escape. Step towards the truth hidden all over the place.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150540/header.jpg?t=1725684989"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150540/header.jpg?t=1725684989",
+    "coop": false
   },
   {
     "appId": 3123460,
@@ -62170,8 +62170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Invention 6 is a 3D shooter with Scrollshooter elements, as well as a small share of logical puzzles that must be solved to complete the level. Learn the story of Casey and Dorian, shoot robots and zombies, and fight powerful bosses to the fiery Heavy Metal.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148650/header.jpg?t=1724783312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148650/header.jpg?t=1724783312",
+    "coop": false
   },
   {
     "appId": 3111630,
@@ -65088,15 +65088,6 @@ export const verifiedGames: Game[] = [
     "description": "&quot;Is this photo 'normal' or 'abnormal'? A job sorting through occult photographs. The period: five days. But it won't end there. A mysterious visitor, a horror that erodes reality, and then— Can you escape this curse?&quot;",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938450/99fbdda19af53d776f6dda1df111a3d181776a19/header.jpg?t=1790324767"
-  },
-  {
-    "appId": 5053610,
-    "name": "Rogue Belt Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053610/bb887a8d642b3d07eca583c90f90584dbcc5da37/header.jpg?t=1788736832"
   },
   {
     "appId": 5187360,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Defend humanity against the ever changing threat of the alien Proteans. Project Hastur combines elements of 3D tower defense and real-time strategy with models of biological evolution to create a uniquely challenging experience.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800700/header.jpg?t=1656418650",
+    "coop": false
+  },
+  {
+    "appId": 2610360,
+    "name": "Scrap Story Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Join Scrap Girl in a series of aimless adventures demonstrating the features for the upcoming paper RPG game Scrap Story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2610360/02476848999c24f67ee5eefafc488dbb73365ade/header.jpg?t=1773063916",
     "coop": false
   }
 ];
