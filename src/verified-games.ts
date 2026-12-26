@@ -4042,7 +4042,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Open your local game store early with the Prologue version, which includes main gameplay of the full version, but with limited progression. Stock shelves with booster packs, or crack them and collect the cards for yourself. Set your own prices, sell cards to customer.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103840/header.jpg?t=1728903392"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103840/header.jpg?t=1728903392",
+    "coop": false
   },
   {
     "appId": 3882350,
@@ -24215,8 +24216,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "you will play as Gaia, the shattered will of a planet, and command your spaceship to explore new worlds, collect and refine various resources, build a home on the damaged spacecraft, summon a wide range of monsters, and ultimately, devour other shattered wills to repair yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103960/header.jpg?t=1773015962"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103960/header.jpg?t=1773015962",
+    "coop": false
   },
   {
     "appId": 4434250,
@@ -34997,8 +34998,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Splat Splat is a upgrade based top-down shooter game! Battle across arenas, collect coins &amp; become stronger! Splat your friend until they can't splat no more!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3104920/db772e5e423a8f57cd945cc0f22e835d519e3372/header.jpg?t=1758893485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3104920/db772e5e423a8f57cd945cc0f22e835d519e3372/header.jpg?t=1758893485",
+    "coop": true
   },
   {
     "appId": 3955540,
@@ -38426,8 +38427,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "SCP: CARDTAINMENT BREACH is a single-player turn based deck building card game based on the universe of the SCP foundation. You play as D-9341 who has been trapped in a room by 079 but has promised that on finishing of the game will unlock the gates and allow you to escape",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105100/header.jpg?t=1753982655"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105100/header.jpg?t=1753982655",
+    "coop": false
   },
   {
     "appId": 3855190,
@@ -38561,8 +38562,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rise with Aion — ignite the rebellion, slay the foes, rally your allies, and unmask Terminull’s deepest, most dangerous secrets before they can rewrite our world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3104410/fa227a065c4ebacf7d8b6eb433db49c0a715d8d4/header.jpg?t=1774904517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3104410/fa227a065c4ebacf7d8b6eb433db49c0a715d8d4/header.jpg?t=1774904517",
+    "coop": true
   },
   {
     "appId": 1753400,
@@ -52485,7 +52486,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Password Not Valid is a party game for up to 6 players. You start with a normal password and end up with twelve vowels, text in quotes and even another player's name, because your friends are the ones picking the rules. Can you outlast them?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039850/757c19b7242705e68a9b30ff443fd12bd4c3755e/header.jpg?t=1797642503"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039850/28c70d61656ace01d99dcb8b5f6b0cbd9c393994/header.jpg?t=1798254044"
   },
   {
     "appId": 5149530,
@@ -52512,7 +52513,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Experience the first chapter of our lovely adventuring RPG. As a humble herbalist, enjoy peaceful days in your home village. Gather nature's gifts, learn your first recipes, and lend a helping hand to those in need. Discover the joy and gratification of good deeds.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131830/b3b4045edafe85fd5706d0d5482b678f9080fc52/header.jpg?t=1791382928"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131830/b3b4045edafe85fd5706d0d5482b678f9080fc52/header.jpg?t=1797885575"
   },
   {
     "appId": 4891980,
@@ -52872,7 +52873,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Your statement is already on record. Search messages, social media, and your calendar for evidence. Connect related records from all three apps to answer the investigator's questions. Decide who takes responsibility. Your evidence and choices will shape the investigation and the story.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174520/3dcba5eb2599087e68cd8982c7104893df6d7db4/header.jpg?t=1797255785"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174520/1eddf4ced58b020e1d8ac23de4ccdfd63177256d/header.jpg?t=1798254188"
   },
   {
     "appId": 5139700,
@@ -52917,7 +52918,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "You are the entire IT department. Grab the right tool, race to the right desk and fix it yourself, before your coworkers' patience runs out and someone throws their monitor. A funny time-management game about one very long week at the office. Bring the emotional support duck.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256580/38ac78ec75c2222b688ee1a566f7dba5ec802b80/header.jpg?t=1793448430"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256580/a1c3880e26b5dd5edc8beb7152ddf9dd964cbedd/header.jpg?t=1798087099"
   },
   {
     "appId": 5222740,
@@ -54941,8 +54942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A arena FPS multiplayer game, were you can collect lot of items around you and throw EVERYTHING on other players or eat EVERYTHING to regenerate your health.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105380/header.jpg?t=1732910713"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105380/header.jpg?t=1732910713",
+    "coop": true
   },
   {
     "appId": 1347630,
@@ -60323,8 +60324,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this simulation and adventure game, explore 19th-century Gold Rush California. Join Jim and Emma to build and manage your farm and city. Plant crops, raise animals, construct buildings, complete missions, uncover secrets, and collect treasures. Start your adventure now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103930/header.jpg?t=1733133967"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103930/header.jpg?t=1733133967",
+    "coop": true
   },
   {
     "appId": 884180,
@@ -61297,15 +61298,6 @@ export const verifiedGames: Game[] = [
     "description": "📌 About the Demo Version&quot;Can Harang protect the little demon from the clan's relentless pursuit?&quot;Welcome to the free demo of *The Fox Exorcist Wanted Respect*! This demo covers the story from the first meeting between a wounded exorcist and a starving demon, right up to the tense moment before a battle against a pursuer from...",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045590/f14a2ec9fb074020e0e1a3bc10ac2957ce68c44e/header.jpg?t=1795582010"
-  },
-  {
-    "appId": 5022210,
-    "name": "Granule Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A physics sandbox about Murray, who didn't let a witch merge onto the highway. She sent him to The Granule, and something already lives there. You. Burn, freeze, shock, slice, and mend him. None of it is scripted, and the room is not all there is.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022210/d4fb44826f084a1a23fa3dd08cb4c46c18583daa/header.jpg?t=1792526426"
   },
   {
     "appId": 5171270,
@@ -63014,8 +63006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Nuts is the next Strand Type enviroment with a clicker experience, in which you click things! In Nuts you tap the nut to gain even more nuts! Every 2 and 17 hours, your nuts drop. Each nut is made by the community in discord.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105670/header.jpg?t=1723090086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105670/header.jpg?t=1723090086",
+    "coop": false
   },
   {
     "appId": 3125260,
@@ -63491,8 +63483,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Quacker Bros is a roguelike TD game about protecting your bounty from the intercepting chicken Mafia! Survive until the help comes and you can finally enjoy the blood and sweat of your heist!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103830/header.jpg?t=1739507974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103830/header.jpg?t=1739507974",
+    "coop": false
   },
   {
     "appId": 2603480,
@@ -134897,6 +134889,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Meow!In Find Cats-World, start from calm monochrome scenes and relax as you discover every hidden cat one by one. Try different game modes, discover special cats, and unlock bonus levels in this cozy and relaxing hidden cat adventure.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4521290/7a943c6764b05728135eb98a586a7dd19853a15c/header.jpg?t=1774583403",
+    "coop": false
+  },
+  {
+    "appId": 4499750,
+    "name": "Tower of Elyndium Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Tower of Elyndium is a single-player action RPG featuring souls-like combat, where you ascend a mysterious tower. Face challenging enemies and bosses while exploring puzzle-filled floors and uncovering the secrets hidden at the tower’s peak.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4499750/147d2373e42f6073cc4e1e2fd27188a75295fa69/header.jpg?t=1774469333",
     "coop": false
   }
 ];
