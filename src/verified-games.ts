@@ -51730,8 +51730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Claim a blob every hour for each row of the periodic table you have a foothold in. Combine what they drop into real compounds, and every compound you build adds to the clicks per second ticking along behind you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154520/header.jpg?t=1792235752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154520/header.jpg?t=1792235752",
+    "coop": false
   },
   {
     "appId": 2921550,
@@ -58354,8 +58354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CRUST PUNK SHOOT 'EM UP. BLAST BEAT BULLET HELL. HARDCORE ANARCHO ARCADE ACTION. BRUTAL, BLEAK, SHORT AND INTENSE. NO SCORE, NO LEADERBOARDS, NO GODS, NO MASTERS. CAVE MEETS NAPALM DEATH.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157260/header.jpg?t=1729272823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157260/header.jpg?t=1729272823",
+    "coop": false
   },
   {
     "appId": 3175910,
@@ -59587,8 +59587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Increase the number of clicks while stylized miniatures fall from the sky and the background changes color in this brand new CLICKING game!! Features &quot;peaceful &amp; colorful clicking action&quot;, a NecroCat icon, rotating characters, music (from other amazing NecroCatic Games) and more!!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157070/header.jpg?t=1776216777"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157070/header.jpg?t=1776216777",
+    "coop": false
   },
   {
     "appId": 2707350,
@@ -59920,8 +59920,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "RealmScape: Escape room adventure blending ancient mysteries with futuristic puzzles. Solve cryptic clues, race against time, and uncover hidden secrets in this nostalgic point-and-click indie game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154450/header.jpg?t=1726336303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154450/header.jpg?t=1726336303",
+    "coop": false
   },
   {
     "appId": 2084230,
@@ -60253,8 +60253,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Just War Trains is an online shooter where players control heavily armored trains, engaging in intense battles against an opponent. The objective is to outgun the opposing train with precise shooting. You can play with up to 24 people in WAR TRAINS!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154950/header.jpg?t=1725487001"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154950/header.jpg?t=1725487001",
+    "coop": true
   },
   {
     "appId": 3153610,
@@ -60633,15 +60633,6 @@ export const verifiedGames: Game[] = [
     "description": "Free demo of All Night Ascension, a 3-layer Bagua inventory auto-battler. Play Tianhe and Qianji with branching cultivation encounters, Five-Element paths to Divinity, Divine Sense scouting, manual Domain clashes, and async duels against real players' builds.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/f51329625895bacaf059a1794ce927e1a4f7bd4c/header.jpg?t=1798015160"
-  },
-  {
-    "appId": 5060230,
-    "name": "Fat Chance Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Escape the mansion before it claims you. A 1–6 player co-op horror.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060230/468bf69fd8d106dce51613e7641df9e31bee0dfc/header.jpg?t=1796280567"
   },
   {
     "appId": 5180960,
@@ -61972,8 +61963,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DropDisk is a F2P Idle Clicking Game for collecting Floppy Disks. Click to gain XP, battle to gain more XP, the more XP the higher your level, the higher your level the better your Disk drops to collect and trade!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154360/header.jpg?t=1773541866"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3154360/header.jpg?t=1773541866",
+    "coop": false
   },
   {
     "appId": 2486240,
@@ -64268,7 +64259,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free pixel-art blackjack. Play solo anytime, sit at a three-seat table, or survive a seven-hand elimination. Beginner hints light up the best move, daily check-ins keep chips coming, and you can replay and verify every deal yourself.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285020/e1d3e170280beeb8c9714665d211d5d5e7ded784/header.jpg?t=1795021211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285020/e1d3e170280beeb8c9714665d211d5d5e7ded784/header.jpg?t=1798067811"
   },
   {
     "appId": 5095690,
@@ -64303,7 +64294,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Survive 10 minutes against rogue AI, build your loadout, choose one weapon transfiguration and take down the Tensor Core Sentinel. Then keep the run going in Endless mode. A complete, replayable slice of Kill the AI. Wishlist Kill the AI to support the full game, Thanks!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555000/db09961d355fcf8f55c298c64e072eec33357d86/header.jpg?t=1797494506",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555000/db09961d355fcf8f55c298c64e072eec33357d86/header.jpg?t=1797953383",
     "coop": false
   },
   {
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "IMMURE is a story driven, psychological horror game. Will, the protagonist, has found himself trapped inside a foreboding Mansion with no exit. To escape, he must travel through strange doors which lead into other dimensions, filled with tormented souls.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/932220/header.jpg?t=1608228749",
+    "coop": false
+  },
+  {
+    "appId": 3657330,
+    "name": "Pelikeeper Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "In this demo of Pelikeeper, you will defend fallen stars from an onslaught of shadow creatures, strategize with unique animal towers, and upgrade your lighthouse community as you adventure through the first season and get an introduction to this cosmic adventure.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3657330/f075b226f5abef76c651f1b67c8f2b094bd9d8e6/header.jpg?t=1792594569",
     "coop": false
   }
 ];
