@@ -41395,8 +41395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Day of the Shell: Prologue is a “one-click, one-turn” tactical rogue-lite. In a shattered and flooded world, travel from island to island with only hope and a revolver, challenging and appeasing the gods.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082100/header.jpg?t=1778506253"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082100/header.jpg?t=1778506253",
+    "coop": false
   },
   {
     "appId": 3586480,
@@ -45131,7 +45131,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "An open world where alcohol is illegal. Produce and sell it, find customers, take over territories, grow your gang, and build a criminal empire — alone or with friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4604140/91d133e9a19a539711eb33c5b6106931d141a782/header.jpg?t=1796246600"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4604140/211122ef82c4f053166976f37c039333b22d015d/header.jpg?t=1798121639"
   },
   {
     "appId": 5165320,
@@ -45392,7 +45392,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A cozy 3D game about a rookie rabbit shaman. Diagnose quirky illnesses with X-ray spirit vision, gather and grow elemental ingredients, and brew always-useful potions. Each patient is a bite-size mystery of folk ailments and guardian spirits, with no combat, damage, or timers.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792890/a3332872b6dc21be9bdd7d6d8d270503e0e30dbf/header.jpg?t=1792448574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792890/d5d622a3baf15a482f0ae64611209bb41f9ac0bb/header.jpg?t=1797972184"
   },
   {
     "appId": 5351550,
@@ -45617,7 +45617,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Bygone Dreams: Prophecy is a free prologue for a high fantasy Action-Adventure game set inside a surreal dream world. Face fantastical adversaries, solve puzzles, and fight your way through challenging bosses in your quest to save the world's matron deity and stop the nightmare consuming the dream.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493780/header.jpg?t=1795381438"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493780/header.jpg?t=1798040102"
   },
   {
     "appId": 2773650,
@@ -53815,8 +53815,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Balance between tactics and luck as you lead your troops across various skirmishes! This tabletop turn-based strategy game will peak your interest as you try to clear all levels in this WW2 inspired setting.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080020/header.jpg?t=1734994850"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080020/header.jpg?t=1734994850",
+    "coop": false
   },
   {
     "appId": 2699870,
@@ -58972,8 +58972,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this award winning puzzle-platformer you are tasked with saving the Infinite Library from impending doom! Use unique movement and abilities to navigate dangerous puzzles and dispel the darkness before it's too late!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078830/header.jpg?t=1728078259"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078830/header.jpg?t=1728078259",
+    "coop": false
   },
   {
     "appId": 3208470,
@@ -59314,8 +59314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Can you unlock the secrets of darkness and find out what happened to your girlfriend in Downstair 2 Nightfall, developed by the dreamers who harbor the mysterious secrets of history? I don't think so...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082140/header.jpg?t=1746642842"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082140/header.jpg?t=1746642842",
+    "coop": false
   },
   {
     "appId": 2863820,
@@ -63283,8 +63283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Baby Blues Nightmare - Prologue is a small taste of the horrors that awaits in this survival horror game where you play as a toddler going into a little adventure with your tricycle which you can fix, maintain and customize. Paddle, hide and survive but remember; try not to cry when you are scared..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080310/header.jpg?t=1790237378"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080310/header.jpg?t=1790237378",
+    "coop": false
   },
   {
     "appId": 2942420,
@@ -63346,8 +63346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Once you enter your commands via your game please note that its a benchmark test to test your gtx. Bythzkel Is an action adventure for the first person who will have to thwart the plans of the infesters precisely to counter the disease.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081330/header.jpg?t=1785791510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081330/header.jpg?t=1785791510",
+    "coop": false
   },
   {
     "appId": 3095590,
@@ -63580,8 +63580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Turte is a simple yet engaging game where players click on a turtle to increase their score. With straightforward mechanics and an easy-to-understand interface, Turte offers an enjoyable experience for players of all ages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078730/header.jpg?t=1723197793"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078730/header.jpg?t=1723197793",
+    "coop": false
   },
   {
     "appId": 1889920,
@@ -64057,8 +64057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Jump into Carl and Cari: Trubel in Tierstadt, an interactive educational game in which you have to help Tierstadt and its animal inhabitants with their jobs in order to save the big town festival. Get to know different training jobs and their training opportunities in a playful way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081940/header.jpg?t=1723485280"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3081940/header.jpg?t=1723485280",
+    "coop": false
   },
   {
     "appId": 2898970,
@@ -73061,15 +73061,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4592670/ccdf6328dd0fd90e0bd750aa209b38feb7ac98ea/header.jpg?t=1797291033"
   },
   {
-    "appId": 4999540,
-    "name": "TETWORD Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "TETWORD is a word-puzzle falling-block game across seven ancient civilizations. Rotate the whole arena, stack glyph cubes, and spell the target words to clear the board. Master real writing systems from Greek to hieroglyphs — solo or in local 2-player duels.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999540/4bf7cea694c165a31fdba87fa09ac4a60566447b/header.jpg?t=1787903385"
-  },
-  {
     "appId": 5046800,
     "name": "Lost Mind Demo",
     "kind": "demo",
@@ -76274,15 +76265,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059980/90790f8d30a383f81ae549c5ad68a561b44ee619/header.jpg?t=1787651018"
   },
   {
-    "appId": 4999520,
-    "name": "Flipocalypse Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "test",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999520/dc5be87a1a508f3fc0e2fdb7acf5a36d6ca49ca0/header.jpg?t=1786839494"
-  },
-  {
     "appId": 4802580,
     "name": "IDEA:20Q Demo",
     "kind": "demo",
@@ -76974,15 +76956,6 @@ export const verifiedGames: Game[] = [
     "description": "You are a QA tester for a game company working late at night. Your job is to look out for anomalies and glitches in their upcoming top-down adventure game. Will you play the game, or will the game play you?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5021330/2cceeb386a30d88ff6af106f2338e943f839e14c/header.jpg?t=1793558533"
-  },
-  {
-    "appId": 4999160,
-    "name": "Plunderfall Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Betrayed and stranded on a raft, fight back in this open-seas pirate survivors-like roguelite. Plunder resources, upgrade your hideout, unlock ships and weapons, rescue your crew, defeat traitor captains, and claim their relics to conquer new waters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999160/2a195be298d506521bbeab772975fe85fdb88cac/header.jpg?t=1792351969"
   },
   {
     "appId": 4968480,
@@ -122174,15 +122147,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 4998960,
-    "name": "Imperionis Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Command a Roman centuria during the first 24 days of the campaign in Gaul. Make decisions, manage your camp, and fight three hex-based tactical battles manually or with real-time autobattle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998960/bed233b2f04099d7231ebf7267ed4ad3ee0be5ba/header.jpg?t=1792792629",
-    "coop": false
-  },
-  {
     "appId": 2469550,
     "name": "Mortanis Prisoners Prologue",
     "kind": "free",
@@ -134896,6 +134860,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "MANIC is a thrilling and brutal action game where you must fight off swarms of enemies whilst seeking vengeance against the mysterious group that murdered your family.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144850/header.jpg?t=1615714610",
+    "coop": false
+  },
+  {
+    "appId": 4051920,
+    "name": "BOILED Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "America, 1925. A simple errand for an old friend pulls ex-gang leader Dan into a violent smuggler war on the border. A narrative-driven, adrenaline-pumping top-down shooter inspired by Hotline Miami, set in the 1920s Old West.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051920/fb0df4c1c21b8f0b5c359a1a1cc77cfb9c6542de/header.jpg?t=1797878805",
+    "coop": false
+  },
+  {
+    "appId": 4548690,
+    "name": "Shiki Tea House Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Grow tea, brew drinks, bake desserts, and serve customers in your very own cozy tea house. Decorate and grow your shop, explore a charming semi open world, meet the locals, and discover fun side activities and hidden surprises along the way.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548690/7b4811fc535c79591b823af75d395860799414a0/header.jpg?t=1792090741",
+    "coop": false
+  },
+  {
+    "appId": 4530420,
+    "name": "666 Malevolence Lane Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "General About There are old rumors about the Mansion Deep in the woods, people going missing, Monsters roaming the halls, and a constant feeling of fear around and in the Mansion. This is, of course, the perfect place for the local teens to hang out and be nosy, and as such they've become trapped in the halls of the Mansion.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530420/8ab71890544de9a40461f6333f8b0cd8b23a7ab4/header.jpg?t=1775233018",
+    "coop": true
+  },
+  {
+    "appId": 4446900,
+    "name": "Blast Off! Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Blast Off is a cute space adventure game. You’ve crash-landed in a tiny, strange solar system with only your trusty magnet gun and a sarcastic robot drone at your side. Explore unique planets, solve magnetic puzzles, and collect the scattered parts of your ship so you can get home!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4446900/303b0013902438007816162911e2f4d5e042eba9/header.jpg?t=1775229272",
     "coop": false
   }
 ];
