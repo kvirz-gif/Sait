@@ -3802,8 +3802,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Master the legendary K-Style combat that redefined action shooters. Wall-run, dash, and unleash breathtaking combos in fast-paced PvP and co-op PvE. Customize your fighter and experience the remastered classic—for free.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139440/57a7afbd7bb43122438abdc380455d4302c19458/header.jpg?t=1796102669"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139440/57a7afbd7bb43122438abdc380455d4302c19458/header.jpg?t=1796102669",
+    "coop": true
   },
   {
     "appId": 11020,
@@ -25135,8 +25135,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Test your speed, reflexes, strategy, and intelligence in this fast-paced action arcade ski &amp; snowboard experience!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138560/67ef86d7d26708156c09cce36a6144aeebda0dbb/header.jpg?t=1771173231"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138560/67ef86d7d26708156c09cce36a6144aeebda0dbb/header.jpg?t=1771173231",
+    "coop": true
   },
   {
     "appId": 3848180,
@@ -43522,8 +43522,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Step into the past and unravel the rich history of Old D'Hanis. Explore this 19th-century town, from Alsatian and German settlers of 1847 to Black and Mexican families post-Civil War. Unearth archival fragments, archaeological photos, and oral histories to piece together the town's alluring stories.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3140860/header.jpg?t=1748930614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3140860/header.jpg?t=1748930614",
+    "coop": false
   },
   {
     "appId": 3422060,
@@ -46474,8 +46474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hop on your turbocharged mobility scooter as a grumpy old driver! Race through Bompidorm with friends, commit vehicular manslaughter, and deliver your victims to the hospital to dodge lawsuits!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3142140/header.jpg?t=1746385063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3142140/header.jpg?t=1746385063",
+    "coop": true
   },
   {
     "appId": 3338000,
@@ -55015,8 +55015,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Valley of Tribes is a 1v1v1 strategy game where three tribes battle to be the last tribe standing. Send units and construct buildings to destroy enemy tribes and ensure your tribe's survival.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143090/header.jpg?t=1732876755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143090/header.jpg?t=1732876755",
+    "coop": true
   },
   {
     "appId": 3287120,
@@ -57114,15 +57114,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232000/309252b1c64d944efce5a518fabe772170a0475e/header.jpg?t=1789971045"
-  },
-  {
-    "appId": 5049300,
-    "name": "喵呜风云 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049300/a451a17895d024c5aa4c380e874210d9a572ec50/header.jpg?t=1791278704"
   },
   {
     "appId": 5035080,
@@ -59407,8 +59398,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Forest Dump: Prologue is a free version of the upcoming roguelike card-flipping adventure game. Explore a mysterious woodland as a fox, meet strange creatures, and uncover the first secrets of your corrupted home in this beautiful journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139190/header.jpg?t=1733958715"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139190/header.jpg?t=1733958715",
+    "coop": false
   },
   {
     "appId": 3205470,
@@ -59884,8 +59875,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Form your own team among 200+ different animals and then fight with other players! Play a game in a relaxed and pleasant atmosphere, and enjoy the game without any operations. They strengthen the animals in battle after battle until they finally win the championship.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139480/header.jpg?t=1728468844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3139480/header.jpg?t=1728468844",
+    "coop": true
   },
   {
     "appId": 3200580,
@@ -60353,7 +60344,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An online RPG on the island of Moruah. Catch dinos and raise them as pets. Your pet attacks whatever you attack, and Auto Battle keeps the hunt going. Pets raised from Lv 1 grow strongest, and an appraisal reveals their Bloodline. Party up with other hunters on one island. In English and Korean.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1796723980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412430/27c166198d7423fa27910065315fad108cd9a7bd/header.jpg?t=1797910666"
   },
   {
     "appId": 4974600,
@@ -60659,7 +60650,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Free demo of All Night Ascension, a 3-layer Bagua inventory auto-battler. Play Tianhe and Qianji with branching cultivation encounters, Five-Element paths to Divinity, Divine Sense scouting, manual Domain clashes, and async duels against real players' builds.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/0fb108ceaf7007c290afd8f19397a7f603b578e4/header.jpg?t=1797407730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175640/f51329625895bacaf059a1794ce927e1a4f7bd4c/header.jpg?t=1798015160"
   },
   {
     "appId": 5060230,
@@ -62017,8 +62008,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A turn-based heist game where you get to mastermind your own high-profile job. This game’s rich atmosphere and sense of style underpin the simple but fun strategy gameplay. Sneak, hack, and smash your way to riches in Virtuále: Heist Simulations!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138980/header.jpg?t=1724988621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3138980/header.jpg?t=1724988621",
+    "coop": false
   },
   {
     "appId": 3076680,
@@ -62260,8 +62251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Who did you kiss that night? Text Your Life is a mobile phone chat simulator that lets you put yourself in the shoes of our protagonist, a female university student with a group of eccentric friends and a love life that has suddenly turned somewhat... complicated.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3142570/a469d8ecaf16ca4f887c4aa035f3ef224061dda1/header.jpg?t=1771756072"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3142570/a469d8ecaf16ca4f887c4aa035f3ef224061dda1/header.jpg?t=1771756072",
+    "coop": false
   },
   {
     "appId": 2854140,
@@ -126551,15 +126542,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5049280,
-    "name": "Classroom in Sora DEMO",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049280/65ca01f8b3204868fee27fffaa156fed338f08e5/header.jpg?t=1790212182",
-    "coop": false
-  },
-  {
     "appId": 5017320,
     "name": "Satelital Demo",
     "kind": "demo",
@@ -128510,15 +128492,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "After mind transfer into a body of a young wolf-human hybrid, you set out to stop a person on the verge of destroying our planet. A person addressed as Butcher.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2251670/header.jpg?t=1742470738",
-    "coop": false
-  },
-  {
-    "appId": 5049340,
-    "name": "PlayVoice Demo",
-    "kind": "demo",
-    "genre": "Audio Production",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049340/50d3933c4e3c695a1a6a7b189e49bee7dd674f97/header.jpg?t=1792191499",
     "coop": false
   },
   {
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510760/175ff0fe0603cccf2f9dbdb7f9c6b2b3da23a5ef/header.jpg?t=1773353400",
+    "coop": false
+  },
+  {
+    "appId": 5016240,
+    "name": "Classroom in Sora",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A laid-back sci-fi adventure about making friends at a school in space (Sora). You play a friend-seeking, space-born human at a new school full of alien students of every species. Talk to everyone—grow close or drift apart—and uncover the mystery hidden within the school.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016240/edef913cffcb1e07f7f6e97287e2dabcb4d6cf5d/header.jpg?t=1795031001",
+    "coop": false
+  },
+  {
+    "appId": 1081810,
+    "name": "时之扉",
+    "kind": "free",
+    "genre": "Action",
+    "description": "为各位皇家学院的新学员精心准备了兑换码： 1. XXUK8XPTHM 2. 6BE263F33X 3. PT7KHG2VR6 时之扉官方网站：www.chronoportal.cn 时之扉官方QQ群：460219387 时之扉官方微博：时之扉手游 时之扉官方公众号：时之扉重启手游",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1081810/header.jpg?t=1627885359",
+    "coop": true
+  },
+  {
+    "appId": 1049360,
+    "name": "Orbitron",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Control Orbitron. Collect all the orbs. Make it to the final platform and &quot;Rainen&quot; will advance you to my art Gallery. If you make it to the final platform in the art gallery you have beat the game. And, get ready for Orbitron II. It's Coming Soon.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049360/header.jpg?t=1691634763",
     "coop": false
   }
 ];
