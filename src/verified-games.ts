@@ -38571,8 +38571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Qubit Factory is an open-ended puzzle game incorporating real-life concepts from the cutting-edge field of quantum computing. Design and build logic circuits that manipulate bits and qubits (quantum bits) to solve devious computational challenges!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3121980/46bea61d1217768be9af81f5e9ec2d1d893eca8d/header.jpg?t=1754065747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3121980/46bea61d1217768be9af81f5e9ec2d1d893eca8d/header.jpg?t=1754065747",
+    "coop": false
   },
   {
     "appId": 3485020,
@@ -56274,7 +56274,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "The demo of Magnet Salvage: Road to Orbit. Swing a giant electromagnet and rip hundreds of pieces of scrap out of the desert. Grow your magnet and solar panels, pay the lease bills, and pull your sunken spaceship out of the quicksand section by section. Play until you lift the large cargo pod.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361250/5862494d743cee091c5340bd56fa523466168d7c/header.jpg?t=1796973392",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361250/5862494d743cee091c5340bd56fa523466168d7c/header.jpg?t=1798078661",
     "coop": false
   },
   {
@@ -56283,7 +56283,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "[b]One dungeon, three heroes.[/b]The Dungelo demo is a single fixed dungeon: five floors and the Warden waiting at the bottom. It's the same dungeon every time, so you can learn it, then try it again as the Knight, the Rogue or the Mage.[list][*]A full run takes about 15 minutes.[*]Plays offline, no account needed.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546700/4eb8d66e1f72e91410d19064bba65d55cd049976/header.jpg?t=1796785319",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546700/405271c40f2236cf52f142241f2ac87e9272cffa/header.jpg?t=1798134749",
     "coop": false
   },
   {
@@ -56374,7 +56374,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fire bouncing balls into towering ceilings of ice, carve open new ricochet paths, and rescue hidden penguins including rare Gold Penguins. Earn Coins, unlock the Charged Shot and turn simple shots into satisfying chains of shattering chaos.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272580/4f4607b4b622f410c6e7e81b4c591619246b2b78/header.jpg?t=1791762160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272580/4f4607b4b622f410c6e7e81b4c591619246b2b78/header.jpg?t=1798162830"
   },
   {
     "appId": 5263290,
@@ -56482,7 +56482,7 @@ export const verifiedGames: Game[] = [
     "genre": "Simulation",
     "description": "Craving that classic DVD corner-hit satisfaction? Sit back, relax, and speed up the bounces in this early preview. This demo offers a quick taste of the core gameplay and initial upgrades, with way more upgrades, cosmetics, and features coming in the full release.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283760/16eb1381f9fd215d401263f96d7e7a934931407f/header.jpg?t=1792332479"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283760/8de361446285785813bad4412a330f3801cc1246/header.jpg?t=1797985486"
   },
   {
     "appId": 5235930,
@@ -56491,7 +56491,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Take on a brutal, platforming gauntlet! Clamber upwardly as a homesick gnome in search of his way back home, butt proceed with caution; one careless slip could spell a hard bonk back to the bottom...",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235930/45020591393d9a4e8eb247ec17c8711cbf9c9687/header.jpg?t=1796585616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235930/45020591393d9a4e8eb247ec17c8711cbf9c9687/header.jpg?t=1798114704"
   },
   {
     "appId": 5268970,
@@ -56572,7 +56572,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Headful of Zombi is a stripped‑down, blood‑soaked FPS built for pure carnage. Forget the fluff - no networking, no puzzles, no wandering through empty maps. Just relentless waves of the undead, buckets of gore, and nonstop action. It’s the zombie shooter for players who crave intensity without compromise.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151870/15c454fca76ca0bff82b748d51c993778a30f14e/header.jpg?t=1790153634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151870/15c454fca76ca0bff82b748d51c993778a30f14e/header.jpg?t=1797645076"
   },
   {
     "appId": 5171780,
@@ -59496,8 +59496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Welcome to the world of Idle Saga, a magnificent world of swords and magic! Enjoy diverse gameplay, splendid equipment, and transformations into gods and demons that allow you to dominate all realms. With cool elves and powerful mercenaries by your side to battle ferocious bosses!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123450/header.jpg?t=1777369432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123450/header.jpg?t=1777369432",
+    "coop": false
   },
   {
     "appId": 2874500,
@@ -60153,8 +60153,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In a world of daunting beasts, brave heroes, and dangerous bandits, someone has to serve up the grub! Become the new owner of The Belligerent Dweller, the most popular tavern in the town of Thurgon. Dash around delivering orders, stacking items, and dodging projectiles that fly your way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123460/header.jpg?t=1725678540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123460/header.jpg?t=1725678540",
+    "coop": false
   },
   {
     "appId": 3111140,
@@ -60207,8 +60207,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Farming is a Trading Card Game (TCG). Every 2 hours of online planting will yield a basic crop skin. There is a 30% chance to also yield a rare crop skin each time you yield. In this game you can enhance the level of your crop skins to improve your collection, and join us to make your farm unique!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3120700/header.jpg?t=1725599446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3120700/header.jpg?t=1725599446",
+    "coop": false
   },
   {
     "appId": 2947940,
@@ -60333,8 +60333,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the Thieves’ cave! Do you have what it takes to become a bartender for Mark Sharp &amp; the Bicycle Thieves? In this 2D bar simulator you have to fulfil orders from the band members. There's no time for mistakes! Are you ready for your first day?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3118250/header.jpg?t=1725376773"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3118250/header.jpg?t=1725376773",
+    "coop": false
   },
   {
     "appId": 3132240,
@@ -62241,8 +62241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jaxx Fury returns to his hometown as the last hope against the dark wizard Nachtengel. With bravery and determination, he must save his people and fulfill his destiny. Guided by Nala, navigate the cursed town's labyrinth and defeat Nachtengel. The town's fate depends on you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3120980/header.jpg?t=1747053182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3120980/header.jpg?t=1747053182",
+    "coop": false
   },
   {
     "appId": 3122740,
@@ -62250,8 +62250,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Potato Vs Potato is a fun and addictive game where you click on potatoes to grow your potato empire! Join us and participate in exciting events, and collaborate with fellow potato enthusiasts. Together, we’ll cultivate the ultimate potato paradise and grow into something truly awesome!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122740/header.jpg?t=1724689188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122740/header.jpg?t=1724689188",
+    "coop": false
   },
   {
     "appId": 2822670,
@@ -62754,8 +62754,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;Steel Covenant&quot; is a 3D real-time strategy game. The game is set against the backdrop of World War II. Players can transform into Allied or German commanders, commanding multiple units to participate in battles",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3121970/header.jpg?t=1723608004"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3121970/header.jpg?t=1723608004",
+    "coop": false
   },
   {
     "appId": 3076850,
@@ -62871,8 +62871,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an idle casual game where you can shake the tree pole again when the number on the time board turns green and shows &quot;0&quot; to drop fruits from the tree. When you can shake the pole again, you'll find that several days have passed.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122120/header.jpg?t=1745839871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122120/header.jpg?t=1745839871",
+    "coop": false
   },
   {
     "appId": 2194880,
@@ -72314,15 +72314,6 @@ export const verifiedGames: Game[] = [
     "description": "Build your own mining company in the coal region of Grubental! Construct your colliery above ground, descend into procedurally generated depths, and operate over 15 heavy machines. Master mine statics, infrastructure, complex transport networks, and sell your coal on dynamic markets.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4866060/f7ab1224a5387c64a8de9b08e19dd5d998b453f6/header.jpg?t=1796721555"
-  },
-  {
-    "appId": 5030830,
-    "name": "Dancing Wings - The Aerobatic Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Team aerobatics flight simulator - do it solo. Fly, save the replay, fly in overlay mode, save the new replay, and repeat it up to six aircrafts. Realistic aerodynamics and landscape. Step-by-step training. Share your replay online.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030830/b0461bf26259892bbfb3fa82cbe93bdb144a2d15/header.jpg?t=1787671241"
   },
   {
     "appId": 5091520,
@@ -123364,15 +123355,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5031250,
-    "name": "The Last Station - Baku Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5031250/0ebb2fe1ed153b14fa4151a83a3aca9b12b8934a/header.jpg?t=1793965731",
-    "coop": false
-  },
-  {
     "appId": 5248310,
     "name": "KAARTEL Demo",
     "kind": "demo",
@@ -134898,6 +134880,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503550/8f34fd114ad581569bcaf345688fcb0d573b019c/header.jpg?t=1774995236",
+    "coop": false
+  },
+  {
+    "appId": 1116860,
+    "name": "The Gun Knight",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Gun Knight is a free top down arcade game with procedurally generated levels, dozens of guns and spells, and tons of baddies to mangle.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116860/header.jpg?t=1593573636",
+    "coop": false
+  },
+  {
+    "appId": 1124070,
+    "name": "Tower VR",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Tower VR is a virtual reality based tower defense game. It is a strategy game where you open the monster gate and build and upgrade the tower by selecting the appropriate location and type to stop the monsters from running all over the place. But Tower VR is not just a strategy game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124070/header.jpg?t=1565349834",
     "coop": false
   }
 ];
