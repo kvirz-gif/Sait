@@ -41354,8 +41354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bounce Quest is a brutally challenging platformer where you explore a treacherous mountain to uncover what lies at the top. But climb carefully, one wrong jump may send you bouncing all the way down.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3302270/292d413fca23dbd7bceee1b9f928a1919605c48a/header.jpg?t=1793465087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3302270/292d413fca23dbd7bceee1b9f928a1919605c48a/header.jpg?t=1793465087",
+    "coop": false
   },
   {
     "appId": 3360110,
@@ -45021,15 +45021,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165320/617742ef4bdc67cddfb96bfeaa4aaf43167a9d25/header.jpg?t=1791205196"
   },
   {
-    "appId": 5151720,
-    "name": "Ultakia Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151720/37e80c101527e93f1a3e91ae89aba613ad6492ee/header.jpg?t=1791203280"
-  },
-  {
     "appId": 5261510,
     "name": "ChillTank Demo",
     "kind": "demo",
@@ -46016,8 +46007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Sword Tale: Lost Excalibur is an Action-Adventure game. It can be played using both a mouse and keyboard. Players embark on a journey to help a mysterious girl escape from a group of knights intent on harming her.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3305630/ea3b73c8b2ab2fbd676bb9068e58bfd4bf7ed4ba/header.jpg?t=1745773615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3305630/ea3b73c8b2ab2fbd676bb9068e58bfd4bf7ed4ba/header.jpg?t=1745773615",
+    "coop": false
   },
   {
     "appId": 3565690,
@@ -55016,8 +55007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Escape the Office VR, you'll navigate through a series of challenging puzzles, cleverly hidden throughout the office, as you attempt to break out of the never-ending work nightmare. Interact with objects, uncover secrets, and outsmart your the boss in this immersive, mind-bending experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303250/header.jpg?t=1732580435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303250/header.jpg?t=1732580435",
+    "coop": false
   },
   {
     "appId": 3270680,
@@ -55142,8 +55133,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Detective Norman faces one of the longest nights of his career. Alone, he searches for the missing girl, Felicia, only to discover that this case runs far deeper than he ever imagined.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3305640/header.jpg?t=1732189357"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3305640/header.jpg?t=1732189357",
+    "coop": false
   },
   {
     "appId": 3269960,
@@ -55169,8 +55160,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a innovative roguelike TD game made with the 『CliCli』. No need for path planning or tower combos—just one tower! With almost 100 weapons, you’ll be mowing down foes and dominating the battlefield. Enjoy the rush and let off some steam!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303150/header.jpg?t=1737625524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3303150/header.jpg?t=1737625524",
+    "coop": false
   },
   {
     "appId": 1509060,
@@ -55421,8 +55412,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Before his flock's migration, Ika the Woodpecker lost his ability to fly. He is forced to do the impossible - walk the migration path. Hope emerges when he discovers a magical child of a long extinct species. Craft, climb, and solve puzzles to overcome obstacles as a duo in this puzzle-platformer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3304030/header.jpg?t=1754336577"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3304030/header.jpg?t=1754336577",
+    "coop": false
   },
   {
     "appId": 3158500,
@@ -55826,8 +55817,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "MojiCraft is a minimal turn-based real-time strategy game where you build an army of Mojis and lead them into tactical battles. Choose from multiple unique factions, manage your resources, and claim victory by outsmarting your opponents and adapting your strategy to destroy their territory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3302680/header.jpg?t=1779853616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3302680/header.jpg?t=1779853616",
+    "coop": true
   },
   {
     "appId": 3210110,
@@ -60690,15 +60681,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203280/cf8039ae8269fd5cede5d8fad295cf1c03abd20b/header.jpg?t=1789531858"
   },
   {
-    "appId": 5151530,
-    "name": "Super Froppings Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "SuperFroppings is a no-holds-barred survival jumping-frog action game where up to 8 frogs can play together. You are a frog. With a single-button action — the humble jump — you'll pour your heart, soul, and prayers into climbing your way up from the depths of the earth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151530/f6328e2fa9ff7e3270d0bfa31cab9c1c6e0c9e4b/header.jpg?t=1789531267"
-  },
-  {
     "appId": 5087700,
     "name": "Super Interactive Cats - Desktop Pets Demo",
     "kind": "demo",
@@ -64378,15 +64360,6 @@ export const verifiedGames: Game[] = [
     "description": "This is a first-person hack-and-slash game. Your cool moves (fast-moving attacks, airborne attacks, attacking enemies in mid-air...) will convert into rage points. Rage points then turn into bullets, and pour onto your enemies. There are also satisfying slashing physics",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180020/7454f5ac91dfd9d2097365ab30b04c4c41e42ff8/header.jpg?t=1788941650"
-  },
-  {
-    "appId": 5151680,
-    "name": "Cardcrafter Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Forge the Heart of Your Cards In CardCrafter, every player takes on the role of a master smith. You will embed affixes using Enchanting Stones, inscribe effects via Runes, and fully unlock the crafting potential of your cards, transforming ordinary cards into unique, game-changing weapons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151680/c641a0ccf26bdd491eb0215601082299c72fbae4/header.jpg?t=1792192476"
   },
   {
     "appId": 5187060,
@@ -96011,7 +95984,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Asteroid is an open world action adventure RPG set in space! Explore the universe to save planets, upgrade your ship and equipment, and defeat increasingly fearsome enemies!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020850/header.jpg?t=1766340693",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2020850/header.jpg?t=1798041810",
     "coop": true
   },
   {
@@ -125895,15 +125868,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5152340,
-    "name": "Tea Party For 4 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Horror Cozy Anomaly Game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152340/941e7bb728a0e294144d17528dce0ebf9a2ec831/header.jpg?t=1789102705",
-    "coop": false
-  },
-  {
     "appId": 5183990,
     "name": "Jack's Achievements Simulator: Dog & Lava Demo",
     "kind": "demo",
@@ -134900,6 +134864,42 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Sidescrolling Shoot’em’up that will transport you back into the 90s (and space).",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/806220/header.jpg?t=1726318582",
+    "coop": false
+  },
+  {
+    "appId": 4413000,
+    "name": "Mirealle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413000/821b4a518a6ac389e0e5c32b6a75941327d64141/header.jpg?t=1770893901",
+    "coop": false
+  },
+  {
+    "appId": 4409720,
+    "name": "The Williams Family Sacrifice Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4409720/66f568d3fdca3c6e0d2777a695b4e178ad486e54/header.jpg?t=1770890914",
+    "coop": false
+  },
+  {
+    "appId": 4397620,
+    "name": "Cyber Cleaner Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4397620/b13bc97df79eb5b6c24c2769df861e54d220d1b3/header.jpg?t=1772001842",
+    "coop": false
+  },
+  {
+    "appId": 4316310,
+    "name": "Mushi: Idle RPG Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Welcome to Mushi! The next-gen Auto-RPG set in a rich fantasy world. This is a feature-packed incremental idle game, meaning that it mostly plays on its own. Your hero will automatically defeat enemies and level up on your screen while you do other things. Begin your rise from level 1 today!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316310/30887d4b309a671eb64ab5c9c5dedd999ac4b446/header.jpg?t=1797909383",
     "coop": false
   }
 ];
