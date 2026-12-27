@@ -29022,9 +29022,9 @@ export const verifiedGames: Game[] = [
     "name": "Maestro Level Editor",
     "kind": "free",
     "genre": "Indie",
-    "description": "Maestro Level Editor is a Virtual Symphony Orchestra Simulator and the Level Editor for Maestro VR. Build your orchestra, mix real audio, bring musicians to life with MIDI and MusicXML, add the full score and share your levels on Steam Workshop.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294210/ed6af659a6166f402dd89d317ebf92f28e7dfefc/header.jpg?t=1797286113"
+    "description": "Maestro Level Editor is a Virtual Symphony Orchestra Simulator and the Level Editor for Maestro VR. Build your orchestra, mix real audio, bring musicians to life with MIDI and MusicXML, add the full score and share your levels with the community.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294210/ed6af659a6166f402dd89d317ebf92f28e7dfefc/header.jpg?t=1797286113",
+    "coop": false
   },
   {
     "appId": 4222290,
@@ -38086,8 +38086,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive endless waves in this fast-paced 2D space shooter. Upgrade your ship between 20-second battles, adapt to enemy behaviors, and climb the global leaderboard. Strategic, intense, and built for replayability.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292270/882a8c0d01a36ce9435dd22c2dabe25b895aa8b2/header.jpg?t=1792833315"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292270/882a8c0d01a36ce9435dd22c2dabe25b895aa8b2/header.jpg?t=1792833315",
+    "coop": true
   },
   {
     "appId": 3750520,
@@ -45227,15 +45227,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268390/31b51bd98858d8143d27e570e17d765e404eb59c/header.jpg?t=1791152168"
   },
   {
-    "appId": 5146650,
-    "name": "PUCKVPUCK Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Arcade sports with pucks. Boost, slam and charge your shots in SOCCER, knock the other team out in DODGEBALL, or grab a gun in SHOOTER. Up to 8 players on one PC, online with friends, or solo against bots.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146650/f731d98bf2a4b5c78ef06c0f364af78b95e65473/header.jpg?t=1791551349"
-  },
-  {
     "appId": 5316030,
     "name": "ONE MAN'S DECEIT Demo",
     "kind": "demo",
@@ -50929,8 +50920,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Step into the role of Dominic, a dispatcher in Heavenbrook, where your choices shape a gripping visual novel and adventure game filled with suspense, mystery, and dark secrets. Unravel the chilling mysteries as the shocking events in the city unfold before you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292320/header.jpg?t=1754468862"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292320/header.jpg?t=1754468862",
+    "coop": false
   },
   {
     "appId": 3462210,
@@ -50965,8 +50956,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Una ad Astra is a turn-based tactical fantasy RPG, where you get to play not one, but two heroes. Mix and match skills from 7 different classes to defeat sneaky goblins and mighty dragons.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292670/ac94780508ba0a5fb2c753b7a33dcd07c50747f9/header.jpg?t=1793972750"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292670/ac94780508ba0a5fb2c753b7a33dcd07c50747f9/header.jpg?t=1793972750",
+    "coop": false
   },
   {
     "appId": 3336200,
@@ -51757,8 +51748,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Father and mother visited their daughter's home in Beijing to discuss their father's understanding of life and memories of their past relationship with their mother. The Story of Chinese Families",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294060/header.jpg?t=1760662120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294060/header.jpg?t=1760662120",
+    "coop": false
   },
   {
     "appId": 3367070,
@@ -53557,8 +53548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "In Miracle Squirrel Club , you can experience the unique stacked tower defense gameplay, building your tower of heaven, weighing the height and turret performance, and applying unexpected turret Build combinations to easily destroy all enemies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292650/header.jpg?t=1735135889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292650/header.jpg?t=1735135889",
+    "coop": false
   },
   {
     "appId": 2084380,
@@ -55726,8 +55717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Ignited Entry is a full length narrative driven psychological horror game with voice acting, dreamish visuals, and horror elements that will keep you on the edge of your seat. Some doors should never be opened. But you must go in.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292480/header.jpg?t=1758140419"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3292480/header.jpg?t=1758140419",
+    "coop": false
   },
   {
     "appId": 3286170,
@@ -55888,8 +55879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a nerve-wracking horror game that puts you in a dark, claustrophobic cave with a relentless creature. Survive by flashing your dying flashlight at the right moments, too soon or too late, and it’s over. You must keep an eye on the creature, but beware: staring too long is just as deadly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293150/header.jpg?t=1780500271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293150/header.jpg?t=1780500271",
+    "coop": false
   },
   {
     "appId": 3216220,
@@ -61290,15 +61281,6 @@ export const verifiedGames: Game[] = [
     "description": "Survive the Devil’s trials and earn your freedom in this top-down arena shooter. Cast into Hell as the Challenger, wade through relentless waves of demons and shape your build with powerful attunements.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034050/7a2d6227290aa398a6aa8e449ede638f9da68af4/header.jpg?t=1793809245"
-  },
-  {
-    "appId": 5146680,
-    "name": "Mage Cat:Endless Breakout Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Mage Cat: Endless Breakout Survivor is a 2D cartoon action survivor. Play as a magic cat, dodge foes, and build power with strategy cards and bonds. Upgrade talents and gear, then conquer campaign.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146680/745826e965bdc07f22a61a25dc2c36bb960d6529/header.jpg?t=1792157793"
   },
   {
     "appId": 5204980,
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "Greed Hunters is a fast-paced roguelike shooter where every run is a risk-reward gamble. Combine powerful weapons, cursed items, and chaotic synergies to survive deadly floors.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709780/7f35af0526b7c00c6ecdf6c9806778b3d4017475/header.jpg?t=1774418409",
     "coop": true
+  },
+  {
+    "appId": 842500,
+    "name": "Kickshot",
+    "kind": "free",
+    "genre": "Gore",
+    "description": "Kickshot is a first-person speedrunning game in which you utilize your tools, environment and movement abilities to complete the course as quickly as possible.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/842500/header.jpg?t=1525443024",
+    "coop": false
+  },
+  {
+    "appId": 847450,
+    "name": "Solenars Edge Heroes",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Answer the call and fight! Choose your side-kick and form a team from over 60 playable characters as you fight to become the greatest Hero in all of Alcornagia.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/847450/header.jpg?t=1608680489",
+    "coop": false
   }
 ];
