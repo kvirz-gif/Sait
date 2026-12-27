@@ -24280,8 +24280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this digital ritual, you will carve sigils into your flesh—quite literally. Take a pen, marker, or anything you can use to write on your skin, and inscribe sigils onto your body, reincarnating the prophet and becoming their vessel. This is an honor unlike any other.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290150/header.jpg?t=1772822289"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290150/header.jpg?t=1772822289",
+    "coop": false
   },
   {
     "appId": 3913990,
@@ -46744,8 +46744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A vague invitation, a dizzy carpenter, and wooden ears everywhere...... What happened here, and  is there a connection to the strange weather? The one who is about to help to find the truth is a common mushroom coming for money.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3289210/header.jpg?t=1744181505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3289210/header.jpg?t=1744181505",
+    "coop": false
   },
   {
     "appId": 2198030,
@@ -46879,8 +46879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore an afrofuturistic 3D world scavenging and journaling your way to becoming a wildtender: someone who heals the relationship between humans and more-than-human beings. Reflect on the choices you make, the artifacts you leave behind, and the worlds that will grow out of them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290160/header.jpg?t=1744056270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290160/header.jpg?t=1744056270",
+    "coop": false
   },
   {
     "appId": 3584170,
@@ -46933,8 +46933,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Graphically high fidelity 3D maze first-person shooter with jump scares, fight through hordes of horrifying and creepy doom-esque monsters armed with a very capable shotgun to get to your mysterious destination in this all-ages horror, miss one shot and it could be your last!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290500/header.jpg?t=1764231277"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290500/header.jpg?t=1764231277",
+    "coop": false
   },
   {
     "appId": 3049450,
@@ -48422,15 +48422,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5325770/8e776548e393305ea39d2e4751fd88276bb48e15/header.jpg?t=1793263192"
   },
   {
-    "appId": 5144080,
-    "name": "Long Voyage Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "After storms and disease leave only nine people aboard a ship bound for the New World, food and water are running low, and illness has taken part of your memory. Get to know the eight remaining crew members again, face conflict and dwindling supplies, and survive the voyage.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144080/2eab8fe3b10ad225206eb07ced25cde7ef7b4fba/header.jpg?t=1797670324"
-  },
-  {
     "appId": 4506460,
     "name": "GOAT - Gear Optimization Auto-Battle Tactics Demo",
     "kind": "demo",
@@ -49804,8 +49795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gestalt Industries, Ltd. is looking for a qualified candidate for the Art Generator role. Complete your work orders by creating collages using an array of snippets: from photographs to posters to Victorian etchings. Hang out by the virtual water cooler for fun, company sanctioned small talk!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3289570/header.jpg?t=1740787858"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3289570/header.jpg?t=1740787858",
+    "coop": false
   },
   {
     "appId": 3474510,
@@ -53737,8 +53728,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Welcome to Bilge Junction, population 8: a dying town on the arctic highway. With the promise of a cheap roof over your head, you ran from your problems and wound up here. But winter's setting in, and the fire keeps burning. A storm is on its way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290070/header.jpg?t=1738695174"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290070/header.jpg?t=1738695174",
+    "coop": false
   },
   {
     "appId": 3161460,
@@ -55006,8 +54997,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "『250ms』 is a platform game that tests the player's reaction speed. The name '250ms' refers to the average human reaction time. Players progress through stages by quickly defeating various enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290210/header.jpg?t=1732396384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3290210/header.jpg?t=1732396384",
+    "coop": false
   },
   {
     "appId": 2261610,
@@ -55753,8 +55744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game features a dynamic left-and-right hand weapon system, allowing players to freely mix and match weapons for maximum carnage as they face relentless waves of enemies. With its retro pixel art style and intense action, ROBOSOUL delivers a nostalgic yet exhilarating arcade experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288430/header.jpg?t=1731312112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288430/header.jpg?t=1731312112",
+    "coop": false
   },
   {
     "appId": 3183020,
@@ -134900,5 +134891,14 @@ export const verifiedGames: Game[] = [
     "description": "Dr. Frank's Build-A-Boyfriend is a comedy BL visual-novel mixed with point-and-click adventure elements.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742170/header.jpg?t=1527727518",
     "coop": false
+  },
+  {
+    "appId": 2709780,
+    "name": "Greed Hunters Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Greed Hunters is a fast-paced roguelike shooter where every run is a risk-reward gamble. Combine powerful weapons, cursed items, and chaotic synergies to survive deadly floors.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709780/7f35af0526b7c00c6ecdf6c9806778b3d4017475/header.jpg?t=1774418409",
+    "coop": true
   }
 ];
