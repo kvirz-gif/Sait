@@ -20644,8 +20644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "”Mythologia the Oracle” is a brand-new digital card battle featuring fully revealed hands and a simultaneous turn system. In fast-paced 3-minute matches using three types of cards, read your opponent’s strategy, control the board with your chosen cards, and claim victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251500/23e8a78922dc18b4c2977e736a927f96c5da8d6f/header.jpg?t=1788507680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251500/23e8a78922dc18b4c2977e736a927f96c5da8d6f/header.jpg?t=1788507680",
+    "coop": true
   },
   {
     "appId": 3970110,
@@ -50614,8 +50614,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "From Beyond is a game about a man being transported into a different world after being stabbed. Will he find happiness and hope in a world filled with despair? Will he piece the puzzle pieces together and uncover the mystery of his newfound colorblindness? That's up to you... Or is it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252650/header.jpg?t=1791202493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252650/header.jpg?t=1791202493",
+    "coop": false
   },
   {
     "appId": 3091930,
@@ -50785,8 +50785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Door Game Deluxe is a (very) short, satirical RPG. An expansion of the original and the pinnacle of human artistic expression, this version offers original art and music on top of new endings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252920/header.jpg?t=1738902643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252920/header.jpg?t=1738902643",
+    "coop": false
   },
   {
     "appId": 3428920,
@@ -54637,8 +54637,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Explore and conquer the world of Pixelite Online! Dive into a pixel-perfect world of adventure, connect with friends, and complete epic quests to prove your worth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252770/header.jpg?t=1734920403"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252770/header.jpg?t=1734920403",
+    "coop": true
   },
   {
     "appId": 3335600,
@@ -56059,8 +56059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a unique card battle idle game that we have crafted together with our players. We have developed an in-depth progression system and comprehensive character and monster profiles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251130/header.jpg?t=1746597540"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251130/header.jpg?t=1746597540",
+    "coop": true
   },
   {
     "appId": 3178950,
@@ -57616,8 +57616,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A strange game of hangman with a strange man. Traverse through the darkness, letters, &amp; watchful eyes to save your friend. Decode notes left behind to uncover the message that you never got, but should have had.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253300/header.jpg?t=1781509303"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253300/header.jpg?t=1781509303",
+    "coop": false
   },
   {
     "appId": 3255660,
@@ -57994,8 +57994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The witch’s ominous chanting echoes through the corn field, a rogues' gallery of deranged monsters is out for your blood, an eerie mist rolls in from worlds unknown... and you don’t even remember how you got here. Can you escape the Terror in the Corn?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252900/bad20a86b0a5c1642de88691c6822cbf3abb3953/header.jpg?t=1794266065"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252900/bad20a86b0a5c1642de88691c6822cbf3abb3953/header.jpg?t=1794266065",
+    "coop": false
   },
   {
     "appId": 2756910,
@@ -58192,8 +58192,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "No Artist Credited is a virtual art gallery and an experiment in the capabilities and limitations of AI tools. The entire gallery was designed using instructions, themes, and art generated by one of three AI.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250620/header.jpg?t=1729322223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250620/header.jpg?t=1729322223",
+    "coop": false
   },
   {
     "appId": 2761240,
@@ -58345,8 +58345,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A little story about love. Today is an ordinary day, the fast-paced society still operates, but it seems that today is not an ordinary day. Is to accept the warmth with him, or accept the torrent of social darkness.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251080/header.jpg?t=1729351562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251080/header.jpg?t=1729351562",
+    "coop": false
   },
   {
     "appId": 3143970,
@@ -58588,8 +58588,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as a young druid set to purify the wilting Ancient tree to save the forest’s life force. With your staff in hand, use and gain new magical plants to help fight against the hordes of creatures. Will you restore the Ancient tree’s power, or die trying?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251680/header.jpg?t=1728674604"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3251680/header.jpg?t=1728674604",
+    "coop": false
   },
   {
     "appId": 2904160,
@@ -124508,15 +124508,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5120580,
-    "name": "Stellar Orbit Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Work your first ten-minute shift in the Korrath Belt. Blast asteroids, haul in ore with your tractor and dodge pirates on the way back to sell it. Beat quota to unlock a 15-minute shift, then earn the Wraith in this top-down mining survival demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120580/5331bcef87eb429a168948b5c15b1fa891d22266/header.jpg?t=1798028071",
-    "coop": false
-  },
-  {
     "appId": 5261760,
     "name": "Two Years Later Demo",
     "kind": "demo",
@@ -134900,5 +134891,14 @@ export const verifiedGames: Game[] = [
     "description": "XIII century. Eastern Europe is torn between new beliefs and old rites. Learn about the events that will change Philip - once a kind and naive young man - and turn his path into a story of pain and bitterness.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2145180/ae0c464d0e944d3c2efa8fbc806a25569bc57154/header.jpg?t=1790460497",
     "coop": false
+  },
+  {
+    "appId": 658470,
+    "name": "Mini Battlegrounds",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Mini Battlegrounds is a multiplayer last-man-standing battle royale full of adrenaline-packed combat! With simple controls, this game is easy to pick up for new players, while maintaining a high skill cap to entertain the seasoned veterans of the genre.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/658470/header.jpg?t=1534993353",
+    "coop": true
   }
 ];
