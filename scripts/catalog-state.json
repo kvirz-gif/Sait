@@ -1,9 +1,9 @@
 {
-  "demoCursor": 2085,
-  "freeCursor": 6740,
-  "discoveryCursor": 0,
+  "demoCursor": 2095,
+  "freeCursor": 6750,
+  "discoveryCursor": 1,
   "discoveryOffsets": {
-    "demo": 18100,
+    "demo": 18150,
     "free": 17700
   }
 }

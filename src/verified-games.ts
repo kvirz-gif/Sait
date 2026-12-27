@@ -15091,8 +15091,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Real-time multiplayer strategy on the actual map of Earth. Spread hex territory across continents, capture cities for income, launch planes around the globe, and broker alliances you'll probably betray. 5–20 minute matches. The world is on the table.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234920/a18e7dd6cd15e2573342e64458fe8a9b00757b87/header.jpg?t=1781296050"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234920/a18e7dd6cd15e2573342e64458fe8a9b00757b87/header.jpg?t=1781296050",
+    "coop": true
   },
   {
     "appId": 4720150,
@@ -25621,8 +25621,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Solo Tactics is a 1v1 MOBA where you rapidly switch between three champions. Play as the Defender or the Attacker in a thrilling showdown — play free now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3233940/header.jpg?t=1770714310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3233940/header.jpg?t=1770714310",
+    "coop": true
   },
   {
     "appId": 4348980,
@@ -32893,8 +32893,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "UNCHAINED is a psychological horror game where you explore an abandoned virtual desktop hiding a terrible secret. The deeper you look into this 2D and 3D experience, the more secrets you'll uncover about the projects that were left behind by the previous owner.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234310/header.jpg?t=1761926907"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234310/header.jpg?t=1761926907",
+    "coop": false
   },
   {
     "appId": 3028930,
@@ -32929,8 +32929,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Two detectives. Five eerie levels. One fight for survival. Explore dark locations with a friend in this free two-player co-op horror game. Collect hidden documents and items, survive dangerous creatures, and compete for the fastest Backrooms completion time on a global leaderboard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1797976785"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232660/49beb35f5bea2f5b4c862f1191f40ccca93fb0e2/header.jpg?t=1797976785",
+    "coop": true
   },
   {
     "appId": 3938350,
@@ -36020,15 +36020,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5240630/27663a0380ee53020bafc5267bf77558e9f2ee93/header.jpg?t=1792681361"
   },
   {
-    "appId": 5111910,
-    "name": "Farm to Fortune Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn a tiny plot into a fortune, one seed at a time. Grow crops, sell them in your shop, and reinvest everything you earn. Better tools, more land, richer harvests. Relaxing from the first seed to the last field.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111910/9bf323d2c437865eebeeac95422ced8c3f0328a0/header.jpg?t=1793648057"
-  },
-  {
     "appId": 5383440,
     "name": "FEEDSTOCK Demo",
     "kind": "demo",
@@ -38932,8 +38923,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A chilling horror game mixed with task simulation where you play as a janitor on a night shift at the museum. Your task is to clean and restore its dusty rooms. Try not to disturb what lurks in the shadows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234290/fba6f7d9a2ca767c95d39129095ea41ba6059205/header.jpg?t=1754082171"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234290/fba6f7d9a2ca767c95d39129095ea41ba6059205/header.jpg?t=1754082171",
+    "coop": false
   },
   {
     "appId": 3823680,
@@ -46474,8 +46465,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore your way through a crooked Mansion in the aftermath of an apocalypse. Biological mutants ravaged the Earth! You are responsible for finding crucial information! Fight horrific creatures that lurk around every corner! Find and upgrade your weapons!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234440/header.jpg?t=1780273901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234440/header.jpg?t=1780273901",
+    "coop": false
   },
   {
     "appId": 3633580,
@@ -54358,8 +54349,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as Vivienne Sanssouci, a daring journalist who has been tasked to review the Ouroboros Express. She quickly notices that this is not your regular train—and a devastating secret changes her life forever, and that of the other passengers…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234430/header.jpg?t=1745675508"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234430/header.jpg?t=1745675508",
+    "coop": false
   },
   {
     "appId": 3343590,
@@ -55582,8 +55573,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to this garbage treasure trove, a strategy game where you combine these garbage in the most reasonable way you think, and there will always be unexpected rewards! Mysterious and brand new fun awaits you!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3235040/header.jpg?t=1731863530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3235040/header.jpg?t=1731863530",
+    "coop": false
   },
   {
     "appId": 3093690,
@@ -58336,8 +58327,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast, demanding pixel art platformer. You are Blue Rabbit, the best agent of an agency that keeps losing agents at a suspicious rate: rescue them across three hostile planets, grab every carrot and beat the clock to earn all 5 stars.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234730/8527a4efe637731c6e4e87e0b7ff5a65754edb15/header.jpg?t=1792887851"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3234730/8527a4efe637731c6e4e87e0b7ff5a65754edb15/header.jpg?t=1792887851",
+    "coop": false
   },
   {
     "appId": 3052700,
@@ -58516,8 +58507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Step into The Mirage, a haunted cinema where you'll serve snacks, upgrade your shop, and meet chilling quotas—all while dodging the eerie gaze of Manny the Clown, the masked killer and cinema manager!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232460/header.jpg?t=1782741461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232460/header.jpg?t=1782741461",
+    "coop": false
   },
   {
     "appId": 3249790,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Step into CyberQuest’s world in a focused demo on Footprinting &amp; Reconnaissance. You’re the investigator—trace the shadows, weigh your ethics, and unravel a growing mystery. Each choice reshapes the case with branching paths and multiple endings.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135350/5777d49809ca4ed162d5bd9a9d86f005f2a80dec/header.jpg?t=1772578267",
+    "coop": false
+  },
+  {
+    "appId": 4313760,
+    "name": "FISH Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "FISH is a Platformer Run &amp; Gun Shooter where you play as an armed FISH violently exploring through multiple levels. The game features a funny, unique stylized artstyle that could get a chuckle out of you!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4313760/e8d80a4532255fb5ab376db4c4cc0345e4abd3b5/header.jpg?t=1796969902",
     "coop": false
   }
 ];
