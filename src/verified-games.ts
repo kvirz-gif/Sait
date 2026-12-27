@@ -28600,8 +28600,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO supercar racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273680/header.jpg?t=1767022451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273680/header.jpg?t=1767022451",
+    "coop": true
   },
   {
     "appId": 3892090,
@@ -28843,8 +28843,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO hypercar racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273690/header.jpg?t=1766407161"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273690/header.jpg?t=1766407161",
+    "coop": true
   },
   {
     "appId": 4081810,
@@ -29554,8 +29554,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your favorite indie sidecar MMO is back! Experience the evolution of sidecars with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273670/header.jpg?t=1765287205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273670/header.jpg?t=1765287205",
+    "coop": true
   },
   {
     "appId": 3273650,
@@ -29572,8 +29572,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO kart racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273710/header.jpg?t=1765287199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273710/header.jpg?t=1765287199",
+    "coop": true
   },
   {
     "appId": 3273720,
@@ -29581,8 +29581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO motocross racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273720/header.jpg?t=1765287190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273720/header.jpg?t=1765287190",
+    "coop": true
   },
   {
     "appId": 3273660,
@@ -29590,8 +29590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your favorite indie formula MMO is back! Experience the evolution of formulas with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273660/header.jpg?t=1765287186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273660/header.jpg?t=1765287186",
+    "coop": true
   },
   {
     "appId": 3273700,
@@ -29599,8 +29599,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The first-ever true MMO rally racing game is here! Play with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273700/header.jpg?t=1765287182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273700/header.jpg?t=1765287182",
+    "coop": true
   },
   {
     "appId": 4144390,
@@ -54700,8 +54700,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Reindeer Racing is a quirky and casual racing game where you race against up to 8 players worldwide. Use falling trees and a variety of other obstacles to hinder your rivals as you race to victory and climb the leaderboard.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273900/header.jpg?t=1733481879"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273900/header.jpg?t=1733481879",
+    "coop": true
   },
   {
     "appId": 2547590,
@@ -55006,8 +55006,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this game, you have to defeat various monsters that have invaded the village and the nearby forest. Can the villagers return? You can use swords, cast wateR and Fire magic. reading this description carefully could be strong weapon to defeat your enemies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273940/header.jpg?t=1794450844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273940/header.jpg?t=1794450844",
+    "coop": false
   },
   {
     "appId": 3099010,
@@ -57706,8 +57706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "EVIL SCIENTISTS have created a SCARY MAGIC ZOMBIE! Play as a top secret spy, who enters the zombie facility, and collects information about the zombie. But be cautious! The zombie is very dangerous!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273910/header.jpg?t=1743825227"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273910/header.jpg?t=1743825227",
+    "coop": false
   },
   {
     "appId": 3074230,
@@ -89062,7 +89062,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I Heard There Are Monsters Here&quot; is a pixel , idle game. The monsters from the beast Land can never be killed forever. At the same time, the Land has countless minerals and wealth. Only when you have courage and wisdom at the same time, can you survive on the beast continent.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/c109abddcc062110f10cdd800b26b62405afcdde/header.jpg?t=1797779201",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2248250/c109abddcc062110f10cdd800b26b62405afcdde/header.jpg?t=1798039315",
     "coop": false
   },
   {
@@ -89233,7 +89233,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A sandbox game where you can explore the ♱MAGICAL♱ world of Subculturarials®️.⋆𝜗𝜚。 Create, discover and study ⑅ALIEN⑅ Realms of Ynithia^ and much more: yayfully emotinal fantasy, colorful amazing miracle challenges and achievements of Subculturarial living in Ypony^ ⋆꙳✴︎☽⛤✮⋆♱ ★ ^",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278390/3378ba2c302ab8c38e3dd1b00f6460aa91ac6fe8/header.jpg?t=1794130515",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278390/3378ba2c302ab8c38e3dd1b00f6460aa91ac6fe8/header.jpg?t=1798141223",
     "coop": false
   },
   {
