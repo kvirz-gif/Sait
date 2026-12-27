@@ -19393,8 +19393,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play co-op sci-fi looter shooter where every mission changes the universe for everyone. Squad up with up to 4 friends, on the ground or in space, in real time or turn based, and push back the Void together.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277880/734da11756a3b5b075c87e286f9922c5b9a41ae1/header.jpg?t=1795676936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277880/734da11756a3b5b075c87e286f9922c5b9a41ae1/header.jpg?t=1795676936",
+    "coop": true
   },
   {
     "appId": 4526660,
@@ -28366,8 +28366,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "« Clean Stack » is a little puzzle game that involves stacking odd-sized objects with fun physics without making anything touch the ground. There are lots of different objects. You'll also need to use potions on the objects to get through the levels, which makes the game even more challenging!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276530/header.jpg?t=1784552353"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276530/header.jpg?t=1784552353",
+    "coop": false
   },
   {
     "appId": 4201060,
@@ -42019,8 +42019,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "From an agent embedded in a group of Russian mafia, serving the drug cartels, the FDCN of Russia receives information about the supply of heroin by sea. The agent gives the approximate coordinates of the place of the goods, which should take place near an labor camp on the Pacific coast of Russia.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3278750/519c9c4d7791643e0c6a5c86b549fe0e8e6c8de0/header.jpg?t=1756853093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3278750/519c9c4d7791643e0c6a5c86b549fe0e8e6c8de0/header.jpg?t=1756853093",
+    "coop": false
   },
   {
     "appId": 3365820,
@@ -50803,8 +50803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Iron Cauldorn - Guess the Colorblock is a fun and free game where you press a button to generate a random color. Test your color perception by guessing the displayed color!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276080/header.jpg?t=1766945699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276080/header.jpg?t=1766945699",
+    "coop": true
   },
   {
     "appId": 3415140,
@@ -53800,8 +53800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's time for a well-deserved break from your space-engineering stuff. Unravel the functioning of your freshly repaired coffee machine, while trying not to destroy the Earth. The fate of all humanity lies on your mug!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275870/header.jpg?t=1738764678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275870/header.jpg?t=1738764678",
+    "coop": false
   },
   {
     "appId": 3253830,
@@ -54313,8 +54313,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Battle Bloodlines lets you selectively breed unique creatures for their stats and skills. Create the strongest fighting team, then fight in asynchronous multiplayer. Discover new creature forms and abilities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275890/header.jpg?t=1734015878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275890/header.jpg?t=1734015878",
+    "coop": false
   },
   {
     "appId": 3234430,
@@ -55672,8 +55672,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Myrmica is an investigation and puzzle adventure viewed from an isometric perspective. Explore a petrol station while chased by a time anomaly. Manipulate the routines of 5 unique characters to achieve your goal, create your situations trapped in a time loop, and uncover the truth of Complex B13B",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276840/header.jpg?t=1731589389"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276840/header.jpg?t=1731589389",
+    "coop": false
   },
   {
     "appId": 3017110,
@@ -57769,8 +57769,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the enchanting world of &quot;Secret Cats - Halloween&quot; a hidden object game where your mission is to uncover every cat hidden within stunning hand-painted artwork. Let your keen eye and curiosity guide you through this captivating journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277070/1deb297e6fc7fb35a92d1250e17e05d8479f1366/header.jpg?t=1771609206"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3277070/1deb297e6fc7fb35a92d1250e17e05d8479f1366/header.jpg?t=1771609206",
+    "coop": false
   },
   {
     "appId": 2885610,
@@ -68607,15 +68607,6 @@ export const verifiedGames: Game[] = [
     "description": "Run your own trading card shop. Rip packs chasing the big pull, price the shelves, hire staff, and duel your customers in Battleforge, a full TCG built into the game. This free demo covers your shop's first full Spring season, and your save carries straight into the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062190/8dc41e8b422ca467ca16e346564acb4a56b61e1c/header.jpg?t=1796704204"
-  },
-  {
-    "appId": 5134690,
-    "name": "Ward 9 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Enter Ward 9 as an Aide and interview David Carver, a patient who knew impossible details about his family's disappearance. Read the record, choose your pressure point, expose contradictions, and reach the first breakthrough in this psychological horror investigation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134690/8dfcebedf698a79fbfc5154b6e7b6944912ddc14/header.jpg?t=1788205468"
   },
   {
     "appId": 5003690,
@@ -90322,7 +90313,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Seal your enemies with the power of a mystical key. Wield your key as a weapon to build Seal Power. Seal enemies, absorb their power, and unleash devastating Engraving abilities. Fight through the Lock Kingdom, defeat the mighty Lock King.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911360/f0a8278e7832a68cd952cfdd6b7047b45923d83d/header.jpg?t=1785950394",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911360/f0a8278e7832a68cd952cfdd6b7047b45923d83d/header.jpg?t=1798358423",
     "coop": false
   },
   {
@@ -122744,15 +122735,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5134120,
-    "name": "Caveman vs Everything Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134120/73539046a0603a49b44392bfa3ae08eb48d93189/header.jpg?t=1791281849",
-    "coop": false
-  },
-  {
     "appId": 5346550,
     "name": "Remnants of the forsaken Past : Submerged Fantasy Demo",
     "kind": "demo",
@@ -126990,15 +126972,6 @@ export const verifiedGames: Game[] = [
     "description": "Wolvesville is a multiplayer game for up to 16 players. Each game has different teams such as villagers or werewolves all fighting to be the last team standing. Use special abilities to uncover the roles of other players and convince your fellow players to work with you.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2502760/header.jpg?t=1781010378",
     "coop": true
-  },
-  {
-    "appId": 5134660,
-    "name": "Ducktile Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134660/4c99026e100226edfeb9281f8cb5aa0a18adb407/header.jpg?t=1787618235",
-    "coop": false
   },
   {
     "appId": 2169000,
@@ -134900,5 +134873,32 @@ export const verifiedGames: Game[] = [
     "description": "Video Editor is a puzzle platformer inspired by various video editing software. As a director, you must film 'movements' as clips, adjust them, and collaborate with chroma key tracks to reach the flag—all within a recording time limit! Film short, reach efficiently!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4418520/0db4801e6d621b5cf111f19816b7505ee0dea660/header.jpg?t=1787328685",
     "coop": false
+  },
+  {
+    "appId": 4406150,
+    "name": "Sakura Arms ~Radiant Duels~ Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406150/b7bfa9fe880325a7b67346687c1706a37b54df0a/header.jpg?t=1776228598",
+    "coop": true
+  },
+  {
+    "appId": 4283090,
+    "name": "DIVINE CRAFTING WORKSHOP Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Ancient China handcraft sim: shadow puppet art &amp; multiple endings. Play as a craftsman—take orders, craft varied works, inherit skills, unlock dynasty stories. Han Dynasty DEMO: 4 season levels, 4 categories (15 crafts), 14 event + 6 main endings—immerse in traditional craftsmanship.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4283090/98a4e66327e29152dbe9002c8947253e0f00b32f/header.jpg?t=1771210104",
+    "coop": false
+  },
+  {
+    "appId": 4209250,
+    "name": "Birdwatching Notebook Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Turn your balcony into your very own birdwatching spot, and await the arrival of new avian friends! Enjoy a cozy idle game — place a tiny postcard on the corner of your screen, keeping you company with pleasant scenes and visiting birds. Oh, and don't forget your camera!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4209250/8d63617f6ba762697b5658a20453e5342cc58a03/header.jpg?t=1781260921",
+    "coop": true
   }
 ];
