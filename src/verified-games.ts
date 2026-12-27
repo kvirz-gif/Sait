@@ -20329,8 +20329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive the lunar wasteland on a modular rover in perpetual motion. Scrap resources, expand your mobile base, and automate simple systems in a scientifically grounded world. Team up with up to 4 players to survive and build a rocket and escape back to Earth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3268160/f8b57fa2a8ea8613848835d11a9428f0a37b0245/header.jpg?t=1776707360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3268160/f8b57fa2a8ea8613848835d11a9428f0a37b0245/header.jpg?t=1776707360",
+    "coop": true
   },
   {
     "appId": 4554430,
@@ -47644,8 +47644,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Unleash your creativity in the Echoes of Elysium: Airship Builder! Craft and customize your airship ahead of the game's release. Echoes of Elysium is an airship survival RPG set in a procedural world where you will gather resources to design, build, and fight to survive on your full custom airships.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269310/67623ee89199fc512ff6a21601421cc1606d7d81/header.jpg?t=1762878796"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269310/67623ee89199fc512ff6a21601421cc1606d7d81/header.jpg?t=1762878796",
+    "coop": false
   },
   {
     "appId": 3492920,
@@ -51775,8 +51775,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pirates of Justice is a strategic puzzle game where players help pirates destroy corrupt Marine buildings by placing objects to guide a bomb ball to its target. Use your wits to bring down the Marine's stronghold and rise through the pirate ranks.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266740/header.jpg?t=1749732085"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266740/header.jpg?t=1749732085",
+    "coop": false
   },
   {
     "appId": 3332460,
@@ -53800,8 +53800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are Marcus, an appraiser exploring a house for sale. Power outages reveal a dark entity hunting you. With the help of a mirror, uncover what’s hidden and escape before both time and the shadow claim your life. Realistic graphics, unique dialogues, and a fast gameplay loop. Horror genre",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267050/header.jpg?t=1743704813"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267050/header.jpg?t=1743704813",
+    "coop": false
   },
   {
     "appId": 3379390,
@@ -53971,8 +53971,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Burntime is a remaster and expansion of Max Design's 1993 post-apocalyptic strategy RPG. Survive, trade, build camps and compete for control of five cities. Play with remastered visuals and modern controls.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269080/header.jpg?t=1788598820"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269080/header.jpg?t=1788598820",
+    "coop": true
   },
   {
     "appId": 3286090,
@@ -55150,8 +55150,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A classic isometric linear classless RPG. Wield the power of strength and the elements against threats to the worlds under your Canis Watch.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267090/header.jpg?t=1793816138"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267090/header.jpg?t=1793816138",
+    "coop": true
   },
   {
     "appId": 3295750,
@@ -55879,8 +55879,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "REDHAWK Simulator is a laid-back flying simulator arcade game where players soar through four unique environments, collecting fruits and plants along the way to fuel their expedition. Score points by collecting as many as you can!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3264610/header.jpg?t=1730914387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3264610/header.jpg?t=1730914387",
+    "coop": false
   },
   {
     "appId": 3302680,
@@ -55960,8 +55960,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A classic loved by millions, shed cards with a twist! Control hands and win advantages energizing Athletes &amp; Spirit Pets with martial art abilities and elemental powers!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266210/2834c737199d266aa25b975f90f894ada8d07aeb/header.jpg?t=1759883785"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266210/2834c737199d266aa25b975f90f894ada8d07aeb/header.jpg?t=1759883785",
+    "coop": true
   },
   {
     "appId": 2822780,
@@ -57715,8 +57715,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;CowaCowa: Jinmenken&quot; is a 3D horror adventure game based on the Japanese urban legend of the &quot;Jinmenken,&quot; a dog with a human face. Explore a hand-drawn 2.5D world from a first-person perspective, uncovering eerie mysteries in a quiet residential neighborhood at night.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266200/header.jpg?t=1748112774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266200/header.jpg?t=1748112774",
+    "coop": false
   },
   {
     "appId": 3273910,
@@ -58174,8 +58174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Engage in fast-paced 2D deathmatch action! Choose from 9 unique characters, collect weapons, grenades, and health packs as you battle for supremacy in a 5-minute showdown. Play against friends or bots in this thrilling shooter game where every kill counts!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267350/header.jpg?t=1729374797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3267350/header.jpg?t=1729374797",
+    "coop": true
   },
   {
     "appId": 2904200,
@@ -64503,15 +64503,6 @@ export const verifiedGames: Game[] = [
     "description": "[Distrail] features a protagonist who suddenly becomes the 'director' of the final escape vessel project,and This is a visual novel game that tells the story of the 80 days the project takes place.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040630/63e14174212c4ccafb9e30bc08f5946c8819932b/header.jpg?t=1797911408"
-  },
-  {
-    "appId": 5128490,
-    "name": "Never Stop Climbing Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Fulfill the biological imperative of a hamster with your friends in up to 8 player co-op. Parkour and climb through multiple uniquely themed and nostalgic levels inspired by classic platforming games. Ascend into space but watch your step! One wrong move and you'll plummet down to Earth!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128490/80b383956827fb5a8ea81dfcc3aefc3542c4312b/header.jpg?t=1796211041"
   },
   {
     "appId": 5171500,
@@ -87740,7 +87731,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Last Market is an open-world game set in a post-apocalyptic world where you build a safe zone for survivors and defend it against zombies. It combines survival content with a simulation of managing. Fight zombies, collect sellable items, and grow your safe zone and market by selling them.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746880/d72248cc7a2c3fc0ffb3f68c794fedcbb682beef/header.jpg?t=1781959942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4746880/a4aca4df531ade86905e878b83e02393b5ed8d55/header.jpg?t=1798371483"
   },
   {
     "appId": 4850910,
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The culprit is—the maid. And the protagonist. your mission is to strike down six unsuspecting guests, one by one. But beware—you must never be suspected before your plan is complete. To escape suspicion, engage in heated debates and refute your opponents. Hide your true identity at all costs.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369790/165da5b1924e3c2acd0b86ce9285f8045e20cb35/header.jpg?t=1794952461",
+    "coop": false
+  },
+  {
+    "appId": 863560,
+    "name": "Slime CCG",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Build decks using fun and powerful Slime's and battle them in unique arenas!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863560/header.jpg?t=1575133755",
     "coop": false
   }
 ];
