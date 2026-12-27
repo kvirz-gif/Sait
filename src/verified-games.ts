@@ -15757,8 +15757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Miniature Mayhem: Flood Fighters is a player-versus-player game for up to 4 players. Weaponless robots come alive and scavenge for toys and batteries while trying to stay alive from each other and the flooding house.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3221220/57b01fc445a49f050930db918a0f641fc9655079/header.jpg?t=1780408716"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3221220/57b01fc445a49f050930db918a0f641fc9655079/header.jpg?t=1780408716",
+    "coop": true
   },
   {
     "appId": 2678070,
@@ -49079,15 +49079,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980900/21059b766220d433d4c3b0b8b0de49fe9f3a4d45/header.jpg?t=1794560491"
   },
   {
-    "appId": 5101600,
-    "name": "Numpad Chef: Pizza Rush Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Turn your numpad into a pizza kitchen. Type fast, cook faster. Master a unique number-based control system as you prepare, top, and bake pizzas under pressure in a cozy 3D farm kitchen, where every order counts and every mistake matters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101600/29d6820717091cec314af1824a29b0e736da95ab/header.jpg?t=1790857020"
-  },
-  {
     "appId": 5137930,
     "name": "Please Buy My Junk! Demo",
     "kind": "demo",
@@ -54799,8 +54790,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Can't choose what game to play? Well this game is the game for you!Games for the Table are games inside a game. So far, the game contains a handful of games: checkers, chess, a unique fusion of checkers and chess, and a version of the well-know game, Crazy Eights, in development currently.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219090/header.jpg?t=1744999567"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219090/header.jpg?t=1744999567",
+    "coop": true
   },
   {
     "appId": 2184470,
@@ -55591,8 +55582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Join us in celebrating twenty five years of GameMaker with GameMaker 25th Anniversary! A fun look at the process behind creating the world's greatest 2D Game Engine! Manage your development house, keep your employees happy, and squash bugs as they come up!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219220/header.jpg?t=1787690291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219220/header.jpg?t=1787690291",
+    "coop": false
   },
   {
     "appId": 2742840,
@@ -58732,8 +58723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "The MGDC Minigame Collection is what it says on the tin - A collection of our club's previous minigames and small projects for you to enjoy. The Collection includes 19 separate titles, ranging from simulators, racing games, shooters, and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222070/header.jpg?t=1728446417"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222070/header.jpg?t=1728446417",
+    "coop": true
   },
   {
     "appId": 2640380,
@@ -58750,8 +58741,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Control a lost shadow creature that is being hunted by a gang of solar-powered skulls in a gloomy forest. The sun rays are harmful to the creature's shadowy body, so aim to avoid them for as long as possible!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222430/header.jpg?t=1728407181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222430/header.jpg?t=1728407181",
+    "coop": false
   },
   {
     "appId": 3249180,
@@ -58903,8 +58894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A satirical 2D platformer in the spirit of the classic physics-based puzzle game QWOP. Help President Den finish his tasks, getting caught in absurd situations and making decisions that lead the country to chaos. A unique blend of humor and absurdity awaits you in every mission!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222660/header.jpg?t=1743333609"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222660/header.jpg?t=1743333609",
+    "coop": false
   },
   {
     "appId": 2859800,
@@ -59380,8 +59371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Decidit is a fast FPS roguelike in which you must use all the arsenal and movement abilities at your disposal in order to progress in an unstable demonic maze. Be fast, precise but also strategic using all the demonic weapons and abilities collected on the way to create powerful synergies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218820/header.jpg?t=1727358895"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218820/header.jpg?t=1727358895",
+    "coop": false
   },
   {
     "appId": 3123450,
@@ -59407,8 +59398,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mint Dodgers is a simple game where this weird world that you're stuck in doesn't want you there! Dodge falling and flying mints, toxic rain, rocks, spikes, and so much more to come. Are you able to stick around long enough to defeat King Mint?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218320/header.jpg?t=1734375841"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218320/header.jpg?t=1734375841",
+    "coop": true
   },
   {
     "appId": 3150260,
@@ -65286,15 +65277,6 @@ export const verifiedGames: Game[] = [
     "description": "A hacking themed turn-based strategy game demo. Write scripts to move your agent. Eliminate or make use of virus and anti-virus to take over your target's device. Then hop around the network until you find your target.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196820/1228a568fcabb948b2b9a022a353729abcab1d6a/header.jpg?t=1789073857"
-  },
-  {
-    "appId": 5101510,
-    "name": "Binary Proof Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Test Specialist Aaron Blonde finds himself in the midst of uncanny and strange events during a routine workday. In this facility where the boundaries of logic are pushed, he must use every detail of his environment to his advantage and overcome the obstacles to escape as soon as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101510/98b33aa3526f588c7c626b5ff3fa42272e561da9/header.jpg?t=1790475689"
   },
   {
     "appId": 5179900,
@@ -72488,15 +72470,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105030/d82e21622607a5146ba74ba254482a6574aa48ee/header.jpg?t=1787416160"
   },
   {
-    "appId": 5101910,
-    "name": "CHIP & THE RED STORM Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Run as fast as you can through this fast-paced 2D side-scrolling platformer! Deal with wacky enemies and bosses covering every track of your path. Sit down by yourself or with friends in this pixel 80's-90's inspired indie game and seal your decided fate of their world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101910/e2a119200fb33c36eb019b978cae9d7b15efefb7/header.jpg?t=1792192444"
-  },
-  {
     "appId": 5027720,
     "name": "Pengu Pult Demo",
     "kind": "demo",
@@ -78370,7 +78343,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Mercenary Warriors is a Turn Based PVP Strategy Game set in a fantasy world. Create your own team selecting 9 of the multiple warriors available to you and rise to the top.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536570/header.jpg?t=1715121408",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536570/header.jpg?t=1797962168",
     "coop": true
   },
   {
@@ -126884,15 +126857,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5100800,
-    "name": "Tiny Knight and the Corrupted Crystal Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Your master got pulled into a crystal, so go get him back. A simple, chunky survivor roguelite where your knight swings on his own and you decide what he swings with. Blend fire, frost and lightning into every hit and fight through five biomes.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100800/34568f12a57137195019d3eb0b641134605d6454/header.jpg?t=1792348490",
-    "coop": false
-  },
-  {
     "appId": 5013260,
     "name": "Darcnia Monster Demo",
     "kind": "demo",
@@ -127385,15 +127349,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An experimental narrative game set at a radio station at the end of the world. Host your last show as the sun turns red and the world burns down.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508870/header.jpg?t=1692474146",
-    "coop": false
-  },
-  {
-    "appId": 5102080,
-    "name": "Space Carrier Zero Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102080/3b7d66a1b053144efebd350d507aea1a65fc7d01/header.jpg?t=1787422404",
     "coop": false
   },
   {
@@ -134899,6 +134854,51 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Have you challenged the real maze? Welcome to the 3D maze game, take you into a huge maze world to find a way out, we have carefully designed 12 labyrinths, one is bigger than one, one is harder than one!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/908500/header.jpg?t=1640105724",
+    "coop": false
+  },
+  {
+    "appId": 4637710,
+    "name": "Binary Proof",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A quiet, atmospheric 3D puzzle experience. Navigate a mysterious facility where every door is locked behind pure logic and mathematical rules. Switch between first and third-person perspectives to decode the system and escape",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637710/cabeffba531bfaaad7e2242d527184115443657f/header.jpg?t=1797960121",
+    "coop": false
+  },
+  {
+    "appId": 4299420,
+    "name": "Heartseers Grove Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Gather, craft, build, and explore in Heartseers Grove, a cosy survival game set in a peaceful world of forests, hills, and caves.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4299420/62f94d1a54c80ee81e1d2abc26147b8713354b33/header.jpg?t=1772189027",
+    "coop": false
+  },
+  {
+    "appId": 4272580,
+    "name": "Picto-Cross: 1 nonogram per day - Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4272580/bcf70525a22ef32b2a6e4586b14e88b7bbb1430c/header.jpg?t=1771799507",
+    "coop": false
+  },
+  {
+    "appId": 4240120,
+    "name": "星宇战舰 Astral-Battlecraft Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "这是一款科幻战舰游戏，玩家驾驶战舰与敌人战舰以及怪物进行战斗。最终生存下来，就是胜利",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4240120/1cebd3555d4068c0db1a41c279bd18ea510f2f79/header.jpg?t=1776321442",
+    "coop": true
+  },
+  {
+    "appId": 4425850,
+    "name": "Eternal Carnival Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425850/9de31441fa611f07f633b998bbfce6050e1cd8e8/header.jpg?t=1771798070",
     "coop": false
   }
 ];
