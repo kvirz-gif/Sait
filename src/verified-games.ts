@@ -6991,8 +6991,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "PLAY FOR FREE WITH FRIENDS! Clean, sort, and restore messy places together. Enjoy a relaxing tidy-up experience or turn up the chaos! Take on jobs, earn money, and build your own cleaning business. Just leave every place cleaner than you found it. How hard could that be?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242050/951d81fa1c6e1386376ac91860db633afcb1c77a/header.jpg?t=1796860974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242050/951d81fa1c6e1386376ac91860db633afcb1c77a/header.jpg?t=1796860974",
+    "coop": true
   },
   {
     "appId": 5561170,
@@ -37546,8 +37546,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take part in the new adventurous TV show! We designed unique puzzles and locations special for you. “Artifact Seekers” is an adventure game in the genre of Hidden Objects, with plenty of mini-games and puzzles, unforgettable characters and complicated quests.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242090/6db2c835aaaac9fa63031cf648e8e6656fc4fef7/header.jpg?t=1780404519"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242090/6db2c835aaaac9fa63031cf648e8e6656fc4fef7/header.jpg?t=1780404519",
+    "coop": false
   },
   {
     "appId": 3702320,
@@ -55861,8 +55861,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "『中华英雄』这部由黄玉郎与马荣成两位大师携手合作的漫画，曾创下辉煌销售成绩，更被改编为电视剧及电影。如今，『中华英雄』将以另一种姿态展现无穷魅力，知名角色如华英雄、鬼仆、无敌、金太保等将现身《中华英雄online》，带领玩家进入拟真细致的3D游戏世界，与华英雄一起创造不凡的命运。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243790/header.jpg?t=1734513293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243790/header.jpg?t=1734513293",
+    "coop": true
   },
   {
     "appId": 3286190,
@@ -57593,15 +57593,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169480/f6171b72af0e8bcfe0f09877ddec2713e089fa7f/header.jpg?t=1793275695"
   },
   {
-    "appId": 5115960,
-    "name": "Save Ruika! — Looping with a Losing Heroine Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A short romance adventure where you loop again and again with a losing heroine to help her finally win. She cries, gets mad, loses again—and still refuses to give up. Does a brighter future await Ruika?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115960/afd97a0a04a94ace80fc5cfd3fbaf9cc6ae09d70/header.jpg?t=1789715275"
-  },
-  {
     "appId": 5252810,
     "name": "Pinion Demo",
     "kind": "demo",
@@ -58003,8 +57994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An uniquely styled deck-building game. Assemnble a deck with the right Magibrick and challenge diverse enemies in different regions. Fill the board, destroy enemy bricks,play amazing combo, and occupy the entire board with your Magibricks, leaving no space for your enemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243920/header.jpg?t=1729753444"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3243920/header.jpg?t=1729753444",
+    "coop": false
   },
   {
     "appId": 3252900,
@@ -60444,15 +60435,6 @@ export const verifiedGames: Game[] = [
     "description": "Spirit of the Birch is an adventure game with grid-based movement and dungeon crawler elements. Follow the story of a village guy who has lost the spark of his mind. Explore a strange world, fight enemies, solve puzzles, and experience an unusual adventure with a touch of humor.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218300/2eaedb50c0fe46164d353adcafe4507a533fecdf/header.jpg?t=1792333664"
-  },
-  {
-    "appId": 5116030,
-    "name": "Skullf! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "You are Skullf! Disembodied skull of terror &amp; mini-golf! After yet another hilarious night terrorizing locals, it's time to return to your grave. Dodge traps, spelunk tombs and even go head to head with friends (Friends not included). Never before have you had so much fun a graveyard! (Probably)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116030/40dc34f72b62499b23596ea25b57e19a6abb18d2/header.jpg?t=1792446859"
   },
   {
     "appId": 5255850,
@@ -126920,15 +126902,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5114630,
-    "name": "Ghostlock Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114630/0059a103e1503e8c516a832478447aeb603b67c0/header.jpg?t=1787839940",
-    "coop": false
-  },
-  {
     "appId": 4948130,
     "name": "雀神 Sparrow God Demo",
     "kind": "demo",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Learn how to make coffee.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910210/header.jpg?t=1537507872",
+    "coop": false
+  },
+  {
+    "appId": 4362330,
+    "name": "Lost Little Things Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Embark on a whimsical hidden-object adventure with Lost Little Things! Hunt lost treasures, complete missions, explore ancient temples, and visit moonlit festivals. Alongside your wise cat sensei, meet quirky yokai, uncover hidden secrets, and immerse yourself in a relaxing, magical adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4362330/e2775f14cfb7e37eade0ae2739445547151b61ff/header.jpg?t=1771603748",
+    "coop": false
+  },
+  {
+    "appId": 4368430,
+    "name": "Automated Ranch Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Automated Ranch Simulator is a ranch automation sim where you build connected systems that handle daily work with minimal manual effort. Raise chickens, sheep, and cows, process eggs, wool, and milk, hire employees, expand, and fulfill client orders from a nearby town.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4368430/babd86e3d6477006c7e571d65a1166559d897bd9/header.jpg?t=1785142966",
+    "coop": false
+  },
+  {
+    "appId": 4091760,
+    "name": "Life & Shadow: Celestial Call Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "You are trapped in the observatory of a star-obsessed professor atop Mount Clearveil. Plan your survival during the day, confront the darkness of the basement at night. Can you break the ritual and uncover the mystery?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4091760/9f95f0447ef3e773ba19cbee3d1e6a53d46170e8/header.jpg?t=1790498448",
     "coop": false
   }
 ];
