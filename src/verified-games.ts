@@ -27201,15 +27201,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5398930/028977833d8da8ca0c1ec6fc9460380e854dd6c6/header.jpg?t=1792283914"
   },
   {
-    "appId": 5160080,
-    "name": "Greedy Getaways Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Explore tropical islands, haul gold back to the captain, and pocket a little on the side. Wobbly physics, exclusive upgrades, questionable outfits, and a good laugh every excursion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160080/7ecdd702586602acf0a527f2a53a88644f32275c/header.jpg?t=1793557180"
-  },
-  {
     "appId": 5328460,
     "name": "Final Armada Demo",
     "kind": "demo",
@@ -45683,8 +45674,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Robot Unlock is an open-ended puzzle game with 75+ levels. Design your own solutions and optimize them for speed, instructions or space and compare with other players. Create your own levels, challenge other players and solve community made ones.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3318050/header.jpg?t=1756120510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3318050/header.jpg?t=1756120510",
+    "coop": false
   },
   {
     "appId": 3637070,
@@ -47348,8 +47339,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "After your brothers are killed by Mr. Wolf and a mysterious associate you wake up to find yourself trapped in your own home and must use your wits and determination to escape. Do you have what it takes to escape?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316090/header.jpg?t=1743348338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316090/header.jpg?t=1743348338",
+    "coop": false
   },
   {
     "appId": 3518760,
@@ -48601,15 +48592,6 @@ export const verifiedGames: Game[] = [
     "description": "Defenders of Cinderkeep is a dark fantasy incremental auto-battler. Battle endless waves of orcs, demons, dragons, and other mythic creatures in defense of the last bastion of humanity. Upgrade your heroes and equip them with a variety of spells and powers to unleash upon the demonic hordes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338490/30fa987de9979cbc7957e8d81d84e09de0ce9b04/header.jpg?t=1793650681"
-  },
-  {
-    "appId": 5158640,
-    "name": "Black Pyramid Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Black Pyramid is an interactive cinematic game largely brought to life by AI‑generated visuals. Cursed by an ancient force, Ethan must venture to the fabled forbidden Black Pyramid in search of his only chance for survival.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158640/d956d65623c7f4dca32840477f592d45acce1f72/header.jpg?t=1794755266"
   },
   {
     "appId": 5162270,
@@ -54025,9 +54007,9 @@ export const verifiedGames: Game[] = [
     "name": "Undercover",
     "kind": "free",
     "genre": "Action",
-    "description": "In Undercover, you enter a medieval world as a noble knight among trusted comrades. But beware—one of you is an infiltrator with a deadly mission. While you carry out your knightly duties, deception and danger lurk in the shadows. Can you unmask the traitor before they strike?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321180/44d05de9e14a02ba2c310ada233804b07edac2e4/header.jpg?t=1798201880"
+    "description": "A social deduction game for 4 to 15 knights, at least one of whom isn't one. Forge swords, chase chickens, find bodies and drag your friends before the King. Whoever is found guilty loses their head. Whether they did it? You'll find out afterwards.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321180/44d05de9e14a02ba2c310ada233804b07edac2e4/header.jpg?t=1798291996",
+    "coop": true
   },
   {
     "appId": 2526490,
@@ -54377,8 +54359,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "全新的街机三国故事，高度还原街机经典场景。街机三国演绎出你心中的武将，超高契合度的人物形象，帅的美的你爱的，统统都可以收入你阵中。巧妙搭配武将技能，摆脱阵容限制，名将也能逆袭！ 游戏用APRG的模型代替了原有的街机，使游戏更有乐趣，更有深度。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3322370/header.jpg?t=1733920422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3322370/header.jpg?t=1733920422",
+    "coop": true
   },
   {
     "appId": 1817260,
@@ -54773,8 +54755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Olympia: Festival of the Gods is a digital board game where players collect tokens in order to perform rituals to honor the Gods of Ancient Greece!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316450/header.jpg?t=1753228570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316450/header.jpg?t=1753228570",
+    "coop": true
   },
   {
     "appId": 3283900,
@@ -54818,8 +54800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An incremental multiplayer, PvP idle game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3320070/header.jpg?t=1732878860"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3320070/header.jpg?t=1732878860",
+    "coop": true
   },
   {
     "appId": 3143090,
@@ -55043,8 +55025,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is a city travel game with a 3D simulation of walking and flying as its theme. The game features high-quality city scenes and a controllable weather system, providing perfect visual effects for players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316210/header.jpg?t=1793461572"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316210/header.jpg?t=1793461572",
+    "coop": false
   },
   {
     "appId": 2936150,
@@ -55187,8 +55169,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 2D platformer rage game developed by Youtuber &quot;PinoPrime&quot; that is directly affected by your Twitch chat. Try to get to the top as your own chat sabotages you along the way! (Disclaimer: Game may cause rage even for epic gamers like me)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3318380/header.jpg?t=1732127692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3318380/header.jpg?t=1732127692",
+    "coop": false
   },
   {
     "appId": 3170660,
@@ -55349,8 +55331,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Project Search is a visual novel of Chinese immortality cultivation. Scholar Qian Jiangmin investigates collapsed pagodas in Linhai's old town while searching for his missing brother. With the help of Daoist cultivators, he explores grotto-heavens and uncovers the truth behind his double vision.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3317890/header.jpg?t=1782929425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3317890/header.jpg?t=1782929425",
+    "coop": false
   },
   {
     "appId": 3300060,
@@ -60382,15 +60364,6 @@ export const verifiedGames: Game[] = [
     "description": "Clock in. Survive the shift. HMUR is a brutal, fast-paced FPS where one shot can kill and ammo is precious. An ordinary factory worker must blast his way through a facility gone violently out of control — before he loses his grip on reality.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4230470/c4bf1d6818509c158931ea110e313d0c543d4c07/header.jpg?t=1790093722"
-  },
-  {
-    "appId": 5158960,
-    "name": "Tutsak Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158960/d18728cd226d97d70e239b1693b2dd9183672d55/header.jpg?t=1789650315"
   },
   {
     "appId": 4689730,
@@ -134900,6 +134873,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Welcome to Light Fields. Experience real-world reflections, depth, and translucence like never before in VR. Explore the Gamble House, Mosaic Tile House, and the Space Shuttle Discovery. These navigable stills showcase the emerging technology Google is using to power its next generation of VR content.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/771310/header.jpg?t=1521239824",
+    "coop": false
+  },
+  {
+    "appId": 2561540,
+    "name": "GladiEATers Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Cook and command teams of living food in this narrative creature battler. GladiEATers blends seven chef stories in top-down JRPG adventures and roguelike gauntlets, featuring 6v6 battles, spicy cooking minigames and online multiplayer.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561540/4603d0c8a05cce214752004c90f150da4db4066f/header.jpg?t=1788518632",
+    "coop": false
+  },
+  {
+    "appId": 3768540,
+    "name": "FULL BET - FIGHTING CASINO - Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "A 1v1 turn-based fighting card battle set in a casino!Bet your chips and fight for the right to strike!Luck and strategy, nerve and intellect—everything will be tested ina thrilling battle where the tide can turn in an instant.Outplay your opponent, seize victory, and claim your rewards!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768540/861512b324faaf41453797f757a1f1f1e9eeefeb/header.jpg?t=1770832897",
+    "coop": false
+  },
+  {
+    "appId": 2955260,
+    "name": "Creature Creation Station Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Create your own animal character, or even a monstrosity!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955260/2d4ce6192038d0f180f6f0200265da83d6fb9654/header.jpg?t=1771915115",
     "coop": false
   }
 ];
