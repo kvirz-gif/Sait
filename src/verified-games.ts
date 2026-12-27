@@ -19421,8 +19421,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The First Spine Arena is an exhilarating online competitive board and card game. In this game, players place their unique cards on a board with the goal of reaching their opponent's side. Each card is generated according to the player's level, ensuring a balanced and challenging experience for all.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307700/9a0cc27c5be4fcbb9201ee0df96ba44576ca24a3/header.jpg?t=1778054587"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307700/9a0cc27c5be4fcbb9201ee0df96ba44576ca24a3/header.jpg?t=1778054587",
+    "coop": true
   },
   {
     "appId": 4404880,
@@ -23858,8 +23858,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Nurture a small forest under siege by lumberjacks in this cozy tower defense game. Plant and upgrade trees with unique abilities to protect your grove, customize and decorate your forest, and unwind with the soothing escape of building a natural haven from a single sapling.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307710/header.jpg?t=1774968919"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307710/header.jpg?t=1774968919",
+    "coop": false
   },
   {
     "appId": 4175080,
@@ -51317,8 +51317,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Start with nothing and spin your way to the top! Gather fruit from slot machines and sell them to buy upgrades, new fruit types, and more! Unlock cute customers! Meet a Bear Wizard! Build your fruit empire with Fruit Stand Fortune!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306030/header.jpg?t=1740551584"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306030/header.jpg?t=1740551584",
+    "coop": false
   },
   {
     "appId": 2713630,
@@ -54863,8 +54863,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Vartra Abyss is an isometric ARPG that has the player exploring a dystopian underground cavern in search of their lost friend. You must learn to fight using your new abilities that you will attain by slaying enemies. Play your way and mix up your abilities to suit your playstyle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306280/header.jpg?t=1732789815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306280/header.jpg?t=1732789815",
+    "coop": false
   },
   {
     "appId": 3075390,
@@ -54926,8 +54926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Runes of Legend is an immersive pixel adventure game set in a captivating fantasy world filled with mystery and magic. You can step into the role of a courageous adventurer tasked with exploring a once-peaceful land now threatened by the resurgence of dark forces.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306950/header.jpg?t=1777369744"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306950/header.jpg?t=1777369744",
+    "coop": false
   },
   {
     "appId": 3013130,
@@ -55241,8 +55241,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Play solo or with up to 16 friends in a chaotic grocery store prologue! Manage, grow, and compete against rival stores in a fun, lighthearted battle of wits and strategy. Who will be the ultimate grocery tycoon? Store Wars: Prologue - Multiplayer Shop Simulator is a limited version of the full game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3308210/header.jpg?t=1736549452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3308210/header.jpg?t=1736549452",
+    "coop": true
   },
   {
     "appId": 3283650,
@@ -55457,8 +55457,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Seyahat: A Journey to Mecca is a unique free-to-play 2D RPG which is designed as an educational tool to help players and students to engage with the cultural history of the seventeenth-century Ottoman Empire and Islamic world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306180/055404ebe59a0b139a7d446b00673e43e96092bb/header.jpg?t=1756770973"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306180/055404ebe59a0b139a7d446b00673e43e96092bb/header.jpg?t=1756770973",
+    "coop": false
   },
   {
     "appId": 2587340,
@@ -55555,9 +55555,9 @@ export const verifiedGames: Game[] = [
     "name": "FREEFLOW",
     "kind": "free",
     "genre": "Indie",
-    "description": "FREEFLOW is a fast-paced, skill-based parkour game. This game is set in a mysterious facility where there is a AI voice explaining what to do and where to go. There is a unknown evil to this facility, can you discover it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306800/5aedab24de5ef00ab8b980efe73fcd49199e5c80/header.jpg?t=1796679308"
+    "description": "FREEFLOW is a fast-paced, skill-based first-person parkour game where speed, precise movement and reaction time is everything. Run, jump, slide and wall-run your way through challenging environments, pushing your skills and reflexes to their limits.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3306800/5aedab24de5ef00ab8b980efe73fcd49199e5c80/header.jpg?t=1796679308",
+    "coop": false
   },
   {
     "appId": 2798430,
@@ -55592,8 +55592,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person horror game with bodycam gameplay and tight controls. Explore the eerie, randomly generated Backrooms, catch anomalies, solve puzzles, and face atmospheric horror. Survive endless corridors in this intense PC survival experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307270/header.jpg?t=1750805113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3307270/header.jpg?t=1750805113",
+    "coop": false
   },
   {
     "appId": 2108800,
@@ -61129,15 +61129,6 @@ export const verifiedGames: Game[] = [
     "description": "A classic arcade-style 2D Fighting Game, wrapped up in a goofy, full-of-energy, stylized presentation that mixes great animation and zany battle moves with simplistic doodles!",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217230/da41b251917fb1369737c6d755a6aad41cbb6609/header.jpg?t=1792526140"
-  },
-  {
-    "appId": 5152740,
-    "name": "Paystreak: A Gold Mining Tycoon Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Paystreak is a top-down gold mining tycoon about running your own modern day gold rush. The demo gives you the start of that journey. Work your way from pans and shovels to your first mechanized production chain. You get four seasons to prove you can run a gold mining company.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152740/884ef47399c9676a942a45f0ca909080efcc9a46/header.jpg?t=1798226785"
   },
   {
     "appId": 5065330,
@@ -68671,15 +68662,6 @@ export const verifiedGames: Game[] = [
     "description": "Command a rogue fleet in tactical turn-based combat. Outmaneuver, outflank, and outsmart the forces hunting you. Build your fleet, upgrade your ships, and fight your way across the galaxy in this tactical roguelite.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509310/93e50519369faac3dddcac32d53afc91a5f8f540/header.jpg?t=1788964309"
-  },
-  {
-    "appId": 5152640,
-    "name": "Traceroute Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A network-building simulation across the cities of a nation. Lay routers and cables to design your network, balancing bandwidth and latency on a limited budget. Survive sudden traffic surges and DDoS attacks as you connect city after city, learning real networking concepts as you play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152640/34826f3703b84d4940fd6f5babe79a55d53e0495/header.jpg?t=1788614464"
   },
   {
     "appId": 5080950,
@@ -123852,15 +123834,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5153430,
-    "name": "AFTERMATH: Bunker Trader Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153430/9e4a43df7a99ebe0d33dba84832f94d868a6af3b/header.jpg?t=1794658492",
-    "coop": false
-  },
-  {
     "appId": 3160360,
     "name": "Cursed Loop",
     "kind": "free",
@@ -134900,6 +134873,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Welcome to Mushi! The next-gen Auto-RPG set in a rich fantasy world. This is a feature-packed incremental idle game, meaning that it mostly plays on its own. Your hero will automatically defeat enemies and level up on your screen while you do other things. Begin your rise from level 1 today!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316310/30887d4b309a671eb64ab5c9c5dedd999ac4b446/header.jpg?t=1797909383",
+    "coop": false
+  },
+  {
+    "appId": 799240,
+    "name": "My Free Farm 2",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Are you ready for a very special challenge? Then get ready to discover My Free Farm 2! This simulation is a captivating blend of farm and tycoon game. Bring in the harvest, keep animals and expand your property. Download My Free Farm 2 now!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799240/header.jpg?t=1727882716",
+    "coop": true
+  },
+  {
+    "appId": 817360,
+    "name": "The Outer Rim: Survivor",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Welcome to The Outer Rim, where fast paced action and space combat meet. The Outer Rim: Survivor missions are free to download and play...Pure Action, Pure Mayhem - How long can you last?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/817360/header.jpg?t=1524686958",
+    "coop": false
+  },
+  {
+    "appId": 806510,
+    "name": "Her Lie I Tried To Believe",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Her Lie I Tried To Believe is a short kinetic novel about the persisting hatred of a boy throughout his life, the destructive relationship that was born from it, and the consequences he had to face as a direct result.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/806510/header.jpg?t=1596472078",
     "coop": false
   }
 ];
