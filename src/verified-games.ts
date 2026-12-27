@@ -12278,15 +12278,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474450/fae5091c5adfa3c6bc250feff721f54391288ac3/header.jpg?t=1794094303"
   },
   {
-    "appId": 5142070,
-    "name": "Global Protocol: New World Order Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Command any of 261 real-world countries in this 2026 grand strategy game. Build your economy, lead armies, and navigate deep diplomacy. Features built-in modding support and 12 supported languages. Shape the global order through espionage, nuclear deterrence, and AI-driven geopolitics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142070/197245b799e5d4d5a63c0adf44f2a7faaad29298/header.jpg?t=1793401783"
-  },
-  {
     "appId": 5450870,
     "name": "Drifteo Demo",
     "kind": "demo",
@@ -33892,8 +33883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Misha search for Dima in a comedic, post-Soviet inspired world, filled with unique details and lovingly created by one man indie developer. A hand-crafted open-world adventure unlike any other!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286220/5bb983ad558911b683a8e7f7bbdb39c9c97bbbc1/header.jpg?t=1760130068"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286220/5bb983ad558911b683a8e7f7bbdb39c9c97bbbc1/header.jpg?t=1760130068",
+    "coop": false
   },
   {
     "appId": 1961590,
@@ -44633,15 +44624,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5357730/906deba2028a511a1cead0504e4ed53860302b68/header.jpg?t=1791272296"
   },
   {
-    "appId": 5142150,
-    "name": "Fall Off Reach Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fall Off Reach is a first-person narrative survival game and the sequel to Drift Into Eternity. Alone in the wreck of the WANDERER IV, explore, repair failing systems, and delay the inevitable as everything keeping you alive collapses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142150/149ebb728408c40112eaed6ca1223ddefba2fc5a/header.jpg?t=1796997931"
-  },
-  {
     "appId": 5186470,
     "name": "Disbond Demo",
     "kind": "demo",
@@ -53872,8 +53854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Explore the beginning of a new horrifying story in this mixture of a text-based and a 2D game. Emily's world is about to turn upside down, maybe in more ways than anyone is able to realize yet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286110/header.jpg?t=1734591657"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286110/header.jpg?t=1734591657",
+    "coop": false
   },
   {
     "appId": 2915060,
@@ -54889,8 +54871,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You will wander the earth as the most pathetic and sad organism in existence searching for meaning. At the end of the day though, there isn't any, you're just an empty husk with nothing to lose, might as well gamble your life away...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287120/header.jpg?t=1789497077"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287120/header.jpg?t=1789497077",
+    "coop": false
   },
   {
     "appId": 2873990,
@@ -55231,8 +55213,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "After her mother's unexpected death, Megan receives a call about a mysterious inheritance awaiting her in the town of Pineville. With her work friend, Lenny, she embarks on a journey that should be simple, but quickly turns into a web of danger and deception.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288180/cf6956561ff7b5f41c3f21658eb04d0a416246cb/header.jpg?t=1794946906"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288180/cf6956561ff7b5f41c3f21658eb04d0a416246cb/header.jpg?t=1794946906",
+    "coop": false
   },
   {
     "appId": 3318380,
@@ -55339,8 +55321,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Operation: Strike &amp; Secure is a tactical and realistic FPS where every shot matters, designed for intense solo or team-based online combat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286280/header.jpg?t=1731949528"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286280/header.jpg?t=1731949528",
+    "coop": true
   },
   {
     "appId": 2499500,
@@ -55375,8 +55357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A multiplayer card battle game based on allusions from the Spring and Autumn Period of China, similar to the Three Kingdoms x style. This game is completely based on ancient Chinese idioms, which is inconvenient to translate, so you will not be able to play if you cannot understand Chinese.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287610/header.jpg?t=1731831028"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287610/header.jpg?t=1731831028",
+    "coop": false
   },
   {
     "appId": 3256870,
@@ -55762,8 +55744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "You are Krax Ca-caw’s new intern. Learn the craft of potion brewery, memorise the recipes, and become the next best potion maker. Fill the cauldron with the correct ingredients and stir. Don’t let it overflow!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286170/header.jpg?t=1732012911"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286170/header.jpg?t=1732012911",
+    "coop": false
   },
   {
     "appId": 3288430,
@@ -55825,8 +55807,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "NumX is a party-game with several mini-games, in which you play as a simple cube.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288190/header.jpg?t=1730958526"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288190/header.jpg?t=1730958526",
+    "coop": true
   },
   {
     "appId": 3243790,
@@ -55843,8 +55825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You're stranded on SPACEUM, a sprawling space base with a deadly alien parasite hiding in the shadows. To escape, you’ll need every ounce of energy you can find. Can you crack the code to freedom, or will you face down the monster that stands in your way? How far will you go to make it out alive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286190/header.jpg?t=1760041186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286190/header.jpg?t=1760041186",
+    "coop": false
   },
   {
     "appId": 2874210,
@@ -92158,7 +92140,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Outpath: First Journey is a prologue chapter of the main game, Outpath. An experimental clicker base building game. Craft, gather &amp; manage resources, build your base and buy more islands to exploit and expand!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2237980/header.jpg?t=1795371510",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2237980/header.jpg?t=1798037807",
     "coop": false
   },
   {
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Fight through a bloody WWII meat grinder. Cut scenes are cut. No handholding. No safe spaces. Every level is designed to be played hard and fast, with constant pressure and zero cinematic nonsense. If you survive, you will know what the obliteration universe is all about.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4305050/e7ccf2215a03d798872963387c22e36403e09a3a/header.jpg?t=1792767951",
+    "coop": false
+  },
+  {
+    "appId": 855010,
+    "name": "270 | Two Seventy US Election",
+    "kind": "free",
+    "genre": "Strategy",
+    "description": "Do you have what it takes to become President of the United States? Can you win the Two Seventy (270) Electoral Votes needed for victory in the US Election?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/855010/header.jpg?t=1592416385",
+    "coop": true
+  },
+  {
+    "appId": 742170,
+    "name": "Dr. Frank's Build a Boyfriend",
+    "kind": "free",
+    "genre": "Nudity",
+    "description": "Dr. Frank's Build-A-Boyfriend is a comedy BL visual-novel mixed with point-and-click adventure elements.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742170/header.jpg?t=1527727518",
     "coop": false
   }
 ];
