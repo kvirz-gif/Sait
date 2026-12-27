@@ -24299,8 +24299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is an imitation of a JRPG with a dual system of humans and tanks. In the ruined wasteland world, humans drive chariots to hunt down various monsters and hunt down powerful wanted criminals. These people are known as 'Metal Hunters' by the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338560/header.jpg?t=1784354757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338560/header.jpg?t=1784354757",
+    "coop": false
   },
   {
     "appId": 4345660,
@@ -33695,8 +33695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Experience a devastated Seoul, locked down after war and biochemical attacks. Craft cocktails from discarded food and alcohol to serve guests, earning their trust to uncover hidden stories. Explore abandoned subway lines modeled on the real Seoul system in this story-driven puzzle adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339410/f36b652c218b496fe461de909bc159b98352c5f6/header.jpg?t=1760526219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339410/f36b652c218b496fe461de909bc159b98352c5f6/header.jpg?t=1760526219",
+    "coop": false
   },
   {
     "appId": 4067540,
@@ -40395,15 +40395,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905020/4550c2653dcacec90979e819fa681eaf0ce78e34/header.jpg?t=1791407332"
   },
   {
-    "appId": 5169190,
-    "name": "Jingle Balls Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Jingle Balls in this free demo, a first-person co-op horror game for 1–4 players. Become a Christmas elf, search eerie homes for clues, choose the right gifts and deliver them without being caught. Work together to make it back safely.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169190/c7b410b63040e02466e0ef607c49925384266483/header.jpg?t=1797966734"
-  },
-  {
     "appId": 5294150,
     "name": "Broadband Architect Demo",
     "kind": "demo",
@@ -40528,15 +40519,6 @@ export const verifiedGames: Game[] = [
     "description": "(The demo contains the 8 first levels of Sisyphus inc.) Train Imps to push Jerry the Boulder, speak with various inhabitant of the Underworld, and resist the unpleased gods to free Sisyphus from his eternal punishment in a short incremental et narrative game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082160/c61dece0ed211c99de7e2bf142fe5202f0884b38/header.jpg?t=1791398391"
-  },
-  {
-    "appId": 5169730,
-    "name": "Below The Blades Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Climb, repair and survive Turbine 46 in a first-person horror game where every handhold matters. Survive a violent storm, manage your grip and stamina, and uncover what happened to the technician who came before you while trying not to get caught by what's crawling around the turbine.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169730/6c13bf97888bf9566bbe764d227df73460171352/header.jpg?t=1792445061"
   },
   {
     "appId": 5371630,
@@ -46313,8 +46295,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Aliya's Awakening: DOGE 2042 is a narrative-driven interactive cyberpunk adventure game with secrets, survival, and justice. Experience a deep, and personal story of Aliya, and with her point of view, explore the dystopian cyberpunk world through fun and immersive gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338000/header.jpg?t=1745143425"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338000/header.jpg?t=1745143425",
+    "coop": false
   },
   {
     "appId": 3533650,
@@ -46466,8 +46448,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Take on the roles of Cannoli, a crafty housecat, and Green Thing, a stranded alien engineer. As Green Thing, scavenge the house for parts to repair your UFO, or stop Green Thing from doing so as Cannoli!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338200/b8161a21aee2c5445c9731e6ee59a19ef5d7f817/header.jpg?t=1745720084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338200/b8161a21aee2c5445c9731e6ee59a19ef5d7f817/header.jpg?t=1745720084",
+    "coop": true
   },
   {
     "appId": 3622420,
@@ -49715,8 +49697,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Collect, trade, and explore a world of food-themed fun! &quot;Snackdown&quot; is a lighthearted collectible card game featuring over 60 unique cards, ready for trading and showcasing. Perfect for casual players and collectors alike!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338320/header.jpg?t=1740942802"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3338320/header.jpg?t=1740942802",
+    "coop": false
   },
   {
     "appId": 858770,
@@ -54008,8 +53990,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Millivolt is a third-person adventure puzzle game where you play as Robert Wattson, the tiny robot, navigating the mysterious inner world of a household microwave. Solve intricate puzzles and overcome mechanical obstacles to bring the appliance back to life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336440/header.jpg?t=1734333610"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336440/header.jpg?t=1734333610",
+    "coop": false
   },
   {
     "appId": 3340050,
@@ -54017,8 +53999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A chess-based global conquest game",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340050/header.jpg?t=1734320323"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340050/header.jpg?t=1734320323",
+    "coop": true
   },
   {
     "appId": 3148550,
@@ -54466,9 +54448,9 @@ export const verifiedGames: Game[] = [
     "name": "100 New Year Cats",
     "kind": "free",
     "genre": "Adventure",
-    "description": "🐾 Join the cutest adventure in the 🍾 New Year 🌲, full of cats! Explore the charming hand-drawn artwork of New Year🥂 themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340750/9fb1c9982bfdb50d92b0adaa2482d36f54002cc9/header.jpg?t=1798149088"
+    "description": "🐱 Find 100 cats hidden in one big hand-drawn picture. Look around, zoom in and click on every cat you see. 🎨 Play in color or in black and white, with no time limit. 🕵️‍♂️ Can you find them all?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340750/9fb1c9982bfdb50d92b0adaa2482d36f54002cc9/header.jpg?t=1798149088",
+    "coop": false
   },
   {
     "appId": 3153960,
@@ -54773,8 +54755,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Oh My Wrench is an endless driving game where you dodge obstacles and collect bonuses like extra lives, time-slowing hourglasses, and score-boosting coins. With increasing speed, dynamic weather, and a weekly global leaderboard, every run is a fresh challenge. Can you reach the top?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336280/header.jpg?t=1732883087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336280/header.jpg?t=1732883087",
+    "coop": false
   },
   {
     "appId": 3320070,
@@ -134900,6 +134882,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Control a two-headed snake, as you overcome a series of challenges in this puzzle game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752600/header.jpg?t=1635438804",
+    "coop": false
+  },
+  {
+    "appId": 764030,
+    "name": "Realm Revolutions",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Earning coins and resources is more fun than ever with this new idle game inspired by Swarm Simulator and Realm Grinder! Buy buildings and hire people, and be ready for a revolution! Your citizens will be very happy if you deal with their discontent, giving you a production bonus!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/764030/header.jpg?t=1690921422",
+    "coop": false
+  },
+  {
+    "appId": 758530,
+    "name": "Sprout",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Embark on a casual, botanical-puzzle-adventure. Make friends, learn new skills, solve puzzles, and become the mighty oak that you were always meant to be.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758530/header.jpg?t=1515182420",
     "coop": false
   }
 ];
