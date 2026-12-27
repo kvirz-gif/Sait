@@ -22251,15 +22251,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113450/add70fcd0d802907b8e111daf1ad5797284f11a6/header.jpg?t=1795612448"
   },
   {
-    "appId": 5172880,
-    "name": "Card Warrior Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Card Warrior is a wuxia roguelike card game combining martial arts and card mechanics. Play cards to strike, parry, counterattack, and strike relentlessly when you spot enemies’ flaws. Walk the path of a worrior. What kind of hero will you be?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172880/35f4a2530b2bf3087cb6330392e2b279ca5d34ac/header.jpg?t=1792457518"
-  },
-  {
     "appId": 5423240,
     "name": "Bat Flapper Demo",
     "kind": "demo",
@@ -32696,8 +32687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This 2.5d platformer blends the nostalgia of 90s shooters with modern gameplay mechanics and graphic design. Move using the keyboard, aim and fire with the mouse, kill everything that crawls of flies, get through mazes full of deadly traps, survive battles with robotic bosses and save the Earth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342480/header.jpg?t=1762363393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342480/header.jpg?t=1762363393",
+    "coop": false
   },
   {
     "appId": 2866420,
@@ -33767,8 +33758,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mall Manager Simulator: Prologue is a limited version of the full game to start running your local Mall now. Wishlist the full version to play the complete Mall Manager Simulator game. Design, build, and manage your own shopping center, where every decision you make impacts your success!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342580/header.jpg?t=1762420877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342580/header.jpg?t=1762420877",
+    "coop": false
   },
   {
     "appId": 2180040,
@@ -51056,8 +51047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SWIFT STRIDERS is a parkour game using unreal engine 5 latest technologies it has freeruning, vaults, tic tac, flips, climbing and more, there are also multiple maps to play so you wont get bored. There are multiple characters to chose from.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341100/header.jpg?t=1750947426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341100/header.jpg?t=1750947426",
+    "coop": false
   },
   {
     "appId": 3457490,
@@ -51497,8 +51488,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Spook Game is a 2D action endless game where the challenge is to survive increasing waves of enemies while advancing as far as possible. With pixel art visuals and a dark atmosphere, players face creatures like ghosts and zombies in an environment inspired by classic horror.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341610/header.jpg?t=1743433847"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341610/header.jpg?t=1743433847",
+    "coop": false
   },
   {
     "appId": 2927380,
@@ -53747,8 +53738,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Imaginary Chaos Fight brings intense 2D PvP battles with six unique characters, each with special abilities allowing for diverse combat strategies. Explore different styles, master your tactics, and face off against opponents to prove who is the true champion.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341620/header.jpg?t=1743433877"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341620/header.jpg?t=1743433877",
+    "coop": true
   },
   {
     "appId": 3047500,
@@ -54080,8 +54071,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become Cillian Cade, a pirate thief who’s in over his head after a heist gone wrong. After stealing a magical gauntlet possessed by the spirit of a pirate lord, the duo set out to find an ancient vault. Outwit and outplay the crew of a malicious pirate captain who wants the treasure all for himself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341750/header.jpg?t=1734109864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341750/header.jpg?t=1734109864",
+    "coop": false
   },
   {
     "appId": 2661260,
@@ -54386,8 +54377,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "First of all, the game has level play, players need to start from level 1, by doing tasks, after completing the task to move up to the next level, directly to the full level. Then there's construction, agriculture, industry, military.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342270/header.jpg?t=1733843500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342270/header.jpg?t=1733843500",
+    "coop": false
   },
   {
     "appId": 3196080,
@@ -102734,7 +102725,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a free version of Smart Factory Tycoon, a game inspired by Little Big Workshop introducing the first productions. Smart Factory Tycoon is a tycoon management game where you design your dream factory with robots, plan all steps of production, research new technologies and become a tycoon!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810980/header.jpg?t=1795371945",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810980/header.jpg?t=1798038434",
     "coop": false
   },
   {
@@ -103158,7 +103149,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377260/70508f4dd1a0dad973e1239814a4334a3ec9d2d7/header.jpg?t=1797270350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377260/b58e93175c9fb7c0bb9cd314b43bc5887fd4d9e7/header.jpg?t=1798286687"
   },
   {
     "appId": 5189490,
@@ -103365,7 +103356,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Thunder Tier One is a realistic top-down shooter where you join an elite special operations team tasked with stopping a dangerous terrorist organization wreaking havoc across the fictional Eastern European country of Salobia.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377300/header.jpg?t=1785736531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377300/header.jpg?t=1798036417"
   },
   {
     "appId": 1751980,
@@ -126129,15 +126120,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5170640,
-    "name": "BWAG Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Blast through a ridiculous pixel-art Wild West in BWAG, a fast-paced vertical-scrolling arcade shooter. Dodge bullets, gun down angry vegetables, chase high scores, hit Cheekpoints, and get a taste of the crude comedy and chaos of the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5170640/d8c977b41d9d3bb2629d15f424515ab6597de936/header.jpg?t=1788284851",
-    "coop": false
-  },
-  {
     "appId": 5000160,
     "name": "ToadPonds Demo",
     "kind": "demo",
@@ -134900,6 +134882,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Embark on a casual, botanical-puzzle-adventure. Make friends, learn new skills, solve puzzles, and become the mighty oak that you were always meant to be.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758530/header.jpg?t=1515182420",
+    "coop": false
+  },
+  {
+    "appId": 3655410,
+    "name": "Makuta Stories Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655410/ba23d4bf935e4669d5cf6f2126adcccb564888d3/header.jpg?t=1770746421",
+    "coop": false
+  },
+  {
+    "appId": 4289010,
+    "name": "ANARIA: Reborn Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289010/7768e060e9f71a887ad6d006d33500609b1521a3/header.jpg?t=1770879097",
     "coop": false
   }
 ];
