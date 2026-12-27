@@ -47888,8 +47888,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DOTS Survivors is a casual action game where you play as an astronaut exploring the cosmos fending off hostile aliens along the way! As you progress through each run you can choose from a selection of futuristic weapons that can be leveled up to increase power!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326810/header.jpg?t=1756840675"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326810/header.jpg?t=1756840675",
+    "coop": false
   },
   {
     "appId": 2869600,
@@ -50678,8 +50678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join this multiplayer cooperative PVE tank shooting game, drive famous vehicles from the Cold War, and have the opportunity to fight side by side with players around the world. Now, start the engine, the order will come later!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327950/header.jpg?t=1752170683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327950/header.jpg?t=1752170683",
+    "coop": true
   },
   {
     "appId": 3460340,
@@ -51308,8 +51308,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "HARCA is an accessible rhythm game platform where players can upload their own music, create custom charts, and compete on global leaderboards. With just five keys, players can immerse themselves in unique songs and daily updated rankings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328530/header.jpg?t=1743233603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328530/header.jpg?t=1743233603",
+    "coop": false
   },
   {
     "appId": 3396030,
@@ -54170,8 +54170,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A visual novel game set in “London at the end of the 19th century” and “modern Tokyo”. The game depicts a love episode between you and a male suspect that “Watson-kun,” the assistant of a famous detective (you), witnesses while investigating a threatening letter sent by Jack the Ripper.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328260/header.jpg?t=1775558586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328260/header.jpg?t=1775558586",
+    "coop": false
   },
   {
     "appId": 3286080,
@@ -54638,8 +54638,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lyra Convolution : The Future of Gaming is Here",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328230/header.jpg?t=1733238002"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328230/header.jpg?t=1733238002",
+    "coop": true
   },
   {
     "appId": 3322380,
@@ -55187,8 +55187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Apricity is a top-down shooter party game for 1-4 players. 11 character classes. Arcade-style gameplay with a text-adventure driven roguelike mode and a score attack endless mode.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327370/header.jpg?t=1773002186"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3327370/header.jpg?t=1773002186",
+    "coop": true
   },
   {
     "appId": 3255310,
@@ -68050,15 +68050,6 @@ export const verifiedGames: Game[] = [
     "description": "A synthwave space tile‑breaker. Hit the ball. Stack powerup cards at the right moments to clear the screen in the fastest time. Or just chill and space out to the synthwave soundtrack beats.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073700/8b9a2ac6b943604875f2eba5331eb24a027b4687/header.jpg?t=1788312046"
-  },
-  {
-    "appId": 5164020,
-    "name": "STEEL GULLET Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Build a massive factory aboard a moving ark. Melt, separate, and refine chaotic scrap using realistic thermodynamics. Process materials by mass instead of items, craft based on material properties, and optimize complex production lines in strictly limited space.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164020/4c3cf96f66f26f1fc5cd5aa72c2e55dda86d182f/header.jpg?t=1793285653"
   },
   {
     "appId": 5035040,
@@ -124599,15 +124590,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5162810,
-    "name": "Worm Capitalist Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Worm Capitalist is an incremental game about raising hungry worms, watching them devour everything pixel by pixel, and turning their poop into profit. Feed them, expand your colony, unlock upgrades, boost production, automate the process, and keep growing until the whole world is on the menu.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162810/f2a4bdf94463cd3b8f2e40384113c3dc7140edce/header.jpg?t=1796054297",
-    "coop": false
-  },
-  {
     "appId": 5049690,
     "name": "Pixel Ball Demo",
     "kind": "demo",
@@ -134900,6 +134882,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "With its easy to pick up play style, open world player versus player with high stakes for those daring to partake, and its focus on simple yet tactical combat, social aspects, trade skills, procedurally generated dungeons and quality over quantity quests, it is sure to have something for everyone.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640150/header.jpg?t=1572914640",
+    "coop": false
+  },
+  {
+    "appId": 4338390,
+    "name": "FROST: Quiet Light Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Guide thousands of glowing little creatures home by drawing paths through calm, living puzzles.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338390/407a6fe915b66826513685babb93dac107a905d9/header.jpg?t=1772007336",
+    "coop": false
+  },
+  {
+    "appId": 4398000,
+    "name": "Paklyx Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398000/d9d9ba21fbb3ff4125f0735e7622e3358681d1a5/header.jpg?t=1770803799",
     "coop": false
   }
 ];
