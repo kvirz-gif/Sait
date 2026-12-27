@@ -5560,8 +5560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Capture enemy cards and conquer the board in a free-to-play tactical card game inspired by ancient mythology. Build your deck of gods, warriors, and mythical creatures, then outmaneuver your opponents in solo or online PvP battles where every placement matters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249730/d0ae95e0f7e72856a5b38091d89337d429311e6e/header.jpg?t=1795222752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249730/d0ae95e0f7e72856a5b38091d89337d429311e6e/header.jpg?t=1795222752",
+    "coop": true
   },
   {
     "appId": 5639980,
@@ -51361,8 +51361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hunt, strangle, and eat your prey to grow and dominate the arena in this thrilling twist on classic Snake gameplay. Face off against player-controlled rats in the intense VS mode and watch your tail—the rats can bite back!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249320/header.jpg?t=1786635213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249320/header.jpg?t=1786635213",
+    "coop": true
   },
   {
     "appId": 3425700,
@@ -55717,8 +55717,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fling with a Tiefling is a short fantasy romance visual novel that follows you, an adventurer whose journey is about to come to an end. With tonight potentially being the last night with your treasured Tiefling companion Karrus, how will you spend it with him?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249540/header.jpg?t=1755555805"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249540/header.jpg?t=1755555805",
+    "coop": false
   },
   {
     "appId": 3199930,
@@ -57913,8 +57913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“Corporate Cut” is a satirical adventure set in a bizarre hair-obsessed magazine company. As the new intern, you’ll experience the struggle to fit in while exploring the boundaries between conformity and innovation. Expect intricate lore, experimental game design, and of course… many hair puns!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250150/header.jpg?t=1729865627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250150/header.jpg?t=1729865627",
+    "coop": false
   },
   {
     "appId": 3256900,
@@ -57931,8 +57931,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Math Dash is a fast-paced, educational runner where you solve math problems to evade a chasing teacher. Master quick thinking, collect coins, and tackle procedurally generated levels in this colorful, fun-filled challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249360/header.jpg?t=1729817188"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249360/header.jpg?t=1729817188",
+    "coop": false
   },
   {
     "appId": 3066490,
@@ -58417,8 +58417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tombstone Tally is a cross between bingo and a scavenger hunt where you check off squares based on ridiculous tombstones. Play with your friends! Smack them around with a shovel and challenge them on three maps, including a fast paced arena mode!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249060/header.jpg?t=1729002361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249060/header.jpg?t=1729002361",
+    "coop": true
   },
   {
     "appId": 3202770,
@@ -58498,8 +58498,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Little Warriors team includes gameplay such as character development, material collection, equipment synthesis, and challenging bosses. The game allowing players to form battle teams according to their preferences and freely switch between controlled characters during battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249790/header.jpg?t=1728889164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249790/header.jpg?t=1728889164",
+    "coop": false
   },
   {
     "appId": 3247280,
@@ -58705,8 +58705,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Traveller's Hymn is a top-down, grid-based, open-world adventure game. Explore a vast land, battle monsters, collect loot, help locals and cook hearty meals while unraveling the mystery behind the land's curse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249180/header.jpg?t=1728404612"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3249180/header.jpg?t=1728404612",
+    "coop": false
   },
   {
     "appId": 2598980,
@@ -68796,15 +68796,6 @@ export const verifiedGames: Game[] = [
     "description": "Your burger was stolen. Now everyone pays. Dash through fast-paced retro-inspired levels, chain kills to survive, unlock new weapons and upgrades, battle dangerous mafia enemies, and fight your way to the final boss in this adrenaline-fueled FPS.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085860/fb3009555157727843dc36f552124e699fac9886/header.jpg?t=1798043300"
-  },
-  {
-    "appId": 5120060,
-    "name": "Warrior Quest Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "What would you say to a goblin if you could speak to it in your own words? Bribe it, lie to it, threaten it... or just chop its head off. Warrior Quest is an old-school dark-fantasy dungeon crawler where you can fight, sneak, bluff, or bargain your way through. Whatever you do, roll well!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/99da0017b7dc97fb2146d7d1384e2da21860a5fb/header.jpg?t=1797356018"
   },
   {
     "appId": 5070230,
@@ -84095,7 +84086,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "1990. End of an era. Glam metal is on the ropes and one band is thrashing the local music scene. Fight for freedom from the mediocrity of your high school life, turning foes into fans while making lyrical choices during battle to create your own rock anthems. Turn-based tactics turned up to eleven!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831790/cce8b33323fc3291cb3370c5120d284231a19927/header.jpg?t=1797525372"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831790/cce8b33323fc3291cb3370c5120d284231a19927/header.jpg?t=1797928195"
   },
   {
     "appId": 4855470,
@@ -84239,7 +84230,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Hi, down for some bugs and unfinished features? Perfect! Play our community game, craft your world, be part of the development and have fun! We create what we want. Thanks, let's make a cool game together! :)",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/3efce0eb760c7dd52666d73a46d4574af77d73b5/header.jpg?t=1797870698"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4879040/109762d9d8d221850bef9226cb75cd080fdafcc5/header.jpg?t=1798075345"
   },
   {
     "appId": 4858920,
@@ -126119,15 +126110,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5119110,
-    "name": "Super Piotr Deluxe Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Dive into the complete gameplay loop of Super Piotr Deluxe: Explore the first level theme, master procedural runs, and unleash six different weapons against enemy hordes precision platforming meets neon bullet-heaven chaos!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119110/b05cc6a250f9d310d8b224a335d5d0ee3a01f3cf/header.jpg?t=1794710223",
-    "coop": false
-  },
-  {
     "appId": 2795860,
     "name": "Looking For Cats In a Badly Drawn Forest",
     "kind": "free",
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Progetto Ustica is a serious game that aims at keeping alive the memory of one of the most tragic events in recent Italian history. It is a short exploratory experience created for PC/MAC and, soon, supporting Oculus Rift VR and HTC Vive.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/696430/header.jpg?t=1750783835",
+    "coop": false
+  },
+  {
+    "appId": 4374500,
+    "name": "The Caribou Trail Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The WWI story where your goal isn’t to kill, but to survive. In the still trenches, three soldiers learn the harsh truth of war: reckless missions, digging trenches, collecting dog tags and ghostly whispers in the dark. Home before the leaves fall, they thought.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374500/9041710b870ee917aeaa49a36986f4d3edc24720/header.jpg?t=1772573604",
+    "coop": false
+  },
+  {
+    "appId": 2145180,
+    "name": "Tales of Meadows | DEMO",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "XIII century. Eastern Europe is torn between new beliefs and old rites. Learn about the events that will change Philip - once a kind and naive young man - and turn his path into a story of pain and bitterness.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2145180/ae0c464d0e944d3c2efa8fbc806a25569bc57154/header.jpg?t=1790460497",
     "coop": false
   }
 ];
