@@ -1327,8 +1327,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gather your friends and dive into the action-packed Battle Royale, Squad Fight, or Hot Zone like there's no tomorrow! Blood Strike offers a wide range of playable Strikers, each with a unique active and passive ability letting you deploy drones, shield walls and everything in between.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199170/header.jpg?t=1793072025"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199170/header.jpg?t=1793072025",
+    "coop": true
   },
   {
     "appId": 4252340,
@@ -38050,8 +38050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Saga of Guardians is a unique collectible card game and auto battler. Build YOUR deck, place your cards strategically and climb the ranks in the PVP Arena.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200210/header.jpg?t=1755158774"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200210/header.jpg?t=1755158774",
+    "coop": true
   },
   {
     "appId": 3887140,
@@ -41596,8 +41596,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "SSA is a 5v5 twin-stick shooter MOBA with vehicular combat in a fully destructible city. Fight huge swarms, complete missions, and blast through buildings to ambush your enemies. Positioning matters and every shot is a skill shot!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199180/7f658b2da24abb7ce73738a08e33450f10b44740/header.jpg?t=1757573482"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199180/7f658b2da24abb7ce73738a08e33450f10b44740/header.jpg?t=1757573482",
+    "coop": true
   },
   {
     "appId": 3749980,
@@ -44154,15 +44154,6 @@ export const verifiedGames: Game[] = [
     "description": "A cute, real-time cookie factory puzzle. Animal customers keep pouring in, but you only have a few machines. Place them, link them to the ovens with rails, and bake the cookies your customers want. Can you fill every order on time?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330120/a64af22d213643ec2b0f7f20505ad5fbd155cc29/header.jpg?t=1796886325"
-  },
-  {
-    "appId": 5088370,
-    "name": "BeBalance Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Balance a broom on one finger and negotiate with gravity. Move the mouse, correct each wobble, charge a flick, and survive wind, parrots, and questionable physics. Balance may be a skill—or simply the art of not falling yet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088370/5aa373fea3c19c61870b99299e04428c8d7c4f2a/header.jpg?t=1791341098"
   },
   {
     "appId": 5319800,
@@ -50164,8 +50155,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Trapped in a nightmarish mannequin factory where reality itself is shattered, unravel the secrets of Mirrored Phantoms. Explore a deeply atmospheric world, solve the mystery of the mirror shards, and survive the terrors that await in this slow-burning, first-person horror experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200130/header.jpg?t=1741969880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200130/header.jpg?t=1741969880",
+    "coop": false
   },
   {
     "appId": 3398370,
@@ -55789,8 +55780,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Legends of Boom is a fast-paced RTS-Lite Battle game. Collect and upgrade cards, and challenge both human and AI opponents online, all while experiencing over 4 hours of commentary by our vice-laden puppet sportscaster, Flip Rimrod (voiced Tim Kitzrow, legendary NBA JAM announcer)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199930/header.jpg?t=1745870730"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199930/header.jpg?t=1745870730",
+    "coop": true
   },
   {
     "appId": 3146710,
@@ -58831,8 +58822,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Every time you die, a new story begins. In this prologue to Security: The Horrible Nights your job is to monitor the hospital and fix problems when they happen. Every night, a new horror tale based on fans’ ideas will unfold.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199440/header.jpg?t=1728391925"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3199440/header.jpg?t=1728391925",
+    "coop": false
   },
   {
     "appId": 2919340,
@@ -59812,8 +59803,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deathly Dominion is an intense survival game where players face endless hordes of zombies in a post-apocalyptic world. Each wave brings new challenges, requiring quick skills and well-thought-out strategies to survive. An immersive and challenging game for fans of the genre.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200580/header.jpg?t=1731517748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3200580/header.jpg?t=1731517748",
+    "coop": false
   },
   {
     "appId": 3165610,
@@ -73996,7 +73987,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person shooting sports sim from the developers of World of Guns. Collect hundreds of realistic firearms and accessories, beat practical shooting and tactical training campaigns, set global high scores, and build your own ranges!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1678150/8f0f0a1b624e712b242f5da7b27a3bc0ef96a40d/header.jpg?t=1780850512",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1678150/8f0f0a1b624e712b242f5da7b27a3bc0ef96a40d/header.jpg?t=1798326232",
     "coop": false
   },
   {
@@ -74437,7 +74428,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Create your ninja, master jutsu, and rise in the ultimate ninja saga RPG!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2774480/header.jpg?t=1745851446",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2774480/header.jpg?t=1798004804",
     "coop": true
   },
   {
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Kingchariots is a blockchain electronic competitive game, which takes chariots as the main operating body of the game and carries out 5-5 antagonistic competitive games. In the game, there are various types of chariots. From the type of tracked tank to the type of wheeled car, each chariot will carry different weapons and skills.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987980/header.jpg?t=1545622286",
+    "coop": false
+  },
+  {
+    "appId": 4422610,
+    "name": "NPC Simulator Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "NPC SIMULATOR is a game where you can finally become that boring NPC! No swords or spells. Your job is to give out quests, fix crooked textures, and do whatever it takes to keep players from reporting bugs. Hang in there!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4422610/5f61d2614d98c779df0d2e2286f9dd332e22a23d/header.jpg?t=1771868056",
     "coop": false
   }
 ];
