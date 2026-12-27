@@ -46834,8 +46834,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fair and Square is a fast-paced bullet hell platformer roguelike where everything revolves around squares. Survive relentless enemy waves, upgrade your skills in the shop, and face epic bosses. Customize your playstyle, adapt on the fly, and prove your mastery in this chaotic challenge!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214070/header.jpg?t=1744129853"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214070/header.jpg?t=1744129853",
+    "coop": false
   },
   {
     "appId": 3593190,
@@ -47590,8 +47590,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A fantasy strategy game that combines collectible card and board game mechanics. Build custom decks, choose powerful heroes, and engage in tactical, turn-based battles in competitive PvP leagues and battlefield tournaments.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214120/header.jpg?t=1742974514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214120/header.jpg?t=1742974514",
+    "coop": true
   },
   {
     "appId": 3529330,
@@ -49212,15 +49212,6 @@ export const verifiedGames: Game[] = [
     "description": "Tank Mates is a chaotic physics-based co-op platformer where one or two players share a single tank to tackle a brutal military obstacle course. Coordinate, survive deadly obstacles, and try not to destroy your friendship.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298020/56b513d4e9a71093f47530a8811638f68c700451/header.jpg?t=1793015166"
-  },
-  {
-    "appId": 5097880,
-    "name": "Timberline Factory Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A realistic sawmill automation and management sim, played from a top-down view and made by a real sawmill worker. Logs are physics objects that roll, collide and jam your conveyors. Automate production lines, fight dirt and wear, master the market and turn waste into energy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097880/4ebef50ca453c969c296f289f12bbe7c60d789e7/header.jpg?t=1798139572"
   },
   {
     "appId": 5212370,
@@ -53971,8 +53962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "ChatBattlers is the ultimate Twitch-integrated brawl where slimes can be cute... or downright fierce! Customize your slime with outrageous skins &amp; rare collectibles. Jump into chaotic, action-packed battles against everyone in chat, and flex your style. Will your slime be the last one standing?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3213390/header.jpg?t=1734554213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3213390/header.jpg?t=1734554213",
+    "coop": false
   },
   {
     "appId": 3301090,
@@ -55195,8 +55186,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Abyss Pact is an adventure fighting RPG,where you become a talented heroic warrior to protect the last remaining pure land, and embark on your own legendary path!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214430/header.jpg?t=1732263585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214430/header.jpg?t=1732263585",
+    "coop": true
   },
   {
     "appId": 3267090,
@@ -57958,8 +57949,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Backrooms: Found Footage is a single-player horror game where you are the main character trying to survive the Backrooms. Curiosity wins and you decide to explore this weird place that you got trapped in. What could go wrong?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215190/38abc1442750bc046e3425531d5c5db20ceb0a2d/header.jpg?t=1762523185"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215190/38abc1442750bc046e3425531d5c5db20ceb0a2d/header.jpg?t=1762523185",
+    "coop": false
   },
   {
     "appId": 3253700,
@@ -59101,8 +59092,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a brush treasure adventure game across the heavens. The protagonist awakens his powers and freely passes through different planes such as Xiuxian, history, Wuxia, magic, and future. Collect equipment, spirits, characters and cheats distributed across all planes through battle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214000/header.jpg?t=1729351226"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214000/header.jpg?t=1729351226",
+    "coop": false
   },
   {
     "appId": 3152590,
@@ -59308,8 +59299,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The year is 2025. You are The Visitor, one of the Seven. Your mission is to locate the Zero Point and stabilize it before it’s too late. Fail, and it will be THE END for all realities.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3213300/724183c8c63145872ab322f2a8f028ebf284faec/header.jpg?t=1793385934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3213300/724183c8c63145872ab322f2a8f028ebf284faec/header.jpg?t=1793385934",
+    "coop": true
   },
   {
     "appId": 3139190,
@@ -73190,15 +73181,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078480/52da204cf059ac6c2d2870756ded76bda4d00e6b/header.jpg?t=1797369582"
   },
   {
-    "appId": 5097860,
-    "name": "Bridgelands Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Bridgelands is an action roguelite where you embark on expeditions with Flora across mysterious islands. Choose your routes, face dangerous creatures, and combine powerful perks to create a new build with every journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097860/0fe02bcb18b5940c8a3de74345f99cfac480975e/header.jpg?t=1790971475"
-  },
-  {
     "appId": 5098210,
     "name": "Idland Demo",
     "kind": "demo",
@@ -73215,15 +73197,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099400/84a842e9399e7fe9ff5a44b10fbcec67c330ed03/header.jpg?t=1787077306"
-  },
-  {
-    "appId": 5097870,
-    "name": "Governor Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Governor demo: you run a central bank. The full tutorial plus ten years of free play in the “Calm Waters” scenario. Three Carlin–Soskice equations under the hood, every lever unlocked from the start — your policy, your consequences.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097870/9cf0ccd42fe49e5666ce21c839963302c4655620/header.jpg?t=1787299169"
   },
   {
     "appId": 5097210,
@@ -76796,7 +76769,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Discover Dienna, a young reaper tired of dealing with troubled souls, who prefers to challenge them with trials where their lives are at stake. A platformer and Die and Retry runner game featuring multiple branching paths and alternative endings, hand-drawn in the style of a lightly animated.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968080/472b12e096fbf9f9fd54700855758a8ad7b78904/header.jpg?t=1792135525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968080/472b12e096fbf9f9fd54700855758a8ad7b78904/header.jpg?t=1798118391"
   },
   {
     "appId": 5001960,
@@ -77101,7 +77074,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The Few Nights More is a roguelike turn-based RPG based in a world where Vampire Lords seek to conquer lost territories and their place in the world. Design and defend your stronghold, slay your enemies with traps, and fulfill your Lord’s true potential, slowly conquering what is rightfully yours.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713070/header.jpg?t=1795370188",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713070/header.jpg?t=1798036611",
     "coop": false
   },
   {
@@ -77146,7 +77119,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This free version of the United Penguin Kingdom covers the content from one year of in-game time. A city-building game where you build a penguin settlement and satisfy the various needs of your penguins while dealing with seals and killer whales.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635360/header.jpg?t=1795381309",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2635360/header.jpg?t=1798039951",
     "coop": false
   },
   {
@@ -77254,7 +77227,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🏮🐈 100 Asian Cats - Join the cutest adventure in the Asia! 😻 🌸 Explore the charming hand-drawn artwork of Asian temples 🏯 as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667970/header.jpg?t=1762960315",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667970/header.jpg?t=1798231260",
     "coop": false
   },
   {
@@ -103644,15 +103617,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369610/769784910994232537673213a1501b1165306742/header.jpg?t=1791367064"
-  },
-  {
-    "appId": 5097680,
-    "name": "Kill King 2D Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Kill King 2D is a dark fantasy 1v1 tactical auto-battler. Secretly queue orders and spend Action Points, then watch your pieces carry out the plan on their own. Evolve your army, outpredict your rival, and kill the enemy King.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097680/3c97e413255e55370bd123699269441b92fe2ad4/header.jpg?t=1792584096"
   },
   {
     "appId": 5377260,
@@ -134899,6 +134863,42 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A Show of Kindness is a three-act VR experience through which the user navigates an unfolding story frozen in time, crafted with meticulous detail by concept artist Peter Chan using a custom build of Tilt Brush.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974840/header.jpg?t=1542303235",
+    "coop": false
+  },
+  {
+    "appId": 4282040,
+    "name": "The Weeping Swan: Ten Days of the City's Fall Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Survive a 10-day demon invasion during the 1645 Yangzhou Massacre. As a mad scholar, protect an innocent girl while unraveling a courtesan's tragic death. This visual novel weaves brutal survival with beautiful memories of a lost Ming romance, ultimately finding hope in the darkness.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282040/436d862ce238ec3bd974caec611cecef46726606/header.jpg?t=1787548848",
+    "coop": false
+  },
+  {
+    "appId": 4211200,
+    "name": "Goob Wants an Android Girlfriend Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "A short puzzle game about fixing cute androids as you search for a girlfriend!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4211200/a2e23c7af076e17f1f7ae26eb016148e8eb4db73/header.jpg?t=1778137525",
+    "coop": false
+  },
+  {
+    "appId": 4405980,
+    "name": "Cleaning Raccrew Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Be the last Raccoon standing in Cleaning Raccrew! Claim your spot at the very top and get your paws on the coveted golden broom, even if you have to push your friends onto the cold water below to do it!Putting the Crew in RaccrewPlay with up to 3 friends in this 4 player, free-for-all game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405980/c85b65013ba46d35f0fc6b60ee24ce08b5aa49b0/header.jpg?t=1793844396",
+    "coop": true
+  },
+  {
+    "appId": 3724850,
+    "name": "Shadow Rasa Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Shadow Rasa is a 3rd person, sci-fi, stealth action, rogue-lite. You’ll infiltrate this virtual world by sneaking and climbing past traps and cameras, killing guards with weapons you find and unlock. Hacking terminals to reveal maps, open doors, steal data, and gain intel to complete your mission.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724850/0d18d54218dcbb23d7630184651fb961e5f0a4fa/header.jpg?t=1771831512",
     "coop": false
   }
 ];
