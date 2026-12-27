@@ -7352,8 +7352,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run, jump and slide with style in Sweet Swipe! An exciting 2D platformer with simple controls, parkour-inspired movements, hand-drawn street art, an original soundtrack and a vibrant story of courage, resilience and justice.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323980/9388a6e2a4855b15605fa7e43903f8a3bf6b4684/header.jpg?t=1792591211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323980/9388a6e2a4855b15605fa7e43903f8a3bf6b4684/header.jpg?t=1792591211",
+    "coop": false
   },
   {
     "appId": 5462510,
@@ -28385,8 +28385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Step into the paws of an unlikely hero and journey through the toy chest! In Teddy Knight, a physics-based action roguelite, you play as Teddy, a brave stuffed knight on a mission to save the toy world from evil. Engage in fast-paced combat with unique “bounce” mechanics in a dark toy universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325200/header.jpg?t=1774550544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325200/header.jpg?t=1774550544",
+    "coop": false
   },
   {
     "appId": 4182060,
@@ -41678,8 +41678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A third-person narrative adventure game that blends exploration, puzzle-solving, and impactful choices. Players investigate mysteries, interact with characters, and make decisions that shape the course of the story, immersing them in a journey between the real and the supernatural.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3324240/8797ff70ab9017515e926692a288f4265feb797e/header.jpg?t=1793989934"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3324240/8797ff70ab9017515e926692a288f4265feb797e/header.jpg?t=1793989934",
+    "coop": false
   },
   {
     "appId": 3642660,
@@ -44299,15 +44299,6 @@ export const verifiedGames: Game[] = [
     "description": "Click on rocks. Dig for ores, smash through boulders and sell precious minerals on a market. Use your hard-earned cash to unlock upgrades, buy better equipment, and expand your operation. Hire workers, customize theirs uniforms, and automate your growing mining empire.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365590/4207905594f599b270022bd566706cbbe815c68c/header.jpg?t=1798247615"
-  },
-  {
-    "appId": 5160320,
-    "name": "White Christmas Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The full game offers multiplayer for up to 16 players. Explore its winter village solo in this demo across two in-game days: roll growing snowballs, build snowmen, throw snowballs and visit the Christmas market.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5160320/93ef5be4a409382efd95eada1fd5e20c069b2d94/header.jpg?t=1797952551"
   },
   {
     "appId": 5320950,
@@ -51002,8 +50993,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Engage in exciting magical rituals of life and death with Recitallion! Be it alone or as a team, use your spell cards' two effects in combination, manage your small deck, steal resources from your opponent and prevail against them in battles of strategy and reflex!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323310/header.jpg?t=1779365631"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323310/header.jpg?t=1779365631",
+    "coop": true
   },
   {
     "appId": 3419460,
@@ -51659,8 +51650,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Constantine Scores is a single-player heisting Sci-fi First Person Shooter. Upgrade your arsenal to gain more abilities, weapons, and perks to keep the playing field equal. Fight against three separate factions, spanning multiple contracts, and randomized multi-day campaigns.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325960/header.jpg?t=1743613266"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325960/header.jpg?t=1743613266",
+    "coop": false
   },
   {
     "appId": 3185020,
@@ -54350,8 +54341,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Crazy Dungeon is a third-person action roguelike. Choose your character and level, survive as long as you can, and level up your skills after each round! Try to improve your stats with every run!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323300/header.jpg?t=1791565424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3323300/header.jpg?t=1791565424",
+    "coop": false
   },
   {
     "appId": 3322370,
@@ -54656,8 +54647,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Blend_It gives players a simple black-and-white image. The image has a value of 1 for white and 0 for black. These color values are combined through three operators: multiplication, addition, and subtraction Make it a more complex image!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3322380/header.jpg?t=1733224140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3322380/header.jpg?t=1733224140",
+    "coop": false
   },
   {
     "appId": 3219090,
@@ -55016,8 +55007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An AI-driven murder mystery where you play as the killer. Deceive NPCs, shift suspicion, and outsmart the AIs to survive. Strategize late-night kills and morning conversations in a tense game of trickery and deception.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325660/header.jpg?t=1732298256"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3325660/header.jpg?t=1732298256",
+    "coop": false
   },
   {
     "appId": 3316210,
@@ -68104,15 +68095,6 @@ export const verifiedGames: Game[] = [
     "description": "Live the life of a footballer and play every match with cards. This free demo covers the first half of your debut season - card matches, jokers, transfers and all. Your progress carries over to the full game.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175070/8f14f32770cb8a6c14beaafd2d2aea792aab2e4a/header.jpg?t=1788293526"
-  },
-  {
-    "appId": 5161160,
-    "name": "La Bidouillerie Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A real electronics simulator: build a machine from an electromechanical kit, snap solenoids and gears onto a perforated chassis, wire the circuit, switch on. It moves, sparks or burns. Twelve missions, a 1970s pinball table, a sandbox; the dart machine and transistors come in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161160/cb8efb85ca831607eeef9c51057eb9cf4cd94732/header.jpg?t=1797525196"
   },
   {
     "appId": 5148860,
@@ -124995,15 +124977,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5161100,
-    "name": "モチカと七つの菓罪 体験版",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "You wake up as a rice cake... A dark fantasy RPG where you switch between mochi and human forms to fight. This demo covers Chapter 1 through the end of Chapter 2.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161100/501603bd8aa99e4175f0a13f6f948230b86533d8/header.jpg?t=1790445088",
-    "coop": false
-  },
-  {
     "appId": 5132240,
     "name": "VIRTUAL ENCORE Demo",
     "kind": "demo",
@@ -134900,6 +134873,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Create your own animal character, or even a monstrosity!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955260/2d4ce6192038d0f180f6f0200265da83d6fb9654/header.jpg?t=1771915115",
+    "coop": false
+  },
+  {
+    "appId": 772070,
+    "name": "Harvest Seasons",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Part farming game, party city building game, part idle/clicker game, Harvest Seasons is all about harvesting and growth. Gather up resources from your farmland and spend them on buildings and upgrading your city. And then upgrade your resources to get more. It's the circle of harvest!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/772070/header.jpg?t=1588966913",
+    "coop": false
+  },
+  {
+    "appId": 669740,
+    "name": "Tower Bombarde",
+    "kind": "free",
+    "genre": "Action",
+    "description": "If you can't shoot and there is a wall of turrets against you - you're not defenseless! Let your enemies kill each other!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/669740/header.jpg?t=1726142483",
+    "coop": false
+  },
+  {
+    "appId": 640150,
+    "name": "Tale of Toast",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "With its easy to pick up play style, open world player versus player with high stakes for those daring to partake, and its focus on simple yet tactical combat, social aspects, trade skills, procedurally generated dungeons and quality over quantity quests, it is sure to have something for everyone.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640150/header.jpg?t=1572914640",
     "coop": false
   }
 ];
