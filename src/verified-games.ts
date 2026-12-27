@@ -37762,8 +37762,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Relictus: Blackout is a grounded, tactical multiplayer shooter designed for players who crave a focused and intense combat experience. Combining the fast-paced action of classic shooters with deliberate, class-based gameplay, Relictus puts strategy and skill at the forefront of every match.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217820/4594334b5ebb96547e5f33b820f3a3f9512f030b/header.jpg?t=1771597167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217820/4594334b5ebb96547e5f33b820f3a3f9512f030b/header.jpg?t=1771597167",
+    "coop": true
   },
   {
     "appId": 3593410,
@@ -53782,8 +53782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cosmic Decode is a space game where you explore an unknown universe, solving puzzles and discovering the reason for your situation. Immerse yourself in an adventure full of mystery and challenges at every step.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217110/header.jpg?t=1734916979"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217110/header.jpg?t=1734916979",
+    "coop": false
   },
   {
     "appId": 2814000,
@@ -55384,8 +55384,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a journey through Taiwan’s rich history in 'Echoes of Formosa: Agent Reborn.' Play as Li Bin, a secret agent awakening in the prison of Stad Zeelandia, on the brink of war. Unravel mysteries, explore ancient streets, and reclaim lost memories in this immersive adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216860/header.jpg?t=1738642224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216860/header.jpg?t=1738642224",
+    "coop": false
   },
   {
     "appId": 2262170,
@@ -55987,8 +55987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Oliver, coming from a small town to London, seeks to improve his life and help his mother, who had an accident months ago. At the new newspaper, he discovers his creative and investigative potential, diving into a complex story. There, he grows closer to his enigmatic boss. Is he trustworthy?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216220/header.jpg?t=1754875644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216220/header.jpg?t=1754875644",
+    "coop": false
   },
   {
     "appId": 3224310,
@@ -57868,8 +57868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ananas is free Play-to-earn relaxing clicker game where you're gonna get pineapples to trade! Dropped/bought items has their use and have a fair chance to get bought for random value by dev on upcoming live streams, that's where Ananas differs!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217180/header.jpg?t=1732474387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217180/header.jpg?t=1732474387",
+    "coop": false
   },
   {
     "appId": 3236130,
@@ -59002,8 +59002,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An new indie MMORPG inspired by OSRS! Train, battle, quest, and explore a dynamic world. Solve puzzles, conquer dungeons, and fight epic battles. This game builds upon time-tested mechanics with barricades, fires, player controlled resources, endless raids, macroing, and a caravan system!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217360/header.jpg?t=1749653027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217360/header.jpg?t=1749653027",
+    "coop": true
   },
   {
     "appId": 2945900,
@@ -59326,8 +59326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Esports History: Prologue is a free RPG simulator about the era of the birth of eSports. Start from scratch and work your way up to an eSports career. Use your resources and time wisely to develop a unique character and win tournaments.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217120/header.jpg?t=1727355676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3217120/header.jpg?t=1727355676",
+    "coop": false
   },
   {
     "appId": 2476720,
@@ -77569,7 +77569,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Taora : Beginning offers the limited introduction experience to Taora : Survival, an open world survival game with unique character building and crafting. Build and upgrade your base, and survive the zombie apocalypse!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594640/header.jpg?t=1795372349",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2594640/header.jpg?t=1798039536",
     "coop": false
   },
   {
@@ -77857,7 +77857,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "⛄️🐈 Can you find 100 adorable cats hidden in 🎄Christmas streets? 🎅 Test your attention in this cozy 😸 charming hand-drawn 🎨 hidden object game. 100 Christmas Cats are waiting for you in the BEST hidden objects game! 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687190/header.jpg?t=1744907942",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687190/header.jpg?t=1798149223",
     "coop": false
   },
   {
@@ -126578,15 +126578,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5099640,
-    "name": "Something Something Spaceship Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099640/b90cfb4e21c4e5e47a6a862128de323550faa136/header.jpg?t=1788521804",
-    "coop": false
-  },
-  {
     "appId": 5198250,
     "name": "IT THINKS! - Build Your Own GPU Demo",
     "kind": "demo",
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Shadow Rasa is a 3rd person, sci-fi, stealth action, rogue-lite. You’ll infiltrate this virtual world by sneaking and climbing past traps and cameras, killing guards with weapons you find and unlock. Hacking terminals to reveal maps, open doors, steal data, and gain intel to complete your mission.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3724850/0d18d54218dcbb23d7630184651fb961e5f0a4fa/header.jpg?t=1771831512",
+    "coop": false
+  },
+  {
+    "appId": 908500,
+    "name": "crazy maze ~疯狂迷宫 ~ 狂った迷路 ~ Laberinto loco ~ Labyrinthe fou ~ Verrücktes Labyrinth",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Have you challenged the real maze? Welcome to the 3D maze game, take you into a huge maze world to find a way out, we have carefully designed 12 labyrinths, one is bigger than one, one is harder than one!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/908500/header.jpg?t=1640105724",
     "coop": false
   }
 ];
