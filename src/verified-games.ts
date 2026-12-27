@@ -53827,8 +53827,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tank Arena:Total Operation is a free MMO war game where you play as a commander, drive thousands of types of tanks, armored vehicles or helicopters on a massive battlefield engaging in 12v12 team-based battles against players globally. Enjoy the fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253830/15cc01074647bdd326917651da8c61c81665661c/header.jpg?t=1745503537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253830/15cc01074647bdd326917651da8c61c81665661c/header.jpg?t=1745503537",
+    "coop": true
   },
   {
     "appId": 3373390,
@@ -54673,8 +54673,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Push 3D is an online turn-based two-player board game, where the goal is to PUSH your opponent off the board!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253340/header.jpg?t=1764831839"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253340/header.jpg?t=1764831839",
+    "coop": true
   },
   {
     "appId": 2940620,
@@ -55294,8 +55294,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Spellbound Stumble is a 2v2 arena shooter with an active ragdolls. It uses a host and join multiplayer system to find games.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255310/header.jpg?t=1777221849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255310/header.jpg?t=1777221849",
+    "coop": true
   },
   {
     "appId": 1903990,
@@ -55402,8 +55402,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A sentient AI in 2084 faces a hacking adventure to survive. Play as Viravius and tackle 60 incredible levels to guide him towards his destiny that will change forever the world. 16 Different Player Armor, 5 Unique boss fight, Co-Op Campaign.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256870/2c27063bba343d87b33f00efcdaf899880dfc3f3/header.jpg?t=1788176614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256870/2c27063bba343d87b33f00efcdaf899880dfc3f3/header.jpg?t=1788176614",
+    "coop": true
   },
   {
     "appId": 3297310,
@@ -55654,8 +55654,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Help Ink, our hero, fight the evil that consumes the forgotten Library of Arga. Collect Knowledge and control your environment to explore this grandiose building, uncover secrets, and forge your own path in this adventure and puzzle game! But beware, your greed could lead you astray...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256730/header.jpg?t=1731837150"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256730/header.jpg?t=1731837150",
+    "coop": false
   },
   {
     "appId": 3307270,
@@ -57625,8 +57625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A survival roguelike where your weapons fight for you. Survive 30 minutes against endless enemy waves by crafting builds from weapons, items, and elemental reactions. Play solo or with up to 8 players. Every run is an opportunity, every decision is crucial.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255660/498c7749258e1a475162f1f39c24456de04b50d6/header.jpg?t=1788883573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255660/498c7749258e1a475162f1f39c24456de04b50d6/header.jpg?t=1788883573",
+    "coop": true
   },
   {
     "appId": 2719940,
@@ -57904,8 +57904,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In PalSync, control two characters who must move together at the same time. Face challenging levels where perfect synchronization is key to solving puzzles and overcoming obstacles. Test your coordination skills in this unique single-player experience!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253700/header.jpg?t=1729844880"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253700/header.jpg?t=1729844880",
+    "coop": false
   },
   {
     "appId": 3250150,
@@ -58300,8 +58300,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter an island infested with zombies and try to survive. Search and collect weapons to stay alive. Move stealthily to avoid being detected and take care of your resources. Handle melee or firearms weapons to clear areas and be able to sleep peacefully",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254440/header.jpg?t=1729271732"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254440/header.jpg?t=1729271732",
+    "coop": false
   },
   {
     "appId": 3234730,
@@ -58372,8 +58372,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Poly Fire is a tactical multiplayer team 1st person shooter. Using a variety of weapons and characters, you will battle with up to 32 players on Various maps . By managing your skills correctly, you will lead your team to victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255600/header.jpg?t=1732110992"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255600/header.jpg?t=1732110992",
+    "coop": true
   },
   {
     "appId": 3228230,
@@ -126803,15 +126803,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5121700,
-    "name": "Build & Bail Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121700/e56cfa6a6203d0c30916e8c828695f2d0b3577c5/header.jpg?t=1787940446",
-    "coop": true
-  },
-  {
     "appId": 2586330,
     "name": "Degradation: Kyomu's Fury - 劣化：キョムの怒り",
     "kind": "free",
@@ -127250,15 +127241,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "It's a cat puzzle game that solves using the direction of gravity.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517860/header.jpg?t=1762532475",
-    "coop": false
-  },
-  {
-    "appId": 5121800,
-    "name": "Circulo Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience the geometric chaos of Circulo for free. Survive increasingly intense waves, collect resources, upgrade your character and experience persistent progression in this limited version of the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121800/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788542052",
     "coop": false
   },
   {
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "Mini Battlegrounds is a multiplayer last-man-standing battle royale full of adrenaline-packed combat! With simple controls, this game is easy to pick up for new players, while maintaining a high skill cap to entertain the seasoned veterans of the genre.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/658470/header.jpg?t=1534993353",
     "coop": true
+  },
+  {
+    "appId": 4413980,
+    "name": "Twiggle’s Grove Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413980/6885eb4aa710ffdf68d2a528a7db6e5a1bac1020/header.jpg?t=1771507272",
+    "coop": false
+  },
+  {
+    "appId": 4315490,
+    "name": "The Eternal Life of Goldman Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "In this breathtaking platformer adventure, explore a vast hand-drawn Archipelago, inspired by ancient fables and depicted in classic frame-by-frame animation, and defeat a mysterious Deity.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315490/59cb06be4ce61b28fd7fc3db27f479c3fd69175f/header.jpg?t=1772089479",
+    "coop": false
   }
 ];
