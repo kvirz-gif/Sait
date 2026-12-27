@@ -3999,8 +3999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Survive the chaos of SCP Foundation! Step into a thrilling SCP horror experience with story-driven co-op, intense PvP Breach mode, and randomized maps. Play as Class-D, scientist, SCPs, and more, each role bringing unique challenges in an unpredictable, immersive facility.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257000/e40ce0c5cd53bfbb200f174851ae5cb5620ba4c2/header.jpg?t=1784918312"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257000/e40ce0c5cd53bfbb200f174851ae5cb5620ba4c2/header.jpg?t=1784918312",
+    "coop": true
   },
   {
     "appId": 3298520,
@@ -15496,8 +15496,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free vertical platformer - jump, climb, and race to the top! Navigate floating platforms above the clouds with fast-paced parkour movement. Find shortcuts, beat the clock, compete on the global leaderboard. Easy to learn. Hard to master. How high can YOU go?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258470/1c4ab0073e4f439a90d2f417a2bd06eab3a20f0e/header.jpg?t=1780780337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258470/1c4ab0073e4f439a90d2f417a2bd06eab3a20f0e/header.jpg?t=1780780337",
+    "coop": false
   },
   {
     "appId": 4428460,
@@ -53665,8 +53665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tomorrow’s Land is a free land Where Adventures Begin. It may not be the best game ever created, but it is surely the most fun. The game is not yet finished and is still in active development. – Phat",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258670/18313e644f228a95251ec40d0b0b3c48ec076090/header.jpg?t=1759365224"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258670/18313e644f228a95251ec40d0b0b3c48ec076090/header.jpg?t=1759365224",
+    "coop": true
   },
   {
     "appId": 3309620,
@@ -54862,8 +54862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Apple Ring is a free multiplayer online game. Players can win apples and become the winner in each match. Apples and rings are convertible, enhancing your community collection in the future. Real-time communication with others is possible during the game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258370/header.jpg?t=1732887791"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258370/header.jpg?t=1732887791",
+    "coop": true
   },
   {
     "appId": 3330460,
@@ -55825,8 +55825,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "An exciting spin game where players collect gun skins of different rarities. Spin to get random skins, from common gray to ultra-rare red. Track your collection in real-time and test your luck as you aim to collect all skins and find the rarest ones!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3261190/header.jpg?t=1795331322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3261190/header.jpg?t=1795331322",
+    "coop": true
   },
   {
     "appId": 3068100,
@@ -55978,8 +55978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "As the world is seen through a hungry lens, so does it's next victim see what they desire in their very own childish eyes. Burger Station is a tiny, spooky yet cute game about trying to get a single piece of candy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260090/header.jpg?t=1730837628"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260090/header.jpg?t=1730837628",
+    "coop": false
   },
   {
     "appId": 1792500,
@@ -57922,8 +57922,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Low ploy, linear, FPS shooter that is set in a simulation including physics based bullets and movement with a underlying story to discover. Sub0ptimal is a short game but has great replayability. Try to see how fast you can go!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256900/header.jpg?t=1788136898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256900/header.jpg?t=1788136898",
+    "coop": false
   },
   {
     "appId": 3249360,
@@ -58075,8 +58075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A collection of games by **GuiZ**, an independent game development studio dedicated to creating unique and entertaining experiences. Our goal is to develop games with passion, creativity, and dedication, bringing fun to all types of players.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257230/a6e8eb5092139f35616d65865a87ad4bac5733b9/header.jpg?t=1795092045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257230/a6e8eb5092139f35616d65865a87ad4bac5733b9/header.jpg?t=1795092045",
+    "coop": false
   },
   {
     "appId": 3194800,
@@ -58264,8 +58264,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help Astri find his data cards and beat levels to reach his ship, in this hard-to-finish platformer. Complete all the hand-crafted levels, finish as much as you can and become a god of the universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258800/header.jpg?t=1748129484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3258800/header.jpg?t=1748129484",
+    "coop": false
   },
   {
     "appId": 3239870,
@@ -69201,15 +69201,6 @@ export const verifiedGames: Game[] = [
     "description": "An Action Roguelite where Aggressive Play is Rewarded Handsomely! Explore a Non-Euclidean Dungeon filled with hidden mysteries in this oh so cute adventure about a catling and his sentient floating sword!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129100/c029484c9244bb911d952443af4397fb7b06890d/header.jpg?t=1795929032"
-  },
-  {
-    "appId": 5122730,
-    "name": "The Demon Lord's Maid Cafe Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Take my order, brother! The Demon Lord's Maid Cafe is a short cafe-themed incremental game about feeding slimes in a Maid Cafe. Buy upgrades, feed slimes, and take your Maid Cafe to the top.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122730/aa0b00db2d62e84ffe7ce06988da39afe522f190/header.jpg?t=1788970361"
   },
   {
     "appId": 5138680,
@@ -125831,15 +125822,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5123080,
-    "name": "CyberRushUasSimulator Demo",
-    "kind": "demo",
-    "genre": "Racing",
-    "description": "专业的无人机仿真模拟训练软件，为新手与进阶飞手提供安全、高效的训练平台。软件内置标准化科目考核体系，覆盖基础操作，训练场景；同时提供多套丰富逼真的训练环境，全方位还原真实飞行体验。软件支持键盘、手柄等多种操作方式，无需实体无人机即可完成从入门到精通的全流程训练，大幅降低学习成本与安全风险。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123080/86d565a544095c3cd28153536559fb3a86bc1f84/header.jpg?t=1789626687",
-    "coop": false
-  },
-  {
     "appId": 5223070,
     "name": "Fishcremental Demo",
     "kind": "demo",
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "In this breathtaking platformer adventure, explore a vast hand-drawn Archipelago, inspired by ancient fables and depicted in classic frame-by-frame animation, and defeat a mysterious Deity.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315490/59cb06be4ce61b28fd7fc3db27f479c3fd69175f/header.jpg?t=1772089479",
+    "coop": false
+  },
+  {
+    "appId": 871550,
+    "name": "Chicken Rider",
+    "kind": "free",
+    "genre": "Action",
+    "description": "In Chicken Rider you play as a polar bear who is fighting for an animal freedom. This time you have a new mission. You have to help chickens held in the chicken farm. Suit up and go! The chickens are waiting for your help!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871550/header.jpg?t=1792502444",
+    "coop": false
+  },
+  {
+    "appId": 856550,
+    "name": "Stabby Machine",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Fast-paced action survival game! Stay alive by collecting batteries, which are dropped by enemies. You must choose wisely how many enemies to spawn. Too few and you'll run out of batteries, but too many and you'll be overrun! HOW LONG CAN YOU SURVIVE??",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/856550/header.jpg?t=1667069437",
     "coop": false
   }
 ];
