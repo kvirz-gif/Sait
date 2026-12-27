@@ -47932,8 +47932,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "An immersive and strategic game experience focused on the management of a rugby club.The game combines tactical decisions with the management of the team, financial planning and competition in a world of rugby.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3204040/header.jpg?t=1742328726"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3204040/header.jpg?t=1742328726",
+    "coop": false
   },
   {
     "appId": 3531790,
@@ -51001,8 +51001,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Craft your strategy to outsmart your foes in the top-down marble game &quot;Cult of Persona.&quot; Build a formidable army and gather unique cards that embody historical figures from World War II. Immerse yourself in tactical gameplay as you harness the strengths of these personas to secure victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3202880/header.jpg?t=1740653351"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3202880/header.jpg?t=1740653351",
+    "coop": false
   },
   {
     "appId": 2613870,
@@ -55501,8 +55501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "How far can you go up? Play rock, paper, and scissors while riding an elevator with no maximum floor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205560/header.jpg?t=1763820296"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205560/header.jpg?t=1763820296",
+    "coop": true
   },
   {
     "appId": 3262570,
@@ -58489,8 +58489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Casino Box, a free multi-game front-end system, full of our classic casino games designed to be used in custom made cabinets by modders and makers. But the fun doesn’t stop there, it can also be enjoyed on a PC with 10 full casino games included!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3202770/header.jpg?t=1729000810"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3202770/header.jpg?t=1729000810",
+    "coop": false
   },
   {
     "appId": 3077660,
@@ -58966,8 +58966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "HAWA:99 - Cyberhive is set in a city dominated by a company named 'The eye'. One day, with a loud noise, building of the 'The eye' cracks-the protagonist has to find out whereabouts of his friend, 'Malus', who said he would bring down 'The eye''s server and get to the bottom of the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3201680/header.jpg?t=1773320524"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3201680/header.jpg?t=1773320524",
+    "coop": false
   },
   {
     "appId": 3211800,
@@ -59146,8 +59146,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "✨ Element Clicker ✨In Element Clicker, you click on elements to gain even more elements! Every 3 hours, you get a new element added to your collection. Each element is crafted by our amazing community on Discord. Come hang out with us and let’s grow into something extraordinary! 🌟",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3206030/header.jpg?t=1727539066"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3206030/header.jpg?t=1727539066",
+    "coop": false
   },
   {
     "appId": 3198290,
@@ -59173,8 +59173,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Latent Leftovers is an arcade puzzle game where you play as an underdog wizard crafting potions from leftover reagents. With help from a mysterious benefactor, master 9 unique scenarios and rise to the rank of Arch Wizard—all for free!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205140/header.jpg?t=1727467267"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205140/header.jpg?t=1727467267",
+    "coop": false
   },
   {
     "appId": 3170140,
@@ -59326,8 +59326,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Mini Monsters Gravity Consensus is a charming 2D puzzle game with a unique gravity control mechanic. Perfect for a relaxing evening, it offers simple yet engaging puzzles that progressively challenge you as you unlock new levels and gameplay mechanics, making each step forward more exciting and fun.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205470/header.jpg?t=1738503165"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205470/header.jpg?t=1738503165",
+    "coop": false
   },
   {
     "appId": 3217120,
@@ -59605,8 +59605,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Beast Brawl is a unique rougelike which pits teams of primal beasts against one another in a battle for survival. Thousands of combos and strategies to try and evolve your team into the apex beasts of the kingdom.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3201630/header.jpg?t=1726827787"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3201630/header.jpg?t=1726827787",
+    "coop": false
   },
   {
     "appId": 2813330,
@@ -75103,7 +75103,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "🐱💼 100 Capitalist Cats - Join the cutest adventure in the Wall Street! 😻💰💵 Explore the charming hand-drawn artwork of New York, heart of Capitalism, as you embark on a quest to find 100 adorable cats hidden throughout the game. 🕵️‍♂️❌ Can you find them all? 🕵️‍♂️🐈✅",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743080/header.jpg?t=1772113826",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743080/c20020ea1b6cc30f409d41bef86bab16faa3a9ed/header_alt_assets_0.jpg?t=1798149207",
     "coop": false
   },
   {
@@ -124787,15 +124787,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5090390,
-    "name": "ThouSandSand Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A SameGame-style puzzle on a 32×32 board of 1,024 sand-colored tiles. Clear connected tiles of one color and the tiles above tumble down like real sand. Clear again during the wobble to extend a chain. The demo runs until the board has been refilled five times.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090390/77e5ef868b6015f323a75f547d4501e470f7965e/header.jpg?t=1790278205",
-    "coop": false
-  },
-  {
     "appId": 3062580,
     "name": "Avocado",
     "kind": "free",
@@ -127601,15 +127592,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A casual VR painting simulation. It's free. And goofy.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281170/header.jpg?t=1691810609",
-    "coop": false
-  },
-  {
-    "appId": 5089420,
-    "name": "Painted Legend: Knights of Ink & Paper Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089420/5df159f898155bf7a65e47d78ded056edbc0d4d6/header.jpg?t=1787232676",
     "coop": false
   },
   {
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "NPC SIMULATOR is a game where you can finally become that boring NPC! No swords or spells. Your job is to give out quests, fix crooked textures, and do whatever it takes to keep players from reporting bugs. Hang in there!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4422610/5f61d2614d98c779df0d2e2286f9dd332e22a23d/header.jpg?t=1771868056",
+    "coop": false
+  },
+  {
+    "appId": 862240,
+    "name": "E3.14CENTER",
+    "kind": "free",
+    "genre": "Action",
+    "description": "It takes a mysterious man to solve the mystery of wave propagation. You hero has no weapons, no superpowers, but the world is arranged so that your words take on shape and strength of their own. In this logic arcade game you need to enter words, destroy viruses and get to the next waves.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/862240/header.jpg?t=1726141172",
+    "coop": false
+  },
+  {
+    "appId": 951690,
+    "name": "Surge",
+    "kind": "free",
+    "genre": "Action",
+    "description": "You play as the brilliant Dr Lazarus. The newest energy source, Infinium, is used everywhere &amp; threatens your memory. With Galatea by your side, hook &amp; fling yourself with your mechanical arm, unlock new abilities, fight powerful bosses and stop Infinium’s progression before it’s too late!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951690/header.jpg?t=1751124749",
     "coop": false
   }
 ];
