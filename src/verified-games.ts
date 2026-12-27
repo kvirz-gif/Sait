@@ -26314,8 +26314,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Powered by Football Manager ™, featuring more than 5,000 real player data from FIFPRO™. Allowing you to compete in J League, K League, and more! Become the manager of your club and bring your team to global superstars.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/a1209fa44db7fc57b3876427c7eb6223cb29540c/header.jpg?t=1797394113"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271000/a1209fa44db7fc57b3876427c7eb6223cb29540c/header.jpg?t=1797394113",
+    "coop": true
   },
   {
     "appId": 5300950,
@@ -29563,8 +29563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Your favorite indie motorbike MMO is back! Experience the evolution of motorbikes with up to 39 friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273650/header.jpg?t=1765287201"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273650/header.jpg?t=1765287201",
+    "coop": true
   },
   {
     "appId": 3273710,
@@ -41947,8 +41947,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "In this FPS, cute teddy bears fight between themselves with fireballs !! You must shoot other players with your fireballs. Each time you kill someone, you gain one frag. The first player to obtain 10 frags wins.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3272200/header.jpg?t=1750272961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3272200/header.jpg?t=1750272961",
+    "coop": true
   },
   {
     "appId": 3399980,
@@ -45117,15 +45117,6 @@ export const verifiedGames: Game[] = [
     "description": "No text, no tutorials—only glyphs and puzzles. Deduce the underlying rules from the puzzles themselves, decipher the enigmatic symbols that express them, and connect tiles to reshape the ancient temple.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317010/82a0385b07fcac72a349f19775eedc0a3e201307/header.jpg?t=1797009784"
-  },
-  {
-    "appId": 5130460,
-    "name": "Guns of Eschaton Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A one-of-a-kind soulslike FPS set in an apocalyptic Western. Study who hunts you, count every bullet, fight through death again and again in a standalone adventure crafted just for the demo and offering a concentrated taste of the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5130460/4965e1227cefa4baf5a225b62b62d9ac8c4fe491/header.jpg?t=1797263968"
   },
   {
     "appId": 5151900,
@@ -52382,15 +52373,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248150/389da85976380392ac697ea05539055c09b08101/header.jpg?t=1796138498"
   },
   {
-    "appId": 5131830,
-    "name": "Hero of the Kingdom: Echoes Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the first chapter of our lovely adventuring RPG. As a humble herbalist, enjoy peaceful days in your home village. Gather nature's gifts, learn your first recipes, and lend a helping hand to those in need. Discover the joy and gratification of good deeds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131830/b3b4045edafe85fd5706d0d5482b678f9080fc52/header.jpg?t=1797885575"
-  },
-  {
     "appId": 4891980,
     "name": "NIGHTRAIN POOL HALL Demo",
     "kind": "demo",
@@ -53584,8 +53566,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A geometric-style tower defense game where your defenses persist beyond victories, becoming permanent strategic assets. Build defenses, repel attacks, expand territory, and snowball economically to gain tech and military advantages.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271360/header.jpg?t=1735137194"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271360/header.jpg?t=1735137194",
+    "coop": false
   },
   {
     "appId": 2518670,
@@ -55087,8 +55069,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An elven sorceress decides to visit her old friend, but gets caught up in a series of exciting (and slightly lewd) adventures, where she finds new friends, rare spells... and loses her swimsuit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3270680/header.jpg?t=1781964882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3270680/header.jpg?t=1781964882",
+    "coop": false
   },
   {
     "appId": 2490670,
@@ -55213,8 +55195,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Shiina Taki's Decameron is a doujin interactive fiction based on anime「BanG Dream! It's MyGO!!!!!」. The story concentrates on Shiina Taki, the drummer and song writer of MyGO!!!!! and her fight against fate till the last breath.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269960/header.jpg?t=1732201747"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3269960/header.jpg?t=1732201747",
+    "coop": false
   },
   {
     "appId": 2870280,
@@ -55438,8 +55420,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You step into the shoes of a woman being stalked by a mysterious figure. What was supposed to be a safe haven in an isolated forest house turns into a nightmare as strange events unfold during the night. Each night grows more terrifying... Can you escape before it’s too late?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3272730/header.jpg?t=1763213471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3272730/header.jpg?t=1763213471",
+    "coop": false
   },
   {
     "appId": 3205560,
@@ -58138,8 +58120,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dodge It! 3 is an intense 3D action game where your survival depends on fast reflexes. Navigate through a series of increasingly challenging obstacles. With sharp visuals and competitive leaderboards, it’s all about skill and precision as you dodge your way to the top!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271260/header.jpg?t=1730058322"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271260/header.jpg?t=1730058322",
+    "coop": false
   },
   {
     "appId": 3231130,
@@ -61515,15 +61497,6 @@ export const verifiedGames: Game[] = [
     "description": "Roadsters Odyssey is a Vehicular combat in development and playable right now. Race, fight, and survive against AI-driven war machines in free demo, with a minigun, missiles, and screen-clearing super weapons. Online multiplayer and fully destructible worlds are coming. Wishlist to follow the ride.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988780/e24c84987b4e8415092c77449e5afb924bb60bd5/header.jpg?t=1792565986"
-  },
-  {
-    "appId": 5129630,
-    "name": "Send Them to Hell Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129630/10bd150f9849ee682094f4ef4fd5c40dd1e75bda/header.jpg?t=1793721627"
   },
   {
     "appId": 4827340,
@@ -72297,15 +72270,6 @@ export const verifiedGames: Game[] = [
     "description": "Explore an endless seeded world without maps or waypoints as you scavenge strange orbs, arm yourself at a hidden shop, and cross thresholds into 47 impossible realms of surreal architecture, destructible environments, and hostile creatures.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4802900/cc3b8804481ba0218d4b173dd3e9d3109fc91945/header.jpg?t=1792897858"
-  },
-  {
-    "appId": 5129570,
-    "name": "Kritsana Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Monitor retro CCTV footage, spot anomalies, and report them before it is too late in this Thai psychological horror observation game. Uncover the chilling truth behind a psychiatric patient's hallucinations, where trauma blurs into the supernatural.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129570/e12a029206fe1011489d1d3357d8cbdceb7e321f/header.jpg?t=1795618050"
   },
   {
     "appId": 5015160,
@@ -88639,7 +88603,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cut down Thousands of enemies, from the undead to the mysterious creatures of the night to save the world from the impending doom, Rune Break is a Fantasy Rogue-lite where you fight hordes of enemies with casual elements.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100040/header.jpg?t=1679812310",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100040/header.jpg?t=1798302728",
     "coop": false
   },
   {
@@ -88774,7 +88738,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A cozy farming and life MMO. Grow crops, raise animals, tame creatures, fish, ride over 30 mounts, fight bosses with friends and join festivals through four seasons, all in one shared world. Free to play.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319240/13bcc7ecdcfb1b0f2f99a3801a36e8d08a72a2dd/header.jpg?t=1795801364",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2319240/3dd7e5d4d96afe325ee75078cdf1232c3a1c4e90/header_alt_assets_0.jpg?t=1798312149",
     "coop": true
   },
   {
@@ -134899,6 +134863,42 @@ export const verifiedGames: Game[] = [
     "genre": "Free To Play",
     "description": "Build decks using fun and powerful Slime's and battle them in unique arenas!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863560/header.jpg?t=1575133755",
+    "coop": false
+  },
+  {
+    "appId": 4420200,
+    "name": "Student Station Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4420200/3c19b7db13cb337468e0a6cb638b3df95eab1eee/header.jpg?t=1771305359",
+    "coop": false
+  },
+  {
+    "appId": 4423650,
+    "name": "Undead Apocalypse: The Dawn Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Survive by weaving through overwhelming zombie hordes in a fast-paced top-down roguelite where movement, positioning, and split-second decisions matter more than firepower.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4423650/9b2f24aec7736050c5feb53fd4c6c815b832678f/header.jpg?t=1794309855",
+    "coop": false
+  },
+  {
+    "appId": 4344980,
+    "name": "Rina's Undercover Train Operation Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344980/3b614b3d0787adc373edb9085d21e1a0d6b6f17d/header.jpg?t=1781387545",
+    "coop": false
+  },
+  {
+    "appId": 4418520,
+    "name": "Video Editor Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Video Editor is a puzzle platformer inspired by various video editing software. As a director, you must film 'movements' as clips, adjust them, and collaborate with chroma key tracks to reach the flag—all within a recording time limit! Film short, reach efficiently!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4418520/0db4801e6d621b5cf111f19816b7505ee0dea660/header.jpg?t=1787328685",
     "coop": false
   }
 ];
