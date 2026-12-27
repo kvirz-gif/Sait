@@ -46942,8 +46942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are hunted by a rogue computer program. Avoid the bot either by yourself or cooperate with others while attempting to collect electrical components around the world to activate beacons to open the escape hatch.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230330/header.jpg?t=1796924244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230330/header.jpg?t=1798298971",
+    "coop": true
   },
   {
     "appId": 3364980,
@@ -50515,8 +50515,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play solo or with up to 4 players in Last Spirit Origin, a fast-paced roguelike adventure. Crash-land on your former home, now an alien-infested world, and battle relentless machine foes. Combine loot to power up and master each character. Use sharp combat and smart strategy to conquer the chaos.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229860/header.jpg?t=1739660797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229860/header.jpg?t=1739660797",
+    "coop": true
   },
   {
     "appId": 3426680,
@@ -51721,8 +51721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Capture and upgrade planets, outsmart your enemies, and conquer the galaxy! Simple yet addicting, you can play alone or outsmart your friends in this 2D top-down space RTS. Completely free, no monetization, just fun!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229480/header.jpg?t=1777153148"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229480/header.jpg?t=1777153148",
+    "coop": true
   },
   {
     "appId": 1539860,
@@ -56095,8 +56095,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Trapped in darkness, you've lived in fear for as long as you can remember. Now, thirty rooms stand between you and freedom. Each one holds a deadly challenge, but only one path leads forward. One wrong step, and you're lost forever. Open the door!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232010/header.jpg?t=1730896361"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3232010/header.jpg?t=1730896361",
+    "coop": false
   },
   {
     "appId": 3230850,
@@ -56104,8 +56104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short first-person horror experience that places you in the rusted out hull of a mysteriously abandoned shipwreck. Search for clues, solve puzzles, and uncover the mystery of the wreckage, but beware of the evil that lurks within.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230850/header.jpg?t=1731582337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230850/header.jpg?t=1731582337",
+    "coop": false
   },
   {
     "appId": 4431860,
@@ -57679,8 +57679,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Game Of Thrall'an is action RPG developed by CGArt, Jsc, inspired by the iconic character Thrall from the World of Warcraft universe. Players will take on the role of an Orc character named Thrall'an on a journey to the icy land of Alterrac filled with enemies to destroy the Ice Lord - Lookholar.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229210/header.jpg?t=1730293081"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229210/header.jpg?t=1730293081",
+    "coop": false
   },
   {
     "appId": 842980,
@@ -58174,8 +58174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Bloodlust is a dark gothic short narrative exploration game in which you play as Vandor, a vampire desperately trying to survive in the daytime. Your only goal is to quench your bloodlust by taking down the plagued townspeople to give yourself enough strength to reach the safety of your castle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231130/header.jpg?t=1729435817"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231130/header.jpg?t=1729435817",
+    "coop": false
   },
   {
     "appId": 2705230,
@@ -58417,8 +58417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This game is about fishing with your cat, surrounded by the sounds of nature. Just hang out with your cat and you will get a new cat at regular intervals. You can earn Paw Points by petting the cat or convert the cat you have into Paw Points to get a new cat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231850/header.jpg?t=1732008875"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3231850/header.jpg?t=1732008875",
+    "coop": false
   },
   {
     "appId": 2966680,
@@ -58579,8 +58579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this hilarious and challenging game, it's all about holding in your fart until the perfect moment! Time and manage your farts wisely, because the more you let slip, the more aware your colleagues become.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229620/header.jpg?t=1728694291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229620/header.jpg?t=1728694291",
+    "coop": false
   },
   {
     "appId": 536360,
@@ -58696,8 +58696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Do nothing. Absolutely nothing. Compete with slobs from around the world in the ultimate contest of doing nothing. Stay passive the longest and be crowned The Laziest Person in the World.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230020/header.jpg?t=1738134293"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230020/header.jpg?t=1738134293",
+    "coop": false
   },
   {
     "appId": 3222070,
@@ -80450,7 +80450,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The incremental city builder about forcing BIG numbers to go BIGGER! Gather, build, automate and expand your frozen kingdom. Assemble an army of workers and put them to work reigniting a fading star!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912500/1d7dd8f898cee2f6e956786aeab3388490213844/header.jpg?t=1794600106"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912500/1d7dd8f898cee2f6e956786aeab3388490213844/header.jpg?t=1797985812"
   },
   {
     "appId": 4952010,
@@ -80549,7 +80549,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Raccoon Army took our homeland. Now the resistance strikes back, and no bunny fights alone. Join an online co-op squad of up to 4, infiltrate enemy bases, plant our flags and defeat the first general of an epic war.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788660/bf51cb3c3626aab38ccad6c343be4bfd43cf3584/header.jpg?t=1797393016"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788660/82bdeb276227b55e0e271ff7d110ffbe26e7f4d4/header.jpg?t=1798043451"
   },
   {
     "appId": 4969670,
@@ -80576,7 +80576,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Sí Jefe (Yes boss) is a first-person roguelike set in Mexico where drugs will be your best (or worst) ally. Explore a world where every day is a unique, bizarre, and chaotic adventure. No risk, no gain!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780550/643df3928afa2cc0a6070c178f6e85d59266008e/header.jpg?t=1795046536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780550/643df3928afa2cc0a6070c178f6e85d59266008e/header.jpg?t=1798063841"
   },
   {
     "appId": 4372360,
