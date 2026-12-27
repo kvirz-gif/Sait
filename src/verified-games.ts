@@ -44373,15 +44373,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270750/e402e0eafb3beeeeea84202b0394944fd7fccec6/header.jpg?t=1797512596"
   },
   {
-    "appId": 5165590,
-    "name": "Linked Wheels Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165590/4307f19d141cd4a4c438cd8fd98f251e5268d574/header.jpg?t=1791309713"
-  },
-  {
     "appId": 5356170,
     "name": "Drawmi: Card Shop Demo",
     "kind": "demo",
@@ -47078,8 +47069,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Journey through a digital world where Python powers your progress. Solve coding puzzles, dodge obstacles, and reveal secrets in this educational platformer. Each level unlocks new skills and challenges—can you conquer the code and reach mastery?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332030/header.jpg?t=1746365809"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332030/header.jpg?t=1746365809",
+    "coop": false
   },
   {
     "appId": 3147710,
@@ -51695,8 +51686,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Raise, nurture, and breed adorable slimes in a relaxing adventure where each slime is unique! Mix traits to create new slime companions and explore endless islands filled with secrets and surprises. Your perfect slime squad is waiting for you. How far can you take them?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332460/2c74f0ac5efb5bff5e03b1ac6125586fbab10119/header.jpg?t=1793204550"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332460/2c74f0ac5efb5bff5e03b1ac6125586fbab10119/header.jpg?t=1793204550",
+    "coop": true
   },
   {
     "appId": 3294060,
@@ -54161,8 +54152,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Race against the clock in Five Minutes Till Christmas, a fast-paced holiday arcade game! Sprint through a bustling mall to gather last-minute gifts, evade vigilant security guards, and complete as many whishes before the time runs out. Perfect your strategy to top the global leaderboards!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330390/header.jpg?t=1734336271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330390/header.jpg?t=1734336271",
+    "coop": false
   },
   {
     "appId": 3328260,
@@ -54404,8 +54395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "**Rescue the reindeer: ** Find each lost reindeer scattered throughout the maze and lead all of them to Santa’s sleigh. But be careful! The wolves are always on the prowl, eager to snatch a tasty treat, as the more reindeer following Santa it’s harder to escape!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331260/header.jpg?t=1733862101"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331260/header.jpg?t=1733862101",
+    "coop": false
   },
   {
     "appId": 3342270,
@@ -54512,8 +54503,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is just the beginning. In the intro chapter, you find yourself waking up in a cursed forest, you start following strange markings, and encounter a man with glowing eyes. If you survive the night. If you do not, you will be lost to darkness. Also this is kind of demo of the game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331980/7e083743222a853245cd24ab8683acda64140b6b/header.jpg?t=1770577205"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331980/7e083743222a853245cd24ab8683acda64140b6b/header.jpg?t=1770577205",
+    "coop": false
   },
   {
     "appId": 2820060,
@@ -54602,8 +54593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump into the cockpit of a powerful tank in this rogue-like survival game! Blast through waves of alien invaders and enemy troops, upgrade your firepower, and survive as long as you can in a relentless 2D showdown. Will your tank crush the opposition or fall to the alien onslaught?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331640/header.jpg?t=1733255333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3331640/header.jpg?t=1733255333",
+    "coop": false
   },
   {
     "appId": 3278860,
@@ -54710,8 +54701,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a third-person hack-and-slash roguelike game. You will play as a Knight of Light defending against the invasion of the Shadow Empire. Using the power of holy light, you can convert shadow-infected enemies into allies. Try to survive until dawn!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330530/header.jpg?t=1735992661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330530/header.jpg?t=1735992661",
+    "coop": false
   },
   {
     "appId": 3105380,
@@ -54773,8 +54764,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight as a rooster in a 3D third-person game, equipped with unique weapons in dynamic arenas.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330460/header.jpg?t=1732887456"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330460/header.jpg?t=1732887456",
+    "coop": true
   },
   {
     "appId": 3336280,
@@ -64738,15 +64729,6 @@ export const verifiedGames: Game[] = [
     "description": "Collect relics. Combine their powers. Forge magical weapons. Fight monsters from beyond the skies in a third-person medieval fantasy adventure. Survive the night, harvest Cosmic Crystals, and reclaim the King's castle from the creatures that fell from the comet cloud.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137540/2488bc2f47465460fb6e63d885b2c6596c933783/header.jpg?t=1788679435"
-  },
-  {
-    "appId": 5164600,
-    "name": "Did You See That? Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A 2 Player Anomaly Horror game where not every player sees the same reality. Explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown Bobby loses his temper...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164600/b1c8ca340456fe16c702f3ea6d0b338064149965/header.jpg?t=1797118589"
   },
   {
     "appId": 5116710,
@@ -100692,7 +100674,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "An online idle auto-battler that lives on your taskbar. Build your party, upgrade and ascend heroes, collect tradable loot and push deeper into endless expeditions and dungeons.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904570/878ae95c4c344ac2728db8098bb426dd7c3a5568/header.jpg?t=1794865998"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4904570/878ae95c4c344ac2728db8098bb426dd7c3a5568/header.jpg?t=1798053840"
   },
   {
     "appId": 3923300,
@@ -100755,7 +100737,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Yulgang W's new Squad Dungeon is open! Mecha Transformation unlocked! Power up!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178350/c499370bccdef35fb60b61a147ae1399fc8aaa40/header.jpg?t=1793591738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178350/c499370bccdef35fb60b61a147ae1399fc8aaa40/header.jpg?t=1798015547"
   },
   {
     "appId": 5215050,
@@ -134900,6 +134882,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398000/d9d9ba21fbb3ff4125f0735e7622e3358681d1a5/header.jpg?t=1770803799",
+    "coop": false
+  },
+  {
+    "appId": 618080,
+    "name": "Martial Arts Brutality",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "In this turn based tactical card fighter, you will learn the secrets of Kung Fu, master control of your formidable Chi Energy and perfect the legendary Dim Mak death touch.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618080/header.jpg?t=1587391109",
+    "coop": true
+  },
+  {
+    "appId": 752600,
+    "name": "Dual Snake",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Control a two-headed snake, as you overcome a series of challenges in this puzzle game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752600/header.jpg?t=1635438804",
     "coop": false
   }
 ];
