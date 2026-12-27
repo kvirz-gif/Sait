@@ -47951,8 +47951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gameplay is about going thru complex levels that can include parkour, cooperation and even sometimes some puzzles you will have to go thru. The level editor has a combination of different block for aestethics, building and even logic.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336140/header.jpg?t=1743284876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336140/header.jpg?t=1743284876",
+    "coop": true
   },
   {
     "appId": 3372740,
@@ -50912,8 +50912,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become the best band of bowmen in the land by defeating all those who would stand against you! Nock &amp; Load is a small, casual archery game with PvP and roguelike elements. Recruit archers into your troop and collect upgrades to outmatch your foes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336200/header.jpg?t=1738614958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3336200/header.jpg?t=1738614958",
+    "coop": true
   },
   {
     "appId": 3172590,
@@ -51047,8 +51047,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Campsite is a short, modern point-and-click adventure that retains the spirit of classic graphic adventures. With around 60 minutes of gameplay, it’s perfect for casual players and newcomers alike, offering an accessible and enjoyable experience that’s easy to pick up and play anytime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335060/header.jpg?t=1766753647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335060/header.jpg?t=1766753647",
+    "coop": false
   },
   {
     "appId": 3417040,
@@ -51380,8 +51380,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The game &quot;PIO&quot; is a game created by Korean university students! Prove your strength in a world of stars and become the brightest star! In PIO, you will take on trials to prove your light and challenge yourself to become the most radiant star.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3334400/header.jpg?t=1740816514"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3334400/header.jpg?t=1740816514",
+    "coop": false
   },
   {
     "appId": 2997190,
@@ -53954,8 +53954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A single-player horror game where you explore a haunted house, collecting items, solving puzzles, and face scares at every turn. Use your inventory to manage your items as you uncover clues to escape. Confront and defeat the monster before it traps your soul forever.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335840/header.jpg?t=1754757380"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335840/header.jpg?t=1754757380",
+    "coop": false
   },
   {
     "appId": 3313230,
@@ -54494,8 +54494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Gnomich is a clicker game where you mine resources! You can upgrade your gnome to get even more resources! You get one mineral every 3 hours. Join Discord or Telegram to participate in tournaments!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332730/header.jpg?t=1733400017"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3332730/header.jpg?t=1733400017",
+    "coop": false
   },
   {
     "appId": 3331980,
@@ -54539,8 +54539,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You come to your senses and you are trapped inside a room that is familiar but something is unfamiliar. You feel like you want to get out of the room but not at the same time. Escape from the room by solving a light puzzle.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335600/header.jpg?t=1733374830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335600/header.jpg?t=1733374830",
+    "coop": false
   },
   {
     "appId": 2490030,
@@ -101267,7 +101267,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project XMAS is a retro style, horror, single - player game where you need to return to your home... The map is completely procedurallygenerated so every approach will be differend and specific.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/header.jpg?t=1797966799",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889660/e9860c0f794bbb2ec3443531cbdc58afb7b0cfca/header_alt_assets_0.jpg?t=1798017096",
     "coop": false
   },
   {
