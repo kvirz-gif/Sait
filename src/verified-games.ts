@@ -45862,8 +45862,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shadow Tale is a 2D first-person point-and-click adventure with escape the room mechanics. Solve puzzles, meet remarkable NPCs, escape multiple rooms and unwrap a story for eventually to know about mysterious disappearances in a world which is now filled with powerful forces and entities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3237330/header.jpg?t=1745995863"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3237330/header.jpg?t=1745995863",
+    "coop": false
   },
   {
     "appId": 3558190,
@@ -51730,8 +51730,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Overthrow the corrupt emissary of the Kingdom of Heaven in this turn-based RPG with visual novel storytelling. This free game takes place a thousand years before the events of Elohim Eternal: The Babel Code. Before the Idinites and Cainites, there were the Misru and Simru, based on ancient Egypt.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240300/header.jpg?t=1793386197"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240300/header.jpg?t=1793386197",
+    "coop": false
   },
   {
     "appId": 3397600,
@@ -51865,8 +51865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;Stories to Tell&quot; Is a psychological horror game series developed by a 15 year old kid were each installment is based on a dream/nightmare me the developer has had. This is a game you wouldn't want to miss...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240540/44bde90db883d7429f89d7d6a37b8127270583ce/header.jpg?t=1762628544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240540/44bde90db883d7429f89d7d6a37b8127270583ce/header.jpg?t=1762628544",
+    "coop": false
   },
   {
     "appId": 2254410,
@@ -53854,8 +53854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "TattooVR is an immersive art experience that brings the ancient art of tattooing into the cutting edge of VR. TattooVR also supports VRM-format avatars, so you can upload your favorite characters and design one-of-a-kind tattoos just for them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3236890/header.jpg?t=1734629531"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3236890/header.jpg?t=1734629531",
+    "coop": false
   },
   {
     "appId": 1772270,
@@ -54088,8 +54088,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover the tale of two peculiar characters: the Old Pilgrim and the Little Star, as they embark on a journey up the Great Mountain of Wonders. Guide them both simultaneously with a single controller. Join this poetic adventure that will challenge your mind and skills!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3239640/header.jpg?t=1734488891"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3239640/header.jpg?t=1734488891",
+    "coop": false
   },
   {
     "appId": 3299380,
@@ -56014,8 +56014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Once upon a time, there was a kingdom of drawing paper. There, the prince and princess lived happily together. One day, the devil appeared, and the devil took the prince. So, at the request of the princess, the paintbrush brave set out to fight the demon king and save the prince.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3237590/header.jpg?t=1730819598"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3237590/header.jpg?t=1730819598",
+    "coop": false
   },
   {
     "appId": 2808830,
@@ -57841,8 +57841,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Save a princess! Kill an evil mage! Solve puzzles! Or just argue with the narrator and marry someone inappropriate. With dozens of different endings, adventure is yours to command in this satirical fairy tale.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3236130/header.jpg?t=1729910983"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3236130/header.jpg?t=1729910983",
+    "coop": false
   },
   {
     "appId": 3135050,
@@ -58291,8 +58291,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fast-paced competitive online multiplayer and offline survival mode, guns and overpowered skills, you and getting cash!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3239870/header.jpg?t=1775473677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3239870/header.jpg?t=1775473677",
+    "coop": true
   },
   {
     "appId": 2651190,
@@ -58489,8 +58489,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as the titular Spiritguide Ale in this beautiful top down 2D pixel art RPG. It's the night of the day of the dead festival, and families both celebrate and mourn their loved ones. You must take their gifts, and good memories and deliver it to the Spirits, so they may never forget who they are.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241910/header.jpg?t=1728905406"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241910/header.jpg?t=1728905406",
+    "coop": false
   },
   {
     "appId": 3021540,
@@ -61578,15 +61578,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211370/bfe536ab172538b2f1a41024f5b2ba0336877e99/header.jpg?t=1789213001"
-  },
-  {
-    "appId": 5112170,
-    "name": "Gateshock Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "The complete GATESHOCK campaign, free: 16 missions across four planets, 14 unique towers, mid-mission tier upgrades, a deep meta skill tree, and the full map editor with shareable codes. Roguelite runs are reserved for the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112170/14ce1c3db4a508503f82e0196ce06c1bd462a3a9/header.jpg?t=1789209378"
   },
   {
     "appId": 5092780,
@@ -122537,15 +122528,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5113370,
-    "name": "Scherbenmark: The Old Mine Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113370/18c5bfb4799350935b13306463dd3b4df30e3ddb/header.jpg?t=1791450651",
-    "coop": false
-  },
-  {
     "appId": 5359070,
     "name": "Stock Escape Demo",
     "kind": "demo",
@@ -124541,15 +124523,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Conquer your enemies in this roguelike deckbuilder. Win by upgrading your deck, purchasing powerful items and combining your cards in battle to find overpowered synergies.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285550/00af32b74df3cf724c42c25447a35b860380e9c3/header.jpg?t=1790943804",
-    "coop": false
-  },
-  {
-    "appId": 5113820,
-    "name": "Highschool J Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113820/9b50671f1bce9058ae9c6642522fdf48c5fa8dc3/header.jpg?t=1793986790",
     "coop": false
   },
   {
@@ -126953,15 +126926,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5114630/0059a103e1503e8c516a832478447aeb603b67c0/header.jpg?t=1787839940",
-    "coop": false
-  },
-  {
-    "appId": 5113850,
-    "name": "Suixun 01: The Last Customer Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113850/e0cb042a50a58ecc4bbba4d88e9f557f791706ff/header.jpg?t=1792074457",
     "coop": false
   },
   {
@@ -134899,6 +134863,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "FISH is a Platformer Run &amp; Gun Shooter where you play as an armed FISH violently exploring through multiple levels. The game features a funny, unique stylized artstyle that could get a chuckle out of you!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4313760/e8d80a4532255fb5ab376db4c4cc0345e4abd3b5/header.jpg?t=1796969902",
+    "coop": false
+  },
+  {
+    "appId": 844490,
+    "name": "Rhombus Legends",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "A unique spatial battle system for card games. Unite with friends for clan wars, explore the dungeons and search world map for Bosses. Magical power awaits you!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844490/header.jpg?t=1537773428",
+    "coop": false
+  },
+  {
+    "appId": 932870,
+    "name": "The Mark of Robot",
+    "kind": "free",
+    "genre": "Action",
+    "description": "The Mark of Robot is a game in the genre of adventure from the first person. You play as a robot of the old model. Only two types of weapons are suitable for him: a wrench and a Ray gun, which disconnects all complex electronics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/932870/header.jpg?t=1539392987",
+    "coop": false
+  },
+  {
+    "appId": 932240,
+    "name": "Pushing Through...",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Join Gurnuti of the Empenta Clan on his journey to the Gathering of the Clans. Equipped with only the ancient powers of The Empenta Clan, Gurnuti must push and pull his way through the many harrowing trials that stand before him.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/932240/header.jpg?t=1537536265",
+    "coop": false
+  },
+  {
+    "appId": 910210,
+    "name": "Coffee Trainer VR",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Learn how to make coffee.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910210/header.jpg?t=1537507872",
     "coop": false
   }
 ];
