@@ -46771,8 +46771,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a 2D Brawler. Select from up to 3 iconic Australian locations for you and a friend  (co-op) to brawl it out with past prime ministers. Select from past prime ministers such as Julia, John, Kevin and Tony.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228160/header.jpg?t=1744200770"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228160/header.jpg?t=1744200770",
+    "coop": true
   },
   {
     "appId": 3554930,
@@ -49966,8 +49966,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to Project Bengal, an open-world action-adventure set in the vibrant, bustling streets of Bangladesh. Immerse yourself in a richly detailed world where you can free-roam, engage in intense action, and live out your own criminal empire story—all in Bangla language.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229020/fa01bf2828b2726f33645b47a008b7f97f97f340/header.jpg?t=1788612175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3229020/fa01bf2828b2726f33645b47a008b7f97f97f340/header.jpg?t=1788612175",
+    "coop": true
   },
   {
     "appId": 3400520,
@@ -53647,8 +53647,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Project Nihilum Zero is a narrative-driven Visual Novel. Discover the twisted story from different points of views and make your own choices. Discover 1 or 3 abilities: Mind Glimpse, Shape Shift and Hybrid. Use your ability wisely to see the past, influence the present and shape the future.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228440/header.jpg?t=1764095803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228440/header.jpg?t=1764095803",
+    "coop": false
   },
   {
     "appId": 3177380,
@@ -54682,8 +54682,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A FREE 3D platformer-collectathon with dynamic movement controls. Explore different worlds as you master the controls to perform different movement combos and collect all the cores and coins!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225860/header.jpg?t=1733349833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225860/header.jpg?t=1733349833",
+    "coop": false
   },
   {
     "appId": 3253340,
@@ -58408,8 +58408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A horror game set in a school, in which you will be a police officer who will have to investigate an earthquake. You will have to complete puzzles and face the paranormal events that occur. You have to be careful, the school covers a fairly dark past that you will be able to discover.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228230/header.jpg?t=1790354493"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228230/header.jpg?t=1790354493",
+    "coop": false
   },
   {
     "appId": 3231850,
@@ -58894,8 +58894,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "1-4 Player Action Created By Jacob Boehm (Dulmari_Creations) Set In a Post Apocalyptic Dystopian Future Where Hybrids Must Battle Robots. Explore In The Open World Campaign, Fight Each other In The Multiplayer, And Survive Waves of Bot Zombies.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228680/header.jpg?t=1747849271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228680/header.jpg?t=1747849271",
+    "coop": true
   },
   {
     "appId": 3136030,
@@ -59785,8 +59785,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Diluvian Ultra: Awakening shows a never-before seen part of Diluvian Ultra's story, preceding the events of the main game. As a young Diluvian Knight, stage a heroic defense against insurmountable odds, in this single-player FPS with a retro aesthetic and fast-paced, strategic combat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225260/header.jpg?t=1788900703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225260/header.jpg?t=1788900703",
+    "coop": false
   },
   {
     "appId": 3102240,
@@ -64973,15 +64973,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134620/9ca537420807af36017c8f98d0c4433684a8ba31/header.jpg?t=1797270402"
   },
   {
-    "appId": 5107400,
-    "name": "Voxotron Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A psychedelic hyper-speed racer with no speed limit and no brakes. Dodge, graze, and boost around a rotating cosmic cylinder where runs last 30 seconds and death is instant. Chase world records, race ghost replays, or play with up to 7 friends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107400/ddac3656d68a257db94b27cf282aa8f48ff0f347/header.jpg?t=1793806365"
-  },
-  {
     "appId": 5137540,
     "name": "C3 Nightfall Demo",
     "kind": "demo",
@@ -69077,15 +69068,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792830/e842e543e75529dbaa9fef33e41732b1baf50b9d/header.jpg?t=1792951507"
   },
   {
-    "appId": 5106990,
-    "name": "Lucky Crafter Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of Lucky Crafter, a potion-brewing roguelite on a four-ring wheel. Play all ten rounds of the first tour, Prophecy, including the tutorial. Gems and discovered potions are not saved in the demo. The Vault, Endless Mode and four more tours are in the full game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106990/a071bd366bd1131e8f00cdfc6cb4b7aff59437a1/header.jpg?t=1795121008"
-  },
-  {
     "appId": 5077440,
     "name": "Hauntworks Demo",
     "kind": "demo",
@@ -72326,15 +72308,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030100/421b680ad26ca4f5403250ce9f1a7c06f2deb951/header.jpg?t=1792339611"
   },
   {
-    "appId": 5107220,
-    "name": "弾幕の戦乙女 -Barrage of Valhalla- Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Barrage of Valhalla. Play every mission of the first area — the Misty Floating Citadel — as the Bowman. Weave through barrages, hunt loot, and prepare between sorties: a hands-on taste of the two pillars, the skill to dodge and the joy to grow.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107220/2bb0ba4b0645241d64e79e49ac66520eb6235d9c/header.jpg?t=1787539930"
-  },
-  {
     "appId": 4797850,
     "name": "Into the Planet's Flesh Demo",
     "kind": "demo",
@@ -72837,15 +72810,6 @@ export const verifiedGames: Game[] = [
     "description": "This is a turn-based card battle game where, upon defeating enemies with your deck, your cards can fuse together to forge a powerful deck that is truly your own. A diverse selection of decks and enemies infuses each playthrough with its own unique randomness.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080450/dc0373ab3f52edc32b3c04b48b30889801325810/header.jpg?t=1787197181"
-  },
-  {
-    "appId": 5107150,
-    "name": "CircleBrawl Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Trial demo: a light-strategy idle sim battle game. As the &quot;Sphere Lord,&quot; you don't control units directly. Instead, grow wealth through social activities, spend to unlock stronger spheres, and reap rewards in auto-battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107150/7b1d031dfd5f9f29dae1a6c9225bcd1f3a31ae56/header.jpg?t=1787197048"
   },
   {
     "appId": 5063510,
@@ -79658,7 +79622,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Play the free eight-week Crown Trial in this turn-based fantasy strategy board game. Conquer cities, build armies, and watch real-time 3D battles. Choose from six factions and play solo or take turns on one PC with up to six players.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/d3e18d7039916cf7a2a419aaf48c33f99ac2baa1/header.jpg?t=1797570122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002940/d3e18d7039916cf7a2a419aaf48c33f99ac2baa1/header.jpg?t=1798321228"
   },
   {
     "appId": 4965930,
@@ -79667,7 +79631,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "※ feed the shrines [▰▰▰▱▱] ※ BLIGHTFALL is a fast-moving 1–4 player first-person roguelike horde shooter. Hold the zone, dash-reap the wounded, stack loot into broken builds, breach the rift, and kill what answers. Loop the realms. Time feeds the horde. Every loop raises the threat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/69be927bfe8d28027365cb5b6194140cdb855def/header.jpg?t=1796797497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965930/f94ecaf388065870712335c5bcaa1a4a964b8d67/header.jpg?t=1798065044"
   },
   {
     "appId": 4984000,
@@ -79901,7 +79865,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Obsidia is a 2.5D action/adventure game 2.5D inspired by Zelda and Silent Hill in which you are a hazmat technician. Explore the city of Sibodia, fight against tainted entities and solve environmental puzzles to get out of a city which remembers your actions, leading to one of many endings.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/83c5e371c84b01666439d582e51a65ad427c1768/header.jpg?t=1797890922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813720/83c5e371c84b01666439d582e51a65ad427c1768/header.jpg?t=1798128373"
   },
   {
     "appId": 5014380,
@@ -80009,7 +79973,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Soul Cake explores diverse romantic themes including LGBTQ+ narratives and female-dominant dynamics, with prominent femdom storytelling woven throughout its branching routes. Is a multi-route romantic exploration AVG title built around visual novel storytelling and exploratory item collection.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911000/02d625986acaa541d32fd7613c1da18a00d6e8e8/header.jpg?t=1792993401"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911000/d4ecc78a2bb71cd854d7ba65bd000c2d77e59429/header.jpg?t=1798201146"
   },
   {
     "appId": 4664520,
@@ -80045,7 +80009,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "From dogfights to eject-dive-kicking into your enemies at sonic speeds, LANCETTA is a high-mobility third person shooter inspired by Mecha Pilot themes. Discover and purchase random pilots, experiment and build the ideal squadron for their ultimate challenge yet.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1797657033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008800/459e931d374e4a3dfef0c2cfaa432bba280efbb2/header.jpg?t=1797972203"
   },
   {
     "appId": 4665710,
@@ -80063,7 +80027,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Free demo of Stick Wars: The Laneborn. A 2D stickman strategy game on three lanes. Minions and waves push on their own while you decide gold, deployments and upgrades. Allied champions, bosses that switch lanes, 3 campaign levels and online 1v1.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1796893573"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929660/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1798065732"
   },
   {
     "appId": 4994390,
@@ -125759,15 +125723,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5105600,
-    "name": "sollervir Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Free demo of Sollervir, a loop-defense game of random summons and on-field unit fusion. Play chapters 1-3: grow nine basic units, master physical, magic, and pierce matchups, and battle through wild events. The full game adds 20 chapters, Endless Mode, and 171 achievements.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105600/ede940610bd7bdb808cfba54a18faddba396475b/header.jpg?t=1789348887",
-    "coop": false
-  },
-  {
     "appId": 2520570,
     "name": "Gumbowl's Adventure",
     "kind": "free",
@@ -126908,15 +126863,6 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767120/c7aca736bb8fb54c0fe36b5be98ca438ae64ae02/header.jpg?t=1787997057",
-    "coop": false
-  },
-  {
-    "appId": 5105930,
-    "name": "GALLERY OF LIES Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5105930/1829ca2699e14986cc03fab77835ab21c3d1e65e/header.jpg?t=1792147300",
     "coop": false
   },
   {
@@ -134899,6 +134845,60 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "当红女星沈依然参加商业聚会不慎被人打晕，醒来发现被关在一个密闭空间，和她一样遭遇的还有另外五人，“囚禁？”“绑架？”还是有什么不可告人的阴谋？在神秘人的提示下得知出去的方式是投票，其他人是敌是友？真实情况是否又如神秘人所说？策略性文字冒险游戏，通过谨慎的选择，找出幕后真凶吧！",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/948840/header.jpg?t=1539565615",
+    "coop": false
+  },
+  {
+    "appId": 4317820,
+    "name": "Kashtah Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4317820/658a2ac4d8ceff5feb975cca67362b022bc9983c/header.jpg?t=1771756853",
+    "coop": false
+  },
+  {
+    "appId": 4415940,
+    "name": "Sandloop Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4415940/c7c434ad6dd3f58a427cb3db5330fd26f6255c91/header.jpg?t=1771752538",
+    "coop": false
+  },
+  {
+    "appId": 4131880,
+    "name": "Ninjora Echoes Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Take control of the young ninja Hiko and his shadow clones to solve puzzles, defeat enemies, and save the village from the sinister monk Doku.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131880/1ed7451e2306434881f0e2012080f1e943d76a2c/header.jpg?t=1771749459",
+    "coop": false
+  },
+  {
+    "appId": 4380010,
+    "name": "Kaboomania Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A fast‑paced retro maze bomber packed with explosive action, colorful pixel art, and a fresh twist on a timeless gameplay formula. For all retro and pixel art lovers!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4380010/fb0ad0282c46c59a5d92b73190d41abd190267b2/header.jpg?t=1771843299",
+    "coop": false
+  },
+  {
+    "appId": 3563310,
+    "name": "Real Time Chess Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Chess without turns, each piece has an individual cooldown. Recruit and upgrade your army. Defeat bosses in a roguelike campaign.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3563310/2f053a2d40ac471677f10c8c47be2663ea5f5e2f/header.jpg?t=1797936037",
+    "coop": false
+  },
+  {
+    "appId": 4135350,
+    "name": "CyberQuest Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Step into CyberQuest’s world in a focused demo on Footprinting &amp; Reconnaissance. You’re the investigator—trace the shadows, weigh your ethics, and unravel a growing mystery. Each choice reshapes the case with branching paths and multiple endings.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4135350/5777d49809ca4ed162d5bd9a9d86f005f2a80dec/header.jpg?t=1772578267",
     "coop": false
   }
 ];
