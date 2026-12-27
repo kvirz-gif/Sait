@@ -48023,8 +48023,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run! And Jump. Run Bird Run! is an infinite runner where you play as a bird, jumping over rocks. The game is designed to be more relaxing than intense. After jumping over a few rocks and finding your rhythm, you might just enter the flow state.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312100/header.jpg?t=1778786069"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312100/header.jpg?t=1778786069",
+    "coop": false
   },
   {
     "appId": 2856120,
@@ -51407,8 +51407,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Help the knight Roger in his mission to rescue survivors in an ancient dungeon, in this turn-based RPG game with horror elements based on old games and other Survivor Horror and Soulslike titles. Face challenges like dealing with monsters, puzzles and yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313140/header.jpg?t=1737548808"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313140/header.jpg?t=1737548808",
+    "coop": false
   },
   {
     "appId": 3334400,
@@ -51533,8 +51533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Corporate Chaos is a 2D Action game where an office worker must battle the forces of automation to get his job back! Explore the labyrinth like office building with only furniture and broken bits of bots to defend yourself.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312600/header.jpg?t=1737159078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312600/header.jpg?t=1737159078",
+    "coop": false
   },
   {
     "appId": 3348650,
@@ -51632,8 +51632,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Popo &amp; Rob is an action-packed shooter game that combines dynamic, casual-friendly shooting with a unique twist on movement. Engage in exciting battles where gravity is no limit. Choose your side, Popo or Rob, and immerse yourself in a world that’s bright, bold, and brimming with fun.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313350/header.jpg?t=1737091380"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313350/header.jpg?t=1737091380",
+    "coop": true
   },
   {
     "appId": 3229480,
@@ -51776,8 +51776,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a 2D online shooting game. Up to four players can play against each other. It is still in development, so there is only one mode and few types of players. I would like to hear the opinions of users, so I would appreciate it if you could review it even if it is a small thing.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314090/header.jpg?t=1739522515"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314090/header.jpg?t=1739522515",
+    "coop": true
   },
   {
     "appId": 3353080,
@@ -53999,8 +53999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A short, cinematic western shooter with wild, fast-paced spray 'n' pray action! Help a sharp-shootin' renegade on a mission to take over the saloon. Shoot first, ask questions never. Clear out anyone daring enough to stand in your way!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313230/header.jpg?t=1734456756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313230/header.jpg?t=1734456756",
+    "coop": false
   },
   {
     "appId": 3239640,
@@ -97857,7 +97857,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The Remains is a 1-4 player co-op survival horror where an intelligent AI enemy hunts your team whilst adapting to your tactics. Stay quiet and out of sight, or get picked off one by one.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791420/bad09981f116cd2cb9b6c580d7f2115347c52356/header.jpg?t=1783673975"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791420/bad09981f116cd2cb9b6c580d7f2115347c52356/header.jpg?t=1798398530"
   },
   {
     "appId": 4731190,
@@ -98055,7 +98055,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Hellsino is a poker roguelike-deckbuilder, where you gamble on your 54-card deck as your Life. Play poker-hands on a grid against gambling demons, break Hell's rules with forbidden Cheat Cards, and decide which parts of yourself you can afford to lose in order to execute your Grand plan.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803770/4be52656d95870f3da7fba3581a6cf51ac901d52/header.jpg?t=1796758045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4803770/4be52656d95870f3da7fba3581a6cf51ac901d52/header.jpg?t=1798388720"
   },
   {
     "appId": 4693180,
@@ -98109,7 +98109,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Don’t Touch The Rocks is a fast and punishing, incremental bullet hell. In DTTR, no ship flies alone. When one ship goes down, the next one tags in. Shoot, dodge, accidentally touch rock and break ship, repeat.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646700/39000f70f8e9c22dc6b62fa00cb02fa648f084d6/header.jpg?t=1796290147"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646700/39000f70f8e9c22dc6b62fa00cb02fa648f084d6/header.jpg?t=1798120354"
   },
   {
     "appId": 4580530,
@@ -98270,7 +98270,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D Online RPG where you can become the most wanted pirate, the strongest bounty hunter or even the highest-ranking Marine! Customize your character to be uniquely yours, level up and find treasures. Start your adventure in the world of Pirate Souls now!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929990/header.jpg?t=1795756954",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929990/876f9feb39c6ad9f5f9c9192b18c09516f0dce31/header.jpg?t=1798070015",
     "coop": true
   },
   {
@@ -124986,15 +124986,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5156200,
-    "name": "Shanhai Exorcist: Yin-Yang Chronicles Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156200/6cfe23ea5362914cbe5920ab78f74d61871e6f16/header.jpg?t=1789659530",
-    "coop": false
-  },
-  {
     "appId": 2866240,
     "name": "Timber Tales",
     "kind": "free",
@@ -134900,6 +134891,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Rise of the Cones is a tower defense game where a relentless army of cones is marching toward your base. They will not stop. Build towers, shape them with branching upgrades, and figure out how to hold the line.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4404260/c3d4b3fcf60c8ba46c227cb352f44fb4b8390e08/header.jpg?t=1776628951",
+    "coop": false
+  },
+  {
+    "appId": 771310,
+    "name": "Welcome to Light Fields",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Welcome to Light Fields. Experience real-world reflections, depth, and translucence like never before in VR. Explore the Gamble House, Mosaic Tile House, and the Space Shuttle Discovery. These navigable stills showcase the emerging technology Google is using to power its next generation of VR content.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/771310/header.jpg?t=1521239824",
     "coop": false
   }
 ];
