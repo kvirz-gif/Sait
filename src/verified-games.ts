@@ -28051,8 +28051,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Draconis 8: A fast-paced, highly accessible tactical card game. Each booster pack is also a fully playable, unique deck with 1 Dragon, 7 Champions, and 1 Terrain. Unlike other TCG-style games, each card is not only unique, but balanced. Play single-pack, constructed, or triple-pack - online or solo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284790/header.jpg?t=1768265373"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284790/header.jpg?t=1768265373",
+    "coop": true
   },
   {
     "appId": 3978000,
@@ -29698,8 +29698,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The classic tile matching game reimagined with strange and striking new visuals. Unlock new themes as you progress. Browse the Steam Workshop for player-made puzzles, or craft and share your own!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284780/f51a3779d9865fb5d71996690edbb47418e29364/header.jpg?t=1781283803"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284780/f51a3779d9865fb5d71996690edbb47418e29364/header.jpg?t=1781283803",
+    "coop": false
   },
   {
     "appId": 3605400,
@@ -50038,8 +50038,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Life is Feudal: Arden is a new free-to-play open-world MMORPG set in the Middle Ages, built on the foundation of Life is Feudal: MMO. Engage in thrilling PvP combat, navigate political intrigue, master a variety of professions and craft unique items. Forge your own path to power and greatness!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3285700/45ceea988453e2e5b86e9782c517ae2cf4fc3f0d/header.jpg?t=1796042565"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3285700/45ceea988453e2e5b86e9782c517ae2cf4fc3f0d/header.jpg?t=1796042565",
+    "coop": true
   },
   {
     "appId": 3108760,
@@ -53962,8 +53962,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Exsanguination is a fast-paced, first-person melee combat game where you play as a former vampire hunter turned into a vampire. With your new vampiric powers, fight against your enemies to reclaim your humanity in a dark, brutal world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286090/header.jpg?t=1734423646"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286090/header.jpg?t=1734423646",
+    "coop": false
   },
   {
     "appId": 2615770,
@@ -54259,8 +54259,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Stellar Stables, you are an intergalactic alien-horse farmer, making your way through point and click puzzles and intriguing mini games to obtain horses and food for them. Watch as your Horse Happiness Meter grows and your stables fill up with all kinds of unique and lovable creatures!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286080/header.jpg?t=1734081121"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286080/header.jpg?t=1734081121",
+    "coop": false
   },
   {
     "appId": 3301040,
@@ -54835,8 +54835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Horror game series about the investigation of missing hikers in the U.S. National Parks. Follow the story of a wannabe reporter who got a job as a ranger to investigate the disappearances - several episodes that tell one story! Based on true events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3283900/header.jpg?t=1762941933"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3283900/header.jpg?t=1762941933",
+    "coop": false
   },
   {
     "appId": 3258370,
@@ -64829,15 +64829,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166110/a52c3c013dbc82d10be6f2a16017835c71771983/header.jpg?t=1788747684"
   },
   {
-    "appId": 5139530,
-    "name": "The Fight for Beardlandia Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A dwarf auto-battler roguelike. Recruit eight dwarves, give any class any weapon, stack class synergies, and pick your fight from three enemy cards. Free demo: thirty waves, a final boss, and the heroes you roll for carry over to the full game!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139530/273f3b80aa64080c3a5de46823e6118d6627f716/header.jpg?t=1796580549"
-  },
-  {
     "appId": 4938450,
     "name": "BLACKOUT: Fatal Exposure Demo",
     "kind": "demo",
@@ -64881,15 +64872,6 @@ export const verifiedGames: Game[] = [
     "description": "Collect relics. Combine their powers. Forge magical weapons. Fight monsters from beyond the skies in a third-person medieval fantasy adventure. Survive the night, harvest Cosmic Crystals, and reclaim the King's castle from the creatures that fell from the comet cloud.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137540/2488bc2f47465460fb6e63d885b2c6596c933783/header.jpg?t=1788679435"
-  },
-  {
-    "appId": 5139490,
-    "name": "CLINK Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Gravity is a suggestion. CLINK is a fast red-vs-blue arena shooter where the walls and ceiling are drivable ground. Snipe from above, ram rivals off a wall, lay mines anywhere. Six classes, many arenas, bots that fight everywhere, online play, and a map editor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139490/265aa73ec533242f8e7bb954f2089087a262a2ce/header.jpg?t=1795924380"
   },
   {
     "appId": 5164600,
@@ -91277,7 +91259,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Play the first stretch of Moorhaven: Cozy Canal Life for free. Moor up at Willowbank and Berry Grove, make your narrowboat a home, carry the post, fish, forage and meet the neighbours and one very needy cat. Your save carries on in the full game.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/fe39adf0c13ca3d0382aafe574246392f71724e1/header.jpg?t=1797160789"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811170/898e52bf2bba762f84e365f45f6d9f7767f71c10/header.jpg?t=1798047884"
   },
   {
     "appId": 4646490,
@@ -91502,7 +91484,7 @@ export const verifiedGames: Game[] = [
     "genre": "Strategy",
     "description": "Arc Salvo is a fast-paced online turn-based artillery game featuring explosive team battles, a growing arsenal, and deep character customization.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523540/037038e41a185fa62b73654911f6fb5b46b93790/header.jpg?t=1781302360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4523540/037038e41a185fa62b73654911f6fb5b46b93790/header.jpg?t=1798330271"
   },
   {
     "appId": 4578580,
@@ -134900,5 +134882,23 @@ export const verifiedGames: Game[] = [
     "description": "You thought you were the only rock climbing hipster around, but these mountains are full of them. Eliminate all competition and claim your rock! Climb, an online multiplayer brawler with short and action packet game sessions!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/876900/header.jpg?t=1529513362",
     "coop": true
+  },
+  {
+    "appId": 4341900,
+    "name": "Mythoria Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4341900/d2391f5665d05cdcdfde2cc0c7a6947bd6bdbb45/header.jpg?t=1771024746",
+    "coop": false
+  },
+  {
+    "appId": 4305050,
+    "name": "Obliteration Universe Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Fight through a bloody WWII meat grinder. Cut scenes are cut. No handholding. No safe spaces. Every level is designed to be played hard and fast, with constant pressure and zero cinematic nonsense. If you survive, you will know what the obliteration universe is all about.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4305050/e7ccf2215a03d798872963387c22e36403e09a3a/header.jpg?t=1792767951",
+    "coop": false
   }
 ];
