@@ -5038,9 +5038,9 @@ export const verifiedGames: Game[] = [
     "name": "360 HEXA WORLD",
     "kind": "free",
     "genre": "Simulation",
-    "description": "Build a home on your own land and fill it with voxel creations you make yourself. Meet other players in World City — Seoul, Busan and more — and sell your work in the Market for silver. Free to play, with the same 360 HEXA WORLD account you use on the web.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3308580/d618cd20776bac3529de02d219fee55fd9d76da2/header.jpg?t=1796723152"
+    "description": "Build a home on your own land and fill it with voxel creations you make yourself. Meet other players in World City — Seoul, Busan, Gwangju, New York, London and Paris — and sell your work in the Market for silver. Free to play, with the same 360 HEXA WORLD account you use on the web.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3308580/d618cd20776bac3529de02d219fee55fd9d76da2/header.jpg?t=1796723152",
+    "coop": true
   },
   {
     "appId": 5070720,
@@ -46403,8 +46403,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A persistent real-time strategy MMO on one shared planet. Other players will come for your land while you sleep, unless your shield is up. Wars take days, and alliances decide them. Build an economy that can feed an army, then hold your border. Expect ten hours before you feel competent.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309950/b5824b3eecd517172cecee303a4f6872e937f5d1/header.jpg?t=1794248402"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309950/b5824b3eecd517172cecee303a4f6872e937f5d1/header.jpg?t=1794248402",
+    "coop": true
   },
   {
     "appId": 3234440,
@@ -53603,8 +53603,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A text-based visual game with a non-linear plot where every decision shapes the story. AI-driven characters engage in lifelike dialogues, each with unique motivations and hidden intentions you can uncover. The story’s outcome is in your hands.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309620/header.jpg?t=1790594650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309620/header.jpg?t=1790594650",
+    "coop": false
   },
   {
     "appId": 3167730,
@@ -53792,8 +53792,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to the Official Steam page for the game A Safe Place, a game where a strange, pink-haired boy takes a stroll around his hometown, only to find a strange purple liquid is infecting its residents.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310560/header.jpg?t=1788656370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310560/header.jpg?t=1788656370",
+    "coop": false
   },
   {
     "appId": 3341620,
@@ -54458,8 +54458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "One of Arima Lodge's bellhops rides the elevator for his usual shift, but, after a man rushes into the elevator and compels him to get to the rooftop instead, he starts to realize something very serious is amiss.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310190/header.jpg?t=1789772589"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3310190/header.jpg?t=1789772589",
+    "coop": false
   },
   {
     "appId": 3060200,
@@ -54917,8 +54917,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Color your way to serenity in Coloring Book for Adults 2! Dive into a sea of vibrant shades, paint your stress away, and leaf through nature-inspired pages. From wild creatures to famous masterpieces, it’s time to make your mark!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309510/header.jpg?t=1760524220"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309510/header.jpg?t=1760524220",
+    "coop": false
   },
   {
     "appId": 3306950,
@@ -64891,15 +64891,6 @@ export const verifiedGames: Game[] = [
     "description": "Misplaced is a historical detective puzzle game about sorting case files and uncovering hidden connections. Read letters, witness statements, and official records, figure out where each document belongs, and piece together the truth behind a murder case inspired by real events.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621770/a8878e863dc4bdc86ae6f42cd14ecef46f1695be/header.jpg?t=1792776876"
-  },
-  {
-    "appId": 5156170,
-    "name": "ApocalypseHQ Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Command a survivor headquarters through its first 20 days in this turn-based management strategy demo. Balance people and supplies, restore essential infrastructure, research new options, and send squads on risky external operations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156170/1b9849eaf318ce27aa6a79cfba235798a83e08ea/header.jpg?t=1794151806"
   },
   {
     "appId": 5118400,
@@ -97434,7 +97425,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352910/a8c70004ef9b333653106b0ba73e76519959453c/header.jpg?t=1792342398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352910/65c1045dd3b04ead6b9d31ad72095d49d74a2196/header.jpg?t=1798237962"
   },
   {
     "appId": 5360800,
@@ -97461,7 +97452,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Free online 2D space MMO shooter with PvPvE. Pick a faction, upgrade your ship and take on other pilots and hostile fleets in PvP, wave-based wormholes, bosses, weekly events and clan wars across more than 20 maps.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309680/f78a40d039788c987f65e0df594ed9defaad2bf1/header.jpg?t=1794336591"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309680/f78a40d039788c987f65e0df594ed9defaad2bf1/header.jpg?t=1798124451"
   },
   {
     "appId": 5290890,
@@ -134900,6 +134891,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Her Lie I Tried To Believe is a short kinetic novel about the persisting hatred of a boy throughout his life, the destructive relationship that was born from it, and the consequences he had to face as a direct result.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/806510/header.jpg?t=1596472078",
+    "coop": false
+  },
+  {
+    "appId": 4404260,
+    "name": "Rise of the Cones: Planetary Defense Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Rise of the Cones is a tower defense game where a relentless army of cones is marching toward your base. They will not stop. Build towers, shape them with branching upgrades, and figure out how to hold the line.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4404260/c3d4b3fcf60c8ba46c227cb352f44fb4b8390e08/header.jpg?t=1776628951",
     "coop": false
   }
 ];
