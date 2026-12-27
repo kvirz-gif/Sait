@@ -16540,8 +16540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Iris Odyssey is a text-based adventure game. In the heart of Shibuya, an orphaned girl searching for her family and a magical crime investigator are brought together by fate. Their journey will challenge them and spark a battle against unimaginable forces. A modern fantasy adventure begins.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263400/header.jpg?t=1780018495"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263400/header.jpg?t=1780018495",
+    "coop": false
   },
   {
     "appId": 4555050,
@@ -51883,8 +51883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "4 teams. 12 minutes. One rule: GET RICH or go home. Choose a Seeker, build your empire, loot enemies, and destroy their economy before the clock runs out. Relax with hilarious mini-games for up to 8 friends when the chaos gets too real.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262520/250d2451f5999aeca09eb24ca1d834fd153a43bb/header.jpg?t=1782769712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262520/250d2451f5999aeca09eb24ca1d834fd153a43bb/header.jpg?t=1782769712",
+    "coop": true
   },
   {
     "appId": 1653160,
@@ -55456,8 +55456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "First person scary game set in an underground parking garage. Find your lost parking card, collect some cash to pay for your parking and get out before Warranty Man finds you and sells you auto insurance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262570/header.jpg?t=1731696940"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262570/header.jpg?t=1731696940",
+    "coop": false
   },
   {
     "appId": 3037410,
@@ -56023,8 +56023,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "PolyWar is an online FPS based PvP game that you can play with your friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262490/header.jpg?t=1730798681"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262490/header.jpg?t=1730798681",
+    "coop": true
   },
   {
     "appId": 3278760,
@@ -57706,8 +57706,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fighting Monsters In West Province is a side scrolling action game that embarks on a thrilling journey in a fantasy world.Defeat monsters with skill and courage,unravel conspiracies with wisdom and experience.You are not fighting alone,your friends in the Local Area Network will fight alongside you.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262260/header.jpg?t=1792575014"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3262260/header.jpg?t=1792575014",
+    "coop": true
   },
   {
     "appId": 3266200,
@@ -57958,8 +57958,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pamina VS Slimes is a fast-paced top-down arcade game where you defend your home from endless waves of slimes. Choose from 4 headpattable characters, master elemental strategies, and unleash powerful burst skills across 4 game modes. Get ready for non-stop action!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3261500/header.jpg?t=1729782045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3261500/header.jpg?t=1729782045",
+    "coop": false
   },
   {
     "appId": 3061170,
@@ -60606,15 +60606,6 @@ export const verifiedGames: Game[] = [
     "description": "&lt;LAIN&gt; is a puzzle platformer where you create new paths by turning the layers that make up the world on and off—and rearranging their order. Transform familiar spaces into entirely new structures, uncover the rules hidden within each layer, and solve every stage.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246670/a704af18952515a8c1da0a7216e2d7738f762b56/header.jpg?t=1789606304"
-  },
-  {
-    "appId": 5128260,
-    "name": "Match In Peace Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Match in Peace Demo is a pair-matching real-time roguelike. Monster pairs are hiding inside cursed tombstones, match them to unleash their unique effects. Use special Stone cards, powerful Statues and magical Potions to defeat haunting enemies ahead.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128260/21b6ba9909ad15f3798daa9c536580bf0549dac2/header.jpg?t=1792367859"
   },
   {
     "appId": 5199880,
@@ -68742,15 +68733,6 @@ export const verifiedGames: Game[] = [
     "description": "Build stellar rollercoasters across alien worlds, carve tunnels through planets, and launch trains into orbit. Customize every track element, scenery decoration, and environment before subjecting riders to the forces of the universe! The galaxy is your theme park!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007340/482c106250d8ce5b85ccd723b973a801b3d7d375/header.jpg?t=1788113450"
-  },
-  {
-    "appId": 5128230,
-    "name": "Summoner's Legacy Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Recruit legendary summons, crush endless hordes and take down brutal bosses. Grow through 300+ upgrades, skills and allies, then put your build to the test in Endless - or in Ascension, a roguelite mode where every run starts from nothing and every card you pick shapes the climb.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128230/ec76e31a558e3afee9a25b319957b7771766fd70/header.jpg?t=1796678389"
   },
   {
     "appId": 5166640,
@@ -86849,7 +86831,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Free-to-play arcade volleyball. Time every pass, set and spike, aim past the block and win the rally. Team up online in co-op, go 2v2 with friends or random players, play a 12-team Championship and the World Tour across four stadiums from the beach to a neon night court.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345030/a4b7ad7df0558fae4b9f48b31735c2f3d85646f8/header.jpg?t=1797875500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345030/a4b7ad7df0558fae4b9f48b31735c2f3d85646f8/header.jpg?t=1797923292"
   },
   {
     "appId": 4729580,
@@ -87155,7 +87137,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Lay tracks through the fog of the White Alkali Flats in this tower defense roguelite. Your turrets ride the rails, defending the extraction rig from every side. The floating city of Skyspine runs on the Source Fluid you extract there.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/71d59ce0f69edbf1fb61b474b8555e70da515382/header.jpg?t=1797419426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841850/71d59ce0f69edbf1fb61b474b8555e70da515382/header.jpg?t=1798260722"
   },
   {
     "appId": 4605790,
@@ -124175,15 +124157,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5126870,
-    "name": "Nova Protocol Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126870/49d3b3b70a1eb36d7eb927365e562b537b750011/header.jpg?t=1790616549",
-    "coop": false
-  },
-  {
     "appId": 3066060,
     "name": "Smashing Simulator Idle",
     "kind": "free",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fast-paced action survival game! Stay alive by collecting batteries, which are dropped by enemies. You must choose wisely how many enemies to spawn. Too few and you'll run out of batteries, but too many and you'll be overrun! HOW LONG CAN YOU SURVIVE??",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/856550/header.jpg?t=1667069437",
+    "coop": false
+  },
+  {
+    "appId": 4339720,
+    "name": "AntiMatcher Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4339720/9ab7aa9256e9f0e8bbcd31e3d460b1b5399857bd/header.jpg?t=1783364037",
+    "coop": false
+  },
+  {
+    "appId": 3253810,
+    "name": "万词破 - 单词女友 WCP Word Girlfriend Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "A game that combines visual novel elements with gameplay for vocabulary memorization. With this game, we offer an exciting adventure that transforms word learning into an enjoyable and rewarding experience. Join us now to explore the joy of English learning in this visually immersive game!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3253810/37e95663b91302f39eac576e9c91110687ce465e/header.jpg?t=1778982919",
+    "coop": false
+  },
+  {
+    "appId": 4369790,
+    "name": "ミステリ―アドベンチャー　犯人はメイド Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "The culprit is—the maid. And the protagonist. your mission is to strike down six unsuspecting guests, one by one. But beware—you must never be suspected before your plan is complete. To escape suspicion, engage in heated debates and refute your opponents. Hide your true identity at all costs.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369790/165da5b1924e3c2acd0b86ce9285f8045e20cb35/header.jpg?t=1794952461",
     "coop": false
   }
 ];
