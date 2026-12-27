@@ -3784,8 +3784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "This is a story-centered competitive training card game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247080/header.jpg?t=1790858689"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247080/header.jpg?t=1790858689",
+    "coop": true
   },
   {
     "appId": 3577060,
@@ -8550,15 +8550,6 @@ export const verifiedGames: Game[] = [
     "description": "Project 14 is a short psychological puzzle game filled with bizarre tests, dark humour and unexpected twists. Explore strange environments, uncover hidden paths and decide whether to obey or defy a disturbingly polite system. Your actions shape the experience – and may lead to different outcomes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548390/1841a27023d5c72d4808cf00f9093668a4007af8/header.jpg?t=1794924796"
-  },
-  {
-    "appId": 5116570,
-    "name": "The graveyard duty fall of the last demon  Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "THE GRAVEYARD DUTY: FALL OF THE LAST DEMON A cybernetic wave-based FPS. Take Graveyard Duty deep inside a classified facility. Defend the Core from AI drones that want to wipe out humanity. Survive endless waves with bullet multipliers, dash, time stop, and shield",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116570/46edeee9c7aafeed93ed49f29af98bc2e7c0b5e7/header.jpg?t=1794819642"
   },
   {
     "appId": 4533650,
@@ -38536,8 +38527,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Welcome to WI Corp, Moddie Operator! Proceed through various levels inside WI Corp's headquarters while defending it from a perilous threat to its secrets using M.O.D.D.I.E, an high tech modular rifle, in this new single player, low-poly style, Twin-Stick Shooter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247350/header.jpg?t=1753714894"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247350/header.jpg?t=1753714894",
+    "coop": false
   },
   {
     "appId": 3851610,
@@ -46006,8 +45997,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Experience authentic medieval warfare. Command vast armies in brutal mass battles, utilizing diverse weapons and tactics. Embark on historical campaigns against rival kingdoms or challenge real opponents in epic PvP wars.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247200/header.jpg?t=1755524835"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247200/header.jpg?t=1755524835",
+    "coop": true
   },
   {
     "appId": 3659170,
@@ -47221,8 +47212,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive in and solve the mystery of Atlantis! Explore the depths in this Isometric Action-Game, fight against the Guardians and awaken the powers in your Anchor to uncover the truth behind the fall of the Civilization.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247570/header.jpg?t=1743445510"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247570/header.jpg?t=1743445510",
+    "coop": false
   },
   {
     "appId": 3520260,
@@ -47266,8 +47257,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Project 0.1 is a fast-paced, roguelike action game inspired by Vampire Survivors. With 15 unique skills to unlock and evolve, you must experiment with different builds to survive relentless enemy waves. How long can you survive the chaos?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3246420/header.jpg?t=1743674729"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3246420/header.jpg?t=1743674729",
+    "coop": false
   },
   {
     "appId": 3346270,
@@ -50569,8 +50560,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Corporate collapse, financial crisis, a ransomware plague... and you have become trapped! The crumbling head office of J.R Holder &amp; Sons will ensnare you in a mystery. Interact and navigate between rich, detailed 360° panoramas, while using items to uncover the story in Ellingby House.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247290/header.jpg?t=1782929132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247290/header.jpg?t=1782929132",
+    "coop": false
   },
   {
     "appId": 3452840,
@@ -51352,8 +51343,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's 1994 in the mountains of Northern Japan - Are you ready to fall in love? Snowkissed Romance weaves addictive stat-building, day planning, and mini-games with captivating storytelling and plenty of ’90s shoujo charm.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3248410/5672181f4b7101b8f18c746ce91b76ae355b2d6b/header.jpg?t=1768358047"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3248410/5672181f4b7101b8f18c746ce91b76ae355b2d6b/header.jpg?t=1768358047",
+    "coop": false
   },
   {
     "appId": 2511930,
@@ -55510,8 +55501,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hockey Super Squad is a thrilling free to play 3v3 multiplayer online hockey game featuring character creation and lite-RPG mechanics. Jump in alone or with friends!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245050/header.jpg?t=1763089797"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245050/header.jpg?t=1763089797",
+    "coop": true
   },
   {
     "appId": 3096270,
@@ -58516,8 +58507,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash your inner beast! Compete against fierce monsters in Monsterfall, a thrilling multiplayer game where you'll choose from 6 unique characters, each with their own powers and abilities. Who will reign supreme?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247280/header.jpg?t=1728826664"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247280/header.jpg?t=1728826664",
+    "coop": true
   },
   {
     "appId": 2270400,
@@ -83753,7 +83744,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "After a terrifying encounter on a lonely road, you awaken inside a mysterious house—and your wife is missing. Explore its dark rooms, solve disturbing puzzles, uncover hidden secrets, and discover what happened before the nightmare consumes you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891070/7d9a06b0142d174a7d61ae69217d89f26e0bac0f/header.jpg?t=1795025183"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891070/7d9a06b0142d174a7d61ae69217d89f26e0bac0f/header.jpg?t=1798220107"
   },
   {
     "appId": 4910190,
@@ -126947,15 +126938,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5117500,
-    "name": "Outposters Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "OUTPOSTERS is a 1-4 player co-op zombie shooter with a rogue-lite core. Hold the line against escalating waves, then push into the dead city to scavenge weapons and upgrades before the next assault lands. This demo is the first eight waves - solo or online with friends.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117500/8a45526217ea3282fc73406f6782b874f70637e8/header.jpg?t=1796079832",
-    "coop": true
-  },
-  {
     "appId": 2564940,
     "name": "sun-rise.exe",
     "kind": "free",
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You are trapped in the observatory of a star-obsessed professor atop Mount Clearveil. Plan your survival during the day, confront the darkness of the basement at night. Can you break the ritual and uncover the mystery?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4091760/9f95f0447ef3e773ba19cbee3d1e6a53d46170e8/header.jpg?t=1790498448",
+    "coop": false
+  },
+  {
+    "appId": 904800,
+    "name": "Ambition",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Ambition is a 2D strategy RPG game that explores a village with teleporters to dangerous dungeons. In this strange and quirky world, battle bosses like a one-eyed turtle with a fancy tophat, a giant centipede that lurks quietly in the desert, and many more!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904800/header.jpg?t=1536272788",
+    "coop": false
+  },
+  {
+    "appId": 696430,
+    "name": "Progetto Ustica",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Progetto Ustica is a serious game that aims at keeping alive the memory of one of the most tragic events in recent Italian history. It is a short exploratory experience created for PC/MAC and, soon, supporting Oculus Rift VR and HTC Vive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/696430/header.jpg?t=1750783835",
     "coop": false
   }
 ];
