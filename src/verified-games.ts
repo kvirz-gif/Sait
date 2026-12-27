@@ -33577,8 +33577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A casual multiplayer turn-based strategy game with a level editor and plenty of settings to make your own game modes and play the way you want to.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297420/ea5f9b1a947b8b877bd0b00e7978c6b873441c6c/header.jpg?t=1773402168"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297420/ea5f9b1a947b8b877bd0b00e7978c6b873441c6c/header.jpg?t=1773402168",
+    "coop": true
   },
   {
     "appId": 4028600,
@@ -51271,8 +51271,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Very simple to enjoy the happy multiplayer VR Game. Tapping hands to move, jump and grip to climb and hold, no more things to learn. Dodge obstacles, bump into others, and rush to the finish line to scoring points.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294610/header.jpg?t=1737965429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294610/header.jpg?t=1737965429",
+    "coop": true
   },
   {
     "appId": 2247050,
@@ -53593,8 +53593,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Virtual Towers Online, a passion project with over 10+ years in development from a very small team, is a replica of the Alton Towers theme park, designed to be as close to realism as possible allowing players to explore the park, ride and operate the attractions from anywhere across the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295240/header.jpg?t=1738448897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295240/header.jpg?t=1738448897",
+    "coop": false
   },
   {
     "appId": 2647960,
@@ -55105,8 +55105,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This occult item will guide you through a bizarre in-between world and help you to confront past demons as well as piece together former memories that may lead to closure. Seek a better understanding of who you were, who you’ve loved and how much you’ve lost in this 3rd person horror adventure game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295750/header.jpg?t=1732217300"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295750/header.jpg?t=1732217300",
+    "coop": false
   },
   {
     "appId": 2784330,
@@ -55123,8 +55123,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are an ambitious paranormal investigator searching for his big break. When you're presented the opportunity of a lifetime--$25.99, to be exact, you jump at the offer. But everything comes with a catch, and Roner and his friends are keen to teach you that...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294890/header.jpg?t=1740000679"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3294890/header.jpg?t=1740000679",
+    "coop": false
   },
   {
     "appId": 2070580,
@@ -55357,8 +55357,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;The Cursed Hour&quot; is a cooperative survival horror game where players explore a haunted mansion to find cursed relics and exorcise the supernatural. With every wrong move, the ghost gets more aggressive, forcing players to work together before fear and darkness consume them.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297310/89a3993eb8e7a1691e0fe6354422cc522e44f94e/header.jpg?t=1793709250"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3297310/89a3993eb8e7a1691e0fe6354422cc522e44f94e/header.jpg?t=1793709250",
+    "coop": true
   },
   {
     "appId": 3317890,
@@ -56700,15 +56700,6 @@ export const verifiedGames: Game[] = [
     "description": "Girl Design is a girlypop narrative game about freelance life and a love letter to creative burnout. Play as Jada, a graphic designer, answering unhinged client emails and fixing your work “just a bit” using stickers, doodles and vibes.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153790/929948f4e8caf78e8160c39238de63bb5a102761/header.jpg?t=1790366140"
-  },
-  {
-    "appId": 5148280,
-    "name": "Esports Dynasty Manager Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Take command of an esports organization in a competitive MOBA universe. Build your roster, develop talent, master the draft and the meta, manage finances and infrastructure, compete in major championships, and build a true dynasty.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148280/50e5e9d3e43d9bf3fdaa7121c2a2b2b9611f66df/header.jpg?t=1797607554"
   },
   {
     "appId": 5153960,
@@ -65286,15 +65277,6 @@ export const verifiedGames: Game[] = [
     "description": "Die First is a casual, physics-based party game where the first player dead wins! Run, jump, dash, and use items or map hazards to destroy yourself while saving your opponents. Supports 4 players in online or local play. WARNING: Contains excessive cartoon violence and friendship-ruining mechanics.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166320/d465f089f08a632a8f58f1005d8c002b38f413f0/header.jpg?t=1788978178"
-  },
-  {
-    "appId": 5147880,
-    "name": "Powder Inc. Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "DEMO: Build a skier's Valhalla or gouge it into MEGA Resort Inc. Balance the books, weather the storms, and keep pace as the mountain demands more. The yeti's real, and it's judging you. A ski resort tycoon based on real world ski development business model, with a taste of mountain culture",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147880/38975aba6e047e8aa364ca14bdfaf5e4790fdf7c/header.jpg?t=1797533842"
   },
   {
     "appId": 5082360,
@@ -94211,7 +94193,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A fan-made 3D fighting game set in the Touhou Project universe! Unease once again shrouds Gensokyo, as terrifying rumors intertwine with the rising craze of 'Celestial Cultivation'!? End this chaos with dazzling combos and tactical mastery！",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797760/45bb4ee4e60b30118afedbda45cfeb485e8318ce/header.jpg?t=1797835702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797760/45bb4ee4e60b30118afedbda45cfeb485e8318ce/header.jpg?t=1798183889"
   },
   {
     "appId": 4625930,
@@ -94499,7 +94481,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "An exclusive prologue to the interactive horror game. Connect your real smartphone and Twitch chat to the game. Hide, stay quiet on your mic, and survive. Your chat controls your fear in real time, while a call to your real phone will give you away to the monster in the dark.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784580/c9a91234132386a6469ec3611ff14a4ca6f7e957/header.jpg?t=1782730887"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784580/c9a91234132386a6469ec3611ff14a4ca6f7e957/header.jpg?t=1798143876"
   },
   {
     "appId": 4802310,
@@ -94553,7 +94535,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A turn-based medieval arena RPG where every dodge matters. Forge your legend as Korkut, a young gladiator searching for the truth behind his father's disappearance. Master the blade, time your strikes, and rise through the tournaments — or fall in the sand.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811750/0422035d2e90b20e587b2f3ff6625c087e3223d9/header.jpg?t=1781454727"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4811750/b2789bc23089924d46aa5090eb39f2a57739aeae/header.jpg?t=1798228293"
   },
   {
     "appId": 4608680,
@@ -94598,7 +94580,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Pacebreak is a first-person parkour speedrunning game. Try the demo with 5 official maps and full leaderboard support!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257290/247408d9a547750f1c39d394dea98e4eb10e404c/header.jpg?t=1797449332"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257290/247408d9a547750f1c39d394dea98e4eb10e404c/header.jpg?t=1797959527"
   },
   {
     "appId": 4612410,
@@ -124238,15 +124220,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5148350,
-    "name": "Silicon Sprint: Data Center Incremental Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "An active incremental about running an AI data center. Sweep your cursor through swarms of data packets to turn them into cash, then pour it into racks, GPUs, drones and more. Keep it cool, keep it powered, and grow your company from one laptop into AGI.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148350/e51f8655cd41cd2f7e28cebcde7c8f381a53d3e5/header.jpg?t=1797370068",
-    "coop": false
-  },
-  {
     "appId": 4686190,
     "name": "SuperMarket Music Demo",
     "kind": "demo",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Answer the call and fight! Choose your side-kick and form a team from over 60 playable characters as you fight to become the greatest Hero in all of Alcornagia.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/847450/header.jpg?t=1608680489",
+    "coop": false
+  },
+  {
+    "appId": 4414060,
+    "name": "Slay The Berserker Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Slay The Berserker: A solo developer's 3D hack and slash dark fantasy with 2000s retro style. In this demo you play Chapter 2. After the Berserker defeats you, escape the cave where you woke up. Find your path with stylish platforming as you slay enemies in half.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414060/0b9912aafe2b2deed38bc02869625724c03ff20b/header.jpg?t=1771216165",
+    "coop": false
+  },
+  {
+    "appId": 4395820,
+    "name": "I’m a Wizard, But I Dig Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Shorten your journey to the castle by digging a tunnel through the mountain. Use magic and craft: swing your pickaxe, cast spells, blow up obstacles, and light your path with glowing slimes. Trade resources with the Goose, unlock new tools, and uncover the mountain's secrets.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4395820/85478187bef0f3f381ca842a7e0e214e1f4216e8/header.jpg?t=1797511135",
+    "coop": false
+  },
+  {
+    "appId": 4338010,
+    "name": "Wardrum Demo",
+    "kind": "demo",
+    "genre": "RPG",
+    "description": "Lead a tribal warband and time your attacks to the beat of the Wardrum in this tactical turn-based roguelite! Forge a path across a harsh fantasy world full of rhythm magic, face death and strengthen your warriors until you have the power to destroy the dark sorcery infecting the lands.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4338010/1648e87ae3eed37f22d7ff092878160b349706de/header.jpg?t=1793265011",
     "coop": false
   }
 ];
