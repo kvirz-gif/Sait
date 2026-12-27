@@ -1220,8 +1220,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Umamusume: Pretty Derby, winner of Best Mobile Game at The Game Awards 2025, is ready to race! Scout featured trainees and supporters as you navigate the immersive sports life simulation through the game's in-depth training system and top-of-the-line 3D graphics!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/4c813a42cc79c64901f2e1fa3dce196366844613/header.jpg?t=1796027695"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/4c813a42cc79c64901f2e1fa3dce196366844613/header.jpg?t=1796027695",
+    "coop": true
   },
   {
     "appId": 4508340,
@@ -3553,8 +3553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Milky Way Idle: A multiplayer idle RPG where automation replaces grinding. Level up skills, gather resources, craft powerful items, and battle monsters—all while AFK. Trade in the marketplace, join a guild, team up for party combat, and socialize in chat as you progress effortlessly.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224420/header.jpg?t=1784107272"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224420/header.jpg?t=1784107272",
+    "coop": true
   },
   {
     "appId": 3681810,
@@ -23006,15 +23006,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273320/d88819ada0d48e941b15e83d66ec1ab6f5ffb7e0/header.jpg?t=1793110611"
   },
   {
-    "appId": 5103340,
-    "name": "Flightline: Airline Sim Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Flightline is an airline management sim about building an airline that has to make sense. Set routes, choose aircraft, price seats, and shape a network where passengers route themselves through real markets. Growth is not just drawing lines on a map. It is whether the whole system holds together.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103340/df33b9e43635c6513d1c5b00ed6f6b812b12816c/header.jpg?t=1795862242"
-  },
-  {
     "appId": 5310730,
     "name": "When the Day Comes Demo",
     "kind": "demo",
@@ -23148,15 +23139,6 @@ export const verifiedGames: Game[] = [
     "description": "CASE: Animatronics Redux is a truly scary and challenging first-person stealth horror on PC. The police department's security system has been breached by an anonymous hacker. All exits are locked. Metallic thumps are getting closer. Are you ready to face your nightmares again, Detective Bishop?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313540/949e0e214dbc2b1c8929079c7a35f678da0fbf03/header.jpg?t=1792423140"
-  },
-  {
-    "appId": 5104000,
-    "name": "First-Person Jigsaw Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5104000/0eee552a32542bd0e3221256b8cdb996811a4f5f/header.jpg?t=1792598998"
   },
   {
     "appId": 5330700,
@@ -33073,8 +33055,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I Have a Sect in the Mountains&quot; is a cultivation-themed idle simulation game. Players can choose to become a construction enthusiast, a fashion expert, or even a grand master who trains disciples to conquer the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222710/header.jpg?t=1761704702"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222710/header.jpg?t=1761704702",
+    "coop": false
   },
   {
     "appId": 3421280,
@@ -47815,8 +47797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "3D Tower Defense! Run! Build it yourself! Connect power yourself! You should build your tower manually!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224320/header.jpg?t=1742544111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224320/header.jpg?t=1742544111",
+    "coop": true
   },
   {
     "appId": 3391260,
@@ -49705,8 +49687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Yes! In this 3D hidden object game, you must blast 100 toy ducks! Relax, take aim, and let the feathers fly! With light-hearted gameplay and cute ducks to hunt, it's a casual first-person experience full of wholesome, family-friendly fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222970/header.jpg?t=1792162680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222970/header.jpg?t=1792162680",
+    "coop": false
   },
   {
     "appId": 2829820,
@@ -51226,8 +51208,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Social First are bringing you an Early Access of a brand new kind of social sandbox MMO! In our free-to-play cross-platform game, you can create your own worlds and challenge your friends to epic adventures. Join our awesome community now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224910/header.jpg?t=1741777804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224910/header.jpg?t=1741777804",
+    "coop": true
   },
   {
     "appId": 3282480,
@@ -51528,12 +51510,12 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 3222960,
-    "name": "悠久之树",
+    "name": "Eternal Tree",
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Eternal Tree&quot; is a turn-based combat role-playing game that tells the story of a journey spanning the Divine Era and the modern age. A grand epic, unknown challenges, and the continent of Titalyera await your exploration. Your adventure will shape the future of this world.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/2ff3f2e7e2dd33838c36cea65b1b49099fe73eb0/header.jpg?t=1798010367"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222960/2ff3f2e7e2dd33838c36cea65b1b49099fe73eb0/header.jpg?t=1798010367",
+    "coop": true
   },
   {
     "appId": 1973410,
@@ -53800,8 +53782,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In ODouzy!!!, guide a cute rectangle through colorful levels, dodging bomb traps and collecting beans and douzy. With a blend of simple movement mechanics and challenging puzzles, navigate vibrant worlds and gather enough the douzy to emerge victorious in this lighthearted, strategic adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224440/header.jpg?t=1734793235"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224440/header.jpg?t=1734793235",
+    "coop": false
   },
   {
     "appId": 3290070,
@@ -55987,8 +55969,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A chronic illness simulator. You think you have a chronic illness, but you don't know what. All you know is you are always in some state of pain. You've been to too many doctors to count... but you still have to live your life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224310/header.jpg?t=1784010504"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224310/header.jpg?t=1784010504",
+    "coop": false
   },
   {
     "appId": 3266210,
@@ -58687,8 +58669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Reconquista is a large-scale battle strategy game with the rules of a deck-building board game with a mood of late Medieval. Carefully refine your strategy, build the best deck, and to win the battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222680/header.jpg?t=1728624905"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222680/header.jpg?t=1728624905",
+    "coop": true
   },
   {
     "appId": 3185070,
@@ -79568,7 +79550,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "The original New RTS. One race, many styles, no limit. Play head-to-head, enjoy the co-op Adventure, or seek the leader board, battling to become the King of the Hill in an endless spectator-friendly five player revolving struggle.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043860/7e0c1c16fe13909061d6796cd0379ae7b727ba60/header.jpg?t=1797408583"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043860/7e0c1c16fe13909061d6796cd0379ae7b727ba60/header.jpg?t=1797965051"
   },
   {
     "appId": 2582880,
@@ -134899,6 +134881,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4425850/9de31441fa611f07f633b998bbfce6050e1cd8e8/header.jpg?t=1771798070",
+    "coop": false
+  },
+  {
+    "appId": 773520,
+    "name": "Refight:Burning Engine",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "It's a military survival TPS game. The game is based on armored vehicles with a Battle Royal gameplay. No matter you are singer person，in small team or group，you will experience the exciting escape and kill game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/773520/header.jpg?t=1586238917",
+    "coop": true
+  },
+  {
+    "appId": 948840,
+    "name": "死亡投票_Death Voting Game",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "当红女星沈依然参加商业聚会不慎被人打晕，醒来发现被关在一个密闭空间，和她一样遭遇的还有另外五人，“囚禁？”“绑架？”还是有什么不可告人的阴谋？在神秘人的提示下得知出去的方式是投票，其他人是敌是友？真实情况是否又如神秘人所说？策略性文字冒险游戏，通过谨慎的选择，找出幕后真凶吧！",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/948840/header.jpg?t=1539565615",
     "coop": false
   }
 ];
