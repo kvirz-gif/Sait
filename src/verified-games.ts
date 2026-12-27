@@ -43657,8 +43657,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Build your weapon deck and outsmart your enemy in turn-based one-on-one battles. Become the leader of three fighters, create a strategy and shoot! Enjoy epic hits. Collect and upgrade weapon cards. Win and get new weapons for your collection!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212790/header.jpg?t=1795967766"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212790/header.jpg?t=1795967766",
+    "coop": true
   },
   {
     "appId": 3690470,
@@ -58597,8 +58597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Your primary goal is to reach the exit door in each level. stack blocks strategically, creating pathways and staircases that allow you to traverse the environment. Each level presents a unique puzzle, requiring careful planning and precise execution",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210900/header.jpg?t=1739902760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210900/header.jpg?t=1739902760",
+    "coop": false
   },
   {
     "appId": 2985050,
@@ -58948,8 +58948,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The Vanishing is first person horror game. Explore an abandoned town where shadows whisper and secrets lie buried deep. Uncover the truth behind a vengeful spirit awakened from an ancient slumber. Solve puzzles, face your fears, and survive a mystery that claimed so many before you. Can you escape?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212240/header.jpg?t=1727946844"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212240/header.jpg?t=1727946844",
+    "coop": false
   },
   {
     "appId": 3207820,
@@ -58975,8 +58975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Bunny Farm is a tomato clock function idle game where you only need to click the 'Start Working' button and wait, as Bunny, your trusty employee, will take care of the farm for you. Other small animals may drop by for a visit; you can greet them, and who knows?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211800/header.jpg?t=1727920970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211800/header.jpg?t=1727920970",
+    "coop": false
   },
   {
     "appId": 3212640,
@@ -58984,8 +58984,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Friendship! Effort! And victory! This is the ultimate battle formula! Even NORMAL is difficult, but there are difficulties VERY HRAD! Climb up! There are two peaks of boobs, but there is only one peak of grapes! ...Oh, if you find it too difficult, you can take your time and clear it on VERY EASY.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212640/header.jpg?t=1755524244"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3212640/header.jpg?t=1755524244",
+    "coop": false
   },
   {
     "appId": 3147390,
@@ -59137,8 +59137,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a game about stacking and combining shapes to get the highest score you can without over flowing and breaking the container. This game has single and multiplayer where you can go against your friends and see who can out preform the other.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211030/header.jpg?t=1727647302"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211030/header.jpg?t=1727647302",
+    "coop": true
   },
   {
     "appId": 3206030,
@@ -68537,15 +68537,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176980/87817b16d5c4d0e3c02399f22ffcfce876f0cda5/header.jpg?t=1791914956"
   },
   {
-    "appId": 5095140,
-    "name": "Just another Tank game Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A local free-for-all tank brawl. Two to four tanks fight through procedurally built arenas in six worlds, each hull carrying its own second weapon. Play a friend or fill the seats with bots — then take one tank through a 300-level solo campaign and spend the winnings in the garage.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095140/e1e6dd6d0c0e8c65c51610f2029387f331e42fd5/header.jpg?t=1790276238"
-  },
-  {
     "appId": 4691540,
     "name": "Pocket Racer Shop Sim Demo",
     "kind": "demo",
@@ -69435,15 +69426,6 @@ export const verifiedGames: Game[] = [
     "description": "Tayke Me With You is a visual novel about high school seniors and their struggles with each other and the world around them. You play as Gene, a sheltered, socially naive human from the city as he acclimates to living in a rural town filled with dinosaurs, finding friends (and love) along the way.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973510/0d4821bada8e7febaaf954fe215782fa84447bd7/header.jpg?t=1787780271"
-  },
-  {
-    "appId": 5096000,
-    "name": "Court of Hearts: Masquerade Trials Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096000/0f8d158cb89e94da0fe917bb08c700e16d22d6db/header.jpg?t=1792000861"
   },
   {
     "appId": 5081840,
@@ -76067,7 +76049,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "An action roguelite that blends personalized hero customization with high-speed hack-and-slash. Create your own unique hero and fight your way through endless hordes of monsters! Every run brings new upgrades, new gear, new possibilities — what kind of combat experience will you create?",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/626380f6eda9ef20dcf2d66e4ca9d714ffaf9c84/header.jpg?t=1797836590"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5025300/626380f6eda9ef20dcf2d66e4ca9d714ffaf9c84/header.jpg?t=1798079455"
   },
   {
     "appId": 5059070,
@@ -123230,15 +123212,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5096270,
-    "name": "The Last Ores Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096270/8fb2b0c7a8933244b22f708acbca7ac45424e299/header.jpg?t=1791209124",
-    "coop": false
-  },
-  {
     "appId": 3353280,
     "name": "Subvirtual",
     "kind": "free",
@@ -134899,6 +134872,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426380/1f49c0770f663bdfc3cda1b94a2c4ae5397fdd81/header.jpg?t=1771857616",
+    "coop": false
+  },
+  {
+    "appId": 960270,
+    "name": "Dafen Oil Painting Village: An Immersive Reality",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Dafen Oil Painting Village: An Immersive Reality is a virtual reality experience about global creation, emerging technologies, and the future of media.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960270/header.jpg?t=1542311833",
+    "coop": false
+  },
+  {
+    "appId": 947120,
+    "name": "Where The Water Tastes Like Wine: Fireside Chats",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Where the Water Tastes Like Wine: Fireside Chats is a free standalone experience which acts as a companion to Where The Water Tastes Like Wine.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/947120/header.jpg?t=1728640085",
+    "coop": false
+  },
+  {
+    "appId": 974840,
+    "name": "A Show of Kindness",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "A Show of Kindness is a three-act VR experience through which the user navigates an unfolding story frozen in time, crafted with meticulous detail by concept artist Peter Chan using a custom build of Tilt Brush.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974840/header.jpg?t=1542303235",
     "coop": false
   }
 ];
