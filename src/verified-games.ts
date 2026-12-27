@@ -34846,8 +34846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "I spy with my little eye... 50 cats hidden amongst the plants and objects of a hand-drawn picture that comes straight from your childhood. Play and relax as you try and find them all in this hidden object game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208630/55fb75ee7d1e9b539a374a310e0d4a1946b76dad/header.jpg?t=1758847122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208630/55fb75ee7d1e9b539a374a310e0d4a1946b76dad/header.jpg?t=1758847122",
+    "coop": false
   },
   {
     "appId": 3539580,
@@ -49939,8 +49939,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Boxel 3D is a speedrunning game packed with challenging levels, custom skins, online multiplayer, and a creative level editor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208440/header.jpg?t=1774108297"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208440/header.jpg?t=1774108297",
+    "coop": true
   },
   {
     "appId": 3500660,
@@ -54538,8 +54538,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Short Bread Game is a cozy platformer where you help a piece of bread get to the bakery for breakfast. Though your path there may not be the most direct, you'll get to explore charming places. Jump high, run from enemies, and engage in witty dialogue with your odd new friend. Adventure awaits!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208250/header.jpg?t=1733869663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208250/header.jpg?t=1733869663",
+    "coop": false
   },
   {
     "appId": 3282060,
@@ -55951,8 +55951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 3D First Person walking simulator and puzzle game. You will interact with your alien crewmates and repair your spaceship in order to escape a time loop. Explore space in a ship straight from the 70’s, and meet your companions - brought to life with a funky claymated style!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210110/header.jpg?t=1744834167"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3210110/header.jpg?t=1744834167",
+    "coop": false
   },
   {
     "appId": 2190370,
@@ -58876,8 +58876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Magic Sword is a medieval CRPG with synchronous turn-based strategy where you develop your character, explore the map, and compete for victory points in Combat, Knowledge, Capital, Reputation, and Fellowships.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208470/header.jpg?t=1742086830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208470/header.jpg?t=1742086830",
+    "coop": true
   },
   {
     "appId": 2257110,
@@ -58957,8 +58957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You are No. 13, a new game tester joining the Shallow Blue project. Following orders from your superiors, complete the testing of this mech game. But don't forget to maintain a healthy life and take care of the essential tasks that must be done.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3207820/header.jpg?t=1727938836"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3207820/header.jpg?t=1727938836",
+    "coop": false
   },
   {
     "appId": 3201680,
@@ -59254,8 +59254,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "🦍 100 ANIMALS ON AN ISLAND🐡 Embark on an incredible adventure on an island where 100 adorable animals await you! Explore the mysterious island and try to find all the creatures hidden in the game. 🐉🐾",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3209400/header.jpg?t=1733149771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3209400/header.jpg?t=1733149771",
+    "coop": false
   },
   {
     "appId": 3189460,
@@ -127703,15 +127703,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5093130,
-    "name": "Jousting Around Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Joust friends or random foes online in a horse-back driven rogue-like. Master both your sword and shield, each arm controlled independently.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093130/439a3aea951c4356390883da8a1994163466c0de/header.jpg?t=1787101123",
-    "coop": true
-  },
-  {
     "appId": 4102830,
     "name": "Disc Treks",
     "kind": "free",
@@ -134899,6 +134890,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "You play as the brilliant Dr Lazarus. The newest energy source, Infinium, is used everywhere &amp; threatens your memory. With Galatea by your side, hook &amp; fling yourself with your mechanical arm, unlock new abilities, fight powerful bosses and stop Infinium’s progression before it’s too late!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951690/header.jpg?t=1751124749",
+    "coop": false
+  },
+  {
+    "appId": 4426380,
+    "name": "Food for Frog Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426380/1f49c0770f663bdfc3cda1b94a2c4ae5397fdd81/header.jpg?t=1771857616",
     "coop": false
   }
 ];
