@@ -27247,15 +27247,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382370/5b1293cb54adab86b449381628d6ef1106a09ffb/header.jpg?t=1792949895"
   },
   {
-    "appId": 5198410,
-    "name": "Chaos Cinema Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Try first-person cinema management for free. Clean up your theater, order supplies, sell tickets, and serve popcorn and drinks. Start with the introduction or skip ahead to supply orders for a shorter demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198410/1047bdaf1e4d013315bdfa869b007b6efea45162/header.jpg?t=1797888801"
-  },
-  {
     "appId": 5077240,
     "name": "NyanDrop Demo",
     "kind": "demo",
@@ -28863,8 +28854,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short visual novel game in which a boy named Shiomi suddenly appears one day, and the protagonist, who recognizes him as an imaginary friend, converses with him to find out what happened between them.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396120/0a25e299f6d2a76559502f7b0fff29abeb6ccb23/header.jpg?t=1766343474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396120/0a25e299f6d2a76559502f7b0fff29abeb6ccb23/header.jpg?t=1766343474",
+    "coop": false
   },
   {
     "appId": 3908260,
@@ -30483,8 +30474,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Every story ever written has an alternate world that coexists with ours. When a large number of parallel universes are suddenly destroyed, Billie Beetleneck sets off on his hardest case yet in this interactive visual novel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399200/10d60f93e29ea67347cc6bf1e0528a65f21b5f8c/header.jpg?t=1774303937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399200/10d60f93e29ea67347cc6bf1e0528a65f21b5f8c/header.jpg?t=1774303937",
+    "coop": false
   },
   {
     "appId": 4011850,
@@ -42966,8 +42957,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "First-person escape room game. Use your magical abilities to solve puzzles or navigate through areas! Explore, use items, brew potions and unlock your full alchemical potential. Are you willing to do what it takes to claim a soul of your own?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3397720/7d7d49a5ef10606b2a3a4eea2c3339c1cdb4043f/header.jpg?t=1763472049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3397720/7d7d49a5ef10606b2a3a4eea2c3339c1cdb4043f/header.jpg?t=1763472049",
+    "coop": false
   },
   {
     "appId": 3698600,
@@ -49959,8 +49950,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Obscura is a first-person investigation game where, you play a medium who must solve cold cases by interacting with various elements and performing rituals. Learn about their past to understand their motives and crack the case. Please understand that the game will features sensitive topics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398370/header.jpg?t=1750954763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398370/header.jpg?t=1750954763",
+    "coop": false
   },
   {
     "appId": 2924760,
@@ -50679,8 +50670,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Signal is an immersive action-adventure game made as a student project where you attempt to uncover the mystery behind your old mentor's distress message. To succeed in your mission, you will have to use your martial arts skills and fight off hostile creatures that are trying to stop you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396540/header.jpg?t=1738951034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396540/header.jpg?t=1738951034",
+    "coop": false
   },
   {
     "appId": 3366010,
@@ -51255,8 +51246,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 2.5D Platformer with a Grappling Hook, Collectibles, and a Timer for an extra Challenge while different Events are trying to make you fail, 3 different Difficulties, but even the Easiest one could be a hard time for you !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396030/header.jpg?t=1737710657"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3396030/header.jpg?t=1737710657",
+    "coop": false
   },
   {
     "appId": 3401900,
@@ -51390,8 +51381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Smiling Misery is an interactive tale that introduces us to the story of Margo, a jester who, weary of a comfortable life, embarks on a journey to seek misery. Join Margo on a brief adventure through a Mediterranean medieval kingdom and bring the story to its conclusion.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398760/header.jpg?t=1737405838"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398760/header.jpg?t=1737405838",
+    "coop": false
   },
   {
     "appId": 1726530,
@@ -51579,8 +51570,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dive into a feline incremental game and hoard billions of kibbles! Click relentlessly, automate your production with absurd buildings, risk your loot in interactive mini-games, and unlock powerful Rebirth talents to build a truly cosmic empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3397600/83e81dc125ed1dfa85d06d0f70afebeb7afb3833/header.jpg?t=1792698034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3397600/83e81dc125ed1dfa85d06d0f70afebeb7afb3833/header.jpg?t=1792698034",
+    "coop": false
   },
   {
     "appId": 3325960,
@@ -51813,8 +51804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Tower of Penguinaria is a single-player pixel art Roguelite RPG game where you are a Penguin trying to stop the Evil Sealsorer from taking over Antarctica. Through turn based combats where your gear effects what abilities you will learn to aid in battle!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398740/a086381f38cc9a0907b55950c31fb0b9a26f2c03/header.jpg?t=1756234265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3398740/a086381f38cc9a0907b55950c31fb0b9a26f2c03/header.jpg?t=1756234265",
+    "coop": false
   },
   {
     "appId": 3116470,
@@ -53415,8 +53406,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Three dimensional grid turn-based strategy game. Combat the computer or your friends to prove your brain is less smooth than theirs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3395920/header.jpg?t=1735139092"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3395920/header.jpg?t=1735139092",
+    "coop": true
   },
   {
     "appId": 3271360,
@@ -113626,7 +113617,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Run, jump, and shoot lasers in this difficult and aesthetic action precision platformer. Built for fast play but not required, you will enjoy hand built levels with an immense variety of challenges. Customize your colors and realize your initiative. ESCAPE.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282110/header.jpg?t=1796672158"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282110/6424ae56dabb93729aec6f53cc760600b389a10f/header.jpg?t=1798115849"
   },
   {
     "appId": 304690,
@@ -114148,7 +114139,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A gothic arena brawler combining hazard-filled stages with MOBA-style abilities. Battle as unique misfits in a cursed city teetering on the edge of ruin.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1797990804"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1798379319"
   },
   {
     "appId": 1214540,
@@ -123259,15 +123250,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5198720,
-    "name": "Tidy Arcana Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "This is the demo of Tidy Arcana, a cozy first person organizing game about restoring a magical library.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198720/d344974d9c7a04a60994b43ef5f94cc8a07dce18/header.jpg?t=1794060421",
-    "coop": false
-  },
-  {
     "appId": 5322810,
     "name": "Tidy Slot Cars Demo",
     "kind": "demo",
@@ -125392,15 +125374,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5198640,
-    "name": "Astrosaurox Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198640/40e1deb28aee7977d18dc2adf09f1a25f3e7bf95/header.jpg?t=1788963828",
-    "coop": true
-  },
-  {
     "appId": 5197520,
     "name": "Party Executable Demo",
     "kind": "demo",
@@ -125704,15 +125677,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "An evolving app with random surprising updates.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710260/e88d833c8f6c3b3bcc3747ec4c496fa20a793005/header.jpg?t=1789754919",
-    "coop": false
-  },
-  {
-    "appId": 5198250,
-    "name": "IT THINKS! - Build Your Own GPU Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Play a focused, shorter version of IT THINKS! Complete 12 contracts, from your first logic gate to an early taste of parallel GPU design, and carry your progress into the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198250/91ff57e0c2c48315d6a81cfa3711b53f6007aeba/header.jpg?t=1794744256",
     "coop": false
   },
   {
@@ -134902,5 +134866,41 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393380/842f1b8debff25d9f9cedb7f282f823ec701c8d9/header.jpg?t=1770314828",
     "coop": false
+  },
+  {
+    "appId": 652480,
+    "name": "Killbox",
+    "kind": "free",
+    "genre": "Action",
+    "description": "KillboxKillbox is an online game and interactive installation that critically explores the nature of drone warfare, its complexities and consequences. It is an experience which explores the use of technology to transform and extend political and military power, and the abstraction of killing through virtualisation.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/652480/header.jpg?t=1503601515",
+    "coop": true
+  },
+  {
+    "appId": 685200,
+    "name": "Seconds to Square",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Seconds to Square is a momentum-based action-platformer where players draw boxes to manipulate time.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/685200/header.jpg?t=1503528348",
+    "coop": false
+  },
+  {
+    "appId": 659000,
+    "name": "Meta Star",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Have you ever been playing a game and wondered, &quot;Why can't I fly!?&quot; or &quot;I wish I could customize my spaceship!&quot;? Well, Meta Star is your answer!!! Race the rest of the internet to beat the game, and the winners get to tell the developers what to include in the next update!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/659000/header.jpg?t=1503498706",
+    "coop": false
+  },
+  {
+    "appId": 651090,
+    "name": "Aces High III",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "Aces High III offers world class modeling of World War II planes, vehicles, and boats in a combat setting with hundreds of other players pitting their skills in any given online arena.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/651090/header.jpg?t=1797276150",
+    "coop": true
   }
 ];
