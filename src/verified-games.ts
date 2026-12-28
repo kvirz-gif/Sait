@@ -37989,8 +37989,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A party minigame like no other. Battle friends and foes while bouncing around the world in fun minigames anyone can learn.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361730/a1a38576064161dc7ce915860b46921535ea42de/header.jpg?t=1755819164"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361730/a1a38576064161dc7ce915860b46921535ea42de/header.jpg?t=1755819164",
+    "coop": true
   },
   {
     "appId": 3868590,
@@ -41310,8 +41310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dice Eater is a mystery card game based around supernatural powers where players must use their power to uncover the other player's tricks. Use your opponent's tricks against them to turn the tables and win.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3360110/header.jpg?t=1774984781"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3360110/header.jpg?t=1774984781",
+    "coop": false
   },
   {
     "appId": 2794330,
@@ -53793,8 +53793,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 3D point-and-click puzzle adventure featuring beautifully rendered claymation scenery and a colorful cast of characters. Search for clues and solve the hidden puzzles to Escape from Castle Claymount!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361770/header.jpg?t=1789583535"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361770/header.jpg?t=1789583535",
+    "coop": false
   },
   {
     "appId": 986220,
@@ -53811,8 +53811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Obsessive fans are common for artists, but this one is different. He's found his way to the home of J.W. Eel slug, a piano player who just got a deadline from a record label, and is determined to get inside.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361910/header.jpg?t=1734480927"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361910/header.jpg?t=1734480927",
+    "coop": false
   },
   {
     "appId": 3269080,
@@ -54252,8 +54252,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Can you uncover the truth, or will the mystery remain buried? Explore a village, make final choices, and shape a story you can never undo.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3359560/header.jpg?t=1746226202"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3359560/header.jpg?t=1746226202",
+    "coop": true
   },
   {
     "appId": 3157700,
@@ -54270,8 +54270,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game is designed for Ninth Games' VTuber Kuiri Lulu's birthday. Players will take on the role of Kuiri Lulu, who receives a mysterious invitation on the eve of her birthday. She wakes up in a foggy forest and must find the correct path to reach her birthday party.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3362260/header.jpg?t=1785858328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3362260/header.jpg?t=1785858328",
+    "coop": false
   },
   {
     "appId": 3352750,
@@ -60203,15 +60203,6 @@ export const verifiedGames: Game[] = [
     "description": "A world reborn - A free to play action RPG which takes place in the Nexus. Elemental Biomes to explore where danger awaits.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034130/16ed9c0119e5a3f619438dbcfbfc5c2f80e209de/header.jpg?t=1795960812",
     "coop": true
-  },
-  {
-    "appId": 5185080,
-    "name": "Heroes of Aetheria : Crystal Siege Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Experience Heroes of Aetheria: Crystal Siege in this free playable demo! Tactics meet action as you build defenses and command your hero to protect the Pure Crystal from devastating enemy waves.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185080/de6de6d3f79731eef21a2ba52ef0711cd0225947/header.jpg?t=1790901254"
   },
   {
     "appId": 5249560,
@@ -107073,7 +107064,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Mainframe Defenders: Meltdown - Prologue is a free version of the turn-based tactical game Mainframe Defenders with a focus on interesting items and customization. Combine upgrades and collected loot to protect the Stargazer complex.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1797150491",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1597790/dc0b8b8101949d499f850aa91ba27c5fbf55aadf/header.jpg?t=1798147003",
     "coop": false
   },
   {
@@ -125617,15 +125608,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5183990,
-    "name": "Jack's Achievements Simulator: Dog & Lava Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "⚠️ FREE DEMO: Try 4 intense levels! Please note: Achievements and the rope swing (tarzan) are not active in this demo and will be exclusive to the full game release. Wishlist now!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183990/744e609acd3e43449eb6f30ea3a6ad1de62c66fe/header.jpg?t=1789931054",
-    "coop": false
-  },
-  {
     "appId": 5215140,
     "name": "Divinestead Demo",
     "kind": "demo",
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A virtual reality game in the sense that the reality is virtual, and the virtual is an RPG game about some teenagers in a &quot;magic academy&quot; setting. It's a game that I like, and it's free in terms of currency units. Close your eyes and let the experience envelop you! But open them occasionally too.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/754160/header.jpg?t=1584090931",
+    "coop": false
+  },
+  {
+    "appId": 4286480,
+    "name": "OPERATIVES: Revolve Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "A cinematic roguelike deckbuilder where your cards are physically activated &quot;Machines&quot;. Enemies can strike, pierce, or bomb them to pieces. Install multiple components to modify your cards, and set off cascading chain reactions to destroy your enemies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286480/045307b38e85dc76c42f1fa3a7c21f6fd808dc63/header.jpg?t=1792767180",
+    "coop": false
+  },
+  {
+    "appId": 4302620,
+    "name": "Yet Another Incremental Game Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302620/71221c58baf154427d8e86544a21d695f0d00524/header.jpg?t=1770632983",
     "coop": false
   }
 ];
