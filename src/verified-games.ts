@@ -28224,8 +28224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Command your Legions and Soldiers in Idle Legion, a tactical auto-battler and idle strategy RPG! Build your underground dungeon, manage resources, and watch your army fight automatically—even while you're offline.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3362900/header.jpg?t=1794987985"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3362900/header.jpg?t=1794987985",
+    "coop": false
   },
   {
     "appId": 4074320,
@@ -41967,8 +41967,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump, dash and slide through a futuristic garden in Palette Cleanser, cute 3D platformer focused on smooth movement and an optimistic vibe! Control a tiny robot trying to restore the color palette of its garden. Capture the alien invaders to activate paint sprinklers and make the garden alive again.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365820/14625ec0349fe991369ef4e41007145431622a40/header.jpg?t=1757589018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365820/14625ec0349fe991369ef4e41007145431622a40/header.jpg?t=1757589018",
+    "coop": false
   },
   {
     "appId": 3599990,
@@ -42219,8 +42219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Katharsi is a puzzle adventure set in a corrupted Byzantine cathedral. With the help of your companion, cleanse and illuminate the path in front of you by harnessing the power of the light. Solve the puzzles that block your path and reveal the truth behind this story.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365850/e59a7385ed6b5516fe6a2c8a204a092762d51916/header.jpg?t=1750330555"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365850/e59a7385ed6b5516fe6a2c8a204a092762d51916/header.jpg?t=1750330555",
+    "coop": false
   },
   {
     "appId": 3034980,
@@ -42516,8 +42516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You're a journalist investigating a suspicious case during the Harlem riots. Take pictures of evidence, gather information by interrogating people, and put it all together in an article to show people the truth.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365840/a0916b98bd43edbb01617b3409be214e56740056/header.jpg?t=1750659541"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365840/a0916b98bd43edbb01617b3409be214e56740056/header.jpg?t=1750659541",
+    "coop": false
   },
   {
     "appId": 2775910,
@@ -42732,8 +42732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rise children of the almighty and be guided to your salvation. You must trek a path of mud and blood, but if you walk it together, you will surely have enough strength to tear through these beasts. Grab two friends and shoot zombies in this Venice carnival inspired shooter.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365870/3d8c6395ac316452002fc595f32bd28c9175c066/header.jpg?t=1750883551"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365870/3d8c6395ac316452002fc595f32bd28c9175c066/header.jpg?t=1750883551",
+    "coop": true
   },
   {
     "appId": 3548140,
@@ -43587,8 +43587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Defend your spaceship in Break-a-Bot, a vibrant roguelike where you battle cyborg raiders and customize your playstyle by scavenging enemy parts. Swap body parts in fast-paced combat to adapt and survive. Protect your home and become the galaxy’s most fearsome little robot!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365860/d5bd3a87ef6a2eae05cca7f57815de8a47599c16/header.jpg?t=1750931943"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365860/d5bd3a87ef6a2eae05cca7f57815de8a47599c16/header.jpg?t=1750931943",
+    "coop": false
   },
   {
     "appId": 3699950,
@@ -46818,8 +46818,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A goofy, competitive two-player showdown perfect for killing time (and your buddy’s pride) while waiting for the pizza to arrive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364980/header.jpg?t=1743754048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364980/header.jpg?t=1743754048",
+    "coop": true
   },
   {
     "appId": 2428730,
@@ -49869,8 +49869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A party pvp game based on brainrot trends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365140/header.jpg?t=1740586638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365140/header.jpg?t=1740586638",
+    "coop": true
   },
   {
     "appId": 3493550,
@@ -50957,9 +50957,9 @@ export const verifiedGames: Game[] = [
     "name": "Moral Dilemma: The Interview",
     "kind": "free",
     "genre": "Adventure",
-    "description": "A fourth-wall-breaking narrative adventure. It’s interview day, and you really need this job—enough to ignore the talking printer, the anomaly corridor, and the ridiculous life-or-death trials your interviewer keeps putting you in. But deep down, you know... something here is very, very wrong.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364880/header.jpg?t=1797681471"
+    "description": "A fourth-wall-breaking narrative adventure. It’s interview day, and you really need this job - enough to ignore the talking printer, the anomaly corridor, and the ridiculous life-or-death trials your interviewer keeps putting you in. But deep down, you know... something here is very, very wrong.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364880/header.jpg?t=1797681471",
+    "coop": false
   },
   {
     "appId": 3346760,
@@ -67850,7 +67850,7 @@ export const verifiedGames: Game[] = [
     "name": "Oldies",
     "kind": "free",
     "genre": "Casual",
-    "description": "A growing collection of nostalgic, classic-inspired games. Play solo against AI or enjoy cozy friends-only multiplayer in games like Battleship, Squareg, and Starfire.",
+    "description": "A growing collection of nostalgic, classic-inspired games. Play solo against AI or enjoy cozy multiplayer in public or friends-only lobbies, in games like Battleship, Squareg, and Starfire.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3363620/73219fb16ca36420ba27597cada7f32d700496e5/header.jpg?t=1797540131",
     "coop": true
   },
@@ -123871,15 +123871,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5185180,
-    "name": "Business Rivals Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185180/6b4583395c68c34b65b7b568cd9b206ce0947e36/header.jpg?t=1790447228",
-    "coop": true
-  },
-  {
     "appId": 3075690,
     "name": "Pudding",
     "kind": "free",
@@ -124420,15 +124411,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5185150,
-    "name": "Tactical Archer 2.0 Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Deploy towers through a magical war table, then draw your bow and fight the infected creatures yourself. Sample the opening stage of four seasonal chapters—from summer woods and desert ruins to an autumn canyon and winter snowfields—in online co-op for up to four players, on desktop PC or in VR.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185150/dd30ff2155fd6946aa48bcc790d3e1d959983351/header.jpg?t=1794203316",
-    "coop": true
-  },
-  {
     "appId": 5272520,
     "name": "Auto Squad RPG Demo",
     "kind": "demo",
@@ -124687,15 +124669,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Your arms may be taken from you, but not your honour. Your legs have become your sword and shield. Run on walls, dive kick &amp; dash into your enemies, parry bullets with your shins. Become a warrior of legend, Armless Samurai!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2800020/header.jpg?t=1716611938",
-    "coop": false
-  },
-  {
-    "appId": 5185170,
-    "name": "Biodome Bastion Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Crash-land on a hostile alien world in this classic tower defense game and defend your outpost against relentless waves of evolving insectoid creatures. Build powerful defenses, unlock new technologies, and uncover the mystery behind a species capable of adapting to any environment.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185170/a8fd843a777dc0513dc44adf49257175806562cd/header.jpg?t=1792192499",
     "coop": false
   },
   {
@@ -125974,15 +125947,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186930/a1a2b7ca288574d23a1ab4c0c3ec225e6f35ce42/header.jpg?t=1788357920",
-    "coop": false
-  },
-  {
-    "appId": 5185390,
-    "name": "Clawstral Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185390/ff069bf04cc071a441702ffe23d50d36b24bf348/header.jpg?t=1792137831",
     "coop": false
   },
   {
@@ -134901,6 +134865,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302620/71221c58baf154427d8e86544a21d695f0d00524/header.jpg?t=1770632983",
+    "coop": false
+  },
+  {
+    "appId": 723420,
+    "name": "创世-修真录",
+    "kind": "free",
+    "genre": "Action",
+    "description": "《创世-修真录》is a VR game about traditional Chinese mythology. In the game, you will act as a theurgy practicer and train yourself by fighting against the Evil force until you reached the final stage of becoming immortal.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/723420/header.jpg?t=1588842834",
+    "coop": false
+  },
+  {
+    "appId": 662780,
+    "name": "Crystal Reign",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Battle hordes of woodland creatures, strategically place weapon towers across the landscape, enter your weapon tower and unleash a rain of fire on your enemies, and annihilate your enemies with your ultimate attack in hand-to-hand combat!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/662780/header.jpg?t=1578575514",
+    "coop": false
+  },
+  {
+    "appId": 663690,
+    "name": "Rival Rampage",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Shoot and drift around the chaotic streets of Strife City, a hub for crime, secret societies, paranormal activities and lots’a *CHA-CHING*!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/663690/header.jpg?t=1779095573",
+    "coop": true
+  },
+  {
+    "appId": 722590,
+    "name": "Audio Factory",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Audio Factory is a VR experience (Daydream port) showcasing spatial audio capabilities of the Resonance Audio SDK by Google. Explore each floor to experience how spatial audio contributes to the VR immersion. Requires: headphones (Bluetooth not supported) and Vive/Oculus Touch controllers.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/722590/header.jpg?t=1509941476",
     "coop": false
   }
 ];
