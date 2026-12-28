@@ -1310,8 +1310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Experience improved Flick-It controls, the rich physics based skateboarding gameplay that provides those “only in skate.™“ moments and off-board exploration for full freedom in the online multiplayer world of San Vansterdam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1796831761"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1796831761",
+    "coop": true
   },
   {
     "appId": 3609080,
@@ -49608,8 +49608,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore a new fantasy story in the global version of Glory Destiny - Reborn! Step into a whole new world with new classes, innovative gameplay, and thrilling adventures in the classic MMORPG.Return to the Forest Kingdom, defend your homeland, and join the Shield of Glory as a new-generation hero.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352180/header.jpg?t=1741070090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352180/header.jpg?t=1741070090",
+    "coop": true
   },
   {
     "appId": 3449460,
@@ -51093,8 +51093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as a curious bat on their mission to take a full fledged photo of the moon. Run, Climb, Glide and Snap your way through an array of obstacles while interacting with the cheeky characters in the neighbourhood. Can you collect all the moon cakes?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351430/header.jpg?t=1793080886"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351430/header.jpg?t=1793080886",
+    "coop": false
   },
   {
     "appId": 2328450,
@@ -51390,8 +51390,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Raise your Ooga Booga Baby for greatness in Ooga Booga Battle, a half virtual pet, half horde defense arcade experience! Train to evolve into a fierce cryptid and take down as many Ooga Booga Baddies as you can! Can you battle with the Ooga Booga Best of 'em?!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351350/header.jpg?t=1737439517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351350/header.jpg?t=1737439517",
+    "coop": false
   },
   {
     "appId": 3398760,
@@ -51705,8 +51705,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "An Indie Sci-Fi Adventure game that thrusts you into the heart of the secrecy surrounding UFOs and Aliens. Visit exotic places, meet Aliens, make alliances and enemies alike as you make critical decisions and fight for what you think is right. Time is short, because it's 2024, and Aliens Are Coming!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353080/header.jpg?t=1736195989"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353080/header.jpg?t=1736195989",
+    "coop": false
   },
   {
     "appId": 3240540,
@@ -53847,8 +53847,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Fresh out of Magic Academy with a hefty student loan, you must craft and sell magic scrolls to pay off your debt. Create spells for demanding customers and manage your growing loan payments. Will your magical skills be enough to free you from student debt?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351670/header.jpg?t=1784344638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351670/header.jpg?t=1784344638",
+    "coop": false
   },
   {
     "appId": 3349860,
@@ -54279,8 +54279,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "A persistent online wargame set in Napoleonic Europe. Command infantry, cavalry, and artillery to achieve victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352750/header.jpg?t=1746033784"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352750/header.jpg?t=1746033784",
+    "coop": true
   },
   {
     "appId": 3323300,
@@ -105553,7 +105553,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Draw your way through a physics puzzle platformer, even when your doodle is mistaken for something else. Try stages 1-1 to 1-5 with guided tutorials, solo or in two-player online co-op. Keyboard and mouse required.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336120/fec1135b1fa062de849409e40c43882587632524/header.jpg?t=1797721876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336120/4f59d1663eb2e14c27f4c6d2d3bac7f1ba356af7/header.jpg?t=1798258541"
   },
   {
     "appId": 4859630,
