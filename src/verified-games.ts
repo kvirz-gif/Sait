@@ -24687,8 +24687,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "We need to find another way fast because Earth is going to end? A Mars colonization project? I couldn't care less about that... As a genius physicist, I'm going to conduct research on multidimensional observation right here, right now. Until the day I die.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380150/148625db4095b43281635d0d70d39627f58fab50/header.jpg?t=1772112576"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380150/148625db4095b43281635d0d70d39627f58fab50/header.jpg?t=1772112576",
+    "coop": false
   },
   {
     "appId": 4373380,
@@ -26145,8 +26145,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "No packages? No problem! Break in. Scrap everything. Deliver... A chaotic online co-op game for up to 5 players (or 15 if you really want to)!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376480/6995eea8465b23c205d348bd0f23c41800457b3e/header.jpg?t=1795166039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376480/6995eea8465b23c205d348bd0f23c41800457b3e/header.jpg?t=1795166039",
+    "coop": true
   },
   {
     "appId": 4300280,
@@ -34587,8 +34587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A Realm of Eternity is a clicker Game, in which you click captivating Waifus &amp; Husbandos! Every 30 minutes you get dropped a new Char. Each Char is inspired by the community on our discord. Come hang out with us and let's grow into something more awesome!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376470/5bd2108b5292c8397eb0e0e9fe5a4a5c08b37b46/header.jpg?t=1759004537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376470/5bd2108b5292c8397eb0e0e9fe5a4a5c08b37b46/header.jpg?t=1759004537",
+    "coop": false
   },
   {
     "appId": 3408170,
@@ -42444,8 +42444,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This action-packed game is the result of the Action Game Course by UNF Games—a complete beginner-to-pro game development training using Unreal Engine 5. This project showcases exactly what you'll build step by step in the course.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3377790/e518dc19a9ee79262a753880a576e573b71fce4c/header.jpg?t=1749337543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3377790/e518dc19a9ee79262a753880a576e573b71fce4c/header.jpg?t=1749337543",
+    "coop": false
   },
   {
     "appId": 3698060,
@@ -46863,8 +46863,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a puzzle game where you create couples. Place panels with various effects on a 3x3 grid and help two people in love meet. You can freely choose the combination of couples, such as male-female, male-male, or female-female.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3379170/header.jpg?t=1743712922"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3379170/header.jpg?t=1743712922",
+    "coop": false
   },
   {
     "appId": 3584100,
@@ -50976,8 +50976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Ogiri Adventure Game&quot; is a quest to gather and donate items to please the Goddess. Find theme-based items highlighted in red, donate within the budget, and raise the emotion meter. A high meter brings joy, while a low one may cause anger. Keep trying!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383050/header.jpg?t=1738333119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383050/header.jpg?t=1738333119",
+    "coop": false
   },
   {
     "appId": 3391110,
@@ -51669,8 +51669,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A 2D pixel art game where you escape crises born in a toxic workplace. With semi-randomized maps and an increasing variety of traps as you progress, players must master movement techniques and carefully plan the use of limited resources to survive. Perfect for fans of Celeste and Getting Over It.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376950/header.jpg?t=1749754544"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376950/header.jpg?t=1749754544",
+    "coop": false
   },
   {
     "appId": 3411820,
@@ -53577,8 +53577,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Detective Iver investigates the case of a missing girl. As the investigation deepens, Iver is unable to escape and the secrets behind it are slowly being revealed. Can they escape from that crazy world",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3378460/header.jpg?t=1735957083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3378460/header.jpg?t=1735957083",
+    "coop": false
   },
   {
     "appId": 3217110,
@@ -53658,8 +53658,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Coffee shop management game that teaches economics. Manage your own coffee shop and make money. During the day you serve orders at your coffee shop, during the night you manage it using economics principles like demand and supply curves, labour market, externalities etc.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3379390/header.jpg?t=1734699978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3379390/header.jpg?t=1734699978",
+    "coop": false
   },
   {
     "appId": 3275870,
@@ -56261,15 +56261,6 @@ export const verifiedGames: Game[] = [
     "description": "Two strangers share one house at the end of the world. Their only hope: trust each other, fix up a van, and reach a mountain too cold for the Bloom to follow. You fight as a pair with turn-based tactics. Live the days together, hold the house at night, and build a bond that outgrows the Bloom.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260270/7f244bd4a63285f0d661e43fda2c578896f13c77/header.jpg?t=1793936488"
-  },
-  {
-    "appId": 5191480,
-    "name": "BONEYARD BOUNCE! Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Fire spell-balls from all four paddles and clear the graveyard of monsters! Block breaking, evolved into a monster shooter. Hit a weakness and the blast chains through walls, taking the whole horde with it. Fun even with bad aim. Escaped monsters strengthen the next graveyard — you pick the order.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191480/a7e6617a3ca250b3ae22d45a7f065763b1243c3a/header.jpg?t=1797286081"
   },
   {
     "appId": 5146040,
@@ -110826,7 +110817,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lynium is a rhythm game built for the way YOU play, with deeply configurable gameplay and a powerful skin editor. Combine melody and rhythm in Standard mode, create beatmaps, or climb the rankings. Find your next favorite beatmap with in-game previews and suggestions.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1797400590",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415010/5d5b5670f9d00a26364307ae71f1df583a3fefc0/header.jpg?t=1798077793",
     "coop": true
   },
   {
@@ -125617,15 +125608,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5192890,
-    "name": "Crypt Survivor Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Crypt Survivors is a dark fantasy survival roguelite where you battle endless demons inside a cursed crypt. Choose your class, survive brutal rooms, collect upgrades, defeat powerful bosses, and awaken ancient crystals to unlock new abilities.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192890/7a4c5d3dfb3b8206798d02b1730d67940be9ad8b/header.jpg?t=1795305091",
-    "coop": false
-  },
-  {
     "appId": 5174550,
     "name": "That Cloud Looks Like Demo",
     "kind": "demo",
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Vena is an automation roguelike where you place hexagonal tiles to build resource networks of increasing complexity. Roll dice to shop, pick perks, and combine elements into ingenious structures. Chase unique builds every run and immerse yourself in the flow to satisfy the center’s rising demands.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4202120/846a303db5b2fcc00f354cb79258a4ae4842cd0a/header.jpg?t=1795789430",
+    "coop": false
+  },
+  {
+    "appId": 662870,
+    "name": "The Cerberus Project: Horde Arena FPS",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Most FPSes nowadays are just mindless clicker games with guns. The Cerberus Project rejects all of the dumbing down of the last 15 years, and instead builds on the greatest FPS games with unique features such as analog sword movement, original weapons, and new types of enemies. Free demo.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/662870/header.jpg?t=1553894243",
+    "coop": false
+  },
+  {
+    "appId": 722810,
+    "name": "Casual Spider Solitaire",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "A Spider Solitaire card game, with hints.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/722810/header.jpg?t=1655977728",
     "coop": false
   }
 ];
