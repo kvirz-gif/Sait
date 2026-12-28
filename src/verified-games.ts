@@ -46746,8 +46746,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Call of Clans is an online turn-based strategy card game set in a magical world. Build a versatile deck with minion and skill cards to challenge equally matched opponents in a world of swords and magic. Team up with others to conquer challenging co-op dungeons",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384440/b60315953d11e266b19f72a4dc748d665ec61b1f/header.jpg?t=1745822964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384440/b60315953d11e266b19f72a4dc748d665ec61b1f/header.jpg?t=1745822964",
+    "coop": true
   },
   {
     "appId": 3497380,
@@ -46908,8 +46908,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A short, atmospheric exploration through a dark, surreal underwater abyss. Guide a small aquatic creature and solve light environmental puzzles as you navigate strange, biomechanical spaces.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384150/header.jpg?t=1797640618"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384150/header.jpg?t=1797640618",
+    "coop": false
   },
   {
     "appId": 3557100,
@@ -50283,8 +50283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Deep Siege is a fast-paced, first-person endless wave shooter. Play as Akula, an Atlantean sharkfolk warrior, and defend your underwater realm against waves of mutated sea creatures. Rack up kills to gain buffs using Bloodthirst or heal during tough moments.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384270/header.jpg?t=1741482394"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384270/header.jpg?t=1741482394",
+    "coop": false
   },
   {
     "appId": 3131250,
@@ -50715,8 +50715,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "VR Secretary puts you in a real office situation. You think you can handle anything, but the relationship with your secretary, Ailey? Cross the line, and your workplace journey might become unexpectedly “eventful”. Being a CEO may not be quite what you imagined.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384220/header.jpg?t=1793778491"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384220/header.jpg?t=1793778491",
+    "coop": false
   },
   {
     "appId": 2785860,
@@ -51084,8 +51084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join us for a walk down memory lane with never-before-released Lightmatter prototypes. Get a peak behind the game design curtains and learn how we made a first-person puzzle game about lights and shadows.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383220/header.jpg?t=1738191142"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383220/header.jpg?t=1738191142",
+    "coop": false
   },
   {
     "appId": 3351430,
@@ -53604,8 +53604,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Infinity R, an IDLE where the road is endless, the drops are regular, and the only thing standing between you and victory is... well, a bunch of pesky tolls and a never-ending fuel gauge!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383130/header.jpg?t=1734965630"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3383130/header.jpg?t=1734965630",
+    "coop": false
   },
   {
     "appId": 3224440,
