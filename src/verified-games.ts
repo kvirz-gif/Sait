@@ -21114,8 +21114,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter DRAGON TALE, a student made Adventure Fantasy RPG where you explore a unique island and battle against grueling monsters. Interact with the townsfolk, loot exciting treasures and discover powerful weapons to help you banish the lurking evil.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375230/a50003946134c911e347f5777ed3e71a6b724111/header.jpg?t=1775328061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375230/a50003946134c911e347f5777ed3e71a6b724111/header.jpg?t=1775328061",
+    "coop": false
   },
   {
     "appId": 4481490,
@@ -29259,8 +29259,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A reimagining of the classic Rock-Paper-Scissors to make it more competitive and engaging. Collect the cards and boost your score by facing increasingly stronger opponents.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374340/header.jpg?t=1765550112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374340/header.jpg?t=1765550112",
+    "coop": true
   },
   {
     "appId": 4129530,
@@ -38565,8 +38565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Awaken my Xalos, the Venishien Empire calls for you! Conquer Earth against the Egyptians and Romans with our robotic might. As Sci-Fi meets Medieval in a epic top-down side-scroller war!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373520/a4c83832ae19549f06fb825afa1ce3cac117309a/header.jpg?t=1788196889"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373520/a4c83832ae19549f06fb825afa1ce3cac117309a/header.jpg?t=1788196889",
+    "coop": false
   },
   {
     "appId": 3592990,
@@ -51381,8 +51381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a moldy adventure in a land of bread. Play as Bradley the Breadapus, a waffle-tailed bread platypus, in this quirky action platformer and battle to cleanse a world infected by mold. Break the mold, save the world!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374700/header.jpg?t=1742847429"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374700/header.jpg?t=1742847429",
+    "coop": false
   },
   {
     "appId": 3351350,
@@ -51732,8 +51732,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A low-poly first-person shooter with challenging combat, realistic bullet-drop physics, and cartoony characters. Navigate a foggy urban lot, solve puzzles to uncover secrets, and face quirky foes with bold personalities. Can you crack the mystery of Hobbe’s Gun Shop?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373400/header.jpg?t=1736281328"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373400/header.jpg?t=1736281328",
+    "coop": false
   },
   {
     "appId": 3262520,
@@ -51813,8 +51813,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FleshBound is a fast paced and blood pumping demon-slaying speed running first person action platformer with a unique “splatterpunk” aesthetic. Fight, jump and sprint your way through the levels using your hookshot and wall-running skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374390/header.jpg?t=1744658672"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374390/header.jpg?t=1744658672",
+    "coop": false
   },
   {
     "appId": 3398740,
@@ -53469,8 +53469,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 2D platform game, by dragging the character's corner to climb upward, the character's feet can be glued to some platforms, intended to test the player's ability to control the mouse",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376150/header.jpg?t=1749233229"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376150/header.jpg?t=1749233229",
+    "coop": false
   },
   {
     "appId": 3228440,
@@ -53685,8 +53685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Dive into the enchanting world of &quot;Secret Cats - Snow&quot; a hidden object game where your mission is to uncover every cat hidden within stunning hand-painted artwork. Let your keen eye and curiosity guide you through this captivating journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373390/dbe04c77dc839b8cbabbfe272e8a38f963ff47f4/header.jpg?t=1771609407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373390/dbe04c77dc839b8cbabbfe272e8a38f963ff47f4/header.jpg?t=1771609407",
+    "coop": false
   },
   {
     "appId": 3236890,
@@ -57107,15 +57107,6 @@ export const verifiedGames: Game[] = [
     "description": "Tune is a post-apocalyptic 2D Jump and Shoot platformer. Players will have access to different abilities in different forms such as the green form moving at increased speeds, and the red form having a higher jump height. Utilize each form to overcome platforming challenges and to defeat enemies.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848750/9d9ad8379c5f6ec81b9e085f6b56319e20923ba7/header.jpg?t=1789833209"
-  },
-  {
-    "appId": 5190620,
-    "name": "World of Kadal: Protector of Hammerdale Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Save Hammerdale from the Orcs, then build your strength before the town is attacked 4 weeks later. Explore the world of Kadal, battle enemies, gain new cards and Actions, and create powerful synergies with your deck, talents, and equipment.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190620/e8795eb73206b02b3add3ce4e8786552c971dd9f/header.jpg?t=1789831955"
   },
   {
     "appId": 4198540,
@@ -60898,15 +60889,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242010/c7bffec7bb5bc0a3e4208a4b190423f22324f77a/header.jpg?t=1792522387"
   },
   {
-    "appId": 5189900,
-    "name": "Aspect Arena Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A siege auto-battler. Draft an Aspect, buy fighters, arm them, then watch the line decide it without you. One castle for the whole run, a rival who returns each round, and a dragon at the end that cannot be killed, only measured against.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189900/b24ae7a4927dc21fa152cdea613c8b969b868ff3/header.jpg?t=1789418794"
-  },
-  {
     "appId": 5171270,
     "name": "Goodnight, B Demo",
     "kind": "demo",
@@ -61418,15 +61400,6 @@ export const verifiedGames: Game[] = [
     "description": "Shape a nation in a procedural grand strategy sandbox where geography, industry, diplomacy, and war drive emergent history. Build your state, secure resources, manage instability, and survive a world of rival powers.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5058330/8f9459dcc5293e7ad4c81b5a87d068cb09b5c9e3/header.jpg?t=1792779263"
-  },
-  {
-    "appId": 5190130,
-    "name": "Moto Courier Simulator Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Play a whole in-game day of Moto Courier Simulator for free: take orders, pack them right and ride 12 real-sounding bikes through San Verano – solo or with up to 4 friends in online co-op. When the day ends, keep free-riding as long as you like.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190130/20c3711f38125728cf12cb43d591e393e9d89846/header.jpg?t=1796911013"
   },
   {
     "appId": 5162970,
@@ -110502,7 +110475,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Meet friends in VR or on desktop. Race above the skyline, shoot pool, and explore worlds built by other players. Import your own avatar or pick one from the Steam Workshop. Free to play, with or without a headset.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1797844127",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2964550/8320fbad6259ad023e81f496b28c23716a40d22a/header.jpg?t=1798406705",
     "coop": true
   },
   {
@@ -125770,15 +125743,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5189760,
-    "name": "Shadows of Christmas Eve Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A narrative psychological horror adventure set during Christmas. Explore a nightmare, follow the clues, and find a way to escape.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189760/1b06d9fad125cf766fafcecdfee98815b2f28c44/header.jpg?t=1793672451",
-    "coop": false
-  },
-  {
     "appId": 2736910,
     "name": "Beer Run",
     "kind": "free",
@@ -134902,5 +134866,41 @@ export const verifiedGames: Game[] = [
     "description": "Tactical-strategic turn-based card game, the key focus is on the player's ability to assess the situation and control the battlefield.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/685420/header.jpg?t=1591216676",
     "coop": true
+  },
+  {
+    "appId": 4369270,
+    "name": "Sonki's Lagoon Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Dive into Sonki's Lagoon, a colorful and nostalgic low-poly high speed 3D platformer! Explore a fun world, pull of stylish moves and discover all the secrets packed in this indie adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369270/29e06c9ff1efd98759dd222da78cfd9c2c801c09/header.jpg?t=1774263048",
+    "coop": false
+  },
+  {
+    "appId": 4046190,
+    "name": "魔力喵吉克 Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "The Lost Meowgician blends match-3, tower defense, and roguelite strategy. Match tiles to cast spells against waves of enemies. Combine spells and treasures to create unique builds and unleash satisfying combos in a charming, hand-drawn world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4046190/6585e1ba0009e733375cf03d7588bebdf203ca36/header.jpg?t=1771791496",
+    "coop": false
+  },
+  {
+    "appId": 4286380,
+    "name": "Axiomatik Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286380/5b9a4ca6a59522fc6f7c01a832b6c422240d543b/header.jpg?t=1780335590",
+    "coop": false
+  },
+  {
+    "appId": 4202120,
+    "name": "Vena Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Vena is an automation roguelike where you place hexagonal tiles to build resource networks of increasing complexity. Roll dice to shop, pick perks, and combine elements into ingenious structures. Chase unique builds every run and immerse yourself in the flow to satisfy the center’s rising demands.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4202120/846a303db5b2fcc00f354cb79258a4ae4842cd0a/header.jpg?t=1795789430",
+    "coop": false
   }
 ];
