@@ -1283,7 +1283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Continuing the legacy of the Girls' Frontline world, this all-new adventure casts you as the Commander, challenging you to lead your squad of Tactical Dolls deep into perilous contamination zones and overcome enemies with tactical prowess.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347400/header.jpg?t=1796870876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347400/header.jpg?t=1796870876",
+    "coop": false
   },
   {
     "appId": 3419430,
@@ -13843,15 +13844,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448430/528c27522e235510ba0b0bb0e7b2ae0972c79f26/header.jpg?t=1793376495"
-  },
-  {
-    "appId": 5175690,
-    "name": "21: Dead Man's Deck Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175690/2219d1166335ac4f27fa2fc829ffb2e550e35df7/header.jpg?t=1793376309"
   },
   {
     "appId": 5290820,
@@ -39248,8 +39240,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Test your skills and master new strategies to defend your pirate ship while building your crew. Customize your character with 38,416 unique combinations. Compete for the fastest time on the global leaderboard to become the Pirate King. Be prepared as the screen fills with mayhem and intensity!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346860/header.jpg?t=1752253223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346860/header.jpg?t=1752253223",
+    "coop": false
   },
   {
     "appId": 5464210,
@@ -51470,8 +51462,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Explore: Wander around Saltbay Cove and develop relationships with kooky and tasty-looking villagers. Earn Money: Fish, Gamble and collect geodes daily in order to earn your keep. Upgrade: Build your sandcastle kingdom from a humble trash-can-sized home.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3348650/header.jpg?t=1737135593"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3348650/header.jpg?t=1737135593",
+    "coop": false
   },
   {
     "appId": 3341610,
@@ -64396,15 +64388,6 @@ export const verifiedGames: Game[] = [
     "description": "Trapped in a sterile hospital, clinging to life, you anticipate your daughter’s arrival as reality slowly begins to slip. Your only chance is to endure the long, suffocating wait. The Last Wait. Can you hold on long enough to see her once more?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5092070/8877c3c0697370094bdf44fc1797da405574f370/header.jpg?t=1792633726"
-  },
-  {
-    "appId": 5175580,
-    "name": "Brutalball Manager 2 Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Brutalball Manager 2 is the sequel to the Football Franchise Management Simulation game. Based on American Football in a Fantasy setting with unique rules. Take full control of the entire league. Tons of customization and deep stat tracking.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175580/6a451a30d4e7dec0ba84690ba60e0845ece6a7f0/header.jpg?t=1792192492"
   },
   {
     "appId": 5196580,
@@ -125265,15 +125248,6 @@ export const verifiedGames: Game[] = [
     "coop": true
   },
   {
-    "appId": 5177470,
-    "name": "Three Kingdoms Reimagined Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5177470/c25dd85ef0178034410fe70f657467a2710f00be/header.jpg?t=1793256512",
-    "coop": false
-  },
-  {
     "appId": 5230700,
     "name": "Corridors Demo",
     "kind": "demo",
@@ -134900,6 +134874,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Control 4 different pigeons to track down unsuspecting pedestrians and present them with falling surprise from the skies.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756150/header.jpg?t=1706790651",
+    "coop": false
+  },
+  {
+    "appId": 4266050,
+    "name": "Reel Tiny Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Welcome to Critters Crick! Catch fish, upgrade gear, and explore the mountain’s creek in this loveable micro-fishing game! You play as The Shrew, a mammal with a burning passion for fishing. Bask in the variety of rods, lures, reels, and fish that keep folks in this cozy community busy year-round!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266050/fb27b8e2b5cb3dced3efdadfefe15da56c0f984c/header.jpg?t=1784921449",
+    "coop": false
+  },
+  {
+    "appId": 4325920,
+    "name": "Tashio Tempo Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4325920/644aa9fb0c026267df53fb21d505de8e51cb9bf6/header.jpg?t=1770688242",
+    "coop": false
+  },
+  {
+    "appId": 4367240,
+    "name": "Shifting Sands Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Shifting Sands is a singleplayer extraction roguelite set on a storm-lashed desert world. Rise from the dust as a scavenger, harvest scrap, explore crashed ships, and upgrade gear before sandstorms reset the land each day. Push deeper for greater rewards... or retreat before the sands erase it all.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4367240/e601f2aaae155be14889408e642e76017d9c1243/header.jpg?t=1770922642",
     "coop": false
   }
 ];
