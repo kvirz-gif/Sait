@@ -24840,8 +24840,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Stack your trick pile or beat up your opponent! Trick or Beat is a fair 1v1 battlecards game with a shared draw pile. Can you discover the best strategies? Without any pay to win!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405070/79f60645a5b668493200643d6dd133957c376a1b/header.jpg?t=1772138654"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405070/79f60645a5b668493200643d6dd133957c376a1b/header.jpg?t=1772138654",
+    "coop": true
   },
   {
     "appId": 4347140,
@@ -37458,8 +37458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A casual battle royale focused on quick matches where players punch, throw rocks, and swing sticks in fast-paced, minimalist combat with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403250/da9f20060639891f2b6aea25eb2612b89586855d/header.jpg?t=1755712978"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403250/da9f20060639891f2b6aea25eb2612b89586855d/header.jpg?t=1755712978",
+    "coop": true
   },
   {
     "appId": 1922260,
@@ -43011,8 +43011,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run your own supermarket in this detailed supermarket simulator game. Hire staff, serve customers, expand your store, and unlock new product licenses. Balance your budget and turn your small shop into a thriving business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403920/header.jpg?t=1778174087"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403920/header.jpg?t=1778174087",
+    "coop": false
   },
   {
     "appId": 2941510,
@@ -46980,8 +46980,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "The Forgotten Village is a Fantasy Simulation RPG. Arrive in a rundown Village with nothing but the shirt on your back. Clear the land, Gather Resources, Help the Villagers and Earn new Tools to aid you in restoring the Forgotten Village back to its former Glory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3406290/bf6aec22632e234b4e7131e177f39451be937ded/header.jpg?t=1743535546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3406290/bf6aec22632e234b4e7131e177f39451be937ded/header.jpg?t=1743535546",
+    "coop": false
   },
   {
     "appId": 3564260,
@@ -49716,8 +49716,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on an epic adventure in The Dragon Odyssey! Customize your hero and battle in dynamic ARPG combat. Explore vast worlds, raid dungeons, and uncover treasures. Play solo or team up in thrilling MMORPG gameplay. Begin your legendary journey today!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402270/header.jpg?t=1740736864"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402270/header.jpg?t=1740736864",
+    "coop": true
   },
   {
     "appId": 3208440,
@@ -50751,8 +50751,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an application software for 3D desktop pets. It supports importing  most 3D format models, such as (VRM/FBX/OBJ/glTF2, etc.). Currently, users can only upload VRM files to support various basic actions, motion capture and cloning movements from uploaded videos.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404940/header.jpg?t=1759232268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404940/header.jpg?t=1759232268",
+    "coop": false
   },
   {
     "appId": 3411570,
@@ -51111,8 +51111,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Crashed is a third-person stealth game where you play as B.O.B., stranded on the quirky planet SnamSam. The mission? Rebuild the craft and escape! You’ll sneak through restricted areas and take daring routes. A splash of humour as B.O.B.’s detachable head knocks off the Snailmen's heads!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405100/header.jpg?t=1738795498"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405100/header.jpg?t=1738795498",
+    "coop": false
   },
   {
     "appId": 3174410,
@@ -51255,8 +51255,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Menticide is an endless runner where you protect a man running from himself. You draw lines to bounce the man around, block off enemies and cut through obstacles. Through strong symbolism and procedural rhetoric we are using the game as an analogue for mental health. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401900/header.jpg?t=1737707040"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401900/header.jpg?t=1737707040",
+    "coop": false
   },
   {
     "appId": 2354570,
@@ -51516,8 +51516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Samurai Brothers is a fast paced shared-screen multiplayer game. In addition to the solo mode, two modes are available for multiplayer games. Do you want to fight against your friends ? Or work as a team against the multitude of enemies ?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403860/header.jpg?t=1737235042"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3403860/header.jpg?t=1737235042",
+    "coop": true
   },
   {
     "appId": 3029540,
@@ -51750,8 +51750,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "The game is simple to play, with players using the mouse to search for hidden NPCs. The game allows players to save while playing, and there is no &quot;game over&quot; for players, making it easy to play. Some NPCs like to hide, so we recommend exploring the map thoroughly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3406660/header.jpg?t=1736073362"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3406660/header.jpg?t=1736073362",
+    "coop": false
   },
   {
     "appId": 2159120,
@@ -57145,15 +57145,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149750/b09e4b702b741317d9ea296acce3063a00d1a0fb/header.jpg?t=1790257670"
   },
   {
-    "appId": 5200570,
-    "name": "The Dreaming Woods Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Dreaming Woods – Free Demo Play the prologue. Explore the mysteries of Fenglin Hospital. Demo features: Complete first chapter (~20–30 min) Exploration &amp; puzzle-solving core loop Dream sequences with narrative depth Full version coming with more content and mechanics. Wishlist now!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200570/4e876a5449407b429630e38e068111660154bf49/header.jpg?t=1789811766"
-  },
-  {
     "appId": 3548110,
     "name": "Temple of the Gods Demo",
     "kind": "demo",
@@ -61058,15 +61049,6 @@ export const verifiedGames: Game[] = [
     "description": "Wirehawk is a neon vector shmup in the spirit of 80s arcade classics. Play it your way: razor-sharp mouse control, or a dedicated controller mode rebalanced for the stick. Blast asteroids and alien waves, dodge bullet storms, slow time with stasis. Autofire always on.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020210/d108b653a2bb5a28944d9434eb4e0ed0ef595ce2/header.jpg?t=1797982765"
-  },
-  {
-    "appId": 5200560,
-    "name": "FIGHT Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Let's FIGHT. Queue your steps, guards, and strikes, then commit blind and watch both plans collide into skill based warfare. Master over twenty weapon-bound fighters, posture breaks, parries, projectiles with real time replays to watch the battle back in style.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200560/7695d8e009c644022d39e5951169f5f794b15d66/header.jpg?t=1790904489"
   },
   {
     "appId": 5204340,
@@ -115120,7 +115102,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Grim Siege is a 1v1 dark-fantasy card duel. Raise your own tower or tear down your enemy's. Six classes and a deep status system turn every turn into a puzzle of combos and counterplay. Take on the AI or other players in quick matches and ranked battles.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920750/e185093c6093573bf59f2dec40b7ca84f567216b/header.jpg?t=1793292645"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920750/d24666b1da78fda02eb4630cb62dadd5cac3aad5/header_alt_assets_0.jpg?t=1798277723"
   },
   {
     "appId": 4503420,
@@ -134902,5 +134884,23 @@ export const verifiedGames: Game[] = [
     "description": "Perform a forbidden ritual of ecstasy to resurrect your lost love in this supernatural mystery visual novel.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4337560/38b65beee4abd45924431e78aea31dd378700a99/header.jpg?t=1770228262",
     "coop": false
+  },
+  {
+    "appId": 625470,
+    "name": "The Red Stare",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Become a secret agent in the 1950s and observe your neighbours to find the communist spy!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/625470/header.jpg?t=1572544837",
+    "coop": false
+  },
+  {
+    "appId": 654680,
+    "name": "Ziggurat 3D Chess",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Ziggurat Three Dimensional Chess(TM), is a true three dimensional environment which combine the familiar movements of standard chess and exciting new moves never seen before. The rules of movement are easy to learn so beginners will be playing their first game in minutes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654680/header.jpg?t=1597256120",
+    "coop": true
   }
 ];
