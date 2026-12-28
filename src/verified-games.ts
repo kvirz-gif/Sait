@@ -18463,15 +18463,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408230/491494e949751222c478ecb3ad99a1ce513227e4/header.jpg?t=1794532061"
   },
   {
-    "appId": 5206540,
-    "name": "RUN Gor I Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Are you capable of mastering your own body? Do you know what you need to eat? Move and build the protein your body needs before you run out of time. Face your dreams and obtain the necessary nutrients, avoid the monsters, and run. You are not alone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206540/31092f06837cf5af8ed5b4086c86945614cde8ab/header.jpg?t=1798076790"
-  },
-  {
     "appId": 5436300,
     "name": "Pack Ripper Demo",
     "kind": "demo",
@@ -33093,8 +33084,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Seal spirits in style! Guide cute exorcist Pudtan through stunning low-poly 3D environments in this Top-down horror game. Every playthrough offers new challenges as you gather materials, outsmart chasing ghosts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422930/7291cf7348bb774c2a5463bf511598808f2c4978/header.jpg?t=1761591255"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422930/7291cf7348bb774c2a5463bf511598808f2c4978/header.jpg?t=1761591255",
+    "coop": false
   },
   {
     "appId": 3994530,
@@ -43380,8 +43371,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Buy, upgrade, and dominate in this fast-paced multiplayer board game! Compete with quirky characters, strategize your moves, and outsmart rivals in unpredictable matches filled with fun and surprises. Climb the leaderboard and become the ultimate tycoon! The dice are in your hands! 🎲",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422060/1f464aff7ece4e11dd3c8a9e7f0a71b0042c993c/header.jpg?t=1770749473"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422060/1f464aff7ece4e11dd3c8a9e7f0a71b0042c993c/header.jpg?t=1798296821",
+    "coop": true
   },
   {
     "appId": 3716700,
@@ -45684,8 +45675,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Baseball&quot; × &quot;Mahjong&quot; × &quot;Pachinko&quot; × &quot;Training&quot;! A game where just playing mahjong can lead to winning at baseball? Become the manager of a high school baseball team in another world, manage and train your team, play mahjong and pachinko, and lead them to victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3423380/header.jpg?t=1746024921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3423380/header.jpg?t=1746024921",
+    "coop": false
   },
   {
     "appId": 3582850,
@@ -46467,8 +46458,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a platform action adventure game. You travel from the real world to another world. You need to defeat monsters along the way, improve your strength, defeat the final BOSS, and then find a way to escape from the other world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421420/e35fe34b93a48845ac0466386d7e939f422ccca4/header.jpg?t=1767022241"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421420/e35fe34b93a48845ac0466386d7e939f422ccca4/header.jpg?t=1767022241",
+    "coop": false
   },
   {
     "appId": 3508840,
@@ -49914,8 +49905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "『Fix-mas』 is a top-view action game centered on Just Avoidance. Make a screw over the enemy's head with magic bullets and accurate evasion, rush it in and throw it in! Make a screw over the enemy's head with a magic bullet, rush it in and throw it in!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424500/header.jpg?t=1740591952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424500/header.jpg?t=1740591952",
+    "coop": false
   },
   {
     "appId": 3480750,
@@ -50085,8 +50076,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A 3D real-time strategy tower defence based on the Tower of Babel. Organise your army of angels as waves of humans appear. Unlock upgrades and prosper to stop the human advance. Use your omnipresent powers to help you in your mission.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421670/header.jpg?t=1740090974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421670/header.jpg?t=1740090974",
+    "coop": false
   },
   {
     "appId": 3422860,
@@ -50094,8 +50085,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Roguelite wizard game, where you play as a wizard fighting off waves of monsters and bosses using powerful magic, gathering helper bats and perks. Each time you play, you’ll face new challenges in different biomes, making you think on your feet and try different strategies to win.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422860/header.jpg?t=1740067546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422860/header.jpg?t=1740067546",
+    "coop": false
   },
   {
     "appId": 3359260,
@@ -64721,15 +64712,6 @@ export const verifiedGames: Game[] = [
     "description": "You are Tuti: build your house (walls, door, roof), plant, cook with the hens, and face the Scarecrow King. Single-player demo — 18 quests, 1–3 h, the first valley. The full game has more islands and co-op: add it to your wishlist.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179180/313d235f1dac2a49c3b1826023e938ae70ccedce/header.jpg?t=1796402355"
-  },
-  {
-    "appId": 5206360,
-    "name": "For My Kingdom Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "You are a medieval king. Keep your treasury, army, granary and church in balance with every decision. Repel invaders on the war map, pass the throne to your heir, grow your dynasty for generations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206360/2601c17d2924d069094eb8080d9942af5ae0ceef/header.jpg?t=1788554472"
   },
   {
     "appId": 5196820,
@@ -118161,7 +118143,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play the first two acts of Gloamfall, a pixel-art dark-fantasy roguelike with twin-stick combat and action-RPG loot. Three heroes, four biomes and four lords to topple, with a new arsenal every run.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/527cffe106b2d8926f4082d78b3f1dc8f022d1e1/header.jpg?t=1798029445",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487300/527cffe106b2d8926f4082d78b3f1dc8f022d1e1/header.jpg?t=1798258309",
     "coop": false
   },
   {
@@ -118449,7 +118431,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "You wake up in a velvet-draped casino that seems suspended in a void, run by faceless dealers and watched by an unseen Host. You're told you owe a &quot;debt of existence&quot; and must earn your right to live another day by beating the Quota. You have 5 rounds to meet the quota, or… you're out. Permanently.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489340/f2d9c9be040f867de983df76860e427c2efdea2e/header.jpg?t=1781316008",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489340/f2d9c9be040f867de983df76860e427c2efdea2e/header.jpg?t=1798270463",
     "coop": false
   },
   {
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Design machines from parts, 3D-print them, and control your fleet. Build outposts to store data, charge, and refuel. Fight government robots and break into bases to retrieve lost knowledge. First-person sandbox engineering.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421490/c9a3c11135c40d21dfe63709bf0ab1946b0e8a1d/header.jpg?t=1794291872",
+    "coop": false
+  },
+  {
+    "appId": 644540,
+    "name": "Dies irae ~Amantes amentes~",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Night after night, the same dream of a guillotine. A headhunting serial killer. And the &quot;knights&quot; in black who follow soon after. Irrationality that defies the realm of common sense begins to assault and devour the city.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644540/header.jpg?t=1769516139",
+    "coop": false
+  },
+  {
+    "appId": 626570,
+    "name": "Microcosm",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Build tiny voxel worlds in virtual reality! Microcosm is the game I've wanted to play in VR ever since I saw the Oculus Rift Kickstarter way back in 2012. I picked up a Vive last year, but no one seemed to be making the voxel game I wanted. Finally, I just decided to build it myself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/626570/header.jpg?t=1670480502",
     "coop": false
   }
 ];
