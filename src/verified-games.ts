@@ -38007,8 +38007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Neuroarena is a free online card game featuring unique generated cards that evolve over time. Engage in PvP duels, explore a vast card universe, and enjoy strategic battles in an ever-evolving world. Perfect for fans of collectible card games and epic hero clashes!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426240/267b521d4abc2d749273c057b3e823995f788896/header.jpg?t=1766059553"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426240/267b521d4abc2d749273c057b3e823995f788896/header.jpg?t=1766059553",
+    "coop": true
   },
   {
     "appId": 3826020,
@@ -43335,8 +43335,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blast your way through hordes of minions to take back your tower in a world filled with evil and chaos. Explore charming, ever-changing environments, expand your arsenal of spells, and reclaim your stolen art of GUNCASTING.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425550/01992c8da59504900b0899151c08155bdd864029/header.jpg?t=1748023233"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425550/01992c8da59504900b0899151c08155bdd864029/header.jpg?t=1748023233",
+    "coop": false
   },
   {
     "appId": 3045010,
@@ -47718,8 +47718,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Classic arcade fishing vane, opening a new era of fishing, massive gold coins every day, luxury gift packs are sent continuously! The game is a masterpiece with many ways to play! Picture upgrade, explosion rate upgrade, welfare upgrade, all upgrades!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426790/header.jpg?t=1741937650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426790/header.jpg?t=1741937650",
+    "coop": false
   },
   {
     "appId": 3470230,
@@ -49635,8 +49635,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "《三国群英传-争霸》是正版三国策略国战游戏，在延续经典战斗模式的同时，加入全新卡牌系统及万人PVP国战，真正带您进入群雄并起的三国时代！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424600/header.jpg?t=1740969512"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424600/header.jpg?t=1740969512",
+    "coop": true
   },
   {
     "appId": 3338320,
@@ -50337,8 +50337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Iron Skys is a top down bullet hell shooter with rouge like elements. As a lone pilot in an untested prototype vessel, you must defend the empire against a seemingly endless fleet of rebel ships.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426680/header.jpg?t=1739556125"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426680/header.jpg?t=1739556125",
+    "coop": false
   },
   {
     "appId": 3445120,
@@ -51093,8 +51093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Poultry Party is a 2D arcade-like action game that gets harder as you go. Dodge, jump over, and extinguish hazards to avoid becoming dinner. Need help? Add up to 17 additional players (yes really) to assist you. Survive as long as you can, or beat the game as fast as you can. The choice is yours!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425070/header.jpg?t=1765146561"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425070/header.jpg?t=1765146561",
+    "coop": true
   },
   {
     "appId": 3405100,
@@ -51201,8 +51201,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Join me on my first game as an Indie Dev with this casual 15-minute exploration game where players navigate the backyard, as our favorite sad robot, collecting essential components to successfully return indoors!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425700/header.jpg?t=1737746034"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425700/header.jpg?t=1737746034",
+    "coop": false
   },
   {
     "appId": 3306030,
@@ -118908,7 +118908,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "Run an airline in Tokyo, New York, or London from 1950 to 1960. Open routes, negotiate airport slots, buy aircraft, and set fares. Three campaigns let you grow your headquarters while keeping the airline solvent in this turn-based management demo.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1798025672",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959490/d50fc69cdedb5f5ae83e79ccf394cfbb71748df9/header.jpg?t=1798138188",
     "coop": false
   },
   {
@@ -118917,7 +118917,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You are the dreaming Daughter trapped in the World authored by others. You too must build the World. The rules are waiting for you. You build and watch the World forge your reality. Confront it and wake up or forever linger in its lies.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329510/901af8d49c56e53dcf3fc122312f53e3b0e00270/header.jpg?t=1792397371",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329510/901af8d49c56e53dcf3fc122312f53e3b0e00270/header.jpg?t=1798357847",
     "coop": false
   },
   {
@@ -123274,15 +123274,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "You are a robot tasked with inspecting a gigantic spaceship. Explore each room, repair systems and solve puzzles to discover the cause of mysterious anomalies.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182280/header.jpg?t=1727456531",
-    "coop": false
-  },
-  {
-    "appId": 5209060,
-    "name": "Arcane Architect Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209060/b5cf0d36de0ec694a2cc7a0c0d2ccd2eb0e176ca/header.jpg?t=1792192510",
     "coop": false
   },
   {
@@ -134901,6 +134892,15 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build tiny voxel worlds in virtual reality! Microcosm is the game I've wanted to play in VR ever since I saw the Oculus Rift Kickstarter way back in 2012. I picked up a Vive last year, but no one seemed to be making the voxel game I wanted. Finally, I just decided to build it myself.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/626570/header.jpg?t=1670480502",
+    "coop": false
+  },
+  {
+    "appId": 4370610,
+    "name": "WonderLang Mandarin Chinese Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370610/1b896dc8cb59722afbd9e93d588f896d748118d0/header.jpg?t=1769868961",
     "coop": false
   }
 ];
