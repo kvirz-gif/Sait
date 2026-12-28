@@ -21852,8 +21852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The story opens with a family massacre, telling the chaotic Wuxia world under the darkness, you will play a warrior, out of the family door, set foot on the heroic river lake road of chivalrousness, to save the Central plains of the wind and rain.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399860/ba511a508b6922a6893e4d000f6bedf1d4a93c96/header.jpg?t=1777521347"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399860/ba511a508b6922a6893e4d000f6bedf1d4a93c96/header.jpg?t=1777521347",
+    "coop": false
   },
   {
     "appId": 4402740,
@@ -24579,8 +24579,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Precision is a 2D platform shooter with circa 1980-style sound and graphics. Shoot balls at the targets and, when all have been hit, make your way to the goal - but do so without exceeding the time limit and the maximum number of balls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400640/28842c14c2c723e08bf29a0fac7afb599508a843/header.jpg?t=1772476974"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400640/28842c14c2c723e08bf29a0fac7afb599508a843/header.jpg?t=1772476974",
+    "coop": false
   },
   {
     "appId": 4363780,
@@ -27963,8 +27963,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Scoop 'n Shoot mixes gardening with frantic VR shooting action. Harvest extraordinary plants to create magical ice cream flavors, each with unique powers. Use your creations to blast away the evil magician Kirusza and his minions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400500/header.jpg?t=1768318783"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400500/header.jpg?t=1768318783",
+    "coop": false
   },
   {
     "appId": 4207270,
@@ -41886,8 +41886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Down the Rabbit Hole is an adventure set in Wonderland prior to Alice's arrival. You will guide a girl who is looking for her lost pet by solving puzzles, uncovering secrets and making choices about the story along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399980/header.jpg?t=1751037178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399980/header.jpg?t=1751037178",
+    "coop": false
   },
   {
     "appId": 3550930,
@@ -47349,8 +47349,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Click your way through Clickoin - a sleek clicker game where every coin press brings unique skins! Earn up to 4 steam drops per hour, unlock stunning visuals, and grow your collection with clever in-game mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401350/182c050b4b51b5a390b216ef79f2f2d1048eb2bf/header.jpg?t=1796691807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401350/182c050b4b51b5a390b216ef79f2f2d1048eb2bf/header.jpg?t=1796691807",
+    "coop": false
   },
   {
     "appId": 3576430,
@@ -49797,8 +49797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Pohinki Simulator is a survival game set in a polish neighbourhood, where you need to explore the open world in search for trash in order to survive and gain power. Build structures, experiment with found items, and become the most powerful bum alive!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400520/header.jpg?t=1740836411"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400520/header.jpg?t=1740836411",
+    "coop": false
   },
   {
     "appId": 3477620,
@@ -60842,15 +60842,6 @@ export const verifiedGames: Game[] = [
     "description": "Novella Oscura is a dark fantasy JRPG set in the ruined kingdom of Albion and the mysterious Dreaming Realms of humanity. Explore a dying world, uncover its darkest secrets, and face enemies in a unique combat system that seamlessly blends real-time action with turn-based strategy.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981750/577560c07bf57ea0406b46cfcaf58a6c8d636fa5/header.jpg?t=1797282631"
-  },
-  {
-    "appId": 5199560,
-    "name": "Pull My Finger Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Face against up to 4 different players, your friends or bots. Take turns deciding which finger you are willing to pull, and see the outcome of your choices. Use the different items to get an advantage on your opponents. The best strategy comes out on top. 3 lives. 10 Choices. Your Move...",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199560/f32aae70c68ed2bfac444073c39c496e58cc69c1/header.jpg?t=1792128348"
   },
   {
     "appId": 5242010,
@@ -114832,7 +114823,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Born from an Alternate Reality Game experience created by Alice &amp; Smith in 2019, Cyrano Story is a complex puzzle game designed to ascend to intergalactic forces and give insight into the backstory of Funcom’s cosmic horror game Moons of Madness.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250870/header.jpg?t=1728986523"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250870/header.jpg?t=1798304224"
   },
   {
     "appId": 1209450,
@@ -124366,15 +124357,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5199570,
-    "name": "Nova Match Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199570/f98f702521e772ab5cec050ce88276ec2d0db2fb/header.jpg?t=1792468760",
-    "coop": false
-  },
-  {
     "appId": 5266190,
     "name": "Just Dots Demo",
     "kind": "demo",
@@ -125488,15 +125470,6 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Classic arcade first person shooter, survive the depths of a overrun facility controlled by power AI. Can you escape?",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916320/header.jpg?t=1706794478",
-    "coop": false
-  },
-  {
-    "appId": 5199470,
-    "name": "PLOW Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "Take the PLOW for a Test DrivePLOW Demo is a free playable introduction to a fast side-scrolling action roguelite about driving an armed snowplow through a possessed toy apocalypse. Hold the road against corrupted Christmas toys, intercept their arcing attacks, and turn every opening into a crushing counterattack.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199470/81132e26cdb6835500100eddebccd8e7d674cb3e/header.jpg?t=1797558097",
     "coop": false
   },
   {
@@ -134902,5 +134875,32 @@ export const verifiedGames: Game[] = [
     "description": "Aces High III offers world class modeling of World War II planes, vehicles, and boats in a combat setting with hundreds of other players pitting their skills in any given online arena.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/651090/header.jpg?t=1797276150",
     "coop": true
+  },
+  {
+    "appId": 4350670,
+    "name": "The Old Man’s Will Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Welcome to your grandfather’s old property, a lonely patch of land deep in the woods. Strange creatures roam the area at night, hungry and unpredictable. Watch the cameras, keep them fed, and try to make it through five long nights alive.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4350670/8ebcb2ccc6cd05f69065acd237c8555c37497383/header.jpg?t=1772082572",
+    "coop": false
+  },
+  {
+    "appId": 4367400,
+    "name": "Prismarch Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A colorful chess roguelike! Engage in dopaminergic, cinematic strategy while you fulfill a chess power fantasy - your pieces gain abilities as you construct a juiced up roster capable of surviving the onslaught! Only - seven mysterious prismatic kings stand before you and the one true crown...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4367400/abf91443f23cec3d76c1e603506135050bbc9e71/header.jpg?t=1785584272",
+    "coop": false
+  },
+  {
+    "appId": 4337560,
+    "name": "The Mansion Of Whispering Desires Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Perform a forbidden ritual of ecstasy to resurrect your lost love in this supernatural mystery visual novel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4337560/38b65beee4abd45924431e78aea31dd378700a99/header.jpg?t=1770228262",
+    "coop": false
   }
 ];
