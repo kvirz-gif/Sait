@@ -1141,9 +1141,9 @@ export const verifiedGames: Game[] = [
     "name": "AION 2",
     "kind": "free",
     "genre": "Action",
-    "description": "AION 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original. PC only, on Unreal Engine 5.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377"
+    "description": "Your Saga Continues in Season 2. Meet the new class, the Brawler who dominates with relentless charges and devastating combos, building Rage to unleash Rampage. Plus new Expedition and Transcendence dungeons, the Abyss Middle Layer, and the all-new housing feature. The sky just got bigger.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377",
+    "coop": true
   },
   {
     "appId": 4262460,
@@ -42588,8 +42588,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Trolley Dash is a fast-paced, endless arcade game where you race to grab items, fill orders, and deliver them before time runs out! You must dodge rogue trolleys, navigate shifting shelves, and react fast to keep up with the chaos. Can you get to the top of the leaderboards? Good luck!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3387190/24a34c83fa7d82b8144267a6cb558061ca062f48/header.jpg?t=1764602621"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3387190/24a34c83fa7d82b8144267a6cb558061ca062f48/header.jpg?t=1764602621",
+    "coop": false
   },
   {
     "appId": 2843080,
@@ -44968,15 +44968,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5248620/ee1426dffe2d46cd3038ced731a657384051a71d/header.jpg?t=1792343661"
   },
   {
-    "appId": 5194060,
-    "name": "A Bun Above Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "The demo for a physics-stacking burger roguelike deckbuilder. Layers score off their neighbors and every layer adds up — but one greedy layer can bring the whole tower down. The demo gives you three chefs and a four-customer shift.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194060/5c7d99856e81ad6f2cc4d7473cd0c0f20f068222/header.jpg?t=1794222872"
-  },
-  {
     "appId": 4932160,
     "name": "Cinematic Business Demo",
     "kind": "demo",
@@ -46611,8 +46602,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Build your fishing empire in this relaxing idle tycoon game. Upgrade your boat, explore new waters, catch rare fish, and earn profits—even while offline. Master the seas and grow your Trawler's Empire!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389450/53e10f4202ff510c9dea36c4e1ee532d366aad12/header.jpg?t=1768065771"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389450/53e10f4202ff510c9dea36c4e1ee532d366aad12/header.jpg?t=1768065771",
+    "coop": false
   },
   {
     "appId": 2109330,
@@ -47673,8 +47664,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Who's Who 2.0 is back with brand new team! Looking for another dynamic party game? Each characters now holds unique skills which now will impact each modes with its own advantages! You can play solo, or party up with your friends and become the winner by eliminating the real players among the NPCs.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3391260/header.jpg?t=1778744086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3391260/header.jpg?t=1778744086",
+    "coop": true
   },
   {
     "appId": 3485760,
@@ -49832,9 +49823,9 @@ export const verifiedGames: Game[] = [
     "name": "《蜀山：初章》正式版",
     "kind": "free",
     "genre": "Action",
-    "description": "《蜀山：初章》是首款基于UE5引擎打造的大世界修仙多人在线游戏。故事以还珠楼主的《蜀山剑侠传》为大背景，采用了无缝大地图模式。地图上，玩家可以御剑飞行，自由探索各种奇遇。真实还原修仙体验",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389240/a47bf92deada203bf0a4770944712a3b1696470a/header.jpg?t=1797419720"
+    "description": "《蜀山：初章》是一款多人在线的国风修仙游戏。御剑穿行于蜀山大世界，约上道友围猎世界首领、闯秘境刷词条，或与同宗并肩，攻破对手的主殿。从凡人一路修至合体，四本仙法如何搭配，本命法宝如何炼就，都由你做主。",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389240/a47bf92deada203bf0a4770944712a3b1696470a/header.jpg?t=1797419720",
+    "coop": true
   },
   {
     "appId": 2560050,
@@ -50841,8 +50832,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into Sewers where you will find a secret lab filled with terrifying creatures. Face the horrors of a fallen scientist and try to escape his dark legacy. This project was conceived in the context of a Level Design programming course.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3386230/header.jpg?t=1738637734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3386230/header.jpg?t=1738637734",
+    "coop": false
   },
   {
     "appId": 3427010,
@@ -50922,8 +50913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Oublivious is a fast-paced combat platformer where you play as a daring thief battling through a deadly dungeon. Master precise platforming, overcome medieval traps, and defeat challenging enemies to uncover hidden treasure and achieve fame and fortune.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388360/header.jpg?t=1738359412"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388360/header.jpg?t=1738359412",
+    "coop": false
   },
   {
     "appId": 2231300,
@@ -50985,8 +50976,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "《最強宗師》是一款最強卡牌策略RPG，在這裡，每位角色都有獨特特質，不存在廢卡，所有資源都能無損傳承，讓你輕鬆成為最強宗師！躺平掛機也能生產材料，輕鬆實現戰力飆升。策略搭配、多樣玩法，帶你領略充滿熱血與智慧的宗門修煉之路！在這裡，人人都可以是主角，天選之人，唯我最強！",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3391110/header.jpg?t=1746005084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3391110/header.jpg?t=1746005084",
+    "coop": true
   },
   {
     "appId": 3393620,
@@ -53559,8 +53550,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced, precision platformer where you dash, jump, and build momentum to soar through dangerous levels. Crush the speedrun clock or take your time to collect all the valuable gems and unlock hats for your slime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388150/header.jpg?t=1734990157"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388150/header.jpg?t=1734990157",
+    "coop": false
   },
   {
     "appId": 3355700,
@@ -112347,7 +112338,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Gladiator Guild Manager: Prologue is a battle sim about managing your own Gladiator Guild in an epic fantasy world. Build and run your own guild, hire and train gladiators, develop unique tactics, manage resources, compete for the rank in the arena, and much more.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332470/header.jpg?t=1795370327",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332470/header.jpg?t=1798036750",
     "coop": false
   },
   {
@@ -112690,7 +112681,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Adventures await in a world brought to life by realistic graphics! Experience genuine adventures in the grand world of Rebirth Online. Battle, craft, explore, and combine different types of equipment and abilities to create your own style of play.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1261180/header.jpg?t=1797062359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1261180/header.jpg?t=1798421488"
   },
   {
     "appId": 723410,
@@ -125599,15 +125590,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5194960,
-    "name": "Hexforge Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194960/4970cb1488360e845cbf2fb40be2cae634a8674c/header.jpg?t=1788756445",
-    "coop": false
-  },
-  {
     "appId": 5174550,
     "name": "That Cloud Looks Like Demo",
     "kind": "demo",
@@ -125704,15 +125686,6 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542690/6c0ce0aa6c1f4182bba997de92b68ad098a0f29e/header.jpg?t=1788555103",
-    "coop": false
-  },
-  {
-    "appId": 5196430,
-    "name": "PlayCard Football Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196430/6c8de3c36f43f88c5fbab40e5f47af30cf94e16f/header.jpg?t=1788553850",
     "coop": false
   },
   {
@@ -134901,6 +134874,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A Spider Solitaire card game, with hints.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/722810/header.jpg?t=1655977728",
+    "coop": false
+  },
+  {
+    "appId": 689830,
+    "name": "DUELEUM",
+    "kind": "free",
+    "genre": "Action",
+    "description": "DUELEUM is an action game that fights enemies by making full use of magic and sword. Let's survive using various techniques.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/689830/header.jpg?t=1531059972",
+    "coop": false
+  },
+  {
+    "appId": 629420,
+    "name": "Super Perspective",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A mind-bending puzzle platformer where you can switch between 2D and 3D at will!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629420/header.jpg?t=1522870394",
+    "coop": false
+  },
+  {
+    "appId": 691540,
+    "name": "Space Fighter",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A mini-game designed for split screen experiences with up to 8 players. Pilot your spaceship through an anti-gravity suspended asteroid field to destroy enemy targets. Summon wingmen to coordinate your team, unlock upgrades to increase your spaceship’s efficiency, all in objective or deathmatch modes.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/691540/header.jpg?t=1509040179",
     "coop": false
   }
 ];
