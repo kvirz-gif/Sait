@@ -12808,8 +12808,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle For Embolia is a fast-paced indie MMORPG with responsive combat, meaningful progression, and constant updates. Explore a growing world, face challenging bosses, and help shape the game’s development through community feedback. Free to play with no pay-to-win.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462790/dd8affd6f6fb5b9294870b3b0914ad2a043b6f67/header.jpg?t=1793651310"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462790/dd8affd6f6fb5b9294870b3b0914ad2a043b6f67/header.jpg?t=1793651310",
+    "coop": true
   },
   {
     "appId": 4436080,
@@ -27293,15 +27293,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258250/f7f2b52817048c307c0d0e701c200622d9ec8234/header.jpg?t=1796390641"
   },
   {
-    "appId": 5221630,
-    "name": "Wild Wheels Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221630/48b36d567d1a1054fa5ec958a57e5d02aa87a633/header.jpg?t=1792249160"
-  },
-  {
     "appId": 5198030,
     "name": "Red Soil Demo",
     "kind": "demo",
@@ -28774,8 +28765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Heist Royale is a chaotic multiplayer heist game where strategy, sabotage, and speed determine who escapes with the most cash! Race to rob a heavily secured bank, outsmart rivals, and dodge security—all while pulling off hilarious tricks and betrayals. Work together or backstab your way to victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3461560/e7b83ba8b2503c3c36526b13f3173eee2bc58689/header.jpg?t=1766446754"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3461560/e7b83ba8b2503c3c36526b13f3173eee2bc58689/header.jpg?t=1766446754",
+    "coop": true
   },
   {
     "appId": 3273690,
@@ -29287,8 +29278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Differences Online - a game of attention and speed! Find the differences between two pictures faster than your opponent in exciting duels. Unlock new levels and locations, improve your attention, and compete for the top spot in the rankings. Play stress-free and enhance your skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462600/e2a77afbccd9125cf20dcd9361c41ac5b507ca63/header.jpg?t=1766157678"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462600/e2a77afbccd9125cf20dcd9361c41ac5b507ca63/header.jpg?t=1766157678",
+    "coop": false
   },
   {
     "appId": 4185520,
@@ -38737,8 +38728,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Three unlikely heroes— a fiery tomato, a clever ear of corn, and a strong cabbage — must combine their unique skills to escape a dangerous food processing plant! Leap, swing, and smash through puzzles, hazards, and hidden threats before they end up on the plate. It’s time to Escape the Plate!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3461090/5b25f59c387feb714331038233d605b12bac7302/header.jpg?t=1759853769"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3461090/5b25f59c387feb714331038233d605b12bac7302/header.jpg?t=1759853769",
+    "coop": false
   },
   {
     "appId": 3725090,
@@ -46999,8 +46990,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Veil of Sanity: Echoes of the Carnival (Chapter 1) combines psychological horror with intense gameplay. Keep your sanity intact as you explore a forsaken carnival. More chapters coming soon!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459210/header.jpg?t=1743594547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459210/header.jpg?t=1743594547",
+    "coop": false
   },
   {
     "appId": 2421480,
@@ -49996,8 +49987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced action-adventure where a cursed woman wields an oversized chopstick to battle food-themed monsters. Progressing through surreal realms, will she be able defeat the Food God who's behind her curse and reclaim her humanity?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459130/header.jpg?t=1740209108"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459130/header.jpg?t=1740209108",
+    "coop": false
   },
   {
     "appId": 3464080,
@@ -50590,8 +50581,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "The game genre is a modern role-playing game. You can move around the village using the arrow keys, talk to people, and open treasure chests. You can experience the life of a young person that could happen in reality.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3460340/header.jpg?t=1738915574"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3460340/header.jpg?t=1738915574",
+    "coop": false
   },
   {
     "appId": 3252920,
@@ -50716,8 +50707,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "What's more American than Fast Food? How about cooking it with guns! Switch between individual weapons to move ingredients, cook and deliver them to your customers before they lose their patience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462040/header.jpg?t=1772533418"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462040/header.jpg?t=1772533418",
+    "coop": false
   },
   {
     "appId": 3404940,
@@ -50788,8 +50779,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Ever wished for a friend to roll dice with? Meet Fred, the friendly monster who's Hungry to Play Dice with you! Mini Idle Dice Monster is an idle game all about dice rolling. Roll dice, unleash combos, upgrade perks, and spend time with Fred!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462210/header.jpg?t=1738852624"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3462210/header.jpg?t=1738852624",
+    "coop": false
   },
   {
     "appId": 3386230,
@@ -60647,15 +60638,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054980/f40c82c2472d621fa9494681383a7b74cb2d2fdc/header.jpg?t=1790737629"
   },
   {
-    "appId": 5220230,
-    "name": "Forever RPG Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Embark on a new adventure on every playthrough. Find equipment, meet all sorts of NPCs and battle your way through a short 10 chapter randomised story. A casual retro roguelite RPG you can play forever!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220230/7a18ca36c04874cbb8d61c01642ee576e1dacebb/header.jpg?t=1789443170"
-  },
-  {
     "appId": 4136630,
     "name": "Emissary One Demo",
     "kind": "demo",
@@ -60936,7 +60918,7 @@ export const verifiedGames: Game[] = [
   },
   {
     "appId": 5221030,
-    "name": "They Are Adorable Demo",
+    "name": "Incremental Overkill Demo",
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
@@ -124399,7 +124381,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A free-to-play fantasy MMORPG, now in Open Beta. Pick one of four races and eight classes, transform into your class's dragon forms, and fight for your guild in PvP, world bosses, weekend events and Castle Siege across the cursed land of Bartan.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668250/2b0c870c60a34cd56908b1af275f1ea5a2f8c6c1/header_alt_assets_0.jpg?t=1797873087",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668250/2b0c870c60a34cd56908b1af275f1ea5a2f8c6c1/header_alt_assets_0.jpg?t=1798067049",
     "coop": true
   },
   {
@@ -134903,5 +134885,23 @@ export const verifiedGames: Game[] = [
     "description": "Clobber the Castle Crashers! Princess Paladin is a 2D action game where you fight to remove uninvited houseguests. Follow Princess Nala as she uses all the magic at her disposal (and a giant club) to empty out her castle and regain her peace and quiet.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564430/1a86adc9fc2197d302fdfad95e100f32d0d7c8ec/header.jpg?t=1769552911",
     "coop": false
+  },
+  {
+    "appId": 4334030,
+    "name": "Oh!Ware Demo",
+    "kind": "demo",
+    "genre": "Strategy",
+    "description": "Sow marbles, chain their movement, and control the board. Oh!Ware is a roguelike where you build your deck, trigger captures and effects, and turn every carefully planned move into a devastating chain reaction.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334030/3650075258d636f6fe28bf7148ca3c41996b240c/header.jpg?t=1787575616",
+    "coop": false
+  },
+  {
+    "appId": 4346580,
+    "name": "Imperial Command Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Imperial Command is a turn-based strategy board game inspired by classics like Risk. Conquer a hex-based map, build your economy, and battle friends or AI in multiplayer—fully playable on Steam Deck.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4346580/9b370be43d91936ffef75a52297ec50aac0f2149/header.jpg?t=1769430234",
+    "coop": true
   }
 ];
