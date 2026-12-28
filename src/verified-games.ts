@@ -33804,8 +33804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Get ready for an epic snowball showdown! This fun couch co-op game for 1-4 players offers exciting modes like Free-For-All, King’s Crown, and a campaign. With vibrant visuals, dynamic gameplay, and a kid-friendly mode, it’s perfect for all ages. Join the frosty fun and share your feedback!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408830/header.jpg?t=1760178530"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408830/header.jpg?t=1760178530",
+    "coop": true
   },
   {
     "appId": 4055600,
@@ -34479,8 +34479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Topcraft is a free, cross‑platform, top‑down sandbox survival game. Explore procedural worlds, mine and craft gear, build cozy bases, and wire contraptions. Battle roaming creatures, clear dungeons, and shape the land—your tiny blocky frontier, your rules.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3407430/0cf309196e761e1b58897dcb4862fc41aeaf022b/header.jpg?t=1759166693"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3407430/0cf309196e761e1b58897dcb4862fc41aeaf022b/header.jpg?t=1759166693",
+    "coop": false
   },
   {
     "appId": 3697340,
@@ -34587,8 +34587,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DEADSWITCH COMBAT is a fast-paced 2D multiplayer shooter. Experience action-packed combat with hundreds of weapons, vehicle combat, and plenty of team-based game modes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/a8258e00bbff6ef2aece19d7616b3829efc04850/header_alt_assets_2.jpg?t=1797264481"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3408170/a8258e00bbff6ef2aece19d7616b3829efc04850/header_alt_assets_2.jpg?t=1797264481",
+    "coop": true
   },
   {
     "appId": 4001580,
@@ -47907,8 +47907,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is the prologue to Inspector Schmidt - The Ebbing. In this detective RPG, the captain of a steamship collapses under mysterious circumstances during lunch. What happened? Question the passengers, discover and combine clues, and succeed in dice-based skill checks to solve the case.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3407500/header.jpg?t=1745409640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3407500/header.jpg?t=1745409640",
+    "coop": false
   },
   {
     "appId": 3528640,
@@ -50760,8 +50760,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Clutch is an effort to create the closest to real life car drifting simulation but in a “game” form. The goal is to create a professional level game that closest simulates real driving with the largest support for modding. The secondary goal is to mimic the fun of real life drifting and community.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411570/9c7614384f3ff8a8cb976d6bbbdea3beb5de4dfb/header.jpg?t=1785411721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411570/9c7614384f3ff8a8cb976d6bbbdea3beb5de4dfb/header.jpg?t=1785411721",
+    "coop": false
   },
   {
     "appId": 1955040,
@@ -51660,8 +51660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this festive-themed hidden object game, every click costs a snowball, and every snowball requires some snow! Collect snowflakes as they are falling and try and find all 24 Skylets to win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411820/header.jpg?t=1736279954"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411820/header.jpg?t=1736279954",
+    "coop": false
   },
   {
     "appId": 3193540,
@@ -51768,8 +51768,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Wood and Flesh: A Candleforth Short Story is a point &amp; click puzzle adventure with hand-drawn 2D graphics and a cozy horror setting that tells a short story set in the Tales from Candleforth universe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411660/header.jpg?t=1736000432"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411660/header.jpg?t=1736000432",
+    "coop": false
   },
   {
     "appId": 1851200,
@@ -63985,15 +63985,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186630/532e6a96508fac4a9c93aae805cd097834c868f0/header.jpg?t=1788983501"
   },
   {
-    "appId": 5202340,
-    "name": "The Weigh Station Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Inspect trucks, verify manifests, and ration your electricity at a desolate Weigh Station. Seal your booth door before something reaches you. Every drop of power matters, because when the battery dies, your only choice is the dark outside, and whatever's out there with you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202340/241dd841bd4ac468636adf44e33ea14d9b62b925/header.jpg?t=1791229067"
-  },
-  {
     "appId": 5170100,
     "name": "Dead Man's Table Demo",
     "kind": "demo",
@@ -64046,15 +64037,6 @@ export const verifiedGames: Game[] = [
     "description": "BREACH is a fast-paced action psychological Horror FPS set inside the facilities of Helix Construct Systems.You are a test subject.Trapped inside an experimental facility with no clear way out, you will have to fight, run, and improvise your way through a series of increasingly dangerous Chambers. Every room is designed to test you.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215790/f24726168f7ab02513c423ad6f98d0e74e63ecf3/header.jpg?t=1788973542"
-  },
-  {
-    "appId": 5202220,
-    "name": "We Are Cooking Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Grab your apron and enjoy chaotic cooking action with your friends or solo! Prepare dishes before time runs out and prove yourself a worthy chef.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202220/fcc555151a2aa96dedd84df69042e507e2d99b09/header.jpg?t=1790605703"
   },
   {
     "appId": 769880,
@@ -125032,15 +125014,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5202610,
-    "name": "Into The Lumberwoods Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "An interdimensional rift just ruined Mothman's peaceful shack life! Into the Lumberwoods is a fast-paced top-down bullet hell roguelite about a very annoyed Mothman defending his woods using anything that isn't nailed down. Venture into the woods and blast weird monsters back to where they belong.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202610/26d34ab0aae14fd8d796aeeeaf5b0f2c5a1fe53f/header.jpg?t=1789214172",
-    "coop": false
-  },
-  {
     "appId": 2861570,
     "name": "Path to Nothing",
     "kind": "free",
@@ -134902,5 +134875,32 @@ export const verifiedGames: Game[] = [
     "description": "Ziggurat Three Dimensional Chess(TM), is a true three dimensional environment which combine the familiar movements of standard chess and exciting new moves never seen before. The rules of movement are easy to learn so beginners will be playing their first game in minutes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654680/header.jpg?t=1597256120",
     "coop": true
+  },
+  {
+    "appId": 4381550,
+    "name": "Chick That Never Skipped a Leg Day Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Can you reach the top? Chick That Never Skipped a Leg Day is a game about chick with legs, that has one goal: to reach The Golden Leg Press. Solo or online chaos with friends.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4381550/c1b92287024b07eda57c8b52f44920f653d68ba8/header.jpg?t=1770318520",
+    "coop": true
+  },
+  {
+    "appId": 4377770,
+    "name": "DO NOT FEED THE VIRUS - Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377770/9c2f905b13668e04de32294aa84151473fe3a48b/header.jpg?t=1797371004",
+    "coop": false
+  },
+  {
+    "appId": 4204330,
+    "name": "Conductor: Eternal Service Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Conductor: Eternal Service is an atmospheric horror simulator of a train conductor’s life. Perform routine duties, sell goods, and keep the carriage in order… until passengers begin to show signs of demonic possession.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4204330/cea4f7c56c185d43fb9bd804ca9bd09cf3878fd5/header.jpg?t=1770132533",
+    "coop": false
   }
 ];
