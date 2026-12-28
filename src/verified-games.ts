@@ -33696,8 +33696,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gaunts Gambit is a multiplayer first person shooter game. Set in an abandoned school left empty because of a rampant virus, former students sneak back in fighting over control of the grounds and buildings.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3430480/0675a4dcb3e7e3ce86c32e61f6c18665f6a364bc/header.jpg?t=1797497961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3430480/0675a4dcb3e7e3ce86c32e61f6c18665f6a364bc/header.jpg?t=1797497961",
+    "coop": true
   },
   {
     "appId": 3991680,
@@ -41589,8 +41589,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A cute romance visual novel set at an international school in Japan. As you approach the final hours of your school years together, help your sweet but shy girlfriend Ceri overcome her fears to be able to play the harp at the school's graduation ceremony. A tender, wholesome love story awaits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427740/header.jpg?t=1750466525"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427740/header.jpg?t=1750466525",
+    "coop": false
   },
   {
     "appId": 3742120,
@@ -47277,8 +47277,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "'My Dad is a Hero' is an action RPG adventure where players alternate between two protagonists. The game is structured into three acts, with its core focus on diverse and conceptually unique boss battles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3429120/header.jpg?t=1743144764"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3429120/header.jpg?t=1743144764",
+    "coop": false
   },
   {
     "appId": 3091420,
@@ -47583,8 +47583,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bibbidiba fan game is a vibrant and fast-paced platformer inspired by Hoshimachi Suisei’s hit song &quot;Bibbidiba&quot;. Players must guide Hoshimachi Suisei through magical and challenging levels to reach the final destination and find out what awaits her at the end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428800/header.jpg?t=1742611843"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428800/header.jpg?t=1742611843",
+    "coop": false
   },
   {
     "appId": 2894250,
@@ -49869,8 +49869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Collect blocks to summon units and defeat ghosts! Totem Clash is a roguelike tower fence game where you summon units through blocks to defeat ghosts. Combine and strengthen various units to reclaim areas occupied by ghosts. Use each unit's unique characteristics to strategically defeat ghosts.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428510/header.jpg?t=1740567746"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428510/header.jpg?t=1740567746",
+    "coop": false
   },
   {
     "appId": 3285700,
@@ -50625,8 +50625,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Three mini games. &quot;Boat Racer&quot; - high replay ability in that obstacles are spawned randomly each race. No 2 races the same.&quot;Knazi Knockout&quot; 3rd person brawler - it's just fun to beat up Nazis, right? &quot;Nazi's in the Mist&quot; FPS that is the crown jewel of this trifecta of minigames",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428920/header.jpg?t=1751912650"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428920/header.jpg?t=1751912650",
+    "coop": false
   },
   {
     "appId": 3355760,
@@ -50823,8 +50823,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Metal Strike is a multiplayer TPS game in the Apocalypse world view. Defeat mechanized monsters with your colleagues and recapture Earth.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427010/header.jpg?t=1738734388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427010/header.jpg?t=1738734388",
+    "coop": true
   },
   {
     "appId": 3292670,
@@ -50868,8 +50868,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark on a quest for a rumored treasure while exploring ruins of an old civilization. A half survivor and half roguelike type game with partly randomized dungeons and character development by choice of cards found in the dungeons. Featuring unique dash attack and simple controls.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431280/header.jpg?t=1758275107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431280/header.jpg?t=1758275107",
+    "coop": false
   },
   {
     "appId": 3024410,
@@ -51039,8 +51039,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Wings of The KITE in sky&quot; is an immersive VR game based on Korea's traditional kite, Bangpaeyeon. ※This content was developed with the support of the The Korea Craft &amp; Design Foundation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426880/header.jpg?t=1738200057"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426880/header.jpg?t=1738200057",
+    "coop": false
   },
   {
     "appId": 3420300,
@@ -119358,7 +119358,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "《方寸三国》是一款融合了征战模式的自走棋策略游戏。你将掌控三国时期的一方势力，组建属于你的强力队伍，攻城掠地，逐步实现天下一统的宏图伟业。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/56a09e79bd787ede5991bfe5d8c9ccf22f9e131c/header.jpg?t=1797058811",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075750/56a09e79bd787ede5991bfe5d8c9ccf22f9e131c/header.jpg?t=1798190711",
     "coop": false
   },
   {
