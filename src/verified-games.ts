@@ -12735,8 +12735,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Clusterbug is a space-themed, insect-filled, and futuristic bullet hell shoot 'em up. Travel through the insect-filled world as you cleanse it from a bio-mechanical virus that has turned any living being infected by it into frenzied mech mutations, bringing freedom and peace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367910/14c3964336f189253a9f8a0bb8ead547466c0522/header.jpg?t=1783337223"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367910/14c3964336f189253a9f8a0bb8ead547466c0522/header.jpg?t=1783337223",
+    "coop": false
   },
   {
     "appId": 4761030,
@@ -37251,8 +37251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "What The Hack! Is a humoristic, story puzzle game, where you, a computer program, tries to avoid getting destroyed by escaping a facility. Doing so by hacking and hijacking devices in your surroundings.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367410/header.jpg?t=1769848950"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367410/header.jpg?t=1769848950",
+    "coop": false
   },
   {
     "appId": 3055250,
@@ -37710,8 +37710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fight your way to glory in this intense platform fighter. Master the manoeuvres of a unique roster of characters and utilise strategies to strike your opponent like Bam. Bam. Boom!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370050/2b8d99ff9aae26b6e2654f6b310d72e4ba6f2d3b/header.jpg?t=1754915478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370050/2b8d99ff9aae26b6e2654f6b310d72e4ba6f2d3b/header.jpg?t=1754915478",
+    "coop": true
   },
   {
     "appId": 3891850,
@@ -41688,8 +41688,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Voice of the Ocean is a single-player adventure about a lost world, and the echoes of a forgotten past. Use your voice to sing ancient melodies and explore a world lost beneath the waves. Dive into the depths to uncover the power within your song and learn why you may be the last of your kind.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367420/e990c4de3ef79f8903bf04329d5114ad45f8bae0/header.jpg?t=1751569070"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367420/e990c4de3ef79f8903bf04329d5114ad45f8bae0/header.jpg?t=1751569070",
+    "coop": false
   },
   {
     "appId": 3620000,
@@ -47385,8 +47385,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Dive into a relaxing, color-filled escape with Color-A-Cube. This free immersive coloring experience lets you color voxel models, with crisp clicks, pops, and sparkly effects that make each step feel rewarding. Discover a growing library, with new creations to color and collect every month.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366710/16e47df437f77e5be7e5608ec3f2c9694a06907a/header.jpg?t=1786397063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366710/16e47df437f77e5be7e5608ec3f2c9694a06907a/header.jpg?t=1786397063",
+    "coop": false
   },
   {
     "appId": 3576590,
@@ -47916,8 +47916,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Evil Timefall - hardcore FPS, where you fight against medieval evil. Immerse yourself in dark horror, where you kill zombie knights, witches and demons. Dive into the meat slaughter, where cruel enemies attack you from the darkness. Upgrade guns to execute more servants of the bloody lord.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3372740/header.jpg?t=1791914175"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3372740/header.jpg?t=1791914175",
+    "coop": false
   },
   {
     "appId": 3407500,
@@ -49455,8 +49455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "The sky city ALUNA monopolizes the sun, and the resistance CHASERS fights back! A hack-and-slash RPG with deep world-building and strategic battles. No gacha! Play your favorite characters and build your ultimate team. Master elemental affinities, real-time swaps, dodges, and skill combos to win!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367010/header.jpg?t=1741253752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367010/header.jpg?t=1741253752",
+    "coop": false
   },
   {
     "appId": 3473330,
@@ -50553,8 +50553,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become the ultimate online smasher &amp; brawl it out with friends online",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367060/header.jpg?t=1738958387"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367060/header.jpg?t=1738958387",
+    "coop": true
   },
   {
     "appId": 2997920,
@@ -51660,8 +51660,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "In the mystical world of Lost Age, darkness looms, and heroes rise to reclaim the light. Embark on a captivating adventure where card-based strategy meets the excitement of RPG. Collect and customize powerful heroes, explore magical realms, and tackle thrilling challenges—all at your own pace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367070/header.jpg?t=1777368926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367070/header.jpg?t=1777368926",
+    "coop": false
   },
   {
     "appId": 3376950,
@@ -54162,8 +54162,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Hidden Tomatoes is a relaxing hidden object game where you search for 100 hidden tomatoes in a detailed city environment. Explore the streets, buildings, and alleys at your own pace, with no time limits or pressure. Can you spot all the tomatoes? 🍅",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367590/header.jpg?t=1746352603"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367590/header.jpg?t=1746352603",
+    "coop": false
   },
   {
     "appId": 3136130,
@@ -109512,7 +109512,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Experience the struggle which a homeless man goes through in a humorous manner. Primitive elements of contemporary life that we take for granted, such as staying warm, well-nourished, and hygienic, will become an issue.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494440/header.jpg?t=1795370261",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1494440/header.jpg?t=1798036683",
     "coop": false
   },
   {
@@ -125518,15 +125518,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5189360,
-    "name": "水迎え星 Where Stella Meets Water Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A boy who trusts only what can be proven notices his childhood friend vanishing from photos and memories, one by one, in a small lakeside town. Where Stella Meets Water is a single-path youth romance visual novel with anime-style CG, no voice acting, and a 6-10 hours story that turns bittersweet.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189360/7371ba04fd9885e1c4187e0c1a1b5194ba633d93/header.jpg?t=1789341500",
-    "coop": false
-  },
-  {
     "appId": 5217860,
     "name": "Holon Demo",
     "kind": "demo",
@@ -134902,5 +134893,14 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324500/259ffe1deb08156c6e15eaf1962ad190f95f330f/header.jpg?t=1771522610",
     "coop": false
+  },
+  {
+    "appId": 685420,
+    "name": "Grace of Zordan",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Tactical-strategic turn-based card game, the key focus is on the player's ability to assess the situation and control the battlefield.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/685420/header.jpg?t=1591216676",
+    "coop": true
   }
 ];
