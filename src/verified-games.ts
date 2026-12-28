@@ -34695,8 +34695,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "&quot;海子 UMIKO&quot; is a psychological horror visual novel. Engage in conversations with Umiko, complete various mini-games, solve puzzles, and gradually piece together the dark truths she tries to hide about herself and her dimension from fragmented narratives. Preserve your fragile friendship for a week!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350160/48749835c4ca9983d7d4834eb2f7dd403041a50c/header.jpg?t=1758813067"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350160/48749835c4ca9983d7d4834eb2f7dd403041a50c/header.jpg?t=1758813067",
+    "coop": false
   },
   {
     "appId": 3867800,
@@ -38988,8 +38988,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You need to select Character DNA to get power and join the battle",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350870/f3bc5e35e8ef6d3e52baa3d590616061d1d83082/header.jpg?t=1772826219"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350870/f3bc5e35e8ef6d3e52baa3d590616061d1d83082/header.jpg?t=1772826219",
+    "coop": true
   },
   {
     "appId": 3008960,
@@ -47772,8 +47772,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Intellica thanks you for volunteering in this short text-based Research Study. Pay attention to the participants answers, and classify them as either Human or Artificial. Join us in shaping the future of technology. Remember, think happy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351080/header.jpg?t=1776127537"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351080/header.jpg?t=1776127537",
+    "coop": false
   },
   {
     "appId": 3204040,
@@ -49788,8 +49788,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Astroball is a physics based platformer set in space. Explore 31 levels full of different obstacles and paths, unlocking unique skins that alter the physics of your ball, on your way to collect all the gold medals!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351150/header.jpg?t=1740675760"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3351150/header.jpg?t=1740675760",
+    "coop": false
   },
   {
     "appId": 3106530,
@@ -53856,8 +53856,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Dr. Cog is a deck-building roguelike game using gears. Operate the memory restoration machine, turn gears, discover and enhance them, and build synergies. Complete the memory restoration within the time limit, recover the client's lost memories, and reach the final chapter.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349860/header.jpg?t=1784344139"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349860/header.jpg?t=1784344139",
+    "coop": false
   },
   {
     "appId": 3349800,
@@ -53865,8 +53865,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "&quot;Bone To Gather&quot; is a synergy-building action roguelike. Embark on an epic journey with a team of puny skeletons determined to revenge the Demon King. Recruit skeletons with unique synergies to create a powerful team and battle through monsters on your way to the final showdown.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349800/header.jpg?t=1784343383"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349800/header.jpg?t=1784343383",
+    "coop": false
   },
   {
     "appId": 3349840,
@@ -53874,8 +53874,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "is a fast-paced 2D top-down action game. Players take on the role of an ink bottle warrior on a journey to become the king of tools. Use your fast attacks, moves, and powerful skills to defeat the tools that stand in your way, prove that ink and pen are the best tools, and become the King of Tools.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349840/header.jpg?t=1784345119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349840/header.jpg?t=1784345119",
+    "coop": false
   },
   {
     "appId": 3349820,
@@ -53883,8 +53883,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Where Sound Becomes Sight, Style Meets Violence. Step into the world of darkness as a blind protagonist who sees through sound in this stylish 2D top-down shooter where every kill matters and style is everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349820/header.jpg?t=1784343276"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349820/header.jpg?t=1784343276",
+    "coop": false
   },
   {
     "appId": 3349850,
@@ -53892,8 +53892,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Safely guide the twins to the altar. The path to the altar branches into multiple routes, each filled with trials and unexpected events awaiting the twins. As their companion, you will choose their path, build a deck of cards to give hope and overcome increasingly challenging trials.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349850/header.jpg?t=1784343136"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349850/header.jpg?t=1784343136",
+    "coop": false
   },
   {
     "appId": 2767950,
@@ -61184,15 +61184,6 @@ export const verifiedGames: Game[] = [
     "description": "Master English listening with the ultimate dictation challenge! This real-time tower defense game lets you build and upgrade defenses by typing what you hear. Use 12 tower branches and the Fever system to sharpen your intuition. The faster you listen and type, the stronger your defense!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196070/62e2ff2d186bb305ce022149c23df32baf22545f/header.jpg?t=1792340512"
-  },
-  {
-    "appId": 5179810,
-    "name": "To Be Besieged Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179810/6e20b8ccf45e22008aaf0c1bf2be1af3da418491/header.jpg?t=1792839395"
   },
   {
     "appId": 5216860,
@@ -105247,7 +105238,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Protoball is a Movement Arena Sports Shooter, a blend of basketball and soccer crossed with high tech futuristic style. Players athletically jump, slide, run, grind and dash around the arena trying to pass the Protoball through the opponents goal. This is the game you've been waiting for.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703970/ef09af1e2567b570e58f77392cc010c0b1bfc4ab/header.jpg?t=1785704763"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703970/ef09af1e2567b570e58f77392cc010c0b1bfc4ab/header.jpg?t=1798339927"
   },
   {
     "appId": 1678950,
@@ -134901,6 +134892,15 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Shifting Sands is a singleplayer extraction roguelite set on a storm-lashed desert world. Rise from the dust as a scavenger, harvest scrap, explore crashed ships, and upgrade gear before sandstorms reset the land each day. Push deeper for greater rewards... or retreat before the sands erase it all.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4367240/e601f2aaae155be14889408e642e76017d9c1243/header.jpg?t=1770922642",
+    "coop": false
+  },
+  {
+    "appId": 754160,
+    "name": "Defenders of Tetsoidea Academy",
+    "kind": "free",
+    "genre": "Action",
+    "description": "A virtual reality game in the sense that the reality is virtual, and the virtual is an RPG game about some teenagers in a &quot;magic academy&quot; setting. It's a game that I like, and it's free in terms of currency units. Close your eyes and let the experience envelop you! But open them occasionally too.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/754160/header.jpg?t=1584090931",
     "coop": false
   }
 ];
