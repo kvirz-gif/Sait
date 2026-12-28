@@ -1292,8 +1292,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Bongo cat needs your help. Bongo cat needz more hatz!!! Every time you press a key, Bongo cat will punch your taskbar. Type, click, play, work to collect more points. Which hats will you find?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/086adf69c18cb8094ad0a7e5ddf0e88548d04aa2/header_alt_assets_2.jpg?t=1797847132"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/086adf69c18cb8094ad0a7e5ddf0e88548d04aa2/header_alt_assets_2.jpg?t=1797847132",
+    "coop": true
   },
   {
     "appId": 2739990,
@@ -33003,8 +33003,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pete the Penguin woke up and found himself in a mysterious and dangerous world. Help him navigate this challenging world by avoiding obstacles like shooting projectiles, spawning rain clouds and more while gaining points by collecting flowers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421280/header.jpg?t=1761679759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3421280/header.jpg?t=1761679759",
+    "coop": false
   },
   {
     "appId": 3715020,
@@ -43533,8 +43533,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Helbreath USA brings relentless action and strategic warfare as Elvine and Aresden battle for supremacy. Engage in massive PvP, conquer towns, hunt rare monsters, and customize your hero with powerful spells and gear. Forge alliances, claim treasures, and leave your mark on the battlefield.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419160/header.jpg?t=1747365489"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419160/header.jpg?t=1747365489",
+    "coop": true
   },
   {
     "appId": 3086720,
@@ -45549,8 +45549,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enjoy the classical game of Hangman with friends.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418850/header.jpg?t=1746574140"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418850/header.jpg?t=1746574140",
+    "coop": true
   },
   {
     "appId": 3623120,
@@ -47493,8 +47493,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Each click and contribution shifts the balance. Accumulate 100 Steaks to craft one of the limited Bone items; each Bone is tradable and fuels an endless cycle of strategy and scarcity. Are you ready to master the MID and dominate the Bone market?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419250/header.jpg?t=1746210785"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419250/header.jpg?t=1746210785",
+    "coop": false
   },
   {
     "appId": 2495130,
@@ -49428,8 +49428,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Newton is a solo 2D pixel art Arcade-platformer. In this historical retro-fantasy game, you will collect apples, master gravity and set high score in this simple but challenging adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419790/header.jpg?t=1741295002"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419790/header.jpg?t=1741295002",
+    "coop": false
   },
   {
     "appId": 3367010,
@@ -50931,8 +50931,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a daily story about &quot;me&quot; and &quot;my&quot; sister. &quot;I&quot; need to make different choices in order to reach the final outcome. &quot;I&quot; was right to do that, right?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419460/header.jpg?t=1739282173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419460/header.jpg?t=1739282173",
+    "coop": false
   },
   {
     "appId": 3364880,
@@ -51057,8 +51057,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A short interactive first-person horror game. Walk, look around, and talk to people to finish the short story about closing your restaurant. Complete the story with immersive sounds, and spooky tension and jumpscares to keep you focused.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3420300/header.jpg?t=1790519420"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3420300/header.jpg?t=1790519420",
+    "coop": false
   },
   {
     "appId": 3383220,
@@ -51399,8 +51399,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Elect is a multiplayer political simulation game. Run in elections, join or lead a political party, and vote on laws in the U.S. and 15+ other countries. Become your country's leader and declare wars, send foreign aid, appoint a cabinet, fight pandemics, vote in the United Nations, and more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419880/header.jpg?t=1737390888"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419880/header.jpg?t=1737390888",
+    "coop": true
   },
   {
     "appId": 3412990,
@@ -56587,15 +56587,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5153960/91d26ce1fa1f15f4dfa321831740ad4a20d49b96/header.jpg?t=1793385622"
   },
   {
-    "appId": 5205580,
-    "name": "A Game About Cutting Grass Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grab your tools and start mowing! A Game About Cutting Grass is a cozy, relaxing mowing sim where you cut lawn after lawn, upgrade your tools, unlock new zones, and play at your own pace. Relax, or chase your best times and become the fastest grass cutter!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205580/3beec2aef906590961b2c4cff17b1a708289a8af/header.jpg?t=1796057440"
-  },
-  {
     "appId": 5198350,
     "name": "Tavernia Demo",
     "kind": "demo",
@@ -61058,15 +61049,6 @@ export const verifiedGames: Game[] = [
     "description": "Survive the Devil’s trials and earn your freedom in this top-down arena shooter. Cast into Hell as the Challenger, wade through relentless waves of demons and shape your build with powerful attunements.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034050/7a2d6227290aa398a6aa8e449ede638f9da68af4/header.jpg?t=1793809245"
-  },
-  {
-    "appId": 5204980,
-    "name": "100 Years Atop Mount Ellumbee Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204980/b56cee7b39cf28653b7559d1f3c17ed5e8bc049d/header.jpg?t=1790788084"
   },
   {
     "appId": 5186220,
@@ -115042,15 +115024,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818810/92c9d09732602a76d48c8baf2528b9f3eb634338/header.jpg?t=1790088806"
   },
   {
-    "appId": 5205840,
-    "name": "Viper Strike Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205840/7d44d5fd89987c7d14b147526b8a6fc23d5a74b2/header.jpg?t=1790087068"
-  },
-  {
     "appId": 5229290,
     "name": "Football with your life on the line Demo",
     "kind": "demo",
@@ -117405,7 +117378,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A 3D anime companion that lives on your desktop and keeps you company while you work, study or browse. Your companion idles, moves around the screen and reacts on its own, with a personality and memory that grow with you.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654100/9e7e3e1a2bf1180af0dfda56f75088ab546b8fb3/header.jpg?t=1796942192",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654100/f80449bdad4b71d13c0aad5b24afb5548282220f/header.jpg?t=1798425189",
     "coop": false
   },
   {
@@ -117747,7 +117720,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Try Splitter's free demo: shoot or slice through swarms of shapes, spend the pieces on permanent upgrades and take on six boss machines across chapters 0–5. Both modes share your progress.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370580/dd4aa910e997494b5bcc8e48031957ae84adfcd3/header.jpg?t=1793899227",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370580/dd4aa910e997494b5bcc8e48031957ae84adfcd3/header.jpg?t=1798284554",
     "coop": false
   },
   {
@@ -134902,5 +134875,32 @@ export const verifiedGames: Game[] = [
     "description": "Ever wanted to create your own Multiplayer FPS? Now you can!&quot;But.. it's hard.&quot; No, it isn't, you just need motivation and some basic programming knowledge.This game is the Free-to-play Demo of what you can create by watching the Video Series &quot;How to Create a Multiplayer FPS in Unity&quot; available on Steam Video Platform!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628440/header.jpg?t=1501675253",
     "coop": true
+  },
+  {
+    "appId": 4277300,
+    "name": "The Tales Of Spring City Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4277300/aaeed529aaeaa65f4ffece0ba444f686e06cbc71/header.jpg?t=1770048846",
+    "coop": false
+  },
+  {
+    "appId": 3295950,
+    "name": "Handsome and Brave Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Use the Knight's indestructible ragdoll body to embark on an epic adventure to solve puzzles, fix problems, and save the Kingdom",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295950/header.jpg?t=1770053112",
+    "coop": false
+  },
+  {
+    "appId": 2421490,
+    "name": "The Maker Way Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Design machines from parts, 3D-print them, and control your fleet. Build outposts to store data, charge, and refuel. Fight government robots and break into bases to retrieve lost knowledge. First-person sandbox engineering.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2421490/c9a3c11135c40d21dfe63709bf0ab1946b0e8a1d/header.jpg?t=1794291872",
+    "coop": false
   }
 ];
