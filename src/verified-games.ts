@@ -9784,8 +9784,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Soul's Remnant is a 2D platformer MMORPG focused on social gameplay and exploration! Customize your character, and conquer dungeons and bosses in this mysterious world. Play with friends or make new ones - just watch out when night falls!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451980/header.jpg?t=1786618773"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451980/header.jpg?t=1786618773",
+    "coop": true
   },
   {
     "appId": 4642840,
@@ -31424,15 +31424,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247820/ee70cceab1dbf2ce99e92e4562eec477e19a2ffe/header.jpg?t=1792694293"
   },
   {
-    "appId": 5217180,
-    "name": "Nail It Or Fail It Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Nail It Or Fail It is a fast-paced, chaotic construction simulation game where you race against time and environmental obstacles. Non-stop Action: Transport materials, mix mortar, and lay bricks—don't stop for even a second as you race against the clock.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217180/6b64ae8edffebf2f82d7dda8fde9374ccdc2da87/header.jpg?t=1792491157"
-  },
-  {
     "appId": 5268090,
     "name": "Shadow Mate Demo",
     "kind": "demo",
@@ -38701,8 +38692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Secret Paws - Cozy Offices is a game where you need to find all the hidden cats in the offices. Open furniture, move objects, and uncover all the hiding spots. Are you ready to become the master at finding cats?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3452270/373af5cbdc6d101728cdc4561629fc7f4cb5af4a/header.jpg?t=1753362265"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3452270/373af5cbdc6d101728cdc4561629fc7f4cb5af4a/header.jpg?t=1753362265",
+    "coop": false
   },
   {
     "appId": 2746610,
@@ -46540,8 +46531,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Освойте управление квадрокоптером в реалистичном симуляторе «Академия дронов». 14 готовых миссий и конструктор трасс для большего разнообразия. Заводите моторы!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453500/header.jpg?t=1768387344"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453500/header.jpg?t=1768387344",
+    "coop": false
   },
   {
     "appId": 3149660,
@@ -50392,8 +50383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Primal Fray:Prologue is a turn-based strategy roguelite set in the world of Primal Fray. Discover the origins of the story and witness the beginning of an adventure leading into the main game. Enter the Rift,battle enemies, build a team of Primals, outsmart your foes and uncover secrets of the Rift.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3452840/header.jpg?t=1752685899"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3452840/header.jpg?t=1752685899",
+    "coop": false
   },
   {
     "appId": 3476790,
@@ -52833,15 +52824,6 @@ export const verifiedGames: Game[] = [
     "description": "In this Demo you will be playing the first 2 days, remaining days will be shipped on the full game.Seven days to save your marriage. Seven days to keep your sanity. The Good Husband is a first-person psychological thriller that weaponizes suburban life. Returning home from a psychiatric ward, Arthur finds his wife Elena acting strangely.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300750/335c033b82d843a5697bb925d39d73d9aa6bd9af/header.jpg?t=1790445065"
-  },
-  {
-    "appId": 5217130,
-    "name": "Mine Mine Mine Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "MINE MINE MINEIt's Minesweeper. And then it really, really isn't.Get a taste for the first few levels of the game!You know the rules: read the numbers, flag the mines, clear the field. Now put that field at the top of a mine shaft that goes down forever — and fill it with things that move.Every floor you clear, you descend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217130/70e8403905a3136f31e28831f9009dbf137cbd74/header.jpg?t=1790421226"
   },
   {
     "appId": 5247660,
@@ -123112,7 +123094,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Демоверсия",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855710/149f56208016fe03906f85dc1932702fbce1d8ff/header.jpg?t=1797765232",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855710/149f56208016fe03906f85dc1932702fbce1d8ff/header.jpg?t=1798438486",
     "coop": false
   },
   {
@@ -124742,15 +124724,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Escape from the suspicious space by eluding [them].",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2875300/header.jpg?t=1739208051",
-    "coop": false
-  },
-  {
-    "appId": 5217310,
-    "name": "Deadzone Cleanup Crew Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "In this incremental game, scavenge scrap, upgrade your base, hire survivors, and clear zombie-infested zones in Deadzone Cleanup Crew, a click-to-clear game with escalating waves, bosses, and big satisfying numbers!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217310/aa95ad9bd54cadca5767c6d82834aa8cac9c8898/header.jpg?t=1794708904",
     "coop": false
   },
   {
@@ -134903,5 +134876,32 @@ export const verifiedGames: Game[] = [
     "description": "Onraid is a challenging 2D shooter game, where you are free to develop your own play style and tactics to destroy your enemies.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/511800/header.jpg?t=1520771314",
     "coop": true
+  },
+  {
+    "appId": 4358090,
+    "name": "Food Store Simulator Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Run your own food store! Stock shelves, manage inventory, and handle checkout at the register.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358090/dac4890f5425ea0787b9ba51e3dc71b17d70fc93/header.jpg?t=1774144796",
+    "coop": false
+  },
+  {
+    "appId": 4342610,
+    "name": "The 9th Seraph Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "An upcoming story-driven dark fantasy RPG. Journey across the Jophinian Isles and battle wild elemental beasts in your search for humanity's last hope -- the individual known as the Seraph.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342610/36a9b1bebd6b275e69390618e5ed3af88e0c26f9/header.jpg?t=1782509893",
+    "coop": false
+  },
+  {
+    "appId": 3564430,
+    "name": "Princess Paladin Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Clobber the Castle Crashers! Princess Paladin is a 2D action game where you fight to remove uninvited houseguests. Follow Princess Nala as she uses all the magic at her disposal (and a giant club) to empty out her castle and regain her peace and quiet.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564430/1a86adc9fc2197d302fdfad95e100f32d0d7c8ec/header.jpg?t=1769552911",
+    "coop": false
   }
 ];
