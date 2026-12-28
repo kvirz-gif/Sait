@@ -41814,8 +41814,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "‘Oh, Bugger!’ is a first-person shooter set in a luxury space hotel overrun by alien hordes. As a professional alien exterminator, pilot your mech to blast aliens and destroy their eggs, ending the infestation for good!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365900/0bc8844d31a9c64087c6d9658b7854897e88d1a3/header.jpg?t=1751321464"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365900/0bc8844d31a9c64087c6d9658b7854897e88d1a3/header.jpg?t=1751321464",
+    "coop": false
   },
   {
     "appId": 3746060,
@@ -42210,8 +42210,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter a corrupt and hostile library with the task of extracting forbidden knowledge from its tomes. Triumph over the entities that linger within, in this short Action-Adventure FPS made by a team of third-year university students.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365910/c900814edd8236f2fa7275f6a9f9439a7782c35b/header.jpg?t=1762904381"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365910/c900814edd8236f2fa7275f6a9f9439a7782c35b/header.jpg?t=1762904381",
+    "coop": false
   },
   {
     "appId": 3365850,
@@ -42768,8 +42768,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Blightspire is a fast-paced, wave-based survival shooter. Battle through a cursed graveyard as undead abominations rise in endless waves. With only your reflexes and firepower, survive the darkness in a world where death is never the end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365920/6ae7ba5c0ca375974b4437d707c735a1dccfc0df/header.jpg?t=1750147177"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365920/6ae7ba5c0ca375974b4437d707c735a1dccfc0df/header.jpg?t=1750147177",
+    "coop": false
   },
   {
     "appId": 3740500,
@@ -47709,8 +47709,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Does rolling the dice determine a person's ending?At every crossroad, we've all wondered about this at least once.Enjoy a casual game where you roll the dice and watch endings unfold.You can play various endings in just a short amount of time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366060/c7a602a6035c6c1f8059159bdf4ccded2c21fca1/header.jpg?t=1760795249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366060/c7a602a6035c6c1f8059159bdf4ccded2c21fca1/header.jpg?t=1760795249",
+    "coop": false
   },
   {
     "appId": 3536730,
@@ -47853,8 +47853,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Jebait your way to victory in this turn-based game of capture the flag. All board pieces are hidden at the start and you must capture territory, deploy pieces and use special abilities to outmaneuver your opponent. Bluff, bait and blunder your way to glory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366590/header.jpg?t=1741787348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366590/header.jpg?t=1741787348",
+    "coop": true
   },
   {
     "appId": 3183990,
@@ -50697,8 +50697,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Kitchen Wars: Appetiser is the limited first taste of a fast-paced party game with 2-8 players that plunge players into the chaos of a restaurant, where they must engage in strategic fights and theft while catering to their clients.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366010/header.jpg?t=1756295703"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366010/header.jpg?t=1756295703",
+    "coop": true
   },
   {
     "appId": 1768090,
@@ -64237,15 +64237,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180020/7454f5ac91dfd9d2097365ab30b04c4c41e42ff8/header.jpg?t=1788941650"
   },
   {
-    "appId": 5187060,
-    "name": "INKBORN Demo",
-    "kind": "demo",
-    "genre": "Демоверсия",
-    "description": "You wake inside an unfinished comic, with paper underfoot and ink lines all around. Trace outlines by hand in your sketchbook to create tools and weapons. Every stroke costs ink, and your accuracy matters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187060/c7c548dbe11589b2b21dc04dac690f483a13908c/header.jpg?t=1792164843"
-  },
-  {
     "appId": 5040630,
     "name": "DISTRAIL",
     "kind": "demo",
@@ -64388,15 +64379,6 @@ export const verifiedGames: Game[] = [
     "description": "clicko redefines clicker games. Place squares on screen, avoiding overlaps and collisions in this progressively challenging test of accuracy. Earn points to access a market for vital boosters. Discover unpredictable in-game effects for unique advantages.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174370/2dd13e825bf7ff6380bf76376bd15fab1fc9eeba/header.jpg?t=1798109167"
-  },
-  {
-    "appId": 5188420,
-    "name": "Synapse Grid Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Free beta of Synapse Grid: your trail is the arena. 8 missions, arena vs AI, Steam online and local split-screen. 1.89.0 live: Ring Circuit start is clean, Vantablack at 60, QUICK MATCH finds a host. SPACE opens the bug camera; SAVE sends the report to us.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188420/ccb7d768eddb51a24f8650d626b726f1e8e692bf/header.jpg?t=1798004873"
   },
   {
     "appId": 4400230,
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "Audio Factory is a VR experience (Daydream port) showcasing spatial audio capabilities of the Resonance Audio SDK by Google. Explore each floor to experience how spatial audio contributes to the VR immersion. Requires: headphones (Bluetooth not supported) and Vive/Oculus Touch controllers.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/722590/header.jpg?t=1509941476",
+    "coop": false
+  },
+  {
+    "appId": 4364860,
+    "name": "Elemental Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Visualisation app for VJs and the hardcore amateur (Demo)",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4364860/fcc60ee9c93e154c652243170bdd671df73b3146/header.jpg?t=1770512861",
+    "coop": false
+  },
+  {
+    "appId": 4324500,
+    "name": "Capper Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324500/259ffe1deb08156c6e15eaf1962ad190f95f330f/header.jpg?t=1771522610",
     "coop": false
   }
 ];
