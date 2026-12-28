@@ -15930,8 +15930,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A hack and slash dungeon crawler with class system, skills, and leveling.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441590/33b37a8dc84842ad615606b326e84ea646401a86/header.jpg?t=1797998570"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441590/33b37a8dc84842ad615606b326e84ea646401a86/header.jpg?t=1797998570",
+    "coop": true
   },
   {
     "appId": 5354090,
@@ -31999,15 +31999,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846170/9f7a257867eba8e8adf942a6600f16df8e804ce4/header.jpg?t=1791962245"
   },
   {
-    "appId": 5213990,
-    "name": "Tidy Up Together: Banknotes Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Try Tidy Up Together: Banknotes. Pick up scattered bundles, recognize each design, and place matching notes in any open spot on their shelf. Learn sorting tools as you go, then fill the cabinets at your own pace.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213990/1ec9a4c5bf9297e1c304b2fd9795be979d82dbf4/header.jpg?t=1792031723"
-  },
-  {
     "appId": 5276540,
     "name": "PITCHFORK Demo",
     "kind": "demo",
@@ -32751,8 +32742,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Spooky Night is an online social deduction game of teamwork and betrayal! Uncover the werewolves among you before they wipe out the village. During the day, chat, deceive, and vote to eliminate a suspect. At night, use your role’s abilities to gather insights or strike. Can you survive?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3443650/header.jpg?t=1762096348"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3443650/header.jpg?t=1762096348",
+    "coop": true
   },
   {
     "appId": 4034330,
@@ -45504,8 +45495,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Jump into a 10 minute black &amp; white side scrolling adventure as Death. Guide your skeletal steed through hand drawn landscapes and a haunting soundtrack, in this vivid tale of endings and hopeful new beginnings..",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3443910/71f94e55d0c58b009f6505e405d8b799e5fc090a/header.jpg?t=1746379894"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3443910/71f94e55d0c58b009f6505e405d8b799e5fc090a/header.jpg?t=1746379894",
+    "coop": false
   },
   {
     "appId": 2790090,
@@ -46674,8 +46665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Discover a lively manuscript that will tell you the story of Athos as you embody him in his most epic battles. Athos' Code is a story-driven sword fighting game that takes you to the heart of the quarrels of the French province in the XVIIth century.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446910/header.jpg?t=1744099122"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446910/header.jpg?t=1744099122",
+    "coop": false
   },
   {
     "appId": 3603820,
@@ -47376,8 +47367,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "You play as a youngster sent by your mother to buy eggs, a task that seems simple at first. However, as you journey through, you find yourself trapped in a surreal world crafted by comedians, where written words mysteriously turn into unexpected realities, making your errand a wild adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446740/header.jpg?t=1774374893"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446740/header.jpg?t=1774374893",
+    "coop": false
   },
   {
     "appId": 3138170,
@@ -49923,8 +49914,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "399 days ago, the world ended. Epimutation is a horror visual novel that follows seven survivors as they attempt to navigate life in the apocalypse. Make life or death decisions, form bonds with your fellow survivors, and attempt to unravel the mystery behind the outbreak.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441720/header.jpg?t=1740445345"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441720/header.jpg?t=1740445345",
+    "coop": false
   },
   {
     "appId": 3200130,
@@ -50274,8 +50265,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dying Sun is a cozy surfing game in which you play as Hurabi, a young nomad on a solar-powered sailboard, searching for the mysterious causes of the extinction of an ancient, highly advanced civilisation. On her journey, she travels through grandiose landscapes where nature and technology meet.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3444690/header.jpg?t=1741621734"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3444690/header.jpg?t=1741621734",
+    "coop": false
   },
   {
     "appId": 3478290,
@@ -50346,8 +50337,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Join two punk-rock royal heirs, Pretty Piss Princess and Asian American, as they dodge their royal duties in favor of adventures. This hilarious visual novel, inspired by TROMA films, follows the duo as they navigate the absurdities of royal life, and embrace their rebellious spirit.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3445120/header.jpg?t=1739541571"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3445120/header.jpg?t=1739541571",
+    "coop": false
   },
   {
     "appId": 3474110,
@@ -50427,8 +50418,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Jump, Dodge and Chuck your way through a variety of battlefields in this local platforming multiplayer game. Play with two to four players in a chaotic and cartoony free-for-all. Prove yourself as the ultimate woodchuck warrior and crush your friends' dream of achieving gold!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3445670/header.jpg?t=1739172009"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3445670/header.jpg?t=1739172009",
+    "coop": true
   },
   {
     "appId": 2689460,
@@ -51120,8 +51111,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "All you have to do is press a key and speak into your microphone... But which key?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3442890/header.jpg?t=1788178560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3442890/header.jpg?t=1788178560",
+    "coop": true
   },
   {
     "appId": 3433680,
@@ -121941,7 +121932,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827560/header.jpg?t=1798053391",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827560/14249ff62567d39c366f64e95dde453263691325/header_alt_assets_0.jpg?t=1798149085",
     "coop": false
   },
   {
@@ -122004,7 +121995,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Sports",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376660/850ef718a04c935c56e60797d129f8d01441ad20/header.jpg?t=1797254219",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5376660/2e973a2444f3382b6f349a18f0ca5e75579f9ed7/header.jpg?t=1798272991",
     "coop": true
   },
   {
@@ -124483,15 +124474,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5215200,
-    "name": "Westner Hero 8 Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Westner Hero 8 is a pixel-art card roguelike set in the Wild West. Collect cards, strengthen your character, and combine two cards into a more powerful one. Build your strategy, face dangerous enemies, and survive ever-changing adventures.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215200/4c4a3af6d9a16ed55b368fbdd4b187bfc279bb82/header.jpg?t=1791627209",
-    "coop": false
-  },
-  {
     "appId": 5224100,
     "name": "Still Working? Demo",
     "kind": "demo",
@@ -125317,15 +125299,6 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "TAVUTI's adventure to regain the power of the Whale God and rescue the kidnapped COCOSI!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2750680/header.jpg?t=1713975908",
-    "coop": false
-  },
-  {
-    "appId": 5215140,
-    "name": "Divinestead Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow one small village into a large settlement, manage resources, find riches, overpower enemies and get holy upgrades in this incremental idler game!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215140/fcb607d373580911c160b627a413e3aa2c44ff77/header.jpg?t=1793525043",
     "coop": false
   },
   {
@@ -134901,6 +134874,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4368230/00545f3b6c88a34f7ca26dcdd4e7cbda20ecf9c5/header.jpg?t=1769786807",
+    "coop": false
+  },
+  {
+    "appId": 4310770,
+    "name": "预设火箭计划 Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4310770/6352d3430b797d82e5fb7cb503700132fd5f4d86/header.jpg?t=1769920048",
+    "coop": false
+  },
+  {
+    "appId": 4283860,
+    "name": "SCICRY Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4283860/2f933b232c2bed653a913ff1eb7cde1b3046a260/header.jpg?t=1769706381",
+    "coop": false
+  },
+  {
+    "appId": 4105700,
+    "name": "Evelume Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4105700/4b02aca5ab7d15389271ac5f7a51e6ddf11db9d3/header.jpg?t=1790927305",
     "coop": false
   }
 ];
