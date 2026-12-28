@@ -42237,8 +42237,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rainbow Crown is a classic RPG adventure game. Fight powerful enemies in the game world. Grow stronger step by step by levelling up, getting equipment, and more, and finally reclaim the Colorful Crown!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3414940/header.jpg?t=1749706477"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3414940/header.jpg?t=1749706477",
+    "coop": false
   },
   {
     "appId": 3693260,
@@ -42597,8 +42597,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cards, the Universe and Everything is a unique trading card game with almost limitless possibilities: Dinosaurs, Norse gods, blue-footed boobies, Samurai, volcanoes, even the god particle. With the universe’s thingamabobs and endless strategies, are you ready for this gloriously bonkers game?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411830/3d020b50b54567cec0ba92ea84c21a401c691ced/header.jpg?t=1749758616"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411830/3d020b50b54567cec0ba92ea84c21a401c691ced/header.jpg?t=1749758616",
+    "coop": true
   },
   {
     "appId": 3749780,
@@ -47565,8 +47565,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "OWL is top down, rogue like bullet-hell that you can play with up to 1 friend. Everything is in beat, including your and the enemies attacks. With each new Instrument, new attack patterns unfold for you which will take you to your final obstacle; The Meowestro, the source of dissonance.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416680/3cc8e1e02913c13cea6d486ef40b9346b3221007/header.jpg?t=1796925116"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416680/3cc8e1e02913c13cea6d486ef40b9346b3221007/header.jpg?t=1796925116",
+    "coop": true
   },
   {
     "appId": 3564370,
@@ -50238,8 +50238,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Uncover the purr-fect challenge in Apartment Filled With Cats! Explore charming, hand-drawn apartment filled with whimsical details as you search for cleverly hidden cats. Can you find them all? A relaxing, delightful journey awaits!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413650/header.jpg?t=1791896091"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413650/header.jpg?t=1791896091",
+    "coop": false
   },
   {
     "appId": 3498070,
@@ -50319,8 +50319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Become the best weeb in the world!!!!!!!!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3414040/header.jpg?t=1739612463"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3414040/header.jpg?t=1739612463",
+    "coop": true
   },
   {
     "appId": 3432140,
@@ -50661,8 +50661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Welcome to “First NICU Experience”! Experience neonatal care in this serious game. As a nursing student, work with medical staff and families to care for infants and tackle post-discharge challenges. With interactive choices and story-driven gameplay, learn key skills in 1 hour.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3415140/header.jpg?t=1793844688"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3415140/header.jpg?t=1793844688",
+    "coop": false
   },
   {
     "appId": 3396540,
@@ -50994,8 +50994,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This is a Multiplayer shooter prototype game. where players can connect and play with friends, also a third-person game mechanics with sci-fi concept theme. No goal is required, Start the game, and invite your friends to play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417040/header.jpg?t=1738319184"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417040/header.jpg?t=1738319184",
+    "coop": false
   },
   {
     "appId": 2890550,
@@ -51174,8 +51174,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Starling is a student made third person base-building exploration game. As an employee of Starling Corp., your mission is to gather resources from across the galaxy. After an unexpected turn of events, you will need to rebuild your base while being assisted by adorable creatures known as starlings. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3412850/header.jpg?t=1772079190"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3412850/header.jpg?t=1772079190",
+    "coop": false
   },
   {
     "appId": 3248410,
@@ -51408,8 +51408,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Journey across a dystopian galaxy as an interplanetary mining prospector, matching and collecting valuable minerals across six uniquely haunting worlds. You just need a mouse to play.  SpAIceRocks is a Unity 6 match 3 PC game for Steam that is being developed using as much AI as possible.   ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3412990/header.jpg?t=1737380182"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3412990/header.jpg?t=1737380182",
+    "coop": false
   },
   {
     "appId": 3132860,
@@ -60527,15 +60527,6 @@ export const verifiedGames: Game[] = [
     "description": "You owe money on your boat. Load the hold, tack through real wind, and get your cargo to port before a storm or a pirate gets you. Act I of Leeway, solo or co-op: about 30 minutes, then the sea is yours.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5141970/629f1763d99c0f8724e892e7e8e7f8455ddd99be/header.jpg?t=1791967618"
-  },
-  {
-    "appId": 5203280,
-    "name": "NEKOHERO Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Meet 51 unique NEKOs! Choose a NEKO from the boxes, adjust the angle and power, and launch it into action. Build bridges with unpredictable physics, rescue the heroine, collect your favorite NEKOs, and conquer stages filled with unique obstacles and challenges.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203280/cf8039ae8269fd5cede5d8fad295cf1c03abd20b/header.jpg?t=1789531858"
   },
   {
     "appId": 5087700,
@@ -134902,5 +134893,14 @@ export const verifiedGames: Game[] = [
     "description": "Conductor: Eternal Service is an atmospheric horror simulator of a train conductor’s life. Perform routine duties, sell goods, and keep the carriage in order… until passengers begin to show signs of demonic possession.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4204330/cea4f7c56c185d43fb9bd804ca9bd09cf3878fd5/header.jpg?t=1770132533",
     "coop": false
+  },
+  {
+    "appId": 628440,
+    "name": "Multiplayer FPS Demo",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Ever wanted to create your own Multiplayer FPS? Now you can!&quot;But.. it's hard.&quot; No, it isn't, you just need motivation and some basic programming knowledge.This game is the Free-to-play Demo of what you can create by watching the Video Series &quot;How to Create a Multiplayer FPS in Unity&quot; available on Steam Video Platform!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628440/header.jpg?t=1501675253",
+    "coop": true
   }
 ];
