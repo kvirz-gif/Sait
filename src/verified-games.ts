@@ -19521,8 +19521,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tropicalypse is an action-packed first- and third-person zombie shooter set in a dangerous tropical world. With a changeable story shaped by your decisions, it offers unique gameplay every time. Fight hordes of undead.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3395260/3a3add8f5986b258826d649becfd69152b1fa57d/header.jpg?t=1779869181"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3395260/3a3add8f5986b258826d649becfd69152b1fa57d/header.jpg?t=1779869181",
+    "coop": true
   },
   {
     "appId": 4464510,
@@ -24516,8 +24516,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Will your friends make a masterpiece or a mess? Collaborate together on a single canvas to bring a random prompt to life — but be careful, this drawing game gets more chaotic with more people!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394740/header.jpg?t=1772516506"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394740/header.jpg?t=1772516506",
+    "coop": true
   },
   {
     "appId": 3124920,
@@ -41850,8 +41850,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "HAILSTORM is a new take on the classic break breaking arcade game. Break bricks to earn points and build the gambling meter for your next lever pull. Then pull that lever and watch chaos slowly unfold.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394530/463da9724ce0344fcb52d954582ed463f8df3cf5/header.jpg?t=1757127899"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394530/463da9724ce0344fcb52d954582ed463f8df3cf5/header.jpg?t=1757127899",
+    "coop": false
   },
   {
     "appId": 3173250,
@@ -45540,8 +45540,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "DUET illustrates the Hifuu Club's first encounter. It is a wordless, narrative-driven experience about connection and small moments in life. Step into the subtle yet fateful daily interactions that intertwine Renko and Merry's lives.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394250/header.jpg?t=1746206451"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394250/header.jpg?t=1746206451",
+    "coop": false
   },
   {
     "appId": 2593870,
@@ -50571,8 +50571,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Venture into the enigmatic Luminora Hospital, where, as an investigator on the brink of ruin, you take on a case that will test your courage. Amidst dark rumors, you'll uncover terrifying secrets that have caused those who ventured too far to disappear.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394460/header.jpg?t=1761001153"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3394460/header.jpg?t=1761001153",
+    "coop": false
   },
   {
     "appId": 2516920,
@@ -50985,8 +50985,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Double Shoulders is a two player action-adventure game. You take control of Lois and Sam, two kids trying to escape from a strange place filled with dangers and challenges. You'll have to work together to get out of this place alive.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393620/header.jpg?t=1739278268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393620/header.jpg?t=1739278268",
+    "coop": true
   },
   {
     "appId": 3335060,
@@ -61472,15 +61472,6 @@ export const verifiedGames: Game[] = [
     "description": "Delivery Survivors is a survivor-like action roguelite game. Gather powerful relics and weapons, level up your character, create unique builds and slaughter your way through endless minions and bosses in the dungeon.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689780/948663e1170152e5108f63445a1747581b7f9f81/header.jpg?t=1789227092"
-  },
-  {
-    "appId": 5197110,
-    "name": "Clicker Inc.～世代交代で目指す巨大企業～ Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grow stronger with each generation! Click to earn, hire employees for passive income, and use stocks, banks, and auctions to build your fortune. Survive booms and crashes, unlock 100+ skills, and grow your company across generations. Demo: playable through the 4th succession.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197110/5ac5b3bc376e48299b0c2d7b29b179f6f325709f/header.jpg?t=1789656101"
   },
   {
     "appId": 5116000,
@@ -112843,7 +112834,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Music plays, chairs appear. Lie, cooperate, deceive. In a closed cylinder, up to 12 players face unpredictable survival rounds. Find a chair or be eliminated. It's more than a chair—it involves rules, order, perception, and lies. Who will you trust, and who is deceiving you?",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840330/df0c71b2fe35a61f0b436a62b68aba91a721447c/header.jpg?t=1797928422"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840330/df0c71b2fe35a61f0b436a62b68aba91a721447c/header.jpg?t=1798352912"
   },
   {
     "appId": 4025050,
@@ -112969,7 +112960,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The story is about Ash. An ordinary girl who takes a journey through a mysterious spirit world filled with strange creatures. Ash must find her way back home...before something else finds her.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259180/header.jpg?t=1795369592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259180/header.jpg?t=1798035788"
   },
   {
     "appId": 1358100,
@@ -124654,15 +124645,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5197560,
-    "name": "bar-hopping-bear- Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Explore a small part of bar-hopping-bear. Visit a cozy bar at night, chat with the people you meet, and discover little things that bring back memories. Enjoy a taste of the conversations, discoveries, and nostalgic atmosphere of the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5197560/a41e668afed1419c0e5e7e05a7a018bc03c05ef2/header.jpg?t=1789700578",
-    "coop": false
-  },
-  {
     "appId": 5224100,
     "name": "Still Working? Demo",
     "kind": "demo",
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A mini-game designed for split screen experiences with up to 8 players. Pilot your spaceship through an anti-gravity suspended asteroid field to destroy enemy targets. Summon wingmen to coordinate your team, unlock upgrades to increase your spaceship’s efficiency, all in objective or deathmatch modes.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/691540/header.jpg?t=1509040179",
+    "coop": false
+  },
+  {
+    "appId": 3845030,
+    "name": "ASTROBURROW Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A pixel-powered sci-fi shooter meets base builder. Explore galaxies, gather resources, and fight for survival in this limited demo packed with colony-building strategy and arcade-style action.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845030/930300f9d27dfbf6e6c29f6600b2df0efc9408df/header.jpg?t=1785330841",
+    "coop": false
+  },
+  {
+    "appId": 4393380,
+    "name": "Directory Dungeon Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4393380/842f1b8debff25d9f9cedb7f282f823ec701c8d9/header.jpg?t=1770314828",
     "coop": false
   }
 ];
