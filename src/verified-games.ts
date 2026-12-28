@@ -22386,15 +22386,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3535920/3507473193bc91499ec2b62fc1498cc9687e69b8/header.jpg?t=1792780741"
   },
   {
-    "appId": 5173630,
-    "name": "Rock Band Simulator Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A first-person rock band life sim where you explore a gritty 1990s neighbourhood, play rhythm-based concerts, get into fights, make bad decisions, and somehow keep your band together.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173630/c2ea1e9713bb7c66291e594e20fc1e4e749e1e3b/header.jpg?t=1792767356"
-  },
-  {
     "appId": 5390770,
     "name": "Woodturning Simulator Demo",
     "kind": "demo",
@@ -33713,8 +33704,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hock is a class-based top down hockey game. Select your car from a roster of over 20 classes and use its unique abilities to gain the upper hand against your opponent. Each specific matchup brings a whole new set of challenges to the table making Hock easy to learn but hard to master.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342780/header.jpg?t=1760456560"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342780/header.jpg?t=1760456560",
+    "coop": true
   },
   {
     "appId": 4059650,
@@ -34208,8 +34199,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "FPS hero shooter where you utilize the elements to claim victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344640/header.jpg?t=1759986547"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344640/header.jpg?t=1759986547",
+    "coop": true
   },
   {
     "appId": 4013260,
@@ -42488,8 +42479,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Still confused and checking the fuel gauge mid-flight? Struggling to find the target when flying under a planet? Sorry, its all on the author! Due to low player numbers and the my internships, theres been no game update. If you enjoy it and have ideas for improvement, leave a comment or email us.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345910/8143a613f4b6d6d61cb6c2590964f67836974670/header.jpg?t=1755789445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345910/8143a613f4b6d6d61cb6c2590964f67836974670/header.jpg?t=1755789445",
+    "coop": false
   },
   {
     "appId": 1912980,
@@ -43091,8 +43082,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A sci-fi Tower Defense game where you build your own towers by combining different modules to create unique structures. The damage system and unique enemies will force you to choose weapons for each threat separately. Study the glossary to learn more about each enemy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345480/header.jpg?t=1748512435"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345480/header.jpg?t=1748512435",
+    "coop": false
   },
   {
     "appId": 3737430,
@@ -47168,8 +47159,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "It is a universe similar to ours, where humans are technologically advanced but also full of evil. You will play as 2 member of the street organization &quot;Maximum Chaser&quot; and confront an evil security company A.A.S.S., making them scream under your gunfire.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346270/header.jpg?t=1763999146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346270/header.jpg?t=1763999146",
+    "coop": true
   },
   {
     "appId": 3464230,
@@ -50345,8 +50336,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Reclaim glory in Magic Inn, a charming tavern life simulator. Take on the role of an exiled wizard-turned-innkeeper, overseeing everything from menus, rooms, guests, and staff in a fully magical customizable inn. Engage in card battles to spark conversations and foster relationships with guests.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344760/header.jpg?t=1753239291"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344760/header.jpg?t=1753239291",
+    "coop": false
   },
   {
     "appId": 3414040,
@@ -50984,8 +50975,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Whisperstring is an 80s inspired text adventure game that takes place inside a “chat room”. You’re connected to Adam, a &quot;jock&quot; with a severe fear of strings, who seems to have been the victim of a supernatural kidnapping. Will you be able to help him escape?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346760/header.jpg?t=1759332109"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3346760/header.jpg?t=1759332109",
+    "coop": false
   },
   {
     "appId": 3383050,
@@ -54215,8 +54206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "What's that ringing filled the air? A wonder is coming! Santa has once again received many letters of wishes. The production conveyor have started! The Christmas season is upon us! Find 150 different items to give presents to everyone!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3343590/header.jpg?t=1745291598"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3343590/header.jpg?t=1745291598",
+    "coop": false
   },
   {
     "appId": 3149430,
@@ -54242,8 +54233,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Hell Cooking&quot; is a cute mini-game of business simulation, in which players will play the manager of a Hell restaurant and prepare dishes that meet the needs of customers. In the game, you'll have to take care of the time to chop vegetables, cook them, and appease your guests.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342640/header.jpg?t=1733984900"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3342640/header.jpg?t=1733984900",
+    "coop": false
   },
   {
     "appId": 3074440,
@@ -64182,15 +64173,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202220/fcc555151a2aa96dedd84df69042e507e2d99b09/header.jpg?t=1790605703"
   },
   {
-    "appId": 5174290,
-    "name": "Tumble Tavern Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Free demo of Tumble Tavern, a Farkle roguelite at a tavern table. Play the first two campaign fights, a Gauntlet run against five rivals, two Quick Play tables and two-player games on one screen, then tell us what you think.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174290/0f5f32f8e5fdeb5c78a8e4c94ba9cd160f9edc45/header.jpg?t=1795956303"
-  },
-  {
     "appId": 769880,
     "name": "My Memory of Us Demo",
     "kind": "demo",
@@ -65278,15 +65260,6 @@ export const verifiedGames: Game[] = [
     "description": "Valorwood is a multiverse fantasy survival RPG built in Unreal Engine 5. Explore the Overworld, battle enemies, mine gemstones, craft, build bases and fly broomsticks. This Alpha showcases the core game while characters, animations and future realms remain in development.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157130/55b03cf81dbba0a4b1cf2404aef57a213fe5f50a/header.jpg?t=1788417858"
-  },
-  {
-    "appId": 5174160,
-    "name": "Backlot: Hollywood Studio Tycoon Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "A deep Hollywood studio simulation, 1930 to the streaming age. A back lot, a million dollars and no pictures. Commission scripts, sign stars to seven-year contracts, book dates against rival studios, and survive television, home video and everything else that came for the movies.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174160/fb5d876d93aec78d223d81d3a06892d1de23d3c6/header.jpg?t=1792192491"
   },
   {
     "appId": 2896150,
@@ -68061,15 +68034,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043820/32a6b172b59f982d195d60a3a7fd6121d6868440/header.jpg?t=1788282690"
   },
   {
-    "appId": 5173780,
-    "name": "Soldier Rush Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Soldier Rush Demo is a top-down auto-shooter roguelite: dodge waves while your gun auto-fires at the nearest enemy, spend money in a shop between waves, and fight through to your first boss. Get a taste of Prestige and the Crystal Shop before the demo ends.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173780/c14efa6c9448edfeca88e059f674d6a7f6a77117/header.jpg?t=1788281315"
-  },
-  {
     "appId": 4178300,
     "name": "Champion of Lore Demo",
     "kind": "demo",
@@ -68383,15 +68347,6 @@ export const verifiedGames: Game[] = [
     "description": "A racing platformer. Take control of a ball and set off on a wildly dangerous adventure. Master your momentum, chain power-ups, outwit the enemies on your tail, and whatever you do — don't fall. Play Solo with the demo version.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4737550/9ab5cb918b32f205cb5ea9b556a863b0c2a1e543/header.jpg?t=1788246036"
-  },
-  {
-    "appId": 5174200,
-    "name": "Museum Disarter Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Museum is a complete disARTer! Organize hundreds of paintings, figure out which absurdly informal description belongs to each artwork, and restore order to the gallery. Deduce and sort in this cozy single-player first-person simulator.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174200/de4878fd32de98562b6b951fdc2b9aded17ffbfc/header.jpg?t=1788195695"
   },
   {
     "appId": 4743200,
@@ -125121,15 +125076,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5173020,
-    "name": "PROCEDURE ZERO Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173020/ba486d96282ae97c6a575d2f0d811bec38a9db83/header.jpg?t=1795301654",
-    "coop": false
-  },
-  {
     "appId": 5211380,
     "name": "LITA Protocol Demo",
     "kind": "demo",
@@ -134900,6 +134846,60 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289010/7768e060e9f71a887ad6d006d33500609b1521a3/header.jpg?t=1770879097",
+    "coop": false
+  },
+  {
+    "appId": 573800,
+    "name": "Natari at the Bubble Planet",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Natari at the Bubble Planet, Episode I of Wakusei Keikaku, is made with RPG Maker MV, this is a game about &quot;Bubbles&quot; and &quot;Dreams&quot; , you can reach your life goal by solving some puzzles to be what you want to, like a scientist, chef, nurse, conductor, painter, etc.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/573800/header.jpg?t=1519962126",
+    "coop": false
+  },
+  {
+    "appId": 756220,
+    "name": "Whirlpool",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Whirlpool is about Roy, who finds himself suspiciously uncertain about a lot of things, including who he really is. And his adventure of finding out more about himself.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756220/header.jpg?t=1513432469",
+    "coop": false
+  },
+  {
+    "appId": 746240,
+    "name": "Flip the Table",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Flip the Table is a physics-based, ultimate stress relieving virtual reality game where your objective is to Flip the Table and break as much stuff as you can. After a long day or just for fun you can now destroy things without getting a huge bill!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746240/header.jpg?t=1669066889",
+    "coop": false
+  },
+  {
+    "appId": 758210,
+    "name": "Escape Room",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Look for hints and disable the bomb. Now!! Your time is running short.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758210/header.jpg?t=1513042234",
+    "coop": false
+  },
+  {
+    "appId": 751260,
+    "name": "Astrohazard Solutions Ltd.",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Astrohazard Solutions Ltd. is an interstellar and interspecies corporation dealing mainly with removing and redirecting asteroids and other cosmic junk that threatens their Clients.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751260/header.jpg?t=1549035393",
+    "coop": false
+  },
+  {
+    "appId": 756150,
+    "name": "Born Tubi Wild",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Control 4 different pigeons to track down unsuspecting pedestrians and present them with falling surprise from the skies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756150/header.jpg?t=1706790651",
     "coop": false
   }
 ];
