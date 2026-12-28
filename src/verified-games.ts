@@ -32967,8 +32967,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Become a righteous hacker detective who solves people's problems... and hack the requested PC by solving riddles! Analyze the PC by hacking! And... solve the source of your client's problems in the PC! This game is a puzzle solving adventure. You can hack by solving riddles.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357980/header.jpg?t=1763372187"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357980/header.jpg?t=1763372187",
+    "coop": false
   },
   {
     "appId": 3992180,
@@ -33228,8 +33228,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A thought-provoking indie game developed in Godot that uses casual mechanics to spark a conversation about creativity and fairness in gaming. You perform pointless tasks while The Developer talks at you. Satirical humor, goofy artwork, and an unsurprising end make this game worth playing--maybe.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355380/c8f8967e3f5017c94cd9d482d729f944bf69ac61/header.jpg?t=1761325566"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355380/c8f8967e3f5017c94cd9d482d729f944bf69ac61/header.jpg?t=1761325566",
+    "coop": false
   },
   {
     "appId": 2019950,
@@ -41652,8 +41652,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced competitive racing game set in a solarpunk universe. You play as a speedbot, an athlete competing in a spectacular and perilous new tournament filled with robots, lasers, and a healthy dose of style !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358220/5917fb0e8cf45731b43cf4486c20852bc2f74629/header.jpg?t=1750445243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358220/5917fb0e8cf45731b43cf4486c20852bc2f74629/header.jpg?t=1750445243",
+    "coop": false
   },
   {
     "appId": 3632570,
@@ -50121,8 +50121,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Strawberry is an engaging clicker game, your objective is to smash click the vibrant strawberry repeatedly. By clicking the Strawberry, you accumulate more Strawberries. Every 3 hours an additional strawberry drops, rewarding your persistent clicking.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3359260/header.jpg?t=1742488697"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3359260/header.jpg?t=1742488697",
+    "coop": false
   },
   {
     "appId": 2941100,
@@ -50661,8 +50661,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is an auditor simulator game. You play as an ordinary auditor of the pen station. Check whether there are sensitive words in the live broadcast barrage. If there are sensitive words, press the space bar immediately to take them down. Omissions and misjudgments will deduct performance.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355760/header.jpg?t=1750422281"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355760/header.jpg?t=1750422281",
+    "coop": false
   },
   {
     "appId": 3276080,
@@ -51804,8 +51804,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Upgrade your spaceship and conquer the stars in this thrilling space-mining adventure! Mine asteroids, battle enemies, and trade resources for powerful upgrades to customize your ship. Master the galaxy and embark on the ultimate journey!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355150/header.jpg?t=1735905635"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355150/header.jpg?t=1735905635",
+    "coop": false
   },
   {
     "appId": 3374390,
@@ -53568,8 +53568,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The latest in the “Red Spider” series of Hong Kong noir visual novel with full japanese voice acting, “Red Spider Anecdote: The Longest Nite” is now available with all-new graphics. The hard-boiled story of two female protagonists is set in Thailand in 2009. Play time: 2-4 hours",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355700/header.jpg?t=1788070676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3355700/header.jpg?t=1788070676",
+    "coop": false
   },
   {
     "appId": 3378460,
@@ -54072,8 +54072,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "SnaPaul is a first-person psychological horror game where you explore a dark, mysterious house. With 30 minutes of intense gameplay and 4 unique achievements to unlock, every step brings you closer to a chilling finale. Face your fears and uncover hidden secrets in this unforgettable experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358820/header.jpg?t=1781920660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358820/header.jpg?t=1781920660",
+    "coop": false
   },
   {
     "appId": 2824620,
@@ -122499,7 +122499,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "「いつもあなたの傍に」 Galeid.は不気味な夢の世界で魚を釣ったりゴミを食べたり世界を救ったりする こわかわホラーRPGです。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358270/header.jpg?t=1750750405",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3358270/be06d1a6328f7da33e94aeb3ee33dcf403c38054/header.jpg?t=1798073752",
     "coop": false
   },
   {
