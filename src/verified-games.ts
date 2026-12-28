@@ -3223,7 +3223,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Mecharashi is a mecha-themed tactical turn-based game. The game adopts a unique part-destruction combat system, where you can assemble mechas however you want, equip a wide selection of weapons, and choose your favorite pilots to engage in battle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446920/header.jpg?t=1753936366"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446920/header.jpg?t=1753936366",
+    "coop": false
   },
   {
     "appId": 384180,
@@ -24714,8 +24715,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SPINBOT ARENA is an arena fighting game up to 4 players where you kick out your opponents in shifting arenas.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446940/header.jpg?t=1772058706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446940/header.jpg?t=1772058706",
+    "coop": true
   },
   {
     "appId": 3468170,
@@ -41049,8 +41050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into Brainrot Battle Royale! Fight to the death in Ohio with the greatest brainrot characters in the ultimate Gen Z showdown. Join the fight now, aurafarmer!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448360/177dea89b654efc0972165ed4d0c90245b7777ab/header.jpg?t=1770180217"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448360/177dea89b654efc0972165ed4d0c90245b7777ab/header.jpg?t=1770180217",
+    "coop": true
   },
   {
     "appId": 3777870,
@@ -42273,8 +42274,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "InspoQuest is a two-button rhythm platformer with music tracks by Trust This Mechanism. Jump, roll, glide, and more as you make your way through three levels inspired by the city of Vancouver, Canada.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3449390/d60ad9e5182dcf66d3dc6e1e07e8ea30d32ac831/header.jpg?t=1749572776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3449390/d60ad9e5182dcf66d3dc6e1e07e8ea30d32ac831/header.jpg?t=1749572776",
+    "coop": false
   },
   {
     "appId": 2295520,
@@ -46359,8 +46360,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The 3D anime-style shooting game &quot;E.T.E&quot; is launching early access soon. It offers three unique environments—sea, land, and air—plus a system for developing female characters and mechas. Famous voice actresses like Sakura Tange, Kana Hanazawa, Rie Tanaka, and Mikako Komatsu voice the characters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450390/1b74ab4d42398adf0c910c51cd23bed658b005e5/header.jpg?t=1796623415"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450390/1b74ab4d42398adf0c910c51cd23bed658b005e5/header.jpg?t=1796623415",
+    "coop": true
   },
   {
     "appId": 3060550,
@@ -49581,8 +49582,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It is a turn-based TCG game where the player participates in the &quot;Arcarg&quot; match held in the city of Lars. Become Mari and Betty and meet the characters in the cards!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3449460/header.jpg?t=1741063543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3449460/header.jpg?t=1741063543",
+    "coop": true
   },
   {
     "appId": 3433870,
@@ -49950,8 +49951,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "You're going to spend 3 days at summer camp! Explore the camp, do camp activities and get to know your fellow campers as you learn about LGBTQ+ issues and more in this storytelling adventure. But, a dark secret awaits",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450890/header.jpg?t=1741091742"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450890/header.jpg?t=1741091742",
+    "coop": false
   },
   {
     "appId": 3473630,
@@ -50130,8 +50131,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Requiem of Dread is a single-player Top-down shooter with rogue-lite elements made in a university project. Dive into mysterious dungeons filled with unique monsters and challenging bosses. Shoot your way through waves of enemies, upgrade your equipment and character and travel into the dark.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447360/header.jpg?t=1739992637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447360/header.jpg?t=1739992637",
+    "coop": false
   },
   {
     "appId": 2433950,
@@ -50283,8 +50284,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Descend into the Pale Abyss, a cursed chasm where the forgotten truths of a dying world fester in its depths. Inspired by games such as King’s Field and Shadow Tower, Pale Abyss is a first-person action RPG about exploration and adventure. Currently it's just a demo with about 1 h of playtime.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451290/ed00b0b4086a1e4e57b6a6656a19ba5798413e85/header.jpg?t=1771328637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451290/ed00b0b4086a1e4e57b6a6656a19ba5798413e85/header.jpg?t=1771328637",
+    "coop": false
   },
   {
     "appId": 3344760,
@@ -124438,15 +124439,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5215940,
-    "name": "The Smiling Flesh Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The Smiling Flesh is a tense, single-player survival horror where you play as a thief trapped in a decaying gothic mansion. Solve puzzles, explore forgotten halls, and outsmart a twisted entity that learns your movements. Find the treasure, or become the mansion's next victim.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215940/2680aff9b5c40490393b30d3d7008cc36ed22cf5/header.jpg?t=1792163950",
-    "coop": false
-  },
-  {
     "appId": 2504480,
     "name": "Indigo Park: Chapter 1",
     "kind": "free",
@@ -124822,15 +124814,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Sift through the evidence to find out who did it.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889490/header.jpg?t=1733687477",
-    "coop": false
-  },
-  {
-    "appId": 5216530,
-    "name": "Primal Heir: The Mortal Realm Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Experience the opening of Primal Heir: The Mortal Realm, a story-driven 2D retro JRPG. Explore Muja Village and Gaman Forest, complete quests, build your party and battle monsters in classic turn-based combat.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216530/9054c72f31d1939856ccc5d7f6cc4682a97d7d7a/header.jpg?t=1790373224",
     "coop": false
   },
   {
@@ -134902,5 +134885,23 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4105700/4b02aca5ab7d15389271ac5f7a51e6ddf11db9d3/header.jpg?t=1790927305",
     "coop": false
+  },
+  {
+    "appId": 592780,
+    "name": "Bang Bang Car",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "AD 2020, due to the abuse of human resources, we must rely on vehicle driving to find necessities, so the road has become the focus of up for grabs. Without law, no rules, Only become highway overlords can survive, what would you do?",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/592780/header.jpg?t=1492571991",
+    "coop": false
+  },
+  {
+    "appId": 511800,
+    "name": "ONRAID",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Onraid is a challenging 2D shooter game, where you are free to develop your own play style and tactics to destroy your enemies.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/511800/header.jpg?t=1520771314",
+    "coop": true
   }
 ];
