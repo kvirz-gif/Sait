@@ -43461,8 +43461,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Gyra is a third-person shooter action game based on Unreal Engine 5. Here, players will be incarnated as fantasy bodies, fighting with monsters from various worlds, looting resources, and improving abilities. Free with no in-app purchases, still under development.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3437020/abd79b3a37d5afbe22f48bc30a83b9ffc8c6c2a8/header.jpg?t=1747400100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3437020/abd79b3a37d5afbe22f48bc30a83b9ffc8c6c2a8/header.jpg?t=1747400100",
+    "coop": true
   },
   {
     "appId": 3541450,
@@ -47214,8 +47214,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Play as one of three social groups of your choice who mobilize against a planned lithium mining project. The developer seeks to start mining quickly, you aim to halt this project and initiate a debate about a just and environmentally friendly solution.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439740/header.jpg?t=1743502964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439740/header.jpg?t=1743502964",
+    "coop": false
   },
   {
     "appId": 2292370,
@@ -49599,8 +49599,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is a science fiction detective themed visual novel game, where players need to play the role of a &quot;detective&quot;, connecting seemingly unrelated events and discovering mysterious truths hidden behind them, Please survive, and walk with your head held high towards the 'perfect ending' you expect.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433870/header.jpg?t=1741024824"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433870/header.jpg?t=1741024824",
+    "coop": false
   },
   {
     "appId": 405680,
@@ -50004,8 +50004,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Red Is Lava, every jump counts! Control a color-shifting cube and paint the world as you leap through challenging levels. Touch the platform of the wrong color or the deadly red, and you die. Prepare for intense, precise action with no room for error! Can you survive?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438730/header.jpg?t=1784321254"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438730/header.jpg?t=1784321254",
+    "coop": false
   },
   {
     "appId": 3459130,
@@ -50382,8 +50382,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Penguin × Exit 8 : A unique combination Escape from the endlessly looping hallway. If you find an anomaly, choose YES PEN. If there is no anomaly, choose NO PEN. All anomalies contain penguin elements. Penguins are after you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3435600/header.jpg?t=1740992585"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3435600/header.jpg?t=1740992585",
+    "coop": false
   },
   {
     "appId": 3247290,
@@ -50589,8 +50589,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Concentration Required is a tough bullet hell made to challenge your focus and reaction time. The game has 6 unique retro-themed music tracks with 5 levels plus a tutorial and endless mode.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3434070/header.jpg?t=1738915980"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3434070/header.jpg?t=1738915980",
+    "coop": false
   },
   {
     "appId": 3327950,
@@ -50859,8 +50859,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "SteamForge is an indie clicker game where you farm diamonds by clicking an anvil. Use your diamonds to open mysterious creatures that drop valuable items. These items can be sold on the Steam Marketplace. Simple, addictive gameplay with endless opportunities for trading and earning.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439250/header.jpg?t=1738510815"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3439250/header.jpg?t=1738510815",
+    "coop": false
   },
   {
     "appId": 3431280,
@@ -50886,8 +50886,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A supernatural horror visual novel game where your choices decide if you and your friends see the light of day again or not. Use your sleuthing skills with point and click mechanics to battle horrifying creatures of the night that haunt an abandoned school building and earn your title of &quot;Exorcist&quot;!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438770/header.jpg?t=1744494640"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438770/header.jpg?t=1744494640",
+    "coop": false
   },
   {
     "appId": 3388360,
@@ -51417,8 +51417,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Takara Cards: Academy is a free Prologue version of Takara Cards, a unique tactical deck-builder RPG. Chase space dragons and create your deck as you explore sectors, fighting your way in deep puzzly combat. Join the Federation Academy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441540/header.jpg?t=1780347393"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3441540/header.jpg?t=1780347393",
+    "coop": false
   },
   {
     "appId": 3312600,
@@ -121275,7 +121275,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "本作是一款RPG恐怖解谜游戏。在游戏中，玩家将扮演一群以解决灵异事件为课外实践活动的学生，在提西城里调查有关“春日女王”的事件。随着调查的深入，一场巨大的阴谋正徐徐展开……",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448980/header.jpg?t=1790366966",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448980/header.jpg?t=1798210239",
     "coop": false
   },
   {
