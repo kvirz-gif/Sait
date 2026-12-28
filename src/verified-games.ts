@@ -37107,8 +37107,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a strategic and adventurous idle auto-battler where you'll collect a variety of monmusu girls, form your adventuring team, and challenge the Demon King! Each girl comes with unique skills and bonds, and mastering the right combinations is the key to victory. Embark on a magical journey!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432270/8f1410271dea4569037b2515109addf13ddaeee8/header.jpg?t=1778141407"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432270/8f1410271dea4569037b2515109addf13ddaeee8/header.jpg?t=1778141407",
+    "coop": true
   },
   {
     "appId": 921490,
@@ -37413,8 +37413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A bored old wizard pokes his finger into a tiny portal — and you fall out! In this fast-paced arcade adventure, race through twisted levels, master the physics, and perfect your runs to beat the clock… and your friends on the leaderboard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431490/6205eb41caf7f5a7117368d7beb4b5cda0d63828/header.jpg?t=1772098993"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431490/6205eb41caf7f5a7117368d7beb4b5cda0d63828/header.jpg?t=1772098993",
+    "coop": false
   },
   {
     "appId": 3842980,
@@ -41607,8 +41607,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Help Alice rescue her friends to save Wonderland! Alice in Disguise is a stealth puzzle game where you disguise yourself as chess pieces and move like them to solve sneaky challenges. Use potions, magic mirrors, and quick thinking to stay hidden — all wrapped in a charming and colorful art style.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432840/b0d97cafd81d62b8104df5c797b8cf7bc47ff7a6/header.jpg?t=1750440107"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432840/b0d97cafd81d62b8104df5c797b8cf7bc47ff7a6/header.jpg?t=1750440107",
+    "coop": false
   },
   {
     "appId": 3324240,
@@ -42678,8 +42678,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ruyn HD is a remake of my minimalist boomer shooter Ruyn, rebuilt in Unreal Engine 5. It keeps the fast, combo-driven gameplay of the original, but now features modern visuals, smoother controls, updated audio, and tighter gunplay. Ruyn Classic and the 2D and 3D level editors are included.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433290/header.jpg?t=1748964084"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433290/header.jpg?t=1748964084",
+    "coop": false
   },
   {
     "appId": 2722730,
@@ -45981,8 +45981,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Grocery Store Tycoon - First Store allows players to take their first steps as a store owner by managing and expanding their very first shop. Start with a small store, optimize its layout, stock shelves efficiently, and serve customers to grow your business.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432530/67a266b1fa6ac3220a90c99984a12ec14452260d/header.jpg?t=1748897871"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432530/67a266b1fa6ac3220a90c99984a12ec14452260d/header.jpg?t=1748897871",
+    "coop": false
   },
   {
     "appId": 3646860,
@@ -46179,8 +46179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Slash, stab, and shoot your way through a multi-tiered museum filled with corrupted automata, customizing your weapon with the scraps of the fallen. Clockwork Sword is a thrilling isometric hack and slash, in which you utilize combinations of weapons and elements to conquer your foes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433330/header.jpg?t=1745990683"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433330/header.jpg?t=1745990683",
+    "coop": false
   },
   {
     "appId": 2370310,
@@ -46926,8 +46926,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Travel to the world of Amille as Larue, an eager art curator looking to make a name for themselves. Build your reputation by talking with collectors and locals, and explore the ever-expanding gallery as you buy more artwork. But beware, as every choice matters when day turns to night...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433280/header.jpg?t=1743619090"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433280/header.jpg?t=1743619090",
+    "coop": false
   },
   {
     "appId": 3468160,
@@ -49455,8 +49455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The game recreates the ever-changing scenes of the ancient martial arts world. Players can experience rich gameplay in the game, such as freely exploring the rivers and lakes, making friends with various heroes and heroes, and challenging various martial arts masters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432510/header.jpg?t=1741242563"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432510/header.jpg?t=1741242563",
+    "coop": false
   },
   {
     "appId": 2969180,
@@ -50319,8 +50319,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "CRAZLIPSE is a game where officer Stefan Vincenzo uncovers a zombie apocalypse at the &quot;Starry Sky Tree.&quot; After meeting scientist Matheus, he’s teleported to a zombie-infested zone to survive and fight.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432140/header.jpg?t=1739606546"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432140/header.jpg?t=1739606546",
+    "coop": false
   },
   {
     "appId": 3229860,
@@ -51129,8 +51129,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "A farm simulation game where you cultivate nature, run a farm, and enjoy colorful interactions. Develop your farm by planting crops, harvesting, caring for animals, crafting, and exploring.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433680/header.jpg?t=1738039936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433680/header.jpg?t=1738039936",
+    "coop": false
   },
   {
     "appId": 2271540,
@@ -53354,15 +53354,6 @@ export const verifiedGames: Game[] = [
     "description": "Edith station has been abandoned for a year - an unusually long time to sit derelict. You are a space station engineer sent up to decommission the station in a manual service elevator with the ability to stop between floors. Will you discover the truth or simply follow protocol?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279760/e9b768adb7bf8563e19a43b8249cab89d16795c2/header.jpg?t=1797296354"
-  },
-  {
-    "appId": 5211550,
-    "name": "Heavy in the Hand Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Cock the hammer, pull the trigger, count to six. Release the cylinder, eject the shells, count to six again. You hold death in your hand, and death is heavy. Descend to the abyss, shoot the horrors you can comprehend, and survive the horrors you cannot.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211550/5db28c2ea3f0cfaf38ca2fc2a16f8e90afbaa694/header.jpg?t=1790266458"
   },
   {
     "appId": 4958920,
@@ -57269,15 +57260,6 @@ export const verifiedGames: Game[] = [
     "description": "Supply a war you don't fight. A steampunk factory with no wires anywhere: water, steam, shafts and gears. When flat ground runs out, build downward. Fill the orders of dwarven fortresses — they hold only as long as you keep shipping.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260130/9aa8479370a30586a1ff45dd75f4f4fd7607be4e/header.jpg?t=1791380704"
-  },
-  {
-    "appId": 5211640,
-    "name": "Lifespan.exe Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Ever wonder what another life would be like? In Lifespan.exe there is no undo. Shape your destiny in a retro terminal with stylish ASCII art: Be a musician, athlete, surgeon, or mobster; pick your spouse and career. Marry, fall into debt, go to jail, or explore the world. Enjoy your chosen life!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211640/8f95da35542ecb27d901c9a6e88ca8b3aed6934d/header.jpg?t=1792164128"
   },
   {
     "appId": 5210860,
@@ -120060,7 +120042,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264340/9921f781ecfb29bbf45573e84094ef06797ee670/header.jpg?t=1791972460",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264340/9921f781ecfb29bbf45573e84094ef06797ee670/header.jpg?t=1798425710",
     "coop": false
   },
   {
@@ -120627,7 +120609,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "Spin the slots, match 3 or more identical symbols to earn gold, defend the castle, and pay the royal tax.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273060/18dd0e2b72a394184f841a026927ed8d6ed671c8/header.jpg?t=1796249451",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5273060/c848f4567de432ad65bfd957488b3217898b7232/header.jpg?t=1798285420",
     "coop": false
   },
   {
@@ -134901,6 +134883,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370610/1b896dc8cb59722afbd9e93d588f896d748118d0/header.jpg?t=1769868961",
+    "coop": false
+  },
+  {
+    "appId": 4365250,
+    "name": "Only Tactics Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "You lead a tactical group in a series of turn-based battles with other groups. A limited number of actions and rules create an infinite number of tactical combinations. The levels are balanced so that the one who finds the right tactics wins. Get ready, that will not be easy",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4365250/8e30838f31825ab77f735c7fe1807b8ee0d471ef/header.jpg?t=1776262982",
+    "coop": false
+  },
+  {
+    "appId": 4368230,
+    "name": "Aster Pebble and the Case of Bad Bureaucracy Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4368230/00545f3b6c88a34f7ca26dcdd4e7cbda20ecf9c5/header.jpg?t=1769786807",
     "coop": false
   }
 ];
