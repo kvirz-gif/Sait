@@ -3456,8 +3456,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Fast-paced multiplayer shooter with destructible arenas, wild builds, and matches that never play the same. Break the map, adapt on the fly, and outplay your opponents in short, chaotic PvP battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456950/e52e0cc9c67e43afa9b6a0b98ba64fb241cda279/header.jpg?t=1796064467"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456950/e52e0cc9c67e43afa9b6a0b98ba64fb241cda279/header.jpg?t=1796064467",
+    "coop": true
   },
   {
     "appId": 994910,
@@ -34219,8 +34219,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Scrongly is a free poker themed roguelite deckbuilding game inspired by Balatro. Make a one card straight flush, blow up your whole deck with bombs, play seven card poker hands, and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457930/df32afba17341df7ca506e6f79475d4f7485dd5f/header.jpg?t=1773234048"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457930/df32afba17341df7ca506e6f79475d4f7485dd5f/header.jpg?t=1773234048",
+    "coop": false
   },
   {
     "appId": 4027490,
@@ -40942,8 +40942,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "SurfsUp is a free-to-play, standalone recreation of Counter-Strike Surf where precision movement and air-surfing are the keys to setting a new personal best or even breaking a world record. Surf, bhop, and climb across 125+ maps, all for free, with unique leaderboards for every way to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454830/3549f2950c551ce970ec6d488ea343e933fe5c12/header.jpg?t=1787092390"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454830/3549f2950c551ce970ec6d488ea343e933fe5c12/header.jpg?t=1787092390",
+    "coop": true
   },
   {
     "appId": 3733670,
@@ -43399,8 +43399,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Poco is the story of the world's smallest clown, who is banished from the circus and finds themself in a mysterious undergrowth full of lost and broken things. Explore, meet strange creatures, solve puzzles, and help Poco return to the circus in this charming 2D/3D hybrid point-and-click adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454610/header.jpg?t=1773943099"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454610/header.jpg?t=1773943099",
+    "coop": false
   },
   {
     "appId": 3703530,
@@ -50104,8 +50104,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This is an RTS game less than 300MB, but it already contains many interesting game mechanics, There are many types of soldiers and tactics for you to choose. Support LAN online battle. Special Thanks for Pixel Art &lt;Tiny Swords&gt; UwU~ I hope you will be interested in more RTS games after playing :)",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457080/header.jpg?t=1768489191"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457080/header.jpg?t=1768489191",
+    "coop": true
   },
   {
     "appId": 3502130,
@@ -50203,8 +50203,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A turn-based strategic duel where you command a tactical cat against AI dog armies on a 7x7 dynamic board; Deploy 10 unique barriers per match to build evolving mazes while racing to breakthrough enemy lines; Victory demands razor-sharp calculation of distance optimization and resource management.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3458850/header.jpg?t=1741866917"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3458850/header.jpg?t=1741866917",
+    "coop": false
   },
   {
     "appId": 3413650,
@@ -50446,8 +50446,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game is a PC based third person top-down puzzle game. The story background of the game is set in the near future, and players will play as a tester, completing various tests on the newly invented &quot;technology element&quot; while uncovering the secrets hidden behind it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455330/header.jpg?t=1739074617"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455330/header.jpg?t=1739074617",
+    "coop": false
   },
   {
     "appId": 2286440,
@@ -50995,8 +50995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Prove you're blessed by the gods in this Online Multiplayer Ancient Egyptian Board Game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457490/header.jpg?t=1738242053"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3457490/header.jpg?t=1738242053",
+    "coop": true
   },
   {
     "appId": 3224910,
@@ -107749,8 +107749,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "A persistent, planet-scale real-time strategy MMO on one shared Earth. Forge alliances or betray them, hold your supply lines, and live with every mile of ground you take or lose. Real-time fronts that never pause. No rounds, no resets.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456700/052ec2876f324fc12263a7a9fa0f7eec342adb3e/header.jpg?t=1796065173"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456700/052ec2876f324fc12263a7a9fa0f7eec342adb3e/header.jpg?t=1796065173",
+    "coop": true
   },
   {
     "appId": 5292150,
