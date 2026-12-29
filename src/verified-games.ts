@@ -4771,8 +4771,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An online power company tycoon. Start with an exercise bike wired to a car battery and a street full of dark houses, and grow it into a utility that lights whole regions with solar, wind, gas, hydro and nuclear, on a grid you wire yourself.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1798044538"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1798493502",
+    "coop": true
   },
   {
     "appId": 5125120,
@@ -6913,8 +6913,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "The 2018 two-time award-winning game jam hit &quot;1nsurance Inc.&quot; now on Steam! In this simulator, play as claims examiner Charley Hills, juggling insurance claims, managing budgets, and deciding the fate of customers. An interactive, and thought-provoking short take on the health insurance industry.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3466220/2cf5ffc268bb409120afead5b069a14d0e8ad51b/header.jpg?t=1793173359"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3466220/2cf5ffc268bb409120afead5b069a14d0e8ad51b/header.jpg?t=1793173359",
+    "coop": false
   },
   {
     "appId": 5322620,
@@ -44852,15 +44852,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3796720/1da2c871d056321824caca9a8519154a82d780a6/header.jpg?t=1795218344"
   },
   {
-    "appId": 5222290,
-    "name": "Rash Decision Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222290/a6c761ef60e2cb64310e081e8ab7d8087647ffa1/header.jpg?t=1791209807"
-  },
-  {
     "appId": 5218110,
     "name": "Comic Shop Tycoon Demo",
     "kind": "demo",
@@ -45748,8 +45739,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Sound of Survival is a rhythm ego shooter where you have to shoot on the beat. Fight in a cyberpunk City against hordes of robots while you groove to the music. Shoot and hit on the beat to get stronger!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464830/dfe61ccbe2b148660f55713b54fed1bbfbf97fc7/header.jpg?t=1749317176"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464830/dfe61ccbe2b148660f55713b54fed1bbfbf97fc7/header.jpg?t=1749317176",
+    "coop": false
   },
   {
     "appId": 3587760,
@@ -47107,8 +47098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this top-down single-player pixelated RPG, you play as a cat in the police force, talking with your allies, fighting in intense gun fights, unraveling the lore, and making moral decisions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464230/header.jpg?t=1743365892"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464230/header.jpg?t=1743365892",
+    "coop": false
   },
   {
     "appId": 2727490,
@@ -47503,8 +47494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;I'm Pregnant at 16&quot; is a visual novel about tough choices, growing up, and navigating relationships during an unexpected pregnancy. Personal stories and the consequences of decisions are balanced with awkward moments, chat messages, inner thoughts, and memes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464570/ffd552f1fee6ab9f0c4e61051f3baebd6391e7c5/header.jpg?t=1794803543"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464570/ffd552f1fee6ab9f0c4e61051f3baebd6391e7c5/header.jpg?t=1794803543",
+    "coop": false
   },
   {
     "appId": 3533660,
@@ -49316,15 +49307,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200230/5b12615310c5176ea1e8521d5228fd499ca13829/header.jpg?t=1791933138"
   },
   {
-    "appId": 5221660,
-    "name": "9.8 Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Build a space program from one launch pad to colonies on distant moons and planets, in 2D, with real orbital physics. Design rockets, fly every mission by hand, dock stations, mine asteroids, and launch with friends in online co-op. Deorbit a moon if you want.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221660/0e206e72c322b2018b47e58a6eb4c57596bcc12f/header.jpg?t=1792692207"
-  },
-  {
     "appId": 5001440,
     "name": "Paper Tower: Idle Overlay Demo",
     "kind": "demo",
@@ -49996,8 +49978,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Adventure and cast spells with up to three friends in this local co-op, cat-themed dungeon crawler! Explore a coastal forest filled with enemies and loot, and use a variety of unique abilities to tackle challenges as you journey to retrieve the Golden Yarn.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464080/header.jpg?t=1740169166"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464080/header.jpg?t=1740169166",
+    "coop": true
   },
   {
     "appId": 3300410,
@@ -50167,8 +50149,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hello, you've been selected for the Quadrivium Project, congratulations! The project uses a 2.5D simulation to access past events, you'll intervene, not just observe. Anomalies won't be obvious: look for what's missing and what doesn't add up. Best regards, Quadrivium Project Recruitment Office",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463240/header.jpg?t=1790256946"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463240/header.jpg?t=1790256946",
+    "coop": false
   },
   {
     "appId": 2622300,
@@ -50473,8 +50455,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Explore serene forests, sparkling river, and rustic rural houses in *Hidden Tomatoes 3*! Find 100 cleverly hidden tomatoes in a peaceful yet challenging hidden object adventure. With stunning visuals and relaxing gameplay, it's fun for all ages. Can you uncover them all?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463460/header.jpg?t=1786124926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463460/header.jpg?t=1786124926",
+    "coop": false
   },
   {
     "appId": 3099730,
@@ -123602,15 +123584,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5221830,
-    "name": "The Tolerance Group Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "The Tolerance Group is calling all operators. You must take your first shift at site NOLA-04 Public House and watch for Tolerance Breaks that occur throughout the night. Accurately report anything that seems different and hope that you make it through the night.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221830/350830cf299c48c970173b8a4027e628371806b7/header.jpg?t=1790447367",
-    "coop": false
-  },
-  {
     "appId": 3075690,
     "name": "Pudding",
     "kind": "free",
@@ -123789,15 +123762,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297590/9c069347295d37109a3f735e6eb4db915c8b87b3/header.jpg?t=1791123114",
     "coop": false
-  },
-  {
-    "appId": 5222340,
-    "name": "Mysteries of Rodion Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "A supernatural adventure with visual novel elements. Explore an antique shop filled with unusual characters, secrets, humor, and heartfelt stories.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222340/c7053f9e5ab282fa658dbc451be3ecd12d3f0ebb/header.jpg?t=1793407316",
-    "coop": true
   },
   {
     "appId": 2936220,
@@ -134902,6 +134866,42 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Imperial Command is a turn-based strategy board game inspired by classics like Risk. Conquer a hex-based map, build your economy, and battle friends or AI in multiplayer—fully playable on Steam Deck.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4346580/9b370be43d91936ffef75a52297ec50aac0f2149/header.jpg?t=1769430234",
+    "coop": true
+  },
+  {
+    "appId": 455020,
+    "name": "Jackpot Poker by PokerStars",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Enjoy non-stop casino poker action, from the biggest name in poker, PokerStars. Thanks to Jackpot Poker's fast-paced 3-player Spin &amp; Go poker games, your next turn is not far away. With hundreds of tables and thousands of poker players, you get more excitement, more thrills, more poker!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/455020/header.jpg?t=1492010559",
+    "coop": false
+  },
+  {
+    "appId": 568470,
+    "name": "Waking the Glares - Chapters I and II",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "How can a book change the universe? Dawnfall’s life has changed deeply, now he must travel and find his way back home.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568470/header.jpg?t=1602790779",
+    "coop": false
+  },
+  {
+    "appId": 587860,
+    "name": "Tales of Escape",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;Tales of Escape&quot; is a series of 6 person multiplayer escape room adventures for virtual reality or desktop pc! Gather your friends and choose a story to play!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587860/header.jpg?t=1779115314",
+    "coop": true
+  },
+  {
+    "appId": 509560,
+    "name": "Heroes of Dire",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "In Heroes of Dire, a new massively-multiplayer tactical role-playing game by Spellbook, players command squads of fighters through strategic turn-based battles to win treasure, fame, and glory for their guilds!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509560/header.jpg?t=1541208357",
     "coop": true
   }
 ];
