@@ -19954,8 +19954,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pulled Strings — a social deduction game with survival elements for 3–10 players. Among you hides a Maniac — your goal is not only to find them, but to survive. Keep the fireplace burning, cook okroshka, and stay out of the darkness.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472560/4bb81a326cea7e204fac01db427d8358d349720c/header.jpg?t=1777487144"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472560/4bb81a326cea7e204fac01db427d8358d349720c/header.jpg?t=1777487144",
+    "coop": true
   },
   {
     "appId": 4534550,
@@ -21142,8 +21142,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Roguefall is an action rogue-lite following a lost player guided by the enigmatic Overseer to scavenge a world forgotten by humanity. Fight, explore, collect, and fall until you reach the final machine: 0VR5R.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471820/5f806edbad4dde3efed5c46b84519bc3f8c3ecf2/header.jpg?t=1775240694"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471820/5f806edbad4dde3efed5c46b84519bc3f8c3ecf2/header.jpg?t=1775240694",
+    "coop": false
   },
   {
     "appId": 3091300,
@@ -38098,8 +38098,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MARKET GARDEN lets you relive the golden era of WW2 shooters, bringing classic, old-school FPS action back to its roots. Experience the epic airborne operation MARKET GARDEN in a game that pays tribute both to the genre’s finest moments and the real historical events.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471890/92dbfc6a8a0f7f059df86f157c637d6b8713b7a5/header.jpg?t=1768938826"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471890/92dbfc6a8a0f7f059df86f157c637d6b8713b7a5/header.jpg?t=1768938826",
+    "coop": false
   },
   {
     "appId": 3667790,
@@ -41995,8 +41995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Pip Puzzle is an action puzzle gem game where you flood your opponent’s side with gems by smashing your own gems. Fight through Arcade, or play online against your friends. Find a character with a unique skill that best fits your play style, and battle through stages that evolve while you play!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472700/0de816097ad3dd87bd1fea09d5555d12de6debb5/header.jpg?t=1750146768"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472700/0de816097ad3dd87bd1fea09d5555d12de6debb5/header.jpg?t=1750146768",
+    "coop": false
   },
   {
     "appId": 3620880,
@@ -45631,8 +45631,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The incredible Mr. Rabbit invites you all to a mysterious magic show! Celebrate 10 years of Rusty Lake with a new free-to-play point-and-click adventure that promises to delight and… shock you with its sleight of hand!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472550/4a18f9842143103c8cfd87b819c8f5e602230696/header.jpg?t=1747736724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472550/4a18f9842143103c8cfd87b819c8f5e602230696/header.jpg?t=1747736724",
+    "coop": false
   },
   {
     "appId": 3423380,
@@ -47197,8 +47197,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A cooperative survival and strategy game where you explore diverse environments, build and defend your clan town, upgrade weapons and skills, and master magic to survive relentless enemy attacks.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471760/header.jpg?t=1768572178"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471760/header.jpg?t=1768572178",
+    "coop": true
   },
   {
     "appId": 3196780,
@@ -47692,8 +47692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Lead over a hundred soldiers with a variety of skills into battle! 100+ soldiers, 10+ different skills, and endless combinations await your exploration! Plus, you'll face opponents from around the world, all vying for the top spot—are you ready for the challenge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470230/header.jpg?t=1741939334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470230/header.jpg?t=1741939334",
+    "coop": false
   },
   {
     "appId": 3500840,
@@ -50320,8 +50320,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A deep web community celebrates Halloween with a live broadcast. Girls are kidnapped and forced to navigate a scenario full of deadly traps for the viewer's entertainment.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472200/header.jpg?t=1767135033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472200/header.jpg?t=1767135033",
+    "coop": true
   },
   {
     "appId": 1965860,
@@ -60393,15 +60393,6 @@ export const verifiedGames: Game[] = [
     "description": "Cortesia Rising is a space captain simulator that combines tactical ground combat, crew &amp; ship management, and broadside naval combat in a hand-crafted Sci-Fi universe, developed and self-published by an experienced team of industry veterans and artists.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221710/0cff8783879a86f7a6e79d9bd0150ff63849fc43/header.jpg?t=1789567332"
-  },
-  {
-    "appId": 5226930,
-    "name": "Asuka and the flute of pain Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "This game follows Asuka, a young girl forced to survive in a forest while being hunted by her clan’s rival tribe. As she grows stronger, she gradually loses her humanity. Gather basic materials to craft items, weapons, and food, explore optional areas, and level up with every battle you win.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226930/820d37fca76a31be21120edaa0302cbd4f3591d8/header.jpg?t=1797729732"
   },
   {
     "appId": 5205260,
@@ -123593,15 +123584,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5226200,
-    "name": "Goblin Dodge Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226200/6900cd29f27c051da7f43df896cbbb3402d9b8b1/header.jpg?t=1790435426",
-    "coop": false
-  },
-  {
     "appId": 5260140,
     "name": "传家 Demo",
     "kind": "demo",
@@ -124661,15 +124643,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Power on an old computer and meet LITA. Together, you will explore how computer memory works through a series of puzzles.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211380/fb3ddd81818e0bf1165bdf3be23830b5a2d639ea/header.jpg?t=1789407040",
-    "coop": false
-  },
-  {
-    "appId": 5225170,
-    "name": "Novo: The Colony Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "Experience the first 5 days of Novo: The Colony with full gameplay, no restrictions, straight from the start of your colony's story.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225170/2d915ca4edc88caf320574c9e5db43b041d65801/header.jpg?t=1789405384",
     "coop": false
   },
   {
@@ -126721,7 +126694,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020680/0a9f581308a9ba4af420d0aa8d10c8f278d84e66/header.jpg?t=1792051284",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020680/0a9f581308a9ba4af420d0aa8d10c8f278d84e66/header.jpg?t=1798352956",
     "coop": false
   },
   {
@@ -127000,7 +126973,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Casual",
     "description": "In Arkwright’s underworld, build an organ-trafficking empire! Rush to the aid of patients seeking your help, protect your suppliers’ reputations, evade Commissioner Tyburn and keep the Syndicate happy. In Arkwright, sovereign isn’t the only currency.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941700/993173860ad299c050ebf3bf44506a3bce6ade7c/header.jpg?t=1789416098",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941700/993173860ad299c050ebf3bf44506a3bce6ade7c/header.jpg?t=1798386990",
     "coop": false
   },
   {
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3996890/a61ae72aad139432cfbc7211a44425979b5659b8/header.jpg?t=1796816461",
+    "coop": false
+  },
+  {
+    "appId": 390100,
+    "name": "9Dragons",
+    "kind": "free",
+    "genre": "Massively Multiplayer",
+    "description": "9Dragons is a free to play MMORPG with fluid martial arts combat, lush environments, and intense PvP. Immerse yourself in a mesmerizing world set in ancient China at the beginning of martial arts chivalry.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/390100/header.jpg?t=1796342397",
+    "coop": true
+  },
+  {
+    "appId": 590770,
+    "name": "Vectonic",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Jumping, zooming and stomping in a neon demo-derby.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590770/header.jpg?t=1501002680",
+    "coop": true
+  },
+  {
+    "appId": 590430,
+    "name": "BeefeaterXO",
+    "kind": "free",
+    "genre": "Nudity",
+    "description": "Have you ever thought what's inside the mind of Dabiz Muñoz? Would you like to experience dreamlike from your seat? Immerse yourself into the Odyssey of Dabiz Muñoz with virtual reality.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590430/header.jpg?t=1487167650",
     "coop": false
   }
 ];
