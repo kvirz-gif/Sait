@@ -1346,8 +1346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore the world with GeoGuessr Steam Edition! Compete against others, climb divisions, and prove your geography skills. Travel to stunning locations, analyze clues, and make your best guess. Quickplay Duels and Daily Challenge is unlimited Free-to-play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478870/e0c0522dd127b964e0917c613c51a9c9f2da21fb/header.jpg?t=1795688647"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478870/e0c0522dd127b964e0917c613c51a9c9f2da21fb/header.jpg?t=1795688647",
+    "coop": true
   },
   {
     "appId": 3678970,
@@ -34876,8 +34876,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Relax and shoot hoops on a heavenly basketball court. Perfect your aim and power to take full advantage of the point multiplier system. Basketball skins are rewarded every 3 hours. Buy, Sell or Trade all through Steam!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3479160/header.jpg?t=1757970018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3479160/header.jpg?t=1757970018",
+    "coop": false
   },
   {
     "appId": 3971470,
@@ -47395,8 +47395,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zombiefielders! Your mission is to open portals to attract stronger zombies and evacuate from the field. Work with your manager to reduce operational risks and get paid for completing your contract",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478880/header.jpg?t=1784168398"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478880/header.jpg?t=1784168398",
+    "coop": true
   },
   {
     "appId": 3578100,
@@ -47431,8 +47431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《宫三国》是一款以三国武将收集和策略搭配为主要乐趣的放置卡牌游戏，游戏采用新派的水墨国风美术风格，将传统风格与现代技艺相结合，为玩家构建出一个极具沉浸感的魔幻三国世界!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478060/header.jpg?t=1742873921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478060/header.jpg?t=1742873921",
+    "coop": true
   },
   {
     "appId": 3419250,
@@ -48027,15 +48027,6 @@ export const verifiedGames: Game[] = [
     "description": "Haul cargo across a dying world in an armed semi. Trade between the last survivor cities, bolt guns onto your trailer, rescue stragglers and blast through alien swarms and rival factions. Every run reshapes the road, and any run could be your last haul.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192380/40bd1f79ba793f55188c6725ba1ace32244c9f93/header.jpg?t=1797262487",
     "coop": false
-  },
-  {
-    "appId": 5231000,
-    "name": "NICO DRAW Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231000/16649d54def26bfc7b873e146b44c9c08306a93f/header.jpg?t=1790995598"
   },
   {
     "appId": 5321520,
@@ -49861,8 +49852,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mystic Tower Legends is an Eastern fantasy-themed, turn-based tower defense game created with the game editing tool 『CliCli』. Recruit legendary heroes from various mythologies, empower them, and strategize to defeat your foes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480750/header.jpg?t=1740453012"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480750/header.jpg?t=1740453012",
+    "coop": false
   },
   {
     "appId": 3441720,
@@ -49996,8 +49987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Soda Splash is a multiplayer co-op survival PVP game made with a game editing tool『CliCli』. Players team up to defeat soda cans and gather resources to enhance their characters. Work strategically to increase the rival’s soda cans for the victory!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480760/header.jpg?t=1740130638"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480760/header.jpg?t=1740130638",
+    "coop": true
   },
   {
     "appId": 3505120,
@@ -50230,8 +50221,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A surreal group of generic ATMs acts like bumper cars in an arena, roaming around set on a desolate square quay in an infinite ocean. As a first-person player, you ram into other bot ATMs before they hit you. This is an indie art video game by Studio Alona Rodeh, Berlin, Germany.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478290/header.jpg?t=1739787936"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3478290/header.jpg?t=1739787936",
+    "coop": false
   },
   {
     "appId": 3451290,
@@ -50428,8 +50419,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "[VR Only] Escape room VR game where you embody a beginner magician seeking to graduate. Enter an ancient crypt to return the golden scroll using your powers and creativity. Extract elements, cast spells, interact with the environment, and combine spells to create new ones in this mystical adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3479650/header.jpg?t=1739056350"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3479650/header.jpg?t=1739056350",
+    "coop": false
   },
   {
     "appId": 1604820,
@@ -124196,15 +124187,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5231110,
-    "name": "Happy Project 12 Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "The free demo of Happy Project 12. Become Hinata's father and play the first six months of her three-year road to the junior high entrance exams - up to the 2nd mock exam that decides her cram school class. Every week: make her study, or let her play.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231110/fc8b29b4c8e1ed8dedc2f2fa115fc2c02398944a/header.jpg?t=1789827863",
-    "coop": false
-  },
-  {
     "appId": 5239940,
     "name": "Super DullanGO Demo",
     "kind": "demo",
@@ -124752,15 +124734,6 @@ export const verifiedGames: Game[] = [
     "description": "Morph is a casual game in which you can transform into a bunch of objects in the world of the game, chasing each other, or hiding quietly, and so on.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791300/header.jpg?t=1711329497",
     "coop": true
-  },
-  {
-    "appId": 5230700,
-    "name": "Corridors Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230700/1401de09c2f42d5a35d773dc5f6a51e1bd5aa50e/header.jpg?t=1791038213",
-    "coop": false
   },
   {
     "appId": 5204420,
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "SWAM is a Story based Platformer. Experience action packed, fast flowing platformer. Play as Blob and escape the evil clutches of a robotic mom. Find new friends, explore an expansive environment, fight terrifying enemies...",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/565650/header.jpg?t=1607715267",
+    "coop": false
+  },
+  {
+    "appId": 3948220,
+    "name": "Yakuza Kiwami 3 & Dark Ties Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A free demo version of Yakuza Kiwami 3 &amp; Dark Ties. Experience both games included in this action-adventure beat ‘em up. Yakuza Kiwami 3 features Kazuma Kiryu's fight to protect his loved ones. Dark Ties features Yoshitaka Mine's action-packed pursuit of true bonds in Japan's underworld.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3948220/15aa3cd8360c17faaac4a89b422b015fdc8da59d/header.jpg?t=1770822574",
+    "coop": false
+  },
+  {
+    "appId": 4160530,
+    "name": "Sub-Species Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "At first the alien outbreak spreading throughout the oceans was confined. We delayed our extinction rather than avert it. As part of a salvage crew, you search the hellish containment zones, where a treasure trove of lost tech can help you and your crew eke out a living in a slowly dying world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160530/23c7e44918d8f983154574363f16dd576bd3f3e2/header.jpg?t=1769008688",
+    "coop": false
+  },
+  {
+    "appId": 4212040,
+    "name": "RoboFarm Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Build, automate, and decorate your dream farm! Deploy robot workers, unlock powerful upgrades, and watch your crops thrive while you relax, raising profits to your satisfaction. Save and share your creations, tune in with the music, and experience the world of RoboFarm.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212040/70e685da3a52555e22b70b57c6f7c19e6b884e1e/header.jpg?t=1796957366",
     "coop": false
   }
 ];
