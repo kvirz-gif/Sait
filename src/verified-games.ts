@@ -25642,8 +25642,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Trapped on a chaotic subway, you must act fast before time runs out. Hurl crying babies out of the car in a frantic arcade rush as difficulty ramps up. Chase high scores and climb the online leaderboard.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3501430/8566757d7f89cacc8a3f3dcf6de87e6fc078a199/header.jpg?t=1770850111"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3501430/8566757d7f89cacc8a3f3dcf6de87e6fc078a199/header.jpg?t=1770850111",
+    "coop": false
   },
   {
     "appId": 4270390,
@@ -38431,8 +38431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Share your home with an AI-powered roommate who learns, grows, and makes every day unique. Explore a lively neighborhood, travel to fascinating cities like Oasis City, and discover places full of adventures, genuine connections, and unforgettable friendships.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496510/header.jpg?t=1790718878"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496510/header.jpg?t=1790718878",
+    "coop": false
   },
   {
     "appId": 3247350,
@@ -42580,8 +42580,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Built for those who want to better themselves. A unique rhythm game designed to help reclaim your motivation and attention. Focus the timing and direction of your movements to burst projectiles into a mesmerizing eruption of flower petals. ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500010/c2bdc1ff530817b562d443eac20bc7d360311fdf/header.jpg?t=1772813146"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500010/c2bdc1ff530817b562d443eac20bc7d360311fdf/header.jpg?t=1772813146",
+    "coop": false
   },
   {
     "appId": 3664890,
@@ -46468,8 +46468,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This is a platformer puzzle game where players simultaneously control two characters in different dimensions. Using unique tools, alter the state of the world, solve intricate puzzles, and guide both characters to their destinations.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500790/6dc8043d3c70ba764b7c65eac8a9a8424a6c7ca7/header.jpg?t=1786096755"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500790/6dc8043d3c70ba764b7c65eac8a9a8424a6c7ca7/header.jpg?t=1786096755",
+    "coop": false
   },
   {
     "appId": 3561580,
@@ -46684,8 +46684,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Feel speedway emotions thanks to realistic riding physics. Play online mode with friends or local in career mode, league mode, challenges, tournament and quick matches. Are you ready for the challenge?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3497380/header.jpg?t=1743939692"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3497380/header.jpg?t=1743939692",
+    "coop": true
   },
   {
     "appId": 3603660,
@@ -47692,8 +47692,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A rhythm action game based on the viral idol trio &quot;Under Ichigo&quot; is here! Experience their first arena concert at one of Japan’s largest venues, &quot;Tokyo Super Arena,&quot; recreated in real-time 3D. Enjoy professionally motion-captured dances and an intuitive, beginner-friendly rhythm game.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500840/header.jpg?t=1741944078"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500840/header.jpg?t=1741944078",
+    "coop": false
   },
   {
     "appId": 3351080,
@@ -48578,15 +48578,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182660/4aa17b141ebd46aee9f36043e1f6eaf3840e72f4/header.jpg?t=1790875767"
   },
   {
-    "appId": 5234300,
-    "name": "RaceLineCalc Demo: Track Analyzer",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "Try racing line optimization to improve your lap times. Explore five physics models in the built-in demo projects, inspect speed, braking and acceleration, and compare runs. Use Point Mass on your own tracks. Calculations run on your computer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234300/6429b9fe76d5227be05acb79f49a5fab72917bc1/header.jpg?t=1791500824"
-  },
-  {
     "appId": 5234680,
     "name": "Whispers of Orange Island Demo",
     "kind": "demo",
@@ -49044,15 +49035,6 @@ export const verifiedGames: Game[] = [
     "description": "Think you know chess? Want to play a demo? Rulehouse Demo is a pawn chess narrative adventure where every stage rewrites the game. Travel the globe and beyond, master an ever-changing board where new pieces, twisted variants, and cunning opponents keep you guessing from first move to last.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267290/c52a6ce758504e8b9236da264c55ee5b3cb4a56c/header.jpg?t=1792365205"
-  },
-  {
-    "appId": 5235710,
-    "name": "KIT Three Kingdoms: Heroes at War Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "This Three Kingdoms Demo includes a Unification Mode trial: manage cities, plan supplies and command real-time battles in Yellow Turban Rebellion (184 CE), for up to 20 in-game years. Existing free battles and selected historical battles remain available.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235710/e07daaa684e332c5bc458375ed47b452478b7264/header.jpg?t=1792756241"
   },
   {
     "appId": 5296340,
@@ -49663,8 +49645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Shifter is a minimalist and atmospheric puzzle game where you must navigate a shifting square through intricate puzzle-box levels to find the exit. With 60 handcrafted challenges spread across six unique zones, each with a unique twist. Can you master the shifting mechanics and escape every room?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500660/header.jpg?t=1746616333"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500660/header.jpg?t=1746616333",
+    "coop": false
   },
   {
     "appId": 3477920,
@@ -50095,8 +50077,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "You're a gun at a bank in front of a vault. There are robbers approaching to destroy the vault. You must shoot the enemies to defend the bank vault to prevent the robbers from getting in. Keep it going.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3499530/header.jpg?t=1742591652"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3499530/header.jpg?t=1742591652",
+    "coop": false
   },
   {
     "appId": 2838100,
@@ -50176,8 +50158,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "``Spring Adventure'' is a game where you work together to progress through the stages. It is an adventure game where you advance through the stages by avoiding or defeating various traps and monsters.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498070/header.jpg?t=1739865661"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498070/header.jpg?t=1739865661",
+    "coop": true
   },
   {
     "appId": 2959710,
@@ -123845,15 +123827,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5234860,
-    "name": "Tilemancer Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234860/47fe766791f5d3ed14a8f2ab0a26718d5528339e/header.jpg?t=1790175150",
-    "coop": false
-  },
-  {
     "appId": 3032650,
     "name": "Pizza Boy Z",
     "kind": "free",
@@ -131274,7 +131247,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You wake up in an abandoned mansion, alone. You don't know how you got here, but now your only mission is to escape. A terrifying short horror experience set before the events of Eclipse.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428290/cdd021d9d0666fe7e77325703996f9fc02c33f19/header.jpg?t=1778232665",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4428290/cdd021d9d0666fe7e77325703996f9fc02c33f19/header.jpg?t=1798216911",
     "coop": false
   },
   {
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324260/45e6b5f83bd803fef15b67efad4e11c256cc6899/header.jpg?t=1768887578",
+    "coop": false
+  },
+  {
+    "appId": 452230,
+    "name": "Spellstone",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Spellstone is a fantasy card game with beautiful hand-drawn art and rich lore! Collect hundreds of striking cards to battle through a compelling story and unravel the mystery of the Void.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/452230/header.jpg?t=1479969308",
+    "coop": true
+  },
+  {
+    "appId": 454070,
+    "name": "Boundel: The Second Era",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "This is the time of guilds, wizards, warriors, blacksmiths, tailors, scribes, alchemists, woodworkers, animal tamers, brewers, traders, traitors and murderers. The Second Era begins!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454070/header.jpg?t=1774532222",
+    "coop": true
+  },
+  {
+    "appId": 520910,
+    "name": "Kokurase Episode 1",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "The Kokurase gang, also known as Cupid’s Helpers, is out to help freshman Sakura woo Yoshimitsu, a popular senior with every other girl in school vying for his heart. Switch between members to bring these two lovebirds together in an intertwining tale.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520910/header.jpg?t=1674468056",
     "coop": false
   }
 ];
