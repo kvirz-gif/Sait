@@ -24724,8 +24724,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Pizza Panic! Is a 1-4-player co-op cooking game where you and your friends try to keep your pizza parlor running for as long as possible. Work together, bake pizzas, earn money, buy upgrades and ensure you have the greatest pizza parlor of all time!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468170/c1cd78294d805002b5fefce14f1df24fab9bec52/header.jpg?t=1772024384"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468170/c1cd78294d805002b5fefce14f1df24fab9bec52/header.jpg?t=1772024384",
+    "coop": true
   },
   {
     "appId": 4407470,
@@ -32860,8 +32860,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A free cute puzzle game from the Butterfly series of games. You can choose any level to pass through. The caterpillar can't jump on its own! It can fly from place to place bouncing off various game objects in its path. It also moves around the level on pipes. Use logic and have fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468810/header.jpg?t=1761839505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468810/header.jpg?t=1761839505",
+    "coop": false
   },
   {
     "appId": 3873100,
@@ -45757,8 +45757,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Explore a foreign planet on a journey to find your lost sister and a cure for this corrupted world. Fight through waves of enemies using a combination of this world's elements. Will you be able to piece together a solution or will it already be too late?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470150/628eefea06fb2d11b02db266606397546ac18c1f/header.jpg?t=1746210637"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470150/628eefea06fb2d11b02db266606397546ac18c1f/header.jpg?t=1746210637",
+    "coop": false
   },
   {
     "appId": 3512670,
@@ -46900,8 +46900,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Free-to-play 3D football game with realistic physics, fast-paced multiplayer matches, player customization, and room creation. Play with friends or compete online!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468160/311a442fbb3c85ed1d28b4d74ae26152348ff029/header.jpg?t=1772235883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3468160/311a442fbb3c85ed1d28b4d74ae26152348ff029/header.jpg?t=1772235883",
+    "coop": true
   },
   {
     "appId": 3594210,
@@ -47809,8 +47809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Cipheur is a free cryptogram game, allowing you to test your logic and language skills against 100 quotes by famous people. Do your best to discover intriguing patterns, unfold the coded messages step by step, and enjoy the incomparable satisfaction of deciphering another sentence.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3469820/header.jpg?t=1759110897"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3469820/header.jpg?t=1759110897",
+    "coop": false
   },
   {
     "appId": 3492330,
@@ -49429,8 +49429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Beamdown is a 3D top-down hack&amp;slash action game featuring fast combat, upgrades, and difficult big bosses. Explore the different planet environments, take down large bosses, upgrade your character, and repeat.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3466230/header.jpg?t=1744940823"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3466230/header.jpg?t=1744940823",
+    "coop": false
   },
   {
     "appId": 3523260,
@@ -60519,15 +60519,6 @@ export const verifiedGames: Game[] = [
     "description": "Splat your way through infested underground stations, sewers and tunnels overrun by zombified rats. Armed with improvised weapons, deadly traps and a well-aimed foot, help Alan fight his way home on a night he'll wish he could forget.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220270/f24001847a43f61856e2f5fedc00b7c0da27e89d/header.jpg?t=1789495704"
-  },
-  {
-    "appId": 5223620,
-    "name": "State Of Fear: The Final Shift Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "State Of Fear: The Final Shift Demo is a narrative-driven psychological horror experience. Step into an atmospheric retro office environment, unravel a slow-burn mystery in the dark, and endure a bite-sized descent into the unknown.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223620/6254cc2dbfc71571d2fc499192a5d2bc84d8c38d/header.jpg?t=1789495367"
   },
   {
     "appId": 5108390,
@@ -124394,15 +124385,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5224100,
-    "name": "Still Working? Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224100/3dea533f7050c7cc94553a12990d5227072d5426/header.jpg?t=1789699359",
-    "coop": false
-  },
-  {
     "appId": 5257080,
     "name": "PaperPet Demo",
     "kind": "demo",
@@ -124934,15 +124916,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5223070,
-    "name": "Fishcremental Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Fishcremental is a ridiculously cozy underwater adventure where you catch super cute fish, discover game-changing upgrades, and fill the whole sea with satisfying firework glory.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223070/455fb1309fc100cb25d8ace65e7023884360d5eb/header.jpg?t=1793244222",
-    "coop": false
-  },
-  {
     "appId": 2610640,
     "name": "Critical Failure",
     "kind": "free",
@@ -125003,15 +124976,6 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build a bottle-cap factory, automate the line, and survive quarterly reviews from investors who judge you on a single number. A satirical factory-management roguelite: hit their KPI, buy back every share, and show them the door.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187560/df7538dca4a42d0668861e2366b594eeb3717b13/header.jpg?t=1790977270",
-    "coop": false
-  },
-  {
-    "appId": 5223130,
-    "name": "Grimhold Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Demo of Grimhold, a dark-fantasy tower defense roguelike: play the entire first act and command three unique heroes. Hold the wall, reshape every run, and wishlist the full game.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223130/c4a863be8ca12d8f2ddd3e416858c9fd3e15a8c0/header.jpg?t=1792432150",
     "coop": false
   },
   {
@@ -126280,7 +126244,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Word game is literally a game of words. Player controls &quot;I&quot; to find clues between lines, delete words to change the meaning of sentences, or shift words to rewrite facts. “I” must be wise and brave enough complete the mission of words. May the best &quot;I” win!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324070/header.jpg?t=1754614693",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2324070/header.jpg?t=1798086157",
     "coop": false
   },
   {
@@ -134903,5 +134867,41 @@ export const verifiedGames: Game[] = [
     "description": "In Heroes of Dire, a new massively-multiplayer tactical role-playing game by Spellbook, players command squads of fighters through strategic turn-based battles to win treasure, fame, and glory for their guilds!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509560/header.jpg?t=1541208357",
     "coop": true
+  },
+  {
+    "appId": 4348900,
+    "name": "Prophecy Island Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Prophecy Island is an open-world roguelite RPG where each run generates a new island with procedural terrain, quests, dungeons, and loot. Join the race between seven factions to cleanse the curse and claim the island—fail, and a new world awaits.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348900/84171fcdd33003fe852c5eb2eec4ee4d6f8802db/header.jpg?t=1771868595",
+    "coop": false
+  },
+  {
+    "appId": 4273910,
+    "name": "Edge Of Dread Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "A simple job at the mayor’s mansion turns deadly. Plan an escape attempt through shifting puzzles and locked corridors. Collect tools, create distractions and hide from the relentless monster. Uncover the truth and find an exit before a mistake ends the run.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4273910/fec70ad8168a5cc1ca12fe1827e4d3520af4bf22/header.jpg?t=1769192557",
+    "coop": false
+  },
+  {
+    "appId": 4301670,
+    "name": "ToSaVa Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Master color theory without the textbooks. In ToSaVa, survival depends on your artistic eye. Play as a chameleon and use industry-standard sliders (HSV, RGB, Lab) to match the environment's color. The ultimate arcade challenge for designers, students, and color enthusiasts.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4301670/38f16856e60c6a28cf6ed6a248ede94075a8a398/header.jpg?t=1769192012",
+    "coop": false
+  },
+  {
+    "appId": 3996890,
+    "name": "MÖRK BORG Heresy Supreme Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3996890/a61ae72aad139432cfbc7211a44425979b5659b8/header.jpg?t=1796816461",
+    "coop": false
   }
 ];
