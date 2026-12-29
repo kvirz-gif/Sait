@@ -41239,8 +41239,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "[Aura Kingdom: Impact] is an anime-style fantasy MMORPG. Explore a vast world, fight with dynamic skills, and switch classes freely. Summon Eidolons to aid in battle. Try the new Floating Cannon class with powerful ranged combos and seamless skill use.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473500/4abca83603865755759943f911305c1717be25b7/header.jpg?t=1789737039"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473500/4abca83603865755759943f911305c1717be25b7/header.jpg?t=1789737039",
+    "coop": true
   },
   {
     "appId": 3644860,
@@ -45928,8 +45928,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "By Bait or By Bullet is a bombastic 2D fishing rogue-lite adventure with both story-rich top-down exploration and action-packed platforming combat, made with Unity and available on Windows and through WebGL!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472840/7eae59c44bc45bb1995938a7a14ef4e008cec403/header.jpg?t=1745599154"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472840/7eae59c44bc45bb1995938a7a14ef4e008cec403/header.jpg?t=1745599154",
+    "coop": false
   },
   {
     "appId": 3008270,
@@ -49393,8 +49393,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A high-simulation emperor simulation game with a real game timeline. From the first perspective of the simulated emperor's accession to the throne, he governs the government, manages officials and concubines, raises children, conquers the world, and experiences the life of an emperor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473330/header.jpg?t=1741242712"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473330/header.jpg?t=1741242712",
+    "coop": true
   },
   {
     "appId": 2788440,
@@ -49627,8 +49627,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hopeguard is a third-person dark fantasy game about loss and acceptance. You have been chosen to eliminate the Dragon Queen, but the confrontation will not go as expected. Journey through caves, ruins, and forests to solve environmental puzzles and fulfill your quest -but with a new perspective.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474510/header.jpg?t=1740772484"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474510/header.jpg?t=1740772484",
+    "coop": false
   },
   {
     "appId": 3474520,
@@ -49636,8 +49636,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Faced with the threat of a wave of toxic fumes, embark on an expedition to save yourself from certain death. Gobble up obstacles on your path to allow your caterpillar to move along and board survivors who also seek asylum!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474520/header.jpg?t=1740762100"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474520/header.jpg?t=1740762100",
+    "coop": false
   },
   {
     "appId": 2973960,
@@ -49924,8 +49924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Stagees is an interactive music platform where the user experience will be a “short cut” to music playing and gives an instant feel of being able to play the sounds for any song in the world, simply by using only a few buttons. Try out the included songs, import own songs, or check out the Store.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473630/header.jpg?t=1791203623"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3473630/header.jpg?t=1791203623",
+    "coop": true
   },
   {
     "appId": 3029690,
@@ -50311,8 +50311,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Mine ores, smelt or grind, get money, build your quarry and repeat.In this small free to play game you slowly build up a quarry, either with your friends or by yourself, it's a perfect game to have running in the background and checking up on every once in a while.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474110/header.jpg?t=1773010445"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474110/header.jpg?t=1773010445",
+    "coop": true
   },
   {
     "appId": 3472200,
@@ -57083,15 +57083,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242540/1dd4782f8f1d538f21f3b3e4a04330022f15628e/header.jpg?t=1789803390"
   },
   {
-    "appId": 5228150,
-    "name": "Last Civilization: Inherited Flame Demo",
-    "kind": "demo",
-    "genre": "Simulation",
-    "description": "Protect the last flame of civilization in a survival colony sim. Play the opening days of the demo, shape your settlement, and witness a story of lives and inheritance. Wishlist the full game for future updates.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228150/c5102e076257f44b0845f7823c63b5a822bd0121/header.jpg?t=1794800162"
-  },
-  {
     "appId": 5152620,
     "name": "HiRoads Remastered Demo",
     "kind": "demo",
@@ -61122,15 +61113,6 @@ export const verifiedGames: Game[] = [
     "description": "Conquer Stage 1 &amp; 2 in this official demo! Battle through a dark fantasy dungeon with 4 heroes—Bloodslayer, IronGuard, GrandMage, SwiftHealer—and 8-slot card synergies. No reflexes required; only your tactical deck building will save you. Wishlist the full game!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196860/46729408998daea1aba442c1b31042904684bc8d/header.jpg?t=1789205702"
-  },
-  {
-    "appId": 5228090,
-    "name": "Necro Rising Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "The free demo of Necro Rising. Wake in a pauper's coffin, bind the fallen into a skeleton legion, call three villagers and the ranger Lin Yuan back from the grave, and hold Greywell's lamps through the night. Prologue and first two regions, about 40 minutes.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228090/763e9b3f1fd74e45173bcb5a5ac131268d910726/header.jpg?t=1796021125"
   },
   {
     "appId": 5143950,
@@ -123314,15 +123296,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5228740,
-    "name": "Apoc Wilds Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "A turn-based creature-collector in the ruins under a tear in the sky. Seal what you find, choose whether it evolves, and build a team of six. This demo covers roughly 2-3 hours in the opening Barrowlands - wishlist Apoc Wilds to continue the story beyond it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228740/d1af456d671d854d7aae678ca5708d2d66607658/header.jpg?t=1790726063",
-    "coop": false
-  },
-  {
     "appId": 4606880,
     "name": "Dominoir Demo",
     "kind": "demo",
@@ -127324,7 +127297,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "本作是2d剧情向角色扮演恐怖游戏。在本作设定中，玩家将扮演灵异探险社的社员，分工调查被委托的事件，探索场景，寻找线索，并最终解决委托中灵异作祟的问题。",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135690/4ecae1976191c2ba7fdc9b9369c3cc8773b390f2/header.jpg?t=1790370142",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135690/4ecae1976191c2ba7fdc9b9369c3cc8773b390f2/header.jpg?t=1798210243",
     "coop": false
   },
   {
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Nudity",
     "description": "Have you ever thought what's inside the mind of Dabiz Muñoz? Would you like to experience dreamlike from your seat? Immerse yourself into the Odyssey of Dabiz Muñoz with virtual reality.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590430/header.jpg?t=1487167650",
+    "coop": false
+  },
+  {
+    "appId": 4324410,
+    "name": "VALENCE Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324410/38dacaa5c64f4d371892e8afb3116ff16c5f9470/header.jpg?t=1769106274",
+    "coop": true
+  },
+  {
+    "appId": 4340710,
+    "name": "Dash Duels Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4340710/4d9304e823cd6a06d85618e6e1caa98d0365c6f1/header.jpg?t=1769105758",
+    "coop": true
+  },
+  {
+    "appId": 4342050,
+    "name": "Starhood Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342050/5bd473e743c050d2c9f59e5aaadfa7103ba84d0c/header.jpg?t=1769105403",
     "coop": false
   }
 ];
