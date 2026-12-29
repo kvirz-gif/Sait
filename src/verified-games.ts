@@ -38350,8 +38350,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Turn your building from a small shopping center into a huge city mall! Start working with Prologue now. To avoid going bankrupt, you'll need to build new stores, set good prices and keep up with trends. A limited number of stores &amp; services for Prologue are waiting for you.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502270/e76bf18c8ea48243855326136ab12323507aebab/header.jpg?t=1773323921"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502270/e76bf18c8ea48243855326136ab12323507aebab/header.jpg?t=1773323921",
+    "coop": false
   },
   {
     "appId": 3858560,
@@ -42895,8 +42895,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Sabotage city takes the idea of a city builder and flips it on its head, making a city destroyer game. You are an average citizen hired to work for a gigantic demolition company, little to find out the cities are less than abandoned…",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502250/header.jpg?t=1771164395"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502250/header.jpg?t=1771164395",
+    "coop": false
   },
   {
     "appId": 3703660,
@@ -43012,8 +43012,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Math Attack is a puzzle game about reducing expressions to zero with a hand of mathematical cards. Forty levels of integers, radicals, complex numbers and calculus, each a clever riddle behind deceptively simple notation.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502520/615a0ea48c365c93ddc18b2d87c82ffe8c83f1eb/header.jpg?t=1789428334"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502520/615a0ea48c365c93ddc18b2d87c82ffe8c83f1eb/header.jpg?t=1789428334",
+    "coop": false
   },
   {
     "appId": 3345480,
@@ -47413,8 +47413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "DuckStruck is a fast paced, top down bullet hell pixel art shooter, where you play as... a duck! Battle enemy zombie ducks, and build defences to aid your survival with endless waves of enemies attacking you at every moment!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503020/header.jpg?t=1743208586"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503020/header.jpg?t=1743208586",
+    "coop": false
   },
   {
     "appId": 3573030,
@@ -50050,8 +50050,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Everyone Fights is a turn based city building and conquering strategy game. Complete with a map creator, character creator, campaign, multiplayer, and loads of characters with their own unique ways to play.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502130/header.jpg?t=1793508508"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3502130/header.jpg?t=1793508508",
+    "coop": true
   },
   {
     "appId": 3447360,
@@ -56478,15 +56478,6 @@ export const verifiedGames: Game[] = [
     "description": "An idle asteroid mining management simulator. Earn credits and advance through corporate tiers to expand your range of mining tools, policy upgrades and resource efficiency. Unlock the history of interstellar mining since the NofVS and, with a little help, uncover the truth behind the propaganda.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792660/81506cb3a8a91154c12fa45f6e71b50fe8d133ec/header.jpg?t=1790012053"
-  },
-  {
-    "appId": 5236860,
-    "name": "Mine of despair Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Sentenced to death, then pardoned... into a mining sentence. 1-8 player co-op with proximity voice: dig, pay the prison, come back up alive. You do not kill the monsters here: you understand them, or you die. And something down there blows out the torches, one by one.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5236860/f646a462bb5645310564eba3691297585a992aad/header.jpg?t=1797962544"
   },
   {
     "appId": 5238180,
@@ -131616,7 +131607,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Indie",
     "description": "A Yu-Gi-Oh!-inspired roguelike where you create your own custom cards and fuse any two monsters. No mana, no restrictions: combo off, break boards, and OTK your way out of hell.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628840/1a4ae215b455d903a3e6bf74c9b7b5507bca4fd3/header.jpg?t=1797490842",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628840/1a4ae215b455d903a3e6bf74c9b7b5507bca4fd3/header.jpg?t=1798486128",
     "coop": true
   },
   {
@@ -134902,6 +134893,15 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "The Kokurase gang, also known as Cupid’s Helpers, is out to help freshman Sakura woo Yoshimitsu, a popular senior with every other girl in school vying for his heart. Switch between members to bring these two lovebirds together in an intertwining tale.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520910/header.jpg?t=1674468056",
+    "coop": false
+  },
+  {
+    "appId": 4051530,
+    "name": "Peaky Circus Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "The man responsible for your father's death now rules your homeland.After years of exile, you return as the Mime, a sharp-tongued swordsman with an old score to settle. But the town you once called home has changed, and so have the people who live there.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051530/10aa2d662b9c6d99e03a958144255e44a0339c07/header.jpg?t=1797712980",
     "coop": false
   }
 ];
