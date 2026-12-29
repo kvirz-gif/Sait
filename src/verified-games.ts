@@ -25795,8 +25795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Monument is a turn-based strategy game where you build a town and defend it against raiders. With fast rounds and a steep difficulty curve, the game progresses quickly from a fun little builder game to a real challenge.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511390/31f884b85b9d320343b1b3ddb0e7f60e30be69fc/header.jpg?t=1793972180"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511390/31f884b85b9d320343b1b3ddb0e7f60e30be69fc/header.jpg?t=1793972180",
+    "coop": false
   },
   {
     "appId": 4244270,
@@ -35483,15 +35483,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320430/8c3c5d8f0886f634ef3d5773c7f6410598978c4a/header.jpg?t=1791649068"
   },
   {
-    "appId": 5239050,
-    "name": "Waveguard Demo",
-    "kind": "demo",
-    "genre": "Strategy",
-    "description": "A roguelike tower defense where every run reshapes your strategy. Build your team of towers, combine more than 80 artifacts, and explore a pixel-art world while taking on ever tougher challenges and bosses.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239050/60dbbca4411433448f59a57f9fdf796bd10c6978/header.jpg?t=1791648061"
-  },
-  {
     "appId": 5391400,
     "name": "Derby Champions Demo",
     "kind": "demo",
@@ -38809,8 +38800,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An online first-person tank arena combat game where teams of 3–10 players go up against one another in arcade-style warfare—seize control points, capture enemy flags, outmaneuver and outduel your foes. Dare you master the keys and dominate the retro designed arenas like the OG gamers once did?",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509940/e9cb7591940a382e364775be0a3a95ba8d77f4d6/header.jpg?t=1754336388"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509940/e9cb7591940a382e364775be0a3a95ba8d77f4d6/header.jpg?t=1754336388",
+    "coop": true
   },
   {
     "appId": 3234290,
@@ -40649,15 +40640,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5269680/5f6be43546c296402e53755e76b08fe59898b005/header.jpg?t=1792441994"
   },
   {
-    "appId": 5239250,
-    "name": "Table of War Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Command an army, not a hero. Your units move and fight on their own action points; the deck is your command channel. Every soldier is named, promoted, and gone for good when they fall. This demo is the opening act of the campaign — one commander, one act, one run at a time.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5239250/e5eee13f44053b9162b49d5e705a0aef2d7bd6f2/header.jpg?t=1792562000"
-  },
-  {
     "appId": 5329420,
     "name": "Nothing But Cats Demo",
     "kind": "demo",
@@ -42265,8 +42247,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "17 Ways Not to Die is a movie, first and foremost. A movie in which you can influence what happens on the screen. There are 17 endings, or not endings, or not 17, I don’t know. I don’t care.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511960/header.jpg?t=1749568913"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511960/header.jpg?t=1749568913",
+    "coop": false
   },
   {
     "appId": 3733120,
@@ -45397,8 +45379,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Explore a National Park with up to 3 of your photojournalist friends. Take jobs from top magazine brands, then hit the trail in search of interesting landmarks and goofy creatures to photograph. Use your pay to buy useful items and cosmetics. You’ll be sure to make the front page in a flash!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508060/37796f6ae75378a52a7911107f010c3e171481ca/header.jpg?t=1747686677"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508060/37796f6ae75378a52a7911107f010c3e171481ca/header.jpg?t=1747686677",
+    "coop": true
   },
   {
     "appId": 3554420,
@@ -46405,8 +46387,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An enticingly cozy, witch themed gardening simulator. immerse yourself in the joy and whimsy of tending to your magical garden. Develop your powers, grow magical plants, and maybe even find your own witchy animal companion!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508840/ac97346745b12da2ecc834ff19bbac52e4f4edd5/header.jpg?t=1744429580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508840/ac97346745b12da2ecc834ff19bbac52e4f4edd5/header.jpg?t=1744429580",
+    "coop": false
   },
   {
     "appId": 3279240,
@@ -47728,8 +47710,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "황도 12궁을 배경으로 펼쳐지는 판타지 어드벤처! 별의 아이의 운명을 짊어지고 잃어버린 별자리를 찾아나서세요. 장르 : 퍼즐 + 어드벤쳐 + 3D + RPG 레퍼런스 : 젤다의 전설, 아스트로봇, Tunic 차별점 : 별자리 컨셉과 퍼즐 요소를 합친 RPG 다양한 퍼즐을 해결하고, 몬스터를 물리쳐 잃어버린 별자리를 되찾아주세요! 퍼즐을 풀고, 몬스터를 물리치며 잊혀진 별자리의 비밀을 밝혀내는 흥미진진한 여정이 시작됩니다.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508740/header.jpg?t=1741877667"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3508740/header.jpg?t=1741877667",
+    "coop": false
   },
   {
     "appId": 3149360,
@@ -47854,8 +47836,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dark parallel world in which humanity has destroyed itself. And only small colonies have survived the last centuries holding on to power at the expense of the totalitarian regime of government. You were thrown here after your death, is this how you were given a second chance?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509740/0e22183dffe79740fbd32556d4163757855f421e/header.jpg?t=1797082160"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509740/0e22183dffe79740fbd32556d4163757855f421e/header.jpg?t=1797082160",
+    "coop": false
   },
   {
     "appId": 3312100,
@@ -49798,8 +49780,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Rollo Boi is a thrilling controller-based physics puzzle platformer where you take on the role of an adventurous rolling ball. Your mission? Collect coins, unlock powerful abilities, and conquer vibrant worlds filled with challenges!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3510460/header.jpg?t=1787493990"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3510460/header.jpg?t=1787493990",
+    "coop": false
   },
   {
     "appId": 3424500,
@@ -60537,15 +60519,6 @@ export const verifiedGames: Game[] = [
     "description": "You are the guardian of an infant god. Guide Aistalt through the toxic ruins of the internet. Debate with random users, harvest their ideologies, and sculpt her personality matrix. Will you raise a benevolent savior or a tyrant who deletes humanity?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5141740/3bd9317042025c1b2d9f88a70bdc252068a67d6c/header.jpg?t=1793849424"
-  },
-  {
-    "appId": 5238760,
-    "name": "CLICKONAUT Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A clicker roguelike. Clickonaut is a cosmos clicker with deck building progression. Allowing players to destroy planets, stars, and black holes, earn cash, and combine powerful modifiers into absurdly broken builds.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238760/f00083099595f6c2a7391c9b40b4f6184f85ecb6/header.jpg?t=1790107192"
   },
   {
     "appId": 4949280,
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lazerbait is a free arcade strategy game set in virtual reality with one simple goal: capture all the planets to build more ships and destroy your enemies!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529150/header.jpg?t=1482304122",
+    "coop": false
+  },
+  {
+    "appId": 4302330,
+    "name": "Internal Affairs: Love Parliament! Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302330/1f5ddcbff9dfa1e2f75caa7f85f2438f4c9a180e/header.jpg?t=1768539998",
+    "coop": false
+  },
+  {
+    "appId": 4141810,
+    "name": "Astro Loopers Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "What if you could rewind time and team up with your past self? A unique puzzle game that combines 3D Sokoban and time loop mechanics, challenging your logic, strategy, and spatial reasoning. Solve mind bending brain teasers and discover clever solutions by working together across time!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4141810/dbe935c2b6bd10cde73cc3109f317d5e220af0c9/header.jpg?t=1798105889",
+    "coop": false
+  },
+  {
+    "appId": 4310820,
+    "name": "Fracture Field Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Fracture Field is an incremental quarry mining game. Shatter rocks with timed swings then invest your earnings into upgrades. Build a fleet of drones to automate your empire, bomb tough layers, and unlock powerful prestige upgrades on your journey to master the quarry.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4310820/fdeb068e640262a1b04043212ccfc443ec6dcf37/header.jpg?t=1787191370",
     "coop": false
   }
 ];
