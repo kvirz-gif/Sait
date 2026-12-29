@@ -43570,8 +43570,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Immerse yourself in an exciting adventure in Find All 7: Japan! You will have to explore the unique scenery of an ancient temple and a colorful summer festival. Look for hidden items and color this mysterious painted world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491570/header.jpg?t=1747304370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491570/header.jpg?t=1747304370",
+    "coop": false
   },
   {
     "appId": 3672900,
@@ -45325,8 +45325,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Bygone Dreams: Prophecy is a free prologue for a high fantasy Action-Adventure game set inside a surreal dream world. Face fantastical adversaries, solve puzzles, and fight your way through challenging bosses in your quest to save the world's matron deity and stop the nightmare consuming the dream.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493780/header.jpg?t=1798040102"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493780/header.jpg?t=1798040102",
+    "coop": false
   },
   {
     "appId": 2773650,
@@ -46288,8 +46288,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Trapped underground after a nuclear apocalypse, a fake survival expert must face the fallout of his lies. Build, scavenge, and lead your community in this darkly comedic survival game where every choice matters.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3494950/header.jpg?t=1744963937"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3494950/header.jpg?t=1744963937",
+    "coop": false
   },
   {
     "appId": 3581200,
@@ -47287,8 +47287,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Embark on an epic journey in Magic Soldier, a 2D open-world MMORPG. Explore vast landscapes, fight powerful foes, craft unique items, and team up with players worldwide. Adventure awaits, shape your destiny today !",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488490/a52046d64e2eb34eda0834095caa1fe99e92d6c5/header.jpg?t=1755754714"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488490/a52046d64e2eb34eda0834095caa1fe99e92d6c5/header.jpg?t=1755754714",
+    "coop": true
   },
   {
     "appId": 3401350,
@@ -47467,8 +47467,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Clay Beats is a casual couch co-op rhythm game where two players take on two kindred cats who aim to become masters in their craft... pottery! Embark on an adventure, meet new clients, and become the pawttery masters of Potteria!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492920/header.jpg?t=1743296665"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492920/header.jpg?t=1743296665",
+    "coop": true
   },
   {
     "appId": 3570210,
@@ -47809,8 +47809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Kombi is a fun, minimalist, grid-based puzzle game. The aim of the game is to move tiles across the board, picking up points along the way, in order to end up with a single tile with a value that matches the number of the target tile.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492330/header.jpg?t=1741765958"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492330/header.jpg?t=1741765958",
+    "coop": false
   },
   {
     "appId": 2650200,
@@ -49789,8 +49789,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Stele is a challenging and intellectually stimulating puzzle game where players need to utilize movable stone pillars and plan their routes to trigger a series of events, paving the way for a small square to reach its destination smoothly.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493550/header.jpg?t=1740574748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493550/header.jpg?t=1740574748",
+    "coop": false
   },
   {
     "appId": 2555760,
@@ -50122,8 +50122,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "This is a free hero builder auto-battler. Embark on a rogue-like adventure choosing items and skills to make the most powerful hero you can, all the while auto-battling against other players!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492860/header.jpg?t=1740475059"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3492860/header.jpg?t=1740475059",
+    "coop": true
   },
   {
     "appId": 3463240,
@@ -56433,15 +56433,6 @@ export const verifiedGames: Game[] = [
     "description": "A sudden summer flood in Shuigang City traps ordinary households under their own roofs. Face hunger, thirst, damp, and illness. Take stock of supplies, buy emergency goods from the shop, and call on your neighbors for help.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274110/8ba4a3303835a94255d3a9295e15acdb4fbc279b/header.jpg?t=1791015955"
-  },
-  {
-    "appId": 5233110,
-    "name": "Card Miner Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Card Miner is a card collector game, where you collect different anthropomorphic monster gals (as cards). Each one has unique information, including stats, likes, dislikes, and abilities. Keep in mind the demo is different from the full release!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233110/3914972c6e76b7b7f9cd76e36cef8497e3d19824/header.jpg?t=1790039144"
   },
   {
     "appId": 5024630,
@@ -122882,15 +122873,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5234180,
-    "name": "4 SCREENS, 1 PUTT Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234180/0514b75dc1e17e204cfa4b7992332a79cbb91aab/header.jpg?t=1790841507",
-    "coop": false
-  },
-  {
     "appId": 3061040,
     "name": "Cutout World",
     "kind": "free",
@@ -123356,15 +123338,6 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299540/8f4dedf3296f44c482fe3ab33b86cb1d8dfb11f2/header.jpg?t=1790665817",
-    "coop": false
-  },
-  {
-    "appId": 5234050,
-    "name": "The Last Byte: Serv-Bots Firewall Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Try Serv-Bot's Firewall free: hold the Grid against Greeb's cyber-threats for up to 29 cycles on Normal difficulty. The full game adds endless cycles, Easy/Hard/Insane, Legendary powers, 42 Steam achievements and leaderboards.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234050/9a8188811889c3cf79a9eb8b9a2f6f924ec773cc/header.jpg?t=1791263591",
     "coop": false
   },
   {
@@ -134903,5 +134876,32 @@ export const verifiedGames: Game[] = [
     "description": "Take the role of a newly ascended deity in Gods and Idols. Carve your place among the stars in an open, dynamic, and massive MMORTS universe. Command the powers of the cosmos, form alliances, and use your worshipers as instruments to further your goals.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/423890/header.jpg?t=1749925231",
     "coop": true
+  },
+  {
+    "appId": 4324320,
+    "name": "Orbit to Riches Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Orbit to Riches is a short incremental space game about mining asteroids, upgrading ships, and building long-term progress through multiple runs and idle systems.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324320/9c5adb33d886fd25929dd6391350e4a348543897/header.jpg?t=1796493464",
+    "coop": false
+  },
+  {
+    "appId": 4235680,
+    "name": "BaseStar Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Dive into a classic grid-based dungeon crawler RPG in a sci-fi setting with unique classes, each offering a distinct playstyle. Immerse yourself in a fully voiced sci-fi story brought to life by two main characters, guiding you through a narrative full of twists and turns with real-time combat.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4235680/31e0fdeaf2a5eb0c669684cb38d96855965c30d5/header.jpg?t=1768891023",
+    "coop": false
+  },
+  {
+    "appId": 4324260,
+    "name": "Saved by the Coupon Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324260/45e6b5f83bd803fef15b67efad4e11c256cc6899/header.jpg?t=1768887578",
+    "coop": false
   }
 ];
