@@ -28702,8 +28702,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Enter Campoca, where feel-good activities and delightful interactions are yours to enjoy completely for free! Collect joyful memories and turn your campsite into a charming, heartwarming retreat!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476950/343547855baaefc94a93af9c4636b6d0146a4aa5/header.jpg?t=1772476285"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476950/343547855baaefc94a93af9c4636b6d0146a4aa5/header.jpg?t=1772476285",
+    "coop": false
   },
   {
     "appId": 4239980,
@@ -30070,8 +30070,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Killer Chat! is a satirical serial killer dating chatsim. Play as a (customisable!) writer as you pretend to be a serial killer, get inspiration for your book, fall in love and try not to call the cops through a whirlwind six months with your murderous beau of choice. What could possibly go wrong?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476730/header.jpg?t=1793647876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476730/header.jpg?t=1793647876",
+    "coop": false
   },
   {
     "appId": 4178160,
@@ -33346,8 +33346,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The fashion world where you matter. Style your avatar, collect rare fits, and trade in a player-run economy worth millions. Voice chat, live events, and a community that actually knows your name. Free to play. Cross-platform with mobile.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474800/header.jpg?t=1797822957"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474800/header.jpg?t=1797822957",
+    "coop": false
   },
   {
     "appId": 1867320,
@@ -40379,15 +40379,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329170/617e6d4b805cfb5821d2ede150e3d42dc535b070/header.jpg?t=1791582636"
   },
   {
-    "appId": 5229510,
-    "name": "Japan Scenic Puzzle Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Take a short puzzle journey through Okayama. Meet your guide, find 3 differences, complete a 25-piece jigsaw, and answer 3 quiz questions. This demo includes only Chapter 1 of the Chugoku journey.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229510/a22d0bac1ca5cac4664ba48888b4d29eea283d84/header.jpg?t=1791404211"
-  },
-  {
     "appId": 4844990,
     "name": "Citizen Pain II Demo",
     "kind": "demo",
@@ -41194,8 +41185,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A magical action platformer following the life of an apprentice chef learning to master the secrets of the culinary arts under the tutelage of a newfound teacher. Journey through magical lands, bring ingredients to life, and slay foes using kitchen tools, all in a classic 32-bit pixel art style.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477590/656e2970aff75f087157922ab943db4d764e4b21/header.jpg?t=1761002999"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477590/656e2970aff75f087157922ab943db4d764e4b21/header.jpg?t=1761002999",
+    "coop": false
   },
   {
     "appId": 3082100,
@@ -42751,8 +42742,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In this asymmetrical multiplayer co-op puzzle game, brave the treacherous unknown and endeavour on a deadly, desolate planet. Be the eyes from above or the scout on the ground and work together with a friend to uncover the mysteries and escape from the planet Xanahspati.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477530/01e52a16a20b958192ba1fdf203a888ec020375a/header.jpg?t=1750782473"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477530/01e52a16a20b958192ba1fdf203a888ec020375a/header.jpg?t=1750782473",
+    "coop": true
   },
   {
     "appId": 3714700,
@@ -47260,8 +47251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;Journey to the Moon&quot; is an interactive game that combines lunar exploration with art, culture and science popularization. The core of its development is &quot;space life is coming eventually&quot;.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477880/header.jpg?t=1743120248"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477880/header.jpg?t=1743120248",
+    "coop": false
   },
   {
     "appId": 3542780,
@@ -49690,8 +49681,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Shojo Warriors is a fast-paced multiplayer brawl game set in a vibrant, anime-inspired fantasy world, made with『CliCli』. In this game, you'll purchase and combine equipment during battles to help the girls achieve victory through growth and strategic gameplay.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477920/header.jpg?t=1740713354"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477920/header.jpg?t=1740713354",
+    "coop": true
   },
   {
     "appId": 3503120,
@@ -49753,8 +49744,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Through The Ages is a real-time high end graphical cinematic that takes us on a nostalgic journey through three of NVIDIA's iconic GPUs in unprecedended visual detail featuring visuals that push even the NVIDIA RTX 4090 to its limits.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477620/header.jpg?t=1740650868"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3477620/header.jpg?t=1740650868",
+    "coop": false
   },
   {
     "appId": 3389240,
@@ -50365,8 +50356,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Immerse yourself in a beautifully designed world where you can create, decorate, and manage your very own aquarium while enjoying soothing Lofi music. Whether you're looking to unwind after a long day or boost your productivity, CozyAquarium offers something for everyone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476790/header.jpg?t=1743453807"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3476790/header.jpg?t=1743453807",
+    "coop": false
   },
   {
     "appId": 3039040,
@@ -53193,15 +53184,6 @@ export const verifiedGames: Game[] = [
     "description": "Play as a mischievous ghost, enter the human world through portals, find items, set up slapstick gags, create the perfect chaotic show, and return to be rated by your ghostly audience.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232720/f53f60f35f1bb3d75e9107c13e507a1705e030df/header.jpg?t=1794209407"
-  },
-  {
-    "appId": 5229770,
-    "name": "Genuine Article Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Everyone wants your seal. Not everyone wants the truth. Become an antiques expert in this demo of Genuine Article, an illustrated detective game. Vienna, 1901: inspect objects, test metals with acid and weigh the evidence. Spotting a fake is only half the job. Dare to expose it?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229770/6035fed343da1eb770e219242924d6c703b57220/header.jpg?t=1790538192"
   },
   {
     "appId": 5264500,
@@ -128179,7 +128161,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Brave through the darkness in his dreams. Or die trying.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929630/8bbd37d31042c83b7efa4f573a72e2fd3d1f3ec7/header.jpg?t=1797198274",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929630/8bbd37d31042c83b7efa4f573a72e2fd3d1f3ec7/header.jpg?t=1798513393",
     "coop": false
   },
   {
@@ -134902,6 +134884,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "Игра Steam.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342050/5bd473e743c050d2c9f59e5aaadfa7103ba84d0c/header.jpg?t=1769105403",
+    "coop": false
+  },
+  {
+    "appId": 559310,
+    "name": "Illyriad - Grand Strategy MMO",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Build a city, Create an Empire! Research 400+ technologies, and Build 70+ buildings, Craft and Trade 380+ items in an entirely player driven market. Fight Wars and Forge Alliances with thousands of players and create your own Empire in this award-winning, critically-acclaimed MMO.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/559310/header.jpg?t=1759099057",
+    "coop": true
+  },
+  {
+    "appId": 565650,
+    "name": "SWAM",
+    "kind": "free",
+    "genre": "Action",
+    "description": "SWAM is a Story based Platformer. Experience action packed, fast flowing platformer. Play as Blob and escape the evil clutches of a robotic mom. Find new friends, explore an expansive environment, fight terrifying enemies...",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/565650/header.jpg?t=1607715267",
     "coop": false
   }
 ];
