@@ -28477,8 +28477,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Role-play as an ancient Chinese constable. Solving cases and bringing criminals to justice is only part of your duty. Every choice leads the story down a different path, and the world itself evolves in response to your actions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3486280/header.jpg?t=1784812238"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3486280/header.jpg?t=1784812238",
+    "coop": false
   },
   {
     "appId": 4256310,
@@ -34471,8 +34471,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In Cor Draconis, players gather a team of magical adventurers, conquering dungeons and collecting enough fossils to revive the dragon that once protected the lands. Grow your settlement into a bustling city, rid the land of monsters, and restore magic and peace to the nation once more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480770/6b0afcd5ca23ef6f4a2368cf7b5110e2573f0870/header.jpg?t=1759070615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480770/6b0afcd5ca23ef6f4a2368cf7b5110e2573f0870/header.jpg?t=1759070615",
+    "coop": false
   },
   {
     "appId": 3766920,
@@ -38413,8 +38413,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Fight your way to victory by strategically sacrificing, upgrading, and regenerating your pieces. Duel your friends in this fantasy turn-based strategy game, seizing every advantage you can. Let the wiser king become the legend!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485020/3fcb4829bc64bd4eb49633371d8e95df977dfeef/header.jpg?t=1763005400"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485020/3fcb4829bc64bd4eb49633371d8e95df977dfeef/header.jpg?t=1763005400",
+    "coop": true
   },
   {
     "appId": 2457200,
@@ -41626,8 +41626,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Lost Prototype is a walking simulator in which you have to find your way out of a maze under construction. But be aware, you're not alone in this place. Something is following you and wants to erase all your progress.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3487180/ed27beae5bb1a80980a44054b0c05ea8d8efb9d1/header.jpg?t=1777986268"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3487180/ed27beae5bb1a80980a44054b0c05ea8d8efb9d1/header.jpg?t=1777986268",
+    "coop": false
   },
   {
     "appId": 3367420,
@@ -42526,8 +42526,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Idle Commonwealth is an idle game that pays homage to the best of the idle genre. Start small, grow your commonwealth, maintain morale, establish governance, invent technologies, trade and conquer your neighbors.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3487770/header.jpg?t=1753977876"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3487770/header.jpg?t=1753977876",
+    "coop": false
   },
   {
     "appId": 3387190,
@@ -46855,8 +46855,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "It's a traditional Sokoban game where you can rewrite the classic Sokoban gameplay with subversive physics rules in 4 dimensions , 96 brain-burning puzzles! In the symphony of boxes and physical changes, become the ultimate strategist who reconstructs the logic of space!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480830/66804cec594ce6654a931478391b5d35ed212344/header.jpg?t=1797851155"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480830/66804cec594ce6654a931478391b5d35ed212344/header.jpg?t=1797851155",
+    "coop": false
   },
   {
     "appId": 3512780,
@@ -46918,8 +46918,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Ultranatural is a fast-paced PvP arena shooter where skill and speed rule. Battle friends on one hand-crafted map with a single essential weapon. Easy server hosting makes it simple to jump into intense duels or team skirmishes. Pure, straightforward competition awaits!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484710/09bb8619834dfab0c4bc654f6d879460b042bf7d/header.jpg?t=1743607471"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484710/09bb8619834dfab0c4bc654f6d879460b042bf7d/header.jpg?t=1743607471",
+    "coop": true
   },
   {
     "appId": 3406290,
@@ -47611,8 +47611,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tough, rage-inducing platformer where you solve puzzles, dodge traps, and navigate through deadly obstacles to escape a cursed fortress. Good for players who love a challenge and don’t mind a little frustration along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485760/header.jpg?t=1752895580"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3485760/header.jpg?t=1752895580",
+    "coop": false
   },
   {
     "appId": 3558460,
@@ -124700,15 +124700,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5232190,
-    "name": "Trampoline to Tomorrow Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5232190/2eb7105687b4641a24a5f7249238eb72081168a2/header.jpg?t=1789318124",
-    "coop": false
-  },
-  {
     "appId": 2861570,
     "name": "Path to Nothing",
     "kind": "free",
@@ -129339,7 +129330,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "A 2D platformer Metroidvania with deep movement and no jump button. Upgrade your umbrella to explore an abandoned planet and ascend to the moon.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3581860/347bfc9eb9c52666711a273c6fb8cf9652bbd715/header.jpg?t=1796473265",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3581860/347bfc9eb9c52666711a273c6fb8cf9652bbd715/header.jpg?t=1798440292",
     "coop": false
   },
   {
@@ -134903,5 +134894,14 @@ export const verifiedGames: Game[] = [
     "description": "Build, automate, and decorate your dream farm! Deploy robot workers, unlock powerful upgrades, and watch your crops thrive while you relax, raising profits to your satisfaction. Save and share your creations, tune in with the music, and experience the world of RoboFarm.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212040/70e685da3a52555e22b70b57c6f7c19e6b884e1e/header.jpg?t=1796957366",
     "coop": false
+  },
+  {
+    "appId": 423890,
+    "name": "Gods and Idols",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Take the role of a newly ascended deity in Gods and Idols. Carve your place among the stars in an open, dynamic, and massive MMORTS universe. Command the powers of the cosmos, form alliances, and use your worshipers as instruments to further your goals.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/423890/header.jpg?t=1749925231",
+    "coop": true
   }
 ];
