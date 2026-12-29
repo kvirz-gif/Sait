@@ -26798,15 +26798,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403680/0be98370fe83ef2e7ff17237309824f78634ad2c/header.jpg?t=1792352509"
   },
   {
-    "appId": 5237230,
-    "name": "Simulacre Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237230/79a0618697f9ca07cf4b26b57e60459fecbe434e/header.jpg?t=1792351908"
-  },
-  {
     "appId": 3151210,
     "name": "Waves Ahoy! Demo",
     "kind": "demo",
@@ -34534,8 +34525,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Harvest apples all year round!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506210/header.jpg?t=1758909614"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506210/header.jpg?t=1758909614",
+    "coop": true
   },
   {
     "appId": 3376470,
@@ -39729,15 +39720,6 @@ export const verifiedGames: Game[] = [
     "description": "Experience a new roguelike deckbuilder with no Energy and Spatial Strategy. Your board is your Energy. Expand your board and engrave powerful effects. Fuse two cards to create new ones, then rotate and place them in limited space. Build your cards, shape your board, and make it uniquely yours.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129230/e3a1ca381089c48dfc67661022c39efceb0f0cb8/header.jpg?t=1792397094"
-  },
-  {
-    "appId": 5237660,
-    "name": "Trivasion Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Survive against a swarm of geometric enemies and the bosses guarding your way forward in this fast, minimalist arcade survival game. Bounce, boost, and slide through the chaos, chain kills to build your multiplier, and chase the leaderboard. Simple to pick up, brutal to master.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5237660/06ce7f3efee20225c1e8bfe3777e5deeb56aee0f/header.jpg?t=1791447848"
   },
   {
     "appId": 5121000,
@@ -45406,8 +45388,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Step into the role of a doctor in the town of Stagmarch, where an otherworldly illness is mutating residents. Get to know your patients, diagnose their illnesses, and treat them. However, you have limited medicine, and every day your patients get worse. How far will you go to save others?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3507500/6a74ae4883da8a0674538fd374034f41515de219/header.jpg?t=1746473494"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3507500/6a74ae4883da8a0674538fd374034f41515de219/header.jpg?t=1746473494",
+    "coop": false
   },
   {
     "appId": 3508060,
@@ -46387,8 +46369,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Lunacid: Tears of the Moon is a First Person Dungeon Crawler made with the Sword of Moonlight - King’s Field making tool from 2000. Explore various dungeons for powerful weapons and spells to forestall the previsioned end of the world.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506110/3dd3d8cfcb7bd34f5e177519f385f065f43db530/header.jpg?t=1749999615"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506110/3dd3d8cfcb7bd34f5e177519f385f065f43db530/header.jpg?t=1749999615",
+    "coop": false
   },
   {
     "appId": 3504840,
@@ -46396,8 +46378,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Juega ya mismo a Jaro TCG. Enfréntate a tus amigos invitándolos con un código y que gane el mejor.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3504840/header.jpg?t=1790884592"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3504840/header.jpg?t=1790884592",
+    "coop": true
   },
   {
     "appId": 2971900,
@@ -47386,8 +47368,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Yurei Hunt is a multiplayer hide &amp; seek prop hunt game where deception is key. Play as a Yurei, possessing objects &amp; using abilities, or as a Hunter, relying on instincts &amp; proximity voice chat to track them. With a world full of tricks, surprises &amp; eerie tension, every match is a battle of wits.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505800/d35912b5f7e171cb43c0d5f61445368c22a61e82/header.jpg?t=1752500112"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505800/d35912b5f7e171cb43c0d5f61445368c22a61e82/header.jpg?t=1752500112",
+    "coop": true
   },
   {
     "appId": 3478880,
@@ -49663,8 +49645,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Yuuka, a nursing student, is doing a summer practicum at a Child Development Support Center. Explore the facility in a role-playing format and experience child support activities. Learn about medical care, therapeutic interventions, and home healthcare over three days.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503120/header.jpg?t=1793848961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503120/header.jpg?t=1793848961",
+    "coop": false
   },
   {
     "appId": 2828660,
@@ -49978,8 +49960,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "「骸柵織(カラザクシキ)」は閉鎖された研究棟でゾンビに逃げながら治療薬を開発し外へ脱出するホラーゲームです。 監視カメラを駆使しゾンビを避けながら必要な薬品を手にいれ治療薬を開発しましょう。 探索をしている間も大気の汚染は進み、眠気も溜まっていきます。 探索・治療薬開発のためのパズル・汚染阻止と睡眠をうまくバランスとりながら進める必要があります。 ４人の主人公の脱出を追う事で一連の事件の真実が明らかになります。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505120/header.jpg?t=1740121213"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505120/header.jpg?t=1740121213",
+    "coop": false
   },
   {
     "appId": 1482770,
@@ -50032,8 +50014,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As you climb this place, you will fall countless times, sinking into despair. Prove that you're not just a loudmouth coward—reach the top. The 2D platforming jump game that will break your keyboard: I Wanna Ascend.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503080/header.jpg?t=1751628673"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503080/header.jpg?t=1751628673",
+    "coop": false
   },
   {
     "appId": 3457080,
@@ -132300,7 +132282,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hurl meteors, swing or throw your shattering hammer and sweep crowds with fire and ice from your bow. In this free-to-play VR fantasy game, every spell and weapon is a grab away. No menus, no button combos. Dash on the Wheel as an AI prints army after army, each twice the size of the last.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166130/bb46ee2ff3c9b9ae77c2e563d26e9a0a4bff1f3e/header.jpg?t=1798219876",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1166130/aa8aeacfdf3b2ed66b3a630609ffe79d100156dd/header.jpg?t=1798488302",
     "coop": false
   },
   {
@@ -134902,6 +134884,24 @@ export const verifiedGames: Game[] = [
     "genre": "Демоверсия",
     "description": "The man responsible for your father's death now rules your homeland.After years of exile, you return as the Mime, a sharp-tongued swordsman with an old score to settle. But the town you once called home has changed, and so have the people who live there.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051530/10aa2d662b9c6d99e03a958144255e44a0339c07/header.jpg?t=1797712980",
+    "coop": false
+  },
+  {
+    "appId": 531200,
+    "name": "Beneath The Cherry Trees",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "&quot;There are bodies buried beneath the cherry trees!&quot; A Japanese poetic literature &quot;Beneath The Cherry Trees(1928)&quot; by Motojirō Kajii starts from a shocking sentence. We made a short Visual Novel based on this story with Illustrator Kotori's watercolor works, beautiful photographs, and imposing musics.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/531200/header.jpg?t=1792297000",
+    "coop": false
+  },
+  {
+    "appId": 529150,
+    "name": "Lazerbait",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "Lazerbait is a free arcade strategy game set in virtual reality with one simple goal: capture all the planets to build more ships and destroy your enemies!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529150/header.jpg?t=1482304122",
     "coop": false
   }
 ];
