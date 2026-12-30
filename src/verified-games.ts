@@ -5329,8 +5329,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Every day is a new chance to rise to the top of the leaderboard! Dodge those filthy squares, push your reflexes to the limit, and prove you’ve got what it takes to see the Matrix. Only the sharpest players will survive long enough to claim the crown. Can you outlast them all and become the one?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517360/9353c085d97b7fbd9fb4483491acc73c481ee6f3/header.jpg?t=1795173676"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517360/9353c085d97b7fbd9fb4483491acc73c481ee6f3/header.jpg?t=1795173676",
+    "coop": false
   },
   {
     "appId": 5068630,
@@ -36838,8 +36838,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Myth of Lumi is a 3D physics-based turf war game where you duel rival magicians in card throwing showdowns. Recruit Lumis, mystical creatures bound within your playing cards, to aid you in battle and carve your path to fame and fortune.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3518380/f1b9d1b9f6beec1167cb62757be81b87d1a7094d/header.jpg?t=1758527075"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3518380/f1b9d1b9f6beec1167cb62757be81b87d1a7094d/header.jpg?t=1758527075",
+    "coop": false
   },
   {
     "appId": 3928680,
@@ -39007,8 +39007,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Enter the jungle to fight for your survival in this local splitscreen showdown. Heal up, collect items to use in combat, and look for other players to fight in custom lobbies with friends. Last player standing wins. Gameplay in the jungle supports Xbox controller use for up to 4 players.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519810/bd052783e1021a2a63c30c3457d079643f24bd57/header.jpg?t=1783527249"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519810/bd052783e1021a2a63c30c3457d079643f24bd57/header.jpg?t=1783527249",
+    "coop": true
   },
   {
     "appId": 3837970,
@@ -42283,8 +42283,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A group of young people decides to find out why they are seeing mysterious symbols. As they unravel the mystery, they travel through other worlds that are indistinguishable from those seen in dreams. One can only hope that this will not turn into a nightmare for them...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3521580/header.jpg?t=1761569849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3521580/header.jpg?t=1761569849",
+    "coop": false
   },
   {
     "appId": 3665660,
@@ -45973,8 +45973,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Seeking vengeance against the creatures that killed his family, embark on a journey to find the source and uncover the mystery of the creatures in this open-world light RPG with horror elements. Explore, scavenge, fight, and survive through means such as parkour, puzzle solving, and skills.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517090/c678e0e6450f13d91e1b323987a1efbaf6aada36/header.jpg?t=1745569505"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517090/c678e0e6450f13d91e1b323987a1efbaf6aada36/header.jpg?t=1745569505",
+    "coop": false
   },
   {
     "appId": 3632780,
@@ -46729,8 +46729,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "“What if every door you opened was a window into your own mind?” Welcome to The Door, a captivating narrative game where exploration and reflection are at the heart of the experience.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3521460/header.jpg?t=1744613881"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3521460/header.jpg?t=1744613881",
+    "coop": false
   },
   {
     "appId": 3290500,
@@ -46999,8 +46999,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Play as a food delivery robot wheeling and dealing tasty treats to students across a vibrant college campus! Dodge angry pedestrians by navigating interconnected pathways, outmaneuver reckless drivers while locating waypoints on your map, and complete orders to create happy customers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520260/header.jpg?t=1743436970"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520260/header.jpg?t=1743436970",
+    "coop": false
   },
   {
     "appId": 2956690,
@@ -47179,8 +47179,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "《异兽洪荒》是一款极具仙侠气息的大型动作角色扮演类游戏，神秘的故事让人体会到仙侠的神奇和性格魅力。在这款仙侠类游戏中，玩家将在上古洪荒世界中探索神秘的异兽之地。",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3518760/header.jpg?t=1743148221"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3518760/header.jpg?t=1743148221",
+    "coop": true
   },
   {
     "appId": 3583780,
@@ -47620,8 +47620,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "On a rainy day, Daisy decides to wait out the rain inside a tunnel. Suddenly, she found herself in a metallic, dirty and dark place, full of ghosts and a beautiful female entity. Your objective now is to find a way out of that infernal sewer as quickly as possible.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519990/header.jpg?t=1787585926"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519990/header.jpg?t=1787585926",
+    "coop": false
   },
   {
     "appId": 3552560,
@@ -49429,8 +49429,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Some games are good, a few games are great, most are alright. This is not one of those games. Come explore this labyrinth of menus that make number bigger. Watch number get big, only to get small, to get big again, faster this time even!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519130/header.jpg?t=1741130568"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3519130/header.jpg?t=1741130568",
+    "coop": false
   },
   {
     "appId": 3515180,
