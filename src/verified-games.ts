@@ -240,10 +240,10 @@ export const verifiedGames: Game[] = [
     "appId": 3513350,
     "name": "Wuthering Waves",
     "kind": "free",
-    "genre": "Экшен · RPG",
-    "description": "Исследуйте открытый мир и сражайтесь в динамичной RPG.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/0824607929996717a3e4a2506668567fbef60517/header.jpg?t=1797895525"
+    "genre": "Action",
+    "description": "Wuthering Waves is a story-rich open-world action RPG with a high degree of freedom. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and change the world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/0824607929996717a3e4a2506668567fbef60517/header.jpg?t=1797895525",
+    "coop": false
   },
   {
     "appId": 1973530,
@@ -4519,8 +4519,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A retro-style math RPG where students battle monsters by solving math problems. Explore an epic story, level up your character, and master math. Used by 100,000+ students and teachers.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/9b426d6b7e701e1e305729db62fceb33fa29e853/header.jpg?t=1797231243"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/9b426d6b7e701e1e305729db62fceb33fa29e853/header.jpg?t=1797231243",
+    "coop": true
   },
   {
     "appId": 5099900,
@@ -30106,8 +30106,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Its all about Butts and Bouncy Castles. Launch in with your friends or foes. Collect star power-ups and squash your opponents with your rear! Make yourself stand out against the competition in style!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512730/1adacd14388f2595a8446d1e743806a6a8e7c968/header.jpg?t=1772838961"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512730/1adacd14388f2595a8446d1e743806a6a8e7c968/header.jpg?t=1772838961",
+    "coop": true
   },
   {
     "appId": 4162160,
@@ -37666,8 +37666,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced arena-style shooter with an emphasis on movement, collect various weapons, and other pickups to dominate the competition in a peer-to-peer 8-person free-for-all!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513430/038d72ef19b8ea6bed3624e1d9ea5b67d06602dd/header.jpg?t=1754886723"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513430/038d72ef19b8ea6bed3624e1d9ea5b67d06602dd/header.jpg?t=1754886723",
+    "coop": true
   },
   {
     "appId": 3094140,
@@ -45721,8 +45721,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Once you come to B.A.D. Institute, you'll never leave. A first-person survival horror game where hiding and outsmarting your enemies is the only way to survive. Uncover the mystery of what happened at this boarding school and how to escape with your life.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512670/4a3f861d660946885e9b3125a3b42c029e650bda/header.jpg?t=1745947271"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512670/4a3f861d660946885e9b3125a3b42c029e650bda/header.jpg?t=1745947271",
+    "coop": false
   },
   {
     "appId": 2782830,
@@ -46198,8 +46198,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Incorporating classic stories such as &quot;Wu Kong&quot;, as the descendant of the Three Pure Ones of Taoism, you will step into the fierce disputes among the human world, the demon world, and the god world, a fantasy world that is about to be reborn!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516270/8b3b6647c837a944e3d7645ff6fd23188ff1c4a5/header.jpg?t=1792031833"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516270/8b3b6647c837a944e3d7645ff6fd23188ff1c4a5/header.jpg?t=1792031833",
+    "coop": true
   },
   {
     "appId": 1262890,
@@ -46828,8 +46828,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WARMONGER:45 is a large-scale sci-fi multiplayer FPS that features the worldwide conflict between the Federation of America and the United Nations of Eurasia. Face-off in 30-vs.-30 combat to dominate the battlefield using numerous specialized classes.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512780/9592dd347a130af73d1418763e6ccb5d673470c6/header.jpg?t=1743634093"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512780/9592dd347a130af73d1418763e6ccb5d673470c6/header.jpg?t=1743634093",
+    "coop": true
   },
   {
     "appId": 3512790,
@@ -46837,8 +46837,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Lex Talionis A is a team-based, 4 player, couch co-op where aliens fight astronauts, drones, and bosses for revenge against humanity. Choose from four aliens with unique abilities and survive together in this 2D Run n' Gun Adventure.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512790/d7f96f304617af7902972269e666affd6ff1b57e/header.jpg?t=1743634033"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3512790/d7f96f304617af7902972269e666affd6ff1b57e/header.jpg?t=1743634033",
+    "coop": true
   },
   {
     "appId": 3433280,
@@ -47548,8 +47548,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Test drive the game with three chapters challenge in this prologue version. Manage your mini racer car shop, sell mini cars and spare parts, and unleash your creativity with custom builds. Test drive your creations on the race track before putting them up for sale.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3514410/d50ff5cfc0eb586341ee2ff6440855b7fc5a9958/header.jpg?t=1746520855"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3514410/d50ff5cfc0eb586341ee2ff6440855b7fc5a9958/header.jpg?t=1746520855",
+    "coop": false
   },
   {
     "appId": 3224320,
@@ -49438,8 +49438,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "The War Zone Crisis is a third person shooting game for online online combat on the Internet. The game supports remote online games through the steam platform. In the game, players play the roles of red and blue teams of anti-terrorism special forces。",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515180/header.jpg?t=1741108475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515180/header.jpg?t=1741108475",
+    "coop": false
   },
   {
     "appId": 1024120,
