@@ -161,7 +161,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/fec145328af8fb5c542fe3c5fdb54be84e988df4/header_alt_assets_11.jpg?t=1798612553",
     "coop": true
   },
   {
@@ -188,7 +188,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join now and take part in major battles on land, in the air, and at sea.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798531291",
     "coop": true
   },
   {
@@ -477,7 +477,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "A roguelite round-based co-op zombies FPS for 1 to 4 players. Survive endless hordes in brutalist procedurally generated map. Buy doors, hit the mystery box, upgrade your guns, and uncover the hidden ritual that wakes the Mother.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363350/784c36f86cb069bf42894c749dd912d177053669/header.jpg?t=1793763431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5363350/784c36f86cb069bf42894c749dd912d177053669/header.jpg?t=1798618675"
   },
   {
     "appId": 5166840,
@@ -594,7 +594,7 @@ export const verifiedGames: Game[] = [
     "genre": "Экшен · RPG · Открытый мир",
     "description": "Исследуйте фэнтезийный мир боевых искусств.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/8c2b5357b196ca9ed9674cbbcaf8129a1e0bba74/header_alt_assets_11.jpg?t=1798510272"
   },
   {
     "appId": 1607250,
@@ -638,7 +638,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The fate of Ember Technology is in your hands. With abounding hero build possibilities, dive into an epic journey with endless loot, adrenaline-pumping fights &amp; new seasonal contents.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/8239fb450914aadc70a6fe79e9583673acc2be5e/header.jpg?t=1794568224",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1974050/8239fb450914aadc70a6fe79e9583673acc2be5e/header.jpg?t=1798186659",
     "coop": true
   },
   {
@@ -656,7 +656,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Fishing Planet® is a highly realistic first-person online multiplayer fishing simulator. Developed by avid fishing enthusiasts to bring you the full thrill of actual angling on your PC. Free-to-Play and just a download away!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/7fb05c7345e028dfdfec90b07fd43dc0c19a7114/header_alt_assets_21.jpg?t=1797364012",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/header.jpg?t=1797364012",
     "coop": true
   },
   {
@@ -710,7 +710,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "War Robots is an online third-person 6v6 PvP shooter—we’re talking dozens of combat robots, hundreds of weapons combinations, and heated clan battles.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/acbef6f1eb00a8b589dba0c9752f582991608846/header.jpg?t=1797255600",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/acbef6f1eb00a8b589dba0c9752f582991608846/header.jpg?t=1798548473",
     "coop": true
   },
   {
@@ -719,7 +719,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "World of Tanks is a tactical action game with very different gameplay depending on the vehicle type and role. Aside from regular PvP, there are competitive and clan-based modes, special PvE and PvPvE events, and much more. Whether you play to dominate or just enjoy the ride, you'll fit right in.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1797596666",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1798627210",
     "coop": true
   },
   {
@@ -737,7 +737,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Enlisted, you are not only commanding a single soldier, but an entire squad! This MMO squad based shooter recreates the key battles of the bloodiest war of the 20th century, with hundreds of soldiers, tanks and aircraft taking part in each battle.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051620/eb4aa41d142617867beb388ace3c981677c4b6b6/header.jpg?t=1797333774",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2051620/eb4aa41d142617867beb388ace3c981677c4b6b6/header.jpg?t=1798192364",
     "coop": true
   },
   {
@@ -19171,8 +19171,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "ECH8 is a single-player narrative puzzle game about the mystery behind the disappearance of an entire species. Communicate with their past, decide their future. Will you find the truth in time, or are you doomed to repeat the same mistakes? The current release is Chapter 0, a free standalone demo.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529610/847c5f90fade49fbfb417141b47a4c1fa7d5379a/header.jpg?t=1778642759"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529610/847c5f90fade49fbfb417141b47a4c1fa7d5379a/header.jpg?t=1778642759",
+    "coop": false
   },
   {
     "appId": 4480890,
@@ -39043,8 +39043,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Wild Space is a turn-based strategy game where dice rolls determine your luck, but it's up to you how you use it. Use your dices wisely and be the quickest ship in space. Choose your path carefully and upgrade your ship along the way. Outwit your opponents and master the dice to claim victory!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3525350/40bf2a85db13378a0baf1d5b28c4e07a32d14a8d/header.jpg?t=1752510424"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3525350/40bf2a85db13378a0baf1d5b28c4e07a32d14a8d/header.jpg?t=1752510424",
+    "coop": false
   },
   {
     "appId": 3811810,
@@ -44213,15 +44213,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360570/2a4ab32271d0f628b78f5338d8a2a45580d5d637/header.jpg?t=1791311707"
   },
   {
-    "appId": 5243020,
-    "name": "Too Hot To Hold Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Grab the Ember and RUN! Hot potato with a TWIST. Try the free demo for up to 10 players, where tiny Tricksters must pass the burning Ember every 10 seconds while armed Wardens hunt them down and destroy it. Use abilities, wield guns, set traps, and scream at your friends in chaotic proximity chat.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243020/5872e55d2cec47667c19885c1d20b891156de508/header.jpg?t=1791463814"
-  },
-  {
     "appId": 5363390,
     "name": "Somnesis: The PSX Tapes Demo",
     "kind": "demo",
@@ -44589,15 +44580,6 @@ export const verifiedGames: Game[] = [
     "description": "Unleash the fighters of time once more for a showdown unlike no-other! Fight your way through different time periods, use your environment to your advantage and become the ultimate warrior!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301290/22a9d7a3c108a41bd5ead3b033cba93c09414edc/header.jpg?t=1791236895"
-  },
-  {
-    "appId": 5243250,
-    "name": "Snakez Arena Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243250/74a8703cfec51a73f1e84eb57c8df17e17459f80/header.jpg?t=1791235587"
   },
   {
     "appId": 5289080,
@@ -46792,8 +46774,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Strategically place turrets and build defenses to maximize your firepower against colossal Titans! Experiment with different setups, optimize your battlefield, and take down legendary creatures with the most efficient tactics. Every decision counts in this unique tower defense experience!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523390/a8f0aafde13c3b01984c61dc343d7e050895da21/header.jpg?t=1794321619"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523390/a8f0aafde13c3b01984c61dc343d7e050895da21/header.jpg?t=1794321619",
+    "coop": true
   },
   {
     "appId": 3384150,
@@ -47089,8 +47071,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Free To Play",
     "description": "Lingua Franca is a puzzle game all about taking pictures. Help a young girl capture an alien by finding the materials she needs to make her trap, photographing the world to get others to help her, and maybe even helping them along the way.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523800/4339ff035e72d74ecfdb2c57b64b64a0cbe21627/header.jpg?t=1744267825"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523800/4339ff035e72d74ecfdb2c57b64b64a0cbe21627/header.jpg?t=1744267825",
+    "coop": false
   },
   {
     "appId": 3573020,
@@ -47341,8 +47323,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The Gallery is a first-person puzzle game where every painting holds a secret. Explore a mysterious art museum, solve observation-based riddles, and unlock new rooms by deciphering clues hidden within the artwork. Will you uncover the truth behind the gallery?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529330/header.jpg?t=1792925632"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529330/header.jpg?t=1792925632",
+    "coop": false
   },
   {
     "appId": 3505800,
@@ -47827,8 +47809,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "The Valley is in trouble! It's infected by thrown out batteries. Plants are endangered by poisoned soil and hungry bugs munching on every leaf or branch they can find. Only young Plant Spirit can find the source of the harm. Fight bugs, collect and plant new seeds and seek allies to save the Valley!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3528640/header.jpg?t=1741682492"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3528640/header.jpg?t=1741682492",
+    "coop": false
   },
   {
     "appId": 3509740,
@@ -49366,8 +49348,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A fast-paced 2D hack-and-slash platformer where you battle through 7 levels and face off against two towering giants. Master precision combat, overcome deadly enemies, and reclaim a ruined island from the brink of collapse.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523260/header.jpg?t=1753111475"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3523260/header.jpg?t=1753111475",
+    "coop": false
   },
   {
     "appId": 2490330,
@@ -124349,15 +124331,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5242560,
-    "name": "Baby Peak Demo",
-    "kind": "demo",
-    "genre": "Adventure",
-    "description": "Baby Peak is a chaotic, physics-based multiplayer platform game where four babies race at the same time, and where reflexes and strategy collide. Your goal is simple: jump, climb, sabotage your rivals, and be the first to reach the golden pacifier. Explore the party modes and different levels.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5242560/b0f85e2e5f50374cf1897e8718897027023789a3/header.jpg?t=1789508307",
-    "coop": true
-  },
-  {
     "appId": 2633210,
     "name": "Catch Them Sweetie",
     "kind": "free",
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Fracture Field is an incremental quarry mining game. Shatter rocks with timed swings then invest your earnings into upgrades. Build a fleet of drones to automate your empire, bomb tough layers, and unlock powerful prestige upgrades on your journey to master the quarry.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4310820/fdeb068e640262a1b04043212ccfc443ec6dcf37/header.jpg?t=1787191370",
+    "coop": false
+  },
+  {
+    "appId": 3848360,
+    "name": "Snakez Arena",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Snakez Arena is a 2.5D platformer shooter with it's unique movement, projectile characteristics and includes multiple game modes! Download now to try out the bulllet hell!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3848360/3fdbd37c87313c32502ea82824b6d179a07e0a37/header.jpg?t=1796064244",
+    "coop": true
+  },
+  {
+    "appId": 531190,
+    "name": "HEBEREKE!: March! Red Army Girls' Brigade",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "On September 1939,The biggest war in the history, WWII broke out.You are a commander of Soviet Union Independent Girl Brigades.Fight over 5 years battle against Nazi, and bring Victory to the mother country!Урааааааааааааа!!!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/531190/header.jpg?t=1792297256",
+    "coop": false
+  },
+  {
+    "appId": 523680,
+    "name": "Honey Rose: Underdog Fighter Extraordinaire",
+    "kind": "free",
+    "genre": "Action",
+    "description": "One student, two lives and six months to go. This year, Red must meet her idol Big Blue in the ring and make it to the top of the masked fighting tournament. Her dream will come true... as long as she also graduates!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/523680/header.jpg?t=1478020022",
     "coop": false
   }
 ];
