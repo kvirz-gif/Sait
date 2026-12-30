@@ -1169,7 +1169,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_31.jpg?t=1797341176",
     "coop": true
   },
   {
@@ -1178,7 +1178,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Zenless Zone Zero is HoYoverse’s brand-new urban fantasy ARPG. Players act as &quot;Proxies&quot; who explore Hollows alongside a wide range of unique Agents, fighting enemies, and completing commissions on their journey to unveil the mysteries behind New Eridu.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_5.jpg?t=1797493626"
   },
   {
     "appId": 2073620,
@@ -1186,7 +1186,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arena Breakout: Infinite is a high-stakes tactical extraction shooter where every decision matters. Fight, loot, and extract—or lose it all. With stunningly realistic visuals, lifelike sound, and unforgiving PvPvE combat, every raid is a gamble between glory and ruin.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1797596315",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1798513239",
     "coop": true
   },
   {
@@ -1195,7 +1195,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to Heartopia, a multiplayer life simulation game crafted for creativity, freedom, and peace. Build your dream home, explore a wide range of hobbies, and forge warm connections with friends in a town full of endless possibilities.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025700/2228fe487077813485fe804a4f8311c289d69901/header_alt_assets_1.jpg?t=1794428767"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025700/3f6e9843f6a4b5158533d4fdba2f7931ff473a6d/header_alt_assets_1.jpg?t=1798632841"
   },
   {
     "appId": 4732690,
@@ -1238,7 +1238,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Dive into the legends of the Far East in NARAKA: BLADEPOINT; team up with friends in fast-paced melee fights for a Battle Royale experience unlike any other. Find your playstyle with a varied cast of heroes with unique skills. More than 40 million players have already joined the fray, play free now!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/b234eaa9204865d85fd861ae8d7ff5e77d0bc25b/header.jpg?t=1798653946",
     "coop": true
   },
   {
@@ -1320,7 +1320,7 @@ export const verifiedGames: Game[] = [
     "genre": "RPG",
     "description": "Guide your star-kissed Saviors.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/e2601b8f08af778847a964c321f5354bce21ad1e/header.jpg?t=1794966045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609080/e2601b8f08af778847a964c321f5354bce21ad1e/header.jpg?t=1798098390"
   },
   {
     "appId": 3199170,
@@ -31415,15 +31415,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268090/22061d77059ecd990a1e99aa480c9e712892976e/header.jpg?t=1792560119"
   },
   {
-    "appId": 5243830,
-    "name": "Path of Damned Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "A roguelike where combat is a slot machine you build yourself. Weapons, shields, and potions are reel symbols: every spin hits, heals, and grants armor. Pack your bag, spend souls on talents, and hunt the Source on a cursed island.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243830/7dbb2d07635c890544b0a9eb8f9f78460896ead7/header.jpg?t=1797358033"
-  },
-  {
     "appId": 5337720,
     "name": "Mewtations: Dogma Demo",
     "kind": "demo",
@@ -43318,8 +43309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Type like your life depends on it in Warhammer 40,000: Boltgun – Words of Vengeance! Smite the enemies of the Emperor with every keystroke spelling their demise. But every typo could mean the difference between life and death.   ",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533730/0e9b05a56bcf16632601c3f2300178cd434d69f9/header.jpg?t=1778672643"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533730/0e9b05a56bcf16632601c3f2300178cd434d69f9/header.jpg?t=1778672643",
+    "coop": false
   },
   {
     "appId": 2918300,
@@ -43363,8 +43354,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Art House is a 2D puzzle platformer in which you play as a woman who gets trapped with her children inside the paintings of her recently deceased mother. Navigate through painting rips and use a magical paintbrush to escape and come to terms with your grief.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532010/6a4a296249b53f52ecf193ee01b90077b3e366b3/header.jpg?t=1771266374"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532010/6a4a296249b53f52ecf193ee01b90077b3e366b3/header.jpg?t=1771266374",
+    "coop": false
   },
   {
     "appId": 3627450,
@@ -45199,8 +45190,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Chaos Classroom is an action-roguelite, bullet-heaven where the player selects a team to fight hordes of make-believe enemies in an imaginative dream version of the school, with the option of swapping between different students as they try to make it to the end of each week.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532300/f971be947fefbb6a4c99c53e24acd4455793fd1b/header.jpg?t=1746637606"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532300/f971be947fefbb6a4c99c53e24acd4455793fd1b/header.jpg?t=1746637606",
+    "coop": false
   },
   {
     "appId": 3674170,
@@ -46153,8 +46144,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "an action physics-destruction-based infinite runner where you smash into walls at high speeds in order to accumulated multipliers and points. THIS IS NOT A RACING GAME! See how you stack against other players with our leaderboards (on mobile only for now)",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533650/fe7bbd43d9b7b015295928f7768d2f2a5bc6de42/header.jpg?t=1745096562"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533650/fe7bbd43d9b7b015295928f7768d2f2a5bc6de42/header.jpg?t=1745096562",
+    "coop": false
   },
   {
     "appId": 3607790,
@@ -46999,8 +46990,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "ファイヤーエムブレイスII～中年と希望の光～ is a single player, the 1990s style game. The pixel art and retro BGM makes you nostalgic. Finally your goal is to reach a map where has the demon castle. Explore lots of maps and progress the story, and then defeat the demon king.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533130/header.jpg?t=1743433426"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533130/header.jpg?t=1743433426",
+    "coop": false
   },
   {
     "appId": 2778430,
@@ -47440,8 +47431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "An action survival game where you have to defend your snacks from wildcats. Hit them with water balloons to turn them away and save your snack stash, or turn to vending machines if you find yourself running low.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533660/d586085ac9c35dfa24163a019462d16622c73ea4/header.jpg?t=1742763699"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3533660/d586085ac9c35dfa24163a019462d16622c73ea4/header.jpg?t=1742763699",
+    "coop": false
   },
   {
     "appId": 2320890,
@@ -47665,8 +47656,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In this top-down, turn-based resource strategy game, you and fellow pioneers set out to start your own towns in a newly discovered region. Be the first to dominate the land and lay claim to the entire area.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531790/header.jpg?t=1741885346"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3531790/header.jpg?t=1741885346",
+    "coop": true
   },
   {
     "appId": 3530200,
@@ -47674,8 +47665,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Challenge the limits of your knowledge! This is an exciting trivia competition game with millions of questions waiting for you to conquer. Come join the challenge—who will become the ultimate King of Knowledge?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530200/header.jpg?t=1741880680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530200/header.jpg?t=1741880680",
+    "coop": false
   },
   {
     "appId": 2973410,
@@ -134902,6 +134893,15 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "One student, two lives and six months to go. This year, Red must meet her idol Big Blue in the ring and make it to the top of the masked fighting tournament. Her dream will come true... as long as she also graduates!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/523680/header.jpg?t=1478020022",
+    "coop": false
+  },
+  {
+    "appId": 4303790,
+    "name": "Acrolyte Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Acrolyte is a 2D action-adventure platformer which brings the player through vast, mysterious alien landscapes. Awaken from your dying rest in an endless pursuit of revenge against ancient forces beyond your own comprehension.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303790/60fba8a2b7f53f8fe8fe2bb0b678c1f38684ef1d/header.jpg?t=1769186911",
     "coop": false
   }
 ];
