@@ -3075,7 +3075,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Easy to learn, hard to master. A simple &amp; free RTS game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902430/f63883b7f584a5877c88c10b89119127b3360f14/header.jpg?t=1789485027"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902430/f63883b7f584a5877c88c10b89119127b3360f14/header.jpg?t=1798646853"
   },
   {
     "appId": 5045040,
@@ -3152,7 +3152,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "MIR4 is a free-to-play open world K-fantasy MMORPG that can be cross-played on both PC and mobile devices. MIR4 is full of action and features numerous large scale clan PVP battles. Join now and become a legend.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623660/header.jpg?t=1720200587",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623660/header.jpg?t=1798433493",
     "coop": true
   },
   {
@@ -3180,7 +3180,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Poker Fate is an anime-style Texas Hold'em game featuring beautiful heroines. It combines easy-to-learn tutorials for beginners, high-stakes duels for top players, and a variety of thrilling tournaments. Join now and uncover the cards of your destiny with us!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4042800/a4cc841bb00ccf1fbd37bbdf481476f4d8212628/header_alt_assets_0.jpg?t=1795316859"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4042800/a4cc841bb00ccf1fbd37bbdf481476f4d8212628/header_alt_assets_0.jpg?t=1798728606"
   },
   {
     "appId": 99910,
@@ -3215,7 +3215,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Tiny cats have moved into your desktop. They pad around the screen, bat at your cursor, curl up to sleep somewhere, and suddenly break into a sprint in the middle of the night. Dote on their delightfully cat-like antics. Adopt two cats for free.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/cf2126ccdcc3a0e322cfa784547eefe1004f4ad0/header.jpg?t=1797441120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/cf2126ccdcc3a0e322cfa784547eefe1004f4ad0/header.jpg?t=1798722334"
   },
   {
     "appId": 3446920,
@@ -3358,7 +3358,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Fantasy comes alive in this vast yet cozy free-to-play MMORPG! Choose between 4 classes and 8 subclasses, explore hundreds of locations, thousands of quests, dive into varied PvE and PvP modes, enter the unique vibrant world, and trade with other players. Play, explore, fight and be victorious!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/216ed73556b1145893cd6f2e3cf1d609c7117c6b/header_alt_assets_7.jpg?t=1797319730",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2962300/1be53249b213823057ca11ae02a07a17bf09cbd9/header.jpg?t=1797319730",
     "coop": true
   },
   {
@@ -3430,7 +3430,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Jump into this free‑to‑play looter‑shooter RPG featuring tactical combat, deep progression, and an exclusive canon storyline, playable solo or with friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749720/12fc147a7c441d488c708693e64fc4f30e57d8e4/header_alt_assets_1.jpg?t=1796114901"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749720/1d49ae3163dfd9dfcb6ba31ddbdf32fb67046d06/header.jpg?t=1796114901"
   },
   {
     "appId": 1182020,
@@ -3573,7 +3573,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Operation: Harsh Doorstop is the ultimate, free to play, tactical shooter sandbox. Play singleplayer, multiplayer, or co-op modes and explore thousands of community-created maps, weapons, and vehicles via the Steam Workshop. Created by developers of the cancelled Project Reality 2 project.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736590/f97103050391e071a864ddd748e3c3f32b6ebe7d/header.jpg?t=1779659854",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736590/f97103050391e071a864ddd748e3c3f32b6ebe7d/header.jpg?t=1798415403",
     "coop": true
   },
   {
@@ -3617,7 +3617,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/2f5609eb0fdd454949f51f73f52aab9e0220ec49/header.jpg?t=1795404491",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/2f5609eb0fdd454949f51f73f52aab9e0220ec49/header.jpg?t=1798169483",
     "coop": true
   },
   {
@@ -12835,8 +12835,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "A dark fantasy roguelite deckbuilder where cards evolve as you play. Build lethal synergies, adapt your deck before every battle, and fight through a demon-ravaged world of brutal tactical choices.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548260/1a88ad3288c05f9cebade58032eaf0d26f524e28/header.jpg?t=1784361018"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548260/1a88ad3288c05f9cebade58032eaf0d26f524e28/header.jpg?t=1784361018",
+    "coop": false
   },
   {
     "appId": 4845540,
@@ -34309,8 +34309,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Take on the role of Dan Tern, a young man in whom the consciousness of Mikołaj Fern—a man from five hundred years ago—has awakened. Discover the mysteries of the past, confront the curse that haunts him, and conclude a story that never reached its end.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3546540/797d6abff31aaa7a2eccbab7306e426f7912947a/header.jpg?t=1759253627"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3546540/797d6abff31aaa7a2eccbab7306e426f7912947a/header.jpg?t=1759253627",
+    "coop": false
   },
   {
     "appId": 3618010,
@@ -41797,8 +41797,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Defy gravity in Inverta, a 2.5D puzzle-platformer set in a ruined world. Flip between surfaces, solve mind-bending puzzles, and uncover apocalyptic secrets. A unique challenge awaits!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3550930/1ba8c820e20f8ce1590e6d2dc3db672e5f14efe9/header.jpg?t=1754555240"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3550930/1ba8c820e20f8ce1590e6d2dc3db672e5f14efe9/header.jpg?t=1754555240",
+    "coop": false
   },
   {
     "appId": 2602410,
@@ -42634,8 +42634,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A tense survival horror game where you must explore a dark, ever-changing hotel, solve puzzles, and evade a relentless killer. Every playthrough is unique, with randomized environments and unpredictable dangers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548140/2fe3255ec34aea8187fb33ba75dca8a80ebd63a7/header.jpg?t=1763168634"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548140/2fe3255ec34aea8187fb33ba75dca8a80ebd63a7/header.jpg?t=1763168634",
+    "coop": false
   },
   {
     "appId": 3689490,
@@ -42940,8 +42940,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;My Life with You&quot; is a STORY DRIVEN experience that follows the journey of a young SINGLE MOM who must BALANCE life's challenges while raising her child. An emotional journey focused on the BOND BETWEEN MOTHER AND CHILD, marked by obstacles, growth, and love.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3544930/3058df0a217dcebff56155a93ae147fe577bd345/header.jpg?t=1748525517"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3544930/3058df0a217dcebff56155a93ae147fe577bd345/header.jpg?t=1748525517",
+    "coop": false
   },
   {
     "appId": 3708130,
@@ -46585,8 +46585,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Wardoll is wargame campaign that you play as a doll on a commander vs commander game mode. Build, spawn toy soldiers and send them to battle! In a top down perspective you can experience a backyard battle with riflemans, tanks and AT but also your doll has a special gun that you can use.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3547830/c641494137331454e3bfd9efd3c60807070148ba/header.jpg?t=1746876063"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3547830/c641494137331454e3bfd9efd3c60807070148ba/header.jpg?t=1746876063",
+    "coop": false
   },
   {
     "appId": 3585650,
@@ -46731,15 +46731,6 @@ export const verifiedGames: Game[] = [
     "description": "A mysterious bracelet, familiar dreams, and Zhi An, a male college student who just got a girlfriend, now faces a sudden appearance of a lover (male) from his past life. How should he choose? What is the hidden abnormality beneath the surface of everyday life?",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3584100/bf25d722d9e753ec5fe639364713ed78feab5c44/header.jpg?t=1750346432"
-  },
-  {
-    "appId": 3549310,
-    "name": "Magic Madness VR",
-    "kind": "free",
-    "genre": "Action",
-    "description": "Magic Madness VR is a free-to-play multiplayer game where magic is in YOUR hands! Pick your hero, master five powerful elements, and jump into action-packed PvP battles. Draw spells, dodge attacks, and outsmart your rivals in a world where anything can happen. READY, SET, CAST!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/f17eb511fe0656506824ddbc21e754f3cac951bb/header.jpg?t=1797860946"
   },
   {
     "appId": 3542960,
@@ -47593,8 +47584,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "&quot;Stella: into the Shadow&quot; is a dark mystical story. When Stella's friend disappears, her life transforms into a detective mystery. Working at a nightclub, forging new connections, and uncovering the city's secrets will force her to reevaluate everything: from those around her to her very self.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3552560/2352772a89d68e8342e26385757f1177eed068ac/header.jpg?t=1794899338"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3552560/2352772a89d68e8342e26385757f1177eed068ac/header.jpg?t=1794899338",
+    "coop": false
   },
   {
     "appId": 3426790,
@@ -134903,5 +134894,14 @@ export const verifiedGames: Game[] = [
     "description": "Mushroom Forest Demo is a simple and fun 2D platformer for children and all ages. Play as a small mushroom exploring the forest across 10 short stages filled with light challenges, basic jumping, and small puzzles. Meet friendly characters and discover the beginning of the story.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4220250/639a5cb37a6ab0fe63b01437f342f098c9ac8ada/header.jpg?t=1793617568",
     "coop": false
+  },
+  {
+    "appId": 458970,
+    "name": "Intruder Alert: Ixian Operations",
+    "kind": "free",
+    "genre": "Free To Play",
+    "description": "Intruder Alert is an science-fiction RTS having 6 totally different factions. It contains a single-player campaign, local LAN multiplayer, simple single player games and special challenges like Tower Defense.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/458970/header.jpg?t=1578251042",
+    "coop": true
   }
 ];
