@@ -2134,8 +2134,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Exciting quiz game where you can test your knowledge, compete with friends and smart bots, and explore a variety of topics!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3553500/header.jpg?t=1786314452"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3553500/header.jpg?t=1786314452",
+    "coop": true
   },
   {
     "appId": 2081880,
@@ -3724,7 +3724,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Skillshot City is a chaotic battle royale with roguelite skill builds and infinite revives. Level up fast, create ridiculous skill combos on the fly, and unleash them on cops, cars and other players. If you die, keep fighting outside the circle and try to revive before the final showdown!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/a996842f7ae2b8abb769548653b2ef8e318409ab/header.jpg?t=1797594712",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/a996842f7ae2b8abb769548653b2ef8e318409ab/header.jpg?t=1798706688",
     "coop": true
   },
   {
@@ -3903,7 +3903,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Battle Teams 2 is a fast-paced multiplayer tactical shooter with Asian aesthetics. PvP offers action-packed game modes set in a rigorously balanced competitive gameplay environment. Cooperative PvE gameplay throws you and your friends into wave after wave of merciless adversaries.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969870/header.jpg?t=1795589007",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969870/header.jpg?t=1798603199",
     "coop": true
   },
   {
@@ -3983,7 +3983,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "The marble racing game your chat plays with you. Viewers type !play to drop in as their own marble, then race, battle, tilt and survive across dozens of tracks and modes. Stream it to your community, race on your own, or team up with friends. Free to play. Let's roll!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1793132119",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1798517258",
     "coop": true
   },
   {
@@ -4063,7 +4063,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Take over the control of one of the mighty nations during the times of World War 2 in this persisting long-term strategy game. Conquer provinces, forge alliances and build up your economy in real-time. Research top secret weapons of World War 2 and become the one true superpower!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/672680/692332dc6ec975b27c7540316543db8d66b6f408/header.jpg?t=1745932955",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/672680/692332dc6ec975b27c7540316543db8d66b6f408/header.jpg?t=1798462572",
     "coop": true
   },
   {
@@ -23905,8 +23905,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The anime waifu platform-fighter you never knew you needed!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556600/header.jpg?t=1773291705"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556600/header.jpg?t=1773291705",
+    "coop": true
   },
   {
     "appId": 2806140,
@@ -30187,8 +30187,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Welcome to the Brokeville! Grind your way to the top through jobs, deliveries, bicycle races, and risky crypto trades. Buy, customize, and sell cars &amp; motorcycles for profit. Build your own businesses, manage them, and hire staff to grow your empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3555430/38cd521a766d1e511ebcaebca221b443ab2a76fa/header.jpg?t=1784576582"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3555430/38cd521a766d1e511ebcaebca221b443ab2a76fa/header.jpg?t=1784576582",
+    "coop": false
   },
   {
     "appId": 3668910,
@@ -43093,8 +43093,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Cauldron Chaos is a multiplayer party game where you control a jelly-boned wizard in chaotic deathmatches. Use magic wands, explosive potions, and quick thinking to outlast your opponents and claim the crown as the ultimate wizard!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554350/62c0895daef3a0f6c660bc9d30ab8f6790a666e0/header.jpg?t=1748376738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554350/62c0895daef3a0f6c660bc9d30ab8f6790a666e0/header.jpg?t=1748376738",
+    "coop": true
   },
   {
     "appId": 3660700,
@@ -45226,8 +45226,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A broke college student accidentally takes a job from a mysterious Magic Academy—oops. Now you’re stuck solving magical mishaps, meeting NPCs, collecting odd materials, and summoning monsters to survive this chaotic campus.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3555890/cee459beb48636a66c49721f05edf1089598f31c/header.jpg?t=1746552324"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3555890/cee459beb48636a66c49721f05edf1089598f31c/header.jpg?t=1746552324",
+    "coop": false
   },
   {
     "appId": 3613610,
@@ -45352,8 +45352,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Poly-Vinyl Pests! takes place many years in the future, where humans are long gone but plastics still litter the earth. Play as two ants from rival colonies in this twin-stick shooter to both squash plastic-laden pests and to prove the superiority of your colony!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554420/1312628bdbd86bf262531787cf20432f9e7bd336/header.jpg?t=1746219300"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554420/1312628bdbd86bf262531787cf20432f9e7bd336/header.jpg?t=1746219300",
+    "coop": true
   },
   {
     "appId": 3622510,
@@ -45811,8 +45811,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Reel Run is a 3D arcade-style hack and slash that puts players in the lead roles of popular movie archetypes. In this action-packed game, players face off against hordes of enemies across multiple genre-themed levels, each styled to emulate the film’s era while keeping a fun, arcade-like energy.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554130/619b1ed7ef8d02aa744d3a1a46e5fbc49bdf3f12/header.jpg?t=1758925123"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554130/619b1ed7ef8d02aa744d3a1a46e5fbc49bdf3f12/header.jpg?t=1758925123",
+    "coop": false
   },
   {
     "appId": 2956790,
@@ -46504,8 +46504,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "&quot;The bright path&quot; is a 45 minutes long educational interactive computer game for Windows which you can use to familiarize yourselves or other unexperienced youngsters with the topics of dangers of drug abuse, addiction and active citizenships in your communities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554930/4bcc1177c018d12dd614bcc2b58589663e74d0bd/header.jpg?t=1747318049"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3554930/4bcc1177c018d12dd614bcc2b58589663e74d0bd/header.jpg?t=1747318049",
+    "coop": false
   },
   {
     "appId": 3289210,
