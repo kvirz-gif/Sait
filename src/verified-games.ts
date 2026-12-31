@@ -2561,7 +2561,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "You are a pawn in an endless but not always fair chess world. Enslave your enemies and turn them into slaves. Build your own army. On the path to glory you will face alcoholism, alligators and ludomania. Test your luck in OVERCHESS.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/40035c51bf9a179775211a600c1c7ee6d0b1a65d/header.jpg?t=1797976511"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606670/40035c51bf9a179775211a600c1c7ee6d0b1a65d/header.jpg?t=1798493277"
   },
   {
     "appId": 4694840,
@@ -2601,7 +2601,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Simulation",
     "description": "A Papers, Please-style medical bureaucracy sim. You're a fresh graduate assigned to a small-town clinic. Diagnose patients, spot fake referrals, refuse pushy pensioners. Every decision shapes your reputation. Five days, twenty-five lessons in saying &quot;no&quot;.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725710/3909c46deadd645cf4d25dc83b00cf1830e26052/header.jpg?t=1797521725"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725710/3909c46deadd645cf4d25dc83b00cf1830e26052/header.jpg?t=1798553560"
   },
   {
     "appId": 4683040,
@@ -2665,7 +2665,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Die Deep is an action game focused purely on the confrontation with your enemies. No exploration, no puzzles, The only core is Combat. One reckless move or greedy strike, and it’s all over. Answer the silent call of the abyss. Descend into the depths to find your forgotten desires.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4267580/6ba067c1de58932eb508f9d83a70b0922bad4fbf/header.jpg?t=1797244738"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4267580/6ba067c1de58932eb508f9d83a70b0922bad4fbf/header.jpg?t=1798421137"
   },
   {
     "appId": 4237760,
@@ -2740,7 +2740,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The level hides when you move in this skill-based action game. Scan the level, then step into the dark. Dodge deadly threats, outmaneuver enemies, and defeat brutal bosses to reclaim the stolen sun. No map. No safety. Just your skill. Demo Out Now!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4183290/869eff988d7d787919361111019d88ba4817acc4/header.jpg?t=1797609370"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4183290/869eff988d7d787919361111019d88ba4817acc4/header.jpg?t=1798282134"
   },
   {
     "appId": 4184150,
@@ -41563,8 +41563,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Sugar &amp; Rolling Stone&quot; is a retro style side view puzzle game. Control the explorer Rolling Stone and help Sugar, a girl with a magical key, reach the locked door safely. Use various objects to create paths, solve puzzles, and enjoy their adventure!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542910/0fca6739463a594abddd567f03cc974e98fada47/header.jpg?t=1771503757"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542910/0fca6739463a594abddd567f03cc974e98fada47/header.jpg?t=1771503757",
+    "coop": false
   },
   {
     "appId": 3487180,
@@ -42445,8 +42445,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Gamble with your friends in a game of dice! Bet on the total number of dice with a specific value on the table, while you can only see your dice. Using various items and magic dice, outluck your friends or figure out an impossible-to-lose strategy!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3541650/fc83240b3c0b80e870bd71f2f577b5ffaf9fb832/header.jpg?t=1749197307"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3541650/fc83240b3c0b80e870bd71f2f577b5ffaf9fb832/header.jpg?t=1749197307",
+    "coop": true
   },
   {
     "appId": 3669540,
@@ -46747,8 +46747,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "RPG",
     "description": "Choyo Girl Lilina 2 is an RPG game about the training journey of a 16-year-old magical girl. Embark on an adventure through various villages, hunt monsters, and purchase better items from shops.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542960/header.jpg?t=1747036557"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542960/header.jpg?t=1747036557",
+    "coop": false
   },
   {
     "appId": 3523390,
@@ -47188,8 +47188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "One Map is an online shooter where the entire world fights in the same never-ending battle. No lobbies, no waiting, just instant action. The dynamic map adjusts to the player count, ensuring non-stop combat. Survive, compete, and help break the world record for the most players online in a game.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542780/1539046934acb4599f7d61ea165c3f98b5b635a1/header.jpg?t=1793310071"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3542780/1539046934acb4599f7d61ea165c3f98b5b635a1/header.jpg?t=1798522804",
+    "coop": true
   },
   {
     "appId": 1657090,
@@ -56451,15 +56451,6 @@ export const verifiedGames: Game[] = [
     "description": "OPEN THE DOOR! Question your sanity in this first person exploration and puzzle game. Discover a place where anything you can dream of might just be a door away from you. Go on. Open the door. It's as simple as that!",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209520/1525a726b6fedb8ebda7e45289b1e6db5c6e6911/header.jpg?t=1790337191"
-  },
-  {
-    "appId": 5247350,
-    "name": "Fablery Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247350/2d622f7bd568bbd16c04fdebc1e8b93754c548f5/header.jpg?t=1790002810"
   },
   {
     "appId": 5186610,
@@ -134902,6 +134893,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A magical, dreamy adventure starring Amihailu Dugashoba and her friends! You'll wander the echoey and endless halls and spooky painting worlds to solve the mystery and escape the fantasy world. Or you would solve the mystery... if anything Amihailu said made a grain of sense!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/497090/header.jpg?t=1471997833",
+    "coop": false
+  },
+  {
+    "appId": 4220250,
+    "name": "Mushroom Forest Demo",
+    "kind": "demo",
+    "genre": "Adventure",
+    "description": "Mushroom Forest Demo is a simple and fun 2D platformer for children and all ages. Play as a small mushroom exploring the forest across 10 short stages filled with light challenges, basic jumping, and small puzzles. Meet friendly characters and discover the beginning of the story.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4220250/639a5cb37a6ab0fe63b01437f342f098c9ac8ada/header.jpg?t=1793617568",
     "coop": false
   }
 ];
