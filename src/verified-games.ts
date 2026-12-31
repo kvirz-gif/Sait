@@ -1678,7 +1678,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Starward is a 3D fighting game that integrates mecha girls and classic GVG combat gameplay, with 1V1 and 2V2 mode as the core gameplay.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764370/b17f646aff6fee390fce8f56be20b013bcd5e3a6/header.jpg?t=1798096351",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764370/b17f646aff6fee390fce8f56be20b013bcd5e3a6/header.jpg?t=1798161188",
     "coop": true
   },
   {
@@ -1732,7 +1732,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Бесплатная игра",
     "description": "Play Together is a popular casual social networking game enjoyed by players worldwide. Express yourself through character customization, decorate your home and host Home Parties for a fun time with friends. Enjoy tons of content with friends from all across the globe!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198850/b3aeeda43b27534a23d438597b503db64b792933/header.jpg?t=1796867833",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3198850/b3aeeda43b27534a23d438597b503db64b792933/header.jpg?t=1798414651",
     "coop": true
   },
   {
@@ -1741,7 +1741,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Phantasy Star Online 2 New Genesis is a free-to-play action MMO. Join players around the world to explore the planet Halpha and fight in epic battles as ARKS Defenders! Unleash your imagination with our ultimate character creation experience and creative spaces to create your own phantasy.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_22.jpg?t=1796283673",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_23.jpg?t=1796283673",
     "coop": true
   },
   {
@@ -1786,7 +1786,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "As the commandant of the Gray Raven squad, you must assemble the most powerful Construct soldiers ever created and lead them into battle. Uncover the dark truths behind the Punishing Virus, push back the Corrupted, and reclaim Earth in this stylish, high-octane action RPG.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/9fef96485b598d7e3db5fcdab4fbcbc6c2643502/header.jpg?t=1797473898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/9fef96485b598d7e3db5fcdab4fbcbc6c2643502/header.jpg?t=1798105643"
   },
   {
     "appId": 319630,
@@ -1821,7 +1821,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Shakes &amp; Fidget is a hilarious fantasy role-playing satire and at the same time, an award-winning RPG! Sounds crazy? With over 50 million enthusiastic players, it ranks among the most celebrated online role-playing games worldwide!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438040/e4c5291ce1d6b39348ffd93ba6cb62763676bd2e/header_alt_assets_1.jpg?t=1797418977",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438040/header.jpg?t=1797418977",
     "coop": false
   },
   {
@@ -1983,7 +1983,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Idle or play whenever and wherever you want. Customize the looking of your favorite Angels. Automatically accumulate resources all the time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1797841682",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1333350/b2a0327ac1c3cca20f2ad7225d9b0f9a985c6a34/header.jpg?t=1798441129",
     "coop": true
   },
   {
@@ -2180,7 +2180,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Warface is a tactical team-based shooter featuring four classes, 14 PvP modes, and engaging PvE missions. Join millions of players, build and customize your arsenal from over 300 weapons, and claim victory with your team. Fight hard!",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/053130ff106d5a14acf3328aef5475ee71cc7b65/header_alt_assets_7.jpg?t=1797839749"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889960/80a00e936ec1c1ac05643c464a32621922fcfedf/header.jpg?t=1797839749"
   },
   {
     "appId": 2923300,
@@ -2269,7 +2269,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Turn massive asteroids into absolutely nothing! Mine, break, and dismantle procedurally generated space rocks from 100% to 0%. Collect valuable resources, upgrade your mining ship, deploy drones, and automate your operation in this satisfying space-mining incremental.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504190/06473e9c46de2bb4bfee1847fd0a95dadef75455/header.jpg?t=1797363242"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504190/554dd853504cc4150b1e5e8b71743bc11a30eee5/header.jpg?t=1798486383"
   },
   {
     "appId": 784950,
@@ -2277,7 +2277,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "This Long Term Strategy Game lets you take control of the armed forces of your nation. Become responsible for its military expansion, technological research and economic development. Form alliances and wage total war for global dominance on the battlefields of World War 3.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784950/bea2b86e87bee0be55a37177fa182d6d4528db0a/header.jpg?t=1746017605",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784950/bea2b86e87bee0be55a37177fa182d6d4528db0a/header.jpg?t=1798462705",
     "coop": true
   },
   {
@@ -28801,8 +28801,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "《浮空秘境》是一款经典日式RPG像素风休闲放置游戏。传说中光之女神缔造了神圣的埃蒙大陆，然而这里的魔法文明正悄然被恶念侵蚀，蛰伏千年的魔王即将复苏。纷乱的时空下，一个光怪陆离的梦开启了你尘封的记忆，你开始回想起遥远时光里的一切：在那片被战火倾轧的千疮百孔的大陆上，一直有一个坚毅背影引领人们走向光明，而那个背影就是身为执行者的“你”！ 记忆复苏意味着封印的松动，浮空大陆的沉浮命运再次交到了你的手中。面对即将来临的风雨，身处风暴中心的你将做出怎样的抉择……",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540640/17d22247a5904057473f8f24a17234abfbd34667/header.jpg?t=1766391086"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540640/17d22247a5904057473f8f24a17234abfbd34667/header.jpg?t=1766391086",
+    "coop": true
   },
   {
     "appId": 4218460,
@@ -34723,8 +34723,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hide, seek, and outsmart your opponents in PropWiz — a fast-paced multiplayer party-game. Use clever movement, quick thinking, and special abilities to claim your victory.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539580/0f6cec890d057dc03bdaa6ff0f9a1b1332bcb2ce/header.jpg?t=1775225472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539580/0f6cec890d057dc03bdaa6ff0f9a1b1332bcb2ce/header.jpg?t=1775225472",
+    "coop": true
   },
   {
     "appId": 3749270,
@@ -37756,8 +37756,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "This game includes RPG content such as exploration, self building teams, battles, and growth, as well as multiplayer gameplay such as interacting with other players, forming guilds, and competing in battles.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540830/header.jpg?t=1754622208"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540830/header.jpg?t=1754622208",
+    "coop": true
   },
   {
     "appId": 3833930,
@@ -39576,15 +39576,6 @@ export const verifiedGames: Game[] = [
     "description": "Caravan Bazar is a chaotic co-op physics adventure in a procedurally generated world. Find precious loot, load it into your cart, punch gnomes, fight trolls, repair broken wheels. Try to survive and reach the end. Complete missions, fly on gliders and live the life of a goblin.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146050/2dc8924c438d00361e99b71376b3a2635e741569/header.jpg?t=1791551653"
-  },
-  {
-    "appId": 5245450,
-    "name": "Tattie Bogle Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245450/23a1c6fb1ebce3949e3e2ac01c795878ab9989fc/header.jpg?t=1791458218"
   },
   {
     "appId": 5235120,
@@ -43390,8 +43381,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Command your AI squad using natural language, lead them into intense multiplayer battles, and dominate the battlefield across game modes like CTF, TDM, and Demolition!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3541450/ee42f6a0c745033866694af66ec904e917318a26/header.jpg?t=1791671548"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3541450/ee42f6a0c745033866694af66ec904e917318a26/header.jpg?t=1791671548",
+    "coop": true
   },
   {
     "appId": 3666160,
@@ -46243,8 +46234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Massively Multiplayer",
     "description": "Vampire Masters an immersive, strategy-driven RPG that invites players to step into the dark, thrilling world of vampire supremacy. As a Vampire Master, you will command an army of undead, conquer powerful realms, and build an empire under the cover of night.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540500/fe12a3bba4ac96b620622067a5b51f45b797f703/header.jpg?t=1777368199"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3540500/fe12a3bba4ac96b620622067a5b51f45b797f703/header.jpg?t=1777368199",
+    "coop": false
   },
   {
     "appId": 3569510,
@@ -47098,8 +47089,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Echoes of the Architects is a fast-paced real-time strategy game where creativity drives victory. Design modular, programmable units to build your perfect army. Adapt and outsmart your opponents in dynamic skirmishes that reward tactical precision, ingenuity, and strategic mastery.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3537830/header.jpg?t=1754048832"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3537830/header.jpg?t=1754048832",
+    "coop": true
   },
   {
     "appId": 3439740,
@@ -47503,8 +47494,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Run your own conveyor belt sushi restaurant. Make sushi, serve customers, process payments, clean tables, hire staff, and design your restaurant’s conveyor belt. Set your own prices, manage troublesome customers, and expand your sushi restaurant.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539020/header.jpg?t=1744879680"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3539020/header.jpg?t=1744879680",
+    "coop": false
   },
   {
     "appId": 2459530,
@@ -47584,8 +47575,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Hermes Runner is a 3D movement-based open level parkour punk game. Freerun using Hermes’ boots, deface billboards, and make deliveries in a reimagined 2000s Greek city where the Gods are real, and they own everything.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3536730/header.jpg?t=1745099006"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3536730/header.jpg?t=1745099006",
+    "coop": false
   },
   {
     "appId": 3519990,
@@ -123683,15 +123674,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5245090,
-    "name": "Pokermancer Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245090/9a1cc4ea5ea851972fb317d5de2acdd3eb7647c4/header.jpg?t=1790206640",
-    "coop": false
-  },
-  {
     "appId": 5265210,
     "name": "Mimicry Kingdom Demo",
     "kind": "demo",
@@ -134902,6 +134884,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Acrolyte is a 2D action-adventure platformer which brings the player through vast, mysterious alien landscapes. Awaken from your dying rest in an endless pursuit of revenge against ancient forces beyond your own comprehension.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303790/60fba8a2b7f53f8fe8fe2bb0b678c1f38684ef1d/header.jpg?t=1769186911",
+    "coop": false
+  },
+  {
+    "appId": 476460,
+    "name": "Picross Touch",
+    "kind": "free",
+    "genre": "Casual",
+    "description": "Find the hidden image in this fun and addictive logic puzzle game. All puzzles have unique solutions, ensuring 100% logically solvable puzzle grids.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/476460/header.jpg?t=1573521569",
+    "coop": false
+  },
+  {
+    "appId": 497090,
+    "name": "Amihailu in Dreamland",
+    "kind": "free",
+    "genre": "Indie",
+    "description": "A magical, dreamy adventure starring Amihailu Dugashoba and her friends! You'll wander the echoey and endless halls and spooky painting worlds to solve the mystery and escape the fantasy world. Or you would solve the mystery... if anything Amihailu said made a grain of sense!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/497090/header.jpg?t=1471997833",
     "coop": false
   }
 ];
