@@ -591,10 +591,10 @@ export const verifiedGames: Game[] = [
     "appId": 3564740,
     "name": "Where Winds Meet",
     "kind": "free",
-    "genre": "Экшен · RPG · Открытый мир",
-    "description": "Исследуйте фэнтезийный мир боевых искусств.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/8c2b5357b196ca9ed9674cbbcaf8129a1e0bba74/header_alt_assets_11.jpg?t=1798510272"
+    "genre": "Action",
+    "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/8c2b5357b196ca9ed9674cbbcaf8129a1e0bba74/header_alt_assets_11.jpg?t=1798510272",
+    "coop": true
   },
   {
     "appId": 1607250,
@@ -5870,7 +5870,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "A retro pixel desktop idle RPG. Warrior, Mage, and Taoist. Auto-combat, offline gains, and it can hide on your desktop.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173540/8fcc24f124906ac78f5ef1e39c9e794df193b27b/header.jpg?t=1797392364"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173540/8fcc24f124906ac78f5ef1e39c9e794df193b27b/header.jpg?t=1798432110"
   },
   {
     "appId": 4833750,
@@ -6005,7 +6005,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Immerse yourself in the nostalgic atmosphere of early 2000s Russia as you investigate the theft of a city relic. Interact with unique characters, make difficult decisions, and find your path. Save your hometown or feed it to the fiends.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446260/86bcee2a368cbe025b129da34837aa357daf3cf8/header.jpg?t=1795614380"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446260/86bcee2a368cbe025b129da34837aa357daf3cf8/header.jpg?t=1798739945"
   },
   {
     "appId": 5021660,
@@ -6049,7 +6049,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Drive Japan’s superconducting maglevs at up to 603 km/h. Break speed records, run timetabled services through living countryside, handle emergencies at speed, ride along in the passenger cabin or head out trackside as a spotter.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507480/0ea6357715ecaab8dff6f2d4ed81f6a93f062bbb/header.jpg?t=1797041933",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507480/e91762089e3fe5c33d445a47134bf6203fd1a213/header.jpg?t=1798764531",
     "coop": false
   },
   {
@@ -6265,7 +6265,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "Step through the varnish and into Van Gogh's The Starry Night. Explore a museum after closing time, talk to the people inside the painting, find hidden objects, and learn the stories behind the art. Free demo of Through the Varnish.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/58c148ba7ca4790dd402a4ca9ee2f9c910898724/header.jpg?t=1797563340",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658250/348538e8ac9c14444005de8f370495faada8808d/header.jpg?t=1798670970",
     "coop": false
   },
   {
@@ -6320,7 +6320,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Build a maze. Send an army. Win as a team. Try Rampartloom’s free 3v3 tower defense demo with no time or match limit. Draft a faction, grow your income through attacks, and coordinate assaults to break the enemy’s defenses.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629600/b2f306ec2b251279691dfa0adda3bd18a6af57f7/header.jpg?t=1797945270"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629600/b2f306ec2b251279691dfa0adda3bd18a6af57f7/header.jpg?t=1798476766"
   },
   {
     "appId": 5613660,
@@ -6401,7 +6401,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603410/c45fcb83e18da1cdf0c4b89d04d18d0af1165b15/header.jpg?t=1796200460"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603410/454a5007522c2d834293443dd52b2561953824c1/header.jpg?t=1798817437"
   },
   {
     "appId": 5606500,
@@ -6427,7 +6427,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Small choices. Wonderfully weird stories. Meet fictional companions, explore illustrated Solo adventures and keep your favorite endings. Or invite a friend to a private word story in browser Multiplayer. Adults 18+; separate accounts required for Multiplayer.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/20014651e04546a950b95fb9cd4297fce5330d3d/header.jpg?t=1797911124",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5345880/3ac6e33397ad87888ed7391055cc9a9b996976c7/header.jpg?t=1798674024",
     "coop": false
   },
   {
@@ -13447,8 +13447,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Play as Soccerboy, a plucky little soccer fanatic in this 2D action, puzzle platformer. Honing your ball skills, you must take on an alien invasion to save the galaxy and your soccer idol Bro-naldo, in this fun take on the platforming genre.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562500/f6b2083a46535c0289e9d095ed7f9949d10823cf/header.jpg?t=1782392299"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562500/f6b2083a46535c0289e9d095ed7f9949d10823cf/header.jpg?t=1782392299",
+    "coop": false
   },
   {
     "appId": 4808100,
@@ -29251,8 +29251,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Isolation. Hopelessness. Starvation. By the will of an unknown force, you find yourself isolated from the outside world. Now you are doomed to starve to death. No one will come to your aid. No one will hear your prayers.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3563780/071a9853bad2c3755e09f96b07abab97b117b32f/header.jpg?t=1777289239"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3563780/071a9853bad2c3755e09f96b07abab97b117b32f/header.jpg?t=1777289239",
+    "coop": false
   },
   {
     "appId": 4050880,
@@ -41482,8 +41482,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Overtake and blast away your opponents in Nitro Battle Racing! In this arcade action racer, you will compete in exhilarating races using a variety of powerups and abilities to surpass the competition. Unlock new maps through your accomplishments and become the ultimate racer.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564440/15c282ef473c572d9071420f1084146b647e67c7/header.jpg?t=1750451360"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564440/15c282ef473c572d9071420f1084146b647e67c7/header.jpg?t=1750451360",
+    "coop": true
   },
   {
     "appId": 3427740,
@@ -41995,8 +41995,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "This Game is Ground Breaking - aims to bring back the fun of wanting to smash your friend in the head with a controller!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561850/46e242e530b3796ddce07e3ba02965dd9ac66170/header.jpg?t=1750311983"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561850/46e242e530b3796ddce07e3ba02965dd9ac66170/header.jpg?t=1750311983",
+    "coop": true
   },
   {
     "appId": 2872510,
@@ -46396,8 +46396,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Hauntrick is a chaotic, goofy horror game where you hunt cursed objects, perform rituals, and survive bizarre hauntings—solo or with friends. The ghosts? Unpredictable, absurd, and hilariously annoying. Every match is a mix of strategy, panic, and laughter as reality itself starts to unravel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561580/11ba9a510ac27eb60dda658154eef5846120baf9/header.jpg?t=1761823137"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561580/11ba9a510ac27eb60dda658154eef5846120baf9/header.jpg?t=1761823137",
+    "coop": false
   },
   {
     "appId": 3562270,
@@ -46405,8 +46405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Set off into space on your personal spaceship and rescue all the lost catstronauts! Navigate through flying obstacles while managing fuel and health. Don’t forget to watch your ship’s weight — it affects your maneuverability. Enjoy a relaxing gameplay experience with pixel art and cozy cosmic vibes!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562270/bb863bb89a02c93a991453a2bc9199d306a68965/header.jpg?t=1744373718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562270/bb863bb89a02c93a991453a2bc9199d306a68965/header.jpg?t=1744373718",
+    "coop": false
   },
   {
     "appId": 3573980,
@@ -46846,8 +46846,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "WeBowling?! is built from the ground up for Speedrunners. In this game you take control of a bowling ball of your choosing and make your way through the obstacles as fast as you can! With 10 current tracks and global steam leaderboards, there are plenty of opportunities for you to get that WR!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564260/999692444f6214ef7fb73a603688fe9240d32e21/header.jpg?t=1761681735"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564260/999692444f6214ef7fb73a603688fe9240d32e21/header.jpg?t=1761681735",
+    "coop": true
   },
   {
     "appId": 3592300,
@@ -47431,8 +47431,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A first-person souls-like that rewards players for mastering sword combat mechanics. Rise against the robotic cult that has destroyed the world using nanomachines and seek revenge on the cybernetic overlord.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564370/83539b28a9e47943f009b0c4cd3cdd833dcad811/header.jpg?t=1742620120"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564370/83539b28a9e47943f009b0c4cd3cdd833dcad811/header.jpg?t=1742620120",
+    "coop": false
   },
   {
     "appId": 2234230,
@@ -48036,15 +48036,6 @@ export const verifiedGames: Game[] = [
     "description": "Get hopelessly misunderstood by your two best friends. One of you goes blind, one goes deaf, one loses their voice, and no puzzle here can be solved by one person. Can the three of you work out how to understand each other?",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117640/4055ef0110d22f3275d0a9c7a8d4711a23129ad8/header.jpg?t=1795277552"
-  },
-  {
-    "appId": 5254930,
-    "name": "Clickore Station Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Defend your station with a click and survive as long as you can. Destroy the enemies, mine the deposit, then trade your ore for permanent upgrades. Every world has its own ore, its own enemies and its own rules.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254930/2f7600a2f652ddec7a7783011761f72ffe959217/header.jpg?t=1791889023"
   },
   {
     "appId": 5148710,
@@ -52842,15 +52833,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196000/aa3fb8372cfeabcfb3d1de40c2d59300b8d8efe5/header.jpg?t=1790355912"
-  },
-  {
-    "appId": 5254940,
-    "name": "Ship Happens Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "A chaotic co-op game for 2-4 players set in space. Think fast and work together to rescue ridiculously designed spaceships from the clutches of a black hole.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254940/71eb93e5ff6053c2c480b1fd7f2fb40ddd10c2ac/header.jpg?t=1790355186"
   },
   {
     "appId": 5255580,
@@ -59898,15 +59880,6 @@ export const verifiedGames: Game[] = [
     "description": "Игра Steam.",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5249560/0d52d8415f943e7c19ca1ee731c395e6a54efc82/header.jpg?t=1791342785"
-  },
-  {
-    "appId": 5255050,
-    "name": "Demonic Defense Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255050/b85b35fb9990f95096410fab24fa5056324ffaf5/header.jpg?t=1792192544"
   },
   {
     "appId": 5103550,
@@ -134902,6 +134875,33 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Match colors to survive enemy waves. Control and upgrade your rotating ship in this shooter-survival blend. Journey through space to save Kaleida!",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315110/6e95d8fb47e61815dd3e706b40bd9a6d8f547e40/header.jpg?t=1768570451",
+    "coop": false
+  },
+  {
+    "appId": 498510,
+    "name": "DreamLand",
+    "kind": "free",
+    "genre": "RPG",
+    "description": "Summary: “DreamLand” is an immersive VR game, made by AAA team base on htcVIVE with Unreal Engine. With the VR device, the player could pass through the Portal of Astral Spirit, and explore the mystical dreamland by time travel.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498510/header.jpg?t=1467957909",
+    "coop": false
+  },
+  {
+    "appId": 482920,
+    "name": "Hero Zero - Multiplayer RPG",
+    "kind": "free",
+    "genre": "Adventure",
+    "description": "Become a hero, build your own Hide-Out and start by saving your neighbourhood. Level up your skills, collect incredibly weird superhero gadgets, and join a superhero team to save the world!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482920/049c3dfecc3da83edbbd5637032ff747616ede25/header.jpg?t=1793186896",
+    "coop": true
+  },
+  {
+    "appId": 369030,
+    "name": "Vinyl",
+    "kind": "free",
+    "genre": "Action",
+    "description": "Vinyl is a dynamic indie music game created by graduate students at the University of Utah EAE program, that experiments with the aesthetic distance between gameplay and music.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/369030/header.jpg?t=1467394334",
     "coop": false
   }
 ];
