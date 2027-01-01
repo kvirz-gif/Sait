@@ -6617,7 +6617,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Ninety minutes of the real game, free. Build a trading empire across a never-ending galaxy of cats: haggle with Otter ports, outrun Raccoon raiders and fly your own fighter into the wreck-choked Tangles. Your captain and every credit you earn carry over to the full game.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1797457718"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544170/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1798814493"
   },
   {
     "appId": 5606640,
@@ -6626,7 +6626,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/f5d15a4f3b42aee39293159ccb518150b7cb0665/header.jpg?t=1796786073"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/f5d15a4f3b42aee39293159ccb518150b7cb0665/header.jpg?t=1798130576"
   },
   {
     "appId": 4687710,
@@ -6698,7 +6698,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Claim a hex kingdom one roll at a time. Spend your die on connected land, settle wars by opposed rolls, and buy cards that bend the rules. A turn-based land-grab for 2–6 players: online over Steam, or at your own table against the AI.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326340/ceb92ff009da406f32c5c1f9781755a54b6fe7ab/header.jpg?t=1793452563"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326340/ceb92ff009da406f32c5c1f9781755a54b6fe7ab/header.jpg?t=1798735073"
   },
   {
     "appId": 2986590,
@@ -6716,7 +6716,7 @@ export const verifiedGames: Game[] = [
     "genre": "Adventure",
     "description": "In the winter of 1942, you drive a GAZ-AA truck across frozen Lake Ladoga, carrying supplies to besieged Leningrad. Blizzards hide the road, your engine can fail far from shore, and enemy aircraft patrol the sky. You’ll meet people who need your help, and it’s up to you whether to stop.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693550/c8b4f1592e927bc72d1be373c1da7c6d5698832c/header.jpg?t=1793368736"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4693550/c8b4f1592e927bc72d1be373c1da7c6d5698832c/header.jpg?t=1798616436"
   },
   {
     "appId": 3701290,
@@ -6770,7 +6770,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Ostfriesland Games turns road bowling, ditch vaulting, mudflat sled racing, shrimp peeling and tea serving into a retro arcade game. With real places in pixel art, local and worldwide high scores, and East Frisian humour. Even making tea can get hectic.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938170/d9fa8900b1c92c0affe26a341831568659612fc6/header.jpg?t=1793355170"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938170/d9fa8900b1c92c0affe26a341831568659612fc6/header.jpg?t=1798571470"
   },
   {
     "appId": 5071200,
@@ -6787,7 +6787,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "2D action game featuring exhilarating gameplay driven by dashes and combos. Keep an eye on the actions and reactions of Spica—a cool yet adorable boy who wields the power of the stars! With over 30 stages, the game offers plenty of replay value through features like score attacks and time trials.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463830/05d11eed09cbfafe91aa807039dbcf5c14f94f2e/header.jpg?t=1798113133",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463830/05d11eed09cbfafe91aa807039dbcf5c14f94f2e/header.jpg?t=1798340123",
     "coop": false
   },
   {
@@ -6832,7 +6832,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "جبتك تقدم لك سوليتير. رتّب الأوراق بألوان متبادلة، واكشف الأوراق المغطاة وأكمل خانات التجميع. تتوفر البلوت والجاكارو واللودو كإضافات مدفوعة Play Klondike Solitaire in Jibtik. Build alternating-colour sequences, uncover hidden cards and complete the foundations. Baloot, Jackaroo and Ludo are paid DLC",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412000/18ec4a5d5b992697900cd286ce61e028cd2ac964/header.jpg?t=1795227258",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412000/18ec4a5d5b992697900cd286ce61e028cd2ac964/header.jpg?t=1798619843",
     "coop": true
   },
   {
@@ -6896,7 +6896,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "It's 199X. Lose the suit, put on a hoodie, and become the name on the box. Craft games feature by feature, squash bugs, push your engine and haggle with publishers in this cozy 16-bit game dev sim, a neon-soaked love letter to the cartridge era.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344080/0d925ee6705f59e6f2b050ad104768dcdbe4bd79/header.jpg?t=1795290083"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344080/0d925ee6705f59e6f2b050ad104768dcdbe4bd79/header.jpg?t=1798478249"
   },
   {
     "appId": 5380340,
@@ -7030,7 +7030,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "An enormous narrative idle game with tons of systems: farming, logging, fishing, cultivation, reincarnation, recruiting heroes, building a town, armies and conquering nations to unify the continent. Plus 300,000+ words of story, a full world, yuri romance and a visual novel to read while idling.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618180/a9e0289ddd20fcf46e3ed17d9b54903042f6df1f/header.jpg?t=1797741519",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618180/a9e0289ddd20fcf46e3ed17d9b54903042f6df1f/header.jpg?t=1798562444",
     "coop": false
   },
   {
@@ -7085,7 +7085,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/028785eb5d5e66a87a3030b6d22461e8ad2a91c5/header.jpg?t=1797702721"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617300/028785eb5d5e66a87a3030b6d22461e8ad2a91c5/header.jpg?t=1798736222"
   },
   {
     "appId": 5582440,
@@ -40987,8 +40987,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Journey through a surreal dreamscape in this hack-and-slash roguelite, expanding your dream one land at a time. Wield a shape-shifting hammer in fast-paced combat, battling waves of Dreamons. Unlock powerful Aspects, gain new abilities, and forge an ever-growing dreamworld in this vibrant adventure.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569570/b4fd5c2c9c006a2e271ac01f27a91122d46e0317/header.jpg?t=1751649082"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569570/b4fd5c2c9c006a2e271ac01f27a91122d46e0317/header.jpg?t=1751649082",
+    "coop": false
   },
   {
     "appId": 3746980,
@@ -43570,8 +43570,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A 22 year old student arranges to meet an online seller at their home to pick up an item. At first, everything seems normal, but as she steps through the door, an eerie feeling creeps in. What was supposed to be a simple purchase soon turns into an experience she will never forget.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565030/665468898de76cfcf5b29c48aa5459f2cae85095/header.jpg?t=1747242021"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565030/665468898de76cfcf5b29c48aa5459f2cae85095/header.jpg?t=1747242021",
+    "coop": false
   },
   {
     "appId": 3670010,
@@ -45793,8 +45793,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In this action real time local PvPvE game, players will collect a team of adorable creatures and harness their unique abilities in order to grow stronger before the final fight to the death. 2-4 local players can engage in this cute spin of split-screen battleroyale creature collection.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565690/2810b94b751e7ecebb318644b9b0e020a3dfccf7/header.jpg?t=1745711483"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565690/2810b94b751e7ecebb318644b9b0e020a3dfccf7/header.jpg?t=1745711483",
+    "coop": true
   },
   {
     "appId": 3554130,
@@ -45946,8 +45946,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Path of Light is a stealth adventure game following the journey of Lumi, a little robot seeking to reclaim his town's stolen light. Escape enemies, solve puzzles, and navigate obstacles to ascend the Forgotten Chapel.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565990/58ebdda75c0d48d0315ee3aead93ab3b9b33c193/header.jpg?t=1745512849"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565990/58ebdda75c0d48d0315ee3aead93ab3b9b33c193/header.jpg?t=1745512849",
+    "coop": false
   },
   {
     "appId": 3644040,
@@ -46234,8 +46234,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Neuro Nightmare is a horror game that utilizes brain-computer interface technology to maximize immersion. Run all the levers and escape from boarding schools, running away from monsters. Your concentration and stability directly affect gameplay.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569510/e6d64e03a14b11e8df1407e7da254474d16743db/header.jpg?t=1744703337"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569510/e6d64e03a14b11e8df1407e7da254474d16743db/header.jpg?t=1744703337",
+    "coop": false
   },
   {
     "appId": 3450390,
@@ -47017,8 +47017,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Two rival phantom theives collide in a high-stakes heist. Will they fall for each other or betray one another? Race, dodge, and fight to the beat of Barney &amp; Company's debut Album &quot;No Refusal&quot;",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3567580/6e851f89745bb78690986935653011f5a66709ea/header.jpg?t=1743290211"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3567580/6e851f89745bb78690986935653011f5a66709ea/header.jpg?t=1743290211",
+    "coop": false
   },
   {
     "appId": 3558170,
@@ -47062,8 +47062,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Run your own Shooting Range. Manage your supplies, rent guns, and sell ammo packs. Expand and upgrade your shop; level up your popularity to get even better equipment. Open various cases and sell the skins you got from them. Join shooting tournaments and much more!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566070/fcd63915d2b44a48623c38699e6fe6f0e91b3cd2/header.jpg?t=1762022663"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566070/fcd63915d2b44a48623c38699e6fe6f0e91b3cd2/header.jpg?t=1762022663",
+    "coop": false
   },
   {
     "appId": 3537830,
@@ -59916,15 +59916,6 @@ export const verifiedGames: Game[] = [
     "description": "Spirit of the Birch is an adventure game with grid-based movement and dungeon crawler elements. Follow the story of a village guy who has lost the spark of his mind. Explore a strange world, fight enemies, solve puzzles, and experience an unusual adventure with a touch of humor.",
     "coop": false,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218300/2eaedb50c0fe46164d353adcafe4507a533fecdf/header.jpg?t=1792333664"
-  },
-  {
-    "appId": 5255850,
-    "name": "NebulaSky Crossing Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Nebula Sky Crossing is a game that blends 2D side-scrolling shooting—where you pilot a spaceship as a space trader—with station-based trading. Aim to conquer a galaxy filled with dangers such as pirates by mastering piloting skills and upgrades.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255850/118d6e5be955da7c471008d52c9d109920183e8e/header.jpg?t=1789655671"
   },
   {
     "appId": 5199110,
@@ -118706,15 +118697,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5256000,
-    "name": "Living with a Runaway Girl ~A Lovey-Dovey Life with Lowkey Gamer High School Girl~ Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Your cousin, a lowkey high school girl Hikariko, ran away from home and came to live with you! Have a chat, get lap pillows, sleep side-by-side! Enjoy a cool yet super sweet, affectionate yet nonchalant, lovey-dovey cohabit simulator with Hikariko♪",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5256000/48f37fb311b3fdbb376487583109c42aa90358c5/header.jpg?t=1792393818",
-    "coop": false
-  },
-  {
     "appId": 4123920,
     "name": "Gaussian Mansion",
     "kind": "free",
@@ -134902,6 +134884,24 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Vinyl is a dynamic indie music game created by graduate students at the University of Utah EAE program, that experiments with the aesthetic distance between gameplay and music.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/369030/header.jpg?t=1467394334",
+    "coop": false
+  },
+  {
+    "appId": 4321470,
+    "name": "Turscar Isle Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4321470/d0ea2d321633bab28f5e82908d2c0bdc0c208497/header.jpg?t=1781447285",
+    "coop": false
+  },
+  {
+    "appId": 3781070,
+    "name": "From The Void Demo",
+    "kind": "demo",
+    "genre": "Indie",
+    "description": "Command a fleet of customizable spaceships, go through intense battles and create builds with unique synergies. Think your placements and upgrades as they will shape the fleet's fate and determines victory or defeat. Test your strategic skills in this rogue-like autobattler game.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3781070/16424272e7ffde884ffdf9eda74e4c36da034cd9/header.jpg?t=1768853419",
     "coop": false
   }
 ];
