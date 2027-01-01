@@ -645,10 +645,10 @@ export const verifiedGames: Game[] = [
     "appId": 3557620,
     "name": "Blue Archive",
     "kind": "free",
-    "genre": "Тактическая RPG",
-    "description": "Соберите команду героев и пройдите сюжет.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557620/b723141fa8cf93bb2bb56d03789561341a2cad62/header.jpg?t=1779773548"
+    "genre": "Adventure",
+    "description": "An action anime RPG adventure!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557620/b723141fa8cf93bb2bb56d03789561341a2cad62/header.jpg?t=1779773548",
+    "coop": false
   },
   {
     "appId": 380600,
@@ -4412,7 +4412,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "A tiny voxel world in a glass jar that lives on your desktop. Dig with a toy shovel, pour sand and water, plant trees and build little houses, then watch crabs, fish and birds go about their day in stop-motion clay. No goals, no failing. Just a small world to poke at.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474940/ef94d8bb5f3e3f3db02725c9d6a1d194374a0631/header.jpg?t=1796181252"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5474940/18c99633adfa2442407b1abf1acf7e2fcedbd442/header.jpg?t=1798754005"
   },
   {
     "appId": 5627710,
@@ -4475,7 +4475,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Master the four elements in this incremental bullet heaven. Defeat waves of monsters before an arcane defense system floods the dungeon, and uncover what’s causing chaos in your village.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1797700739"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022880/a93d6625899907fdb85682dc4a9d3255ef0c5501/header.jpg?t=1798545617"
   },
   {
     "appId": 5530640,
@@ -4502,7 +4502,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Glyphwild is a 3D bullet-heaven roguelite where runes combine. Socket a fireball under a lightning rune and fireballs rain on shocked foes. Wire wild rune chains, carve through thousands of creatures and towering bosses across 6 living vales, alone or in online co-op.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1797070446"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1798195882"
   },
   {
     "appId": 4633650,
@@ -4610,7 +4610,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Lootale Slash is a pixel-art action MMORPG. Explore a shared world, choose from six classes, conquer dungeons and world bosses, hunt rare gear, and create a playstyle that is truly your own.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253350/12d320cdafcc35af3731a566f08156015ba700bb/header.jpg?t=1797001282"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253350/12d320cdafcc35af3731a566f08156015ba700bb/header.jpg?t=1798729578"
   },
   {
     "appId": 5510590,
@@ -4700,7 +4700,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "The first three weeks of Doji Run, free. A real-time roguelite deckbuilder on a live stock chart: play chips onto a 60-second candlestick tape, draw the lines the price bounces off, and break the Friday bosses. Post your best run to the demo leaderboard.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682720/9e13c9ee27590b9352685068ac687d74c76888a0/header.jpg?t=1796058830"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682720/cce1100c727277487c29ad22533fec4e34d5b6b0/header.jpg?t=1798768591"
   },
   {
     "appId": 5386280,
@@ -4754,7 +4754,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Survive as a dinosaur on a 4 km island. Start as a hatchling, find food and water, stay away from the wrong animals and grow up. Play alone in free roam, or join an online server with friends, strangers and things that want to eat you.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570020/a941324730af82224461e0c477ef2479e4fb241c/header.jpg?t=1797671969"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570020/4110d1501d91549843753cfcd7c8a0f05ece6913/header.jpg?t=1798477977"
   },
   {
     "appId": 5406780,
@@ -4771,7 +4771,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "An online power company tycoon. Start with an exercise bike wired to a car battery and a street full of dark houses, and grow it into a utility that lights whole regions with solar, wind, gas, hydro and nuclear, on a grid you wire yourself.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1798493502",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3463440/e993489ff8e436845afa297cbb2ed6e3cb887c56/header.jpg?t=1798709589",
     "coop": true
   },
   {
@@ -4943,7 +4943,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "TrapRush is an online party platformer for 2 to 12 players. Each round, everyone places one item on the same course: a bridge, a spring, or a saw hidden under it. Then you all race to the flag at once. Make it while your friends don't, and you score.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518570/2dfe73cbeb83ca143d82f0c081247d992e326d7a/header.jpg?t=1797736648"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518570/2dfe73cbeb83ca143d82f0c081247d992e326d7a/header.jpg?t=1798149634"
   },
   {
     "appId": 5467680,
@@ -4960,7 +4960,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Team up with up to three friends in a free-to-play action RPG. Build your hero from 720 skills, find rare gear, socket gems into your gear, and fight through 840 kinds of monsters and 14 colossal bosses on ever-harder world difficulties.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871460/5193eb7de2b8e0e26f45022522af00be8acd3c4e/header.jpg?t=1797354580",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871460/c18cef60d06b8ee68e809b0a044fca3d2357c030/header.jpg?t=1798527296",
     "coop": true
   },
   {
@@ -41383,8 +41383,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Naib's Adventure is a fan-made RPG inspired by the world of Identity V. In this game, you will take on the role of the battle-hardened mercenary, Naib Subedar, who receives a mysterious commission from the priestess Fiona to investigate a cursed and remote village.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558260/d359fa68c3e32090113653e008390ed5ef4321d8/header.jpg?t=1762449883"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558260/d359fa68c3e32090113653e008390ed5ef4321d8/header.jpg?t=1762449883",
+    "coop": false
   },
   {
     "appId": 3199180,
@@ -42310,8 +42310,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;OH?ME&quot; is a pixel-art puzzle game about growth, memories, and farewells. Play as a ghost exploring the fragments of your past, uncovering hidden clues to different endings. Will you move forward, find warmth in memories, or lose yourself in time?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557480/21b39026d0393b32410af3232b74cd00de5bc7cc/header.jpg?t=1749440096"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557480/21b39026d0393b32410af3232b74cd00de5bc7cc/header.jpg?t=1749440096",
+    "coop": false
   },
   {
     "appId": 3683010,
@@ -42877,8 +42877,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "In Hello Loaf, you’re dropped into unique illustrated environments. These aren’t just static text, they’re alive. Each letter you discover triggers a unique animation, sound cue, and sometimes even changes the world – unveiling secrets, triggering mechanisms, or telling a story piece by piece.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558180/79f50e1a04e3f28bd4a9ad169b13d23e37341b0c/header.jpg?t=1748605478"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558180/79f50e1a04e3f28bd4a9ad169b13d23e37341b0c/header.jpg?t=1748605478",
+    "coop": false
   },
   {
     "appId": 3154190,
@@ -45280,8 +45280,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Initium is a puzzle game with a hint of horror. As an experimenter, you must navigate your way through lucid dreams, such as a tropical island and open-air museum. Solve puzzles in order to advance to the next challenge and eventually return to reality. A Meta Quest headset is required to play.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557980/header.jpg?t=1746638474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557980/header.jpg?t=1746638474",
+    "coop": false
   },
   {
     "appId": 3653320,
@@ -45586,8 +45586,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Stick Figure Combat is a game where you fight other stick figures to secure the highest score possible. Try to survive as long as possible against endless hordes of grey enemies! Or create your own map and have your own fun!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557090/71ba1176092bfdcce850ab2f2d1216b903ca0739/header.jpg?t=1755742724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557090/71ba1176092bfdcce850ab2f2d1216b903ca0739/header.jpg?t=1755742724",
+    "coop": false
   },
   {
     "appId": 3237330,
@@ -45602,10 +45602,10 @@ export const verifiedGames: Game[] = [
     "appId": 3558190,
     "name": "GnollHack",
     "kind": "free",
-    "genre": "Indie",
+    "genre": "RPG",
     "description": "The modern way to play NetHack. Master a deep, turn-based traditional roguelike with hand-drawn tiles, full voice acting, and 7 difficulty levels. 100% free and open source with zero ads, paywalls, or microtransactions.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1797942319"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558190/545041a7648d74f8218f97e8cdf689d98a3875d4/header.jpg?t=1797942319",
+    "coop": false
   },
   {
     "appId": 2952070,
@@ -45703,8 +45703,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A tech-themed artillery game where players take turns launching computer components at opponents across destructible terrain. Aim carefully, manage your jetpack fuel, and master physics-based projectiles to be the last techie standing in this modern tribute to classics like Worms.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557600/5ec4a704113370ffe33929487f9f90a30d45e8b2/header.jpg?t=1784652340"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557600/5ec4a704113370ffe33929487f9f90a30d45e8b2/header.jpg?t=1784652340",
+    "coop": true
   },
   {
     "appId": 3062050,
@@ -46765,8 +46765,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Defend your crystal tower against increasingly powerful waves of enemies. Collect gear materials, upgrade your equipment, and mine resources during downtime to enhance your character. Every 10 rounds, a powerful boss appears, and without specialized gear or skills, defeating it may prove difficult.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557100/d63e3388474ccee22ca775a4349339be01a8c490/header.jpg?t=1784680474"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557100/d63e3388474ccee22ca775a4349339be01a8c490/header.jpg?t=1784680474",
+    "coop": false
   },
   {
     "appId": 3480830,
@@ -47035,8 +47035,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Maskerade: The Deadpan Cry is a first-person narrative oriented Survival Horror game, where you incarnate a young girl who has been kidnapped and forced to work as a ballerina in a terrific and mysterious cabaret, from which she must find a way to escape from the clutches of the Madame who runs it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558170/e3a69b086e7d2ceb7b0b7c867efacdd71287f0f2/header.jpg?t=1743272716"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558170/e3a69b086e7d2ceb7b0b7c867efacdd71287f0f2/header.jpg?t=1743272716",
+    "coop": false
   },
   {
     "appId": 3523800,
