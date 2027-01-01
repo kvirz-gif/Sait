@@ -5257,7 +5257,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Adventure",
     "description": "The free demo for Code Rescue, the cozy coding game. Play Tutorial Island and the first district, PHPWorld – find the bugs, close the gaps and bring the city back to life with real code, one line at a time.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951780/16b84dc17d31ff6a14ac797ea18304aacedc6559/header.jpg?t=1795898578",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951780/92f858dfd2fca9615c8e27b776196e66e5ae43da/header.jpg?t=1798407979",
     "coop": false
   },
   {
@@ -5383,7 +5383,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A free-to-play multiplayer platformer with cute animals. Jump on your rivals' heads, play ranked 1v1, 2v2 and 3v3, and climb from Bronze to Legend. Cross-play with friends on PC, Mac and mobile. Safe for the whole family.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269500/426b5316991b81dc96ed014f843ce07926a2278c/header.jpg?t=1796811465",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2269500/426b5316991b81dc96ed014f843ce07926a2278c/header.jpg?t=1798438847",
     "coop": true
   },
   {
@@ -5428,7 +5428,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Led by a strange phone call, a woman sneaked into a hospital at night, where she discovered what had become of her roommate, who was supposed to be dead. She secretly brought her back to her room and resumed her life in an attempt to erase her regrets.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006120/fa56df3405c0ca26b8e7cb674e5908f4945c00a9/header.jpg?t=1795410337",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006120/fa56df3405c0ca26b8e7cb674e5908f4945c00a9/header.jpg?t=1798557497",
     "coop": false
   },
   {
@@ -5492,7 +5492,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "TIME TO PUT SOME MAGIC HATS ON YOU BALDY! Hatfinity is a top-down roguelike arcade experience set within a dark crystal cave. Play as a powerful wizard that combines his spells into something greater than their elements. Your choices determine whether you become the man with infinite hats!",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4408850/af8b49330b68e049a343c16e457ce40f03c9e58c/header.jpg?t=1795129119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4408850/a65a56446746b329091ed147f0ce486f3880c3d6/header.jpg?t=1798749020"
   },
   {
     "appId": 5222880,
@@ -5528,7 +5528,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "Build a global airline from a single prop-plane. Your planes fly real routes on a living globe and keep earning while you're away. Grow hubs, unlock new regions, then sell your airline and start a holding company of subsidiaries. A relaxing idle tycoon that lives on your desktop.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518020/9093476e8893b94db4eac049def8bf96e6cc1232/header.jpg?t=1796155119"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518020/2c7b915d066bbc3cb9075c79d055661c54a39f4e/header.jpg?t=1798684858"
   },
   {
     "appId": 5532770,
@@ -5581,7 +5581,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "The demo of a pixel-art hack-and-slash: build your circuit, automate the fight, then let her grow stronger while you idle. Arrange glowing cubes to decide how Yura moves, which skills she casts and when. Play Acts 1 and 2 of a dreamlike, bittersweet story, and the rift down to depth 19.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1797958557",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555910/6550727a083d36b396c8eaf6453a35715a2d9f8d/header.jpg?t=1798447456",
     "coop": false
   },
   {
@@ -5599,7 +5599,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Play the first 10 waves of Soul Savior for free! Blast monster hordes with elemental spells, lay traps between waves and protect your gold in this action roguelite tower defense. Save villagers' souls or sacrifice them for power. Online co-op is in the full game only.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663000/945391ffee015a774d9f67b768470b4903ba484f/header.jpg?t=1797095874",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663000/945391ffee015a774d9f67b768470b4903ba484f/header.jpg?t=1798459050",
     "coop": false
   },
   {
@@ -5627,7 +5627,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Turn-based roguelike. Every creature carries a trait you can only claim by sacrificing it at the altar. Stack traits into a build, watch your team shrink, and reach the final fight with nothing left to spend. Power is always subtraction.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517830/27b168956e901d4710e583bd3dfcaeba13750602/header.jpg?t=1797608776"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517830/27b168956e901d4710e583bd3dfcaeba13750602/header.jpg?t=1798554689"
   },
   {
     "appId": 5570620,
@@ -5636,7 +5636,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Survive five in-game days in a first-person sandbox set in 1980s America. Fight zombies and hostile survivors, tear through a fully destructible world, build homes and repair bridges in a county that keeps changing without you.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570620/c2344afa08dc4a56c64f154114ed159bff1eda1c/header.jpg?t=1797222536"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570620/c2344afa08dc4a56c64f154114ed159bff1eda1c/header.jpg?t=1798415722"
   },
   {
     "appId": 5646130,
@@ -5662,7 +5662,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Okey Online is Free to Play: online Okey and Okey 101 in cozy 3D rooms. Sit as your own avatar behind a custom ıstaka, play with friends and bots, and chat by voice.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1797078160",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2415210/948275fc41da3932acfc8d756a4af4e4ff0765d2/header.jpg?t=1798651869",
     "coop": true
   },
   {
@@ -5734,7 +5734,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Land of the Valiant blends RPG, survival, and life simulation in a multiplayer medieval world. Build, produce, trade, and survive in a player-driven economy where Khalendor becomes what its inhabitants make of it.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/0e09e45adc0b38dceb2bb8221f6fd867f9a6021c/header.jpg?t=1798042404",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920400/0e09e45adc0b38dceb2bb8221f6fd867f9a6021c/header.jpg?t=1798564762",
     "coop": true
   },
   {
@@ -23869,8 +23869,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Strategy",
     "description": "Warrior Duels is an immersive online trading card game pitting legendary warriors from distinct historical factions against each other in a duel of skill, strength, and strategy.  Choose from preconstructed decks or build your own, play against opponents from around the world, or challenge the AI.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3559960/547e95e25c71ed8184e10c5a0a74730791154163/header.jpg?t=1773323507"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3559960/547e95e25c71ed8184e10c5a0a74730791154163/header.jpg?t=1773323507",
+    "coop": true
   },
   {
     "appId": 2874380,
@@ -36500,15 +36500,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839750/d087003fc363fe68d5c9defa35fd13e9f25aa19a/header.jpg?t=1792418240"
   },
   {
-    "appId": 5254140,
-    "name": "Echo Mates Demo",
-    "kind": "demo",
-    "genre": "Action",
-    "description": "Игра Steam.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254140/d6da5a06fdcc7f7c90776b59e66c92092cff89fa/header.jpg?t=1794061371"
-  },
-  {
     "appId": 5341230,
     "name": "SAR: DEAD SIGNAL Demo",
     "kind": "demo",
@@ -41977,8 +41968,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unleash chaos in this fast-paced ARPG, where you take control of one out of 20 badass superheroes, each with unique powers and playstyles. Tear through destructible stages and obliterate hordes of enemies!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561240/cefb974d4887965c8c36ddd81fefcf31b823e2b0/header.jpg?t=1778531644"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561240/cefb974d4887965c8c36ddd81fefcf31b823e2b0/header.jpg?t=1778531644",
+    "coop": false
   },
   {
     "appId": 3760780,
@@ -45370,8 +45361,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "A thousand years ago, humanity tore the moon from the sky, sealing it within you and chaining you to the earth. But all chains rust. Now freed, you must journey into the scorched, war-torn land you once called home and return the moon to the sky.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561430/6b5aac2abf70bf66de80d0c58eebebf5c326a342/header.jpg?t=1746297124"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561430/6b5aac2abf70bf66de80d0c58eebebf5c326a342/header.jpg?t=1746297124",
+    "coop": false
   },
   {
     "appId": 3605490,
@@ -45514,8 +45505,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Jump right in and hatch your first Egglin, let creativity flow as you learn how to manage your Egglin's wants and needs through food and play. Zen out to the blissful comforts of decorating your island how you see fit, and bask in the rewards your Egglins provide as you grow your Egglin empire.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560880/3d92292a626e5055332ec7d1e346462ebbaa56ae/header.jpg?t=1746074952"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560880/3d92292a626e5055332ec7d1e346462ebbaa56ae/header.jpg?t=1746074952",
+    "coop": false
   },
   {
     "appId": 3617420,
@@ -46639,8 +46630,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Terrifying nightmares manifest, attempting to shatter the Witchball—a mystical barrier safeguarding the sleeping residents. As a courageous deity, battle through relentless waves of nightmarish creatures, protecting the town from falling into eternal darkness. Save their dreams before it’s too late!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560620/a481992ba8063579b24ae7604c55b02629eddd4a/header.jpg?t=1743794059"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560620/a481992ba8063579b24ae7604c55b02629eddd4a/header.jpg?t=1743794059",
+    "coop": false
   },
   {
     "appId": 3290160,
@@ -46936,8 +46927,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A Giant Bomb inspired clicker-incremental game with unlockables and gimmicks to discover. A casual experience, best enjoyed on a second screen at work. Features moreish Match 3-esque mechanics.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560970/993148c7f4a1efd633c410fa039dc3347a4121d7/header.jpg?t=1743471660"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560970/993148c7f4a1efd633c410fa039dc3347a4121d7/header.jpg?t=1743471660",
+    "coop": false
   },
   {
     "appId": 3247570,
@@ -47197,8 +47188,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "Une aventure narrative sur le thème de la maladie avec un gameplay du genre auto-battler. Explorez la forêt, affrontez des ennemis et rencontrez de nombreux compagnons aux personnalités uniques !",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560380/7555a5be6316d1bdc1520fc723084d84f8c85efa/header.jpg?t=1743094708"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560380/7555a5be6316d1bdc1520fc723084d84f8c85efa/header.jpg?t=1743094708",
+    "coop": false
   },
   {
     "appId": 3488490,
@@ -47539,8 +47530,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "In Season is a chaotic and fun couch Co-op game! Complete orders in time by planting and harvesting crops correctly and gain enough stars to make it to the next season!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558460/cbf7c215b51c33a49f1bdcc36469679c74456b72/header.jpg?t=1747071964"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558460/cbf7c215b51c33a49f1bdcc36469679c74456b72/header.jpg?t=1747071964",
+    "coop": true
   },
   {
     "appId": 2958580,
@@ -48045,15 +48036,6 @@ export const verifiedGames: Game[] = [
     "description": "Get hopelessly misunderstood by your two best friends. One of you goes blind, one goes deaf, one loses their voice, and no puzzle here can be solved by one person. Can the three of you work out how to understand each other?",
     "coop": true,
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117640/4055ef0110d22f3275d0a9c7a8d4711a23129ad8/header.jpg?t=1795277552"
-  },
-  {
-    "appId": 5254200,
-    "name": "Immerse Gamepack FINAL FANTASY™ XIV Online Edition Demo",
-    "kind": "demo",
-    "genre": "Utilities",
-    "description": "Immerse Gamepack FINAL FANTASY XIV is an official add-on for FFXIV. Developed by Embody in collaboration with the FFXIV sound team, this software allows you to experience 360 object-based spatial audio in FFXIV with your own personalized HRTF with ANY headphone.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254200/77977d688ac0804b5a7cf2eb48eb1600c6f09984/header.jpg?t=1790961005"
   },
   {
     "appId": 5254930,
@@ -124034,15 +124016,6 @@ export const verifiedGames: Game[] = [
     "coop": false
   },
   {
-    "appId": 5253640,
-    "name": "Soul of Slime Demo",
-    "kind": "demo",
-    "genre": "Indie",
-    "description": "Игра Steam.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253640/0b68adadcf33f9dceb84986c483726961cb95354/header.jpg?t=1790906699",
-    "coop": true
-  },
-  {
     "appId": 5262430,
     "name": "Still Inside Demo",
     "kind": "demo",
@@ -134903,5 +134876,32 @@ export const verifiedGames: Game[] = [
     "description": "Intruder Alert is an science-fiction RTS having 6 totally different factions. It contains a single-player campaign, local LAN multiplayer, simple single player games and special challenges like Tower Defense.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/458970/header.jpg?t=1578251042",
     "coop": true
+  },
+  {
+    "appId": 4312430,
+    "name": "The Wonderland Killings Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312430/b1f2030af634b018236a0c8d1673fcb31a671058/header.jpg?t=1768572346",
+    "coop": false
+  },
+  {
+    "appId": 4327560,
+    "name": "Gallium Demo",
+    "kind": "demo",
+    "genre": "Демоверсия",
+    "description": "Игра Steam.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4327560/772f5ec3822eb7460c49e35494895bdddf55f4c8/header.jpg?t=1768570677",
+    "coop": false
+  },
+  {
+    "appId": 4315110,
+    "name": "Chromatic Battles Demo",
+    "kind": "demo",
+    "genre": "Action",
+    "description": "Match colors to survive enemy waves. Control and upgrade your rotating ship in this shooter-survival blend. Journey through space to save Kaleida!",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315110/6e95d8fb47e61815dd3e706b40bd9a6d8f547e40/header.jpg?t=1768570451",
+    "coop": false
   }
 ];
