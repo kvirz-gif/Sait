@@ -5059,8 +5059,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Made by 2 people, Athelan Battlegrounds is an old school PvP turn-based tactics where player skill matters most. Build your team and engage in a meaningful battle of wits against other players in this &quot;Chess meets LoL&quot; indie game!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572070/a18386f22fd485ee5e6e4ed1e22eef2987d070da/header.jpg?t=1795630942"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572070/a18386f22fd485ee5e6e4ed1e22eef2987d070da/header.jpg?t=1795630942",
+    "coop": true
   },
   {
     "appId": 5520650,
@@ -7364,7 +7364,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Игра Steam.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462510/0985236372332dba13eaa24c8fa205dd55a51287/header.jpg?t=1795801748"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462510/62994ee7fbb8d8f2ddb9335ed7f6661208c74d3f/header.jpg?t=1798336173"
   },
   {
     "appId": 4606530,
@@ -7400,7 +7400,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Horde Below is a zombie-themed incremental tower defense game. Fight massive zombie hordes with your towers and your own weapon. Buy permanent upgrades, evolve your towers, and turn the battlefield into pure chaos.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419430/e314c76657694976f66b5dfc1a841f841cafadcb/header.jpg?t=1795084752"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419430/e314c76657694976f66b5dfc1a841f841cafadcb/header.jpg?t=1798550081"
   },
   {
     "appId": 5443730,
@@ -7867,7 +7867,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A tiny medieval village lives on top of your taskbar. Every file you delete falls from the sky, and its little villagers turn your digital trash into new ideas, buildings and festivals. Watch a lone campfire grow into a walled town while you work.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465230/bf8dec063b3f2cab77c637839fbb10bedd84d437/header.jpg?t=1796731235",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465230/bf8dec063b3f2cab77c637839fbb10bedd84d437/header.jpg?t=1798230565",
     "coop": false
   },
   {
@@ -7913,7 +7913,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "Fallgate is a dynamic multiplayer arena FPS inspired by classic arena shooters, featuring advanced movement, projectile-based weapons, wallbangs and competitive PvP combat.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1798119898"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991930/9761b38a2833031b888b88891e7da70ebbc6eeb6/header.jpg?t=1798501524"
   },
   {
     "appId": 5230000,
@@ -21781,8 +21781,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Traffic Rivals: 1v1 Duels is an action-packed street racing game where you skillfully weave through heavy traffic in intense 1v1 duels. Outsmart rivals with strategy and skill, customize your car, and become a street legend solo or with friends in co-op mode!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573800/0911b30db44c8cf1dd4d14e989d3f2d29c9c577b/header.jpg?t=1788359431"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573800/0911b30db44c8cf1dd4d14e989d3f2d29c9c577b/header.jpg?t=1788359431",
+    "coop": true
   },
   {
     "appId": 4431260,
@@ -40924,8 +40924,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Expand your French vocabulary by solving creative word puzzles. Drag letters, follow color-coded hints, and uncover new definitions in this relaxed, time-free word game (French-only).",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572030/de148030fc6bab2c33e29cbe409136c61b7a6b05/header.jpg?t=1751708005"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572030/de148030fc6bab2c33e29cbe409136c61b7a6b05/header.jpg?t=1751708005",
+    "coop": false
   },
   {
     "appId": 3830810,
@@ -43075,8 +43075,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Single player tactical action real-time game with active pause to plan orders carefully. Based on real war-time experience of living Russian veterans of war in Ukraine. It's all about modern conflict small infantry groups with some armored vehicle and drone support as well as real events story",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573040/cf88558c710016f5e38af33417e3ff6745c465b8/header.jpg?t=1750454497"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573040/cf88558c710016f5e38af33417e3ff6745c465b8/header.jpg?t=1750454497",
+    "coop": false
   },
   {
     "appId": 3554350,
@@ -45712,8 +45712,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Racing",
     "description": "Speed through Vero City in this free-to-play multiplayer racer! Customize your robot with animal-inspired abilities, grab power-ups, and outmaneuver rivals in fast-paced, high-tech races. Will you take the win? Download now!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572320/6934343492bd2caff17fcb6fc1ef31d2a1eedd76/header.jpg?t=1745855061"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3572320/6934343492bd2caff17fcb6fc1ef31d2a1eedd76/header.jpg?t=1745855061",
+    "coop": true
   },
   {
     "appId": 3023980,
@@ -47044,8 +47044,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Arm yourself with sticky boots, a smart-pistol, and the titular 'Goosthetic' grappling prosthetic to swing, slide, jump, boost, and shoot your way out of a twisted and abandoned scientific facility! Escape captivity and evade slime mutations in this fast-paced action-platformer FPS.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573020/c5ed0ebe5eca0ba6b68941fc22fc0e29438b8315/header.jpg?t=1743189500"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573020/c5ed0ebe5eca0ba6b68941fc22fc0e29438b8315/header.jpg?t=1743189500",
+    "coop": false
   },
   {
     "appId": 3133110,
@@ -47332,8 +47332,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Hide in Dummy&quot; is a multiplayer game where players hide among dummies or become the seeker. The seeker changes every 30 seconds, and the last player standing wins. Dummies spawn when players are caught, creating chaos. Use strategy to survive or outwit the seeker.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573030/df29d71d7d6e79dc8580ff48a1899f3c64c17817/header.jpg?t=1746444287"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573030/df29d71d7d6e79dc8580ff48a1899f3c64c17817/header.jpg?t=1746444287",
+    "coop": true
   },
   {
     "appId": 3478060,
@@ -47386,8 +47386,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Unlog is a fast-paced 2D platformer about a sleepy goblin trying to escape a mysterious dream factory. Dash, wall jump and avoid the traps to get as fast as you can ! Believe us, you'll need it.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3570210/c060f2708d06c43ca715ede7ac7b8b598ad45c3f/header.jpg?t=1753394903"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3570210/c060f2708d06c43ca715ede7ac7b8b598ad45c3f/header.jpg?t=1753394903",
+    "coop": false
   },
   {
     "appId": 3464570,
