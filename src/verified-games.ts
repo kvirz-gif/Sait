@@ -3795,8 +3795,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Join fast-paced World War 2 action-packed combat. Play World War Legion -- AAA experience on any hardware. Best-in-class multiplayer gunfight. WW2 weapons gunsmith. Next-level extreme performance. Lightning-speed loading time and a whole lot more.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577060/df358c57d2932f339f2b3a0f5870088f77afb486/header.jpg?t=1756825045"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577060/df358c57d2932f339f2b3a0f5870088f77afb486/header.jpg?t=1756825045",
+    "coop": true
   },
   {
     "appId": 3139440,
@@ -8066,7 +8066,7 @@ export const verifiedGames: Game[] = [
     "genre": "Action",
     "description": "HYPERFRAG is a frantic Fast-FPS with guaranteed chaos, built to challenge your friends ! Fight with a totally crazy arsenal in themed arenas. Discover a plethora of game modes for 2 to 4 players and obliterate your friends without mercy !",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4271950/adb3f8be4519000a8ad7b18af4c3bbfa1a40b6fc/header.jpg?t=1790929756"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4271950/2347abd079cbaf4d78783dd9cbf2043004d9f825/header.jpg?t=1798813897"
   },
   {
     "appId": 3968820,
@@ -8137,7 +8137,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A desktop companion game. Open a tiny window on the screen to a distant place.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135810/64310ea9920aa33e9e3fa09fcadd661732b43bb3/header.jpg?t=1796990943",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135810/64310ea9920aa33e9e3fa09fcadd661732b43bb3/header.jpg?t=1798260639",
     "coop": true
   },
   {
@@ -8146,7 +8146,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "A standalone chess system on an 8×8 board. King and Queen with equal or alternating sovereign powers, new heavy pieces, 192 symmetrical setups, diarchic or monarchical regimes and standard or enhanced movement. Martial Rule and Atomic Permutation. Play vs. AI, 2P on one PC, or AI vs. AI.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364920/66d38b26b4d5644e2614f8c829d4690a67cd3755/header.jpg?t=1794711979",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364920/66d38b26b4d5644e2614f8c829d4690a67cd3755/header.jpg?t=1798494942",
     "coop": true
   },
   {
@@ -8335,7 +8335,7 @@ export const verifiedGames: Game[] = [
     "kind": "demo",
     "genre": "Action",
     "description": "Unnatural is a first-person survival horror game set in a dark world between life and death. Solve puzzles, manage resources, and survive invisible monsters using your firearm and supernatural light to reveal and destroy the horrors lurking in the darkness.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586800/88f52e101a5eb645d6f33d95960904d0865c9998/header.jpg?t=1795477490",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586800/38331bc43488e1fc28eec70d0c70675682a98b09/header.jpg?t=1798140509",
     "coop": false
   },
   {
@@ -8363,7 +8363,7 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "A first-person lathe simulator. Work the night shift: control speed and feed, machine parts to drawings, check dimensions and complete jobs. Smoke breaks, alcohol and a sharp-tongued mentor liven up the routine, while carelessness leads to injuries and fires.",
     "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562790/7075d419b22c229341dae80afe7472f0a6788104/header.jpg?t=1794865314"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562790/7075d419b22c229341dae80afe7472f0a6788104/header.jpg?t=1798588237"
   },
   {
     "appId": 5322690,
@@ -8488,7 +8488,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Use your mic or type: SAY ANYTHING—the robots understand! In this sci-fi adventure, talk to characters in your own words and command them to manipulate the world as you hunt a spy. Explore a tropical island where machines have real personalities and emotions. Total conversational freedom.",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/d21111345cf6205ab7710688752817519a6f2e47/header.jpg?t=1798087393",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613080/28f9a281603c62ac6334106287134ea006158c05/header.jpg?t=1798864099",
     "coop": false
   },
   {
@@ -8497,7 +8497,7 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Simulation",
     "description": "Ticker &amp; Trade is a multiplayer financial simulator. Trade stocks, options &amp; bonds on a live order book, run Corporations &amp; Mutual Funds, invest in Commercial Real Estate, race at the Turf Club, mine Crypto &amp; run Power Grids, and curate Fine Art Museums to build your empire!",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012600/63cb9c95f8f64e67e8ba5d0855120d8859b64043/header.jpg?t=1796939187",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012600/63cb9c95f8f64e67e8ba5d0855120d8859b64043/header.jpg?t=1798499823",
     "coop": true
   },
   {
@@ -8525,7 +8525,7 @@ export const verifiedGames: Game[] = [
     "genre": "Casual",
     "description": "The demo of a notebook tower defense where what you draw becomes your weapon. Play solo up to the Wave 10 boss, and play the full 2–8 player online versus with friends.",
     "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435730/8fc1b45f628794da0aa0d821df51cc2d97f12856/header.jpg?t=1794896724"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435730/67e7480aa1c9bf0a734204661ccc74103f606185/header.jpg?t=1798743405"
   },
   {
     "appId": 5533970,
@@ -15463,8 +15463,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Adventure",
     "description": "In a village where someone dies every night, you play as a detective who must examine the bodies, talk to residents, and spot the subtle signs of deception to uncover the truth. Gather clues amid the ongoing deaths and see through the lies. Doubt, deduce, and identify the killer.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3574230/07ed416fa0c65aba1826d3221438b3b81a9e6abd/header.jpg?t=1780855608"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3574230/07ed416fa0c65aba1826d3221438b3b81a9e6abd/header.jpg?t=1780855608",
+    "coop": false
   },
   {
     "appId": 4673140,
@@ -25183,8 +25183,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "A multiplayer online hack-and-slash game set in a chaotic world. Fight on the battlefield, feel every hit, and battle with friends. Easy controls with auto combat and auto loot for casual play, plus manual skills and movement for players who want real action.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576950/ab46839ef52afc0b648162179139dc489c804718/header.jpg?t=1774061428"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576950/ab46839ef52afc0b648162179139dc489c804718/header.jpg?t=1774061428",
+    "coop": true
   },
   {
     "appId": 4163930,
@@ -36685,8 +36685,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Escape to a paper paradise filled with colorful characters and noteworthy enemies! Shift between different classes and shuffle a stack of unique items to ream enemies, keep tabs on your friends, enter dungeons, and explore. Don't die, DYE, as you write your legend and rip The Engineer a new one!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3574800/81bb128764193f847f011faa24939e5182126863/header.jpg?t=1771079822"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3574800/81bb128764193f847f011faa24939e5182126863/header.jpg?t=1771079822",
+    "coop": false
   },
   {
     "appId": 3958040,
@@ -37711,8 +37711,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Grab, throw, eat, and UTTERLY WRECK everything using a mind-controlled spork in this quirky, story-driven, console-styled platforming dramedy. With an emphasis on variety and a grand sense of adventure, Psycutlery offers a surprising full-course meal, despite all unassuming appearances...",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577630/1dfd78e82308fd76a05400ab9737aba0ca2477b8/header.jpg?t=1776780706"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577630/1dfd78e82308fd76a05400ab9737aba0ca2477b8/header.jpg?t=1776780706",
+    "coop": false
   },
   {
     "appId": 2876060,
@@ -38278,8 +38278,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "Aokifahara : The Death Forest is a psychological horror game set in a cursed forest where hallucinations blur reality. Solve puzzles, survive terrifying visions, and uncover the truth behind the legend—before you lose your",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577080/efa4f88401e5cff6f62447a48f39a582a5b8d22e/header.jpg?t=1775225472"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3577080/efa4f88401e5cff6f62447a48f39a582a5b8d22e/header.jpg?t=1775225472",
+    "coop": false
   },
   {
     "appId": 3818640,
@@ -41689,8 +41689,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Indie",
     "description": "Shoot threes, slam dunk, block opponent shots and steal the ball. Rebound and run fast breaks. Call timeouts and substitute players. Every basketball action is a card. Manage the time remaining on the game clock. Win 4 games in a row to become a champion!",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573920/e16601d23544f595d5ce67089688458eff315687/header.jpg?t=1750382909"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573920/e16601d23544f595d5ce67089688458eff315687/header.jpg?t=1750382909",
+    "coop": true
   },
   {
     "appId": 3365900,
@@ -44663,15 +44663,6 @@ export const verifiedGames: Game[] = [
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5059390/c38dc34183f2d591cbf2be262f9aafa8b1d8c881/header.jpg?t=1791222108"
   },
   {
-    "appId": 5259610,
-    "name": "House Trap Demo",
-    "kind": "demo",
-    "genre": "Casual",
-    "description": "Create a hallway, place your traps, try to survive your friends hallway.",
-    "coop": true,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5259610/26b7ac03173384d4ee6a096d85083a57037e2bf1/header.jpg?t=1791221305"
-  },
-  {
     "appId": 5148820,
     "name": "Arcostate Demo",
     "kind": "demo",
@@ -46414,8 +46405,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "&quot;Master, I want to take you outside.&quot; When you go outside and look up at the sky as your cat Miya tells you to, you'll see a starry sky and... countless &quot;dried sardines&quot; falling from the sky. Collect the dried sardines to make Miya happy!",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573980/a96a59747570d528813749b877d8b2405a099add/header.jpg?t=1744347882"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573980/a96a59747570d528813749b877d8b2405a099add/header.jpg?t=1744347882",
+    "coop": false
   },
   {
     "appId": 3453500,
@@ -47215,8 +47206,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Casual",
     "description": "Word Blitz is a puzzle word game about swapping letters and making new words. You will need to make the best of the letters and resources provided, and progress as far as you can. Do you have what it takes?",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576430/f44cc11295e3e8d9cf9d099c38a44d1fe13ac104/header.jpg?t=1743071461"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576430/f44cc11295e3e8d9cf9d099c38a44d1fe13ac104/header.jpg?t=1743071461",
+    "coop": false
   },
   {
     "appId": 3366710,
@@ -47233,8 +47224,8 @@ export const verifiedGames: Game[] = [
     "kind": "free",
     "genre": "Action",
     "description": "The most intense game of &quot;connect the dots&quot; you'll ever play. Dodge waves of attacks while marking the points of &quot;magic&quot; runes to defeat 10 massive eldritch monstrosities.",
-    "coop": false,
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576590/d0543975092150edb496d261423326f9478d2cce/header.jpg?t=1794646064"
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576590/d0543975092150edb496d261423326f9478d2cce/header.jpg?t=1794646064",
+    "coop": false
   },
   {
     "appId": 3446740,
@@ -134902,6 +134893,15 @@ export const verifiedGames: Game[] = [
     "genre": "Indie",
     "description": "Command a fleet of customizable spaceships, go through intense battles and create builds with unique synergies. Think your placements and upgrades as they will shape the fleet's fate and determines victory or defeat. Test your strategic skills in this rogue-like autobattler game.",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3781070/16424272e7ffde884ffdf9eda74e4c36da034cd9/header.jpg?t=1768853419",
+    "coop": false
+  },
+  {
+    "appId": 4291630,
+    "name": "Mega Memory Demo",
+    "kind": "demo",
+    "genre": "Casual",
+    "description": "Upgrade your brain! Match cards, build massive combos, and earn coins to unlock game-changing upgrades. Scale from simple 2x2 grids up to the legendary 8x8 Singularity. A polished, scaling memory challenge with Steam Achievements and support for 18 languages.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291630/7eacd18d81c1e5abdd534d803473a087c90b3ec1/header.jpg?t=1768484193",
     "coop": false
   }
 ];
